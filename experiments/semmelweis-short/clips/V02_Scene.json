@@ -1,0 +1,50 @@
+{
+ "created_at": "2026-11-24T18:09:46.734114Z",
+ "display_name": "Seedance 2.5",
+ "id": "941ae3d4-6c23-4bd3-9f91-792dc852c4bb",
+ "job_type": "seedance_2_5",
+ "min_result_url": null,
+ "params": {
+  "aspect_ratio": "9:16",
+  "bitrate_mode": "standard",
+  "draft": false,
+  "draft_job_id": null,
+  "duration": 4,
+  "extension_mode": null,
+  "generate_audio": true,
+  "genre": "auto",
+  "height": 854,
+  "medias": [
+   {
+    "data": {
+     "id": "d6175c0d-9c18-4e40-868e-9b4f3e754599",
+     "type": "media_input",
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/d6175c0d-9c18-4e40-868e-9b4f3e754599_resize.jpg"
+    },
+    "role": "start_image"
+   },
+   {
+    "data": {
+     "id": "5ff61e5c-7b24-40f3-8dbb-39cf10c00fde",
+     "type": "media_input",
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/5ff61e5c-7b24-40f3-8dbb-39cf10c00fde_resize.jpg"
+    },
+    "role": "end_image"
+   }
+  ],
+  "model": "default",
+  "multi_prompt": [],
+  "multi_shot_mode": "custom",
+  "multi_shots": false,
+  "prompt": "Slow, ominous vertical push-in straight downward toward the grimy hands. The Victorian doctor's fingers slowly flex and descend steadily closer to the spotless white hospital linen, casting creeping dark shadows across the bright cloth while warm flickering oil-lamp light shifts across the wool sleeves and dust motes drift upward. Preserve crisp 2D hand-drawn black ink outlines and matte cel shading over the richly textured 3D fabric. No spoken dialogue. SFX: eerie low cello drone swelling, crisp rustle of heavy wool coat sleeves, slow ominous hospital wall-clock ticking.",
+  "prompt_language": "en",
+  "reference_elements": [],
+  "resolution": "480p",
+  "seed": 36411882,
+  "speedramp": "auto",
+  "width": 480
+ },
+ "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_180946_941ae3d4-6c23-4bd3-9f91-792dc852c4bb.mp4",
+ "status": "completed",
+ "thumbnail_url": "https://cdn.higgsfield.ai/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_180946_941ae3d4-6c23-4bd3-9f91-792dc852c4bb_thumbnail.webp"
+}

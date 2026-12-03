@@ -1,0 +1,68 @@
+[
+  {
+    "created_at": "2026-11-24T22:05:35.200067Z",
+    "display_name": "Seedance 2.5",
+    "id": "ae17829d-fe1d-4dc4-8d76-0fed822089d0",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": false,
+      "draft_job_id": null,
+      "duration": 13,
+      "extension_mode": null,
+      "generate_audio": true,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "4d49c931-5724-4450-b3ea-a341084d4169",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/4d49c931-5724-4450-b3ea-a341084d4169_resize.jpg"
+          },
+          "role": "start_image"
+        },
+        {
+          "data": {
+            "id": "6c0a1955-25dd-497f-b395-7738eaa41e52",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/6c0a1955-25dd-497f-b395-7738eaa41e52_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "f024e772-5028-4454-ba8d-06ff5de871ea",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/f024e772-5028-4454-ba8d-06ff5de871ea_resize.jpg"
+          },
+          "role": "image"
+        },
+        {
+          "data": {
+            "id": "9a5e9ada-1d77-425f-9c5b-6ff3c2cde850",
+            "type": "video_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/9a5e9ada-1d77-425f-9c5b-6ff3c2cde850.mp4"
+          },
+          "role": "video"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "This shot starts on the supplied first frame. @Video 1 is a coarse blockout reference: it provides only the camera path, camera timing, the positions and movements of the two figures, and the timing of the action. Do not use its grey appearance, block shapes, materials or scene. The tall stout grey figure with the bar under its nose is the master blacksmith; the thinner grey figure is the apprentice. Take their exact look from the two character reference images: the stout bald master with pink skin, ginger sideburns and a big ginger handlebar moustache, and the skinny teenage apprentice with messy straw-yellow hair and an apron far too big for him.\n\nKeep the hand-drawn indie comic look of the first frame for the whole shot: thin wobbly ink outlines, flat colours, flat pink skin with red-brown hatch strokes, coral-red noses and cheeks, soft grainy painterly backgrounds. Animated in 2D. Faces are expressive and readable in every close-up.\n\n0-3 s: the apprentice holds the heavy hammer up over the glowing ingot, arms trembling, eyes wide with fear, biting his lip. He cannot bring it down.\n3-4.6 s: he flinches back. Close-up of the master: chin up, cocky half-smile, he twirls the tip of his moustache. \"Let me show you.\"\n4.6-6 s: the master looks down at the cowering apprentice (his point of view, background blurred). The boy clutches the hammer, scared.\n6-7.3 s: the master walks over; the apprentice holds the hammer out with a shaking arm; the master takes it and walks round to the anvil.\n7.3-7.8 s: the master raises the hammer high. The apprentice winces, waiting.\n8.25 s: BAM. Tight on the anvil, the hammer slams the glowing ingot and a huge burst of bright sparks flies everywhere, smoke and steam explode up.\n8.6-9.6 s: extreme zoom into the apprentice's wide eye; the sparks, smoke and the master's silhouette are reflected in it.\n9.6-13 s: through the apprentice's eyes: thick smoke and drifting sparks slowly clear, and the master stands there unharmed, grinning proudly. Then he swings the hammer up to rest on his shoulder and twirls his moustache.\n\nExactly two people. No grey, no 3D render, no photorealism, no text or lettering. If the text and @Video 1 disagree about the camera, follow @Video 1.\n\nSound: forge roar, the apprentice's shaky breathing, one huge ringing hammer BAM with crackling sparks, a hiss of steam, then a satisfied low chuckle. No speech, no music.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 187884917,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_220535_ae17829d-fe1d-4dc4-8d76-0fed822089d0.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_220535_ae17829d-fe1d-4dc4-8d76-0fed822089d0_thumbnail.webp"
+  }
+]

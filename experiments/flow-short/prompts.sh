@@ -1,0 +1,2 @@
+STYLE="Hand-drawn 2D animated feature film frame. Clean confident dark-brown ink outlines, flat cel shading with two tones per surface, soft painted backgrounds with visible brush texture, warm cinematic lighting, rich saturated colours, expressive faces with large eyes, detailed painted environment."
+BOY="Tommy, a 10-year-old New York newsboy in 1858: round freckled face, big blue eyes, messy auburn hair, grey-brown tweed flat cap, patched brown wool vest over an off-white shirt with rolled sleeves, red neckerchief, brown trousers."

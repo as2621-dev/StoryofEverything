@@ -82,9 +82,15 @@ CH_TAIL, CH_FADE, CH_LEAD, CH_FADE_IN, SECTION_DIP, XF = 1.35, 2.0, 0.9, 0.35, -
 sections = json.loads((ep / "sections.json").read_text())
 chap = {x["id"]: x.get("chapter", x["id"]) for x in sections}
 segs = []  # [start, end, mood, fade_in, fade_out]
-kitchen_end = timeline[0]["end"] + 0.4
-segs.append([0.0, kitchen_end + XF / 2, "kitchen", 0.5, XF])
-segs.append([kitchen_end - XF / 2, None, MOODS["1a"], XF, None])
+# Opening cue under the first paragraph: "kitchen" (ep-001/ep-002 open at a kitchen table) unless episode.json
+# sets "opening_mood"; when that equals 1a's mood, one cue runs from the first frame.
+OPEN = json.loads(_cfg.read_text(encoding="utf-8")).get("opening_mood", "kitchen") if _cfg.exists() else "kitchen"
+if OPEN == MOODS["1a"]:
+    segs.append([0.0, None, OPEN, 0.5, None])
+else:
+    kitchen_end = timeline[0]["end"] + 0.4
+    segs.append([0.0, kitchen_end + XF / 2, OPEN, 0.5, XF])
+    segs.append([kitchen_end - XF / 2, None, MOODS["1a"], XF, None])
 dips, turns = [], []
 for k in range(len(timeline) - 1):
     a_, b_ = timeline[k], timeline[k + 1]

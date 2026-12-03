@@ -1,0 +1,96 @@
+{
+ "chapters": [
+  {
+   "id": "c1",
+   "title": "Cold open",
+   "sections": [
+    "1a",
+    "1b"
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "The sludge",
+   "sections": [
+    "2a",
+    "2b",
+    "2c"
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "The colours",
+   "sections": [
+    "3a",
+    "3b",
+    "3c"
+   ]
+  },
+  {
+   "id": "c4",
+   "title": "The blue",
+   "sections": [
+    "4a",
+    "4b",
+    "4c"
+   ]
+  },
+  {
+   "id": "c5",
+   "title": "The stain",
+   "sections": [
+    "5a",
+    "5b"
+   ]
+  },
+  {
+   "id": "c6",
+   "title": "The giants",
+   "sections": [
+    "6a",
+    "6b",
+    "6c",
+    "6d"
+   ]
+  }
+ ],
+ "tabs": {
+  "1a": -1,
+  "1b": -1,
+  "2a": 0,
+  "2b": 0,
+  "2c": 0,
+  "3a": 1,
+  "3b": 1,
+  "3c": 1,
+  "4a": 2,
+  "4b": 2,
+  "4c": 2,
+  "5a": 3,
+  "5b": 3,
+  "6a": 4,
+  "6b": 4,
+  "6c": 4,
+  "6d": -1
+ },
+ "moods": {
+  "1a": "curious",
+  "1b": "curious",
+  "2a": "dark",
+  "2b": "curious",
+  "2c": "curious",
+  "3a": "curious",
+  "3b": "voyage",
+  "3c": "voyage",
+  "4a": "voyage",
+  "4b": "curious",
+  "4c": "dark",
+  "5a": "curious",
+  "5b": "curious",
+  "6a": "curious",
+  "6b": "dark",
+  "6c": "dark",
+  "6d": "voyage"
+ },
+ "opening_mood": "curious"
+}

@@ -1,0 +1,32 @@
+{
+ "created_at": "2026-11-24T17:47:32.101788Z",
+ "display_name": "Nano Banana Pro",
+ "id": "09267ff2-c6db-4e6e-8ba7-465d6392c771",
+ "job_type": "nano_banana_pro",
+ "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_174732_09267ff2-c6db-4e6e-8ba7-465d6392c771_min.webp",
+ "params": {
+  "application": null,
+  "aspect_ratio": "9:16",
+  "batch_size": 1,
+  "height": 2752,
+  "input_image": null,
+  "input_images": [
+   {
+    "id": "5b62ca63-57c1-49d2-b284-d5c77bcebf46",
+    "type": "media_input",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/5b62ca63-57c1-49d2-b284-d5c77bcebf46_resize.jpg"
+   },
+   {
+    "id": "94519408-c336-48ec-b3dc-c21202529a83",
+    "type": "media_input",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/94519408-c336-48ec-b3dc-c21202529a83_resize.jpg"
+   }
+  ],
+  "prompt": "Wide 35mm 9:16 vertical over-the-shoulder cinematic shot inside a grand, shadowy 1847 Vienna hospital stone corridor lit by flickering wall lanterns and tall arched foggy windows. On the foreground left, young Dr. Ignaz Semmelweis (wire-rim spectacles, dark charcoal frock coat) stands frozen in three-quarter profile, staring intently down the hall. In the midground center-right, heavy dark double wooden doors stand open with a weathered brass plaque above reading 'MORGUE'; Chief Physician Klein and two smug Victorian medical students (dark brown wool coats, tall collars) are just stepping through the doorway with stained bare hands, walking forward toward the sunlit maternity ward at the bright far end of the hall. Hybrid 2D-in-3D editorial comic animation style. Characters rendered with bold, slightly uneven hand-drawn black ink outlines, expressive stylized graphic-novel facial features, flat matte cel-shaded colors, and subtle dry-brush crosshatch shading on skin and fabric. Environments rendered as richly textured, painterly 3D-lit cinema sets with volumetric light shafts, floating dust motes, shallow depth-of-field bokeh, and high-contrast warm amber versus cold slate-blue lighting. 9:16 vertical framing, 35mm cinematic lens, subtle 35mm film grain. No glossy 3D CGI skin, no anime, no photorealism, no text overlays.",
+  "resolution": "2k",
+  "surface": null,
+  "width": 1536
+ },
+ "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_174732_09267ff2-c6db-4e6e-8ba7-465d6392c771.png",
+ "status": "completed"
+}

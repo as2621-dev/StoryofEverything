@@ -1,0 +1,346 @@
+[
+ {
+  "id": "1a-1",
+  "start": 0.0,
+  "end": 16.0,
+  "text": "Call someone on the other side of an ocean, and picture where your voice goes. Most of us see it going up: from the phone to a tower, from the tower to a satellite, and back down on the far side.",
+  "beat": "1a",
+  "kind": "Cream. DATE: TODAY. REASON: -1. A paper hand holds a paper phone. At \"your voice\", a small sound wave leaves the phone. At \"going up\", the w"
+ },
+ {
+  "id": "1a-2",
+  "start": 16.0,
+  "end": 31.1,
+  "text": "That is not what happens. The tower is there for your phone. It catches your voice by radio, usually from a few miles away at most. Soon after that, your call is in a cable in the ground.",
+  "beat": "1a",
+  "kind": "A red paper strike lands across the satellite path; the satellite lifts off. At \"for your phone\", the tower stays, the phone glows. At \"by r"
+ },
+ {
+  "id": "1a-3",
+  "start": 31.1,
+  "end": 47.62,
+  "text": "Your voice is now a stream of ones and zeros. Under the street, they become flashes of light in a thread of glass, about as thin as a hair. The light runs to the coast, and at the coast, it goes into the sea.",
+  "beat": "1a",
+  "kind": "Close on the buried cable, cut open. The sound wave breaks into a stream of teal 1 and 0 tokens. At \"flashes of light\", each token snaps int"
+ },
+ {
+  "id": "1a-4",
+  "start": 47.62,
+  "end": 60.63,
+  "text": "The cable on the sea floor is about as thick as a garden hose. More than ninety-nine percent of the data that crosses between continents travels this way.",
+  "beat": "1a",
+  "kind": "Navy. The cable lies on a dark sea floor; a cross-section pops beside it, with a garden hose cutout for scale: \"≈ 2 CM ACROSS\". At \"ninety-n"
+ },
+ {
+  "id": "1b-1",
+  "start": 60.63,
+  "end": 73.2,
+  "text": "The first cable across an ocean was laid in 1858, from Ireland to Newfoundland. It did not carry light. It carried pulses of electricity, along a copper wire.",
+  "beat": "1b",
+  "kind": "Navy map of the North Atlantic. DATE: 1858. REASON: -1. All modern lines fade except one, which turns copper: Valentia, Ireland, to Newfound"
+ },
+ {
+  "id": "1b-2",
+  "start": 73.2,
+  "end": 87.8,
+  "text": "On the sixteenth of August, Queen Victoria sent a message to the American president. It was ninety-eight words long. It crossed one word at a time, and it took sixteen hours to get through.",
+  "beat": "1b",
+  "kind": "DATE: 16 AUGUST 1858. Camera pushes in from the wide Atlantic to the Irish end (VALENTIA), the cable line running across the centre of frame"
+ },
+ {
+  "id": "1b-3",
+  "start": 87.8,
+  "end": 99.62,
+  "text": "Sixteen hours sounds slow. But until that week, news crossed the Atlantic by ship, and it took about ten days. Now it took less than a day.",
+  "beat": "1b",
+  "kind": "Centre frame, two big paper counters side by side. Left, a paper steamship on a long dotted line: \"BY SHIP · ≈ 10 DAYS\", ten day-tiles stack"
+ },
+ {
+  "id": "1b-4",
+  "start": 99.62,
+  "end": 114.7,
+  "text": "People went wild. In New York, the celebrations were so big that the fireworks over City Hall set the building on fire. Its roof burned, and the wooden statue of Justice on top fell through into the hall below.",
+  "beat": "1b",
+  "kind": "DATE: 17 AUGUST 1858. Night. Camera pushes in from a wide New York street (paper crowds, flags, parallax layers) to City Hall, centred. At \""
+ },
+ {
+  "id": "1b-5",
+  "start": 114.7,
+  "end": 126.26,
+  "text": "On the first of September, the city held a parade for the cable. Those same days, its signals were fading. Within weeks, the line was dead.",
+  "beat": "1b",
+  "kind": "DATE: 1 SEPTEMBER 1858. A long paper parade crosses the bottom of the frame: flags, a float with a coil of cable. Above it, the copper line "
+ },
+ {
+  "id": "1b-6",
+  "start": 126.26,
+  "end": 136.12,
+  "text": "How does a wire that died within weeks become the thing that now carries almost everything we say to each other?",
+  "beat": "1b",
+  "kind": "Cream. A serif headline card: \"How did a wire that *died* become the thing that carries almost everything?\". At \"almost everything\", the dar"
+ },
+ {
+  "id": "2a-1",
+  "start": 136.12,
+  "end": 166.68,
+  "text": "To see what went wrong, cut the cable open. At its heart was copper wire, to carry the current. Around it was a coat of brown gum, to keep the current in. Outside that came tarred hemp and iron wire, to keep the cable from snapping.",
+  "beat": "2a",
+  "kind": "Cream. DATE: 1858. REASON: 0. A length of paper cable slides in and is cut open; the layers pull apart one by one on their words. At \"copper"
+ },
+ {
+  "id": "2a-2",
+  "start": 166.68,
+  "end": 169.08,
+  "text": "The gum was the weak point. The cable had been made in a hurry, and much of it sat waiting for months, some of it out in the summer sun. The sun softened the gum.",
+  "beat": "2a",
+  "kind": "Close on the gum layer. At \"in a hurry\", coils of cable stack up in a yard. At \"summer sun\", a paper sun comes up over the coils; the gum la"
+ },
+ {
+  "id": "2a-3",
+  "start": 169.08,
+  "end": 187.74,
+  "text": "And the distance made it worse. Over two thousand miles of wire, a sharp pulse of current came out of the far end faint and blurred, like a shout heard across a valley. The operators could barely read it.",
+  "beat": "2a",
+  "kind": "The copper line across the map again. A sharp copper pulse leaves Ireland; at \"faint and blurred\", it arrives in Newfoundland as a wide, low"
+ },
+ {
+  "id": "2b-1",
+  "start": 187.74,
+  "end": 204.93,
+  "text": "Two men had two answers. Wildman Whitehouse, the company's electrician, was a surgeon who had taken up electricity. His answer was to push harder. He sent the signal with big induction coils, at up to about two thousand volts.",
+  "beat": "2b",
+  "kind": "Cream, split frame. DATE: 1858. REASON: 0. Left: a name card \"WILDMAN WHITEHOUSE · THE COMPANY'S ELECTRICIAN\" (small anonymous paper figure,"
+ },
+ {
+  "id": "2b-2",
+  "start": 204.93,
+  "end": 220.98,
+  "text": "William Thomson, the man later known as Lord Kelvin, had the opposite answer: listen better. He built a tiny mirror on a thread. The faintest current turned it, and a spot of light reflected from it swung across a scale.",
+  "beat": "2b",
+  "kind": "Right side: Thomson portrait (Kit.portrait), name card \"WILLIAM THOMSON · LATER LORD KELVIN\". At \"a tiny mirror\", a small mirror on a thread"
+ },
+ {
+  "id": "2b-3",
+  "start": 220.98,
+  "end": 237.08,
+  "text": "Thomson's mirror could read what was left of the signal. But Whitehouse's voltage was pressing on a coat of gum that was already weak. Somewhere along the cable, it gave way, and the current leaked out into the sea.",
+  "beat": "2b",
+  "kind": "Dark slate. The cut-away cable from 2a. At \"pressing on\", the voltage needle pins and the copper core glows hot. At \"gave way\", a pinhole op"
+ },
+ {
+  "id": "2b-4",
+  "start": 237.08,
+  "end": 246.0,
+  "text": "Historians still argue over how much of the blame was his. The cable was already sick. The voltage finished it.",
+  "beat": "2b",
+  "kind": "The two halves of the frame side by side: the sun-softened coils and the voltage coil. At \"finished it\", the coil card stamps over the coils"
+ },
+ {
+  "id": "2b-5",
+  "start": 246.0,
+  "end": 255.64,
+  "text": "So everything had hung on that thin coat of gum. Where did it come from?",
+  "beat": "2b",
+  "kind": "Close on the amber-brown gum layer alone, turning slowly. At \"where did it come from\", it lifts away, leaving a question mark of gum."
+ },
+ {
+  "id": "3a-1",
+  "start": 255.64,
+  "end": 265.78,
+  "text": "Go back fifteen years, to Singapore. In the early 1840s, no coating then known could keep the current in for long under the sea.",
+  "beat": "3a",
+  "kind": "Navy map, then cream. DATE: SINGAPORE, 1840s. REASON: 1. A pin drops on Singapore. At \"under the sea\", a short paper wire dips into a blue w"
+ },
+ {
+  "id": "3a-2",
+  "start": 265.78,
+  "end": 281.72,
+  "text": "William Montgomerie was a surgeon there. Someone showed him a machete with a handle made of a hard gum. Dip it in hot water, and it went soft as clay. Let it cool, and it set hard again. It came from the sap of a forest tree.",
+  "beat": "3a",
+  "kind": "Cream. A name card \"WILLIAM MONTGOMERIE · SURGEON, SINGAPORE\" (small paper figure, no likeness). At \"a machete\", a paper parang with a dark "
+ },
+ {
+  "id": "3a-3",
+  "start": 281.72,
+  "end": 292.13,
+  "text": "In 1843, he sent samples to London. He had splints and surgical tools in mind. He had no idea what he had found.",
+  "beat": "3a",
+  "kind": "DATE: 1843. A paper parcel travels on a dotted line from Singapore to London. At \"surgical tools\", the parcel opens on small splints and a m"
+ },
+ {
+  "id": "3b-1",
+  "start": 292.13,
+  "end": 315.04,
+  "text": "In Berlin, a young Prussian army officer named Werner Siemens saw what else the gum could do. Warm, it could be pressed around a wire in one seamless coat. Siemens built a press to do it. That same year, 1847, he started a small telegraph workshop. It grew into Siemens, the company that still carries his name.",
+  "beat": "3b",
+  "kind": "Cream. DATE: BERLIN, 1847. REASON: 1. Siemens portrait (Kit.portrait), name card \"WERNER SIEMENS\". At \"press\", a paper screw press: a bare c"
+ },
+ {
+  "id": "3b-2",
+  "start": 315.04,
+  "end": 328.06,
+  "text": "In seawater, the gum did not rot, and the current stayed in. Within a few years, a cable coated in it lay under the English Channel, and it worked.",
+  "beat": "3b",
+  "kind": "Navy. The amber-coated wire lies in water; no sparks this time. At \"the English Channel\", a map of the Channel: a short line draws from Dove"
+ },
+ {
+  "id": "3b-3",
+  "start": 328.06,
+  "end": 346.06,
+  "text": "But the gum had a price. To collect it, the trees were cut down and drained. One estimate from 1847 put two years of exports at about sixty-nine thousand trees. Within a few years, the big trees on Singapore island were gone.",
+  "beat": "3b",
+  "kind": "Dark green forest of paper trees. At \"cut down\", the trees fall one by one, each leaving a stump that bleeds a thin amber line. At \"sixty-ni"
+ },
+ {
+  "id": "3b-4",
+  "start": 346.06,
+  "end": 357.37,
+  "text": "The Channel is about twenty miles wide. The Atlantic is about two thousand. Could the gum cross that?",
+  "beat": "3b",
+  "kind": "Map pulls out from the short Channel line to the whole North Atlantic. Labels: \"THE CHANNEL ≈ 20 MILES\", then \"THE ATLANTIC ≈ 2,000 MILES\". "
+ },
+ {
+  "id": "4a-1",
+  "start": 357.37,
+  "end": 367.96,
+  "text": "In 1854, a New York paper merchant took it on: Cyrus Field. He had made his fortune, and retired at thirty-three.",
+  "beat": "4a",
+  "kind": "Cream. DATE: NEW YORK, 1854. REASON: 2. Field portrait (Kit.portrait), name card \"CYRUS FIELD · PAPER MERCHANT\". At \"thirty-three\", a small "
+ },
+ {
+  "id": "4a-2",
+  "start": 367.96,
+  "end": 387.72,
+  "text": "The cable was too big for any one ship, so it was split between two warships, one British and one American. The plan was to meet in the middle of the ocean, join the two halves, and sail apart, one ship to Ireland and one to Newfoundland, paying out cable behind them.",
+  "beat": "4a",
+  "kind": "Navy map. Two paper warships, one British, one American, each with a coil in its hold labelled \"HALF\". At \"meet in the middle\", they sail to"
+ },
+ {
+  "id": "4b-1",
+  "start": 387.72,
+  "end": 400.88,
+  "text": "In June 1858, on the way out, the fleet ran into a storm that lasted about ten days. On the British ship, forty-five men were hurt, and part of the cable was damaged.",
+  "beat": "4b",
+  "kind": "Dark navy, rough sea. DATE: JUNE 1858. REASON: 2. HMS AGAMEMNON rolls in paper waves. At \"ten days\", a small day counter ticks to 10. At \"fo"
+ },
+ {
+  "id": "4b-2",
+  "start": 400.88,
+  "end": 420.76,
+  "text": "On the twenty-ninth of July, in mid-ocean, the two ships joined the ends. Then they turned away from each other, one east to Ireland and one west to Newfoundland, with the cable running out over their sterns day and night. If it snapped now, it was gone, two miles down.",
+  "beat": "4b",
+  "kind": "Calm navy map. DATE: 29 JULY 1858. The two ships meet at one point; a paper splice joins two cable ends between them. At \"turned away\", they"
+ },
+ {
+  "id": "4b-3",
+  "start": 420.76,
+  "end": 432.84,
+  "text": "A week later, both ends were ashore. That is the cable you met at the start: ninety-eight words in sixteen hours, and within weeks, silence.",
+  "beat": "4b",
+  "kind": "DATE: AUGUST 1858. Both ends land: pins pop on Valentia and Trinity Bay. At \"the start\", the 98-word telegram card from 1b comes back, small"
+ },
+ {
+  "id": "4b-4",
+  "start": 432.84,
+  "end": 440.97,
+  "text": "Then America went to war with itself. The cable waited seven years.",
+  "beat": "4b",
+  "kind": "At \"went to war\", a small paper flag of the Union and the Confederacy faces off. At \"seven years\", the date label ticks from 1858 to 1865. H"
+ },
+ {
+  "id": "5a-1",
+  "start": 440.97,
+  "end": 455.08,
+  "text": "The ship was the Great Eastern, by far the biggest ship in the world. She was built to carry passengers, and as a liner she was a failure. But her hold could take the whole cable, and the coal to carry it across.",
+  "beat": "5a",
+  "kind": "Navy. DATE: 1865. REASON: 3. The GREAT EASTERN slides in, huge: five funnels, six masts, paddle wheels; the 1858 warships appear beside it, "
+ },
+ {
+  "id": "5a-2",
+  "start": 455.08,
+  "end": 463.15,
+  "text": "And this time, Thomson was on board, with his mirror. The signal would be read, not forced.",
+  "beat": "5a",
+  "kind": "On deck, a small cabin: Thomson's mirror and spot of light on its scale, the spot swinging cleanly with each pulse. Name card returns small:"
+ },
+ {
+  "id": "5b-1",
+  "start": 463.15,
+  "end": 480.22,
+  "text": "In the summer of 1865, two days short of Newfoundland, the cable snapped and slid over the side. It sank in water two miles deep. They lowered hooks on ropes to fish it up, and failed.",
+  "beat": "5b",
+  "kind": "Dark slate sea. DATE: AUGUST 1865. REASON: 3. The Great Eastern paying out cable westward on the map; the copper line stops two days short o"
+ },
+ {
+  "id": "5b-2",
+  "start": 480.22,
+  "end": 495.56,
+  "text": "A year later they came back with a new cable. On the twenty-seventh of July 1866, it reached Heart's Content in Newfoundland, and Field sent word: the cable \"is laid, and is in perfect working order.\"",
+  "beat": "5b",
+  "kind": "Navy map. DATE: 27 JULY 1866. A second copper line draws all the way across and lands at a pin: \"HEART'S CONTENT, NEWFOUNDLAND\". At \"Field s"
+ },
+ {
+  "id": "5b-3",
+  "start": 495.56,
+  "end": 520.62,
+  "text": "Then the Great Eastern did something even harder. She sailed back to where the 1865 cable had gone down, lowered a hook on a rope two miles long, and fished it up off the floor of the ocean. The crew joined it to new cable and carried it the rest of the way. Before the summer was out, there were two cables across the Atlantic, and both of them worked.",
+  "beat": "5b",
+  "kind": "Depth profile again. The ship sails back to the spot of the 1865 break. At \"lowered a hook\", a long rope runs down and down into the dark. A"
+ },
+ {
+  "id": "5b-4",
+  "start": 520.62,
+  "end": 528.89,
+  "text": "At about eight words a minute, the Queen's message would now have taken about twelve minutes.",
+  "beat": "5b",
+  "kind": "The rising-number chip returns and adds a line: \"1866: ≈ 12 MINUTES\". Hold."
+ },
+ {
+  "id": "6a-1",
+  "start": 528.89,
+  "end": 538.98,
+  "text": "Since then, the sea floor has filled with cables, about six hundred of them today. Now light, in glass, carries the signal.",
+  "beat": "6a",
+  "kind": "Navy world map. DATE: TODAY. REASON: 4. The two 1866 lines stay; around them, line after line draws until the full modern web is back, label"
+ },
+ {
+  "id": "6a-2",
+  "start": 538.98,
+  "end": 552.56,
+  "text": "But a modern cable is the same idea: a thread to carry the signal, a coat to keep the sea out, and armour. The gum lasted for most of a century, until plastic took its place.",
+  "beat": "6a",
+  "kind": "Side by side, the two cut-aways: 1858 (copper, gum, iron) and today (glass, thin copper, a plastic coat, armour). Matching layers link with "
+ },
+ {
+  "id": "6a-3",
+  "start": 552.56,
+  "end": 562.89,
+  "text": "Ships still lay the cables. And when one breaks, a ship still goes out, lowers a hook, and fishes it up off the sea floor.",
+  "beat": "6a",
+  "kind": "A modern cable ship on a navy sea. At \"lowers a hook\", a grapnel on a rope goes down into the dark exactly as in 5b, and lifts a cable to th"
+ },
+ {
+  "id": "6b-1",
+  "start": 562.89,
+  "end": 573.82,
+  "text": "So when you call someone across an ocean, your voice does not go up. It goes down: to the tower, into the ground, and out along the bottom of the sea.",
+  "beat": "6b",
+  "kind": "Cream, then underground, then navy. DATE: TODAY. REASON: -1. The opening animation in reverse: the paper phone in a hand, the voice wave, th"
+ },
+ {
+  "id": "6b-2",
+  "start": 573.82,
+  "end": 588.74,
+  "text": "Queen Victoria's ninety-eight words took sixteen hours. Today, the same words cross the Atlantic in about a thirtieth of a second. Getting there took twelve years, one cable that died, and the big trees of Singapore.",
+  "beat": "6b",
+  "kind": "The rising-number chip fills the frame, all four lines: \"BY SHIP ≈ 10 DAYS · 1858: 98 WORDS IN 16 HOURS · 1866: ≈ 12 MINUTES · TODAY: ≈ 1/30"
+ },
+ {
+  "id": "6b-3",
+  "start": 588.74,
+  "end": 602.3,
+  "text": "The first cable lasted a few weeks. Its descendants carry almost everything. They lie where it lay, in the dark, on the floor of the sea.",
+  "beat": "6b",
+  "kind": "The Atlantic floor in the dark. The modern web glows faintly with teal dashes. Among the lines, one dark copper line lies still. Calm hold, "
+ }
+]

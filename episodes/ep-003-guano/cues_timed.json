@@ -1,0 +1,622 @@
+[
+ {
+  "section": "1a",
+  "para": 0,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Cream, candlelit. DATE: ENGLAND, 1798. REASON: -1. Small paper figures crowd a bakery door beneath a rising price tag. At \"Thomas Malthus\", pan to a paper country church in Surrey; a small figure sits at a desk, name label THOMAS MALTHUS (portrait card if a public-domain likeness is sourced; otherwise label only). At \"without his name\", a plain book cover: \"AN ESSAY ON THE PRINCIPLE OF POPULATION · 1798 · ANONYMOUS\". At \"simple\", quote card: \"Population, when unchecked, increases in a geometrical ratio. Subsistence increases only in an arithmetical ratio.\" — T. R. Malthus, 1798.",
+  "t": 0.0,
+  "para_start": 0.0,
+  "para_end": 13.87
+ },
+ {
+  "section": "1a",
+  "para": 1,
+  "kind": "visual",
+  "anchor": "People multiply",
+  "text": "Malthus's two rows. Paper people double on each word: 1, 2, 4, 8. Loaves add one at a time: 1, 2, 3, 4. At \"more mouths than bread\", the people row runs off the edge of the frame; the loaves stop.",
+  "t": 14.62,
+  "para_start": 14.83,
+  "para_end": 30.32
+ },
+ {
+  "section": "1a",
+  "para": 2,
+  "kind": "visual",
+  "anchor": "He was wrong",
+  "text": "The two rows LIFT off. A paper globe: \"1800 · ≈ 1 BILLION\" turns to \"TODAY · OVER 8 BILLION\". At \"three pale rocks\", the globe pulls in to Peru's desert coast and three small chalky white islands with a faint gold edge: unlabelled, no birds. At \"bankruptcy\", a red stamp lands on the mainland coast: DEFAULT · 1876. Calm hold.",
+  "t": 31.26,
+  "para_start": 31.19,
+  "para_end": 51.08
+ },
+ {
+  "section": "1a",
+  "para": 2,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 2s",
+  "t": 51.08,
+  "para_start": 31.19,
+  "para_end": 51.08
+ },
+ {
+  "section": "1b",
+  "para": 3,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Cream. DATE: TODAY. REASON: -1. Three serif headline lines stack cleanly, each on its spoken question: \"What was piled on those *three rocks*?\" / \"How could a substance that helped the world's farms *bankrupt* the country that owned it?\" / \"And when the rocks ran bare, how did the world escape *Malthus's trap*?\" At \"five chapters\", the five icons light one by one in the bar as each is named (icon 1 a plain white rock).",
+  "t": 53.08,
+  "para_start": 53.08,
+  "para_end": 64.31
+ },
+ {
+  "section": "1b",
+  "para": 4,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 3s",
+  "t": 73.41,
+  "para_start": 65.18,
+  "para_end": 73.41
+ },
+ {
+  "section": "2a",
+  "para": 5,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Cream. DATE: ENGLAND, 1700s. REASON: 0. Cutaway of a wheat plant with roots. Gold N tokens rise from the soil into the stalk (v2). At \"every harvest\", a wooden cart carries the wheat and its N tokens away; the soil's stock of tokens thins.",
+  "t": 76.61,
+  "para_start": 76.61,
+  "para_end": 82.86
+ },
+ {
+  "section": "2a",
+  "para": 6,
+  "kind": "visual",
+  "anchor": "So farmers",
+  "text": "Three small paper fields side by side, each lighting on its word: one left bare (FALLOW · RESTED A YEAR), one with a manure heap and a single N token (v2 manure heap), one with clover whose roots put N tokens back into the soil (CLOVER). At \"But slowly\", the wheat in all three grows only a little. Hold.",
+  "t": 83.52,
+  "para_start": 83.44,
+  "para_end": 93.06
+ },
+ {
+  "section": "2b",
+  "para": 7,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Cream. DATE: ENGLAND, 1801–1851. REASON: 0. Malthus's two rows return. At \"almost nine million\", a census card: \"1801 · 8.9 MILLION\"; at \"nearly eighteen million\", \"1851 · 17.9 MILLION\"; the people row doubles to match. At \"Double\", hold.",
+  "t": 94.66,
+  "para_start": 94.66,
+  "para_end": 104.8
+ },
+ {
+  "section": "2b",
+  "para": 8,
+  "kind": "visual",
+  "anchor": "And the land",
+  "text": "The tired paper field with thin, yellowing wheat (v2). DATE: EUROPE, 1820s. At \"Waterloo\", a small paper battlefield map; at \"bones\", paper bones lift out of it into a coarse sack labelled FERTILISER (v2).",
+  "t": 105.76,
+  "para_start": 105.76,
+  "para_end": 116.84
+ },
+ {
+  "section": "2b",
+  "para": 9,
+  "kind": "visual",
+  "anchor": "Farmers needed",
+  "text": "The bones sack LIFTS off. Pull out across the Atlantic to Peru's coast and the three small chalky white islands (guano code, gold edge, still unlabelled, no birds). At \"In 1609\", the white caps gleam like snow, and a quote card: \"like the peaks of snowy mountains\" — Garcilaso de la Vega, *Royal Commentaries*, 1609. (v2 card) At \"They weren't snow\", the card LIFTS off. Calm hold on the white caps.",
+  "t": 117.3,
+  "para_start": 117.53,
+  "para_end": 134.44
+ },
+ {
+  "section": "2b",
+  "para": 9,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 3s",
+  "t": 134.44,
+  "para_start": 117.53,
+  "para_end": 134.44
+ },
+ {
+  "section": "3a",
+  "para": 10,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Navy ocean. DATE: PERU. REASON: 1. A paper map of Peru's coast; the shore shaded sand. At \"almost never rains\", a rain cloud drifts over and stays dry, crossed out. At \"cold current\", a blue band (HUMBOLDT CURRENT) runs along the coast, packed with tiny silver fish. (v2)",
+  "t": 137.64,
+  "para_start": 137.64,
+  "para_end": 145.49
+ },
+ {
+  "section": "3a",
+  "para": 11,
+  "kind": "visual",
+  "anchor": "Millions of seabirds",
+  "text": "Three paper birds land on a bare rock in turn, each with its name: GUANAY CORMORANT, PERUVIAN BOOBY, PERUVIAN PELICAN. At \"Century after century\", the flock fills the rock while a clock spins beside it. At \"Almost anywhere else\", split frame: left, a white heap under rain, gold N tokens washing away; right, the same heap under a dry sky, the N tokens staying put, white-gold layers stacking high. (v2) At \"Guano\", the label GUANO stamps onto the white peak. Hold.",
+  "t": 146.3,
+  "para_start": 146.43,
+  "para_end": 171.57
+ },
+ {
+  "section": "3a",
+  "para": 12,
+  "kind": "pause",
+  "anchor": null,
+  "text": "2s",
+  "t": 194.02,
+  "para_start": 173.57,
+  "para_end": 194.02
+ },
+ {
+  "section": "3a",
+  "para": 12,
+  "kind": "visual",
+  "anchor": "On the Chincha",
+  "text": "The right-hand heap grows beside a paper tower block with 15 floors; label \"≈ 45–50 M, IN PLACES\". (v2) At \"long before\", small anonymous paper figures carry baskets from the island to a green coastal field. At \"twenty to thirty times\", the manure heap from 2a with one N token sits beside the guano heap stacked with N tokens; label \"≈ 20–30× THE NITROGEN, WEIGHT FOR WEIGHT\". (v2) At \"The air\", a paper sky packed with gold N tokens locked in pairs (N≡N), label \"AIR · ≈78% NITROGEN\"; a wheat stalk reaches up and cannot take them.",
+  "t": 173.66,
+  "para_start": 173.57,
+  "para_end": 194.02
+ },
+ {
+  "section": "3a",
+  "para": 13,
+  "kind": "visual",
+  "anchor": "In 1802, a European",
+  "text": "DATE: 1802. A small paper glass jar labelled GUANO travels by ship to Europe. At \"more than thirty years\", a calendar strip flips thirty years; dust settles on the jar. (v2)",
+  "t": 194.98,
+  "para_start": 194.86,
+  "para_end": 204.37
+ },
+ {
+  "section": "3a",
+  "para": 13,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 2s",
+  "t": 204.37,
+  "para_start": 194.86,
+  "para_end": 204.37
+ },
+ {
+  "section": "3b",
+  "para": 14,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Ledger paper. DATE: 1840. REASON: 1. A paper ship loads white sacks at the Chinchas and sails to a paper map of Britain. (v2) At \"one farm trial\", two turnip plots side by side: a small sack \"GUANO · 3 CWT\" and a huge cart \"MANURE · 20 TONS\"; the guano plot's pile of turnips grows taller. At \"two hundred thousand tons\", a dock counter spins up to \"200,000+ TONS · 1851\". (v2)",
+  "t": 206.37,
+  "para_start": 206.37,
+  "para_end": 226.85
+ },
+ {
+  "section": "3b",
+  "para": 15,
+  "kind": "visual",
+  "anchor": "By 1853",
+  "text": "Navy ocean. DATE: CHINCHA ISLANDS, 1853. A dense paper fleet of sailing ships crowds around the three white rocks; counter \"100+ SHIPS AT ANCHOR\". Calm hold.",
+  "t": 227.84,
+  "para_start": 227.77,
+  "para_end": 232.63
+ },
+ {
+  "section": "3b",
+  "para": 16,
+  "kind": "visual",
+  "anchor": "Peru's plan",
+  "text": "Ledger. Peru's state seal holds the guano heap. At \"cash up front\", a London merchant's paper hand passes a bag of coins to the seal; a dotted arrow shows white guano sacks moving the other way. (v2) At \"In 1846\", the paper gauge appears: \"GUANO SHARE OF PERU'S BUDGET\". At \"less than one tenth\", it reads <10% (1846); at \"almost eighty\", it fills to ≈80% (c. 1861), gold. (v2)",
+  "t": 233.28,
+  "para_start": 233.57,
+  "para_end": 258.11
+ },
+ {
+  "section": "3b",
+  "para": 17,
+  "kind": "visual",
+  "anchor": "The British agents",
+  "text": "A grand paper country house rises on a green lawn, label TYNTESFIELD. At \"foreign birds\", a plain verse card: \"selling the turds of foreign birds\". (v2) At \"But a mountain\", the house LIFTS off. Back to the white cliff on the Chinchas, now with a single paper shovel standing upright in it. Calm hold. (v2)",
+  "t": 259.08,
+  "para_start": 259.04,
+  "para_end": 268.83
+ },
+ {
+  "section": "3c",
+  "para": 19,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Dark slate. DATE: CHINCHA ISLANDS, 1853. REASON: 1. A paper ship at anchor beside a cliff of guano; a small figure at the rail with a notebook, name label GEORGE WASHINGTON PECK (no likeness). At \"about a thousand\", rows of tiny paper figures appear on the heaps, counted up to \"≈ 1,000+\". (v2)",
+  "t": 276.98,
+  "para_start": 276.98,
+  "para_end": 291.59
+ },
+ {
+  "section": "3c",
+  "para": 20,
+  "kind": "visual",
+  "anchor": "Each man",
+  "text": "A single paper figure with a wheelbarrow at the foot of the heap. At \"five tons\", white blocks stack beside him to \"5 TONS · EVERY DAY\". At \"elephant\", a paper elephant stands level with the stack. At \"Sundays\", a calendar strip flips seven days, none crossed out. (v2)",
+  "t": 292.54,
+  "para_start": 292.42,
+  "para_end": 304.12
+ },
+ {
+  "section": "3c",
+  "para": 21,
+  "kind": "visual",
+  "anchor": "He wrote",
+  "text": "Quote card: \"Almost every week some of them commit suicide by throwing themselves from the cliff.\" — G. W. Peck, 1854. At \"more than sixty\", a small tally fills to 60+ beside \"IN TWO YEARS\". (v2) At \"He called it\", the quote card LIFTS off. Empty white heap under a hard sun. Nothing moves. (v2)",
+  "t": 304.8,
+  "para_start": 304.57,
+  "para_end": 321.38
+ },
+ {
+  "section": "3c",
+  "para": 22,
+  "kind": "pause",
+  "anchor": null,
+  "text": "2s",
+  "t": 329.36,
+  "para_start": 323.38,
+  "para_end": 329.36
+ },
+ {
+  "section": "3c",
+  "para": 22,
+  "kind": "visual",
+  "anchor": "On the mainland",
+  "text": "Ledger. Lima's skyline in paper; coins stream from the islands into the state seal. The budget gauge sits in the corner at ≈80%. Calm hold.",
+  "t": 323.48,
+  "para_start": 323.38,
+  "para_end": 329.36
+ },
+ {
+  "section": "3c",
+  "para": 22,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 3s",
+  "t": 329.36,
+  "para_start": 323.38,
+  "para_end": 329.36
+ },
+ {
+  "section": "4a",
+  "para": 23,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Ledger paper. DATE: PERU, 1854. REASON: 2. Budget gauge in the corner at ≈80%. A decree card: \"1854 · SLAVERY ENDED\". At \"head tax\", a second card: \"INDIAN HEAD TAX DROPPED\". At \"paid off\", coins move from the guano seal to a row of paper landowners.",
+  "t": 332.56,
+  "para_start": 332.56,
+  "para_end": 342.51
+ },
+ {
+  "section": "4a",
+  "para": 24,
+  "kind": "visual",
+  "anchor": "But much",
+  "text": "Four ledger lines stamp in on their words. At \"eight- to tenfold\", a paper ministry building grows floor by floor: \"THE STATE · ≈×8–10, 1850–1870\". At \"imported luxuries\", crates stamped IMPORTED land on a Lima dock. At \"old claims\", a stack of claim papers: \"$25 MILLION · OLD CLAIMS\"; at \"fraudulent\", several turn red. At \"oil emirate\", cream background; a faint paper oil derrick appears beside the guano heap. Hold on the pair.",
+  "t": 343.52,
+  "para_start": 343.42,
+  "para_end": 366.68
+ },
+ {
+  "section": "4a",
+  "para": 25,
+  "kind": "visual",
+  "anchor": "In 1860",
+  "text": "Ledger. DATE: PERU, 1860. A paper hand writes a column of sums; name label MANUEL PARDO (no likeness). At \"ten or twelve years\", an hourglass card: \"10–12 YEARS\", sand starting to fall. At \"cannot be eternal\", quote card: \"This cannot be eternal.\" — Manuel Pardo, 1860 (English: P. Gootenberg). At \"railways\", a paper rail line draws itself from the coast toward a wall of paper mountains; label PARDO'S CURE: GUANO → RAILWAYS.",
+  "t": 367.74,
+  "para_start": 367.68,
+  "para_end": 382.36
+ },
+ {
+  "section": "4b",
+  "para": 27,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Ledger paper. DATE: LIMA, 1870. REASON: 2. Budget gauge in the corner. Two loan certificates stamp in: \"LONDON, 1870 · £11.9 MILLION\" and \"LONDON, 1872 · £21.5 MILLION ISSUED\". At \"more than thirty million\", a total: \"OVER £30 MILLION\". At \"still on the rocks\", IOU slips pin themselves directly into the white guano heap, which is already shrinking.",
+  "t": 393.71,
+  "para_start": 393.71,
+  "para_end": 408.37
+ },
+ {
+  "section": "4b",
+  "para": 28,
+  "kind": "visual",
+  "anchor": "The money went",
+  "text": "Navy-to-slate cutaway of the Andes. DATE: 1870. A paper rail line climbs from CALLAO in switchbacks; small name label HENRY MEIGGS (no likeness). At \"four thousand eight hundred\", an altitude scale rises beside the tracks; at \"Mont Blanc\", a paper Mont Blanc stands level with the summit: \"≈ 4,800 M\".",
+  "t": 408.8,
+  "para_start": 408.82,
+  "para_end": 420.96
+ },
+ {
+  "section": "4b",
+  "para": 29,
+  "kind": "visual",
+  "anchor": "Now watch",
+  "text": "Split frame. Left: the rail line creeping up the mountain. Right: the white heaps on the Chinchas shrinking layer by layer (v2). At \"five hundred and seventy-five thousand\", a ledger line: \"1869 · ≈575,000 TONS\"; at \"more than a third\", \"1873 · <350,000 TONS\" (v2). At \"centuries\", the heaps drop down to bare grey rock while a clock spins back centuries, then forward thirty years. Calm hold.",
+  "t": 422.06,
+  "para_start": 421.86,
+  "para_end": 437.19
+ },
+ {
+  "section": "4b",
+  "para": 30,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 2s",
+  "t": 443.48,
+  "para_start": 438.11,
+  "para_end": 443.48
+ },
+ {
+  "section": "4c",
+  "para": 31,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Dark slate. DATE: PERU, 1872. REASON: 2. The budget gauge, full size. At \"interest\", its gold fill turns grey from the top down, label \"→ INTEREST\". At \"first civilian president\", a presidential sash card: \"PRESIDENT, 1872–1876\", with MANUEL PARDO under it. At \"Twelve years\", the hourglass card from 4a—\"10–12 YEARS\"—empties its last grains; under it: \"1860 → 1872\".",
+  "t": 445.48,
+  "para_start": 445.48,
+  "para_end": 462.93
+ },
+ {
+  "section": "4c",
+  "para": 32,
+  "kind": "visual",
+  "anchor": "And Pardo fought",
+  "text": "Ledger paper, brighter tone. DATE: PERU, 1872–1875. Three paper reform cards stamp in on their words: at \"the army\", a row of tiny soldiers shrinks (ARMY CUT); at \"civil service\", a bloated ministry building trims down (CIVIL SERVICE CUT); at \"raised taxes\", a tax stamp (TAXES RAISED); at \"nitrate\", a map of southern Peru highlights white desert crystals: \"1873 · STATE NITRATE MONOPOLY\" then \"1875 · STATE TAKEOVER OF THE NITRATE WORKS\". Calm hold on the plan.",
+  "t": 464.1,
+  "para_start": 463.93,
+  "para_end": 485.85
+ },
+ {
+  "section": "4c",
+  "para": 33,
+  "kind": "pause",
+  "anchor": null,
+  "text": "2s",
+  "t": 501.33,
+  "para_start": 487.85,
+  "para_end": 501.33
+ },
+ {
+  "section": "4c",
+  "para": 33,
+  "kind": "visual",
+  "anchor": "It was too late",
+  "text": "Dark slate returns. A paper balance bar compares \"BRITISH GOVERNMENT · REVENUE, 1874–75 (≈ £75M)\" beside \"PERU (≈ 2.7M PEOPLE) · FOREIGN DEBT, 1875 (≈ £35M)\", close to half its length, stamped \"LARGEST IN LATIN AMERICA\". At \"defaulted\", the budget gauge drains to empty and the red stamp lands: DEFAULT · 1876 (v2 stamp).",
+  "t": 487.9,
+  "para_start": 487.85,
+  "para_end": 501.33
+ },
+ {
+  "section": "4c",
+  "para": 34,
+  "kind": "visual",
+  "anchor": "The Andean railway",
+  "text": "The Andes cutaway returns. The rail line stops partway up the peak; label \"1877 · UNFINISHED\". At \"creditors\", the track crosses the summit in a different ink: \"1893 · OVER THE ANDES, UNDER THE BONDHOLDERS\".",
+  "t": 502.08,
+  "para_start": 502.33,
+  "para_end": 520.5
+ },
+ {
+  "section": "4c",
+  "para": 35,
+  "kind": "visual",
+  "anchor": "Europe's farms",
+  "text": "A paper map of the Atacama Desert coated in white nitrate crystals. At \"1879\", red arrows move between Chile and Peru–Bolivia, DATE: 1879; at \"Chile won\", a Chilean flag settles on the desert (v2). At \"how long\", an hourglass card lands beside it, sand already falling. Calm hold.",
+  "t": 521.2,
+  "para_start": 521.5,
+  "para_end": 538.33
+ },
+ {
+  "section": "4c",
+  "para": 35,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 3s",
+  "t": 538.33,
+  "para_start": 521.5,
+  "para_end": 538.33
+ },
+ {
+  "section": "5a",
+  "para": 36,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Cream, gaslight tint. DATE: BRISTOL, 1898. REASON: 3. A paper lecture hall; a small figure at a lectern, name label SIR WILLIAM CROOKES (no likeness). At \"deadly peril\", quote card: \"England and all civilised nations stand in deadly peril of not having enough to eat.\" — Sir William Crookes, 1898.",
+  "t": 541.53,
+  "para_start": 541.53,
+  "para_end": 556.13
+ },
+ {
+  "section": "5a",
+  "para": 37,
+  "kind": "visual",
+  "anchor": "Chile's desert nitrate",
+  "text": "The Atacama map from 4c, its white crystals thinning; hourglass card: \"20–30 YEARS\". At \"1931\", a wheat-field line and a population line cross at a pin: \"1931\". At \"one way out\", the paper sky of locked N≡N pairs from 3a returns over thin wheat. At \"the chemist\", quote card: \"It is the chemist who must come to the rescue of the threatened communities.\" — Crookes, 1898.",
+  "t": 556.96,
+  "para_start": 557.13,
+  "para_end": 575.49
+ },
+ {
+  "section": "5b",
+  "para": 38,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Cream. DATE: 2 JULY 1909. REASON: 3. A paper laboratory bench, a tall steel tube with gauges; name label FRITZ HABER (no likeness). At \"out of thin air\", gold N tokens are pulled down from the paper sky, split from their pairs, and gather in a glass flask labelled AMMONIA. (v2)",
+  "t": 577.09,
+  "para_start": 577.09,
+  "para_end": 594.55
+ },
+ {
+  "section": "5b",
+  "para": 39,
+  "kind": "pause",
+  "anchor": null,
+  "text": "2s",
+  "t": 608.55,
+  "para_start": 596.55,
+  "para_end": 608.55
+ },
+ {
+  "section": "5b",
+  "para": 39,
+  "kind": "visual",
+  "anchor": "Crookes had given",
+  "text": "The 1931 pin from the wheat chart returns; a second pin lands at 1909, a bracket between them: \"22 YEARS TO SPARE\". At \"Carl Bosch\", the bench scales up into a paper factory: \"OPPAU · 1913\".",
+  "t": 596.84,
+  "para_start": 596.55,
+  "para_end": 608.55
+ },
+ {
+  "section": "5b",
+  "para": 40,
+  "kind": "visual",
+  "anchor": "Today",
+  "text": "Cream. A paper globe ringed with small figures; half of them light up gold. Label: \"≈ HALF OF HUMANITY · FED BY NITROGEN FROM THE AIR\". (v2) At \"Malthus's trap\", his two rows return small; the loaves row climbs to keep pace with the people.",
+  "t": 609.24,
+  "para_start": 609.24,
+  "para_end": 620.03
+ },
+ {
+  "section": "5b",
+  "para": 41,
+  "kind": "pause",
+  "anchor": null,
+  "text": "2s",
+  "t": 630.01,
+  "para_start": 622.03,
+  "para_end": 630.01
+ },
+ {
+  "section": "5b",
+  "para": 41,
+  "kind": "visual",
+  "anchor": "Could it",
+  "text": "Cream. The white-gold guano heap and the faint paper oil derrick from 4a appear side by side; the derrick turns solid black. Calm hold.",
+  "t": 622.08,
+  "para_start": 622.03,
+  "para_end": 630.01
+ },
+ {
+  "section": "5b",
+  "para": 41,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 3s",
+  "t": 630.01,
+  "para_start": 622.03,
+  "para_end": 630.01
+ },
+ {
+  "section": "6a",
+  "para": 42,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Navy ocean, grey northern light. DATE: NORTH SEA, 23 DECEMBER 1969. REASON: 4. A paper drilling rig on a cold sea; label EKOFISK. At \"struck oil\", a black column rises beneath the seabed. A paper map of Norway slides in at the right.",
+  "t": 633.21,
+  "para_start": 633.21,
+  "para_end": 641.65
+ },
+ {
+  "section": "6a",
+  "para": 43,
+  "kind": "visual",
+  "anchor": "Norway's treasure",
+  "text": "Split frame: the white guano heap on its rock, the black oil pool beneath its sea. Three matching labels stamp in on their words: OFFSHORE · STATE-CONTROLLED · RUNS OUT.",
+  "t": 642.06,
+  "para_start": 642.19,
+  "para_end": 649.6
+ },
+ {
+  "section": "6a",
+  "para": 44,
+  "kind": "visual",
+  "anchor": "At first",
+  "text": "Ledger, Norwegian colours. Coins flow from the rig straight into a spending column that climbs through the 1970s. At \"1986\", an oil-price line drops off a cliff; label \"OIL PRICE · 1986\". At \"pants down\", quote card: \"we were caught with our pants down.\" — Øystein Noreng, economist.",
+  "t": 650.38,
+  "para_start": 650.3,
+  "para_end": 662.93
+ },
+ {
+  "section": "6b",
+  "para": 46,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Ledger paper. DATE: OSLO, 1990. REASON: 4. A bound statute book opens to a law card: \"22 JUNE 1990 · THE PETROLEUM FUND ACT\". At \"into a fund\", a pipe runs from the rig to an empty gauge of the same design as Peru's, labelled NORWAY'S OIL FUND. At \"invested only abroad\", small arrows carry coins from the fund across a paper world map.",
+  "t": 667.91,
+  "para_start": 667.91,
+  "para_end": 673.82
+ },
+ {
+  "section": "6b",
+  "para": 47,
+  "kind": "visual",
+  "anchor": "In 2001",
+  "text": "DATE: 2001. A steel padlock closes onto the gauge beside a rule card: \"SPEND ONLY THE EXPECTED RETURN · 2001: ≈4% · FROM 2018: ≈3%\". A thin trickle drips from the very top while the gold column stays intact. At \"Today\", DATE: TODAY; the fund gauge fills to the top: \"≈ $2.3 TRILLION\", beside a single paper figure standing next to a tall stack of bills: \"≈ $400,000 EACH\".",
+  "t": 674.62,
+  "para_start": 674.58,
+  "para_end": 691.63
+ },
+ {
+  "section": "6b",
+  "para": 48,
+  "kind": "visual",
+  "anchor": "The match",
+  "text": "Cream. Two cards side by side: \"NORWAY, 1969 · OLD, STABLE DEMOCRACY\" and \"PERU, 1840s · YOUNG REPUBLIC, AFTER CIVIL WARS\". At \"a choice\", the two gauges stand side by side: Norway's full and padlocked, Peru's empty and pinned with IOU slips.",
+  "t": 692.32,
+  "para_start": 692.22,
+  "para_end": 711.53
+ },
+ {
+  "section": "6b",
+  "para": 48,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 3s",
+  "t": 711.53,
+  "para_start": 692.22,
+  "para_end": 711.53
+ },
+ {
+  "section": "6c",
+  "para": 49,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Dark slate, then ledger. DATE: PERU, 1876. REASON: -1. Three physical objects land one by one: a paper shovel (THE DIGGERS), the drained budget gauge with DEFAULT stamp, and the unfinished rail line halted on the mountain. Calm, no new motion.",
+  "t": 714.53,
+  "para_start": 714.53,
+  "para_end": 731.97
+ },
+ {
+  "section": "6c",
+  "para": 50,
+  "kind": "visual",
+  "anchor": "And the three",
+  "text": "Navy ocean. DATE: PERU, 1909. The three rocks from 1a and 3a, now bare grey stone; pull out to a coast map with a string of small guano islands, and small paper guard huts land on several of them. At \"left the birds alone\", seabirds return and settle. At \"eight centimetres\", a ruler measures a thin new white-gold stripe: \"≈ 8 CM A YEAR\"; a paper hand holds beside it.",
+  "t": 732.72,
+  "para_start": 732.66,
+  "para_end": 751.76
+ },
+ {
+  "section": "6c",
+  "para": 51,
+  "kind": "visual",
+  "anchor": "This cannot",
+  "text": "DATE: TODAY. Pale rocks off Peru at dusk, a thin white-gold layer gleaming on each as seabirds settle. Pardo's quote card returns, small: \"This cannot be eternal.\" At \"one layer, then two, then three\", the white-gold crust thickens by one fine line on each word, echoing Malthus's steady count from 1a. Hold, no motion.",
+  "t": 752.56,
+  "para_start": 752.76,
+  "para_end": 777.47
+ },
+ {
+  "section": "6c",
+  "para": 51,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 3s",
+  "t": 777.47,
+  "para_start": 752.76,
+  "para_end": 777.47
+ }
+]

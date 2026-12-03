@@ -1,0 +1,81 @@
+{
+ "chapters": [
+  {
+   "id": "c1",
+   "title": "Cold open",
+   "sections": [
+    "1a",
+    "1b"
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "The fault",
+   "sections": [
+    "2a",
+    "2b"
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "The gum",
+   "sections": [
+    "3a",
+    "3b"
+   ]
+  },
+  {
+   "id": "c4",
+   "title": "The ocean",
+   "sections": [
+    "4a",
+    "4b"
+   ]
+  },
+  {
+   "id": "c5",
+   "title": "The ship",
+   "sections": [
+    "5a",
+    "5b"
+   ]
+  },
+  {
+   "id": "c6",
+   "title": "The floor",
+   "sections": [
+    "6a",
+    "6b"
+   ]
+  }
+ ],
+ "tabs": {
+  "1a": -1,
+  "1b": -1,
+  "2a": 0,
+  "2b": 0,
+  "3a": 1,
+  "3b": 1,
+  "4a": 2,
+  "4b": 2,
+  "5a": 3,
+  "5b": 3,
+  "6a": 4,
+  "6b": -1
+ },
+ "moods": {
+  "1a": "curious",
+  "1b": "curious",
+  "2a": "curious",
+  "2b": "dark",
+  "3a": "voyage",
+  "3b": "curious",
+  "4a": "curious",
+  "4b": "voyage",
+  "5a": "voyage",
+  "5b": "dark",
+  "6a": "curious",
+  "6b": "voyage"
+ },
+ "opening_mood": "curious"
+}

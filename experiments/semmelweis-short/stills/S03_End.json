@@ -1,0 +1,37 @@
+{
+ "created_at": "2026-11-24T17:48:28.587638Z",
+ "display_name": "Nano Banana Pro",
+ "id": "bf707dc6-d131-42dc-a853-26c54a5f7543",
+ "job_type": "nano_banana_pro",
+ "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_174828_bf707dc6-d131-42dc-a853-26c54a5f7543_min.webp",
+ "params": {
+  "application": null,
+  "aspect_ratio": "9:16",
+  "batch_size": 1,
+  "height": 2752,
+  "input_image": null,
+  "input_images": [
+   {
+    "id": "ef92fa3b-cd13-4b21-a70f-e33465f5bb6d",
+    "type": "media_input",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/ef92fa3b-cd13-4b21-a70f-e33465f5bb6d_resize.jpg"
+   },
+   {
+    "id": "72a80486-72c3-41cd-ae89-98603115ef39",
+    "type": "media_input",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/72a80486-72c3-41cd-ae89-98603115ef39_resize.jpg"
+   },
+   {
+    "id": "e534b5ec-56a3-498f-9d96-641c0af92424",
+    "type": "media_input",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/e534b5ec-56a3-498f-9d96-641c0af92424_resize.jpg"
+   }
+  ],
+  "prompt": "Tighter 9:16 vertical medium-wide composition pushed further down the exact same Vienna hospital corridor. Chief Physician Klein and the two medical students have now strode close past the midground right, carelessly wiping their bare unwashed hands on the sides of their dark coats as they push open bright sunlit maternity ward double doors ahead. On the foreground left edge, Semmelweis's ink-outlined face is turned sharply in profile, jaw clenched in horror behind gleaming round spectacles catching the warm corridor lantern reflection. Hybrid 2D-in-3D editorial comic animation style. Characters rendered with bold, slightly uneven hand-drawn black ink outlines, expressive stylized graphic-novel facial features, flat matte cel-shaded colors, and subtle dry-brush crosshatch shading on skin and fabric. Environments rendered as richly textured, painterly 3D-lit cinema sets with volumetric light shafts, floating dust motes, shallow depth-of-field bokeh, and high-contrast warm amber versus cold slate-blue lighting. 9:16 vertical framing, 35mm cinematic lens, subtle 35mm film grain. No glossy 3D CGI skin, no anime, no photorealism, no text overlays.",
+  "resolution": "2k",
+  "surface": null,
+  "width": 1536
+ },
+ "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_174828_bf707dc6-d131-42dc-a853-26c54a5f7543.png",
+ "status": "completed"
+}

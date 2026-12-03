@@ -1,0 +1,52 @@
+[
+  {
+    "created_at": "2026-11-24T19:36:55.425769Z",
+    "display_name": "Seedance 2.5",
+    "id": "98836469-e6ed-478e-ba9f-8849080cf654",
+    "job_type": "seedance_2_5",
+    "min_result_url": null,
+    "params": {
+      "aspect_ratio": "9:16",
+      "bitrate_mode": "standard",
+      "draft": false,
+      "draft_job_id": null,
+      "duration": 5,
+      "extension_mode": null,
+      "generate_audio": true,
+      "genre": "auto",
+      "height": 854,
+      "medias": [
+        {
+          "data": {
+            "id": "55430ada-faee-4f3c-ade9-70f5edfeafae",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/55430ada-faee-4f3c-ade9-70f5edfeafae_resize.jpg"
+          },
+          "role": "start_image"
+        },
+        {
+          "data": {
+            "id": "777df4e0-c8f2-4ffd-a4f1-76b117f54570",
+            "type": "video_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/777df4e0-c8f2-4ffd-a4f1-76b117f54570.mp4"
+          },
+          "role": "video"
+        }
+      ],
+      "model": "default",
+      "multi_prompt": [],
+      "multi_shot_mode": "custom",
+      "multi_shots": false,
+      "prompt": "The first frame is @Image 1. @Video 1 is a coarse blockout reference. It provides only the camera path and timing. Do not use its blockout appearance, grey materials, shapes or scene. The grey capsule in @Video 1 corresponds to the blacksmith in @Image 1, and the grey doorway corresponds to his open forge.\n\nKeep exactly the look of @Image 1 for the whole shot: a hand-drawn indie comic illustration animated in 2D, thin wobbly warm-charcoal outlines, flat colours, flat pink skin with red-brown hatch strokes, coral-red nose and cheeks, stippled ginger sideburns, a soft grainy painterly forge behind him.\n\n0-4 s: the stout bald blacksmith lifts his chin, unclasps his huge hands, reaches down beside the anvil and swings a heavy iron hammer up onto his right shoulder, glaring at the camera. Behind him the forge fire flickers orange.\n4-5 s: he holds still, staring, the hammer resting on his shoulder.\n\nExactly one man. No grey, no 3D render, no photorealism, no text or lettering. If the text and @Video 1 disagree about the camera, follow @Video 1.\n\nSound: forge fire crackle, a heavy clunk as the hammer lands on his shoulder, light dusty wind. No speech, no music.",
+      "prompt_language": "en",
+      "reference_elements": [],
+      "resolution": "480p",
+      "seed": 2030745343,
+      "speedramp": "auto",
+      "width": 480
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_193655_98836469-e6ed-478e-ba9f-8849080cf654.mp4",
+    "status": "completed",
+    "thumbnail_url": "https://cdn.higgsfield.ai/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_193655_98836469-e6ed-478e-ba9f-8849080cf654_thumbnail.webp"
+  }
+]

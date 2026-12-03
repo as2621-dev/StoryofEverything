@@ -1,0 +1,5 @@
+file 'clips/V01_Scene.mp4'
+file 'clips/T01_02_Bridge.mp4'
+file 'clips/V02_Scene.mp4'
+file 'clips/T02_03_Bridge.mp4'
+file 'clips/V03_Scene.mp4'

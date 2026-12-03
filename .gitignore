@@ -61,3 +61,53 @@ node_modules/
 .hyperframes/
 __pycache__/
 .env
+
+# --- E:\Youtube\Story of Everything working copy (2026-12-02) ---
+# Images, renders and other media stay on disk / Drive, never in git.
+# (Files already tracked before this line stay tracked.)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.tif
+*.tiff
+*.exr
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.webm
+*.mkv
+*.avi
+*.blend
+*.blend1
+*.glb
+*.gltf
+*.zip
+*.7z
+*.safetensors
+*.ckpt
+# raw model streams and stderr logs (rebuildable, noisy)
+*.jsonl
+*.err
+# render caches / outputs
+episodes/*/build_v*/
+episodes/*/review*/clips/
+episodes/*/review*/posters/
+episodes/*/review*/v*/
+experiments/*/out/
+experiments/**/out/*.mp4
+renders/
+cache/
+.cache/
+# secrets (more patterns)
+auth*.txt
+*token*.txt
+*.pem
+*.key
+credentials*.json
+client_secret*.json
+service-account*.json
+# Zelva Studio material belongs to the Goldilocks Studio channel repo; kept here on disk only
+experiments/zelva/

@@ -1,0 +1,32 @@
+{
+ "created_at": "2026-11-24T17:43:54.247074Z",
+ "display_name": "Nano Banana Pro",
+ "id": "e3cf7818-656c-43c0-b7fe-f2e240109760",
+ "job_type": "nano_banana_pro",
+ "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_174354_e3cf7818-656c-43c0-b7fe-f2e240109760_min.webp",
+ "params": {
+  "application": null,
+  "aspect_ratio": "9:16",
+  "batch_size": 1,
+  "height": 2752,
+  "input_image": null,
+  "input_images": [
+   {
+    "id": "2cee98a2-3efd-48ed-bf5a-380075861b21",
+    "type": "media_input",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/2cee98a2-3efd-48ed-bf5a-380075861b21_resize.jpg"
+   },
+   {
+    "id": "6356ac15-aa35-4844-8b48-4f96ca047094",
+    "type": "media_input",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/6356ac15-aa35-4844-8b48-4f96ca047094_resize.jpg"
+   }
+  ],
+  "prompt": "Tighter 9:16 vertical close-up pushing right up against the iron grate of the now-slammed-shut heavy oak asylum door. The massive rusted iron keyhole plate and bolts fill the right edge in shallow foreground focus. Directly behind the vertical iron bars, Dr. Ignaz Semmelweis grips both bars tightly with white-knuckled ink-outlined hands, leaning forward into a sharp blue shaft of moonlight, brow furrowed in fierce defiance. Dust particles hang suspended in the air from the door slam. Hybrid 2D-in-3D editorial comic animation style. Characters rendered with bold, slightly uneven hand-drawn black ink outlines, expressive stylized graphic-novel facial features, flat matte cel-shaded colors, and subtle dry-brush crosshatch shading on skin and fabric. Environments rendered as richly textured, painterly 3D-lit cinema sets with volumetric light shafts, floating dust motes, shallow depth-of-field bokeh, and high-contrast warm amber versus cold slate-blue lighting. 9:16 vertical framing, 35mm cinematic lens, subtle 35mm film grain. No glossy 3D CGI skin, no anime, no photorealism, no text overlays.",
+  "resolution": "2k",
+  "surface": null,
+  "width": 1536
+ },
+ "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_174354_e3cf7818-656c-43c0-b7fe-f2e240109760.png",
+ "status": "completed"
+}

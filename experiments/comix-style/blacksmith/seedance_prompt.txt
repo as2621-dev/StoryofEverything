@@ -1,0 +1,10 @@
+The first frame is @Image 1. @Video 1 is a coarse blockout reference. It provides only the camera path and timing. Do not use its blockout appearance, grey materials, shapes or scene. The grey capsule in @Video 1 corresponds to the blacksmith in @Image 1, and the grey doorway corresponds to his open forge.
+
+Keep exactly the look of @Image 1 for the whole shot: a hand-drawn indie comic illustration animated in 2D, thin wobbly warm-charcoal outlines, flat colours, flat pink skin with red-brown hatch strokes, coral-red nose and cheeks, stippled ginger sideburns, a soft grainy painterly forge behind him.
+
+0-4 s: the stout bald blacksmith lifts his chin, unclasps his huge hands, reaches down beside the anvil and swings a heavy iron hammer up onto his right shoulder, glaring at the camera. Behind him the forge fire flickers orange.
+4-5 s: he holds still, staring, the hammer resting on his shoulder.
+
+Exactly one man. No grey, no 3D render, no photorealism, no text or lettering. If the text and @Video 1 disagree about the camera, follow @Video 1.
+
+Sound: forge fire crackle, a heavy clunk as the hammer lands on his shoulder, light dusty wind. No speech, no music.

@@ -476,5 +476,71 @@
    "credit": "\"Glassy bits 04\" by cabled_mess, CC0, https://freesound.org/people/cabled_mess/sounds/352071",
    "title": "Glassy bits 04"
   }
+ ],
+ "fireworks": [
+  {
+   "file": "fireworks_1.mp3",
+   "duration": 5.486,
+   "license": "cc0",
+   "credit": "\"fireworks exploding 1.wav\" by soundmary, CC0, https://freesound.org/people/soundmary/sounds/117616",
+   "title": "fireworks exploding 1.wav"
+  },
+  {
+   "file": "fireworks_2.mp3",
+   "duration": 1.027,
+   "license": "cc0",
+   "credit": "\"Firework Cluster\" by j1987, CC0, https://freesound.org/people/j1987/sounds/140717",
+   "title": "Firework Cluster"
+  }
+ ],
+ "spark": [
+  {
+   "file": "spark_1.mp3",
+   "duration": 2.144,
+   "license": "cc0",
+   "credit": "\"stun baton tazer pick up put down electric sparking metal clink.wav\" by vestibule-door, CC0, https://freesound.org/people/vestibule-door/sounds/669051",
+   "title": "stun baton tazer pick up put down electric sparking metal clink.wav"
+  },
+  {
+   "file": "spark_2.mp3",
+   "duration": 2.349,
+   "license": "cc0",
+   "credit": "\"martian electric spark reverbant.wav\" by martian, CC0, https://freesound.org/people/martian/sounds/624074",
+   "title": "martian electric spark reverbant.wav"
+  }
+ ],
+ "crowd_cheer": [
+  {
+   "file": "crowd_cheer_1.mp3",
+   "duration": 7.399,
+   "license": "cc0",
+   "credit": "\"Medium crowd cheering 02\" by misjoc, CC0, https://freesound.org/people/misjoc/sounds/400586",
+   "title": "Medium crowd cheering 02"
+  }
+ ],
+ "storm": [
+  {
+   "file": "storm_1.mp3",
+   "duration": 28.085,
+   "license": "cc0",
+   "credit": "\"Wind-sea 03-091007.wav\" by ra_gun, CC0, https://freesound.org/people/ra_gun/sounds/82270",
+   "title": "Wind-sea 03-091007.wav"
+  }
+ ],
+ "chain": [
+  {
+   "file": "chain_1.mp3",
+   "duration": 2.517,
+   "license": "cc0",
+   "credit": "\"Chain rattling\" by georgesavic, CC0, https://freesound.org/people/georgesavic/sounds/593458",
+   "title": "Chain rattling"
+  },
+  {
+   "file": "chain_2.mp3",
+   "duration": 4.2,
+   "license": "cc0",
+   "credit": "\"CHAIN & LOCK ON FENCE SOUND.wav\" by metrostock99, CC0, https://freesound.org/people/metrostock99/sounds/345070",
+   "title": "CHAIN & LOCK ON FENCE SOUND.wav"
+  }
  ]
 }

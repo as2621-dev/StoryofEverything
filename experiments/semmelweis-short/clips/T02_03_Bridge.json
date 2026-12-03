@@ -1,0 +1,50 @@
+{
+ "created_at": "2026-11-24T18:15:36.249347Z",
+ "display_name": "Seedance 2.5",
+ "id": "fff3afc8-5362-4087-a57d-32bb02da05e3",
+ "job_type": "seedance_2_5",
+ "min_result_url": null,
+ "params": {
+  "aspect_ratio": "9:16",
+  "bitrate_mode": "standard",
+  "draft": false,
+  "draft_job_id": null,
+  "duration": 4,
+  "extension_mode": null,
+  "generate_audio": true,
+  "genre": "auto",
+  "height": 854,
+  "medias": [
+   {
+    "data": {
+     "id": "4a85345b-ce8e-4945-8275-1c0144d8c414",
+     "type": "media_input",
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/4a85345b-ce8e-4945-8275-1c0144d8c414_resize.jpg"
+    },
+    "role": "start_image"
+   },
+   {
+    "data": {
+     "id": "ebd7962b-b526-4b07-8d7c-ece91d209add",
+     "type": "media_input",
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/ebd7962b-b526-4b07-8d7c-ece91d209add_resize.jpg"
+    },
+    "role": "end_image"
+   }
+  ],
+  "model": "default",
+  "multi_prompt": [],
+  "multi_shot_mode": "custom",
+  "multi_shots": false,
+  "prompt": "Aggressive kinetic whip-pan sweeping rapidly upward and to the right off the dark wool sleeve, creating a smooth horizontal painterly motion blur that pulls back and resolves seamlessly into an over-the-shoulder wide shot down a cavernous 1847 Viennese hospital stone corridor with young Dr. Ignaz Semmelweis standing in foreground left. Maintain bold 2D ink-outlined comic aesthetics and moody flickering candlelight throughout the camera whip. No spoken dialogue. SFX: crisp cloth-snap whip-whoosh into echoing stone hallway ambience.",
+  "prompt_language": "en",
+  "reference_elements": [],
+  "resolution": "480p",
+  "seed": 1981509020,
+  "speedramp": "auto",
+  "width": 480
+ },
+ "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_181536_fff3afc8-5362-4087-a57d-32bb02da05e3.mp4",
+ "status": "completed",
+ "thumbnail_url": "https://cdn.higgsfield.ai/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_181536_fff3afc8-5362-4087-a57d-32bb02da05e3_thumbnail.webp"
+}

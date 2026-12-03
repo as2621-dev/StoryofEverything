@@ -1,0 +1,37 @@
+{
+ "created_at": "2026-11-24T22:04:17.269093Z",
+ "display_name": "Nano Banana Pro",
+ "id": "d3577d88-5af9-4e3d-9a7d-643abba743f3",
+ "job_type": "nano_banana_pro",
+ "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_220417_d3577d88-5af9-4e3d-9a7d-643abba743f3_min.webp",
+ "params": {
+  "application": null,
+  "aspect_ratio": "9:16",
+  "batch_size": 1,
+  "height": 2752,
+  "input_image": null,
+  "input_images": [
+   {
+    "id": "f8ba8f62-3977-4d15-a2ee-fd75110d8fb1",
+    "type": "media_input",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/f8ba8f62-3977-4d15-a2ee-fd75110d8fb1.png"
+   },
+   {
+    "id": "cf8fef1b-03a6-4466-b474-7e08bc43a3c6",
+    "type": "media_input",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/cf8fef1b-03a6-4466-b474-7e08bc43a3c6_resize.jpg"
+   },
+   {
+    "id": "fdc1f485-b5d0-4350-9d08-aba769c506d4",
+    "type": "media_input",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/fdc1f485-b5d0-4350-9d08-aba769c506d4_resize.jpg"
+   }
+  ],
+  "prompt": "Image 1 is a grey 3D blockout. Redraw exactly its composition, camera angle, framing and the positions of every figure and object, but as a finished illustration: no grey, no 3D shapes. Image 2 is the master blacksmith and Image 3 is his apprentice: keep their faces, hair, clothes, build and drawing style exactly as shown.\n\nInside a dim timber blacksmith's shop, seen from the back of the shop looking out through the wide open front to a bright, dusty frontier street. In the left foreground, cropped by the frame edge, the back and shoulder of the stout master from Image 2 (bald pink head, ginger sideburns, leather apron), arms hanging, watching. In the middle of the frame, seen from behind and a little to the side, the skinny apprentice from Image 3 (messy straw-yellow hair, too-big apron) stands at the anvil holding a heavy hammer raised in both shaking hands above a glowing orange-white ingot on the anvil. Roof beams across the top, plank walls, warm forge glow, daylight spilling in from the street. Vertical 9:16.\n\nSTYLE: hand-drawn indie comic illustration in the manner of 1970s underground comix and modern alt-comics, framed like a still from an adult animated series. Figures are crisp cel-style line art: thin, slightly wobbly warm-charcoal outlines, flat colour fills with at most one hard shadow step, no gradients on figures. Every character has flat bubblegum-to-raspberry pink skin with coral-red flushed cheeks and noses, textured with short red-brown hatch strokes on hands, forearms and necks and freckle stipple; beards and mustaches are stippled. Caricatured faces: long or bulbous noses, heavy brows, small eyes, lanky bodies, oversized bony hands. Behind them, a softer painterly gouache background, muted and grainy with dry-brush streaks and gentle depth blur. Limited palette: salmon-orange skies and dusty ochre ground by day; deep navy and slate-violet blues at dusk and night; saturated accents of Union blue, mustard yellow and burnt orange. Fine paper grain over everything. Vertical 9:16 frame.\n\nAvoid: captions, subtitles, any text, lettering, logos, watermarks, signatures, speech bubbles, panel borders; 3D, CGI, photorealism, glossy digital painting, airbrushed skin, realistic skin tones, anime or manga styling, chibi, Pixar/Disney look, vector-flat corporate illustration, heavy black inks, lens flares.",
+  "resolution": "2k",
+  "surface": null,
+  "width": 1536
+ },
+ "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_220417_d3577d88-5af9-4e3d-9a7d-643abba743f3.png",
+ "status": "completed"
+}

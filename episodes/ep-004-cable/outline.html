@@ -1,0 +1,218 @@
+<title>The Cable Outline</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: one reading column; a running-order strip drawn to scale, then one block per chapter in running order. */
+:root {
+  --bg: #eef2f3; --surface: #ffffff; --ink: #14242b; --muted: #55676f; --line: #cfd9dc;
+  --copper: #a2531f; --sea: #0f6674; --warn-bg: #fbeee3;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: Inter, "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0d181c; --surface: #15242a; --ink: #e3ecee; --muted: #9bb0b7; --line: #2a3d44;
+  --copper: #e39a63; --sea: #6cc5d1; --warn-bg: #2b2018; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0d181c; --surface: #15242a; --ink: #e3ecee; --muted: #9bb0b7; --line: #2a3d44;
+  --copper: #e39a63; --sea: #6cc5d1; --warn-bg: #2b2018; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font: 16px/1.6 var(--body);
+  padding-block: 2.5rem 4rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+main { max-width: 46rem; margin: 0 auto; display: flex; flex-direction: column; gap: 2.5rem; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.2; }
+h1 { font-size: 2.1rem; }
+h2 { font-size: 1.3rem; }
+h3 { font-size: 1.15rem; }
+p, ul, ol { margin: 0; }
+ul, ol { padding-left: 1.2rem; display: flex; flex-direction: column; gap: .45rem; }
+section, header { display: flex; flex-direction: column; gap: .9rem; }
+.label { font: 500 .72rem/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.lede { font-size: 1.1rem; }
+.muted { color: var(--muted); }
+.strip { display: flex; gap: 2px; height: 2.2rem; }
+.strip span { display: flex; align-items: center; justify-content: center; min-width: 0;
+  background: var(--sea); color: var(--bg); font: 500 .8rem var(--mono); }
+.strip span.old { background: var(--copper); }
+.scale { display: flex; justify-content: space-between; font: .75rem var(--mono); color: var(--muted); }
+.note { background: var(--warn-bg); border-left: 3px solid var(--copper); padding: .9rem 1rem; display: flex; flex-direction: column; gap: .5rem; }
+.chapter { border-top: 1px solid var(--line); padding-top: 1.4rem; }
+.chapter .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem .9rem; }
+.chapter .n { font: 500 .85rem var(--mono); color: var(--copper); }
+.chapter .t { font: .85rem var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; margin-left: auto; }
+.q { font-weight: 500; color: var(--sea); }
+.screen { background: var(--surface); border: 1px solid var(--line); padding: .9rem 1rem; display: flex; flex-direction: column; gap: .5rem; }
+a { color: var(--sea); }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+th, td { text-align: left; vertical-align: top; padding: .5rem .7rem .5rem 0; border-bottom: 1px solid var(--line); }
+th { font: 500 .72rem var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+</style>
+
+<main>
+<header>
+  <p class="label">Story of Everything · ep-004 · outline v2 · 22 Nov 2026</p>
+  <h1>The Cable</h1>
+  <p class="lede">A wire on the sea floor carries almost everything we say to each other. The first one across the Atlantic died within a month. This is how it failed, what it was made of, and how it was laid again.</p>
+  <p class="muted">Planned length about 12:30 (about 1,850 words), the same as ep-003. The whole-video question: how did a wire that died in weeks become the thing that carries almost everything?</p>
+</header>
+
+<section>
+  <h2>Running order</h2>
+  <div class="strip" role="img" aria-label="Seven parts drawn to scale: 75, 60, 120, 150, 120, 150 and 75 seconds">
+    <span style="flex:75">0</span><span class="old" style="flex:60">1</span><span class="old" style="flex:120">2</span><span class="old" style="flex:150">3</span><span class="old" style="flex:120">4</span><span class="old" style="flex:150">5</span><span style="flex:75">6</span>
+  </div>
+  <div class="scale"><span>0:00</span><span>12:30</span></div>
+  <p class="muted">Teal is today, copper is the 1800s. Widths are to scale.</p>
+</section>
+
+<section>
+  <h2>What changed from your notes</h2>
+  <ul>
+    <li><strong>New opening before the cold open.</strong> The phone, the tower, the satellite most people imagine, and then the real path down into the ground and under the sea, drawn as ones and zeros.</li>
+    <li><strong>"What went wrong" now comes straight after the cold open.</strong></li>
+    <li><strong>Then the person and the gum</strong>, told as the answer to the question the failure leaves open.</li>
+    <li><strong>v2, simpler (your rule: only facts the story needs).</strong> Faraday is cut. Siemens stays, because he is the Siemens who founded the company. The Channel cable is one line: a few years later, a cable under the Channel worked. Only five people are named in the whole film: Whitehouse, Thomson, Montgomerie, Siemens and Field.</li>
+  </ul>
+</section>
+
+<section class="note">
+  <h2>Three corrections from the fact check</h2>
+  <ol>
+    <li><strong>The gum came before the failure.</strong> The 1858 cable was already coated in gutta-percha. So the gum cannot be the fix for 1858. I tell it as a step back in time: the failure shows that everything hung on that coating, and then we ask where it came from.</li>
+    <li><strong>No single person proposed the gum for cables.</strong> William Montgomerie, a surgeon in Singapore, sent it to London in 1843, but he had surgical tools in mind. Michael Faraday showed in 1848 that it keeps electricity in. Werner Siemens built the machine that coated wire with it. I recommend Montgomerie as the face of the chapter, with the line that he had no idea what he had found.</li>
+    <li><strong>"The engineer burned it out" is disputed.</strong> The cable was made in a hurry and left in the sun for months, which softened the coating. Historians disagree on how much the 2,000 volts added. The safe line: the cable was already sick, and the voltage finished it.</li>
+  </ol>
+  <p>Two smaller ones: nothing says <em>Agamemnon</em> nearly sank (a ten-day storm injured 45 men), and about half the world's phone towers link by a microwave dish to another tower, so the script says "from the tower your call goes down, not up" and not "every tower has a fibre".</p>
+</section>
+
+<section class="chapter">
+  <div class="head"><span class="n">0</span><h3>Where your voice goes</h3><span class="t">0:00–1:15</span></div>
+  <p class="q">Opens: if not satellites, then what?</p>
+  <ul>
+    <li>You call someone on another continent. Most of us picture the signal going up: phone, tower, satellite.</li>
+    <li>It goes down. The radio part of the trip is the last mile or two, from your phone to the tower.</li>
+    <li>From the tower it runs through cables in the ground to the coast, then along the sea floor in a cable about as thick as a garden hose.</li>
+    <li>More than 99% of data between continents travels this way, on about six hundred cables.</li>
+    <li>Turn to the past: the first one across the Atlantic was laid in 1858.</li>
+  </ul>
+  <div class="screen">
+    <p class="label">On screen: the signal animation</p>
+    <ol>
+      <li>A phone in a hand. The voice breaks into a stream of ones and zeros.</li>
+      <li>The picture people imagine: the bits climb from a tower to a satellite. It is struck out.</li>
+      <li>The real path: the bits hop to the tower, then drop down its leg into the ground.</li>
+      <li>Underground the ones and zeros become flashes of light in a glass thread, and the map pulls out as they race to the coast.</li>
+      <li>The cable leaves the beach and slides down into the dark. A cross-section shows the hair-thin glass inside.</li>
+      <li>The map pulls out to the whole world and every cable lights up.</li>
+      <li>One line across the Atlantic turns copper. Date: 1858.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="head"><span class="n">1</span><h3>Cold open: August 1858</h3><span class="t">1:15–2:15</span></div>
+  <p class="q">Opens: what killed it?</p>
+  <ul>
+    <li>16 August 1858: Queen Victoria sends 98 words to the US president. It takes 16 hours, about one word every ten minutes.</li>
+    <li>The next night New York's fireworks set City Hall on fire. The statue of Justice falls through the roof.</li>
+    <li>1 September: the city holds a parade for the cable. Those same days, its signals are fading. Within weeks it is dead.</li>
+  </ul>
+  <div class="screen"><p class="label">On screen</p><p>The copper line on the Atlantic map, one slow dot crawling along it with a word counter. City Hall burning. The line goes dark from the middle.</p></div>
+</section>
+
+<section class="chapter">
+  <div class="head"><span class="n">2</span><h3>The fault</h3><span class="t">2:15–4:15</span></div>
+  <p class="q">Opens: where did that coating come from?</p>
+  <ul>
+    <li>What the cable was: copper wire, a coat of brown gum to keep the electricity in, iron wire around it. Over two thousand miles of it.</li>
+    <li>Problem one: it was made in a hurry and sat for nearly a year, part of it in the hot sun. The gum softened.</li>
+    <li>Problem two: over that distance the signal arrived faint and slow.</li>
+    <li>Two men, two answers. Wildman Whitehouse, the company's electrician: push harder, up to about 2,000 volts. William Thomson: listen better, with a tiny mirror that swings a spot of light.</li>
+    <li>The coating gave way. The cable was already sick, and the voltage finished it.</li>
+    <li>Everything had depended on a layer of gum a few millimetres thick.</li>
+  </ul>
+  <div class="screen"><p class="label">On screen</p><p>A cut-away of the cable, layer by layer. A voltage needle climbing as the signal dot stays faint. Thomson's spot of light on a scale. A pinhole opens in the coating and the current leaks into the sea.</p></div>
+</section>
+
+<section class="chapter">
+  <div class="head"><span class="n">3</span><h3>The gum</h3><span class="t">4:15–6:45</span></div>
+  <p class="q">Opens: it works across a channel. Can it cross an ocean?</p>
+  <ul>
+    <li>Step back fifteen years. Nobody can keep electricity inside a wire under water.</li>
+    <li>Singapore: William Montgomerie, a surgeon, is shown a woodcutter's machete with a handle of hard gum. It softens in hot water and sets hard again.</li>
+    <li>1843: he sends samples to London, thinking of surgical tools. He has no idea what he has found.</li>
+    <li>1847, Berlin: Werner Siemens, the founder of Siemens, builds a press that coats wire in one seamless layer of it.</li>
+    <li>A few years later, a cable under the English Channel works.</li>
+    <li>The cost: the tree is cut down to drain it. One estimate from 1847: about 69,000 trees for two years of exports.</li>
+  </ul>
+  <div class="screen"><p class="label">On screen: map</p><p>Singapore, then a line to London. Siemens's press. A short clean line under the Channel. Then the forest falls tree by tree.</p></div>
+</section>
+
+<section class="chapter">
+  <div class="head"><span class="n">4</span><h3>The ocean</h3><span class="t">6:45–8:45</span></div>
+  <p class="q">Opens: after that, who would pay to try again?</p>
+  <ul>
+    <li>Cyrus Field, a New York merchant, sets out to do with an ocean what was done with the Channel.</li>
+    <li>The plan: two warships each carry half, meet in the middle, join the ends and sail apart.</li>
+    <li>June 1858: a ten-day storm. On <em>Agamemnon</em> 45 men are hurt and cable is damaged.</li>
+    <li>29 July 1858: the splice in mid-Atlantic. <em>Agamemnon</em> heads for Ireland, <em>Niagara</em> for Newfoundland. A week later both ends are ashore.</li>
+    <li>This is the cable from the start of the video, and the viewer already knows how it ends.</li>
+  </ul>
+  <div class="screen"><p class="label">On screen: map</p><p>The strongest map beat of the episode. Two ships part from one point in mid-ocean and the line draws both ways at once, to Valentia in Ireland and Trinity Bay in Newfoundland.</p></div>
+</section>
+
+<section class="chapter">
+  <div class="head"><span class="n">5</span><h3>The Great Eastern</h3><span class="t">8:45–11:15</span></div>
+  <p class="q">Opens: can they find a lost cable on the sea floor?</p>
+  <ul>
+    <li>After 1858 the money is gone and the project stalls for years.</li>
+    <li>The second attempt changes two things: a better-made cable, and Thomson's way of reading it.</li>
+    <li>It also has one ship big enough to carry a whole ocean's cable: the <em>Great Eastern</em>.</li>
+    <li>1865: the cable snaps two days short of Newfoundland and sinks.</li>
+    <li>27 July 1866: a new cable reaches Heart's Content. Field's message: it "is laid, and is in perfect working order".</li>
+    <li>Then the ship goes back, hooks the 1865 cable up from the sea floor, joins it and lands it. Two working cables.</li>
+  </ul>
+  <div class="screen"><p class="label">On screen: map</p><p>One ship drawing one line west. In 1865 it stops short and the loose end sinks on a depth profile. In 1866 a second line completes, then a hook goes down to the first.</p></div>
+</section>
+
+<section class="chapter">
+  <div class="head"><span class="n">6</span><h3>The floor</h3><span class="t">11:15–12:30</span></div>
+  <p class="q">Closes the whole-video question.</p>
+  <ul>
+    <li>Glass has replaced copper and light has replaced current. The idea is the same: a thread, a coating, a ship.</li>
+    <li>The Queen's message took 16 hours. Light now crosses in about a thirtieth of a second.</li>
+    <li>Back to the phone in your hand, and the line running down from the tower.</li>
+  </ul>
+  <div class="screen"><p class="label">On screen</p><p>The opening animation in reverse: the 1866 line multiplies into today's map, then the view follows one stream of ones and zeros back up the beach, through the tower and into the phone.</p></div>
+</section>
+
+<section>
+  <h2>Checked since v1</h2>
+  <p>Most of the items below now have sources (Field, Whitehouse, the <em>Great Eastern</em>, the garden hose, the thirtieth of a second, the parade). The script is written and with the critic; the video comes next.</p>
+  <ul>
+    <li>Whitehouse was a surgeon by training; Cyrus Field's trade and background; why two ships were needed; the failed 1857 attempt.</li>
+    <li>Why a long cable makes the signal slow, in words that are right.</li>
+    <li>The <em>Great Eastern</em> as a failed passenger liner; how the 1865–66 cable was better made.</li>
+    <li>The cable's "garden hose" thickness and the thirtieth of a second (my arithmetic).</li>
+    <li>Whether the 1 September parade fell after the signals had stopped.</li>
+  </ul>
+  <p class="muted">The full fact sheet, 33 rows with a confidence mark on each, is in the repo at <code>episodes/ep-004-cable/facts.md</code>.</p>
+</section>
+
+<section>
+  <h2>Main sources</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>For</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>1858 message, voltage, the blame dispute</td><td><a href="https://spectrum.ieee.org/tech-history/heroic-failures/the-first-transatlantic-telegraph-cable-was-a-bold-beautiful-failure">IEEE Spectrum</a>, <a href="https://lindahall.org/about/news/scientist-of-the-day/e-o-wildman-whitehouse">Linda Hall Library</a>, <a href="https://www.sil.si.edu/exhibitions/underwater-web/uw-bold-and-cautious-02.htm">Smithsonian Libraries</a>, <a href="https://www.history.com/articles/first-transatlantic-telegraph-cable">History.com</a></td></tr>
+      <tr><td>City Hall fire, New York celebrations</td><td><a href="https://atlantic-cable.com/1858NY/index.htm">atlantic-cable.com</a>, <a href="https://www.atlasobscura.com/articles/atlantic-cable-carnival-broadway-parade-1858">Atlas Obscura</a></td></tr>
+      <tr><td>Montgomerie, Faraday, Siemens, the Channel cable</td><td><a href="https://en.wikipedia.org/wiki/William_Montgomerie">Wikipedia: William Montgomerie</a>, <a href="https://eresources.nlb.gov.sg/infopedia/articles/SIP_358_2005-01-06.html">Singapore NLB Infopedia</a>, <a href="https://en.wikipedia.org/wiki/Gutta_Percha_Company">Wikipedia: Gutta Percha Company</a>, <a href="https://atlantic-cable.com/Article/Origins/index.htm">atlantic-cable.com</a></td></tr>
+      <tr><td>Trees felled</td><td><a href="https://biblioasia.nlb.gov.sg/vol-3/issue2/jul-2007/tapping-history/">BiblioAsia, "Tapping History"</a></td></tr>
+      <tr><td>The 1858 splice, 1865 loss, 1866 landing and recovery</td><td><a href="https://www.scientificamerican.com/article/the-atlantic-cable-1858-08-21/">Scientific American, 21 Aug 1858</a>, <a href="https://www.atlantic-cable.com/Article/1866Recovery/index.htm">atlantic-cable.com</a>, <a href="https://www.rmg.co.uk/collections/objects/rmgc-object-138224">Royal Museums Greenwich</a></td></tr>
+      <tr><td>Thomson's mirror galvanometer</td><td><a href="https://collection.sciencemuseum.org.uk/objects/co33167">Science Museum Group</a></td></tr>
+      <tr><td>Cables today, towers</td><td><a href="https://blog.telegeography.com/2023-mythbusting-part-3">TeleGeography</a>, <a href="https://www.mappr.co/submarine-internet-cables/">Mappr</a>, <a href="https://www.ericsson.com/en/news/2025/10/microwave-outlook-2025-near-fiber-split-ai-and-2x-capacity">Ericsson Microwave Outlook 2025</a></td></tr>
+    </tbody>
+  </table></div>
+</section>
+</main>

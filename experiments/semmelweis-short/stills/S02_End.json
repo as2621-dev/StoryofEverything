@@ -1,0 +1,27 @@
+{
+ "created_at": "2026-11-24T17:46:15.670944Z",
+ "display_name": "Nano Banana Pro",
+ "id": "60952fd3-6f44-43b3-885b-785cafb31d34",
+ "job_type": "nano_banana_pro",
+ "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_174615_60952fd3-6f44-43b3-885b-785cafb31d34_min.webp",
+ "params": {
+  "application": null,
+  "aspect_ratio": "9:16",
+  "batch_size": 1,
+  "height": 2752,
+  "input_image": null,
+  "input_images": [
+   {
+    "id": "69d5d52d-aa9a-4591-aeea-77be5fc27869",
+    "type": "media_input",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/69d5d52d-aa9a-4591-aeea-77be5fc27869_resize.jpg"
+   }
+  ],
+  "prompt": "Extreme tight macro top-down 9:16 vertical close-up of the exact same stained ink-outlined Victorian hands, now descended within half an inch of the spotless white cotton sheet. The dark, ominous shadows of the stained fingers stretch starkly across the crisp white linen, poised right before touching the fabric. High-contrast warm amber oil-lamp rim glow highlights every dry-brush crosshatch line on the knuckles and soiled cuffs. Hybrid 2D-in-3D editorial comic animation style. Characters rendered with bold, slightly uneven hand-drawn black ink outlines, expressive stylized graphic-novel facial features, flat matte cel-shaded colors, and subtle dry-brush crosshatch shading on skin and fabric. Environments rendered as richly textured, painterly 3D-lit cinema sets with volumetric light shafts, floating dust motes, shallow depth-of-field bokeh, and high-contrast warm amber versus cold slate-blue lighting. 9:16 vertical framing, 35mm cinematic lens, subtle 35mm film grain. No glossy 3D CGI skin, no anime, no photorealism, no text overlays.",
+  "resolution": "2k",
+  "surface": null,
+  "width": 1536
+ },
+ "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_174615_60952fd3-6f44-43b3-885b-785cafb31d34.png",
+ "status": "completed"
+}

@@ -1,0 +1,50 @@
+{
+ "created_at": "2026-11-24T18:02:49.843534Z",
+ "display_name": "Seedance 2.5",
+ "id": "39425729-dfc5-48d4-bcb7-9930ff93c998",
+ "job_type": "seedance_2_5",
+ "min_result_url": null,
+ "params": {
+  "aspect_ratio": "9:16",
+  "bitrate_mode": "standard",
+  "draft": false,
+  "draft_job_id": null,
+  "duration": 4,
+  "extension_mode": null,
+  "generate_audio": true,
+  "genre": "auto",
+  "height": 854,
+  "medias": [
+   {
+    "data": {
+     "id": "f0cefe32-acff-4bdb-8b8b-8d128d7fb7fc",
+     "type": "media_input",
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/f0cefe32-acff-4bdb-8b8b-8d128d7fb7fc_resize.jpg"
+    },
+    "role": "start_image"
+   },
+   {
+    "data": {
+     "id": "307e3fd0-14a8-4f42-b03c-d0dfe1fec190",
+     "type": "media_input",
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/307e3fd0-14a8-4f42-b03c-d0dfe1fec190_resize.jpg"
+    },
+    "role": "end_image"
+   }
+  ],
+  "model": "default",
+  "multi_prompt": [],
+  "multi_shot_mode": "custom",
+  "multi_shots": false,
+  "prompt": "Fast whip-pan and tilt downward directly across the dark rusted iron door frame, plunging the lens momentarily into pitch-black metallic motion blur before snapping smoothly out into a sharp high-angle top-down view hovering directly above a Victorian doctor's grimy ink-outlined hands hovering over crisp white hospital linen. Continuous rapid camera momentum with subtle directional motion blur. Preserve bold 2D black ink outlines and warm-versus-cool painterly lighting. No spoken dialogue. SFX: sharp metallic whoosh transitioning into a deep low sub-bass drop.",
+  "prompt_language": "en",
+  "reference_elements": [],
+  "resolution": "480p",
+  "seed": 1102771594,
+  "speedramp": "auto",
+  "width": 480
+ },
+ "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_180249_39425729-dfc5-48d4-bcb7-9930ff93c998.mp4",
+ "status": "completed",
+ "thumbnail_url": "https://cdn.higgsfield.ai/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_180249_39425729-dfc5-48d4-bcb7-9930ff93c998_thumbnail.webp"
+}

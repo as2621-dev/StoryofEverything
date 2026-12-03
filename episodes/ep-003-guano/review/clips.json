@@ -1,0 +1,378 @@
+[
+ {
+  "id": "1a-1",
+  "start": 0.0,
+  "end": 14.62,
+  "text": "England, 1798. In recent years, bad harvests have brought food riots. A country curate named Thomas Malthus publishes a book, without his name on it. Its argument is simple, and grim.",
+  "beat": "1a",
+  "kind": "Cream, candlelit. DATE: ENGLAND, 1798. REASON: -1. Small paper figures crowd a bakery door beneath a rising price tag. At \"Thomas Malthus\", "
+ },
+ {
+  "id": "1a-2",
+  "start": 14.62,
+  "end": 31.26,
+  "text": "People multiply: one, two, four, eight. Food only adds up: one, two, three, four. Sooner or later, there would be more mouths than bread.",
+  "beat": "1a",
+  "kind": "Malthus's two rows. Paper people double on each word: 1, 2, 4, 8. Loaves add one at a time: 1, 2, 3, 4. At \"more mouths than bread\", the peo"
+ },
+ {
+  "id": "1a-3",
+  "start": 31.26,
+  "end": 53.08,
+  "text": "He was wrong about the bread. Today the earth feeds more than eight billion people, about eight times as many as in his day. Part of that story runs through a chalky white substance, piled high on three pale rocks off the coast of Peru. It made Peru rich. And that same white treasure drove Peru to bankruptcy.",
+  "beat": "1a",
+  "kind": "The two rows LIFT off. A paper globe: \"1800 · ≈ 1 BILLION\" turns to \"TODAY · OVER 8 BILLION\". At \"three pale rocks\", the globe pulls in to P"
+ },
+ {
+  "id": "1b-1",
+  "start": 53.08,
+  "end": 76.61,
+  "text": "What was piled on those three rocks? How could a substance that helped the world's farms bankrupt the country that owned it? And when the rocks ran bare, how did the world escape Malthus's trap? This story has five chapters. The hungry soil. The mountain. The warning. The air. And the other treasure.",
+  "beat": "1b",
+  "kind": "Cream. DATE: TODAY. REASON: -1. Three serif headline lines stack cleanly, each on its spoken question: \"What was piled on those *three rocks"
+ },
+ {
+  "id": "2a-1",
+  "start": 76.61,
+  "end": 83.52,
+  "text": "Start with the soil. Crops need nitrogen to grow, and every harvest carries some of it out of the field.",
+  "beat": "2a",
+  "kind": "Cream. DATE: ENGLAND, 1700s. REASON: 0. Cutaway of a wheat plant with roots. Gold N tokens rise from the soil into the stalk (v2). At \"every"
+ },
+ {
+  "id": "2a-2",
+  "start": 83.52,
+  "end": 94.66,
+  "text": "So farmers rested their fields, spread farm manure, and planted clover, which puts nitrogen back into the dirt. It helped. But slowly.",
+  "beat": "2a",
+  "kind": "Three small paper fields side by side, each lighting on its word: one left bare (FALLOW · RESTED A YEAR), one with a manure heap and a singl"
+ },
+ {
+  "id": "2b-1",
+  "start": 94.66,
+  "end": 105.76,
+  "text": "Then the mouths multiplied. In 1801, England and Wales counted almost nine million people. Fifty years later, nearly eighteen million. Double.",
+  "beat": "2b",
+  "kind": "Cream. DATE: ENGLAND, 1801–1851. REASON: 0. Malthus's two rows return. At \"almost nine million\", a census card: \"1801 · 8.9 MILLION\"; at \"ne"
+ },
+ {
+  "id": "2b-2",
+  "start": 105.76,
+  "end": 117.3,
+  "text": "And the land was wearing out. By the 1820s, European newspapers reported men digging up the battlefield of Waterloo, selling the bones of soldiers and horses as fertiliser.",
+  "beat": "2b",
+  "kind": "The tired paper field with thin, yellowing wheat (v2). DATE: EUROPE, 1820s. At \"Waterloo\", a small paper battlefield map; at \"bones\", paper "
+ },
+ {
+  "id": "2b-3",
+  "start": 117.3,
+  "end": 137.64,
+  "text": "Farmers needed something far richer in nitrogen. They found it half a world away, on three desert rocks off Peru. In 1609, a writer said that from far off, the white heaps on islands like these looked \"like the peaks of snowy mountains.\" They weren't snow.",
+  "beat": "2b",
+  "kind": "The bones sack LIFTS off. Pull out across the Atlantic to Peru's coast and the three small chalky white islands (guano code, gold edge, stil"
+ },
+ {
+  "id": "3a-1",
+  "start": 137.64,
+  "end": 146.3,
+  "text": "Off the coast of Peru, it almost never rains. Yet the cold current beside it swarms with small silver fish called anchoveta.",
+  "beat": "3a",
+  "kind": "Navy ocean. DATE: PERU. REASON: 1. A paper map of Peru's coast; the shore shaded sand. At \"almost never rains\", a rain cloud drifts over and"
+ },
+ {
+  "id": "3a-2",
+  "start": 146.3,
+  "end": 173.66,
+  "text": "Millions of seabirds eat those fish: cormorants, boobies, pelicans. Century after century, they return to the same small islands. Almost anywhere else, rain would wash away what they leave behind. Here, it dries in place, and keeps its nitrogen. What looked like snow was a mountain of bird droppings. Guano.",
+  "beat": "3a",
+  "kind": "Three paper birds land on a bare rock in turn, each with its name: GUANAY CORMORANT, PERUVIAN BOOBY, PERUVIAN PELICAN. At \"Century after cen"
+ },
+ {
+  "id": "3a-3",
+  "start": 173.66,
+  "end": 194.98,
+  "text": "On the Chincha Islands, in places, the heaps grew as tall as a fifteen-storey building. Andean farmers had used guano long before Europe knew of it. Weight for weight, it carried twenty to thirty times the nitrogen of farm manure. The air is almost four fifths nitrogen, but locked in tight chemical pairs. Most crops cannot use them.",
+  "beat": "3a",
+  "kind": "The right-hand heap grows beside a paper tower block with 15 floors; label \"≈ 45–50 M, IN PLACES\". (v2) At \"long before\", small anonymous pa"
+ },
+ {
+  "id": "3a-4",
+  "start": 194.98,
+  "end": 206.37,
+  "text": "In 1802, a European visitor collected a sample and took it home. Yet for more than thirty years, the mountain sat there, waiting for a buyer.",
+  "beat": "3a",
+  "kind": "DATE: 1802. A small paper glass jar labelled GUANO travels by ship to Europe. At \"more than thirty years\", a calendar strip flips thirty yea"
+ },
+ {
+  "id": "3b-1",
+  "start": 206.37,
+  "end": 227.84,
+  "text": "In 1840, a Peruvian leased the Chincha Islands and shipped a cargo to England. It worked. In one farm trial, a few sacks of guano grew more turnips than a cartload of farm manure more than a hundred times heavier. By 1851, more than two hundred thousand tons arrived in England in a single year.",
+  "beat": "3b",
+  "kind": "Ledger paper. DATE: 1840. REASON: 1. A paper ship loads white sacks at the Chinchas and sails to a paper map of Britain. (v2) At \"one farm t"
+ },
+ {
+  "id": "3b-2",
+  "start": 227.84,
+  "end": 233.28,
+  "text": "By 1853, more than a hundred sailing ships waited at anchor off the Chinchas at once.",
+  "beat": "3b",
+  "kind": "Navy ocean. DATE: CHINCHA ISLANDS, 1853. A dense paper fleet of sailing ships crowds around the three white rocks; counter \"100+ SHIPS AT AN"
+ },
+ {
+  "id": "3b-3",
+  "start": 233.28,
+  "end": 259.08,
+  "text": "Peru's plan looked effortless. The state owned the guano. Foreign merchant houses lent it cash up front, then shipped and sold the guano as its agents. Peru kept about two thirds of the profits. In 1846, guano paid for less than one tenth of Peru's national budget. Fifteen years later, it paid for almost eighty percent. A government was living on bird droppings.",
+  "beat": "3b",
+  "kind": "Ledger. Peru's state seal holds the guano heap. At \"cash up front\", a London merchant's paper hand passes a bag of coins to the seal; a dott"
+ },
+ {
+  "id": "3b-4",
+  "start": 259.08,
+  "end": 276.98,
+  "text": "The British agents grew rich too. One partner rebuilt a great country house. As a rhyme of the day put it, they made their money \"selling the turds of foreign birds.\" But a mountain fifteen storeys high doesn't shovel itself into a ship. Somebody had to dig it.",
+  "beat": "3b",
+  "kind": "A grand paper country house rises on a green lawn, label TYNTESFIELD. At \"foreign birds\", a plain verse card: \"selling the turds of foreign "
+ },
+ {
+  "id": "3c-1",
+  "start": 276.98,
+  "end": 292.54,
+  "text": "1853. An American writer, George Washington Peck, arrives at the Chincha Islands on a guano ship and counts the men working two of the islands. There are about a thousand of them—Chinese contract labourers, driven by overseers with heavy whips.",
+  "beat": "3c",
+  "kind": "Dark slate. DATE: CHINCHA ISLANDS, 1853. REASON: 1. A paper ship at anchor beside a cliff of guano; a small figure at the rail with a notebo"
+ },
+ {
+  "id": "3c-2",
+  "start": 292.54,
+  "end": 304.8,
+  "text": "Each man had to dig and wheel five tons of guano a day. That is about the weight of an elephant. Every day, Sundays included.",
+  "beat": "3c",
+  "kind": "A single paper figure with a wheelbarrow at the foot of the heap. At \"five tons\", white blocks stack beside him to \"5 TONS · EVERY DAY\". At "
+ },
+ {
+  "id": "3c-3",
+  "start": 304.8,
+  "end": 323.48,
+  "text": "He wrote: \"Almost every week some of them commit suicide by throwing themselves from the cliff.\" An island superintendent told him more than sixty had died that way in two years. He called it the worst and most cruel slavery he knew.",
+  "beat": "3c",
+  "kind": "Quote card: \"Almost every week some of them commit suicide by throwing themselves from the cliff.\" — G. W. Peck, 1854. At \"more than sixty\","
+ },
+ {
+  "id": "3c-4",
+  "start": 323.48,
+  "end": 332.56,
+  "text": "On the mainland, the money poured into Lima. The question was what Peru would do with it.",
+  "beat": "3c",
+  "kind": "Ledger. Lima's skyline in paper; coins stream from the islands into the state seal. The budget gauge sits in the corner at ≈80%. Calm hold."
+ },
+ {
+  "id": "4a-1",
+  "start": 332.56,
+  "end": 343.52,
+  "text": "Some of it did real good. In 1854, Peru ended slavery and dropped the head tax on its Indigenous citizens. Guano money paid off the slave owners.",
+  "beat": "4a",
+  "kind": "Ledger paper. DATE: PERU, 1854. REASON: 2. Budget gauge in the corner at ≈80%. A decree card: \"1854 · SLAVERY ENDED\". At \"head tax\", a secon"
+ },
+ {
+  "id": "4a-2",
+  "start": 343.52,
+  "end": 367.74,
+  "text": "But much of it went into the state itself. Between 1850 and 1870, it grew roughly eight- to tenfold. Lima's rich families filled their houses with imported luxuries, while millions went to pay off old claims against the treasury—some of them fraudulent. One historian compared guano-age Peru to an oil emirate. Hold on to that thought.",
+  "beat": "4a",
+  "kind": "Four ledger lines stamp in on their words. At \"eight- to tenfold\", a paper ministry building grows floor by floor: \"THE STATE · ≈×8–10, 1850"
+ },
+ {
+  "id": "4a-3",
+  "start": 367.74,
+  "end": 393.71,
+  "text": "In 1860, a Peruvian named Manuel Pardo did the sums. Peru, he wrote, was consuming far more than it could produce, and its best guano would last perhaps ten or twelve years. \"This cannot be eternal.\" His cure: turn the guano into railways while the heaps still stood. Peru did build railways. Just not the way he meant.",
+  "beat": "4a",
+  "kind": "Ledger. DATE: PERU, 1860. A paper hand writes a column of sums; name label MANUEL PARDO (no likeness). At \"ten or twelve years\", an hourglas"
+ },
+ {
+  "id": "4b-1",
+  "start": 393.71,
+  "end": 408.8,
+  "text": "Peru put about a fifth of all its guano profits into rail lines. But it also borrowed against the guano itself. Around 1870, Peru raised two loans in London worth more than thirty million pounds, pledged against guano still on the rocks.",
+  "beat": "4b",
+  "kind": "Ledger paper. DATE: LIMA, 1870. REASON: 2. Budget gauge in the corner. Two loan certificates stamp in: \"LONDON, 1870 · £11.9 MILLION\" and \"L"
+ },
+ {
+  "id": "4b-2",
+  "start": 408.8,
+  "end": 422.06,
+  "text": "The money went to a contractor named Henry Meiggs, who promised a railway from the coast up and over the Andes. It was meant to cross at nearly four thousand eight hundred metres—about as high as the summit of Mont Blanc.",
+  "beat": "4b",
+  "kind": "Navy-to-slate cutaway of the Andes. DATE: 1870. A paper rail line climbs from CALLAO in switchbacks; small name label HENRY MEIGGS (no liken"
+ },
+ {
+  "id": "4b-3",
+  "start": 422.06,
+  "end": 445.48,
+  "text": "Now watch the islands. In 1869, Peru shipped about five hundred and seventy-five thousand tons of guano. Four years later, exports had fallen by more than a third. The tracks were climbing. The mountain paying for them was vanishing. What had taken centuries to pile up was dug out in about thirty years.",
+  "beat": "4b",
+  "kind": "Split frame. Left: the rail line creeping up the mountain. Right: the white heaps on the Chinchas shrinking layer by layer (v2). At \"five hu"
+ },
+ {
+  "id": "4c-1",
+  "start": 445.48,
+  "end": 464.1,
+  "text": "By 1872, nearly all of Peru's guano income was swallowed by interest. That very year, Peru got its first civilian president: Manuel Pardo. Twelve years had passed since his warning. The man who had sounded the alarm was in charge.",
+  "beat": "4c",
+  "kind": "Dark slate. DATE: PERU, 1872. REASON: 2. The budget gauge, full size. At \"interest\", its gold fill turns grey from the top down, label \"→ IN"
+ },
+ {
+  "id": "4c-2",
+  "start": 464.1,
+  "end": 487.9,
+  "text": "And Pardo fought to pull Peru back from the ledge. He cut the army and the civil service. He raised taxes. And he tried to make nitrate from Peru's southern desert the new guano: first a state monopoly, then, in 1875, a state takeover of the nitrate works. For a brief moment, Peru had a reformer with a plan.",
+  "beat": "4c",
+  "kind": "Ledger paper, brighter tone. DATE: PERU, 1872–1875. Three paper reform cards stamp in on their words: at \"the army\", a row of tiny soldiers "
+ },
+ {
+  "id": "4c-3",
+  "start": 487.9,
+  "end": 502.08,
+  "text": "It was too late. By 1875, Peru owed more abroad than any other country in Latin America: close to half of everything the British government collected in a year. In 1876, Peru defaulted.",
+  "beat": "4c",
+  "kind": "Dark slate returns. A paper balance bar compares \"BRITISH GOVERNMENT · REVENUE, 1874–75 (≈ £75M)\" beside \"PERU (≈ 2.7M PEOPLE) · FOREIGN DEB"
+ },
+ {
+  "id": "4c-4",
+  "start": 502.08,
+  "end": 521.2,
+  "text": "The Andean railway stopped partway up the mountain. Its contractor died in 1877 with it unfinished. It crossed the Andes only sixteen years later, under Peru's creditors. The white treasure that had made Peru rich had also let it borrow against tomorrow until tomorrow vanished.",
+  "beat": "4c",
+  "kind": "The Andes cutaway returns. The rail line stops partway up the peak; label \"1877 · UNFINISHED\". At \"creditors\", the track crosses the summit "
+ },
+ {
+  "id": "4c-5",
+  "start": 521.2,
+  "end": 541.53,
+  "text": "Europe's farms still needed nitrogen, so buyers turned to nitrate from the Atacama Desert. In 1879, Chile went to war with Peru and Bolivia, largely over those desert fields. Chile won, and became the world's new nitrogen supplier. But for how long?",
+  "beat": "4c",
+  "kind": "A paper map of the Atacama Desert coated in white nitrate crystals. At \"1879\", red arrows move between Chile and Peru–Bolivia, DATE: 1879; a"
+ },
+ {
+  "id": "5a-1",
+  "start": 541.53,
+  "end": 556.96,
+  "text": "Bristol, England, 1898. A century after Malthus's book, Sir William Crookes gives the British Association a warning. \"England and all civilised nations,\" he says, \"stand in deadly peril of not having enough to eat.\"",
+  "beat": "5a",
+  "kind": "Cream, gaslight tint. DATE: BRISTOL, 1898. REASON: 3. A paper lecture hall; a small figure at a lectern, name label SIR WILLIAM CROOKES (no "
+ },
+ {
+  "id": "5a-2",
+  "start": 556.96,
+  "end": 577.09,
+  "text": "Chile's desert nitrate, he calculates, will run out in twenty to thirty years. By his sums, the world's wheat fields can keep up with bread-eaters only until 1931. He sees one way out: the nitrogen in the air. \"It is the chemist,\" he says, \"who must come to the rescue.\"",
+  "beat": "5a",
+  "kind": "The Atacama map from 4c, its white crystals thinning; hourglass card: \"20–30 YEARS\". At \"1931\", a wheat-field line and a population line cro"
+ },
+ {
+  "id": "5b-1",
+  "start": 577.09,
+  "end": 596.84,
+  "text": "Eleven years later, one did. In July 1909, the chemist Fritz Haber showed visitors from the chemical firm BASF a machine on a laboratory bench. It pulled nitrogen out of thin air and turned it into ammonia, a form crops can use.",
+  "beat": "5b",
+  "kind": "Cream. DATE: 2 JULY 1909. REASON: 3. A paper laboratory bench, a tall steel tube with gauges; name label FRITZ HABER (no likeness). At \"out "
+ },
+ {
+  "id": "5b-2",
+  "start": 596.84,
+  "end": 609.24,
+  "text": "Crookes had given the world until 1931. The answer arrived with twenty-two years to spare. By 1913, BASF's Carl Bosch had turned it into a factory.",
+  "beat": "5b",
+  "kind": "The 1931 pin from the wheat chart returns; a second pin lands at 1909, a bracket between them: \"22 YEARS TO SPARE\". At \"Carl Bosch\", the ben"
+ },
+ {
+  "id": "5b-3",
+  "start": 609.24,
+  "end": 622.08,
+  "text": "Today, about half of everyone alive is fed by nitrogen pulled from the air. Nitrogen no longer had to be dug from islands or deserts. Malthus's trap has not closed.",
+  "beat": "5b",
+  "kind": "Cream. A paper globe ringed with small figures; half of them light up gold. Label: \"≈ HALF OF HUMANITY · FED BY NITROGEN FROM THE AIR\". (v2)"
+ },
+ {
+  "id": "5b-4",
+  "start": 622.08,
+  "end": 633.21,
+  "text": "Could it have gone another way for Peru? Sixty years after Haber's machine, another country struck a treasure of its own.",
+  "beat": "5b",
+  "kind": "Cream. The white-gold guano heap and the faint paper oil derrick from 4a appear side by side; the derrick turns solid black. Calm hold."
+ },
+ {
+  "id": "6a-1",
+  "start": 633.21,
+  "end": 642.06,
+  "text": "Two days before Christmas, 1969. The oil company Phillips sends word to the government of Norway: it has struck oil beneath the North Sea.",
+  "beat": "6a",
+  "kind": "Navy ocean, grey northern light. DATE: NORTH SEA, 23 DECEMBER 1969. REASON: 4. A paper drilling rig on a cold sea; label EKOFISK. At \"struck"
+ },
+ {
+  "id": "6a-2",
+  "start": 642.06,
+  "end": 650.38,
+  "text": "Norway's treasure mirrored Peru's. It lay offshore. The state controlled it. And one day, it would run out.",
+  "beat": "6a",
+  "kind": "Split frame: the white guano heap on its rock, the black oil pool beneath its sea. Three matching labels stamp in on their words: OFFSHORE ·"
+ },
+ {
+  "id": "6a-3",
+  "start": 650.38,
+  "end": 667.91,
+  "text": "At first, Norway took Peru's road, spending the oil money as it came in. Then, in 1986, oil prices collapsed. As one Norwegian economist put it, \"we were caught with our pants down.\" The difference was what Norway did next.",
+  "beat": "6a",
+  "kind": "Ledger, Norwegian colours. Coins flow from the rig straight into a spending column that climbs through the 1970s. At \"1986\", an oil-price li"
+ },
+ {
+  "id": "6b-1",
+  "start": 667.91,
+  "end": 674.62,
+  "text": "In 1990, Norway passed a law: oil money would go into a fund, invested only abroad.",
+  "beat": "6b",
+  "kind": "Ledger paper. DATE: OSLO, 1990. REASON: 4. A bound statute book opens to a law card: \"22 JUNE 1990 · THE PETROLEUM FUND ACT\". At \"into a fun"
+ },
+ {
+  "id": "6b-2",
+  "start": 674.62,
+  "end": 692.32,
+  "text": "In 2001 came a second lock. The government may spend only what the fund is expected to earn, about three percent a year today. The treasure itself is not touched. Today that fund holds roughly two point three trillion dollars: about four hundred thousand dollars for every Norwegian.",
+  "beat": "6b",
+  "kind": "DATE: 2001. A steel padlock closes onto the gauge beside a rule card: \"SPEND ONLY THE EXPECTED RETURN · 2001: ≈4% · FROM 2018: ≈3%\". A thin "
+ },
+ {
+  "id": "6b-3",
+  "start": 692.32,
+  "end": 714.53,
+  "text": "The match is not quite fair. Norway struck oil as an old, stable democracy, while Peru's boom hit a young republic fresh out of years of civil war. Yet the difference that matters here was a choice. Norway spends what the treasure earns. Peru spent the treasure. Then it mortgaged the rest.",
+  "beat": "6b",
+  "kind": "Cream. Two cards side by side: \"NORWAY, 1969 · OLD, STABLE DEMOCRACY\" and \"PERU, 1840s · YOUNG REPUBLIC, AFTER CIVIL WARS\". At \"a choice\", t"
+ },
+ {
+  "id": "6c-1",
+  "start": 714.53,
+  "end": 732.72,
+  "text": "Count what Peru's white gold cost. It cost the diggers of the Chinchas, men an American witness said were \"worked to death.\" It left Peru an empty treasury, a mountain scraped to bare stone, and a railway its creditors had to carry over the Andes.",
+  "beat": "6c",
+  "kind": "Dark slate, then ledger. DATE: PERU, 1876. REASON: -1. Three physical objects land one by one: a paper shovel (THE DIGGERS), the drained bud"
+ },
+ {
+  "id": "6c-2",
+  "start": 732.72,
+  "end": 752.56,
+  "text": "And the three rocks? In 1909, the year of Haber's machine, Peru posted permanent guards on its guano islands and left the birds alone to breed. Under a busy colony, guano builds back about eight centimetres a year. That is roughly the width of a hand.",
+  "beat": "6c",
+  "kind": "Navy ocean. DATE: PERU, 1909. The three rocks from 1a and 3a, now bare grey stone; pull out to a coast map with a string of small guano isla"
+ },
+ {
+  "id": "6c-3",
+  "start": 752.56,
+  "end": 781.47,
+  "text": "\"This cannot be eternal,\" Manuel Pardo warned. Peru spent a centuries-old mountain in thirty years. Yet today, out on Peru's pale rocks, where the colonies hold on, the birds are building it back the way Malthus said food grows: one layer, then two, then three. A hand's width a year.",
+  "beat": "6c",
+  "kind": "DATE: TODAY. Pale rocks off Peru at dusk, a thin white-gold layer gleaming on each as seabirds settle. Pardo's quote card returns, small: \"T"
+ }
+]

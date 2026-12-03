@@ -1,0 +1,426 @@
+[
+ {
+  "id": "1a-1",
+  "start": 0.0,
+  "end": 14.92,
+  "text": "The second of July, 1937. A Coast Guard ship sits off a flat island in the middle of the Pacific, waiting to guide in a plane. The plane belongs to Amelia Earhart. She never came.",
+  "beat": "1a",
+  "kind": "Navy ocean, night fading to dawn. DATE: 2 JULY 1937. REASON: -1. A paper ship (USCGC ITASCA) sits beside a tiny flat island. At \"waiting to "
+ },
+ {
+  "id": "1a-2",
+  "start": 14.92,
+  "end": 24.94,
+  "text": "On the island, a runway was waiting too. Young Hawaiian men had cleared it. The island was Howland, and it was American.",
+  "beat": "1a",
+  "kind": "Close on the island: a cleared paper runway, label KAMAKAIWI FIELD. At \"Young Hawaiian men\", four small paper figures stand beside it. At \"w"
+ },
+ {
+  "id": "1a-3",
+  "start": 24.94,
+  "end": 41.19,
+  "text": "Why does the United States own a dot of land this far from anywhere? It began with bird droppings, and a law from 1856. But the digging stopped long ago. And America kept the island.",
+  "beat": "1a",
+  "kind": "Pull back to a paper map of the whole Pacific. Howland is a dot. At \"bird droppings\", a white paper splat lands on the dot. At \"a law from 1"
+ },
+ {
+  "id": "1b-1",
+  "start": 41.19,
+  "end": 49.94,
+  "text": "How did bird droppings make one country rich, bring a foreign fleet to its islands, and leave another with islands it still owns?",
+  "beat": "1b",
+  "kind": "Cream. DATE: TODAY. REASON: -1. A serif headline card: \"How did *bird droppings* make a country rich?\". At \"foreign fleet\", a small paper wa"
+ },
+ {
+  "id": "1b-2",
+  "start": 49.94,
+  "end": 61.65,
+  "text": "It has five chapters. The islands. The diggers. The grab. The riot. And the air.",
+  "beat": "1b",
+  "kind": "The headline LIFTS off. Five large icons appear along a dotted line, one on each name, while the matching icon in the top-right bar lights w"
+ },
+ {
+  "id": "2a-1",
+  "start": 61.65,
+  "end": 76.67,
+  "text": "Off the coast of Peru, it almost never rains. The shore is desert. But the sea beside it is alive. A cold current runs along this coast, and it swarms with small silver fish called anchoveta.",
+  "beat": "2a",
+  "kind": "Navy ocean. DATE: PERU, 1840. REASON: 0. A paper map of Peru's coast; the shore shaded sand. At \"almost never rains\", a rain cloud drifts ov"
+ },
+ {
+  "id": "2a-2",
+  "start": 76.67,
+  "end": 87.76,
+  "text": "Millions of seabirds eat those fish: cormorants, boobies, pelicans. Their droppings land on the same small islands, century after century.",
+  "beat": "2a",
+  "kind": "Three paper birds land on a rock in turn, each with its name: GUANAY CORMORANT, PERUVIAN BOOBY, PERUVIAN PELICAN. At \"same small islands\", a"
+ },
+ {
+  "id": "2a-3",
+  "start": 87.76,
+  "end": 109.04,
+  "text": "Anywhere else, the rain would wash their droppings away. Here, nothing washes them. The droppings dry, and pile, and keep what's in them. On the Chincha Islands, in places, the heaps grew as tall as a fifteen-storey building. People on this coast had used it on their fields long before Europe knew it. A Spanish-Inca writer,",
+  "beat": "2a",
+  "kind": "Split frame. Left: a white heap under rain, gold N tokens washing away. Right: the same heap under a dry sky, the N tokens staying put. At \""
+ },
+ {
+  "id": "2a-4",
+  "start": 109.04,
+  "end": 122.14,
+  "text": "Garcilaso de la Vega, said that from far off the heaps looked \"like the peaks of snowy mountains\". Under the Inca kings, he wrote, killing the birds was punished by death.",
+  "beat": "2a",
+  "kind": "Quote card: \"they look like the peaks of snowy mountains\" — Garcilaso de la Vega, *Royal Commentaries*, 1609. At \"punished by death\", a smal"
+ },
+ {
+  "id": "2b-1",
+  "start": 122.14,
+  "end": 132.82,
+  "text": "Now Europe. Its farms were hungry for fertiliser. By the 1830s, men were digging up the battlefield of Waterloo and selling the bones as fertiliser.",
+  "beat": "2b",
+  "kind": "Cream. DATE: EUROPE, 1830s. REASON: 0. A tired paper field with thin, yellowing wheat. At \"hungry\", the stalks droop. At \"Waterloo\", a small"
+ },
+ {
+  "id": "2b-2",
+  "start": 132.82,
+  "end": 146.3,
+  "text": "Crops need nitrogen to grow, and every harvest takes some out of the soil. Farm manure carries a little. Seabird guano carried twenty to thirty times as much, weight for weight. The German explorer",
+  "beat": "2b",
+  "kind": "Cutaway of a wheat plant with roots. Gold N tokens rise from the soil into the stalk, which thickens and greens. At \"Farm manure\", a cow-man"
+ },
+ {
+  "id": "2b-3",
+  "start": 146.3,
+  "end": 159.24,
+  "text": "Alexander von Humboldt reached Peru in 1802, and took a sample home. French chemists found it was rich in nitrogen. Then, for more than thirty years, almost nothing happened.",
+  "beat": "2b",
+  "kind": "Portrait card (Humboldt, black and white). DATE: CALLAO, 1802. A small paper jar labelled GUANO travels by ship to France; at \"rich in nitro"
+ },
+ {
+  "id": "2b-4",
+  "start": 159.24,
+  "end": 174.22,
+  "text": "In 1840, a Peruvian leased the Chincha Islands and shipped guano to England. It sold so well that the government took the business over. In 1851 alone, more than two hundred thousand tons arrived in England.",
+  "beat": "2b",
+  "kind": "DATE: 1840. Ledger paper. A paper ship loads white sacks at the Chinchas and sails to a paper map of Britain. At \"two hundred thousand tons\""
+ },
+ {
+  "id": "2b-5",
+  "start": 174.22,
+  "end": 193.22,
+  "text": "Peru's plan was simple. The state owned the guano. Foreign merchant houses lent it money up front, then shipped and sold the guano as its agents. In 1846, guano paid for under one tenth of Peru's budget. Fifteen years later, it paid for almost eighty percent.",
+  "beat": "2b",
+  "kind": "Ledger. Peru's state seal holds the guano heap. At \"lent it money\", a London merchant's paper hand passes a bag of coins to the seal; a dott"
+ },
+ {
+  "id": "2b-6",
+  "start": 193.22,
+  "end": 210.02,
+  "text": "The merchants who sold it grew rich. One partner of the firm that sold it in Britain rebuilt a great country house. As a rhyme of the day put it, they made their money \"selling the turds of foreign birds\". But a mountain of guano doesn't load itself into a ship.",
+  "beat": "2b",
+  "kind": "A paper country house rises on a green lawn, label TYNTESFIELD. At \"foreign birds\", a single line of verse on a small card, no emphasis."
+ },
+ {
+  "id": "2b-7",
+  "start": 210.02,
+  "end": 214.7,
+  "text": "Somebody had to dig it.",
+  "beat": "2b",
+  "kind": "The house LIFTS off. Back to the white heap on the Chinchas, now with a single paper shovel standing in it. Calm hold."
+ },
+ {
+  "id": "3a-1",
+  "start": 214.7,
+  "end": 228.82,
+  "text": "1853. An American writer, George Washington Peck, arrives at the Chincha Islands on a guano ship. He counts the men digging on two of the islands. There are about a thousand of them, Chinese contract workers.",
+  "beat": "3a",
+  "kind": "Dark slate. DATE: CHINCHA ISLANDS, 1853. REASON: 1. A paper ship at anchor beside a cliff of guano; a small figure (PECK) at the rail with a"
+ },
+ {
+  "id": "3a-2",
+  "start": 228.82,
+  "end": 243.22,
+  "text": "Peru had begun bringing in Chinese contract workers in 1849. Over the next twenty-five years about a hundred thousand came. Most were sent to plantations. Some were sent here. Each man had to dig and wheel",
+  "beat": "3a",
+  "kind": "A small paper map: China, an arrow across the Pacific to Peru. At \"about a hundred thousand\", a counter \"≈ 100,000 · 1849–1874\". The arrow s"
+ },
+ {
+  "id": "3a-3",
+  "start": 243.22,
+  "end": 253.44,
+  "text": "five tons of guano a day. That's about the weight of an elephant. Every day, Sundays included. Overseers walked the heaps with heavy whips.",
+  "beat": "3a",
+  "kind": "A single paper figure with a wheelbarrow at the foot of the heap. At \"five tons\", a stack of white blocks beside him grows to \"5 TONS · EVER"
+ },
+ {
+  "id": "3a-4",
+  "start": 253.44,
+  "end": 265.08,
+  "text": "The superintendent of the middle island called himself \"Kossuth\". Peck noticed his overgrown red moustache, and that he liked to say he pitied the workers. Then he gave them more than they could do.",
+  "beat": "3a",
+  "kind": "Paper portrait sketch, no photo: a big man with a red moustache, label \"'KOSSUTH' (AS PECK DESCRIBED HIM)\". At \"pitied\", the figure turns aw"
+ },
+ {
+  "id": "3a-5",
+  "start": 265.08,
+  "end": 275.46,
+  "text": "Peck wrote: \"Almost every week some of them commit suicide by throwing themselves from the cliff.\" A superintendent told him more than sixty had died that way in two years.",
+  "beat": "3a",
+  "kind": "Quote card: \"Almost every week some of them commit suicide by throwing themselves from the cliff.\" — G. W. Peck, 1854. At \"more than sixty\","
+ },
+ {
+  "id": "3a-6",
+  "start": 275.46,
+  "end": 285.41,
+  "text": "He found one drowned worker lying in the sun, his face covered with flies. Peck called it the worst and most cruel slavery he knew.",
+  "beat": "3a",
+  "kind": "The quote card LIFTS off. Empty white heap under a hard sun. Nothing moves."
+ },
+ {
+  "id": "3b-1",
+  "start": 285.41,
+  "end": 307.18,
+  "text": "Peru's hunt for labour went further. In 1862 and 1863, Peruvian raiders sailed across the Pacific and seized people from the islands, to work in Peru as forced labour. On Rapa Nui, Easter Island, historians count more than fourteen hundred taken, about a third of everyone who lived there.",
+  "beat": "3b",
+  "kind": "Navy ocean. DATE: 1862–1863. REASON: 1. A wide Pacific map; paper ships sail west from Peru to a small island marked RAPA NUI (EASTER ISLAND"
+ },
+ {
+  "id": "3b-2",
+  "start": 307.18,
+  "end": 322.86,
+  "text": "When Peru sent survivors home, only a handful lived to land, about fifteen by one count. They carried smallpox. By 1870, by one count, about a hundred and eleven people were left on the island.",
+  "beat": "3b",
+  "kind": "One ship sails back east to Rapa Nui with a handful of figures. At \"smallpox\", small red dots spread across the island. At \"a hundred and el"
+ },
+ {
+  "id": "3b-3",
+  "start": 322.86,
+  "end": 333.2,
+  "text": "Far to the north, in the United States, farmers were angry about guano for a different reason. They were paying too much for it.",
+  "beat": "3b",
+  "kind": "The map pans north to the United States. A paper farm in Virginia; a farmer holding a small sack marked PERUVIAN GUANO and a bill with a hig"
+ },
+ {
+  "id": "4a-1",
+  "start": 333.2,
+  "end": 347.36,
+  "text": "Back in 1850, American farmers wanted Peru's guano too. That December, President Millard Fillmore told Congress it was \"the duty of the Government\" to get guano into the country \"at a reasonable price\".",
+  "beat": "4a",
+  "kind": "Ledger paper. DATE: WASHINGTON, 1850. REASON: 2. Portrait card: Millard Fillmore. At \"duty of the Government\", a quote card: \"it is the duty"
+ },
+ {
+  "id": "4a-2",
+  "start": 347.36,
+  "end": 362.98,
+  "text": "His Secretary of State tried a shortcut. An American, he argued, \"might well have discovered\" Peru's Lobos Islands, so Americans could take the guano there. Peru protested, and by August 1852 Washington had backed down.",
+  "beat": "4a",
+  "kind": "Portrait card: Daniel Webster. A paper map of Peru's coast; a small island group labelled LOBOS ISLANDS. At \"might well have discovered\", a "
+ },
+ {
+  "id": "4a-3",
+  "start": 362.98,
+  "end": 381.31,
+  "text": "So Congress tried another way. On the eighteenth of August 1856, it passed the Guano Islands Act. If an American found guano on any island, rock or key that no other government held, and took peaceful possession, the President could treat that island as belonging to the United States.",
+  "beat": "4a",
+  "kind": "DATE: 18 AUGUST 1856. A long ledger scroll unrolls: \"GUANO ISLANDS ACT · 18 AUGUST 1856\". At \"any island, rock or key\", the words highlight "
+ },
+ {
+  "id": "4b-1",
+  "start": 381.31,
+  "end": 390.48,
+  "text": "The guano could be sold only to Americans, at no more than eight dollars a ton. And the army and navy could be sent to protect whoever found it.",
+  "beat": "4b",
+  "kind": "Ledger. DATE: 1856. REASON: 2. Three lines of the Act appear as stamped clauses, one on each beat: \"SOLD ONLY TO U.S. CITIZENS\" · \"MAX $8 A "
+ },
+ {
+  "id": "4b-2",
+  "start": 390.48,
+  "end": 401.34,
+  "text": "One last line said something else. Nothing in the law obliged the United States to keep the islands \"after the guano shall have been removed\". Remember that line.",
+  "beat": "4b",
+  "kind": "The three clauses LIFT off. A fourth clause rises alone and holds, plain serif: \"Nothing … shall be construed as obliging the United States "
+ },
+ {
+  "id": "4b-3",
+  "start": 401.34,
+  "end": 415.76,
+  "text": "Within months, Americans were claiming rocks across the Pacific: Baker and Jarvis first, then Howland. Over the years, Americans claimed around a hundred islands. Most were later dropped or handed over. A few were kept.",
+  "beat": "4b",
+  "kind": "Navy ocean. A Pacific map; paper flags pop up on dots one at a time with their dates: BAKER 1856 · JARVIS 1856 · HOWLAND 1857 · JOHNSTON 185"
+ },
+ {
+  "id": "4b-4",
+  "start": 415.76,
+  "end": 422.78,
+  "text": "The guano age looked like it would last for ever. Peru had its mountains. America had its rocks.",
+  "beat": "4b",
+  "kind": "Back to the Chinchas, bright day. Ships crowd the anchorage. The budget gauge (≈80%, gold) sits in a corner. Hope spot: the music lifts."
+ },
+ {
+  "id": "4b-5",
+  "start": 422.78,
+  "end": 445.72,
+  "text": "But in April 1864, a Spanish fleet sailed in and seized the Chincha Islands, the treasure that paid most of Peru's bills. The fight that followed spread down the coast. In 1866 Spanish warships shelled Valparaíso, in Chile, and attacked Callao, Peru's port.",
+  "beat": "4b",
+  "kind": "DATE: APRIL 1864. A row of paper Spanish warships slides in around the Chinchas; a red and gold Spanish flag rises on the heaps. At \"Valpara"
+ },
+ {
+  "id": "4b-6",
+  "start": 445.72,
+  "end": 466.89,
+  "text": "An American commodore protested before Valparaíso. The Spanish admiral answered that his government would rather see its squadron \"sunk in the Pacific\" than see it come home dishonoured. Peru's fight was over whole islands. America's would be over one small rock.",
+  "beat": "4b",
+  "kind": "Quote card: \"would prefer to see its squadron sunk in the Pacific than see it return dishonoured to Spain\" — Admiral Casto Méndez Núñez, 186"
+ },
+ {
+  "id": "5a-1",
+  "start": 466.89,
+  "end": 483.24,
+  "text": "Now the Caribbean. Navassa is a small rock between Jamaica and Haiti. An American claimed its guano in 1857. Haiti sent warships to stop the digging, but the United States declared the island its own.",
+  "beat": "5a",
+  "kind": "Dark slate. DATE: NAVASSA ISLAND, 1889. REASON: 3. A Caribbean map: Jamaica, Cuba, Haiti; a small island between them labelled NAVASSA · ≈ 3"
+ },
+ {
+  "id": "5a-2",
+  "start": 483.24,
+  "end": 498.56,
+  "text": "By 1889, a Baltimore company was mining it, with Black workers from Baltimore under white managers. As the President later admitted, the men had no access to \"any public officer or tribunal\" to protect them.",
+  "beat": "5a",
+  "kind": "A paper company sign: NAVASSA PHOSPHATE COMPANY · BALTIMORE. Rows of Black workers with picks, a few white managers above them on a ledge. A"
+ },
+ {
+  "id": "5a-3",
+  "start": 498.56,
+  "end": 508.68,
+  "text": "On the fourteenth of September 1889, the workers rose against their overseers. By the end, five white men were dead.",
+  "beat": "5a",
+  "kind": "DATE: 14 SEPTEMBER 1889. The ledge goes dark. Five small white paper markers fall. No figures shown fighting."
+ },
+ {
+  "id": "5a-4",
+  "start": 508.68,
+  "end": 519.99,
+  "text": "Back in Baltimore, forty-three men were charged. Three were sentenced to hang: George Key, Henry Jones and Edward Smith.",
+  "beat": "5a",
+  "kind": "Ledger. DATE: BALTIMORE, 1889. A paper courtroom. At \"forty-three\", a row of 43 small figures; three of them step forward with names: GEORGE"
+ },
+ {
+  "id": "5b-1",
+  "start": 519.99,
+  "end": 533.22,
+  "text": "Black organisations in Baltimore raised money for their defence. The case went all the way to the Supreme Court, argued for Henry Jones by Everett Waring, the first Black lawyer ever to argue a case there.",
+  "beat": "5b",
+  "kind": "Ledger. DATE: 1890. REASON: 3. A paper badge for the Order of Galilean Fishermen. At \"Everett Waring\", a portrait-style sketch label \"EVERET"
+ },
+ {
+  "id": "5b-2",
+  "start": 533.22,
+  "end": 548.54,
+  "text": "It came down to one question. Was a guano rock, claimed by a private citizen, really part of the United States? On the twenty-fourth of November 1890, the Court answered, unanimously. It was.",
+  "beat": "5b",
+  "kind": "The Supreme Court building as a paper facade. Over it, the question in serif: \"Is a guano island America?\". At \"unanimous\", nine small paper"
+ },
+ {
+  "id": "5b-3",
+  "start": 548.54,
+  "end": 559.3,
+  "text": "Who owns a territory, the Court said, is \"not a judicial, but a political, question\". If the President said the island was American, it was American.",
+  "beat": "5b",
+  "kind": "Quote card: \"Who is the sovereign, de jure or de facto, of a territory, is not a judicial, but a political, question.\" — Justice Horace Gray"
+ },
+ {
+  "id": "5b-4",
+  "start": 559.3,
+  "end": 574.58,
+  "text": "President Benjamin Harrison spared the three men from hanging, though they stayed in prison. He told Congress it was \"inexcusable\" that American workers had been left with no one to turn to. The law itself stood.",
+  "beat": "5b",
+  "kind": "Portrait card: Benjamin Harrison. The three nooses over KEY, JONES, SMITH fade out; a small stamp \"COMMUTED\" lands on each. Quote card: \"ine"
+ },
+ {
+  "id": "6a-1",
+  "start": 574.58,
+  "end": 593.8,
+  "text": "Back in Peru, the government was borrowing as if the mountains would never end. In 1869 it shipped about five hundred and seventy-five thousand tons of guano. Four years later, exports had fallen by more than a third. The Chincha mountains were almost gone.",
+  "beat": "6a",
+  "kind": "Navy ocean. DATE: CHINCHA ISLANDS, 1870s. REASON: 4. The white heaps from 2a shrink layer by layer down to bare grey rock. At \"five hundred "
+ },
+ {
+  "id": "6a-2",
+  "start": 593.8,
+  "end": 607.52,
+  "text": "Peru had borrowed against guano still in the ground. By 1872, nearly all its guano money went on interest. Within a few years, Peru could not pay at all. It defaulted on its debts.",
+  "beat": "6a",
+  "kind": "Ledger. The budget gauge from 2b reappears at ≈80%. At \"against guano\", paper IOU slips pile up beside it. At \"defaulted\", the gauge drains "
+ },
+ {
+  "id": "6a-3",
+  "start": 607.52,
+  "end": 620.36,
+  "text": "The world turned to another fertiliser, nitrate from the Atacama desert. In 1879, Chile went to war with Peru and Bolivia, largely over it. Chile won.",
+  "beat": "6a",
+  "kind": "A paper map of the Atacama desert; white nitrate crystals. At \"war\", red arrows between Chile and Peru–Bolivia, DATE: 1879–1884; at \"Chile w"
+ },
+ {
+  "id": "6b-1",
+  "start": 620.36,
+  "end": 634.56,
+  "text": "On the second of July, 1909, in a German laboratory, the chemist Fritz Haber showed a machine that made ammonia, the nitrogen plants need, out of thin air. Four years later, it was running in a factory.",
+  "beat": "6b",
+  "kind": "Cream. DATE: 2 JULY 1909. REASON: 4. A paper laboratory bench, a tall steel tube with gauges. At \"out of thin air\", gold N tokens are drawn "
+ },
+ {
+  "id": "6b-2",
+  "start": 634.56,
+  "end": 642.24,
+  "text": "About half the people alive today are fed by nitrogen pulled from the air. The world no longer needed the mountains.",
+  "beat": "6b",
+  "kind": "A paper globe with small figures around it; half of them light up gold. Label \"≈ HALF OF HUMANITY · FED BY NITROGEN FROM THE AIR\"."
+ },
+ {
+  "id": "6b-3",
+  "start": 642.24,
+  "end": 653.38,
+  "text": "Which brings us back to Howland. Its guano diggers had left decades before. Remember the line in the law: the United States did not have to keep an island once the guano was gone.",
+  "beat": "6b",
+  "kind": "Navy ocean. DATE: 1935. Back to the tiny flat island from 1a, bare, no flag. At \"Remember\", the fourth clause from 4b floats back in, faint:"
+ },
+ {
+  "id": "6b-4",
+  "start": 653.38,
+  "end": 671.54,
+  "text": "It kept it anyway. In 1935, the government began landing young Hawaiian men to live there, so the island stayed held. They cleared the runway. It was named after their leader. Twenty-eight years after Haber's machine, to the day, that runway waited for Amelia Earhart.",
+  "beat": "6b",
+  "kind": "The coast guard cutter ITASCA lands four small paper figures. At \"cleared the runway\", the runway from 1a is drawn in by hand. At \"Twenty-ei"
+ },
+ {
+  "id": "6b-5",
+  "start": 671.54,
+  "end": 681.96,
+  "text": "The day after Pearl Harbor, Japanese bombers struck Howland. Two of the young colonists, Richard Whaley and Joseph Keliʻihananui, were killed.",
+  "beat": "6b",
+  "kind": "DATE: 8 DECEMBER 1941. Two small paper figures on the island, named RICHARD WHALEY · JOSEPH KELIʻIHANANUI. At \"killed\", they fade. Calm hold"
+ },
+ {
+  "id": "6c-1",
+  "start": 681.96,
+  "end": 711.74,
+  "text": "The guano age cost the diggers of the Chinchas and the men of Navassa. Peru's hunt for labour cost the people of Rapa Nui. And it left America its rocks. Today the United States still holds Baker, Howland, Jarvis, Johnston, Kingman Reef and Navassa, all first claimed under the 1856 law about guano. Johnston became a nuclear test site and stored chemical weapons. The others are wildlife refuges now. Haiti still says Navassa is Haitian.",
+  "beat": "6c",
+  "kind": "Navy ocean. DATE: TODAY. REASON: -1. Three faint paper images in a row: a wheelbarrow on a white heap, a ship off Rapa Nui, the Navassa ledg"
+ },
+ {
+  "id": "6c-2",
+  "start": 711.74,
+  "end": 722.36,
+  "text": "And in Peru, workers still harvest guano on the islands, about twenty thousand tons a year, sold cheaply to small farmers.",
+  "beat": "6c",
+  "kind": "Navy ocean, dawn. DATE: PERU, TODAY. A paper island with a few workers bagging guano; small sacks marked AGRO RURAL. At \"twenty thousand ton"
+ },
+ {
+  "id": "6c-3",
+  "start": 722.36,
+  "end": 736.13,
+  "text": "Far out in the Pacific, the island America claimed for bird droppings belongs to the birds again. The law that claimed it is still on the books.",
+  "beat": "6c",
+  "kind": "The Pacific map pulls in to Howland: seabirds settle across it; at \"still on the books\", the ledger card from 1a returns, small, in a corner"
+ }
+]

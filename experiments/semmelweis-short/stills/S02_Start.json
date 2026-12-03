@@ -1,0 +1,27 @@
+{
+ "created_at": "2026-11-24T17:45:15.953666Z",
+ "display_name": "Nano Banana Pro",
+ "id": "2622ea2a-c599-4d97-a919-418da2d911de",
+ "job_type": "nano_banana_pro",
+ "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_174515_2622ea2a-c599-4d97-a919-418da2d911de_min.webp",
+ "params": {
+  "application": null,
+  "aspect_ratio": "9:16",
+  "batch_size": 1,
+  "height": 2752,
+  "input_image": null,
+  "input_images": [
+   {
+    "id": "8588babb-3758-4bf9-9556-2c2d8a46463d",
+    "type": "media_input",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/8588babb-3758-4bf9-9556-2c2d8a46463d_resize.jpg"
+   }
+  ],
+  "prompt": "Dramatic high-angle top-down 9:16 vertical close-up looking straight down at a crisp, spotless white cotton hospital bedsheet illuminated by warm golden oil-lamp light from the side. Entering from the top edge of the frame, two bare ink-outlined Victorian male hands in dark charcoal wool coat sleeves hover six inches above the white sheet, fingers spread, dark dried grime and faint crimson-brown autopsy smudges staining the knuckles, fingernails, and white shirt cuffs. Floating dust motes catch the rim light against deep dark vignette corners. Hybrid 2D-in-3D editorial comic animation style. Characters rendered with bold, slightly uneven hand-drawn black ink outlines, expressive stylized graphic-novel facial features, flat matte cel-shaded colors, and subtle dry-brush crosshatch shading on skin and fabric. Environments rendered as richly textured, painterly 3D-lit cinema sets with volumetric light shafts, floating dust motes, shallow depth-of-field bokeh, and high-contrast warm amber versus cold slate-blue lighting. 9:16 vertical framing, 35mm cinematic lens, subtle 35mm film grain. No glossy 3D CGI skin, no anime, no photorealism, no text overlays.",
+  "resolution": "2k",
+  "surface": null,
+  "width": 1536
+ },
+ "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_174515_2622ea2a-c599-4d97-a919-418da2d911de.png",
+ "status": "completed"
+}

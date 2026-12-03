@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root { --ink: #21160f; --cap: #ffd23a; --font-display: "Montserrat"; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0d0b16; }
+      #root { width: 1080px; height: 1920px; position: relative; overflow: hidden; font-family: var(--font-display); }
+      .wrap { position: absolute; inset: 0; overflow: hidden; }
+      .wrap video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      .tint { position: absolute; inset: 0; mix-blend-mode: screen; opacity: 0; }
+      #vig { position: absolute; inset: 0; z-index: 30; pointer-events: none; background: radial-gradient(ellipse 80% 62% at 50% 46%, rgba(0,0,0,0) 58%, rgba(6,4,14,.5) 100%); }
+      #flash { position: absolute; inset: 0; z-index: 31; background: radial-gradient(circle at 50% 40%, #fff3d6, #ff9a3c 70%); mix-blend-mode: screen; opacity: 0; }
+      #emb { position: absolute; inset: 0; z-index: 32; width: 1080px; height: 1920px; }
+      .cap { position: absolute; left: 0; right: 0; top: 1310px; text-align: center; z-index: 50; }
+      .cap span { display: inline-block; font-weight: 900; font-size: 90px; color: var(--cap); -webkit-text-stroke: 15px var(--ink); paint-order: stroke fill; letter-spacing: -1px; text-shadow: 0 8px 0 rgba(0,0,0,.35); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1080" data-height="1920">
+      <div class="wrap" id="w1"><img id="i1" class="clip" src="assets/s1.png" data-start="0" data-duration="2.7" data-track-index="0" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" /><video id="v1" class="clip" src="assets/v1.mp4" muted playsinline data-start="2.7" data-duration="3.9" data-media-start="0" data-track-index="0"></video></div>
+      <div class="wrap" id="w2"><img id="i2" class="clip" src="assets/s2.png" data-start="6.6" data-duration="2.15" data-track-index="0" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover" />
+        <div class="tint" id="t2" style="background: radial-gradient(circle at 50% 30%, #ffd36a, rgba(255,90,60,.6) 60%, transparent 85%)"></div></div>
+      <div class="wrap" id="w3"><video id="v3" class="clip" src="assets/v3.mp4" muted playsinline data-start="8.75" data-duration="1.2" data-media-start="1.3" data-track-index="0"></video></div>
+      <div class="wrap" id="w4"><video id="v4" class="clip" src="assets/v4.mp4" muted playsinline data-start="9.95" data-duration="2.05" data-media-start="1.0" data-track-index="0"></video>
+        <div class="tint" id="t4" style="background: radial-gradient(circle at 50% 80%, #ff8a2e, transparent 75%)"></div></div>
+
+      <div id="vig"></div>
+      <div id="flash"></div>
+      <canvas id="emb" class="clip" width="1080" height="1920" data-start="6.6" data-duration="5.4" data-track-index="2"></canvas>
+
+      <div id="c1" class="cap clip" data-start="0.15" data-duration="2.45" data-track-index="1"><span>August 1858.</span></div>
+      <div id="c2" class="cap clip" data-start="2.79" data-duration="0.56" data-track-index="1"><span>New York</span></div>
+      <div id="c3" class="cap clip" data-start="3.35" data-duration="0.68" data-track-index="1"><span>goes wild</span></div>
+      <div id="c4" class="cap clip" data-start="4.03" data-duration="0.96" data-track-index="1"><span>for the first cable</span></div>
+      <div id="c5" class="cap clip" data-start="4.99" data-duration="1.61" data-track-index="1"><span>across the ocean.</span></div>
+      <div id="c6" class="cap clip" data-start="6.72" data-duration="0.65" data-track-index="1"><span>The fireworks</span></div>
+      <div id="c7" class="cap clip" data-start="7.37" data-duration="1.38" data-track-index="1"><span>are so big,</span></div>
+      <div id="c8" class="cap clip" data-start="8.83" data-duration="0.56" data-track-index="1"><span>they set</span></div>
+      <div id="c9" class="cap clip" data-start="9.39" data-duration="0.56" data-track-index="1"><span>City Hall</span></div>
+      <div id="c10" class="cap clip" data-start="9.95" data-duration="2.05" data-track-index="1"><span>on fire.</span></div>
+
+      <audio id="a_vo" class="clip" src="assets/narration.wav" data-start="0.15" data-volume="1" data-track-index="3"></audio>
+      <audio id="a_mus" class="clip" src="assets/music.wav" data-start="0" data-duration="12" data-volume="0.16" data-fade-out="1.2" data-track-index="4"></audio>
+      <audio id="a_crowd" class="clip" src="assets/crowd_cheer_1.mp3" data-start="0" data-duration="6.6" data-volume="0.3" data-fade-in="0.3" data-fade-out="0.5" data-track-index="5"></audio>
+      <audio id="a_fw1" class="clip" src="assets/fireworks_1.mp3" data-start="0.3" data-volume="0.35" data-track-index="6"></audio>
+      <audio id="a_fw2" class="clip" src="assets/fireworks_2.mp3" data-start="6.95" data-volume="0.45" data-track-index="6"></audio>
+      <audio id="a_fw3" class="clip" src="assets/fireworks_2.mp3" data-start="7.7" data-volume="0.35" data-track-index="7"></audio>
+      <audio id="a_hit" class="clip" src="assets/impact-bass-1.mp3" data-start="8.75" data-volume="0.7" data-track-index="7"></audio>
+      <audio id="a_spark" class="clip" src="assets/spark_1.mp3" data-start="8.75" data-volume="0.5" data-track-index="8"></audio>
+      <audio id="a_fire1" class="clip" src="assets/fire_1.mp3" data-start="8.8" data-volume="0.45" data-track-index="9"></audio>
+      <audio id="a_fire2" class="clip" src="assets/fire_1.mp3" data-start="10.3" data-duration="1.7" data-volume="0.45" data-fade-out="0.6" data-track-index="8"></audio>
+    </div>
+
+    <script>
+      const hash = (a, b = 0) => { const x = Math.sin(a * 127.1 + b * 311.7) * 43758.5453; return x - Math.floor(x); };
+      const cv = document.getElementById("emb"), ctx = cv.getContext("2d");
+      function embers(t) { // glowing embers drifting up across the fire shots (local time from 8.75 s)
+        ctx.clearRect(0, 0, 1080, 1920);
+        if (t < 6.6) return;
+        if (t < 8.75) { sparks(t - 6.6); return; }
+        const lt = t - 8.75;
+        ctx.globalCompositeOperation = "lighter";
+        for (let i = 0; i < 55; i++) {
+          const v = 160 + hash(i, 1) * 360, y = ((hash(i, 2) * 2300 - lt * v) % 2300 + 2300) % 2300 - 190;
+          const x = hash(i, 3) * 1080 + Math.sin(lt * 2.5 + i) * 36 + lt * 40;
+          const r = 2 + hash(i, 4) * 5 * (hash(i, 5) > 0.85 ? 1.6 : 1), tw = 0.5 + 0.5 * Math.sin(lt * 18 + i * 3);
+          const g = ctx.createRadialGradient(x, y, 0, x, y, r * 3);
+          g.addColorStop(0, `rgba(255,${190 + 50 * tw | 0},120,${0.75 + 0.25 * tw})`); g.addColorStop(0.35, "rgba(255,120,40,.45)"); g.addColorStop(1, "rgba(255,80,20,0)");
+          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r * 3, 0, 7); ctx.fill();
+        }
+        ctx.globalCompositeOperation = "source-over";
+      }
+
+      function sparks(lt) {
+        ctx.globalCompositeOperation = "lighter";
+        for (let i = 0; i < 70; i++) {
+          const t0 = hash(i, 9) * 1.6, d = lt - t0;
+          if (d < 0 || d > 1.4) continue;
+          const x = hash(i, 10) * 1080 + Math.sin(d * 3 + i) * 20, y = hash(i, 11) * 700 + d * 260 + 40 * d * d;
+          const a = 1 - d / 1.4, tw = hash(i, Math.floor(lt * 20)) > 0.3 ? 1 : 0.35;
+          const r = 2 + hash(i, 12) * 4;
+          const g = ctx.createRadialGradient(x, y, 0, x, y, r * 4);
+          g.addColorStop(0, `rgba(255,236,170,${a * tw})`); g.addColorStop(0.4, `rgba(255,170,60,${0.5 * a * tw})`); g.addColorStop(1, "rgba(255,120,40,0)");
+          ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, r * 4, 0, 7); ctx.fill();
+        }
+        ctx.globalCompositeOperation = "source-over";
+      }
+
+      const tl = gsap.timeline({ paused: true });
+      const clock = { t: 0 };
+      tl.to(clock, { t: 12, duration: 12, ease: "none", onUpdate: () => embers(clock.t) }, 0);
+      // Shot 1: slow push, then a punch-in on "goes wild"
+      tl.fromTo("#w1", { scale: 1 }, { scale: 1.05, duration: 3.35, ease: "none" }, 0);
+      tl.to("#w1", { scale: 1.17, duration: 0.25, ease: "back.out(2)" }, 3.35);
+      tl.to("#w1", { scale: 1.22, duration: 3.0, ease: "none" }, 3.6);
+      // Shot 2: push-in, firework light hits the face on "fireworks" and "big"
+      tl.fromTo("#w2", { scale: 1.02 }, { scale: 1.1, duration: 2.15, ease: "none" }, 6.6);
+      tl.fromTo("#t2", { opacity: 0 }, { opacity: 0.45, duration: 0.08 }, 6.95).to("#t2", { opacity: 0, duration: 0.5 }, 7.03);
+      tl.fromTo("#t2", { opacity: 0 }, { opacity: 0.35, duration: 0.08, immediateRender: false }, 7.7).to("#t2", { opacity: 0, duration: 0.5 }, 7.78);
+      // Shot 3: impact on the cut, flash and shake
+      tl.fromTo("#w3", { scale: 1.16 }, { scale: 1.06, duration: 1.2, ease: "power2.out" }, 8.75);
+      tl.fromTo("#flash", { opacity: 0.85 }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, 8.75);
+      tl.to("#w3", { keyframes: { x: [0, -16, 13, -9, 6, -3, 0], y: [0, 9, -8, 6, -3, 2, 0] }, duration: 0.4 }, 8.75);
+      // Shot 4: push-in, flicker of firelight, a jolt on "fire"
+      tl.fromTo("#w4", { scale: 1.0 }, { scale: 1.1, duration: 2.05, ease: "none" }, 9.95);
+      tl.to("#t4", { keyframes: { opacity: [0.15, 0.35, 0.2, 0.4, 0.18, 0.32, 0.22, 0.38, 0.25] }, duration: 2.05, ease: "none" }, 9.95);
+      tl.to("#w4", { keyframes: { x: [0, -8, 7, -4, 0] }, duration: 0.3 }, 10.25);
+      // captions pop in on their word
+      [["c1", 0.15], ["c2", 2.79], ["c3", 3.35], ["c4", 4.03], ["c5", 4.99], ["c6", 6.72], ["c7", 7.37], ["c8", 8.83], ["c9", 9.39], ["c10", 9.95]].forEach(([id, s]) =>
+        tl.fromTo(document.getElementById(id).firstElementChild, { scale: 0.78 }, { scale: 1, duration: 0.14, ease: "back.out(3)" }, s));
+      window.__timelines["main"] = tl;
+      window.addEventListener("hf-seek", (e) => embers(e.detail.time));
+      embers(0);
+    </script>
+  </body>
+</html>

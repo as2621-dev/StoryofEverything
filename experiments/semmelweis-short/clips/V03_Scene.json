@@ -1,0 +1,50 @@
+{
+ "created_at": "2026-11-24T18:22:00.181323Z",
+ "display_name": "Seedance 2.5",
+ "id": "75df8ff0-6f1f-4767-9252-4e49f1090e75",
+ "job_type": "seedance_2_5",
+ "min_result_url": null,
+ "params": {
+  "aspect_ratio": "9:16",
+  "bitrate_mode": "standard",
+  "draft": false,
+  "draft_job_id": null,
+  "duration": 4,
+  "extension_mode": null,
+  "generate_audio": true,
+  "genre": "auto",
+  "height": 854,
+  "medias": [
+   {
+    "data": {
+     "id": "56887bc0-f22d-4d37-a60d-92b76461bd1d",
+     "type": "media_input",
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/56887bc0-f22d-4d37-a60d-92b76461bd1d_resize.jpg"
+    },
+    "role": "start_image"
+   },
+   {
+    "data": {
+     "id": "5d49fd19-bbca-4d25-a696-4f47adaf7ee7",
+     "type": "media_input",
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/5d49fd19-bbca-4d25-a696-4f47adaf7ee7_resize.jpg"
+    },
+    "role": "end_image"
+   }
+  ],
+  "model": "default",
+  "multi_prompt": [],
+  "multi_shot_mode": "custom",
+  "multi_shots": false,
+  "prompt": "Smooth handheld dolly-push gliding past Semmelweis's shoulder down the stone hospital corridor. Chief Physician Klein and the two medical students stride briskly out of the morgue doorway without pausing, arrogantly wiping their bare hands against their wool coats as they push forward toward the bright sunlit ward doors. In the left foreground, Semmelweis stays rooted in place, slowly turning his head to track them as his jaw tightens in horrified realization. Preserve exact 2D black ink outlines on every character inside the volumetric 3D-lit stone corridor. No spoken dialogue. SFX: heavy leather boots marching across stone tiles, swinging wooden door creak, faint dismissive chuckles echoing down the corridor.",
+  "prompt_language": "en",
+  "reference_elements": [],
+  "resolution": "480p",
+  "seed": 467600212,
+  "speedramp": "auto",
+  "width": 480
+ },
+ "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_182200_75df8ff0-6f1f-4767-9252-4e49f1090e75.mp4",
+ "status": "completed",
+ "thumbnail_url": "https://cdn.higgsfield.ai/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_182200_75df8ff0-6f1f-4767-9252-4e49f1090e75_thumbnail.webp"
+}

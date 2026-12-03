@@ -1,0 +1,50 @@
+{
+ "created_at": "2026-11-24T17:50:21.876388Z",
+ "display_name": "Seedance 2.5",
+ "id": "6737a4b5-a391-4d75-af53-73b4fd0f0c1c",
+ "job_type": "seedance_2_5",
+ "min_result_url": null,
+ "params": {
+  "aspect_ratio": "9:16",
+  "bitrate_mode": "standard",
+  "draft": false,
+  "draft_job_id": null,
+  "duration": 4,
+  "extension_mode": null,
+  "generate_audio": true,
+  "genre": "auto",
+  "height": 854,
+  "medias": [
+   {
+    "data": {
+     "id": "98a03e8d-6db7-407d-9b42-bcbc7971e975",
+     "type": "media_input",
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/98a03e8d-6db7-407d-9b42-bcbc7971e975_resize.jpg"
+    },
+    "role": "start_image"
+   },
+   {
+    "data": {
+     "id": "c0f42e46-4547-44cc-b5da-8d271ab4d77b",
+     "type": "media_input",
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/c0f42e46-4547-44cc-b5da-8d271ab4d77b_resize.jpg"
+    },
+    "role": "end_image"
+   }
+  ],
+  "model": "default",
+  "multi_prompt": [],
+  "multi_shot_mode": "custom",
+  "multi_shots": false,
+  "prompt": "Fast, tense cinematic dolly-in toward the barred cell window as the heavy iron-studded wooden door on the right swings violently shut with impact. Semmelweis lunges forward to grip the vertical iron bars tightly with both hands, chest heaving, eyes narrowing into fierce defiance as dust bursts outward into the cold blue moonlight shaft. Slight 2-frame camera shake as the door slams shut. Preserve exact 2D hand-drawn black ink outlines and matte cel-shaded character rendering inside the painterly 3D-lit corridor. No spoken dialogue. SFX: massive heavy oak door slamming shut, loud metallic iron deadbolt clanking locked, echoing stone corridor boom.",
+  "prompt_language": "en",
+  "reference_elements": [],
+  "resolution": "480p",
+  "seed": 1317881838,
+  "speedramp": "auto",
+  "width": 480
+ },
+ "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_175021_6737a4b5-a391-4d75-af53-73b4fd0f0c1c.mp4",
+ "status": "completed",
+ "thumbnail_url": "https://cdn.higgsfield.ai/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_175021_6737a4b5-a391-4d75-af53-73b4fd0f0c1c_thumbnail.webp"
+}

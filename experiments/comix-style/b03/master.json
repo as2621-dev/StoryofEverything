@@ -1,0 +1,27 @@
+{
+ "created_at": "2026-11-24T21:33:33.787152Z",
+ "display_name": "Nano Banana Pro",
+ "id": "ac522a2d-79da-4fed-95d9-cad9c328c46c",
+ "job_type": "nano_banana_pro",
+ "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_213333_ac522a2d-79da-4fed-95d9-cad9c328c46c_min.webp",
+ "params": {
+  "application": null,
+  "aspect_ratio": "9:16",
+  "batch_size": 1,
+  "height": 2752,
+  "input_image": null,
+  "input_images": [
+   {
+    "id": "c2ec8b11-0e29-4785-bd85-e64e0b288e10",
+    "type": "media_input",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/c2ec8b11-0e29-4785-bd85-e64e0b288e10_resize.jpg"
+   }
+  ],
+  "prompt": "Image 1 shows the master blacksmith. Keep him exactly as drawn: the same face, bald pink head, stippled ginger sideburns, coral-red bulbous nose, cream shirt, burnt-orange leather apron, stout build, and exactly the same drawing style, line work and colours. Change only three things: give him a big bushy ginger handlebar moustache with curled tips; make his expression bold, cocky and confident, chin up, eyes narrowed, a sly half-smile under the moustache; and raise one big hatch-textured hand to twirl the tip of the moustache. Full body, standing square to camera in front of his open forge, as in Image 1. Vertical 9:16.\n\nSTYLE: hand-drawn indie comic illustration in the manner of 1970s underground comix and modern alt-comics, framed like a still from an adult animated series. Figures are crisp cel-style line art: thin, slightly wobbly warm-charcoal outlines, flat colour fills with at most one hard shadow step, no gradients on figures. Every character has flat bubblegum-to-raspberry pink skin with coral-red flushed cheeks and noses, textured with short red-brown hatch strokes on hands, forearms and necks and freckle stipple; beards and mustaches are stippled. Caricatured faces: long or bulbous noses, heavy brows, small eyes, lanky bodies, oversized bony hands. Behind them, a softer painterly gouache background, muted and grainy with dry-brush streaks and gentle depth blur. Limited palette: salmon-orange skies and dusty ochre ground by day; deep navy and slate-violet blues at dusk and night; saturated accents of Union blue, mustard yellow and burnt orange. Fine paper grain over everything. Vertical 9:16 frame.\n\nAvoid: captions, subtitles, any text, lettering, logos, watermarks, signatures, speech bubbles, panel borders; 3D, CGI, photorealism, glossy digital painting, airbrushed skin, realistic skin tones, anime or manga styling, chibi, Pixar/Disney look, vector-flat corporate illustration, heavy black inks, lens flares.",
+  "resolution": "2k",
+  "surface": null,
+  "width": 1536
+ },
+ "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_213333_ac522a2d-79da-4fed-95d9-cad9c328c46c.png",
+ "status": "completed"
+}

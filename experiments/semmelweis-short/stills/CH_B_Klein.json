@@ -1,0 +1,21 @@
+{
+ "created_at": "2026-11-24T17:42:27.862068Z",
+ "display_name": "Nano Banana Pro",
+ "id": "a1bbc41d-2f25-46fb-a2c0-aaab650dfeb5",
+ "job_type": "nano_banana_pro",
+ "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_174227_a1bbc41d-2f25-46fb-a2c0-aaab650dfeb5_min.webp",
+ "params": {
+  "application": null,
+  "aspect_ratio": "16:9",
+  "batch_size": 1,
+  "height": 1536,
+  "input_image": null,
+  "input_images": [],
+  "prompt": "Character design turnaround reference sheet on a flat neutral warm-grey studio background. Three full-body views (front, three-quarter, side profile) plus two close-up expressions (condescending sneer, furious scowl) of Chief Physician Klein, a pompous late-50s Viennese medical director in 1847. Heavy square jaw, prominent hooked nose, thick silver-grey mutton-chop sideburns, heavy furrowed brow, arrogant half-lidded eyes. Wearing an immaculate black Victorian double-breasted tailcoat, crisp white wing-collar shirt, deep burgundy waistcoat with a gold pocket-watch chain, dark trousers, polished black shoes. Bold uneven hand-drawn black ink outlines, flat matte cel-shaded colors, subtle dry-brush crosshatch skin texture, graphic-novel editorial proportions, clean character reference layout, no text labels, no background scenery.",
+  "resolution": "2k",
+  "surface": null,
+  "width": 2752
+ },
+ "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_35txdR2IPlm8zjEpApcMAngnJ8a/hf_20261124_174227_a1bbc41d-2f25-46fb-a2c0-aaab650dfeb5.png",
+ "status": "completed"
+}

@@ -1,0 +1,298 @@
+<title>White Gold, cut v1 review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an editor's cutting list. Each shot is a row: clip on the left, a large note pad on the right. */
+:root {
+  --bg: #eceeed; --panel: #f8f9f8; --ink: #17191a; --muted: #5d6366; --line: #cfd4d3;
+  --red: #b3261e; --red-soft: #f6dcd9; --ok: #2f6b3f; --ok-soft: #dcebdf;
+  --f-head: "Archivo Narrow", "Arial Narrow", system-ui, sans-serif;
+  --f-text: "Source Serif 4", Georgia, serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-head); }
+.wrap { max-width: 1320px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 80px; }
+header.top { display: grid; gap: 10px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
+h1 { font-size: clamp(26px, 4vw, 40px); margin: 0; letter-spacing: .01em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--red); }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; color: var(--muted); font-size: 15px; }
+.meta a { color: var(--red); font-weight: 700; }
+.tools { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding-block: 12px; border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.count { font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.count b { color: var(--red); font-weight: 500; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: 600 14px var(--f-head); padding: 6px 12px; background: var(--panel); color: var(--ink); border: 0; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+label.chk { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; cursor: pointer; }
+.status { margin-left: auto; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.status.bad { color: var(--red); }
+h2.sec { font-size: 20px; margin: 34px 0 6px; display: flex; gap: 10px; align-items: baseline; }
+h2.sec span { font-family: var(--f-mono); font-size: 13px; color: var(--red); font-weight: 500; }
+.shot { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding: 18px 0;
+  border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+.shot.playing .clip video { outline: 3px solid var(--red); outline-offset: 2px; }
+.clip { display: grid; gap: 8px; min-width: 0; }
+.clip video { width: 100%; max-width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; }
+.tag { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.tag .id { color: var(--ink); font-weight: 500; font-size: 15px; }
+.tag .tc { color: var(--red); }
+.line { font-family: var(--f-text); font-size: 16px; line-height: 1.5; margin: 0; max-width: 65ch; }
+.note { display: grid; gap: 8px; align-content: start; min-width: 0; }
+textarea { width: 100%; box-sizing: border-box; min-height: 190px; resize: vertical; padding: 12px 14px;
+  font: 16px/1.5 var(--f-text); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: transparent; }
+textarea:disabled { opacity: .6; }
+.foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.pill { padding: 2px 8px; border-radius: 99px; font-weight: 500; }
+.pill.open { background: var(--red-soft); color: var(--red); }
+.pill.done { background: var(--ok-soft); color: var(--ok); }
+.reply { font-family: var(--f-text); font-size: 15px; line-height: 1.45; background: var(--ok-soft); color: var(--ink);
+  border-radius: 6px; padding: 8px 12px; margin: 0; }
+.reply b { font-family: var(--f-head); color: var(--ok); }
+.mic { font: 600 13px var(--f-head); padding: 5px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.mic.rec { background: var(--red); color: #fff; border-color: var(--red); }
+.partial { font-family: var(--f-mono); font-size: 12px; color: var(--muted); margin: 0; }
+.hist { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.hist summary { cursor: pointer; padding: 4px 0; list-style: none; }
+.hist summary::-webkit-details-marker { display: none; }
+.hist summary::before { content: "▸ "; }
+.hist[open] summary::before { content: "▾ "; }
+.hist .h { display: grid; gap: 4px; padding: 8px 0 4px; border-top: 1px dashed var(--line); }
+.hist .q { font-family: var(--f-text); font-size: 15px; line-height: 1.45; margin: 0; color: var(--ink); }
+.hist .q b, .hist .reply b { font-family: var(--f-head); font-weight: 700; }
+.hist .reply { margin: 0; }
+button:focus-visible, a:focus-visible, video:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 760px) { .shot { grid-template-columns: minmax(0, 1fr); } textarea { min-height: 140px; } .status { margin-left: 0; width: 100%; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <h1 id="h1"></h1>
+    <div class="meta" id="meta"></div>
+  </header>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Show">
+      <button id="f-all" aria-pressed="true">All shots</button>
+      <button id="f-noted" aria-pressed="false">With notes</button>
+      <button id="f-open" aria-pressed="false">Open notes</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="auto" checked> Play next clip automatically</label>
+    <span class="count" id="count"></span>
+    <span class="status" id="status">Connecting to the notes store…</span>
+  </div>
+  <main id="list"></main>
+</div>
+
+<script>
+const DATA = {"title": "White Gold, cut v1", "drive": "https://drive.google.com/file/d/1Alh2JKKLWCQU5oOEC5sSOylT-UbNWVZw/view", "total": 736.13, "shots": [{"id": "1a-1", "n": 1, "sec": "1a", "secTitle": "", "start": 0.0, "dur": 14.92, "kind": "Navy ocean, night fading to dawn. DATE: 2 JULY 1937. REASON: -1. A paper ship (USCGC ITASCA) sits beside a tiny flat island. At \"waiting to ", "line": "The second of July, 1937. A Coast Guard ship sits off a flat island in the middle of the Pacific, waiting to guide in a plane. The plane belongs to Amelia Earhart. She never came.", "clip": "v1/clips/1a-1.mp4", "poster": "v1/posters/1a-1.jpg"}, {"id": "1a-2", "n": 2, "sec": "1a", "secTitle": "", "start": 14.92, "dur": 10.02, "kind": "Close on the island: a cleared paper runway, label KAMAKAIWI FIELD. At \"Young Hawaiian men\", four small paper figures stand beside it. At \"w", "line": "On the island, a runway was waiting too. Young Hawaiian men had cleared it. The island was Howland, and it was American.", "clip": "v1/clips/1a-2.mp4", "poster": "v1/posters/1a-2.jpg"}, {"id": "1a-3", "n": 3, "sec": "1a", "secTitle": "", "start": 24.94, "dur": 16.25, "kind": "Pull back to a paper map of the whole Pacific. Howland is a dot. At \"bird droppings\", a white paper splat lands on the dot. At \"a law from 1", "line": "Why does the United States own a dot of land this far from anywhere? It began with bird droppings, and a law from 1856. But the digging stopped long ago. And America kept the island.", "clip": "v1/clips/1a-3.mp4", "poster": "v1/posters/1a-3.jpg"}, {"id": "1b-1", "n": 4, "sec": "1b", "secTitle": "", "start": 41.19, "dur": 8.75, "kind": "Cream. DATE: TODAY. REASON: -1. A serif headline card: \"How did *bird droppings* make a country rich?\". At \"foreign fleet\", a small paper wa", "line": "How did bird droppings make one country rich, bring a foreign fleet to its islands, and leave another with islands it still owns?", "clip": "v1/clips/1b-1.mp4", "poster": "v1/posters/1b-1.jpg"}, {"id": "1b-2", "n": 5, "sec": "1b", "secTitle": "", "start": 49.94, "dur": 11.71, "kind": "The headline LIFTS off. Five large icons appear along a dotted line, one on each name, while the matching icon in the top-right bar lights w", "line": "It has five chapters. The islands. The diggers. The grab. The riot. And the air.", "clip": "v1/clips/1b-2.mp4", "poster": "v1/posters/1b-2.jpg"}, {"id": "2a-1", "n": 6, "sec": "2a", "secTitle": "", "start": 61.65, "dur": 15.02, "kind": "Navy ocean. DATE: PERU, 1840. REASON: 0. A paper map of Peru's coast; the shore shaded sand. At \"almost never rains\", a rain cloud drifts ov", "line": "Off the coast of Peru, it almost never rains. The shore is desert. But the sea beside it is alive. A cold current runs along this coast, and it swarms with small silver fish called anchoveta.", "clip": "v1/clips/2a-1.mp4", "poster": "v1/posters/2a-1.jpg"}, {"id": "2a-2", "n": 7, "sec": "2a", "secTitle": "", "start": 76.67, "dur": 11.09, "kind": "Three paper birds land on a rock in turn, each with its name: GUANAY CORMORANT, PERUVIAN BOOBY, PERUVIAN PELICAN. At \"same small islands\", a", "line": "Millions of seabirds eat those fish: cormorants, boobies, pelicans. Their droppings land on the same small islands, century after century.", "clip": "v1/clips/2a-2.mp4", "poster": "v1/posters/2a-2.jpg"}, {"id": "2a-3", "n": 8, "sec": "2a", "secTitle": "", "start": 87.76, "dur": 21.28, "kind": "Split frame. Left: a white heap under rain, gold N tokens washing away. Right: the same heap under a dry sky, the N tokens staying put. At \"", "line": "Anywhere else, the rain would wash their droppings away. Here, nothing washes them. The droppings dry, and pile, and keep what's in them. On the Chincha Islands, in places, the heaps grew as tall as a fifteen-storey building. People on this coast had used it on their fields long before Europe knew it. A Spanish-Inca writer,", "clip": "v1/clips/2a-3.mp4", "poster": "v1/posters/2a-3.jpg"}, {"id": "2a-4", "n": 9, "sec": "2a", "secTitle": "", "start": 109.04, "dur": 13.1, "kind": "Quote card: \"they look like the peaks of snowy mountains\" — Garcilaso de la Vega, *Royal Commentaries*, 1609. At \"punished by death\", a smal", "line": "Garcilaso de la Vega, said that from far off the heaps looked \"like the peaks of snowy mountains\". Under the Inca kings, he wrote, killing the birds was punished by death.", "clip": "v1/clips/2a-4.mp4", "poster": "v1/posters/2a-4.jpg"}, {"id": "2b-1", "n": 10, "sec": "2b", "secTitle": "", "start": 122.14, "dur": 10.68, "kind": "Cream. DATE: EUROPE, 1830s. REASON: 0. A tired paper field with thin, yellowing wheat. At \"hungry\", the stalks droop. At \"Waterloo\", a small", "line": "Now Europe. Its farms were hungry for fertiliser. By the 1830s, men were digging up the battlefield of Waterloo and selling the bones as fertiliser.", "clip": "v1/clips/2b-1.mp4", "poster": "v1/posters/2b-1.jpg"}, {"id": "2b-2", "n": 11, "sec": "2b", "secTitle": "", "start": 132.82, "dur": 13.48, "kind": "Cutaway of a wheat plant with roots. Gold N tokens rise from the soil into the stalk, which thickens and greens. At \"Farm manure\", a cow-man", "line": "Crops need nitrogen to grow, and every harvest takes some out of the soil. Farm manure carries a little. Seabird guano carried twenty to thirty times as much, weight for weight. The German explorer", "clip": "v1/clips/2b-2.mp4", "poster": "v1/posters/2b-2.jpg"}, {"id": "2b-3", "n": 12, "sec": "2b", "secTitle": "", "start": 146.3, "dur": 12.94, "kind": "Portrait card (Humboldt, black and white). DATE: CALLAO, 1802. A small paper jar labelled GUANO travels by ship to France; at \"rich in nitro", "line": "Alexander von Humboldt reached Peru in 1802, and took a sample home. French chemists found it was rich in nitrogen. Then, for more than thirty years, almost nothing happened.", "clip": "v1/clips/2b-3.mp4", "poster": "v1/posters/2b-3.jpg"}, {"id": "2b-4", "n": 13, "sec": "2b", "secTitle": "", "start": 159.24, "dur": 14.98, "kind": "DATE: 1840. Ledger paper. A paper ship loads white sacks at the Chinchas and sails to a paper map of Britain. At \"two hundred thousand tons\"", "line": "In 1840, a Peruvian leased the Chincha Islands and shipped guano to England. It sold so well that the government took the business over. In 1851 alone, more than two hundred thousand tons arrived in England.", "clip": "v1/clips/2b-4.mp4", "poster": "v1/posters/2b-4.jpg"}, {"id": "2b-5", "n": 14, "sec": "2b", "secTitle": "", "start": 174.22, "dur": 19.0, "kind": "Ledger. Peru's state seal holds the guano heap. At \"lent it money\", a London merchant's paper hand passes a bag of coins to the seal; a dott", "line": "Peru's plan was simple. The state owned the guano. Foreign merchant houses lent it money up front, then shipped and sold the guano as its agents. In 1846, guano paid for under one tenth of Peru's budget. Fifteen years later, it paid for almost eighty percent.", "clip": "v1/clips/2b-5.mp4", "poster": "v1/posters/2b-5.jpg"}, {"id": "2b-6", "n": 15, "sec": "2b", "secTitle": "", "start": 193.22, "dur": 16.8, "kind": "A paper country house rises on a green lawn, label TYNTESFIELD. At \"foreign birds\", a single line of verse on a small card, no emphasis.", "line": "The merchants who sold it grew rich. One partner of the firm that sold it in Britain rebuilt a great country house. As a rhyme of the day put it, they made their money \"selling the turds of foreign birds\". But a mountain of guano doesn't load itself into a ship.", "clip": "v1/clips/2b-6.mp4", "poster": "v1/posters/2b-6.jpg"}, {"id": "2b-7", "n": 16, "sec": "2b", "secTitle": "", "start": 210.02, "dur": 4.68, "kind": "The house LIFTS off. Back to the white heap on the Chinchas, now with a single paper shovel standing in it. Calm hold.", "line": "Somebody had to dig it.", "clip": "v1/clips/2b-7.mp4", "poster": "v1/posters/2b-7.jpg"}, {"id": "3a-1", "n": 17, "sec": "3a", "secTitle": "", "start": 214.7, "dur": 14.12, "kind": "Dark slate. DATE: CHINCHA ISLANDS, 1853. REASON: 1. A paper ship at anchor beside a cliff of guano; a small figure (PECK) at the rail with a", "line": "1853. An American writer, George Washington Peck, arrives at the Chincha Islands on a guano ship. He counts the men digging on two of the islands. There are about a thousand of them, Chinese contract workers.", "clip": "v1/clips/3a-1.mp4", "poster": "v1/posters/3a-1.jpg"}, {"id": "3a-2", "n": 18, "sec": "3a", "secTitle": "", "start": 228.82, "dur": 14.4, "kind": "A small paper map: China, an arrow across the Pacific to Peru. At \"about a hundred thousand\", a counter \"≈ 100,000 · 1849–1874\". The arrow s", "line": "Peru had begun bringing in Chinese contract workers in 1849. Over the next twenty-five years about a hundred thousand came. Most were sent to plantations. Some were sent here. Each man had to dig and wheel", "clip": "v1/clips/3a-2.mp4", "poster": "v1/posters/3a-2.jpg"}, {"id": "3a-3", "n": 19, "sec": "3a", "secTitle": "", "start": 243.22, "dur": 10.22, "kind": "A single paper figure with a wheelbarrow at the foot of the heap. At \"five tons\", a stack of white blocks beside him grows to \"5 TONS · EVER", "line": "five tons of guano a day. That's about the weight of an elephant. Every day, Sundays included. Overseers walked the heaps with heavy whips.", "clip": "v1/clips/3a-3.mp4", "poster": "v1/posters/3a-3.jpg"}, {"id": "3a-4", "n": 20, "sec": "3a", "secTitle": "", "start": 253.44, "dur": 11.64, "kind": "Paper portrait sketch, no photo: a big man with a red moustache, label \"'KOSSUTH' (AS PECK DESCRIBED HIM)\". At \"pitied\", the figure turns aw", "line": "The superintendent of the middle island called himself \"Kossuth\". Peck noticed his overgrown red moustache, and that he liked to say he pitied the workers. Then he gave them more than they could do.", "clip": "v1/clips/3a-4.mp4", "poster": "v1/posters/3a-4.jpg"}, {"id": "3a-5", "n": 21, "sec": "3a", "secTitle": "", "start": 265.08, "dur": 10.38, "kind": "Quote card: \"Almost every week some of them commit suicide by throwing themselves from the cliff.\" — G. W. Peck, 1854. At \"more than sixty\",", "line": "Peck wrote: \"Almost every week some of them commit suicide by throwing themselves from the cliff.\" A superintendent told him more than sixty had died that way in two years.", "clip": "v1/clips/3a-5.mp4", "poster": "v1/posters/3a-5.jpg"}, {"id": "3a-6", "n": 22, "sec": "3a", "secTitle": "", "start": 275.46, "dur": 9.95, "kind": "The quote card LIFTS off. Empty white heap under a hard sun. Nothing moves.", "line": "He found one drowned worker lying in the sun, his face covered with flies. Peck called it the worst and most cruel slavery he knew.", "clip": "v1/clips/3a-6.mp4", "poster": "v1/posters/3a-6.jpg"}, {"id": "3b-1", "n": 23, "sec": "3b", "secTitle": "", "start": 285.41, "dur": 21.77, "kind": "Navy ocean. DATE: 1862–1863. REASON: 1. A wide Pacific map; paper ships sail west from Peru to a small island marked RAPA NUI (EASTER ISLAND", "line": "Peru's hunt for labour went further. In 1862 and 1863, Peruvian raiders sailed across the Pacific and seized people from the islands, to work in Peru as forced labour. On Rapa Nui, Easter Island, historians count more than fourteen hundred taken, about a third of everyone who lived there.", "clip": "v1/clips/3b-1.mp4", "poster": "v1/posters/3b-1.jpg"}, {"id": "3b-2", "n": 24, "sec": "3b", "secTitle": "", "start": 307.18, "dur": 15.68, "kind": "One ship sails back east to Rapa Nui with a handful of figures. At \"smallpox\", small red dots spread across the island. At \"a hundred and el", "line": "When Peru sent survivors home, only a handful lived to land, about fifteen by one count. They carried smallpox. By 1870, by one count, about a hundred and eleven people were left on the island.", "clip": "v1/clips/3b-2.mp4", "poster": "v1/posters/3b-2.jpg"}, {"id": "3b-3", "n": 25, "sec": "3b", "secTitle": "", "start": 322.86, "dur": 10.34, "kind": "The map pans north to the United States. A paper farm in Virginia; a farmer holding a small sack marked PERUVIAN GUANO and a bill with a hig", "line": "Far to the north, in the United States, farmers were angry about guano for a different reason. They were paying too much for it.", "clip": "v1/clips/3b-3.mp4", "poster": "v1/posters/3b-3.jpg"}, {"id": "4a-1", "n": 26, "sec": "4a", "secTitle": "", "start": 333.2, "dur": 14.16, "kind": "Ledger paper. DATE: WASHINGTON, 1850. REASON: 2. Portrait card: Millard Fillmore. At \"duty of the Government\", a quote card: \"it is the duty", "line": "Back in 1850, American farmers wanted Peru's guano too. That December, President Millard Fillmore told Congress it was \"the duty of the Government\" to get guano into the country \"at a reasonable price\".", "clip": "v1/clips/4a-1.mp4", "poster": "v1/posters/4a-1.jpg"}, {"id": "4a-2", "n": 27, "sec": "4a", "secTitle": "", "start": 347.36, "dur": 15.62, "kind": "Portrait card: Daniel Webster. A paper map of Peru's coast; a small island group labelled LOBOS ISLANDS. At \"might well have discovered\", a ", "line": "His Secretary of State tried a shortcut. An American, he argued, \"might well have discovered\" Peru's Lobos Islands, so Americans could take the guano there. Peru protested, and by August 1852 Washington had backed down.", "clip": "v1/clips/4a-2.mp4", "poster": "v1/posters/4a-2.jpg"}, {"id": "4a-3", "n": 28, "sec": "4a", "secTitle": "", "start": 362.98, "dur": 18.33, "kind": "DATE: 18 AUGUST 1856. A long ledger scroll unrolls: \"GUANO ISLANDS ACT · 18 AUGUST 1856\". At \"any island, rock or key\", the words highlight ", "line": "So Congress tried another way. On the eighteenth of August 1856, it passed the Guano Islands Act. If an American found guano on any island, rock or key that no other government held, and took peaceful possession, the President could treat that island as belonging to the United States.", "clip": "v1/clips/4a-3.mp4", "poster": "v1/posters/4a-3.jpg"}, {"id": "4b-1", "n": 29, "sec": "4b", "secTitle": "", "start": 381.31, "dur": 9.17, "kind": "Ledger. DATE: 1856. REASON: 2. Three lines of the Act appear as stamped clauses, one on each beat: \"SOLD ONLY TO U.S. CITIZENS\" · \"MAX $8 A ", "line": "The guano could be sold only to Americans, at no more than eight dollars a ton. And the army and navy could be sent to protect whoever found it.", "clip": "v1/clips/4b-1.mp4", "poster": "v1/posters/4b-1.jpg"}, {"id": "4b-2", "n": 30, "sec": "4b", "secTitle": "", "start": 390.48, "dur": 10.86, "kind": "The three clauses LIFT off. A fourth clause rises alone and holds, plain serif: \"Nothing … shall be construed as obliging the United States ", "line": "One last line said something else. Nothing in the law obliged the United States to keep the islands \"after the guano shall have been removed\". Remember that line.", "clip": "v1/clips/4b-2.mp4", "poster": "v1/posters/4b-2.jpg"}, {"id": "4b-3", "n": 31, "sec": "4b", "secTitle": "", "start": 401.34, "dur": 14.42, "kind": "Navy ocean. A Pacific map; paper flags pop up on dots one at a time with their dates: BAKER 1856 · JARVIS 1856 · HOWLAND 1857 · JOHNSTON 185", "line": "Within months, Americans were claiming rocks across the Pacific: Baker and Jarvis first, then Howland. Over the years, Americans claimed around a hundred islands. Most were later dropped or handed over. A few were kept.", "clip": "v1/clips/4b-3.mp4", "poster": "v1/posters/4b-3.jpg"}, {"id": "4b-4", "n": 32, "sec": "4b", "secTitle": "", "start": 415.76, "dur": 7.02, "kind": "Back to the Chinchas, bright day. Ships crowd the anchorage. The budget gauge (≈80%, gold) sits in a corner. Hope spot: the music lifts.", "line": "The guano age looked like it would last for ever. Peru had its mountains. America had its rocks.", "clip": "v1/clips/4b-4.mp4", "poster": "v1/posters/4b-4.jpg"}, {"id": "4b-5", "n": 33, "sec": "4b", "secTitle": "", "start": 422.78, "dur": 22.94, "kind": "DATE: APRIL 1864. A row of paper Spanish warships slides in around the Chinchas; a red and gold Spanish flag rises on the heaps. At \"Valpara", "line": "But in April 1864, a Spanish fleet sailed in and seized the Chincha Islands, the treasure that paid most of Peru's bills. The fight that followed spread down the coast. In 1866 Spanish warships shelled Valparaíso, in Chile, and attacked Callao, Peru's port.", "clip": "v1/clips/4b-5.mp4", "poster": "v1/posters/4b-5.jpg"}, {"id": "4b-6", "n": 34, "sec": "4b", "secTitle": "", "start": 445.72, "dur": 21.17, "kind": "Quote card: \"would prefer to see its squadron sunk in the Pacific than see it return dishonoured to Spain\" — Admiral Casto Méndez Núñez, 186", "line": "An American commodore protested before Valparaíso. The Spanish admiral answered that his government would rather see its squadron \"sunk in the Pacific\" than see it come home dishonoured. Peru's fight was over whole islands. America's would be over one small rock.", "clip": "v1/clips/4b-6.mp4", "poster": "v1/posters/4b-6.jpg"}, {"id": "5a-1", "n": 35, "sec": "5a", "secTitle": "", "start": 466.89, "dur": 16.35, "kind": "Dark slate. DATE: NAVASSA ISLAND, 1889. REASON: 3. A Caribbean map: Jamaica, Cuba, Haiti; a small island between them labelled NAVASSA · ≈ 3", "line": "Now the Caribbean. Navassa is a small rock between Jamaica and Haiti. An American claimed its guano in 1857. Haiti sent warships to stop the digging, but the United States declared the island its own.", "clip": "v1/clips/5a-1.mp4", "poster": "v1/posters/5a-1.jpg"}, {"id": "5a-2", "n": 36, "sec": "5a", "secTitle": "", "start": 483.24, "dur": 15.32, "kind": "A paper company sign: NAVASSA PHOSPHATE COMPANY · BALTIMORE. Rows of Black workers with picks, a few white managers above them on a ledge. A", "line": "By 1889, a Baltimore company was mining it, with Black workers from Baltimore under white managers. As the President later admitted, the men had no access to \"any public officer or tribunal\" to protect them.", "clip": "v1/clips/5a-2.mp4", "poster": "v1/posters/5a-2.jpg"}, {"id": "5a-3", "n": 37, "sec": "5a", "secTitle": "", "start": 498.56, "dur": 10.12, "kind": "DATE: 14 SEPTEMBER 1889. The ledge goes dark. Five small white paper markers fall. No figures shown fighting.", "line": "On the fourteenth of September 1889, the workers rose against their overseers. By the end, five white men were dead.", "clip": "v1/clips/5a-3.mp4", "poster": "v1/posters/5a-3.jpg"}, {"id": "5a-4", "n": 38, "sec": "5a", "secTitle": "", "start": 508.68, "dur": 11.31, "kind": "Ledger. DATE: BALTIMORE, 1889. A paper courtroom. At \"forty-three\", a row of 43 small figures; three of them step forward with names: GEORGE", "line": "Back in Baltimore, forty-three men were charged. Three were sentenced to hang: George Key, Henry Jones and Edward Smith.", "clip": "v1/clips/5a-4.mp4", "poster": "v1/posters/5a-4.jpg"}, {"id": "5b-1", "n": 39, "sec": "5b", "secTitle": "", "start": 519.99, "dur": 13.23, "kind": "Ledger. DATE: 1890. REASON: 3. A paper badge for the Order of Galilean Fishermen. At \"Everett Waring\", a portrait-style sketch label \"EVERET", "line": "Black organisations in Baltimore raised money for their defence. The case went all the way to the Supreme Court, argued for Henry Jones by Everett Waring, the first Black lawyer ever to argue a case there.", "clip": "v1/clips/5b-1.mp4", "poster": "v1/posters/5b-1.jpg"}, {"id": "5b-2", "n": 40, "sec": "5b", "secTitle": "", "start": 533.22, "dur": 15.32, "kind": "The Supreme Court building as a paper facade. Over it, the question in serif: \"Is a guano island America?\". At \"unanimous\", nine small paper", "line": "It came down to one question. Was a guano rock, claimed by a private citizen, really part of the United States? On the twenty-fourth of November 1890, the Court answered, unanimously. It was.", "clip": "v1/clips/5b-2.mp4", "poster": "v1/posters/5b-2.jpg"}, {"id": "5b-3", "n": 41, "sec": "5b", "secTitle": "", "start": 548.54, "dur": 10.76, "kind": "Quote card: \"Who is the sovereign, de jure or de facto, of a territory, is not a judicial, but a political, question.\" — Justice Horace Gray", "line": "Who owns a territory, the Court said, is \"not a judicial, but a political, question\". If the President said the island was American, it was American.", "clip": "v1/clips/5b-3.mp4", "poster": "v1/posters/5b-3.jpg"}, {"id": "5b-4", "n": 42, "sec": "5b", "secTitle": "", "start": 559.3, "dur": 15.28, "kind": "Portrait card: Benjamin Harrison. The three nooses over KEY, JONES, SMITH fade out; a small stamp \"COMMUTED\" lands on each. Quote card: \"ine", "line": "President Benjamin Harrison spared the three men from hanging, though they stayed in prison. He told Congress it was \"inexcusable\" that American workers had been left with no one to turn to. The law itself stood.", "clip": "v1/clips/5b-4.mp4", "poster": "v1/posters/5b-4.jpg"}, {"id": "6a-1", "n": 43, "sec": "6a", "secTitle": "", "start": 574.58, "dur": 19.22, "kind": "Navy ocean. DATE: CHINCHA ISLANDS, 1870s. REASON: 4. The white heaps from 2a shrink layer by layer down to bare grey rock. At \"five hundred ", "line": "Back in Peru, the government was borrowing as if the mountains would never end. In 1869 it shipped about five hundred and seventy-five thousand tons of guano. Four years later, exports had fallen by more than a third. The Chincha mountains were almost gone.", "clip": "v1/clips/6a-1.mp4", "poster": "v1/posters/6a-1.jpg"}, {"id": "6a-2", "n": 44, "sec": "6a", "secTitle": "", "start": 593.8, "dur": 13.72, "kind": "Ledger. The budget gauge from 2b reappears at ≈80%. At \"against guano\", paper IOU slips pile up beside it. At \"defaulted\", the gauge drains ", "line": "Peru had borrowed against guano still in the ground. By 1872, nearly all its guano money went on interest. Within a few years, Peru could not pay at all. It defaulted on its debts.", "clip": "v1/clips/6a-2.mp4", "poster": "v1/posters/6a-2.jpg"}, {"id": "6a-3", "n": 45, "sec": "6a", "secTitle": "", "start": 607.52, "dur": 12.84, "kind": "A paper map of the Atacama desert; white nitrate crystals. At \"war\", red arrows between Chile and Peru–Bolivia, DATE: 1879–1884; at \"Chile w", "line": "The world turned to another fertiliser, nitrate from the Atacama desert. In 1879, Chile went to war with Peru and Bolivia, largely over it. Chile won.", "clip": "v1/clips/6a-3.mp4", "poster": "v1/posters/6a-3.jpg"}, {"id": "6b-1", "n": 46, "sec": "6b", "secTitle": "", "start": 620.36, "dur": 14.2, "kind": "Cream. DATE: 2 JULY 1909. REASON: 4. A paper laboratory bench, a tall steel tube with gauges. At \"out of thin air\", gold N tokens are drawn ", "line": "On the second of July, 1909, in a German laboratory, the chemist Fritz Haber showed a machine that made ammonia, the nitrogen plants need, out of thin air. Four years later, it was running in a factory.", "clip": "v1/clips/6b-1.mp4", "poster": "v1/posters/6b-1.jpg"}, {"id": "6b-2", "n": 47, "sec": "6b", "secTitle": "", "start": 634.56, "dur": 7.68, "kind": "A paper globe with small figures around it; half of them light up gold. Label \"≈ HALF OF HUMANITY · FED BY NITROGEN FROM THE AIR\".", "line": "About half the people alive today are fed by nitrogen pulled from the air. The world no longer needed the mountains.", "clip": "v1/clips/6b-2.mp4", "poster": "v1/posters/6b-2.jpg"}, {"id": "6b-3", "n": 48, "sec": "6b", "secTitle": "", "start": 642.24, "dur": 11.14, "kind": "Navy ocean. DATE: 1935. Back to the tiny flat island from 1a, bare, no flag. At \"Remember\", the fourth clause from 4b floats back in, faint:", "line": "Which brings us back to Howland. Its guano diggers had left decades before. Remember the line in the law: the United States did not have to keep an island once the guano was gone.", "clip": "v1/clips/6b-3.mp4", "poster": "v1/posters/6b-3.jpg"}, {"id": "6b-4", "n": 49, "sec": "6b", "secTitle": "", "start": 653.38, "dur": 18.16, "kind": "The coast guard cutter ITASCA lands four small paper figures. At \"cleared the runway\", the runway from 1a is drawn in by hand. At \"Twenty-ei", "line": "It kept it anyway. In 1935, the government began landing young Hawaiian men to live there, so the island stayed held. They cleared the runway. It was named after their leader. Twenty-eight years after Haber's machine, to the day, that runway waited for Amelia Earhart.", "clip": "v1/clips/6b-4.mp4", "poster": "v1/posters/6b-4.jpg"}, {"id": "6b-5", "n": 50, "sec": "6b", "secTitle": "", "start": 671.54, "dur": 10.42, "kind": "DATE: 8 DECEMBER 1941. Two small paper figures on the island, named RICHARD WHALEY · JOSEPH KELIʻIHANANUI. At \"killed\", they fade. Calm hold", "line": "The day after Pearl Harbor, Japanese bombers struck Howland. Two of the young colonists, Richard Whaley and Joseph Keliʻihananui, were killed.", "clip": "v1/clips/6b-5.mp4", "poster": "v1/posters/6b-5.jpg"}, {"id": "6c-1", "n": 51, "sec": "6c", "secTitle": "", "start": 681.96, "dur": 29.78, "kind": "Navy ocean. DATE: TODAY. REASON: -1. Three faint paper images in a row: a wheelbarrow on a white heap, a ship off Rapa Nui, the Navassa ledg", "line": "The guano age cost the diggers of the Chinchas and the men of Navassa. Peru's hunt for labour cost the people of Rapa Nui. And it left America its rocks. Today the United States still holds Baker, Howland, Jarvis, Johnston, Kingman Reef and Navassa, all first claimed under the 1856 law about guano. Johnston became a nuclear test site and stored chemical weapons. The others are wildlife refuges now. Haiti still says Navassa is Haitian.", "clip": "v1/clips/6c-1.mp4", "poster": "v1/posters/6c-1.jpg"}, {"id": "6c-2", "n": 52, "sec": "6c", "secTitle": "", "start": 711.74, "dur": 10.62, "kind": "Navy ocean, dawn. DATE: PERU, TODAY. A paper island with a few workers bagging guano; small sacks marked AGRO RURAL. At \"twenty thousand ton", "line": "And in Peru, workers still harvest guano on the islands, about twenty thousand tons a year, sold cheaply to small farmers.", "clip": "v1/clips/6c-2.mp4", "poster": "v1/posters/6c-2.jpg"}, {"id": "6c-3", "n": 53, "sec": "6c", "secTitle": "", "start": 722.36, "dur": 13.77, "kind": "The Pacific map pulls in to Howland: seabirds settle across it; at \"still on the books\", the ledger card from 1a returns, small, in a corner", "line": "Far out in the Pacific, the island America claimed for bird droppings belongs to the birds again. The law that claimed it is still on the books.", "clip": "v1/clips/6c-3.mp4", "poster": "v1/posters/6c-3.jpg"}], "collection": "notes-v1", "prev": ""};
+const prevBy = {};       // this version's shot id -> earlier notes that point at it
+const $ = (s, el = document) => el.querySelector(s);
+const tc = t => { const m = Math.floor(t / 60), s = t - m * 60; return m + ":" + s.toFixed(1).padStart(4, "0"); };
+const docs = {};          // shot id -> stored doc body
+const rowsById = {};
+let db = null, canWrite = true, filter = "all", dictating = false;
+function pauseAll() { document.querySelectorAll("video").forEach(v => v.pause()); }
+
+document.title = DATA.title + " review";
+$("#h1").innerHTML = "";
+$("#h1").append(DATA.title + " ", Object.assign(document.createElement("em"), { textContent: "clip review" }));
+const meta = $("#meta");
+meta.append(`${DATA.shots.length} shots · ${tc(DATA.total)} · type a note beside any clip; it saves by itself`);
+if (DATA.drive) { const a = document.createElement("a"); a.href = DATA.drive; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Full-quality cut on Google Drive"; meta.append(a); }
+
+function status(msg, bad) { const s = $("#status"); s.textContent = msg; s.classList.toggle("bad", !!bad); }
+
+let lastSec = null;
+const list = $("#list");
+DATA.shots.forEach((s, i) => {
+  if (s.sec !== lastSec) {
+    lastSec = s.sec;
+    const h = document.createElement("h2"); h.className = "sec";
+    h.append(Object.assign(document.createElement("span"), { textContent: "Section " + s.sec }), s.secTitle);
+    list.append(h);
+  }
+  const row = document.createElement("article"); row.className = "shot"; row.id = s.id;
+  row.innerHTML = `
+    <div class="clip">
+      <video controls preload="none" playsinline poster="${s.poster}" src="${s.clip}"></video>
+      <div class="tag"><span class="id"></span><span class="tc"></span><span class="kind"></span></div>
+      <p class="line"></p>
+    </div>
+    <div class="note">
+      <textarea id="note-${s.id}" placeholder="What should change in this shot? Script, image, marks, motion, sound, timing…"></textarea>
+      <div class="foot"><span class="saved"></span><span class="state"></span><button type="button" class="mic" hidden>Dictate</button></div>
+      <p class="partial" hidden></p>
+      <p class="reply" hidden></p>
+      <details class="hist" hidden><summary></summary><div class="hlist"></div></details>
+    </div>`;
+  $(".id", row).textContent = "Shot " + s.n + " · " + s.id;
+  $(".tc", row).textContent = tc(s.start) + " – " + tc(s.start + s.dur);
+  $(".kind", row).textContent = s.kind;
+  $(".line", row).textContent = s.line;
+  const ta = $("textarea", row);
+  let timer = null;
+  ta.addEventListener("focus", pauseAll);
+  ta.addEventListener("input", () => { $(".saved", row).textContent = "typing…"; clearTimeout(timer); timer = setTimeout(() => save(s, row), 1200); });
+  ta.addEventListener("blur", () => { if (timer) { clearTimeout(timer); timer = null; save(s, row); } });
+  const v = $("video", row);
+  v.addEventListener("play", () => { document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); }); document.querySelectorAll(".shot.playing").forEach(r => r.classList.remove("playing")); row.classList.add("playing"); });
+  v.addEventListener("ended", () => {
+    row.classList.remove("playing");
+    // Reason: never move on while a note is being typed or dictated.
+    if (!$("#auto").checked || (document.activeElement && document.activeElement.tagName === "TEXTAREA") || dictating) return;
+    let j = i + 1; while (j < DATA.shots.length && rowsById[DATA.shots[j].id].hidden) j++;
+    if (j >= DATA.shots.length) return;
+    const next = rowsById[DATA.shots[j].id];
+    next.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    $("video", next).play().catch(() => {});
+  });
+  rowsById[s.id] = row;
+  list.append(row);
+});
+
+
+const pending = {}, inflight = {};
+async function save(s, row) {
+  if (!db || !canWrite) { $(".saved", row).textContent = db ? "read-only" : "not saved: notes store unavailable"; return; }
+  const body = { shot: s.id, n: s.n, tc: tc(s.start), text: $("textarea", row).value };
+  const old = docs[s.id];
+  if (old && old.text === body.text) { $(".saved", row).textContent = old.updatedAt ? "saved" : ""; return; }
+  if (inflight[s.id]) { pending[s.id] = true; return; }
+  inflight[s.id] = true;
+  body.updatedAt = new Date().toISOString();
+  body.status = body.text.trim() ? (old && old.status === "done" && old.text === body.text ? "done" : "open") : "empty";
+  $(".saved", row).textContent = "saving…";
+  try {
+    const ref = db.collection(DATA.collection || "notes").doc(s.id);
+    if (old) await ref.update(body); else await ref.set(body);
+    docs[s.id] = { ...(old || {}), ...body };
+    $(".saved", row).textContent = "saved " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    paint(s.id);
+  } catch (e) {
+    if (e && e.code === "invalid_argument" && !old) { canWrite = false; status("You can read these notes but not write them.", true); }
+    $(".saved", row).textContent = "not saved (" + (e && e.code || "error") + ")";
+  } finally {
+    inflight[s.id] = false;
+    if (pending[s.id]) { pending[s.id] = false; save(s, row); }
+  }
+}
+
+function paint(id) {
+  const row = rowsById[id], d = docs[id];
+  if (!row) return;
+  const ta = $("textarea", row);
+  if (d && document.activeElement !== ta && !inflight[id]) {
+    ta.value = d.text || "";
+  }
+  const st = $(".state", row);
+  st.textContent = ""; st.className = "state";
+  if (d && (d.status === "open" || d.status === "done")) { st.textContent = d.status === "done" ? "done" : "open"; st.className = "state pill " + d.status; }
+  const rep = $(".reply", row);
+  if (d && d.reply) { rep.hidden = false; rep.innerHTML = ""; rep.append(Object.assign(document.createElement("b"), { textContent: "Claude: " }), d.reply); } else rep.hidden = true;
+  applyFilter();
+}
+
+function hasNote(id) { const d = docs[id]; return d && (d.text || "").trim(); }
+function applyFilter() {
+  let noted = 0, open = 0;
+  DATA.shots.forEach(s => {
+    const n = hasNote(s.id), o = n && docs[s.id].status !== "done";
+    if (n) noted++; if (o) open++;
+    rowsById[s.id].hidden = filter === "noted" ? !n : filter === "open" ? !o : false;
+  });
+  document.querySelectorAll("h2.sec").forEach(h => {
+    let el = h.nextElementSibling, any = false;
+    while (el && el.tagName !== "H2") { if (!el.hidden) any = true; el = el.nextElementSibling; }
+    h.hidden = !any;
+  });
+  $("#count").innerHTML = "";
+  $("#count").append("Notes: ", Object.assign(document.createElement("b"), { textContent: open + " open" }), " · " + (noted - open) + " done");
+}
+["all", "noted", "open"].forEach(f => $("#f-" + f).addEventListener("click", () => {
+  filter = f; ["all", "noted", "open"].forEach(g => $("#f-" + g).setAttribute("aria-pressed", g === f ? "true" : "false")); applyFilter();
+}));
+applyFilter();
+
+// ---- Dictate button on every box: Claude's own speech-to-text, a fallback for outside dictation tools ----
+(async () => {
+  let dict = null;
+  try { dict = window.claude ? await window.claude.use("dictation") : null; } catch { dict = null; }
+  if (!dict) return;
+  let target = null;   // the row being dictated into
+  document.querySelectorAll(".mic").forEach(b => b.hidden = false);
+  dict.onPartial(({ text }) => { if (!target) return; const p = $(".partial", target); p.hidden = !text; p.textContent = text; });
+  dict.onFinal(({ text }) => {
+    if (!text || !target) return;
+    const ta = $("textarea", target), sep = ta.value && !/\s$/.test(ta.value) ? " " : "";
+    ta.value = ta.value + sep + text.trim();
+    ta.dispatchEvent(new Event("input"));
+    $(".partial", target).hidden = true;
+  });
+  dict.onState(({ state, reason }) => {
+    dictating = state !== "idle";
+    document.querySelectorAll(".mic").forEach(b => { const on = dictating && target && b.closest(".shot") === target; b.textContent = on ? "Stop" : "Dictate"; b.classList.toggle("rec", on); });
+    if (state === "idle") {
+      if (target) { $(".partial", target).hidden = true; $("textarea", target).dispatchEvent(new Event("blur")); }
+      target = null;
+      if (reason === "not_granted" || reason === "unavailable") document.querySelectorAll(".mic").forEach(b => b.hidden = true);
+    }
+  });
+  document.querySelectorAll(".mic").forEach(b => b.addEventListener("click", () => {
+    if (dictating) { dict.stop().catch(() => {}); return; }
+    pauseAll(); target = b.closest(".shot");
+    dict.start().catch(() => {});
+  }));
+})();
+
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) { status("Notes store unavailable here: open this page on claude.ai, signed in, to save notes.", true); return; }
+  const loading = setTimeout(() => status("Notes store not answering yet; notes typed now may not save.", true), 10000);
+  db.collection(DATA.collection || "notes").onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(loading); status("Notes save automatically"); }
+    snap.docChanges().forEach(ch => {
+      if (ch.type === "removed") delete docs[ch.doc.id]; else docs[ch.doc.id] = ch.doc.data();
+      paint(ch.doc.id);
+    });
+  }, e => { clearTimeout(loading); status("Notes store stopped (" + e.code + "). Reload the page.", true); });
+  // Earlier round's notes sit under the shot they now belong to, folded: a note's `next` lists this version's shot ids.
+  if (DATA.prev) db.collection(DATA.prev).onSnapshot(snap => {
+    Object.keys(prevBy).forEach(k => delete prevBy[k]);
+    snap.docs.map(d => d.data()).filter(d => (d.text || "").trim()).forEach(d => {
+      (Array.isArray(d.next) && d.next.length ? d.next : [d.shot]).forEach(id => { if (rowsById[id]) (prevBy[id] = prevBy[id] || []).push(d); });
+    });
+    DATA.shots.forEach(s => {
+      const box = $(".hist", rowsById[s.id]), ps = prevBy[s.id] || [];
+      box.hidden = ps.length === 0;
+      if (!ps.length) return;
+      const done = ps.filter(d => d.status === "done").length;
+      $("summary", box).textContent = "Last round: " + ps.length + (ps.length === 1 ? " note" : " notes") + " · " + (done === ps.length ? "all changed" : (ps.length - done) + " still open");
+      const hl = $(".hlist", box); hl.innerHTML = "";
+      ps.sort((x, y) => (x.n || 0) - (y.n || 0)).forEach(d => {
+        const w = document.createElement("div"); w.className = "h";
+        const q = document.createElement("p"); q.className = "q";
+        q.append(Object.assign(document.createElement("b"), { textContent: "You said (old shot " + d.n + "): " }), d.text);
+        const r = document.createElement("p"); r.className = "reply";
+        r.append(Object.assign(document.createElement("b"), { textContent: "What changed: " }), d.reply || "Not changed yet.");
+        w.append(q, r); hl.append(w);
+      });
+    });
+  }, () => {});
+  try {
+    const user = window.claude ? await window.claude.use("user") : null;
+    const w = user && user.can ? await user.can("data.write") : null;
+    if (w === false) { canWrite = false; document.querySelectorAll("textarea").forEach(t => t.disabled = true); status("You can read these notes but not write them."); }
+  } catch {}
+})();
+</script>
