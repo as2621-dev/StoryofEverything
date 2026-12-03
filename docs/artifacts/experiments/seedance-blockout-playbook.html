@@ -1,0 +1,209 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Seedance Blockout Playbook</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Archivo:wght@600;800&display=swap">
+<style>
+/* Layout: single reading column, clay-grey ground; Blender's orange as the one accent; evidence shown as chips */
+:root{
+  --bg:#eeedeb; --panel:#f8f7f5; --fg:#1d1f22; --muted:#5d6168; --rule:#d3d1cd;
+  --accent:#d0661c; --ok:#2f7d4f; --bad:#b3372e; --warn:#a2700d;
+  --display:"Archivo",system-ui,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1b1c1e; --panel:#242629; --fg:#e7e6e3; --muted:#a3a6ab; --rule:#3a3c40;
+  --accent:#f08a3e; --ok:#6cc58f; --bad:#ef7a70; --warn:#e0b24f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1b1c1e; --panel:#242629; --fg:#e7e6e3; --muted:#a3a6ab; --rule:#3a3c40;
+  --accent:#f08a3e; --ok:#6cc58f; --bad:#ef7a70; --warn:#e0b24f; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+main{max-width:46rem;margin:0 auto;display:flex;flex-direction:column;gap:2.4rem}
+h1{font:800 clamp(2rem,6vw,3rem)/1.05 var(--display);margin:0;text-wrap:balance;letter-spacing:-.01em}
+h2{font:600 1.35rem/1.2 var(--display);margin:0 0 .8rem;text-wrap:balance}
+h3{font:600 1rem/1.3 var(--body);margin:1.2rem 0 .4rem}
+p,li{max-width:65ch} ul,ol{padding-left:1.2rem;margin:.4rem 0} li{margin:.3rem 0}
+.eyebrow{font:500 .75rem var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--accent)}
+.lede{color:var(--muted);font-size:1.08rem;margin:.8rem 0 0}
+code,pre{font-family:var(--mono);font-size:.86em}
+code{background:var(--panel);padding:.1em .35em;border-radius:3px;border:1px solid var(--rule)}
+pre{background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--accent);padding:1rem;overflow-x:auto;white-space:pre-wrap;margin:.6rem 0;line-height:1.5}
+.tldr{background:var(--panel);border:1px solid var(--rule);padding:1.2rem 1.4rem;border-radius:6px}
+.tldr ol{margin:0}
+.ev{font:500 .68rem var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:.1em .45em;border-radius:3px;border:1px solid currentColor;white-space:nowrap;vertical-align:.1em}
+.ev.s{color:var(--ok)} .ev.m{color:var(--warn)} .ev.w{color:var(--bad)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.cols>div{min-width:0}
+@media (max-width:640px){.cols{grid-template-columns:1fr}}
+.good h3{color:var(--ok)} .badc h3{color:var(--bad)}
+.tbl{overflow-x:auto} table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font:500 .75rem var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.note{color:var(--muted);font-size:.9rem}
+a{color:var(--accent)} a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+section{border-top:1px solid var(--rule);padding-top:1.6rem}
+</style>
+<main>
+<header>
+  <div class="eyebrow">Research · 24 Nov 2026 · 3 agents</div>
+  <h1>Seedance 2.5 with a Blender blockout</h1>
+  <p class="lede">How to use a grey-box Blender animation as the reference video for Seedance 2.5: what it copies, what it ignores, how to render the blockout, and how to word the prompt. Based on official docs (BytePlus, Higgsfield, ElevenLabs, fal) plus creator write-ups. Hard tests are scarce, so chips mark how strong each claim is.</p>
+  <p class="note"><span class="ev s">Strong</span> 4+ sources or official docs · <span class="ev m">Medium</span> 2–3 sources · <span class="ev w">Thin</span> one source or inferred</p>
+</header>
+
+<div class="tldr">
+<h2>The short version</h2>
+<ol>
+<li>The blockout carries <b>camera path, framing, lens, placement, entrance order and timing</b>. The look comes from a styled still and image references, never from the clay. <span class="ev s">Strong</span></li>
+<li>Render crude: beveled grey primitives, capsules for people, no textures, no overlays, Workbench, 720p, 24 fps, H.264, the exact output aspect ratio. <span class="ev s">Strong</span></li>
+<li>One camera move per shot, 3–8 s, eased, first frame shows every key element, end on a short hold. <span class="ev s">Strong</span></li>
+<li>Prompt: give each reference one job, say "do not use its appearance", map each grey stand-in to what it becomes, and <b>don't describe the camera in words</b>. <span class="ev s">Official (Higgsfield)</span></li>
+<li>Expect approximate, not frame-exact, motion and 3–5 takes per usable shot. Draft at 480p. <span class="ev m">Medium</span></li>
+<li><b>Our code does not use reference video yet.</b> <code>gen.py</code> sends only start/end images and <code>eleven_media.py</code> only start/end frames. Higgsfield is the route that allows a start still and a blockout together.</li>
+</ol>
+</div>
+
+<section>
+<h2>What the blockout transfers</h2>
+<div class="cols">
+<div class="good"><h3>Carries over</h3>
+<ul>
+<li>Camera position, path, direction and speed <span class="ev s">Strong</span></li>
+<li>Framing and focal length <span class="ev s">Strong</span></li>
+<li>Where each stand-in stands, paths, entrance and exit order <span class="ev m">Medium</span></li>
+<li>Action timing and beats <span class="ev m">Medium</span></li>
+<li>Lighting changes and cut positions (coarse blockout, per Higgsfield) <span class="ev w">Official, untested</span></li>
+<li>One blockout reskinned into several styles <span class="ev m">Medium</span></li>
+</ul></div>
+<div class="badc"><h3>Does not, or should not</h3>
+<ul>
+<li>Appearance, materials, scene: these must come from the prompt and images</li>
+<li>Identity: bind each stand-in to its own image</li>
+<li>Frame-exact sync: takes drift in timing, position and framing <span class="ev m">Medium</span></li>
+<li>Natural limb motion from a jointed mannequin: it copies the stiffness <span class="ev m">Medium</span></li>
+<li>Cuts inside one generation are unreliable: one generation per shot</li>
+</ul></div>
+</div>
+</section>
+
+<section>
+<h2>Failures and fixes</h2>
+<div class="tbl"><table>
+<tr><th>Failure</th><th>Fix</th><th>Evidence</th></tr>
+<tr><td>CG detail or style leaks into the output</td><td>Simplify to proxy blocks; strong style still; "Do not use its blockout appearance, materials, or scene"</td><td><span class="ev s">Strong</span></td></tr>
+<tr><td>Grey look copied</td><td>Same fixes. Reported by creators, but no source shows actual grey output</td><td><span class="ev w">Disputed</span></td></tr>
+<tr><td>Grids, axes, motion paths, camera cones appear as objects</td><td>Render, never screen-grab the viewport; hide all overlays</td><td><span class="ev s">Official</span></td></tr>
+<tr><td>Robotic walk, sliding feet</td><td>Limbless capsules with a small step bob; rig only when the limb action matters, and then describe it per body part</td><td><span class="ev m">Medium</span></td></tr>
+<tr><td>Extra or missing objects</td><td>State exact counts; "no extra objects"</td><td><span class="ev w">Thin</span></td></tr>
+<tr><td>Invented push-ins or camera changes</td><td>State the motion lock; add "if the text and @Video 1 disagree, the video wins"</td><td><span class="ev w">Thin</span></td></tr>
+<tr><td>Motion slower or flatter than the blockout</td><td>Put the energy back in words ("brisk", "urgent")</td><td><span class="ev w">Thin</span></td></tr>
+<tr><td>Identity blends two faces</td><td>One identity image per character</td><td><span class="ev w">Thin</span></td></tr>
+<tr><td>Output frame follows the reference's aspect, not the one asked for</td><td>Render the blockout in the exact output ratio</td><td><span class="ev m">Medium</span></td></tr>
+</table></div>
+<p class="note"><b>Open question:</b> all grey or flat colour per object? Grey is safest against leaks; colour helps the model tell named objects apart but tends to persist. Settle it with our own A/B test (below).</p>
+</section>
+
+<section>
+<h2>Blockout render spec (our default)</h2>
+<p class="note">Synthesised from the sources; nobody tested this exact combination.</p>
+<div class="tbl"><table>
+<tr><th>Setting</th><th>Value</th></tr>
+<tr><td>Engine</td><td>Workbench, Studio lighting, cavity + soft shadow on, per-object flat greys (0.35–0.8), white ground plane, light-grey world</td></tr>
+<tr><td>Geometry</td><td>Beveled primitives (~0.03). People are capsules or blocks. Every proxy named, each name mapped to an <code>@Image</code> in the prompt</td></tr>
+<tr><td>Camera</td><td>The final lens (35–50 mm default), one move, eased in and out, slow. Key elements all visible in frame 1; last 0.5–1 s held</td></tr>
+<tr><td>Length / fps</td><td>4–8 s (3–5 s safest), 24 fps</td></tr>
+<tr><td>Output</td><td>1280×720 (1080p when generating 1080p) in the exact output ratio (1080×1920-class for 9:16 shorts), H.264 MP4, yuv420p, CRF ~18</td></tr>
+<tr><td>Never</td><td>Textures, motion blur, overlays, compound or whip moves, mixing a big camera move with a big subject move</td></tr>
+<tr><td>Automation</td><td><code>blender -b base.blend -P make_blockout.py -- shots.json</code>: proxies + camera keys from a shot list, one MP4 per shot</td></tr>
+</table></div>
+</section>
+
+<section>
+<h2>Prompt template</h2>
+<p>From Higgsfield's official Seedance 2.5 guide, plus the creator rules. Tag syntax is <code>@Video 1</code> / <code>@Image 1</code>, numbered by position within each type.</p>
+<pre>@Image 1 is the first frame.
+@Video 1 is a coarse blockout reference. It provides only the camera path,
+subject blocking, entrance order and timing. Do not use its blockout
+appearance, materials, or scene.
+The grey capsule in @Video 1 corresponds to the rider in @Image 2.
+The tall grey box corresponds to the clapboard ranch house.
+Scene: [setting, era, weather, light, mood: the look only].
+0–3 s: [beat]. 3–6 s: [beat].
+Exactly one rider, one house. No extra objects, no text, no signage,
+no grey materials. If the text and @Video 1 disagree, follow @Video 1.</pre>
+<ul>
+<li>Don't restate the camera move: "repeating the motion description may conflict with the reference itself" (Higgsfield).</li>
+<li>Keep it under about 1000 words.</li>
+<li>No real human faces in references (2.5 refuses them). Our illustrated style is fine.</li>
+</ul>
+</section>
+
+<section>
+<h2>Platforms and limits</h2>
+<div class="tbl"><table>
+<tr><th>Route</th><th>Reference video</th><th>With a start still?</th></tr>
+<tr><td>Higgsfield CLI <code>seedance_2_5 --mode omni_reference</code></td><td><code>--video-references</code> (local files upload), plus <code>--image-references</code>, <code>--audio-references</code></td><td><code>--start-image</code> allowed in omni_reference; no documented rule against combining it with a video. <b>Untested</b></td></tr>
+<tr><td>ElevenLabs <code>/v1/flows/video</code></td><td><code>videos[]</code> up to 10, inline ≤25 MB or via <code>/v1/assets</code></td><td><b>No.</b> References can't be combined with start/end frame; pass the still as <code>images[]</code> instead</td></tr>
+<tr><td>BytePlus ModelArk</td><td><code>role: "reference_video"</code>; task type auto/reference/edit/extend</td><td>Yes ("@Image 1 is the first frame")</td></tr>
+<tr><td>fal</td><td><code>video_urls</code> up to 10</td><td>Via image refs</td></tr>
+</table></div>
+<h3>Official limits (BytePlus, Seedance 2.5)</h3>
+<ul>
+<li>Reference video: mp4/mov, H.264/H.265, 24–60 fps, 2–30 s each, ≤30 s total, ≤200 MB, side 300–6000 px, ratio 0.4–2.5.</li>
+<li>Up to 10 videos, 30 images, 10 audio, 50 assets in total (2.0 allowed 3 videos, 15 s).</li>
+<li>Output 4–30 s; 480p / 720p / 1080p / 4k; 9:16 supported.</li>
+<li>Cost (fal): ~$0.22/s at 480p, ~$0.47/s at 720p, ~$1.16/s at 1080p. <b>The reference video's length is billed too.</b> Higgsfield: run <code>higgsfield generate cost</code> with the same flags first.</li>
+</ul>
+</section>
+
+<section>
+<h2>Workflow and the first test</h2>
+<ol>
+<li>Make the styled still for the shot with Nano Banana Pro (same 9:16 frame as the blockout's first frame).</li>
+<li>Block the shot in Blender from the shot list; render the MP4 headless.</li>
+<li>Higgsfield: <code>seedance_2_5 --mode omni_reference --start-image still.png --video blockout.mp4</code> with the template above, 480p draft.</li>
+<li>Budget 3–5 takes; fix framing in Blender, not by re-rolling.</li>
+<li>Upscale the chosen take to 1080p; one generation per shot, cut in the editor.</li>
+</ol>
+<p><b>Proposed A/B test (2–3 shots):</b> grey vs flat-coloured stand-ins, with vs without a start still, on Higgsfield. That settles the colour question and confirms start still + video works there.</p>
+</section>
+
+<section>
+<h2>Added: Rourke's Claude + Blender tutorial</h2>
+<p class="note">From <a href="https://www.youtube.com/watch?v=DU9vZGXkD0Y">"Fable 5.2: Make 3D Animations With Claude and Blender"</a> (18 Nov 2026), the "realism route" chapter at 35:28. One creator, one tested project.</p>
+<ul>
+<li><b>Make the start still from the blockout's own first frame.</b> Export frame 1 of the grey animatic and restyle that image with Nano Banana. The still then matches the blockout's geometry and camera exactly, instead of being a fresh image we try to line up. <span class="ev m">Medium</span></li>
+<li><b>Light the blockout; don't render it flat.</b> "Blender does have understanding of shadows and lighting and depth, which is really key because Seedance understands that too." Put the real key-light direction and cast shadows in the grey render. <span class="ev w">Thin</span></li>
+<li><b>Claude builds the blockout.</b> Claude Code drives Blender from a brief; ffmpeg lets Claude look at its own frames. Our headless <code>bpy</code> pipeline is the same idea.</li>
+<li><b>Gate each stage before animating:</b> one-sentence story with timestamped beats, then a set reference plus a character sheet (all angles, real height stated), then a storyboard sheet of one low-quality test render per shot, then a low-res animatic judged only on timing and camera. They needed 22 frames for 35 s.</li>
+<li><b>Give timecoded notes</b> ("at 18 s X happens, fix it by Y, change nothing else"). It took 22 iterations to lock their animatic.</li>
+<li><b>Keep screens, documents and text in Blender, not Seedance.</b> AI scrambles on-screen text. For us that means maps, letters and labels come from Blender or motion graphics.</li>
+<li><b>Cost:</b> the realism-route 30 s ad cost 1,400 Higgsfield credits. Almost every shot was a Seedance take.</li>
+</ul>
+<p class="note">Render settings (engine, resolution, fps) are not given in the video. The free prompt guide and full Claude chats are at rourkeideas.com/downloads/claude-fable-cgi.</p>
+</section>
+
+<section>
+<h2>Added: Mira AI prompt pack</h2>
+<p class="note">From the "Seedance 2.5 + Blender + Claude" prompt pack (Google Doc, Mira AI). Nine worked prompts for two shots, plus a no-Blender control.</p>
+<ul>
+<li><b>Order is the reverse of Rourke's: the start frame comes first.</b> Make the styled still with an image model, attach it to Claude, and ask for a Blender scene that matches it: "Match the corridor layout, door position, and low angle to the reference frame." Then animate only the camera. Our illustrated style suits this order better, because the still sets the look and the composition and Blender follows it.</li>
+<li><b>The Blender brief is a timestamped camera timeline</b> (0–2 s, 2–4 s, 4–8 s), with rules like "the camera never changes position, it only pans about 180°" and "no fast whips, even during the turn".</li>
+<li><b>The Seedance prompt shape:</b> <code>@Image 1</code> then a scene description, then "Following the motion of <code>@Video 1</code> camera movement reference only," then the beats in words, then "Smooth, deliberate, controlled camera motion throughout. Film grain".</li>
+<li><b>Conflict 1: restating the camera.</b> Mira describes the camera beats in words as well as sending the video. Higgsfield's official guide says repeating the motion may conflict with the reference. Keep the official rule as our default and test Mira's version in the A/B.</li>
+<li><b>Conflict 2: compound moves.</b> Mira's shots (overtake the runner, push through a closing gap, turn 180°) break the "one move per shot" rule. The blockout is what makes such moves possible at all; prompt #7 is the same shot without Blender, as a control. Keep one move per shot for us unless a shot needs more, then test it.</li>
+<li><b>Dialogue works in the same call:</b> a quoted line, placed "early in the shot", while the camera holds on the speaker. Not needed for narrated episodes.</li>
+</ul>
+</section>
+
+<section>
+<h2>Sources</h2>
+<ul class="note">
+<li>Official: <a href="https://docs.byteplus.com/docs/en/modelark/seedance-2-5.md">BytePlus Seedance 2.5</a>, <a href="https://higgsfield.ai/enterprise-help-center/platform/seedance-prompt-guides">Higgsfield prompt guide</a>, <a href="https://elevenlabs.io/docs/eleven-api/guides/how-to/image-and-video/references">ElevenLabs references</a>, <a href="https://dreamina.capcut.com/seedance/seedance-2-5-white-model-reference">Dreamina white model</a>, <a href="https://fal.ai/models/bytedance/seedance-2.5/reference-to-video/llms.txt">fal</a></li>
+<li>Pipelines: <a href="https://fal.ai/blog/from-clay-3d-render-to-a-real-action-short-a-3d-to-ai-pipeline-with-total-control">fal clay-to-action (LTX)</a>, <a href="https://mitte.ai/blog/how-to-use-blender-with-seedance-2">Mitte / Blender + Seedance 2</a>, <a href="https://github.com/DisturbedMediaGroup/seedance-reskin">seedance-reskin</a>, <a href="https://github.com/scenario-labs/skills/issues/275">scenario-labs #275</a></li>
+<li>Guides: <a href="https://cozyclay.org/seedance-camera-control/">cozyclay</a>, <a href="https://pixo.video/blog/seedance-previz-blockout">Pixo</a>, <a href="https://cheerselfai.com/en/usecase/blender-workflow">cheerselfai</a>, <a href="https://www.seeddance.io/blog/seedance-2-5-reference-to-video">seeddance.io</a>, <a href="https://apidog.com/blog/use-seedance-2-0-reference-video">Apidog</a>, <a href="https://akitaonrails.com/en/2026/04/15/seedance-2-0-public-launch-first-impressions/">akitaonrails</a></li>
+<li>No useful Reddit threads were found; most guides are vendor blogs without measured tests.</li>
+</ul>
+</section>
+</main>
+
+</body></html>
