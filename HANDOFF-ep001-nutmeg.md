@@ -7,15 +7,15 @@ Read this first, then continue. Delete it once the new session has taken over.
   - Review page (clips + comment boxes, db notes): https://claude.ai/artifact/BTj3v9hHrBwY2GMLfSLtn7
     (notes collections `notes-v1`…`notes-v5`; v5 page reads `notes-v5`, folds `notes-v4`).
   - Full cut on Drive: https://drive.google.com/file/d/1y1khKbte6m2JUSFzV59ASeMrYQPFuZZi/view
-    (local: `C:\Users\ash\trade-routes\episodes\ep-001-run-and-manhattan\out\ep-001-nutmeg-v5-final.mp4`;
+    (local: `E:\Youtube\Story of Everything\episodes\ep-001-run-and-manhattan\out\ep-001-nutmeg-v5-final.mp4`;
     Drive folder `G:\My Drive\Old Routes`).
 - The channel was renamed from "Old Routes" to **Story of Everything** (wordmark, outro line).
 
 ## Where the work lives
 - The trade-routes workspace (tools, kit, episodes) is merged into THIS repo with its history (2026-11-19),
-  same layout, so the paths below are relative to the repo root. Media, audio and build outputs are git-ignored
-  and exist only on disk in `C:\Users\ash\trade-routes` (renders, narration takes, chapter builds): copy those
-  folders here before running the pipeline from this repo, and keep ONE working copy.
+  same layout, so the paths below are relative to the repo root. Media, audio and build outputs are git-ignored;
+  on 2026-12-02 they were copied from `C:\Users\ash\trade-routes` into this repo's folder on disk
+  (`E:\Youtube\Story of Everything`), which is now the ONE working copy.
   - Episode: `episodes/ep-001-run-and-manhattan/` — `script_annotated.md` (truth: narration + [VISUAL] cues),
     `script.md`, `facts.md`/`facts2.md`, `sections.json` (per section: narrative "chapter"), `cues_timed.json`,
     `audio/` (narration.wav, timeline.json, words.json, mix.wav, onetake/ takes), `build_r5/c1..c8/proj`
@@ -47,4 +47,4 @@ publish to the same artifact (≤255 files per publish; ≤512 per version; drop
 1. Wait for the owner's notes on v5 (read `notes-v5` on the page) or "approved".
 2. On "approved": the upload kit — title, description (with the CC BY sound credits from `CREDITS.md`),
    YouTube chapter timestamps from `audio/timeline.json` chapter starts, thumbnail.
-3. Decide whether work continues here or in `C:\Users\ash\trade-routes`, and keep only one working copy.
+3. Work continues here (`E:\Youtube\Story of Everything`); `C:\Users\ash\trade-routes` is no longer used.

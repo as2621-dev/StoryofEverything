@@ -17,7 +17,7 @@ the publish version, re-record the WHOLE narration in ONE TTS take, then re-time
 - Cut paragraphs at real silence in the audio (energy), not at Whisper word gaps: Whisper folds pauses into words.
 Why: per-paragraph chunks each stretched 0.80–1.25x made the voice speed up and slow down, and the chopping and
 re-recording across rounds left sync errors (ep-001 nutmeg, v4).
-How: reference implementation `C:\Users\ash\trade-routes\tools\tts_onetake.py` (`--take N`, `--patch K=N`).
+How: reference implementation `tools/tts_onetake.py` in this repo (`--take N`, `--patch K=N`).
 
 ## Structure must be audible: pauses, music turns, signposts, word-level sync (owner rule 2026-11-18)
 
@@ -35,7 +35,7 @@ In every repository and every video, the viewer must hear and see one section en
   list beat before handing a cut over.
 Why: in ep-001 v4 the owner said everything "flows at once… it all looks like a blur", with no sense of one section
 ending, and a list beat (seedlings shipped to Penang, Ceylon, Singapore) ran out of sync.
-How: `C:\Users\ash\trade-routes\tools\sound_mix.py` (chapter turns from `sections.json` "chapter") and
+How: `tools/sound_mix.py` in this repo (chapter turns from `sections.json` "chapter") and
 `tools/make_packets.py` (chapter lead-in).
 
 ## Review pages keep two versions of clips (owner rule 2026-11-18)

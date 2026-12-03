@@ -1,9 +1,9 @@
 # Handoff: Story of Everything, ep-002 "The Machine That Doesn't Make Cold" (from the 2026-11-19 session)
 
-Read this first, then continue from this repo (`C:\Users\ash\StoryofEverything`). It is now the ONE working copy
-for ep-002: the text is in git, and the git-ignored media (narration, renders, chapter builds, review clips) was
-copied here from `C:\Users\ash\trade-routes`. ep-001's media still lives only in `trade-routes` (see
-`HANDOFF-ep001-nutmeg.md`). Delete this file once a new session has taken over.
+Read this first, then continue from this repo (`E:\Youtube\Story of Everything`, moved from
+`C:\Users\ash\StoryofEverything` on 2026-12-02). It is now the ONE working copy for ep-002: the text is in git, and
+the git-ignored media (narration, renders, chapter builds, review clips) sits beside it on E:. ep-001's media was
+copied here from `C:\Users\ash\trade-routes` on 2026-12-02 too (see `HANDOFF-ep001-nutmeg.md`). Delete this file once a new session has taken over.
 
 ## What the owner asked for
 A video on the evolution of the refrigerator, made the same way as the nutmeg episode: how it works, its mechanism
