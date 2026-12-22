@@ -1,0 +1,632 @@
+[
+  {
+    "index": 0,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Nutmeg is a warm, sweet spice. We grate it onto pies and eggnog, and for centuries, people took it as medicine.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794958070250309900
+  },
+  {
+    "index": 1,
+    "score": 0.889,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "400 years ago, wars were fought over this seed.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026525715440200
+  },
+  {
+    "index": 2,
+    "score": 0.952,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "an indigenous people was massacred. Of every 15 islanders, one remained.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026528154914600
+  },
+  {
+    "index": 3,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "And later, it somehow ended up on a country's flag on the other side of the world.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957494001718700
+  },
+  {
+    "index": 4,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "And in the deal that kept this seed theirs, the Dutch signed away their claim to Manhattan.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026724106993400
+  },
+  {
+    "index": 5,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "So why would anyone kill for a seed? How did it end up on a flag and tangled up with Manhattan?",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957513480170700
+  },
+  {
+    "index": 6,
+    "score": 0.938,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "The story has five chapters. The seed, the root, the company, the island, and the treaty.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957516160911300
+  },
+  {
+    "index": 7,
+    "score": 0.878,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "Chapter 1. The Seed Look at these island groups in eastern Indonesia. The Malukas. Up north, Ternate and Tedore grew cloves.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957519940036100
+  },
+  {
+    "index": 8,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Down south lie the Banda Islands, a handful of small volcanic islands with run at the western end.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957522597978700
+  },
+  {
+    "index": 9,
+    "score": 0.96,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Split a fruit from this tree, and inside is a brown seed and a red lacy net. The seed is nutmeg. The net is mace.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957526382232100
+  },
+  {
+    "index": 10,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "For centuries, every nutmeg in the world came from these few islands.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957529105965800
+  },
+  {
+    "index": 11,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "A nutmeg tree takes seven to nine years to bear fruit.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957530821867400
+  },
+  {
+    "index": 12,
+    "score": 0.857,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "Chapter 2. The Route Bandonese, Javanese, and Malay boats carried nutmeg more than 3,000 kilometers west, to Malacca.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957534442751700
+  },
+  {
+    "index": 13,
+    "score": 0.933,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "From there to India, Arabia, Egypt, and Venice, about 14,000 kilometers in a straight line.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957537196302100
+  },
+  {
+    "index": 14,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "At every port it changed hands, and every buyer added his own price.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957539557659400
+  },
+  {
+    "index": 15,
+    "score": 0.875,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "By one historian's estimate, it's sold in Europe for more than a hundred times its price in Banda. A $2 coffee, selling for $200.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957542917300500
+  },
+  {
+    "index": 16,
+    "score": 0.889,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "So whoever shaled straight to Banda would get rich.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957544513419800
+  },
+  {
+    "index": 17,
+    "score": 0.842,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "Chapter 3. The Company. The Portuguese came first, in 1512.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957547220844200
+  },
+  {
+    "index": 18,
+    "score": 0.97,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "But when they tried to build a fort, the Bandonese attacked the builders. There was no king to capture or win over, only village councils of rich men, known as the Orang Kaya.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957551327226300
+  },
+  {
+    "index": 19,
+    "score": 0.857,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "So Portugal settled for buying Banda's nutmeg secondhand in Malacca.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957553618247900
+  },
+  {
+    "index": 20,
+    "score": 0.954,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Then came the Dutch. In 1602, they founded the Dutch East India Company, the VOC. It could wage war, sign treaties, mint coins, and build forts. A business with its own army.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957557756896200
+  },
+  {
+    "index": 21,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Its plan was not to join the relay. It was to own it.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957559621116300
+  },
+  {
+    "index": 22,
+    "score": 0.863,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "In 1609, the Bandonese and the Dutch went to war. 46 Dutchmen died in an ambush, but the Dutch held on and built a fort.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794958077484108400
+  },
+  {
+    "index": 23,
+    "score": 0.905,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "On another island, I, English traders were still buying nutmeg from the Bandonese, and the Dutch wanted it all for themselves.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026534888926000
+  },
+  {
+    "index": 24,
+    "score": 0.875,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "In 1616, the Dutch took Ai. About 400 islanders drowned, fleeing across the water to run.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957568345068800
+  },
+  {
+    "index": 25,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Run was the farthest out, and next on the Dutch list, but the English got there first.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026537526035900
+  },
+  {
+    "index": 26,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Chapter Four. The Island. At the time, England's East India Company was not nearly as big as the VOC. It was a string of trading posts from India to Japan, and some years it sent a single ship.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957575971963800
+  },
+  {
+    "index": 27,
+    "score": 0.931,
+    "extra_words": 1,
+    "flag": "ok",
+    "heard": "So when Run's leaders, having watched I fall, asked England for protection, the English base on Java sent what it had nearby. Two ships, the Swan and the Defense.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957579809392800
+  },
+  {
+    "index": 28,
+    "score": 0.8,
+    "extra_words": 1,
+    "flag": "GLITCH?",
+    "heard": "In command was Nathaniel Corthope.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957581433920400
+  },
+  {
+    "index": 29,
+    "score": 0.97,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "In December 1616, Run's chiefs came aboard and handed him a nutmeg tree, a clod of earth, and a live goat. The English raised their flag on the island and fired thirty guns.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026542294455700
+  },
+  {
+    "index": 30,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "In an English letter, they agreed to surrender their island to the King of England.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957588008460600
+  },
+  {
+    "index": 31,
+    "score": 0.917,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "To hold it, Courthope had 39 men. The Dutch had an army.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957590255499100
+  },
+  {
+    "index": 32,
+    "score": 0.762,
+    "extra_words": 1,
+    "flag": "GLITCH?",
+    "heard": "In January 1617, three Dutch ships arrived to cut runoff.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957592616443700
+  },
+  {
+    "index": 33,
+    "score": 0.93,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "The swan was taken after a 90-minute fight. Then nine of his own men cut the defense's cables and sailed her to the Dutch. Curthope had lost both his ships, but he didn't give up.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957596587025600
+  },
+  {
+    "index": 34,
+    "score": 0.9,
+    "extra_words": 1,
+    "flag": "GLITCH?",
+    "heard": "His plan? Hold on until help came. Small boats smuggled in sago, a palm flower, from the island of Sarum.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957599499867600
+  },
+  {
+    "index": 35,
+    "score": 0.944,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "England did send three relief ships. The Dutch captured two, and the third vanished. In 1619, London made peace with the Dutch in Europe for a third of the spices. But on run, Courtauld held on.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026547521800900
+  },
+  {
+    "index": 36,
+    "score": 0.947,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "In October 1620, Corthope learned that Lanthor, the big island to the east, was ready to defy the Dutch and surrender to England too. He crossed at night in a small boat with a few men to accept it. But a spy, one account says, had warned the Dutch. On the way back, their boats were waiting in the dark. Corthope was shot in the chest, went over the side, and was never seen again.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026731444379600
+  },
+  {
+    "index": 37,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "That same month, the head of the VOC in Asia wrote down his plan for Banda.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026733996331600
+  },
+  {
+    "index": 38,
+    "score": 0.933,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "His name was Jan Pietersen Kuhn. It was necessary, he wrote, to subjugate Banda again, and to populate it with other people. His motto? Despair not, spare not your enemies.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026830197208900
+  },
+  {
+    "index": 39,
+    "score": 0.756,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "He sailed from Batavia on Java with 19 ships, 1,655 Dutch soldiers, and 286 Japanese mercenaries. His goal? Total subjugation.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957622017289600
+  },
+  {
+    "index": 40,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "The Dutch landed and carried out the plan. In May, dozens of the Orang Kaya were killed, beheaded by Japanese mercenaries.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957625873794300
+  },
+  {
+    "index": 41,
+    "score": 0.863,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "Before the conquest, about 15,000 people lived on Banda. Afterward, about 1,000. Some 14,000 were killed, starved, enslaved, or driven away. Of every 15, one remained.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957630605034900
+  },
+  {
+    "index": 42,
+    "score": 0.929,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Their land was cut into 68 plantations, worked by enslaved people from across Asia.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957632894652000
+  },
+  {
+    "index": 43,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "On run, the Dutch killed or enslaved the men and sent the women and children away. Then they cut down every nutmeg tree on the island.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957636373589900
+  },
+  {
+    "index": 44,
+    "score": 0.931,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Why destroy what they came for? Couldn't they just hold Rune? They did, but on paper, Rune belonged to the King of England, and English ships kept coming back.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957640158075900
+  },
+  {
+    "index": 45,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Remember, a nutmeg tree takes seven to nine years to bear fruit. With no trees, an English return would find nothing to sell for years.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957643568207300
+  },
+  {
+    "index": 46,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Every year, Dutch officials sailed out to check that no one had come back to trade. The island was empty. The English claim was not.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957647325960200
+  },
+  {
+    "index": 47,
+    "score": 0.917,
+    "extra_words": 1,
+    "flag": "GLITCH?",
+    "heard": "Chapter 5 The Treaty On the other side of the world, in Manhattan, the Dutch had set up a colony by the mid-1620s.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026567996321900
+  },
+  {
+    "index": 48,
+    "score": 0.85,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "A letter from 1626 says they bought the island from the native people for 60 guilders worth of trade goods.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957653032283900
+  },
+  {
+    "index": 49,
+    "score": 0.896,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "The same ship carried 7,246 beaver skins. One modern estimate puts the furs at close to a thousand times the island's price. In other words, they got Manhattan almost for free.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794958087193713200
+  },
+  {
+    "index": 50,
+    "score": 0.933,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Then, in 1664, an English squadron sailed in, and the Dutch governor surrendered with no war declared. The town became New York.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957661306070000
+  },
+  {
+    "index": 51,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Three years later, in a new war, Dutch ships sailed up the Medway, a river in England, and burned the English fleet.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026742209253700
+  },
+  {
+    "index": 52,
+    "score": 0.933,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Weeks later, in 1667, English and Dutch envoys signed a peace in the Dutch town of Breda. It ran on an old Latin rule, uti posidetis, what you have, you hold. The Dutch, who were winning, claimed the prizes, run and surinam. They let England keep New Netherland. By then, New York.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026748482263900
+  },
+  {
+    "index": 53,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "In the end, the Dutch kept Run, an island about the size of Central Park, and let Manhattan go.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026580270884200
+  },
+  {
+    "index": 54,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "So what changed hands was not islands, but claims. England dropped its claim to run. The Dutch dropped theirs to Manhattan.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957673095885700
+  },
+  {
+    "index": 55,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "For the Dutch, that closed the last gap. Every nutmeg on the market now came from land they held.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026751298558200
+  },
+  {
+    "index": 56,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "The monopoly lasted about a hundred years.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957677880720100
+  },
+  {
+    "index": 57,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "France wanted into the nutmeg business. Pierre Poivre, who ran French Mauritius, had a bold idea.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026583037755800
+  },
+  {
+    "index": 58,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Smuggle the seeds out of the Dutch spice islands.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957683517127900
+  },
+  {
+    "index": 59,
+    "score": 0.87,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "By the early 1770s, his smuggled nutmeg was growing on Mauritius.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957685696101400
+  },
+  {
+    "index": 60,
+    "score": 0.958,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Then the tables turned again. Britain, by then the strongest power at sea, took the Banda Islands during its wars with France around 1800.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957688778522300
+  },
+  {
+    "index": 61,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "They did the real damage. They dug up seedlings, packed them in soil, and shipped them to Penang, to Ceylon, to Singapore. From there, Nutmeg reached Grenada in the Caribbean.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957693182693200
+  },
+  {
+    "index": 62,
+    "score": 0.927,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Grenada became one of the world's biggest nutmeg producers. At Independence in 1974, it put the seed on its flag.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957695805791000
+  },
+  {
+    "index": 63,
+    "score": 0.892,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "In 1626, a kilo of nutmeg cost about four guilders in Amsterdam, nearly a week's pay for a laborer. By one inflation estimate, that's roughly $75. Today, the farmer who grows a kilo gets about six.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794958092342538500
+  },
+  {
+    "index": 64,
+    "score": 0.912,
+    "extra_words": 0,
+    "flag": "GLITCH?",
+    "heard": "The fight for this seed cost Korthope his life, and run every tree. The Bandonese went from about 15,000 people to about 1,000. Some survivors had to flee their islands and took their culture and language with them. They sailed east to the Kai Islands, where two villages still speak their language and keep their culture alive.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026588744242200
+  },
+  {
+    "index": 65,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Run's nutmeg trees have grown back.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957707856650600
+  },
+  {
+    "index": 66,
+    "score": 0.976,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Today, Manhattan's economy makes about a trillion dollars a year. Run's whole nutmeg harvest is worth about 10 seconds of that.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957507555290600
+  },
+  {
+    "index": 67,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "So was it worth it? Who got the better deal? The Dutch with Run or the English with Manhattan? It's up for debate. Tell us in the comments.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957711127536700
+  },
+  {
+    "index": 68,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "Next time you grate a pinch onto your eggnog, remember what that seed once cost.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1794957713575418000
+  },
+  {
+    "index": 69,
+    "score": 1.0,
+    "extra_words": 0,
+    "flag": "ok",
+    "heard": "This is Story of Everything. We cover stories like this from around the world, three times a week. Like and subscribe for more.",
+    "checked_by": "large-v3",
+    "audio_mtime_ns": 1795026591506104000
+  }
+]

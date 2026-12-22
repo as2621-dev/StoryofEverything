@@ -61,6 +61,18 @@ textarea:disabled { opacity: .6; }
 .reply b { font-family: var(--f-head); color: var(--ok); }
 .mic { font: 600 13px var(--f-head); padding: 5px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
 .mic.rec { background: var(--red); color: #fff; border-color: var(--red); }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.acts button { font: 600 14px var(--f-head); min-height: 40px; padding: 6px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.acts .send { background: var(--red); color: #fff; border-color: var(--red); }
+.acts button:disabled { opacity: .5; cursor: default; }
+.acts .sent { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.files { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.files li { display: flex; gap: 10px; align-items: center; font-family: var(--f-mono); font-size: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; min-width: 0; }
+.files img, .files video { width: 72px; height: 48px; object-fit: cover; border-radius: 3px; background: #000; flex: none; }
+.files a { color: var(--ink); overflow-wrap: anywhere; flex: 1; }
+.files .x { font: 600 12px var(--f-head); border: 0; background: none; color: var(--red); cursor: pointer; padding: 4px 6px; }
+.pill.working { background: #fdf0c8; color: #7a5600; }
+.pv { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; outline: 3px solid var(--ok); outline-offset: 2px; }
 .partial { font-family: var(--f-mono); font-size: 12px; color: var(--muted); margin: 0; }
 .hist { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
 .hist summary { cursor: pointer; padding: 4px 0; list-style: none; }
@@ -133,6 +145,13 @@ DATA.shots.forEach((s, i) => {
       <textarea id="note-${s.id}" placeholder="What should change in this shot? Script, image, marks, motion, sound, timing…"></textarea>
       <div class="foot"><span class="saved"></span><span class="state"></span><button type="button" class="mic" hidden>Dictate</button></div>
       <p class="partial" hidden></p>
+      <ul class="files"></ul>
+      <div class="acts">
+        <button type="button" class="att" hidden>Attach files</button>
+        <input type="file" class="pick" multiple hidden>
+        <button type="button" class="send">Send to Claude</button>
+        <span class="sent"></span>
+      </div>
       <p class="reply" hidden></p>
       <details class="hist" hidden><summary></summary><div class="hlist"></div></details>
     </div>`;
@@ -145,6 +164,9 @@ DATA.shots.forEach((s, i) => {
   ta.addEventListener("focus", pauseAll);
   ta.addEventListener("input", () => { $(".saved", row).textContent = "typing…"; clearTimeout(timer); timer = setTimeout(() => save(s, row), 1200); });
   ta.addEventListener("blur", () => { if (timer) { clearTimeout(timer); timer = null; save(s, row); } });
+  $(".att", row).addEventListener("click", () => $(".pick", row).click());
+  $(".pick", row).addEventListener("change", e => { attach(s, row, [...e.target.files]); e.target.value = ""; });
+  $(".send", row).addEventListener("click", () => { clearTimeout(timer); timer = null; send(s, row); });
   const v = $("video", row);
   v.addEventListener("play", () => { document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); }); document.querySelectorAll(".shot.playing").forEach(r => r.classList.remove("playing")); row.classList.add("playing"); });
   v.addEventListener("ended", () => {
@@ -171,7 +193,7 @@ async function save(s, row) {
   if (inflight[s.id]) { pending[s.id] = true; return; }
   inflight[s.id] = true;
   body.updatedAt = new Date().toISOString();
-  body.status = body.text.trim() ? (old && old.status === "done" && old.text === body.text ? "done" : "open") : "empty";
+  body.status = (body.text.trim() || (old && old.files && old.files.length)) ? (old && old.status === "done" && old.text === body.text ? "done" : "open") : "empty";
   $(".saved", row).textContent = "saving…";
   try {
     const ref = db.collection(DATA.collection || "notes").doc(s.id);
@@ -188,6 +210,79 @@ async function save(s, row) {
   }
 }
 
+// Write some fields of a shot's note (attachments, the sent mark) without touching the rest.
+async function patch(s, fields) {
+  const old = docs[s.id];
+  const ref = db.collection(DATA.collection || "notes").doc(s.id);
+  const body = { ...fields, updatedAt: new Date().toISOString() };
+  if (old) await ref.update(body); else await ref.set({ shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open", ...body });
+  docs[s.id] = { ...(old || {}), ...(old ? {} : { shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open" }), ...body };
+  paint(s.id);
+}
+
+// ---- Attachments: reference images, videos or other files, stored with the artifact, listed on the note ----
+let assets = null;
+async function attach(s, row, files) {
+  if (!assets || !db || !canWrite || !files.length) return;
+  const sent = $(".sent", row);
+  const list = [...((docs[s.id] && docs[s.id].files) || [])];
+  for (const f of files) {
+    sent.textContent = "uploading " + f.name + "…";
+    try {
+      const a = await assets.upload(f);
+      list.push({ id: a.id, name: f.name, type: a.contentType || f.type || "", size: a.sizeBytes || f.size });
+    } catch (e) {
+      sent.textContent = f.name + ": not uploaded (" + ((e && e.message) || (e && e.code) || "error") + ")";
+      continue;
+    }
+    try { await patch(s, { files: list }); sent.textContent = "attached " + f.name; }
+    catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; }
+  }
+}
+async function detach(s, fileId) {
+  const list = ((docs[s.id] && docs[s.id].files) || []).filter(f => f.id !== fileId);
+  try { await patch(s, { files: list }); } catch {}
+}
+function paintFiles(id) {
+  const row = rowsById[id], ul = $(".files", row), fs = (docs[id] && docs[id].files) || [];
+  ul.innerHTML = "";
+  fs.forEach(f => {
+    const li = document.createElement("li"), url = "/_blob/" + encodeURIComponent(f.id);
+    if (/^image\//.test(f.type)) li.append(Object.assign(document.createElement("img"), { src: url, alt: "" }));
+    else if (/^video\//.test(f.type)) li.append(Object.assign(document.createElement("video"), { src: url, muted: true, preload: "metadata" }));
+    const a = Object.assign(document.createElement("a"), { href: url, target: "_blank", rel: "noopener", textContent: f.name || f.id });
+    const x = Object.assign(document.createElement("button"), { type: "button", className: "x", textContent: "Remove" });
+    x.setAttribute("aria-label", "Remove " + (f.name || "file"));
+    x.addEventListener("click", () => detach(DATA.shots.find(s => s.id === id), f.id));
+    li.append(a, x); ul.append(li);
+  });
+}
+
+// ---- Send to Claude: saves the note, marks it sent, and pings the Claude session through the comment channel ----
+let comments = null;
+async function send(s, row) {
+  const sent = $(".sent", row), btn = $(".send", row);
+  const text = $("textarea", row).value.trim(), fs = (docs[s.id] && docs[s.id].files) || [];
+  if (!text && !fs.length) { sent.textContent = "write a note or attach a file first"; return; }
+  if (!db || !canWrite) { sent.textContent = "not sent: notes store unavailable"; return; }
+  btn.disabled = true; sent.textContent = "sending…";
+  try {
+    await save(s, row);
+    await patch(s, { sentAt: new Date().toISOString(), status: "open" });
+  } catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; btn.disabled = false; return; }
+  let pinged = false;
+  try {
+    if (comments && (await comments.canSendToClaude()) === "available") {
+      const msg = "Review note for shot " + s.n + " (" + s.id + ", " + tc(s.start) + "), saved in " + (DATA.collection || "notes") + "/" + s.id +
+        (fs.length ? " with " + fs.length + " attachment" + (fs.length > 1 ? "s" : "") : "") + ":\n" + text.slice(0, 3000);
+      await comments.sendToClaude({ anchor: await comments.anchorFor(row), text: msg });
+      pinged = true;
+    }
+  } catch {}
+  sent.textContent = pinged ? "sent: Claude is starting on it" : "saved as sent; Claude will pick it up at the next check";
+  btn.disabled = false;
+}
+
 function paint(id) {
   const row = rowsById[id], d = docs[id];
   if (!row) return;
@@ -197,13 +292,24 @@ function paint(id) {
   }
   const st = $(".state", row);
   st.textContent = ""; st.className = "state";
-  if (d && (d.status === "open" || d.status === "done")) { st.textContent = d.status === "done" ? "done" : "open"; st.className = "state pill " + d.status; }
+  if (d && hasNote(id) && (d.status === "open" || d.status === "done" || d.status === "working")) {
+    st.textContent = d.status === "done" ? "done" : d.status === "working" ? "Claude working" : d.sentAt ? "sent" : "open";
+    st.className = "state pill " + d.status;
+  }
+  paintFiles(id);
   const rep = $(".reply", row);
   if (d && d.reply) { rep.hidden = false; rep.innerHTML = ""; rep.append(Object.assign(document.createElement("b"), { textContent: "Claude: " }), d.reply); } else rep.hidden = true;
+  // the changed shot, when Claude has rendered one: an asset id in `preview`
+  let pv = $(".pv", row);
+  if (d && d.preview) {
+    const src = "/_blob/" + encodeURIComponent(d.preview);
+    if (!pv) { pv = Object.assign(document.createElement("video"), { className: "pv", controls: true, preload: "metadata", playsInline: true }); rep.after(pv); }
+    if (pv.getAttribute("src") !== src) pv.src = src;
+  } else if (pv) pv.remove();
   applyFilter();
 }
 
-function hasNote(id) { const d = docs[id]; return d && (d.text || "").trim(); }
+function hasNote(id) { const d = docs[id]; return d && ((d.text || "").trim() || (d.files && d.files.length)); }
 function applyFilter() {
   let noted = 0, open = 0;
   DATA.shots.forEach(s => {
@@ -292,7 +398,10 @@ applyFilter();
   try {
     const user = window.claude ? await window.claude.use("user") : null;
     const w = user && user.can ? await user.can("data.write") : null;
-    if (w === false) { canWrite = false; document.querySelectorAll("textarea").forEach(t => t.disabled = true); status("You can read these notes but not write them."); }
+    if (w === false) { canWrite = false; document.querySelectorAll("textarea, .acts button").forEach(t => t.disabled = true); status("You can read these notes but not write them."); }
   } catch {}
+  try { assets = window.claude ? await window.claude.use("assets") : null; } catch { assets = null; }
+  if (assets && canWrite) document.querySelectorAll(".att").forEach(b => b.hidden = false);
+  try { comments = window.claude ? await window.claude.use("comments") : null; } catch { comments = null; }
 })();
 </script>

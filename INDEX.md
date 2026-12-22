@@ -22,7 +22,7 @@ built in the `trade-routes` workspace and merged here with its history.
 | Tools | [`tools/`](tools/) — `tts_onetake.py`, `align_cues.py`, `make_packets.py`, `sound_mix.py`, `assemble.py`, `make_review_clips.py`, `build_review_page.py` + `review_page.html`, `keyframes.py`, … |
 | Experiments | [`experiments/`](experiments/) — cel-test, comix-style, flow-short, semmelweis-short. `experiments/zelva` is Goldilocks Studio material, kept on disk only (git-ignored). |
 | Saved artifacts | [`docs/artifacts/INDEX.md`](docs/artifacts/INDEX.md) — review pages, outlines and scripts with their live links |
-| Drive (finished and review cuts) | `G:\My Drive\Old Routes` (all cuts so far, ep-001 to ep-004, under the old channel name). `G:\My Drive\Story of Everything` is the new channel folder. |
+| Drive (finished and review cuts) | Links per video: `episodes/<ep>/DELIVERABLES.md`; everything else: [`docs/DELIVERABLES.md`](docs/DELIVERABLES.md). New files go to `H:\My Drive\Story of Everything` (the channel Drive). Older cuts are still in the personal Drive (`G:`). |
 | Claude slash commands | [`.claude/commands/`](.claude/commands/), described in [`README.md`](README.md) / [`QUICKSTART.md`](QUICKSTART.md) |
 
 Other repos the tools still reach into: `C:\Users\ash\youtube` (`.env` for Vertex TTS/Lyria in `tts_chunks.py`,

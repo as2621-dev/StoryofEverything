@@ -58,9 +58,15 @@ The story has five chapters. The seed. The route. The company. The island. And t
 
 ## 2a The seed
 
+[VISUAL: Clean cream card, no map (owner note 2a-1): "Chapter 1" lands on "Chapter", REASON 0 lights; a nutmeg seed pops in on "the seed" with a soft glow pulse and slow zoom, "The Seed" label; the card fades into the map before "Look".]
+
+Chapter one, the seed.
+
+[PAUSE 1.8s]
+
 [VISUAL: Cream. DATE: c. 1500. REASON: 0, THE SEED. A paper map of eastern Indonesia. The island groups draw on, each with its own outline and label: a bracket over all of them, THE MOLUCCAS; in the north, TERNATE and TIDORE with a clove icon; in the south, THE BANDA ISLANDS with a nutmeg icon.]
 
-Chapter one, the seed. Look at these island groups in eastern Indonesia, the Moluccas. Up north, Ternate and Tidore grew cloves.
+Look at these island groups in eastern Indonesia, the Moluccas. Up north, Ternate and Tidore grew cloves.
 
 [VISUAL @ "Down south": The northern labels LIFT off. The camera pushes into the Banda group. Labels west to east: RUN, AI, GUNUNG API, BANDA NEIRA, and the long arc of LONTHOR. Scale bar: "ABOUT 20 KM".]
 
@@ -80,9 +86,15 @@ A nutmeg tree takes seven to nine years to bear fruit.
 
 ## 2b The route
 
+[VISUAL: Clean cream card, no map (owner note 2b-1): "Chapter 2" lands on "Chapter", REASON 1 lights; a dhow on a dashed red wake pops in on "the route" with a glow pulse and slow zoom, "The Route" label; the card fades into the map before "Bandanese".]
+
+Chapter two, the route.
+
+[PAUSE 1.8s]
+
 [VISUAL: Cream. The map zooms out to the Indian Ocean. DATE: 1400s. REASON: 1, THE ROUTE. `Kit.priceClimb` starts: a red route draws west from BANDA and a nutmeg-seed token rides it to MALACCA, with small dhow cutouts on the leg. Counter: "> 3,000 KM". First price tag at Banda: "×1".]
 
-Chapter two, the route. Bandanese, Javanese and Malay boats carried nutmeg more than three thousand kilometers west, to Malacca.
+Bandanese, Javanese and Malay boats carried nutmeg more than three thousand kilometers west, to Malacca.
 
 [VISUAL @ "From there,": The token travels on, pins popping in rhythm: CALICUT, ADEN, ALEXANDRIA, VENICE. A distance counter ticks to "≈ 14,400 KM"; mono label "STRAIGHT LINE · REAL ROUTES WERE LONGER".]
 
@@ -102,9 +114,15 @@ So whoever sailed straight to Banda would get rich.
 
 ## 3a The company
 
+[VISUAL: Clean cream card, no map (owner note 3a-1): "Chapter 3" lands on "Chapter", REASON 2 lights; the VOC flag pops in on "the company" with a glow pulse and slow zoom, "The Company" label; the card fades into the map before "The Portuguese".]
+
+Chapter three, the company.
+
+[PAUSE 1.8s]
+
 [VISUAL: Cream. DATE: 1512. REASON: 2, THE COMPANY. A Portuguese ship cutout sails from MALACCA to BANDA, takes on sacks, and sails away again.]
 
-Chapter three, the company. The Portuguese came first, in fifteen twelve.
+The Portuguese came first, in fifteen twelve.
 
 [VISUAL @ "But when they tried": DATE: 1529. A Portuguese fort outline starts to draw itself on Banda; bandanese figures run at it from both sides; the outline tears and LIFTS away.]
 
@@ -148,9 +166,15 @@ Run was the farthest out, and next on the Dutch list. But the English got there 
 
 ## 4a Two ships
 
+[VISUAL: Clean cream card, no map (owner note 4a-1): "Chapter 4" lands on "Chapter", REASON 3 lights; the island of Run pops in on "the island" with a glow pulse and slow zoom, "The Island" label; the card fades into the map before "At the time".]
+
+Chapter four, the island.
+
+[PAUSE 1.8s]
+
 [VISUAL: Cream. DATE: 1616. REASON: 3, THE ISLAND. A map from London to Asia. English trading-post pins pop, each with a small waving `england1616` flag: SURAT (INDIA), BANTAM (JAVA), MACASSAR, HIRADO (JAPAN). Card: "A STRING OF TRADING POSTS". At "a single ship", one lone ship icon sails from a LONDON pin; opposite it, the VOC logo with its two flags waving above a crowd of ship icons; the two flags are mirror images about the logo's vertical centre line, exactly as in 3a.]
 
-Chapter four, the island. At the time, England's East India Company was not nearly as big as the VOC. It was a string of trading posts from India to Japan, and some years it sent a single ship.
+At the time, England's East India Company was not nearly as big as the VOC. It was a string of trading posts from India to Japan, and some years it sent a single ship.
 
 [VISUAL @ "So when Run's": The London map LIFTS off. Close on Banda: Ai under a VOC flag; on Run, orangKaya figures look east toward it. A dotted line runs west to BANTAM; two ship cutouts, labelled SWAN and DEFENCE, sail from it.]
 
@@ -256,9 +280,15 @@ Every year, Dutch officials sailed out to check that no one had come back to tra
 
 ## 6a The other island
 
+[VISUAL: Clean cream card, no map (owner note 6a-1): "Chapter 5" lands on "Chapter", REASON 4 lights; the treaty scroll pops in on "the treaty" with a glow pulse and slow zoom, "The Treaty" label; the card fades into the map before "On the other side".]
+
+Chapter five, the treaty.
+
+[PAUSE 1.8s]
+
 [VISUAL: Cream. DATE: 1626. REASON: 4, THE TREATY. REUSE v3 shots 1a-6/1a-7, reversed: from the Banda Sea a dotted line runs across the globe west to the mouth of the Hudson, counter "≈ 15,000 KM"; an amber pin drops on the Hudson, label MANHATTAN. A small Dutch fort cutout appears on the island's southern tip, flying a plain orange-white-blue Dutch flag (no VOC monogram: New Netherland belonged to the West India Company, not the VOC).]
 
-Chapter five, the treaty. On the other side of the world, in Manhattan, the Dutch had set up a colony by the mid-sixteen twenties.
+On the other side of the world, in Manhattan, the Dutch had set up a colony by the mid-sixteen twenties.
 
 [VISUAL @ "A letter": A parchment scroll unrolls and types: "Amsterdam, 5 November 1626… bought Manhattes Island from the Native People for 60 guilders worth of trade". Tag: "PIETER SCHAGHEN'S LETTER · THE ONLY RECORD · NO DEED SURVIVES".]
 

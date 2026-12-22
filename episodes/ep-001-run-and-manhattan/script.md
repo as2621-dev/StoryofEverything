@@ -18,7 +18,9 @@ The story has five chapters. The seed. The route. The company. The island. And t
 
 ## 2a The seed
 
-Chapter one, the seed. Look at these island groups in eastern Indonesia, the Moluccas. Up north, Ternate and Tidore grew cloves.
+Chapter one, the seed.
+
+Look at these island groups in eastern Indonesia, the Moluccas. Up north, Ternate and Tidore grew cloves.
 
 Down south lie the Banda Islands, a handful of small volcanic islands, with Run at the western end.
 
@@ -30,7 +32,9 @@ A nutmeg tree takes seven to nine years to bear fruit.
 
 ## 2b The route
 
-Chapter two, the route. Bandanese, Javanese and Malay boats carried nutmeg more than three thousand kilometers west, to Malacca.
+Chapter two, the route.
+
+Bandanese, Javanese and Malay boats carried nutmeg more than three thousand kilometers west, to Malacca.
 
 From there, to India, Arabia, Egypt and Venice. About fourteen thousand kilometers in a straight line.
 
@@ -42,7 +46,9 @@ So whoever sailed straight to Banda would get rich.
 
 ## 3a The company
 
-Chapter three, the company. The Portuguese came first, in fifteen twelve.
+Chapter three, the company.
+
+The Portuguese came first, in fifteen twelve.
 
 But when they tried to build a fort, the Bandanese attacked the builders. There was no king to capture or win over, only village councils of rich men, known as the orang kaya.
 
@@ -64,7 +70,9 @@ Run was the farthest out, and next on the Dutch list. But the English got there 
 
 ## 4a Two ships
 
-Chapter four, the island. At the time, England's East India Company was not nearly as big as the VOC. It was a string of trading posts from India to Japan, and some years it sent a single ship.
+Chapter four, the island.
+
+At the time, England's East India Company was not nearly as big as the VOC. It was a string of trading posts from India to Japan, and some years it sent a single ship.
 
 So when Run's leaders, having watched Ai fall, asked England for protection, the English base on Java sent what it had nearby: two ships, the Swan and the Defence.
 
@@ -114,7 +122,9 @@ Every year, Dutch officials sailed out to check that no one had come back to tra
 
 ## 6a The other island
 
-Chapter five, the treaty. On the other side of the world, in Manhattan, the Dutch had set up a colony by the mid-sixteen twenties.
+Chapter five, the treaty.
+
+On the other side of the world, in Manhattan, the Dutch had set up a colony by the mid-sixteen twenties.
 
 A letter from sixteen twenty-six says they bought the island from the Native people for sixty guilders' worth of trade goods.
 

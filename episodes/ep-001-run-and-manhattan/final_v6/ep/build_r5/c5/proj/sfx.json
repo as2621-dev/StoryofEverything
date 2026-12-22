@@ -1,0 +1,276 @@
+[
+ {
+  "t": 3.143,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "Coen's letter opens"
+ },
+ {
+  "t": 5.123,
+  "sfx": "quill",
+  "gain_db": -4,
+  "note": "quote writes on"
+ },
+ {
+  "t": 10.057,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "motto card slides under"
+ },
+ {
+  "t": 11.397,
+  "sfx": "quill",
+  "gain_db": -4,
+  "note": "motto writes on"
+ },
+ {
+  "t": 14.817,
+  "sfx": "ui_whoosh",
+  "gain_db": -4,
+  "note": "portrait and cards lift off"
+ },
+ {
+  "t": 16.117,
+  "sfx": "waves",
+  "dur": 3.5,
+  "gain_db": -10,
+  "note": "route draws Batavia to Banda"
+ },
+ {
+  "t": 17.497,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "19 ships slide in"
+ },
+ {
+  "t": 18.717,
+  "sfx": "march",
+  "dur": 4.4,
+  "gain_db": -8,
+  "note": "Dutch soldiers and mercenaries line up"
+ },
+ {
+  "t": 24.2,
+  "sfx": "stamp",
+  "gain_db": 0,
+  "note": "TOTAL SUBJUGATION stamp"
+ },
+ {
+  "t": 27.333,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -4,
+  "note": "\"In March\": fleet lifts off, Banda map"
+ },
+ {
+  "t": 29.553,
+  "sfx": "march",
+  "dur": 1.6,
+  "gain_db": -9,
+  "note": "soldiers march ashore, flags run up"
+ },
+ {
+  "t": 30.413,
+  "sfx": "ui_whoosh",
+  "gain_db": -5,
+  "note": "camera moves in on Banda Neira"
+ },
+ {
+  "t": 30.723,
+  "sfx": "paper_slide",
+  "gain_db": -3,
+  "note": "orang kaya row stands"
+ },
+ {
+  "t": 31.5,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "three mercenaries placed behind"
+ },
+ {
+  "t": 37.233,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -5,
+  "note": "all lift off together"
+ },
+ {
+  "t": 38.587,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "15 figures slide up"
+ },
+ {
+  "t": 40.457,
+  "sfx": "ui_pop",
+  "gain_db": -4,
+  "note": "counter 15,000 appears"
+ },
+ {
+  "t": 45.18,
+  "sfx": "ui_impact_bass_1",
+  "gain_db": -3,
+  "note": "counter lands on 1,000"
+ },
+ {
+  "t": 45.997,
+  "sfx": "ui_typing",
+  "dur": 1.0,
+  "gain_db": -6,
+  "note": "sum card types 15,000 - 1,000 = 14,000 GONE"
+ },
+ {
+  "t": 50.157,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "boat slides in for the driven away"
+ },
+ {
+  "t": 50.867,
+  "sfx": "waves",
+  "dur": 1.6,
+  "gain_db": -10,
+  "note": "boat rows away east"
+ },
+ {
+  "t": 52.377,
+  "sfx": "ui_impact_bass_2",
+  "gain_db": -5,
+  "note": "1 IN 15 REMAINED"
+ },
+ {
+  "t": 56.37,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -5,
+  "note": "last figure lifts off, map returns"
+ },
+ {
+  "t": 56.82,
+  "sfx": "paper_rustle",
+  "gain_db": -4,
+  "note": "land cut into plots"
+ },
+ {
+  "t": 57.35,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "68 PLANTATIONS card"
+ },
+ {
+  "t": 62.953,
+  "sfx": "ui_whoosh_cinematic",
+  "gain_db": -4,
+  "note": "Run alone on the map"
+ },
+ {
+  "t": 66.533,
+  "sfx": "waves",
+  "dur": 3.0,
+  "gain_db": -10,
+  "note": "boat takes the women and children away"
+ },
+ {
+  "t": 68.73,
+  "sfx": "tree_fall",
+  "gain_db": -2,
+  "note": "first trees tip over"
+ },
+ {
+  "t": 69.8,
+  "sfx": "tree_fall",
+  "gain_db": -4,
+  "note": "more trees tip over"
+ },
+ {
+  "t": 70.99,
+  "sfx": "tree_fall",
+  "gain_db": -5,
+  "note": "last trees tip over"
+ },
+ {
+  "t": 73.433,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "WHY NOT JUST HOLD IT card"
+ },
+ {
+  "t": 78.327,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -4,
+  "note": "red English claim arrow draws in"
+ },
+ {
+  "t": 82.277,
+  "sfx": "ship_creak",
+  "dur": 2.0,
+  "gain_db": -8,
+  "note": "English ships 1622, 1638 appear"
+ },
+ {
+  "t": 85.177,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "tree dial returns"
+ },
+ {
+  "t": 86.647,
+  "sfx": "clock_tick",
+  "dur": 2.3,
+  "gain_db": -12,
+  "note": "dial runs to year 9"
+ },
+ {
+  "t": 89.367,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -6,
+  "note": "dial runs back to zero"
+ },
+ {
+  "t": 90.047,
+  "sfx": "paper_slide",
+  "gain_db": -3,
+  "note": "logic card"
+ },
+ {
+  "t": 90.947,
+  "sfx": "ship_creak",
+  "dur": 1.4,
+  "gain_db": -8,
+  "note": "r6 5b-3: English ship returns"
+ },
+ {
+  "t": 92.517,
+  "sfx": "thud",
+  "gain_db": -9,
+  "note": "r6 5b-3: empty sack drops"
+ },
+ {
+  "t": 92.817,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -8,
+  "note": "r6 5b-3: red strike, NOTHING TO SELL"
+ },
+ {
+  "t": 95.523,
+  "sfx": "waves",
+  "dur": 7.0,
+  "gain_db": -10,
+  "note": "Dutch boat circles Run"
+ },
+ {
+  "t": 96.363,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "INSPECTED EVERY YEAR card"
+ },
+ {
+  "t": 100.65,
+  "sfx": "ui_pop",
+  "gain_db": -5,
+  "note": "EMPTY"
+ },
+ {
+  "t": 101.85,
+  "sfx": "ui_whoosh_cinematic",
+  "gain_db": -4,
+  "note": "English claim glows and points on"
+ }
+]

@@ -114,16 +114,32 @@ for t0, t1, mood, fi, fo in segs:
     env[:n_in] = np.sin(np.linspace(0, np.pi / 2, n_in))
     env[-n_out:] = np.minimum(env[-n_out:], np.cos(np.linspace(0, np.pi / 2, n_out)))
     music[a:b] += tr * env[:, None]
-# duck: -14 dB under speech, -8 dB in gaps longer than 1.2 s, smoothed
+# duck: -17 dB under speech (owner note 2026-12-21, "music too loud, overlaps the narration": was -14), -8 dB in the
+# gaps, smoothed; the dip starts 0.4 s before each paragraph so the music is already down at its first word
 speech = np.zeros(total_n, bool)
 for p in timeline:
-    speech[int((p["start"] - 0.15) * SR):int((p["end"] + 0.25) * SR)] = True
-lvl = np.where(speech, -14.0, -8.0)
+    speech[int(max(0, p["start"] - 0.4) * SR):int((p["end"] + 0.25) * SR)] = True
+lvl = np.where(speech, -17.0, -8.0)
 for d0, d1 in dips:  # section change inside a chapter: the music steps back for the breath
     lvl[int(d0 * SR):int(d1 * SR)] += SECTION_DIP
 k = int(0.6 * SR); cs = np.concatenate([[0.0], np.cumsum(np.pad(lvl, (k // 2, k - k // 2 - 1), mode="edge"))]); lvl = (cs[k:] - cs[:-k]) / k
 music *= (10 ** (lvl / 20))[:, None]
 music[:int(0.5 * SR)] *= np.linspace(0, 1, int(0.5 * SR))[:, None]
+# voice-keyed dip (2026-12-21): wherever the music comes within VOICE_CLEAR dB of the voice's short-term level while the
+# voice is speaking, it is pulled down further (up to 8 dB), held 0.3 s and smoothed, so a swell never masks a word
+VOICE_CLEAR, HOP = 22.0, int(0.02 * SR)
+nf = total_n // HOP
+def env_db(x, k):
+    pw = (x[:nf * HOP].mean(1) ** 2).reshape(nf, HOP).mean(1)
+    pw = np.convolve(pw, np.ones(k) / k, mode="same")
+    return 10 * np.log10(pw + 1e-12)
+v_db, m_db = env_db(voice, 50), env_db(music, 15)  # voice over 1 s (not word by word), music over 0.3 s
+active = v_db > v_db.max() - 38
+need = np.where(active, np.clip(VOICE_CLEAR - (v_db - m_db), 0, 8), 0.0)
+hold = 15; need = np.array([need[max(0, i - hold):i + hold].max() for i in range(nf)])
+k = 10; need = np.convolve(need, np.ones(k) / k, mode="same")
+g = np.interp(np.arange(total_n), np.arange(nf) * HOP + HOP / 2, -need)
+music *= (10 ** (g / 20))[:, None]
 
 # ---------------- sfx
 sfx = np.zeros_like(voice); placed = []

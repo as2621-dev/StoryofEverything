@@ -1,0 +1,977 @@
+{
+ "edits": [
+  {
+   "frame": 556,
+   "n": -10,
+   "kind": "scripted-paragraph",
+   "gap": 2.33,
+   "t": 18.533,
+   "jump": 0.0
+  },
+  {
+   "frame": 1014,
+   "n": -4,
+   "kind": "scripted-section",
+   "gap": 2.12,
+   "t": 33.8,
+   "jump": 0.0
+  },
+  {
+   "frame": 1228,
+   "n": -14,
+   "kind": "paragraph",
+   "gap": 1.48,
+   "t": 40.933,
+   "jump": 0.62
+  },
+  {
+   "frame": 1501,
+   "n": -11,
+   "kind": "chapter",
+   "gap": 3.37,
+   "t": 50.033,
+   "jump": 0.0
+  },
+  {
+   "frame": 1624,
+   "vframe": 1606,
+   "n": 27,
+   "kind": "title",
+   "gap": 0.9,
+   "t": 54.133,
+   "hold": 1605,
+   "jump": 0.0
+  },
+  {
+   "frame": 2655,
+   "n": -11,
+   "kind": "chapter",
+   "gap": 3.36,
+   "t": 88.5,
+   "jump": 0.05
+  },
+  {
+   "frame": 2745,
+   "vframe": 2745,
+   "n": 32,
+   "kind": "title",
+   "gap": 0.72,
+   "t": 91.5,
+   "hold": 2744,
+   "jump": 0.0
+  },
+  {
+   "frame": 3529,
+   "n": -7,
+   "kind": "sentence",
+   "gap": 0.98,
+   "t": 117.633,
+   "jump": 0.0
+  },
+  {
+   "frame": 3798,
+   "n": -11,
+   "kind": "chapter",
+   "gap": 3.35,
+   "t": 126.6,
+   "jump": 0.0
+  },
+  {
+   "frame": 3889,
+   "vframe": 3889,
+   "n": 31,
+   "kind": "title",
+   "gap": 0.77,
+   "t": 129.633,
+   "hold": 3888,
+   "jump": 0.0
+  },
+  {
+   "frame": 3978,
+   "n": -14,
+   "kind": "paragraph",
+   "gap": 1.46,
+   "t": 132.6,
+   "jump": 0.38
+  },
+  {
+   "frame": 4115,
+   "n": -6,
+   "kind": "sentence",
+   "gap": 0.96,
+   "t": 137.167,
+   "jump": 0.79
+  },
+  {
+   "frame": 4581,
+   "n": -5,
+   "kind": "sentence",
+   "gap": 0.9,
+   "t": 152.7,
+   "jump": 0.0
+  },
+  {
+   "frame": 4714,
+   "n": -7,
+   "kind": "sentence",
+   "gap": 0.99,
+   "t": 157.133,
+   "jump": 0.53
+  },
+  {
+   "frame": 4875,
+   "n": -14,
+   "kind": "sentence",
+   "gap": 1.22,
+   "t": 162.5,
+   "jump": 0.75
+  },
+  {
+   "frame": 4932,
+   "n": -4,
+   "kind": "sentence",
+   "gap": 0.89,
+   "t": 164.4,
+   "jump": 0.34
+  },
+  {
+   "frame": 4974,
+   "n": -6,
+   "kind": "paragraph",
+   "gap": 1.21,
+   "t": 165.8,
+   "jump": 0.46
+  },
+  {
+   "frame": 5074,
+   "n": -11,
+   "kind": "sentence",
+   "gap": 1.11,
+   "t": 169.133,
+   "jump": 0.2
+  },
+  {
+   "frame": 5143,
+   "n": -6,
+   "kind": "section",
+   "gap": 1.81,
+   "t": 171.433,
+   "jump": 0.05
+  },
+  {
+   "frame": 5302,
+   "n": -8,
+   "kind": "sentence",
+   "gap": 1.0,
+   "t": 176.733,
+   "jump": 0.01
+  },
+  {
+   "frame": 5403,
+   "n": -10,
+   "kind": "sentence",
+   "gap": 1.08,
+   "t": 180.1,
+   "jump": 0.11
+  },
+  {
+   "frame": 5516,
+   "n": -4,
+   "kind": "paragraph",
+   "gap": 1.12,
+   "t": 183.867,
+   "jump": 0.01
+  },
+  {
+   "frame": 5696,
+   "n": -5,
+   "kind": "sentence",
+   "gap": 0.92,
+   "t": 189.867,
+   "jump": 0.01
+  },
+  {
+   "frame": 5775,
+   "n": -8,
+   "kind": "paragraph",
+   "gap": 1.26,
+   "t": 192.5,
+   "jump": 0.03
+  },
+  {
+   "frame": 5876,
+   "n": -3,
+   "kind": "sentence",
+   "gap": 0.84,
+   "t": 195.867,
+   "jump": 0.27
+  },
+  {
+   "frame": 6029,
+   "n": -19,
+   "kind": "scripted-paragraph",
+   "gap": 2.76,
+   "t": 200.967,
+   "jump": 0.7
+  },
+  {
+   "frame": 6195,
+   "n": -6,
+   "kind": "sentence",
+   "gap": 0.95,
+   "t": 206.5,
+   "jump": 0.02
+  },
+  {
+   "frame": 6333,
+   "n": -13,
+   "kind": "chapter",
+   "gap": 3.44,
+   "t": 211.1,
+   "jump": 0.0
+  },
+  {
+   "frame": 6419,
+   "vframe": 6419,
+   "n": 27,
+   "kind": "title",
+   "gap": 0.91,
+   "t": 213.967,
+   "hold": 6418,
+   "jump": 0.0
+  },
+  {
+   "frame": 6782,
+   "n": -5,
+   "kind": "paragraph",
+   "gap": 1.15,
+   "t": 226.067,
+   "jump": 0.08
+  },
+  {
+   "frame": 6955,
+   "n": -5,
+   "kind": "sentence",
+   "gap": 0.91,
+   "t": 231.833,
+   "jump": 0.02
+  },
+  {
+   "frame": 7058,
+   "n": -6,
+   "kind": "sentence",
+   "gap": 0.94,
+   "t": 235.267,
+   "jump": 0.03
+  },
+  {
+   "frame": 7097,
+   "n": -6,
+   "kind": "sentence",
+   "gap": 0.94,
+   "t": 236.567,
+   "jump": 0.24
+  },
+  {
+   "frame": 7422,
+   "n": -4,
+   "kind": "sentence",
+   "gap": 0.87,
+   "t": 247.4,
+   "jump": 0.05
+  },
+  {
+   "frame": 7527,
+   "n": -4,
+   "kind": "sentence",
+   "gap": 0.89,
+   "t": 250.9,
+   "jump": 0.14
+  },
+  {
+   "frame": 7900,
+   "n": -7,
+   "kind": "sentence",
+   "gap": 0.97,
+   "t": 263.333,
+   "jump": 0.03
+  },
+  {
+   "frame": 8019,
+   "n": -6,
+   "kind": "section",
+   "gap": 1.8,
+   "t": 267.3,
+   "jump": 0.0
+  },
+  {
+   "frame": 8377,
+   "n": -11,
+   "kind": "sentence",
+   "gap": 1.1,
+   "t": 279.233,
+   "jump": 0.02
+  },
+  {
+   "frame": 8465,
+   "n": -7,
+   "kind": "sentence",
+   "gap": 0.98,
+   "t": 282.167,
+   "jump": 0.01
+  },
+  {
+   "frame": 8506,
+   "n": -5,
+   "kind": "paragraph",
+   "gap": 1.17,
+   "t": 283.533,
+   "jump": 0.0
+  },
+  {
+   "frame": 8566,
+   "n": -4,
+   "kind": "sentence",
+   "gap": 0.89,
+   "t": 285.533,
+   "jump": 0.14
+  },
+  {
+   "frame": 8629,
+   "n": -10,
+   "kind": "sentence",
+   "gap": 1.07,
+   "t": 287.633,
+   "jump": 0.19
+  },
+  {
+   "frame": 8794,
+   "n": -4,
+   "kind": "paragraph",
+   "gap": 1.12,
+   "t": 293.133,
+   "jump": 0.1
+  },
+  {
+   "frame": 8878,
+   "n": -6,
+   "kind": "sentence",
+   "gap": 0.95,
+   "t": 295.933,
+   "jump": 0.12
+  },
+  {
+   "frame": 8938,
+   "n": -4,
+   "kind": "sentence",
+   "gap": 0.89,
+   "t": 297.933,
+   "jump": 0.11
+  },
+  {
+   "frame": 8992,
+   "n": -6,
+   "kind": "sentence",
+   "gap": 0.96,
+   "t": 299.733,
+   "jump": 0.66
+  },
+  {
+   "frame": 9124,
+   "n": -3,
+   "kind": "sentence",
+   "gap": 0.84,
+   "t": 304.133,
+   "jump": 0.0
+  },
+  {
+   "frame": 9181,
+   "n": -8,
+   "kind": "sentence",
+   "gap": 1.02,
+   "t": 306.033,
+   "jump": 0.12
+  },
+  {
+   "frame": 9561,
+   "n": -8,
+   "kind": "sentence",
+   "gap": 1.03,
+   "t": 318.7,
+   "jump": 0.01
+  },
+  {
+   "frame": 9717,
+   "n": -17,
+   "kind": "sentence",
+   "gap": 1.3,
+   "t": 323.9,
+   "jump": 0.75
+  },
+  {
+   "frame": 9867,
+   "n": -17,
+   "kind": "sentence",
+   "gap": 1.31,
+   "t": 328.9,
+   "jump": 0.14
+  },
+  {
+   "frame": 9988,
+   "n": -22,
+   "kind": "sentence",
+   "gap": 1.49,
+   "t": 332.933,
+   "jump": 0.02
+  },
+  {
+   "frame": 10085,
+   "n": -5,
+   "kind": "sentence",
+   "gap": 0.92,
+   "t": 336.167,
+   "jump": 0.01
+  },
+  {
+   "frame": 10136,
+   "n": -9,
+   "kind": "sentence",
+   "gap": 1.05,
+   "t": 337.867,
+   "jump": 0.02
+  },
+  {
+   "frame": 10201,
+   "n": -85,
+   "kind": "paragraph",
+   "gap": 3.84,
+   "t": 340.033,
+   "jump": 0.15
+  },
+  {
+   "frame": 10430,
+   "n": -5,
+   "kind": "section",
+   "gap": 1.78,
+   "t": 347.667,
+   "jump": 0.0
+  },
+  {
+   "frame": 10539,
+   "n": -20,
+   "kind": "sentence",
+   "gap": 1.41,
+   "t": 351.3,
+   "jump": 0.0
+  },
+  {
+   "frame": 10691,
+   "n": -6,
+   "kind": "sentence",
+   "gap": 0.95,
+   "t": 356.367,
+   "jump": 0.12
+  },
+  {
+   "frame": 10770,
+   "n": -11,
+   "kind": "sentence",
+   "gap": 1.13,
+   "t": 359.0,
+   "jump": 0.0
+  },
+  {
+   "frame": 10862,
+   "n": -10,
+   "kind": "sentence",
+   "gap": 1.09,
+   "t": 362.067,
+   "jump": 0.05
+  },
+  {
+   "frame": 10942,
+   "n": -23,
+   "kind": "paragraph",
+   "gap": 1.78,
+   "t": 364.733,
+   "jump": 0.15
+  },
+  {
+   "frame": 11240,
+   "n": -5,
+   "kind": "sentence",
+   "gap": 0.92,
+   "t": 374.667,
+   "jump": 0.01
+  },
+  {
+   "frame": 11336,
+   "n": -14,
+   "kind": "paragraph",
+   "gap": 1.46,
+   "t": 377.867,
+   "jump": 0.04
+  },
+  {
+   "frame": 11486,
+   "n": -9,
+   "kind": "sentence",
+   "gap": 1.06,
+   "t": 382.867,
+   "jump": 0.09
+  },
+  {
+   "frame": 11667,
+   "n": -26,
+   "kind": "scripted-paragraph",
+   "gap": 2.88,
+   "t": 388.9,
+   "jump": 0.24
+  },
+  {
+   "frame": 11860,
+   "n": -8,
+   "kind": "sentence",
+   "gap": 1.03,
+   "t": 395.333,
+   "jump": 0.0
+  },
+  {
+   "frame": 11954,
+   "n": -10,
+   "kind": "sentence",
+   "gap": 1.1,
+   "t": 398.467,
+   "jump": 0.0
+  },
+  {
+   "frame": 12142,
+   "n": -12,
+   "kind": "sentence",
+   "gap": 1.16,
+   "t": 404.733,
+   "jump": 0.19
+  },
+  {
+   "frame": 12204,
+   "n": -8,
+   "kind": "sentence",
+   "gap": 1.03,
+   "t": 406.8,
+   "jump": 0.0
+  },
+  {
+   "frame": 12282,
+   "n": -6,
+   "kind": "scripted-paragraph",
+   "gap": 2.19,
+   "t": 409.4,
+   "jump": 0.0
+  },
+  {
+   "frame": 12499,
+   "n": -8,
+   "kind": "section",
+   "gap": 1.87,
+   "t": 416.633,
+   "jump": 0.0
+  },
+  {
+   "frame": 12668,
+   "n": -10,
+   "kind": "sentence",
+   "gap": 1.09,
+   "t": 422.267,
+   "jump": 0.21
+  },
+  {
+   "frame": 12817,
+   "n": -8,
+   "kind": "scripted-paragraph",
+   "gap": 2.28,
+   "t": 427.233,
+   "jump": 0.03
+  },
+  {
+   "frame": 12965,
+   "n": -11,
+   "kind": "sentence",
+   "gap": 1.13,
+   "t": 432.167,
+   "jump": 0.06
+  },
+  {
+   "frame": 13189,
+   "n": -12,
+   "kind": "paragraph",
+   "gap": 1.41,
+   "t": 439.633,
+   "jump": 0.07
+  },
+  {
+   "frame": 13350,
+   "n": -6,
+   "kind": "sentence",
+   "gap": 0.94,
+   "t": 445.0,
+   "jump": 0.04
+  },
+  {
+   "frame": 13528,
+   "n": -7,
+   "kind": "paragraph",
+   "gap": 1.22,
+   "t": 450.933,
+   "jump": 0.04
+  },
+  {
+   "frame": 13669,
+   "n": -13,
+   "kind": "sentence",
+   "gap": 1.18,
+   "t": 455.633,
+   "jump": 0.41
+  },
+  {
+   "frame": 13739,
+   "n": -15,
+   "kind": "sentence",
+   "gap": 1.24,
+   "t": 457.967,
+   "jump": 0.08
+  },
+  {
+   "frame": 13900,
+   "n": -29,
+   "kind": "chapter",
+   "gap": 3.96,
+   "t": 463.333,
+   "jump": 0.0
+  },
+  {
+   "frame": 14001,
+   "vframe": 14001,
+   "n": 17,
+   "kind": "title",
+   "gap": 1.23,
+   "t": 466.7,
+   "hold": 14000,
+   "jump": 0.0
+  },
+  {
+   "frame": 14418,
+   "n": -8,
+   "kind": "paragraph",
+   "gap": 1.28,
+   "t": 480.6,
+   "jump": 0.01
+  },
+  {
+   "frame": 14582,
+   "n": -8,
+   "kind": "sentence",
+   "gap": 1.09,
+   "t": 486.067,
+   "jump": 0.61
+  },
+  {
+   "frame": 14768,
+   "n": -16,
+   "kind": "sentence",
+   "gap": 1.27,
+   "t": 492.267,
+   "jump": 0.01
+  },
+  {
+   "frame": 14926,
+   "n": -9,
+   "kind": "paragraph",
+   "gap": 1.31,
+   "t": 497.533,
+   "jump": 0.01
+  },
+  {
+   "frame": 15222,
+   "n": -9,
+   "kind": "sentence",
+   "gap": 1.05,
+   "t": 507.4,
+   "jump": 0.04
+  },
+  {
+   "frame": 15299,
+   "n": -6,
+   "kind": "section",
+   "gap": 1.79,
+   "t": 509.967,
+   "jump": 0.03
+  },
+  {
+   "frame": 15561,
+   "n": -5,
+   "kind": "paragraph",
+   "gap": 1.16,
+   "t": 518.7,
+   "jump": 0.02
+  },
+  {
+   "frame": 15793,
+   "n": -5,
+   "kind": "sentence",
+   "gap": 0.92,
+   "t": 526.433,
+   "jump": 0.03
+  },
+  {
+   "frame": 15939,
+   "n": -4,
+   "kind": "sentence",
+   "gap": 0.87,
+   "t": 531.3,
+   "jump": 0.0
+  },
+  {
+   "frame": 16013,
+   "n": -7,
+   "kind": "sentence",
+   "gap": 0.97,
+   "t": 533.767,
+   "jump": 0.01
+  },
+  {
+   "frame": 16186,
+   "n": -9,
+   "kind": "sentence",
+   "gap": 1.04,
+   "t": 539.533,
+   "jump": 0.01
+  },
+  {
+   "frame": 16339,
+   "n": -13,
+   "kind": "paragraph",
+   "gap": 1.43,
+   "t": 544.633,
+   "jump": 0.01
+  },
+  {
+   "frame": 16575,
+   "n": -4,
+   "kind": "paragraph",
+   "gap": 1.14,
+   "t": 552.5,
+   "jump": 0.0
+  },
+  {
+   "frame": 16705,
+   "n": -7,
+   "kind": "sentence",
+   "gap": 0.98,
+   "t": 556.833,
+   "jump": 0.0
+  },
+  {
+   "frame": 16876,
+   "n": -19,
+   "kind": "paragraph",
+   "gap": 1.62,
+   "t": 562.533,
+   "jump": 0.07
+  },
+  {
+   "frame": 16973,
+   "n": -5,
+   "kind": "sentence",
+   "gap": 0.92,
+   "t": 565.767,
+   "jump": 0.0
+  },
+  {
+   "frame": 17113,
+   "n": -17,
+   "kind": "scripted-paragraph",
+   "gap": 2.58,
+   "t": 570.433,
+   "jump": 0.08
+  },
+  {
+   "frame": 17295,
+   "n": -25,
+   "kind": "chapter",
+   "gap": 3.82,
+   "t": 576.5,
+   "jump": 0.11
+  },
+  {
+   "frame": 17397,
+   "n": -7,
+   "kind": "sentence",
+   "gap": 0.98,
+   "t": 579.9,
+   "jump": 0.0
+  },
+  {
+   "frame": 17495,
+   "n": -6,
+   "kind": "sentence",
+   "gap": 0.94,
+   "t": 583.167,
+   "jump": 0.56
+  },
+  {
+   "frame": 17633,
+   "n": -6,
+   "kind": "paragraph",
+   "gap": 1.19,
+   "t": 587.767,
+   "jump": 0.36
+  },
+  {
+   "frame": 17735,
+   "n": -11,
+   "kind": "paragraph",
+   "gap": 1.37,
+   "t": 591.167,
+   "jump": 0.56
+  },
+  {
+   "frame": 17904,
+   "n": -7,
+   "kind": "paragraph",
+   "gap": 1.24,
+   "t": 596.8,
+   "jump": 0.02
+  },
+  {
+   "frame": 18222,
+   "n": -6,
+   "kind": "paragraph",
+   "gap": 1.19,
+   "t": 607.4,
+   "jump": 0.08
+  },
+  {
+   "frame": 18290,
+   "n": -3,
+   "kind": "sentence",
+   "gap": 0.86,
+   "t": 609.667,
+   "jump": 0.03
+  },
+  {
+   "frame": 18501,
+   "n": -10,
+   "kind": "sentence",
+   "gap": 1.08,
+   "t": 616.7,
+   "jump": 0.0
+  },
+  {
+   "frame": 18629,
+   "n": -3,
+   "kind": "paragraph",
+   "gap": 1.1,
+   "t": 620.967,
+   "jump": 0.0
+  },
+  {
+   "frame": 18970,
+   "n": -10,
+   "kind": "scripted-chapter",
+   "gap": 3.32,
+   "t": 632.333,
+   "jump": 0.0
+  },
+  {
+   "frame": 19261,
+   "n": -4,
+   "kind": "sentence",
+   "gap": 0.89,
+   "t": 642.033,
+   "jump": 0.02
+  },
+  {
+   "frame": 19385,
+   "n": -7,
+   "kind": "sentence",
+   "gap": 0.98,
+   "t": 646.167,
+   "jump": 0.0
+  },
+  {
+   "frame": 19523,
+   "n": -3,
+   "kind": "paragraph",
+   "gap": 1.1,
+   "t": 650.767,
+   "jump": 0.0
+  },
+  {
+   "frame": 19710,
+   "n": -4,
+   "kind": "sentence",
+   "gap": 0.87,
+   "t": 657.0,
+   "jump": 0.0
+  },
+  {
+   "frame": 19856,
+   "n": -3,
+   "kind": "sentence",
+   "gap": 0.84,
+   "t": 661.867,
+   "jump": 0.0
+  },
+  {
+   "frame": 20008,
+   "n": -4,
+   "kind": "sentence",
+   "gap": 0.87,
+   "t": 666.933,
+   "jump": 0.45
+  },
+  {
+   "frame": 20312,
+   "n": -13,
+   "kind": "paragraph",
+   "gap": 1.43,
+   "t": 677.067,
+   "jump": 0.0
+  },
+  {
+   "frame": 20453,
+   "n": -4,
+   "kind": "sentence",
+   "gap": 0.87,
+   "t": 681.767,
+   "jump": 0.01
+  },
+  {
+   "frame": 20638,
+   "n": -7,
+   "kind": "sentence",
+   "gap": 0.97,
+   "t": 687.933,
+   "jump": 0.15
+  },
+  {
+   "frame": 20847,
+   "n": -4,
+   "kind": "sentence",
+   "gap": 0.89,
+   "t": 694.9,
+   "jump": 0.56
+  },
+  {
+   "frame": 21065,
+   "n": -4,
+   "kind": "paragraph",
+   "gap": 1.14,
+   "t": 702.167,
+   "jump": 0.0
+  }
+ ],
+ "old_frames": 21444,
+ "new_frames": 20493,
+ "saved_s": 31.7
+}

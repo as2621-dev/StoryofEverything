@@ -1,0 +1,77 @@
+<!doctype html><meta charset="utf-8">
+<!-- Channel logo and banner, drawn with the motion kit. The two paper landscapes are AI-generated on green (art/wing-01.png, wing-06.png); python key.py cuts them out (needs pillow, numpy). Render: node branding/render.js -->
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&display=block" rel="stylesheet">
+<link rel="stylesheet" href="../kit/assets/kit/kit.css">
+<style>
+body{margin:0} #root{position:relative;overflow:hidden}
+.over{position:absolute;inset:0}
+.mark{position:absolute} .mark svg{overflow:visible;display:block}
+.wing{position:absolute;filter:drop-shadow(0 8px 12px rgba(5,10,16,.5))}
+.name{position:absolute;left:0;width:2560px;top:663px;text-align:center;font:700 102px/1 Newsreader;letter-spacing:-.012em;color:#F4EFE0;text-shadow:0 3px 10px rgba(8,14,20,.6)}
+.tag{position:absolute;left:50%;top:805px;transform:translateX(-50%);white-space:nowrap;padding-left:.3em;font:600 26px/1 "IBM Plex Mono";letter-spacing:.3em;color:#E2AF51}
+</style>
+<div id="root"></div>
+<script src="../kit/assets/vendor/gsap.min.js"></script>
+<script src="../kit/assets/vendor/d3-array.min.js"></script>
+<script src="../kit/assets/vendor/d3-geo.min.js"></script>
+<script src="../kit/assets/vendor/d3-geo-projection.min.js"></script>
+<script src="../kit/assets/vendor/topojson-client.min.js"></script>
+<script src="../kit/assets/vendor/land-50m.js"></script>
+<script src="../kit/assets/vendor/land-110m.js"></script>
+<script>window.__timelines={}</script>
+<script src="../kit/assets/kit/kit.js"></script>
+<script>
+const isLogo = location.hash === "#logo", root = document.getElementById("root");
+const W = isLogo ? 800 : 2560, H = isLogo ? 800 : 1440;
+root.dataset.width = W; root.dataset.height = H; root.style.width = W + "px"; root.style.height = H + "px";
+const st = Kit.stage(root, { theme: "navy", tabs: false, reasons: false });
+// the kit's own compass mark, taken from its chrome and enlarged
+const mark = root.querySelector(".kit-mark"); root.querySelector(".kit-logo").remove();
+const over = document.createElement("div"); over.className = "over"; st.el.appendChild(over); // above every paper layer
+function div(cls, text, parent) { const d = document.createElement("div"); d.className = cls; if (text) d.textContent = text; (parent || over).appendChild(d); return d; }
+function placeMark(cx, cy, size, parent) { const d = div("mark", "", parent); d.style.left = cx - size / 2 + "px"; d.style.top = cy - size / 2 + "px"; mark.setAttribute("width", size); mark.setAttribute("height", size); d.appendChild(mark); }
+const NS = "http://www.w3.org/2000/svg";
+const el = (tag, at, parent) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); (parent || st.svg).appendChild(e); return e; };
+let tag;
+if (isLogo) placeMark(400, 400, 760, st.layer); else banner();
+
+// YouTube shows y 508-931 on computers, and only x 507-2053 of that on phones. The rest is TV only.
+function banner() {
+  let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const defs = el("defs", {});
+  el("feGaussianBlur", { stdDeviation: 5 }, el("filter", { id: "soft", filterUnits: "userSpaceOnUse", x: 0, y: 0, width: 2560, height: 1440 }, defs));
+  el("feGaussianBlur", { stdDeviation: "11 5" }, el("filter", { id: "aurblur", filterUnits: "userSpaceOnUse", x: -100, y: 0, width: 1200, height: 900 }, defs));
+  // stars, kept clear of the name
+  for (let i = 0; i < 230; i++) { const x = rnd() * 2560, y = rnd() * 900, r = 0.7 + rnd() * 1.6, gold = rnd() < 0.18, o = 0.2 + rnd() * 0.5;
+    if (!(x > 720 && x < 1840 && y > 520 && y < 840)) el("circle", { cx: x, cy: y, r, fill: gold ? "#E2AF51" : "#EFE9D9", opacity: o }); }
+  // northern lights over the tundra
+  const ag = el("g", { style: "mix-blend-mode:screen", filter: "url(#aurblur)" });
+  [["#35E0B4", 610, 40, 310, 0], ["#3FC9E0", 540, 55, 270, 1.7], ["#9A6CE0", 470, 35, 230, 3.1]].forEach(([c, y0, amp, h, ph], k) => {
+    const g = el("linearGradient", { id: "aur" + k, x1: 0, y1: 0, x2: 0, y2: 1 }, defs);
+    [[0, 0], [0.8, 0.8], [1, 0]].forEach(([o, a]) => el("stop", { offset: o, "stop-color": c, "stop-opacity": a }, g));
+    for (let x = -20; x < 900; x += 8) { const fade = Math.min(1, (900 - x) / 380), base = y0 + amp * Math.sin(x / 140 + ph) - x * 0.12, hh = h * (0.7 + 0.3 * Math.sin(x / 33 + ph * 2) * Math.sin(x / 71));
+      el("rect", { x, y: base - hh, width: 8.5, height: hh, fill: `url(#aur${k})`, opacity: 0.55 * fade }, ag); }
+  });
+  // paper sheets: a far ridge behind the two landscapes, then the front sheets below them
+  const sheet = (svg, fill, f) => { let d = "M-40,1500"; for (let x = -40; x <= 2600; x += 20) d += `L${x},${f(x).toFixed(1)}`; el("path", { d: d + "L2600,1500Z", fill, filter: Kit.filter(st.svg, "cut") }, svg); };
+  sheet(st.svg, "#143A4B", (x) => 880 + 9 * Math.sin(x / 97 + 1) + 6 * Math.sin(x / 41));
+  const wing = (side, x, y, w) => { const i = new Image(); i.src = `art/wing-${side}.png`; i.className = "wing"; i.style.cssText = `left:${x}px;top:${y}px;width:${w}px`; st.layer.appendChild(i); };
+  wing("left", 0, 454, 1129); wing("right", 1512, 436, 1048);
+  const dip = (x) => { const d = Math.min(1, Math.max(0, (Math.abs(x - 1280) - 330) / 900)); return d * d * (3 - 2 * d); }; // low under the name, lower still at the sides
+  [["#0F5468", 888, 97], ["#0D4355", 1120, 0], ["#11303F", 1250, 0], ["#131F29", 1370, 0]]
+    .forEach(([c, y, d], k) => sheet(st.top, c, (x) => y + d * dip(x) + 7 * Math.sin(x / 173 + k * 1.9) + 3 * Math.sin(x / 59 + k)));
+  placeMark(1280, 607, 92);
+  div("name", "Story of Everything");
+  tag = div("tag", "EVERY THING HAS A STORY");
+}
+// one thread of light through the tagline; its outer ends sit behind the palm (x 660) and the first city building (x 1830)
+function thread() {
+  const r = tag.getBoundingClientRect(), y = (r.top + r.bottom) / 2;
+  [[660, r.left - 30], [r.right + 30, 1830]].forEach(([a, b], k) => {
+    el("line", { x1: a, y1: y, x2: b, y2: y, stroke: "#E2AF51", "stroke-width": 7, opacity: 0.4, filter: "url(#soft)" });
+    el("line", { x1: a, y1: y, x2: b, y2: y, stroke: "#E2AF51", "stroke-width": 1.8, opacity: 0.9 });
+    el("circle", { cx: k ? a : b, cy: y, r: 4, fill: "#FCE59E" });
+  });
+}
+Promise.all([...document.images].map((i) => i.decode())).then(() => document.fonts.load('700 102px Newsreader')).then(() => document.fonts.load('600 26px "IBM Plex Mono"')).then(() => document.fonts.ready).then(() => { if (tag) thread(); window.ready = true; });
+</script>

@@ -4,8 +4,44 @@ Read this first, then continue. Delete it once the new session has taken over.
 
 ## Where things stand
 - **Episode 1 is DONE as final cut v5 (11:55), waiting for the owner's "approved".**
-  - Review page (clips + comment boxes, db notes): https://claude.ai/artifact/BTj3v9hHrBwY2GMLfSLtn7
-    (notes collections `notes-v1`…`notes-v5`; v5 page reads `notes-v5`, folds `notes-v4`).
+  - Review page (clips + comment boxes, db notes): https://claude.ai/artifact/EGhudnx5YQUr92fTC49i3b
+    (rebuilt 2026-12-21 on the new account, slug 6b782b54-fca3-48dc-a2f4-943c6f3ed02a; old BTj3v9hHrBwY2GMLfSLtn7 is gone)
+    (new page reads `notes-v5`; the old notes-v1…v4 stayed with the old artifact).
+    Each clip has **Attach files** (uploads in the artifact's assets; ids in the note's `files`, served at
+    `/_blob/<id>`, read with `read_asset`) and **Send to Claude** (sets `sentAt`, pings this session through the
+    comment channel). Per-note loop, started the moment a note arrives (owner ask 2026-12-21): set the note
+    `status: "working"` → read note and attachments → change that shot's sources (script/cues/plates; drafting and
+    image work through agy, Neon Medium) → render a preview of that shot → set `status: "done"`, a one-line `reply`,
+    and `next`. Script changes get a scratch TTS for the preview only; the publish cut still gets the one-take
+    narration pass.
+  - **v6 changes so far** (live in build_r5; the v6 assembly still has to run `sound_mix.py` + `assemble.py`):
+    1a-1 done 2026-12-21: `build_r5/c1/proj/compositions/c1-seed.html` (seed moves onto the grater on "We",
+    strokes 3.62-4.46, flakes per stroke, shadows under bases, grater 10 px lower) + grater sfx 3.4 -> 3.62 in
+    `build_r5/c1/proj/sfx.json` and `audio/sfx_placed.json`. Chapter render `build_r5/c1/chapter_v6.mp4`; preview
+    `review/v6-preview/1a-1-v6-preview.mp4`. NOTE: edit `compositions/c1-seed.html` directly: `src/c1-seed.js` is
+    older and `src/build.sh` would overwrite the composition with it.
+    1b-1 done 2026-12-21: `compositions/c1-roadmap.html` (seed/flag/Manhattan +28%, reordered to spoken order, even
+    columns, italic labels, pop-ins at word onsets; Manhattan redrawn at true proportions on a round inset). No sfx
+    change. Preview `review/v6-preview/1b-1-v6-preview.mp4`.
+    1b-2 done 2026-12-21: same file, dotted line replaced by a big "5 Chapters" title on "five" and large bold
+    chapter names under the icons on each word (onsets 44.15/45.03/46.00/47.05/48.25); icon clicks in
+    `build_r5/c1/proj/sfx.json` moved to match. Preview `review/v6-preview/1b-2-v6-preview.mp4` (its last 0.8 s is
+    v5's c2, unchanged).
+    1b-2 round 2: "5 Chapters" centred (y 470), shown 42.67-43.42 then faded 0.4 s; dotted line restored, drawn
+    43.72-44.10 under the icons and names.
+    2a-1 done 2026-12-21: `build_r5/c2/proj/compositions/c2-moluccas.html` opens on a cream cover card ("Chapter 1"
+    on "Chapter" 0.86, reason icon 0 lit there, seed cutout + glow pulse + zoom on "seed" 2.02, "The Seed" label),
+    faded out 2.34-2.76 before "Look"; corner map title hidden; map chip fades in with the map. sfx click added at
+    c2 1.96. Chapter rendered to `build_r5/c2/chapter_v6.mp4`. Preview `review/v6-preview/2a-1-v6-preview.mp4`.
+    2b-1 done 2026-12-21: `compositions/c2-route.html` same cream card ("Chapter 2" on "Chapter" 0.33 scene-local v5,
+    reason icon 1 lit there, dhow + dashed red wake + glow + zoom on "route" 1.32, "The Route" label), faded 1.95-2.40
+    before "Bandanese"; map zoom-out moved to start at the fade (inner `O(1.95)`); corner title hidden. sfx: zoom
+    whoosh 38.77 -> 40.48, click added at 39.77. Preview `review/v6-preview/2b-1-v6-preview.mp4`.
+    DECIDED 2026-12-21 (owner, in chat: "Add the pauses"): "Chapter one, the seed." and "Chapter two, the route." are
+    now their own paragraphs, each followed by [PAUSE 1.8s] (about 1 s longer than the natural in-section gap), in
+    `script_annotated.md`; `script.md` and `cues.json` regenerated with `tools/strip_script.py` (70 -> 72 paragraphs,
+    90 -> 94 cues; pre-change copies `*.r5.*`). Takes effect at the v6 one-take re-record; the card timings in
+    c2-moluccas / c2-route must then be re-timed to the new take (the cards can hold through the pause). No backup poll (cancelled 2026-12-21): if a ping misses, list `notes-v5` for sent notes still `open`.
   - Full cut on Drive: https://drive.google.com/file/d/1y1khKbte6m2JUSFzV59ASeMrYQPFuZZi/view
     (local: `E:\Youtube\Story of Everything\episodes\ep-001-run-and-manhattan\out\ep-001-nutmeg-v5-final.mp4`;
     Drive folder `G:\My Drive\Old Routes`).
@@ -48,3 +84,40 @@ publish to the same artifact (≤255 files per publish; ≤512 per version; drop
 2. On "approved": the upload kit — title, description (with the CC BY sound credits from `CREDITS.md`),
    YouTube chapter timestamps from `audio/timeline.json` chapter starts, thumbnail.
 3. Work continues here (`E:\Youtube\Story of Everything`); `C:\Users\ash\trade-routes` is no longer used.
+
+### v6 notes worked 2026-12-21 (batch: 2a-2, 2b-5, 3a-1)
+- 2a-2 (sound only): c2 sfx.json: quill 13.53 and pop 16.17 replaced by waves 13.58, gulls 13.62, thud 14.38 ("volcanic"), clicks 16.2 (Run) and 16.9 (Western end). Backup sfx.r6pre2a2.json.
+- 2b-5: c2-route.html: cape line reversed (Europe -> Banda); an eastIndiaman rides it on "sailed" (outer 32.84), coins + glow + "Rich" at Banda on "rich" (34.70). sfx: quill 71.24 -> ship_creak 71.37, coins 73.26. Backup c2-route.r6pre2b5.html.
+- 3a-1: c3-portugal.html: chapter card (Chapter 3, VOC flag, "The Company"), fades at 2.58 before "The Portuguese"; old "The company" title hidden. sfx icon click 0.6 -> 0.89, flag click 1.9. Script: "Chapter three, the company." own paragraph + [PAUSE 1.8s] (73 paragraphs). Backup c3-portugal.r6pre3a1.html.
+- Renders: c2/chapter_v6.mp4 (render_v6c.log), c3/chapter_v6.mp4 (render_v6.log), both EXIT 0. 3a-2 had text but was not sent: not worked.
+
+## v6 notes worked 2026-12-21 (batch 2: 3a-2, 3a-3, 4a-1, 5b-3, 5b-4, 6a-1, 6b-9)
+- 3a-2 `c3/proj/compositions/c3-council.html`: side-view Portuguese fort (wall, towers, flag) replaces the star; Bandanese attack with arrows, flash, fire, smoke; fort sags. Backup `*.r6pre3a2.*`.
+- 3a-3 same file: speech bubbles round the council table, village huts linked by dotted lines, "Village councils" label, gold coins on "rich men".
+- 4a-1 `c4/proj/compositions/c4-posts.html`: Chapter 4 card, Run island cutout on "the island". Script pause in `script_annotated.md`.
+- 5b-3 `c5/proj/compositions/run.html`: cows removed; stumps left where trees fall; English ship returns on "an English return"; struck sack + NOTHING TO SELL on "nothing to sell". Backup `run.r6pre5b3.html`.
+- 5b-4 same file: clear-out moved after the 5b-4 cut (fade at chapter 103.4) so 5b-3's last frame = 5b-4's first.
+- 6a-1 `c6/proj/compositions/c6-globe.html`: Chapter 5 card with treaty scroll; stage starts on icon 4, lights 5 on "Chapter". Needs the `[PAUSE 1.8s]` after "Chapter five, the treaty." in the script.
+- 6b-9 `c6/proj/compositions/c6-claims.html`: "About 100 years" card (1667 → c. 1770 bar) fades in, counts, fades out before the chapter's hold.
+- 7b-1 `c8/proj/assets/c8/c8.js` (`kitchen1a`): mug shadow is now the 1a-1 tight contact ellipse (cx 12, cy 246, rx 128, ry 12); affects both kitchen bookends (price.html, end.html). Backup `c8.r6pre7b1.js`.
+- 7b-5 `c8/proj/compositions/home.html`: `mhInset()` draws Manhattan as in 1b-1 (true proportions, red fort dot, round water plate) on the world map/balance (scale 0.74) and the economy card (scale 1). Backup `home.r6pre7b5.html`.
+- 7b-7 `c8/proj/compositions/end.html`: seed rubbed down the grater in four strokes from "grate" (Whisper word times), paired flakes to the foam, seed drops to the table and glows on "seed"; grater sfx 65.99 (dur 1.2) + click 68.58. Backup `end.r6pre7b7.html`, `sfx.r6pre7b7.json`.
+
+## v6 final 2026-12-21 (owner: duck the music, tighten slow spots)
+- Music duck (`tools/sound_mix.py`): -17 dB under speech (was -14), dip starts 0.4 s before each paragraph, plus a
+  voice-keyed dip (music kept >= 22 dB under the voice's 1 s level, up to 8 dB more). Voice over music, per paragraph:
+  median 18.6 -> 28.3 dB, worst 1 s window 7.0 -> 18.3 dB. Whisper intelligibility: 15/70 below 0.90 (v5: 18), all
+  number/name spelling only.
+- Pacing (`tools/tighten_pauses.py`): only silence edited, never the speech. Targets: chapter 3.0 s, section 1.6,
+  paragraph 1.0, in-paragraph 0.75, title 1.8 (the "Add the pauses" decision); scripted [PAUSE] kept at their length.
+  Cuts only where the picture is still (jump <= 0.8). 122 edits, 714.8 -> 683.1 s. Edits: `final_v6/edits.json`.
+  The narration is the v5 one-take (words unchanged); only silences changed.
+- Final: `episodes/ep-001-run-and-manhattan/final_v6/ep-001-nutmeg-v6-final.mp4`; Drive (personal, too big for the
+  connector): https://drive.google.com/file/d/18A35ODtBkJCdlOXdWWMwubQJdRjDNAVw/view ; channel Drive copy (use this one): https://drive.google.com/file/d/1onqU0L4pg-BKs1DWA2XRELsbCcT9AHYa/view
+
+## v6 review page 2026-12-21
+- https://claude.ai/artifact/BTj3v9hHrBwY2GMLfSLtn7 (slug 54b6a397-48a3-45d6-839f-b06d2b47b36c) now holds v6: it is NOT
+  gone, it belongs to the account this session's artifact connector uses. EGhudnx5YQUr92fTC49i3b is not reachable there.
+- Notes collection `notes-v6`. "Send to Claude" does not wake the session (wake not_armed): read `notes-v6` when asked.
+- Shot times: `review/clips.v6.json` = v5 `clips.json` mapped through `final_v6/edits.json`. Posters are embedded in
+  index.html (one publish takes at most 256 paths); v4 clips removed, v5 kept.
