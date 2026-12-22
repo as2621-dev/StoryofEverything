@@ -1,0 +1,344 @@
+{
+ "_doc": "Score v7 for ep-003. Each chapter cue is a list of phrases. A phrase starts from a clip's first bar at 'in' and is fully silent by 'out'; between phrases the music is silent (verdict lines, [PAUSE] marks, chapter turns). 'phases' = [variant, from_time]: the clip variant used for slots whose midpoint falls after from_time. 'end': resolve = last chord rings and decays over 'decay' s; dry = short stop. Phase gains (dB) shape the energy curve.",
+ "phase_gain_db": {
+  "sparse": -2,
+  "warm": 0,
+  "end": -1,
+  "rustic": 0,
+  "tension": 1,
+  "hollow": -3,
+  "airy": -1,
+  "build": 0,
+  "buoyant": 1,
+  "elegy": -3,
+  "pulse": -4,
+  "clockwork": 0,
+  "tight": 1,
+  "grave": 0,
+  "lift": 0,
+  "bleak": 1,
+  "tense": 0,
+  "discovery": 1,
+  "question": -2,
+  "nordic": 0,
+  "solemn": -2,
+  "warm_end": -1,
+  "clockwork2": 2,
+  "tight2": 3,
+  "lift2": 4,
+  "weight": 3,
+  "pulse2": -3
+ },
+ "chapters": [
+  {
+   "cue": "c1",
+   "phrases": [
+    {
+     "in": 0.0,
+     "out": 51.5,
+     "phases": [
+      [
+       "sparse",
+       0
+      ],
+      [
+       "warm",
+       31.0
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "ticking to the 8-billion globe; pale rocks; chord under 'bankruptcy'; silent [PAUSE 2s]"
+    },
+    {
+     "in": 52.5,
+     "out": 74.5,
+     "phases": [
+      [
+       "end",
+       52.5
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "three questions + chapter icons; suspended chord into the turn"
+    }
+   ]
+  },
+  {
+   "cue": "c2",
+   "phrases": [
+    {
+     "in": 76.0,
+     "out": 133.2,
+     "phases": [
+      [
+       "rustic",
+       76.0
+      ],
+      [
+       "tension",
+       94.0
+      ],
+      [
+       "hollow",
+       117.0
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "silent on 'They weren't snow' and through the turn"
+    }
+   ]
+  },
+  {
+   "cue": "c3A",
+   "phrases": [
+    {
+     "in": 137.0,
+     "out": 166.0,
+     "phases": [
+      [
+       "airy",
+       137.0
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "coast, current, birds; silent from 'What looked like snow' through 'Guano.' and its pause"
+    },
+    {
+     "in": 173.4,
+     "out": 204.9,
+     "phases": [
+      [
+       "airy",
+       172.4
+      ],
+      [
+       "build",
+       194.5
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "15 storeys; 1802 sample; silent [PAUSE 2s]; v7b: re-enters 1 s later"
+    },
+    {
+     "in": 205.8,
+     "out": 272.6,
+     "phases": [
+      [
+       "build",
+       205.8
+      ],
+      [
+       "buoyant",
+       233.0
+      ]
+     ],
+     "end": "dry",
+     "decay": 0.6,
+     "note": "boom to 1861; stops dry on the shovel (272.0); silent on 'Somebody had to dig it.'"
+    }
+   ]
+  },
+  {
+   "cue": "c3B",
+   "phrases": [
+    {
+     "in": 276.4,
+     "out": 322.0,
+     "phases": [
+      [
+       "elegy",
+       276.4
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.8,
+     "note": "Peck; no swell under the suicide quote; silent [PAUSE 2s] over the empty cliff"
+    },
+    {
+     "in": 322.8,
+     "out": 330.5,
+     "phases": [
+      [
+       "pulse2",
+       322.8
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "v7b: elegy ended at 322.0; cold sparse low-piano pulse (no cello) for the coins into Lima"
+    }
+   ]
+  },
+  {
+   "cue": "c4",
+   "phrases": [
+    {
+     "in": 331.96,
+     "out": 444.1,
+     "phases": [
+      [
+       "clockwork2",
+       331.96
+      ],
+      [
+       "tight2",
+       367.5
+      ],
+      [
+       "tight",
+       425.0
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "spending boom, Pardo's warning, loans, islands stripped; silent [PAUSE 2s]; v7b: driving pizzicato ostinato"
+    },
+    {
+     "in": 444.9,
+     "out": 486.4,
+     "phases": [
+      [
+       "grave",
+       444.9
+      ],
+      [
+       "lift2",
+       463.5
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "interest swallows the budget; fragile lift for Pardo; silent [PAUSE 2s] + 'It was too late.'; v7b: audible lift"
+    },
+    {
+     "in": 488.6,
+     "out": 498.2,
+     "phases": [
+      [
+       "bleak",
+       488.6
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.4,
+     "note": "bleak low strings; silent on 'In 1876, Peru defaulted.'"
+    },
+    {
+     "in": 501.05,
+     "out": 539.4,
+     "phases": [
+      [
+       "weight",
+       500.9
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "v7b: low strings land on DEFAULT 1876 (8:21) and again on the war arrows (8:48)",
+     "seq": [
+      [
+       "c4_weight_s67",
+       501.05,
+       false
+      ],
+      [
+       "c4_weight_s61",
+       528.2,
+       true,
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "c5",
+   "phrases": [
+    {
+     "in": 540.93,
+     "out": 595.1,
+     "phases": [
+      [
+       "tense",
+       540.93
+      ],
+      [
+       "discovery",
+       576.5
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "Crookes 1898; pivot to Haber at 9:37; silent [PAUSE 2s]"
+    },
+    {
+     "in": 595.95,
+     "out": 617.5,
+     "phases": [
+      [
+       "discovery",
+       595.95
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "22 years to spare; half of humanity; silent on 'Malthus's trap has not closed.' + [PAUSE 2s]"
+    },
+    {
+     "in": 621.0,
+     "out": 631.1,
+     "phases": [
+      [
+       "question",
+       621.0
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "questioning chord into the turn"
+    }
+   ]
+  },
+  {
+   "cue": "c6",
+   "phrases": [
+    {
+     "in": 632.61,
+     "out": 712.1,
+     "phases": [
+      [
+       "nordic",
+       632.61
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "Ekofisk, 1986, the two locks, the not-quite-fair match; silent [PAUSE 3s]"
+    },
+    {
+     "in": 713.93,
+     "out": 777.3,
+     "phases": [
+      [
+       "solemn",
+       713.93
+      ],
+      [
+       "warm_end",
+       732.4
+      ]
+     ],
+     "end": "resolve",
+     "decay": 2.0,
+     "note": "cost ledger; birds return; last chord under 'a year', fully silent (-60 dB) by 777.3",
+     "floor_db": 60
+    }
+   ]
+  }
+ ]
+}

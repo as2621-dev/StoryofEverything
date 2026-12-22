@@ -1,0 +1,133 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c6c-dusk" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c6/c6.js"></script>
+  <script>
+    (function () {
+      const ID = "c6c-dusk", S0 = 119.6, DUR = 29.45;
+      // 6c ¶51 (120.35–145.06) + the film's last hold: TODAY, the pale rocks at dusk with one white-gold layer, seabirds
+      // circling. Pardo's quote returns, small, clear of the rocks. On "one", "two", "three": a thick, bright layer lands on
+      // all three rocks, with Malthus's loaf row counting 1, 2, 3 above. Birds settle; calm hold, no motion in the last 1.2 s.
+      const sc = C6.scene(ID, S0, { theme: "navy", date: "TODAY", active: -1 });
+      const { tl, st, T } = sc; const P = WG.P;
+      WG.sky(st, { kind: "dusk", horizon: 700 });
+      st.fadeIn(tl, 0, 0.5);
+
+      const isl = WG.islands(st, { x: 960, y: 840, size: 1300, state: "regrowth", grown: 1, layers: 3, grow: 34, restLayers: 3, birds: 76, flyers: 0 });
+      C6.growRocks(isl, 1);
+      // v8 round 2 (owner note 6c-3): bold birds, one picture per phrase, and layers that count 1, 2, 3 with the voice.
+      const L = (x, y, t, o) => WG.label(st.top, [x, y], t, Object.assign({ anchor: "middle", size: 44, weight: 700, haloColor: "bg" }, o || {}));
+      const O = { x: 960, y: 840, size: 1300 }, CXS = [-258, 92, 342], HW = [170, 131, 85], WORDS = [138.8, 140.4, 141.8];
+      const r = Kit.rng(41), lerp = (a, b, k) => a + (b - a) * k, cl = (v) => Math.max(0, Math.min(1, v)), io = (v) => v * v * (3 - 2 * v);
+
+      // "This cannot be eternal, Manuel Pardo warned."
+      const q = WG.quote(st, { x: 230, y: 862, w: 760, text: "This cannot be eternal.", source: "Manuel Pardo, 1860", size: 54 });
+      q.in(tl, T(120.1), "place");
+      Kit.exit(tl, T(123.9), q.el, { style: "lift" });
+
+      // "Peru spent a centuries-old mountain in thirty years": the old mountain stands again, then goes layer by layer
+      Kit.setDate(tl, T(124.4), "THE GUANO AGE"); Kit.setDate(tl, T(129.2), "TODAY");
+      const old = L(960, 950, "A CENTURIES-OLD MOUNTAIN", { size: 48 }); old.in(tl, T(125.1));
+      [0, 1, 2].forEach((i) => {
+        const it = isl.island(i);
+        it.strata.forEach((s, k) => {
+          tl.fromTo(s, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(1.5)", immediateRender: false }, T(124.45 + k * 0.13 + i * 0.06));
+          tl.fromTo(s, { opacity: 1, y: 0 }, { opacity: 0, y: -16, duration: 0.26, ease: "power2.in", immediateRender: false }, T(126.75 + (4 - k) * 0.27 + i * 0.04));
+        });
+        tl.fromTo(it.regrow[0].g, { opacity: 1 }, { opacity: 0, duration: 0.3, immediateRender: false }, T(124.4));   // hidden under the old caps
+      });
+      Kit.exit(tl, T(126.35), [old.el], { style: "lift" });
+      const yrs = C6.S("text", { x: 960, y: 965, "text-anchor": "middle", "font-family": "Newsreader", "font-size": 96, "font-weight": 700, fill: P.goldCore, opacity: 0 }, st.top), yv = { v: 0 };
+      yrs.textContent = "0 YEARS";
+      tl.fromTo(yrs, { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, T(126.85));
+      tl.fromTo(yv, { v: 0 }, { v: 30, duration: 1.0, ease: "power1.out", immediateRender: false, onUpdate: () => { yrs.textContent = Math.round(yv.v) + " YEARS"; } }, T(126.9));
+      tl.fromTo(yrs, { opacity: 1 }, { opacity: 0, duration: 0.35, immediateRender: false }, T(128.75));
+
+      // "Yet today, out on Peru's pale rocks, where the colonies hold on"
+      const lr = L(960, 950, "PERU'S PALE ROCKS, TODAY", { size: 48 }); lr.in(tl, T(130.7)); Kit.exit(tl, T(133.6), [lr.el], { style: "lift" });
+
+      // v8 round 3 (owner note 6c-3): the flock flies at one steady pace (C6.flight), one bird per cell of an 8 x 5 grid. They come
+      // down from "where the colonies hold on"; all 40 have settled by 138.2, before "One". Only then do the layers grow.
+      const DEPTH = [{ s: [1.7, 2.1], o: 0.78, f: 1.05, v: 92, w: 2.9 }, { s: [2.7, 3.3], o: 0.95, f: 0.92, v: 104, w: 2.8 }, { s: [4.1, 4.9], o: 1, f: 0.8, v: 116, w: 2.6 }];
+      const grow = (t, i, j) => 1 - Math.pow(1 - cl((t - WORDS[j] - i * 0.07) / 0.6), 3), level = (t, i) => grow(t, i, 0) + grow(t, i, 1) + grow(t, i, 2);
+      // each layer's surface rises from the one below it, so the birds always stand on it
+      const bands = []; [0, 1, 2].forEach((i) => [0, 1, 2].forEach((j) => { const g = isl.island(i).regrow[j].g, n = g.children[0].getAttribute("d").match(/-?[\d.]+,-?[\d.]+/g).map((s) => s.split(",").map(Number)), N = n.length / 2;
+        bands.push({ g: g, i: i, j: j, top: n.slice(0, N), bot: n.slice(N).reverse() }); }));
+      const drawLayers = (t) => bands.forEach((b) => { const e = t < 125.5 && b.j === 0 ? 1 : grow(t, b.i, b.j), up = b.top.map((q, k) => q[0] + "," + (b.bot[k][1] + (q[1] - b.bot[k][1]) * e).toFixed(2)), edge = "M" + up.join("L");
+        b.g.children[0].setAttribute("d", edge + "L" + b.bot.slice().reverse().join("L") + "Z"); b.g.children[1].setAttribute("d", edge); b.g.children[2].setAttribute("d", edge); });
+      const NEED = [20, 10, 10], rest = [0, 1, 2].map((i) => {
+        const all = isl.island(i).rockBirds.filter((b) => Math.abs(b.x - CXS[i]) < 0.66 * HW[i]).sort((m, n) => m.x - n.x), out = [];
+        for (let k = 0; k < NEED[i]; k++) { const x = CXS[i] + (k / (NEED[i] - 1) - 0.5) * 1.24 * HW[i]; let j = 0; all.forEach((b, z) => { if (Math.abs(b.x - x) < Math.abs(all[j].x - x)) j = z; }); out.push(all.splice(j, 1)[0]); }
+        return out.map((b) => ({ el: b.el, x: b.x, y3: b.y + 8, i: i, f: 34 * (1 - Math.pow(Math.abs(b.x - CXS[i]) / HW[i] / 0.86, 6)), sc: b.el.getAttribute("transform").match(/scale\(([^)]+)\)/)[0], y: b.y }));
+      });
+      const layers = [0, 1, 2].map(() => C6.S("g", { filter: Kit.filter(st.top, "pinlift") }, st.top)), birds = [];
+      for (let row = 0; row < 5; row++) for (let c = 0; c < 8; c++) {
+        const d = [0, 1, 2, 0, 1][(c * 2 + row * 3) % 5], D = DEPTH[d], i0 = c < 4 ? 0 : c < 6 ? 1 : 2;
+        const b = { d: d, s: lerp(D.s[0], D.s[1], r()), o: D.o, f: D.f * (0.94 + r() * 0.12), ph: r() * 6.283, ph2: r() * 6.283 };
+        b.to = rest[i0].splice(Math.floor(r() * rest[i0].length), 1)[0];
+        b.t0 = 120.1 + r() * 1.5;
+        b.t1 = 133.0 + 5.1 * (((row * 8 + c) * 17) % 40) / 39;                       // landings evenly spaced, 133.0 to 138.1
+        b.path = C6.flight({ from: C6.rockPoint(O, i0, CXS[i0] + (r() - 0.5) * [290, 220, 140][i0] * 0.7, -[80, 66, 52][i0]), to: C6.rockPoint(O, i0, b.to.x, b.to.y + 3 * b.to.f),
+          home: [90 + 217.5 * (c + 0.5) + (r() - 0.5) * 60, 172 + 78 * (row + 0.5) + (r() - 0.5) * 26], rx: 84, ry: 44, a0: r() * 6.283, dir: (row + c) % 2 ? 1 : -1, t0: b.t0, t1: b.t1, v: D.v });
+        b.el = C6.S("g", { opacity: 0 }, layers[d]);
+        b.wing = C6.S("path", { fill: "none", stroke: P.flyer, "stroke-width": D.w, "stroke-linecap": "round", "stroke-linejoin": "round" }, b.el);
+        if (d) { C6.S("path", { d: "M-1.9,0.2 C-1.6,-1.7 1.6,-1.7 1.9,0.2 C1.5,2.6 -1.5,2.6 -1.9,0.2Z", fill: P.flyer }, b.el); C6.S("path", { d: "M-0.7,1.7 L0,3.5 L0.7,1.7Z", fill: P.goldDeep }, b.el); }
+        birds.push(b);
+      }
+      // "the birds are building it back": white specks drop from birds that are passing over the rocks
+      const drops = [];
+      for (let k = 0; k < 900 && drops.length < 46; k++) {
+        const t = 133.7 + r() * 2.2, b = birds[Math.floor(r() * 40)]; if (t > b.t1 - 1.2) continue;
+        const p = b.path.at(t), i = [0, 1, 2].find((j) => { const A = C6.rockPoint(O, j, CXS[j] - 0.7 * HW[j], 0)[0], B = C6.rockPoint(O, j, CXS[j] + 0.7 * HW[j], 0)[0]; return p[0] > A && p[0] < B; });
+        if (i == null || p[1] > 600) continue;
+        drops.push({ t: t, x: p[0], y0: p[1] + 10, y1: C6.rockPoint(O, i, CXS[i], -[64, 54, 40][i])[1], el: C6.S("ellipse", { rx: 5, ry: 8, fill: P.chalk, opacity: 0 }, st.top) });
+      }
+      const T0 = 120.1, END = 142.6;
+      const drawBirds = (t) => {
+        drawLayers(t);
+        birds.forEach((b) => {
+          const p = b.path.at(t), up = io(cl((t - b.t0) / 4)), dn = io(cl((t - b.t1 + 3.6) / 3.6)), s = lerp(lerp(1.7, b.s, up), 1.75, dn), o = lerp(lerp(1, b.o, up), 1, dn);
+          const k = Math.sin(6.283 * b.f * t + b.ph) * (0.62 + 0.2 * Math.sin(0.5 * t + b.ph2)), a = (-1.5 + 1.8 * k).toFixed(2), m = (-2.2 - 4 * k).toFixed(2), sit = cl((t - b.t1) / 0.2);
+          b.wing.setAttribute("d", `M-10,${a} Q-5,${m} 0,0 Q5,${m} 10,${a}`);
+          b.el.setAttribute("transform", `translate(${p[0].toFixed(2)},${p[1].toFixed(2)}) rotate(${(9 * p[2] * up * (1 - dn)).toFixed(2)}) scale(${s.toFixed(3)})`);
+          b.el.setAttribute("opacity", (o * cl((t - b.t0) / 0.4) * (1 - sit)).toFixed(3));
+          b.to.el.setAttribute("opacity", sit.toFixed(3));
+          b.to.el.setAttribute("transform", `translate(${b.to.x.toFixed(2)},${(b.to.y3 + (3 - level(t, b.to.i)) * b.to.f).toFixed(2)}) ${b.to.sc}`);
+        });
+        drops.forEach((d) => { const k = (t - d.t) / 0.7; d.el.setAttribute("opacity", k > 0 && k < 1 ? 1 : 0); d.el.setAttribute("cx", d.x.toFixed(1)); d.el.setAttribute("cy", lerp(d.y0, d.y1, cl(k) * cl(k)).toFixed(1)); });
+      };
+      const clock = { v: T0 };
+      tl.fromTo(clock, { v: T0 }, { v: END, duration: END - T0, ease: "none", immediateRender: false, onUpdate: () => drawBirds(clock.v) }, T(T0));
+
+      // "the way Malthus said food grows. One layer, then two, then three": loaves and layers count together
+      const lm = L(960, 178, "HOW FOOD GROWS", { size: 36 }); lm.in(tl, T(137.2));
+      const m = WG.malthus(st, { x: 880, y: 120, tone: "light", labels: false, peopleStep: -1, loafCount: 0 });
+      WORDS.forEach((w, j) => {
+        m.loafTo(tl, T(w), j + 1);
+        [0, 1, 2].forEach((i) => { const G = isl.island(i).regrow[j], t = T(w + i * 0.07);
+          tl.fromTo(G.g, { opacity: 0 }, { opacity: 1, duration: 0.1, immediateRender: false }, t);
+          tl.fromTo(G.flash, { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, t + 0.1);
+          tl.to(G.flash, { opacity: j < 2 ? 0 : 0.35, duration: 0.9, ease: "power1.inOut" }, t + 0.4); });
+      });
+      Kit.exit(tl, T(143.6), [m, lm.el], { style: "lift" });
+
+      // "A hand's width a year."
+      const hand = C6.cut(st, { x: 455, y: 957, scale: 0.5 }, C6.handPieces()); hand.place(tl, T(142.5), { from: "left", dist: 60, dur: 0.4 });
+      const lh = L(1030, 968, "A hand's width a year", { font: "serif", size: 76, upper: false }); lh.in(tl, T(142.65));
+      C6.finish(sc, ID, DUR);
+    })();
+  </script>
+</template>

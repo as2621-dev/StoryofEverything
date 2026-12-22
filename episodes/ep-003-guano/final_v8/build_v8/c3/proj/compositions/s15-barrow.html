@@ -1,0 +1,81 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s15-barrow" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c3/c3.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="s15-barrow"]');
+      const tl = gsap.timeline({ paused: true });
+      const S0 = 156.1, SCENE_DUR = 11.7;
+      const w = (t) => Math.max(0, +(t - S0).toFixed(3));
+      const st = Kit.stage(root, { theme: "navy", date: "CHINCHA ISLANDS, 1853", reasons: WG.reasons, active: 1, channel: "STORY OF EVERYTHING" });
+      const bd = WG.backdrop(st, "slate");
+      const P = WG.P, C = C3, dark = true;
+      st.fadeIn(tl, 0, 0.25);
+      // 3c (v8, owner note 3c-2: match the pace of the shots before). Something moves on every phrase and the barrow never stops.
+      const heap = WG.heap(st, { x: 120, y: 960, size: 1000, seed: 5 });   // same mountain, slides in from 3c-1
+      const ground = C.cut(st, [{ rect: [-1000, 0, 2000, 140, 0], fill: "#23282E" }], { x: 960, y: 960, parent: st.svg });
+      // "had to dig" 156.6
+      const digger = WG.person(st, { x: 715, y: 805, size: 310, pose: "stand", tone: "light" });
+      digger.place(tl, w(156.15), { from: "right", dist: 60, dur: 0.3 });
+      const sh = WG.shovel(st, { x: 610, y: 835, size: 250, rotate: 4 });
+      sh.place(tl, w(156.2), { from: "top", dist: 50, dur: 0.3 });
+      [156.55, 157.05].forEach((t) => { sh.moveTo(tl, w(t), { x: 572, y: 845, rotate: -32 }, 0.2, "power2.in"); sh.moveTo(tl, w(t + 0.21), { x: 612, y: 800, rotate: 12 }, 0.26, "power2.out"); });
+      for (let n = 0; n < 8; n++) {
+        const t = (n < 4 ? 156.78 : 157.28) + (n % 4) * 0.05, dx = 230 + 45 * (n % 4), px = { u: 0 };
+        const o = C.cut(st, [{ d: "M-15,4 C-18,-10 -4,-17 6,-14 C18,-11 19,6 9,12 C-1,17 -13,14 -15,4Z", fill: P.chalk }], { x: 620, y: 700, scale: 0.8 + Kit.hash2(3, n) * 0.6 });
+        const at = () => o.el.setAttribute("transform", C.tf(620 + dx * px.u, 720 - 520 * px.u * (1 - px.u) + 225 * px.u, 0, o.scale));
+        at(); tl.fromTo(px, { u: 0 }, { u: 1, duration: 0.5, ease: "none", immediateRender: false, onUpdate: at }, w(t));
+        tl.fromTo(o.body, { opacity: 0 }, { opacity: 1, duration: 0.05, immediateRender: true }, w(t)); tl.to(o.body, { opacity: 0, duration: 0.15 }, w(157.65));
+      }
+      C.gone(tl, w(157.55), [digger, sh], { stagger: 0, dur: 0.22 });
+      // "and wheel" 157.9: he runs loads from the mountain to the stack until the end of the shot
+      const man = WG.person(st, { x: 385, y: 800, size: 320, pose: "barrow", tone: "light" });
+      tl.fromTo(man.body, { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: true }, w(157.6));
+      const X0 = 385, X1 = 585, run = { t: 157.6 }, go = () => {
+        const c = run.t < 158.2 ? (run.t - 157.6) / 1.2 : 0.5 + ((run.t - 158.2) % 1.2) / 1.2, k = ((c % 1) + 1) % 1, u = k < 0.5 ? k * 2 : 2 - k * 2, e = u * u * (3 - 2 * u), s = Math.floor(run.t * 12) / 12;
+        man.el.setAttribute("transform", C.tf(X0 + (X1 - X0) * e, 800 - 4 * Math.abs(Math.sin(s * 11)), 1.4 * Math.sin(s * 11), man.scale)); };
+      go(); tl.fromTo(run, { t: 157.6 }, { t: 167.8, duration: 10.2, ease: "none", immediateRender: false, onUpdate: go }, w(157.6));
+      // "five tons of guano" 158.2: five blocks drop on a see-saw, which sinks; the elephant brings it level on "elephant" 163.3
+      const PX = 1370, PY = 890, saw = C.S("g", {}, st.top), ang = { t: 157.9 };
+      C.cut(st, [{ d: "M0,-66 L58,0 L-58,0Z", fill: P.woodDark }], { x: PX, y: 960 }).place(tl, w(157.7), { from: "bottom" });
+      const plank = C.cut(st, [{ rect: [-390, 0, 780, 20, 4], fill: P.wood }], { x: 0, y: -10, parent: saw });
+      plank.place(tl, w(157.7), { from: "top" });
+      for (let i = 0; i < 5; i++) C.cut(st, C.block(180, 58), { x: -240, y: -10 - i * 61, parent: saw }).place(tl, w(158.2 + i * 0.2), { from: "top", dist: 60, dur: 0.25 });
+      const el = C.cut(st, C.elephant, { x: 195, y: -8, scale: 1.12, parent: saw });
+      el.place(tl, w(163.0), { from: "top", dist: 130, dur: 0.35 });
+      const tilt = () => { const t = ang.t; let a = -5.5 * Math.min(1, Math.max(0, (t - 158.3) / 1.0));
+        if (t > 163.3) { const u = t - 163.3; a = -5.5 * Math.exp(-3.2 * u) * Math.cos(6.5 * u); }
+        saw.setAttribute("transform", `translate(${PX},${PY}) rotate(${a.toFixed(3)})`); };
+      tilt(); tl.fromTo(ang, { t: 157.9 }, { t: 167.8, duration: 9.9, ease: "none", immediateRender: false, onUpdate: tilt }, w(157.9));
+      const l5 = C.lbl(st, 1130, 490, "0 TONS", w(158.2), tl, { size: 52, halo: false });
+      Kit.counter(l5.el, 0, 5, { format: (v) => Math.round(v) + " TONS", tl, at: w(158.25), dur: 0.95, ease: "none" });
+      C.lbl(st, 1130, 540, "A DAY", w(160.65), tl, { size: 38, halo: false });
+      C.lbl(st, 1590, 510, "≈ 1 ELEPHANT", w(163.35), tl, { size: 38, halo: false });
+      // "Every day, Sundays included": each day lands with its own five tons; Sunday lands on its word
+      "MTWTFSS".split("").forEach((ch, i) => {
+        const t = i < 6 ? 164.25 + i * 0.27 : 165.95, x = 560 + i * 132;
+        const d = C.cut(st, C.dayTile(ch, { rim: i === 6 }), { x, y: 235 });
+        d.place(tl, w(t), { from: "top", dist: 40, dur: 0.25 });
+        C.cut(st, [{ rect: [-46, -20, 92, 40, 3], fill: P.chalk }, { text: "5 T", y: 10, size: 28, font: "mono", weight: 700 }], { x, y: 330 }).place(tl, w(t + 0.12), { from: "top", dist: 30, dur: 0.25 });
+        if (i === 6) { d.moveTo(tl, w(166.15), { scale: 1.25 }, 0.18, "power2.out"); d.moveTo(tl, w(166.36), { scale: 1.08 }, 0.25, "power2.inOut"); }
+      });
+
+      tl.to({}, { duration: 0.01 }, SCENE_DUR - 0.01);
+      window.__timelines["s15-barrow"] = tl;
+    })();
+  </script>
+</template>

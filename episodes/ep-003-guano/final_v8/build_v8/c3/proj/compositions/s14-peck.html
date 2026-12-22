@@ -1,0 +1,114 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s14-peck" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c3/c3.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="s14-peck"]');
+      const tl = gsap.timeline({ paused: true });
+      const S0 = 140.9, SCENE_DUR = 15.7;
+      const w = (t) => Math.max(0, +(t - S0).toFixed(3));
+      const st = Kit.stage(root, { theme: "navy", date: "CHINCHA ISLANDS, 1853", reasons: WG.reasons, active: 1, channel: "STORY OF EVERYTHING" });
+      const bd = WG.backdrop(st, "slate");
+      const P = WG.P, C = C3, dark = true;
+      st.fadeIn(tl, 0, 0.5);
+      // 3c. Dark slate. A guano ship at anchor beside the cliff; a small anonymous figure at the rail with a notebook,
+      // GEORGE WASHINGTON PECK. On "about a thousand", rows of figures appear on the heap, counted to ≈ 1,000+;
+      // overseers with whips stand on top (big enough to read).
+      const water = C.cut(st, [{ rect: [-1000, 0, 2000, 220, 0], fill: "#22384A" }], { x: 960, y: 900, parent: st.svg });
+      const isle2 = WG.heap(st, { x: 1270, y: 1000, size: 460, seed: 8, parent: st.svg });
+      const heapH = 672, hx = 640, hy = 1000;
+      const heap = WG.heap(st, { x: hx, y: hy, size: 1200, seed: 5 });   // same mountain as 3b-4, so the join is one move
+      // "An American writer, George Washington Peck": introduced large, no likeness
+      const big = WG.person(st, { x: 1480, y: 500, size: 400, tone: "light" });
+      big.place(tl, w(141.15), { from: "right" });
+      const note = C.cut(st, C.notebook, { x: 1620, y: 520, scale: 4 });
+      note.place(tl, w(141.7), { from: "right", dist: 40 });
+      note.wobble(tl, w(142.2), 1.0, { px: 2, deg: 3, fps: 8 });
+      const lw = C.lbl(st, 1480, 815, "AMERICAN WRITER", w(141.7), tl, { size: 34, halo: false });
+      const lp = C.lbl(st, 1480, 765, "GEORGE WASHINGTON PECK", w(142.4), tl, { size: 42, halo: false });
+      C.gone(tl, w(143.4), [big, note, lw, lp], { stagger: 0.02, dur: 0.35 });
+      // "arrives ... on a guano ship": the ship sails in with him aboard
+      const ship = WG.ship(st, { x: 2230, y: 930, size: 430, load: true, seed: 5 });
+      const peck = WG.person(st, { x: 2368, y: 826, size: 130, tone: "light" }), nb = C.cut(st, C.notebook, { x: 2402, y: 812, scale: 1.5 });
+      [[ship, 1615], [peck, 1753], [nb, 1787]].forEach(([o, x]) => o.moveTo(tl, w(143.6), { x }, 1.9, "power2.out"));
+      ship.bob(tl, w(145.6), 9.8, { deg: 1.0, fps: 6 });
+      // "counts the men working two of the islands": a tally page fills; the second island rises on "two"
+      nb.wobble(tl, w(146.2), 1.6, { px: 2, deg: 3, fps: 8 });
+      const page = C.cut(st, [{ rect: [-250, -130, 500, 260, 4], fill: P.ivory }], { x: 1430, y: 400 });
+      page.place(tl, w(146.1), { from: "right", dist: 50 });
+      for (let n = 0; n < 15; n++) {
+        const g = Math.floor(n / 5), k = n % 5, x = -205 + g * 150, d = k < 4 ? `M${x + k * 28},-62 L${x + k * 28 - 4},62` : `M${x - 22},40 L${x + 106},-40`;
+        const s = C.S("path", { d, stroke: P.ink, "stroke-width": 8, "stroke-linecap": "round", fill: "none" }, page.art);
+        tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: 0.05, immediateRender: true }, w(146.35 + n * 0.11));
+      }
+      isle2.place(tl, w(147.1), { from: "bottom", dist: 60 });
+      C.gone(tl, w(148.5), [page]);
+
+      // rows of workers on the heap face (one filtered group)
+      const crew = C.S("g", { filter: Kit.filter(st.top, "piece") }, st.top);
+      const half = (h) => 600 * Math.pow(1 - Math.pow(h / heapH, 1 / 1.15), 1 / 1.7);
+      let k = 0;
+      const rows = [];
+      [60, 190, 320, 450].forEach((h, r) => {
+        const rg = C.S("g", {}, crew); rows.push(rg);
+        const hw = half(h) * 0.86, n = Math.max(3, Math.floor((2 * hw) / 78));
+        for (let i = 0; i < n; i++) {
+          const x = hx - hw + (2 * hw) * (i + 0.5) / n, y = hy - h - 32;
+          const p = WG.person(st, { parent: rg, x, y, size: 64, tone: "dark", paper: false, pose: (i + r) % 3 === 0 ? "arms" : "stand" });
+          tl.fromTo(p.body, { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.18, ease: "back.out(1.6)" }, w(149.1 + (k++) * 0.022));
+        }
+      });
+      [[42, [1262, 1322, 1382]], [112, [1240, 1300]]].forEach(([h, xs]) => { const rg = C.S("g", {}, crew); rows.push(rg);
+        xs.forEach((x, i) => { const p = WG.person(st, { parent: rg, x, y: hy - h - 24, size: 48, tone: "dark", paper: false, pose: i % 3 === 0 ? "arms" : "stand" });
+          tl.fromTo(p.body, { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.18, ease: "back.out(1.6)" }, w(149.5 + i * 0.05)); }); });
+      // the rows keep working, and flinch at each crack of the whip (154.0, 154.35)
+      const cracks = [154.0, 154.35], work = { t: 150.3 };
+      tl.fromTo(work, { t: 150.3 }, { t: 155.8, duration: 5.5, ease: "none", immediateRender: false, onUpdate: () => {
+        const f = Math.floor(work.t * 8) / 8, dip = cracks.reduce((a, c) => a + (work.t > c ? 9 * Math.exp(-(work.t - c) * 9) : 0), 0);
+        rows.forEach((g, r) => g.setAttribute("transform", `translate(${(2.5 * Math.sin(f * 7 + r * 1.9)).toFixed(2)},${(3.5 * Math.abs(Math.sin(f * 5 + r)) + dip).toFixed(2)})`)); } }, w(150.3));
+      const num = C.lbl(st, 1420, 300, "≈ 0", w(149.1), tl, { font: "serif", size: 112, weight: 700, halo: false });
+      Kit.counter(num.el, 0, 1000, { format: (v) => "≈ " + Math.round(v).toLocaleString("en-US") + (v >= 999.5 ? "+" : ""), tl, at: w(149.2), dur: 0.9, ease: "power2.out" });
+      const l2 = C.lbl(st, 1420, 380, "MEN ON TWO ISLANDS", w(149.9), tl, { size: 34, halo: false });
+      const l3 = C.lbl(st, 1400, 440, "CHINESE CONTRACT LABOURERS", w(150.7), tl, { size: 36, halo: false, color: "#E6DFCF" });
+      
+      // overseers with heavy whips
+      const overseer = (x, surfY, flip, t) => {
+        const o = C.cut(st, null, { x, y: surfY - 80, scale: 0.8 });
+        WG.person(st, { parent: o.art, x: 0, y: 0, size: 200, tone: "red", paper: false });
+        const wh = C.S("g", {}, o.art), px = { t: t }, set = () => {
+          const sw = cracks.reduce((a, c) => { const u = px.t - c + 0.22; return a + (u < 0 || u > 0.5 ? 0 : u < 0.22 ? -22 * Math.sin(u / 0.22 * Math.PI / 2) : -22 + 90 * Math.sin((u - 0.22) / 0.28 * Math.PI) * 0.7 + 22 * (u - 0.22) / 0.28); }, 0);
+          wh.setAttribute("transform", `translate(${flip * 24},-70) scale(${flip},1) rotate(${sw.toFixed(2)})`); };
+        WG.draw(wh, C.whip().map((p) => Object.assign({}, p, p.stroke ? { stroke: "#E6DFCF", sw: 6 } : {})));
+        set(); tl.fromTo(px, { t: t }, { t: 155.6, duration: 155.6 - t, ease: "none", immediateRender: false, onUpdate: set }, w(t));
+        o.place(tl, w(t), { from: "top", dist: 40 });
+        return o;
+      };
+      const o1 = overseer(565, 358, -1, 153.2);
+      const o2 = overseer(755, 368, 1, 153.4);
+      const l4 = C.lbl(st, 660, 140, "OVERSEERS", w(153.8), tl, { size: 40, halo: false, color: "#DF716B" });
+      WG.push(tl, WG.world(st), w(151.0), 4.4, { scale: 1.03, origin: "33% 50%", svgOrigin: "640 560" });
+      
+      // into 3c-2 (v8): the picture clears and the mountain slides over to the next scene's place (allowing for the 1.03 push)
+      C.gone(tl, w(155.7), [o1, o2, l4, num, l2, l3, ship, peck, nb, isle2], { stagger: 0.005, dur: 0.28 });
+      C.fadeOut(tl, w(155.7), crew, 0.12);
+      heap.moveTo(tl, w(155.78), { x: 640 - 520 / 1.03, y: 560 + 400 / 1.03, scale: heap.scale * (1000 / 1200) / 1.03 }, 0.46, "power2.inOut");
+
+      tl.to({}, { duration: 0.01 }, SCENE_DUR - 0.01);
+      window.__timelines["s14-peck"] = tl;
+    })();
+  </script>
+</template>

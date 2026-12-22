@@ -1,0 +1,95 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4f-president" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="c4f-president"]');
+      const tl = gsap.timeline({ paused: true });
+      const T0 = 113.4;
+      const A = (t) => Math.max(0, +(t - T0).toFixed(3));
+      const LEN = 18.8;
+      // 4c, paragraph 31: 1872, the budget greys to interest; Pardo becomes president; twelve years since his warning.
+      const P = WG.P;
+      const st = Kit.stage(root, { theme: "navy", date: "PERU, 1872", reasons: WG.reasons, active: 2, channel: "STORY OF EVERYTHING" });
+      WG.backdrop(st, "slate");
+      st.fadeIn(tl, 0, 0.5);
+
+      // the budget gauge, full size, on slate
+      const g = WG.gauge(st, { x: 470, y: 600, value: 0.8, text: "≈80%", sub: "1872", onDark: true });
+      g.place(tl, 0.1, { from: "left" });
+      g.moveTo(tl, A(114.0), { scale: 1.04 }, 3.6, "sine.inOut");   // slow lean in before "interest"
+      g.parts.interest.textContent = "";   // no side label: the readout itself says where the money goes
+      g.toInterest(tl, A(117.7), 1.9);
+      g.setText(tl, A(117.9), "→ INTEREST");
+      tl.set(g.parts.value, { attr: { "font-size": 54, fill: P.coral } }, A(117.9));
+
+      // v8 (owner note 4c-1): the space beside the gauge shows where the income goes, until Pardo arrives at 120.9
+      const D = { color: P.inkLight, halo: false };
+      const ghost = WG.heap(st, { x: 1030, y: 850, size: 500 });
+      ghost.el.setAttribute("opacity", 0.2);                       // the heap as it was
+      const heap = WG.heap(st, { x: 1030, y: 850, size: 500 });
+      [ghost, heap].forEach((o) => o.place(tl, A(113.95), { from: "bottom" }));
+      const hLab = C4.lab(st, [1030, 920], "GUANO INCOME", D);
+      Kit.enter(tl, hLab.el, A(114.3), "fadeUp");
+      // the London loan contract
+      const con = C4.shell(st.top, 1580, 410, 1);
+      WG.draw(con.art, [
+        { rect: [-180, -215, 360, 430, 4], fill: P.ivory, filter: "cut" },
+        { text: "LONDON LOANS", y: -150, size: 36, font: "mono", weight: 700, fill: P.ink, tracking: "0.06em" },
+        { text: "1870 · 1872", y: -98, size: 34, weight: 700, fill: P.ink },
+        { d: "M-140,-62 L140,-62 M-140,-26 L140,-26 M-140,10 L70,10", stroke: P.ink2, sw: 5, flat: true, opacity: 0.45 },
+        { d: "M-140,160 L10,160", stroke: P.ink, sw: 3, flat: true }, { circle: [105, 145, 40], fill: P.red }, { circle: [105, 145, 27], stroke: P.ivory, sw: 3, flat: true }]);
+      con.place(tl, A(114.8), { from: "right", seed: 3 });
+      const due = C4.shell(con.art, -10, 70, 1, -5);
+      WG.draw(due.art, [{ rect: [-150, -32, 300, 64, 4], stroke: P.red, sw: 6, flat: true }, { text: "INTEREST DUE", y: 12, size: 34, font: "mono", weight: 700, fill: P.red, flat: true }]);
+      Kit.place(tl, due, A(117.85), { from: "top", dist: 20, dur: 0.2 });   // "interest"
+      // "income was swallowed": coins stream into the contract while the heap goes down inside its old outline
+      heap.shrink(tl, A(116.4), 3.0, { to: 2 });
+      C4.coinRun(tl, st.top, A(116.5), [1090, 640], [1500, 450], 18, { gap: 0.15, dur: 0.7, lift: 90 });
+      // the debt arrow climbs
+      const arr = C4.shell(st.top, 0, 0, 1);
+      WG.draw(arr.art, [{ d: "M1400,870 L1500,825 L1580,840 L1735,715", stroke: P.coral, sw: 16, name: "a" }, { d: "M1682,716 L1742,709 L1728,768", stroke: P.coral, sw: 16, name: "b" }], arr.parts);
+      tl.fromTo(arr.parts.a, { strokeDasharray: 420, strokeDashoffset: 420 }, { strokeDashoffset: 0, duration: 1.2, ease: "power1.inOut", immediateRender: true }, A(117.2));
+      tl.fromTo(arr.parts.b, { opacity: 0 }, { opacity: 1, duration: 0.12, immediateRender: true }, A(118.3));
+      const dLab = C4.lab(st, [1580, 920], "DEBT", D);
+      Kit.enter(tl, dLab.el, A(117.4), "fadeUp");
+      con.wobble(tl, A(118.4), 1.6, { px: 1.5, deg: 0.5 });
+      Kit.exit(tl, A(120.2), [ghost, heap, hLab.el, con, arr, dLab.el], { style: "lift", stagger: 0.02 });
+
+      // Pardo, a light paper silhouette, with a red presidential sash
+      const pardo = WG.person(st, { x: 1060, y: 410, size: 300, tone: "light" });
+      const sash = C4.S("g", { opacity: 0 }, pardo.inner);
+      WG.draw(sash, [{ d: "M-22,-84 L-10,-88 L26,-34 L22,-24Z", fill: P.red }, { circle: [20, -32, 6], fill: P.gold }]);
+      pardo.place(tl, A(120.9), { from: "bottom" });
+      tl.fromTo(sash, { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, A(121.6));
+      const pc = WG.card(st, { x: 740, y: 600, w: 520, eyebrow: "PRESIDENT, 1872–1876", big: "Manuel Pardo", bigSize: 60, bigColor: "ink" });
+      pc.in(tl, A(121.7), "place");
+
+      // twelve years: the hourglass card from 1860 empties its last grains
+      const hc = C4.hourglassCard(st, { x: 1580, y: 420, w: 300, h: 400, text: "10–12 YEARS", textSize: 40, hgSize: 220, level: 0.3 });
+      hc.place(tl, A(125.4), { from: "right" });
+      hc.hg.run(tl, A(125.8), 2.2, { to: 0 });
+      const yrs = Kit.label(st.top, [1580, 730], "1860 → 1872", { font: "serif", size: 70, weight: 700, anchor: "middle", color: P.inkLight, halo: false });
+      Kit.enter(tl, yrs.el, A(126.3), "fadeUp");
+
+      // "the man who had sounded the alarm was in charge": slow push towards him, settled before the section break
+      WG.push(tl, WG.world(st), A(127.6), 3.4, { scale: 1.05, svgOrigin: "1060 520", origin: "55% 48%" });
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4f-president"] = tl;
+    })();
+  </script>
+</template>

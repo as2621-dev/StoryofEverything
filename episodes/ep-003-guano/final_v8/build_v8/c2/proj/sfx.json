@@ -1,0 +1,22 @@
+[
+  {"t": 0.84, "sfx": "paper_slide", "note": "soil cutout lands on the opening card", "gain_db": -9},
+  {"t": 2.1, "sfx": "paper_slide", "note": "soil cutaway and wheat plant settle (establishing frame)", "gain_db": -8},
+  {"t": 3.3, "sfx": "paper_rustle", "note": "N tokens rise through the roots into the stalk", "gain_db": -8},
+  {"t": 4.8, "sfx": "paper_slide", "note": "wooden cart rolls in beside the plant", "gain_db": -6},
+  {"t": 5.65, "sfx": "paper_slide", "note": "cart carries the harvest and its N tokens out of the field", "gain_db": -6},
+  {"t": 8.5, "sfx": "paper_slide", "note": "field 1 lights: FALLOW · RESTED A YEAR", "gain_db": -8},
+  {"t": 10.8, "sfx": "paper_slide", "note": "field 2 lights: manure heap placed, one N token", "gain_db": -8},
+  {"t": 12.2, "sfx": "paper_slide", "note": "field 3 lights: clover placed", "gain_db": -8},
+  {"t": 13.85, "sfx": "paper_rustle", "note": "clover roots put N tokens back into the soil", "gain_db": -10},
+  {"t": 19.1, "sfx": "paper_slide", "note": "Malthus's two rows return", "gain_db": -6},
+  {"t": 24.1, "sfx": "paper_slide", "note": "census card 1801 · 8.9 MILLION placed", "gain_db": -6},
+  {"t": 27.5, "sfx": "paper_slide", "note": "census card 1851 · 17.9 MILLION placed; people row doubles", "gain_db": -6},
+  {"t": 28.7, "sfx": "stamp", "note": "×2 stamp on 'Double'", "gain_db": -4},
+  {"t": 33.85, "sfx": "paper_rustle", "note": "newspaper sheet slides in", "gain_db": -6},
+  {"t": 36.95, "sfx": "paper_slide", "note": "Waterloo battlefield map placed", "gain_db": -6},
+  {"t": 39.4, "sfx": "thud", "note": "bones drop into the coarse sack (dull, low; no whoosh)", "gain_db": -12},
+  {"t": 43.2, "sfx": "paper_rustle", "note": "N tokens burst out of the unnamed sack", "gain_db": -8},
+  {"t": 44.7, "sfx": "waves", "note": "soft ocean bed as the map pulls out over the Atlantic to Peru", "gain_db": -14, "dur": 16.2},
+  {"t": 50.15, "sfx": "paper_slide", "note": "1609 quote card placed", "gain_db": -8},
+  {"t": 58.0, "sfx": "paper_rustle", "note": "quote card lifts off", "gain_db": -10}
+]

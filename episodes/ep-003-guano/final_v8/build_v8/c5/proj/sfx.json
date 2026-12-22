@@ -1,0 +1,130 @@
+[
+ {
+  "t": 0.6,
+  "sfx": "paper_slide",
+  "note": "lecture hall and gaslights placed",
+  "gain_db": -8
+ },
+ {
+  "t": 1.45,
+  "sfx": "paper_slide",
+  "gain_db": -11,
+  "note": "1898 year card placed"
+ },
+ {
+  "t": 9.0,
+  "sfx": "paper_rustle",
+  "note": "Crookes quote card lands",
+  "gain_db": -6
+ },
+ {
+  "t": 16.2,
+  "sfx": "paper_slide",
+  "note": "Atacama map sheet placed",
+  "gain_db": -6
+ },
+ {
+  "t": 19.8,
+  "sfx": "clock_tick",
+  "note": "hourglass runs: 20-30 years",
+  "gain_db": -12,
+  "dur": 2.2
+ },
+ {
+  "t": 25.6,
+  "sfx": "ui_pop",
+  "note": "1931 pin where the lines cross",
+  "gain_db": -6
+ },
+ {
+  "t": 28.0,
+  "sfx": "ui_whoosh",
+  "note": "the sky of locked N2 pairs drops in",
+  "gain_db": -8
+ },
+ {
+  "t": 31.3,
+  "sfx": "paper_rustle",
+  "note": "chemist quote card",
+  "gain_db": -7
+ },
+ {
+  "t": 38.8,
+  "sfx": "glass_clink",
+  "note": "glass flask set on the bench",
+  "gain_db": -8
+ },
+ {
+  "t": 46.9,
+  "sfx": "ui_riser",
+  "note": "the machine starts to pull (climax)",
+  "gain_db": -6
+ },
+ {
+  "t": 47.3,
+  "sfx": "hiss",
+  "note": "pressure tube pulls nitrogen down",
+  "gain_db": -9,
+  "dur": 3.5
+ },
+ {
+  "t": 50.4,
+  "sfx": "glass_clink",
+  "note": "tokens fill the AMMONIA flask",
+  "gain_db": -6
+ },
+ {
+  "t": 57.8,
+  "sfx": "ui_pop",
+  "note": "1931 pin returns",
+  "gain_db": -7
+ },
+ {
+  "t": 59.8,
+  "sfx": "ui_pop",
+  "note": "1909 pin",
+  "gain_db": -7
+ },
+ {
+  "t": 65.3,
+  "sfx": "ui_whoosh",
+  "note": "bench scales up into the Oppau factory",
+  "gain_db": -6
+ },
+ {
+  "t": 66.6,
+  "sfx": "pump",
+  "note": "factory draws the air in",
+  "gain_db": -10
+ },
+ {
+  "t": 70.4,
+  "sfx": "ui_pop",
+  "note": "half the figures light up gold",
+  "gain_db": -8
+ },
+ {
+  "t": 77.0,
+  "sfx": "paper_slide",
+  "note": "Malthus's two rows return",
+  "gain_db": -8
+ },
+ {
+  "t": 81.4,
+  "sfx": "paper_slide",
+  "note": "guano heap placed",
+  "gain_db": -8
+ },
+ {
+  "t": 85.7,
+  "sfx": "paper_slide",
+  "gain_db": -11,
+  "note": "Haber's machine returns under 1909"
+ },
+ {
+  "t": 87.8,
+  "sfx": "thud",
+  "note": "derrick turns solid black",
+  "gain_db": -6
+ }
+]

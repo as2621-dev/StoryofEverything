@@ -1,0 +1,179 @@
+[
+ {
+  "t": 0.8,
+  "sfx": "waves",
+  "dur": 8.0,
+  "gain_db": -13,
+  "note": "dry Peruvian coast, ocean wash under the map"
+ },
+ {
+  "t": 21.5,
+  "sfx": "storm",
+  "dur": 3.6,
+  "gain_db": -14,
+  "note": "rain on the left split panel, N tokens wash away"
+ },
+ {
+  "t": 33.7,
+  "sfx": "stamp",
+  "gain_db": -2,
+  "note": "GUANO lands big on the white peak (the reveal)"
+ },
+ {
+  "t": 33.7,
+  "sfx": "ui_impact_bass_1",
+  "gain_db": -6,
+  "note": "weight under the reveal stamp"
+ },
+ {
+  "t": 33.75,
+  "sfx": "gulls",
+  "dur": 3.2,
+  "gain_db": -9,
+  "note": "birds rising off the peak; first gulls of the film, held through the pause"
+ },
+ {
+  "t": 39.2,
+  "sfx": "paper_rustle",
+  "gain_db": -9,
+  "note": "15-floor block builds up beside the heap"
+ },
+ {
+  "t": 42.2,
+  "sfx": "paper_slide",
+  "gain_db": -11,
+  "note": "terraced field and farmers placed"
+ },
+ {
+  "t": 45.8,
+  "sfx": "paper_slide",
+  "gain_db": -8,
+  "note": "manure heap vs guano heap placed"
+ },
+ {
+  "t": 56.25,
+  "sfx": "paper_rustle",
+  "gain_db": -12,
+  "note": "locked pairs crossed out over the crops"
+ },
+ {
+  "t": 58.6,
+  "sfx": "ship_creak",
+  "dur": 3.5,
+  "gain_db": -12,
+  "note": "sample ship rounds Cape Horn to Europe"
+ },
+ {
+  "t": 73.1,
+  "sfx": "waves",
+  "dur": 2.4,
+  "gain_db": -13,
+  "note": "cargo ship sails toward England"
+ },
+ {
+  "t": 74.65,
+  "sfx": "thud",
+  "gain_db": -13,
+  "note": "first cargo lands in England"
+ },
+ {
+  "t": 85.2,
+  "sfx": "thud",
+  "gain_db": -9,
+  "note": "first sack pile lands on the English dock"
+ },
+ {
+  "t": 91.0,
+  "sfx": "waves",
+  "dur": 5.5,
+  "gain_db": -12,
+  "note": "fleet at anchor off the Chinchas"
+ },
+ {
+  "t": 92.4,
+  "sfx": "gulls",
+  "dur": 4.0,
+  "gain_db": -14,
+  "note": "birds lift over the white rocks"
+ },
+ {
+  "t": 102.25,
+  "sfx": "coins",
+  "gain_db": -10,
+  "note": "bag of cash slides to Peru's seal (before the dark beats)"
+ },
+ {
+  "t": 106.55,
+  "sfx": "paper_slide",
+  "gain_db": -11,
+  "note": "three bags of profit: two go to Peru"
+ },
+ {
+  "t": 116.4,
+  "sfx": "paper_slide",
+  "gain_db": -9,
+  "note": "budget gauge fills to about 80%"
+ },
+ {
+  "t": 118.2,
+  "sfx": "gulls",
+  "gain_db": -16,
+  "note": "seabirds gather over Lima",
+  "dur": 4.0
+ },
+ {
+  "t": 120.4,
+  "sfx": "coins",
+  "gain_db": -13,
+  "note": "droppings turn to coins"
+ },
+ {
+  "t": 122.95,
+  "sfx": "coins",
+  "gain_db": -13,
+  "note": "coins stack up beside each agent"
+ },
+ {
+  "t": 124.6,
+  "sfx": "paper_rustle",
+  "gain_db": -9,
+  "note": "Tyntesfield tower rises"
+ },
+ {
+  "t": 135.2,
+  "sfx": "thud",
+  "gain_db": -3,
+  "note": "shovel drives into the guano cliff, heavy"
+ },
+ {
+  "t": 138.4,
+  "sfx": "thud",
+  "gain_db": -10,
+  "note": "the men start to dig"
+ },
+ {
+  "t": 140.3,
+  "sfx": "waves",
+  "dur": 7.0,
+  "gain_db": -14,
+  "note": "soft sea bed under the ship at anchor (slate)"
+ },
+ {
+  "t": 158.2,
+  "sfx": "thud",
+  "gain_db": -12,
+  "note": "first of the five white ton-blocks set down"
+ },
+ {
+  "t": 163.25,
+  "sfx": "thud",
+  "gain_db": -12,
+  "note": "elephant brings the see-saw level"
+ },
+ {
+  "t": 186.7,
+  "sfx": "paper_slide",
+  "gain_db": -10,
+  "note": "Lima skyline placed; no coin clinks after the suicide tally"
+ }
+]

@@ -1,0 +1,323 @@
+[
+ {
+  "shot": "1a-1",
+  "n": 1,
+  "tc": "0:00.0",
+  "status": "done",
+  "sentAt": "2026-12-22T09:03:01.971Z",
+  "text": "Add subtle motion to keep the hook engaging like a gentle bounce/shake on the 'BREAD' tag when the red arrow rises. Shrink the book cover title text slightly so \"ON THE PRINCIPLE\" and \"OF POPULATION\" fit inside the cream box with proper margins, and scale the whole book down by ~5–10%. Scale up the Malthus visuals on the left and the Surrey church visual on the right. It must look more engaging.",
+  "reply": "BREAD tag sways as it rises, then bounces twice; book 8% smaller with the title inside its frame; Malthus 70% bigger, church 22% bigger; ANONYMOUS now pops in on “without his name”."
+ },
+ {
+  "shot": "1a-2",
+  "n": 2,
+  "tc": "0:14.6",
+  "status": "done",
+  "sentAt": "2026-12-22T09:27:13.163Z",
+  "text": "Smooth out the 4 → 8 PEOPLE transition by syncing the counter change with the new icons' fade-in using a clean easing curve (ease-out), and remove any jitter or simultaneous flickering between the text and icons so the row stays completely steady from 00:19.5 to 00:22.\nOn the \"32 PEOPLE\" row (around 00:28–00:30), the last icons get clipped off the right edge of the frame. Scale down the icon row or wrap the 16 and 32 icon steps into two centered rows so all icons stay comfortably inside safe margins.",
+  "reply": "Count and new people now fade in together (0.4 s, ease-out) and the row holds still from 19.5 to 22; 16 fit on one row and 32 on two, all inside the frame."
+ },
+ {
+  "shot": "1a-3",
+  "n": 3,
+  "tc": "0:31.3",
+  "status": "done",
+  "sentAt": "2026-12-22T09:37:14.914Z",
+  "text": "While the globe shows 1800 • ≈ 1 billion, the top-left corner label still says ENGLAND, 1798. Change the top-left label to WORLD, 1800 or 1800. Proper zoom in to closeup of the map in the 00:11-00:12 part, no early transition. Use the rich visual and properly sync with the voiceover. Highlight the white treasure with bankruptcy in a well defined way for more engaging visual.\n",
+  "reply": "Label reads WORLD, 1800 until the card changes; one unbroken zoom from globe to coast; gold coins pile up on “rich”, the white treasure lights up, then a red line drains them into the DEFAULT stamp on “bankruptcy”."
+ },
+ {
+  "shot": "1b-1",
+  "n": 4,
+  "tc": "0:53.1",
+  "status": "done",
+  "sentAt": "2026-12-22T10:28:24.258Z",
+  "text": "During the central question cards (\"What was piled on those three rocks?\" and \"How could a substance...\"), remove the TODAY label from the top-left corner, or replace it with THE QUESTION.\nKeep the same clean, plain textured paper background (no map) and  change the top-left TODAY label to OVERVIEW. First, show only the text 5 CHAPTERS centered in the middle of the screen sync with the voiceover. After it fades out, keep the 5 chapter icon cards animating exactly as they already do.",
+  "reply": "Label reads THE QUESTION over the questions, then OVERVIEW; 5 CHAPTERS appears alone in the centre on “five chapters” and fades out before the cards, whose icons still land on the same words."
+ },
+ {
+  "shot": "2a-1",
+  "n": 5,
+  "tc": "1:16.6",
+  "status": "done",
+  "sentAt": "2026-12-22T10:51:29.313Z",
+  "text": "Show the soil icon in the middle center of the screen with heading The Soil  sync with the voiceover and fade out to show next visuals of the shot properly sync with the voiceover. No need to show Chapter 1 as no voiceover for chapter 1. Directly show the soil content with icon. No negative space between the content and the icon. It should be proper aligned. Pause for ~1sec after the soil voice.",
+  "reply": "The heading now sits right under the soil icon, the same width, and the pair is centred on screen. They arrive together as the narrator starts; the 1-second pause and fade are unchanged."
+ },
+ {
+  "shot": "2b-2",
+  "n": 8,
+  "tc": "1:45.8",
+  "status": "done",
+  "sentAt": "2026-12-22T10:57:32.081Z",
+  "text": "In the 1820s Europe newspaper graphic, replace the blank grey lines with a small, readable headline. e.g. WATERLOO BONES and SOIL SHORTAGE animating one by one, so the frame looks authentic.",
+  "reply": "The blank bars and grey lines are now a readable front page: WATERLOO BONES lands first, then SOIL SHORTAGE, each with a short line and a small picture. The page is larger and stays up longer."
+ },
+ {
+  "shot": "2b-3",
+  "n": 9,
+  "tc": "1:57.3",
+  "status": "done",
+  "sentAt": "2026-12-22T11:06:31.335Z",
+  "text": "At the time of the line 'Farmers needed something far richer in nitrogen.' use the relevant content too like Nitrogen for sync the voiceover properly which would look more engaging with the visual.",
+  "reply": "The line has its own visuals now: a farmer on a tired field with one N, then a mystery sack bursting with N tokens on “far richer”, and NITROGEN lands on its word. The map starts on “They found it”."
+ },
+ {
+  "shot": "3a-1",
+  "n": 10,
+  "tc": "2:17.6",
+  "status": "done",
+  "sentAt": "2026-12-22T11:13:51.265Z",
+  "text": "There should be proper visual of no rain instead of only cloud. The cold current is not looking good by visual and the fish icons should look more relevant within the current. Improve all.",
+  "reply": "No rain: drops dry up in the air, a red no-rain sign lands, the sun comes out over cracked ground. The current is now a flowing ribbon with schools of anchoveta swimming in it, plus one large named fish."
+ },
+ {
+  "shot": "3a-3",
+  "n": 12,
+  "tc": "2:53.7",
+  "status": "done",
+  "sentAt": "2026-12-22T11:27:57.464Z",
+  "text": "While explaining atmospheric nitrogen (N≡N), the top-left label still says PERU. Remove it or change it to EARTH'S AIR. Fix the overlapping farmer with the green visual and make it relevant to the context and sync with the voiceover properly. Show a relevant visual for the line 'Most crops cannot use them.' too instead of one crop icon only.",
+  "reply": "The label reads EARTH’S AIR over the nitrogen part. The farmers stand beside the field, spread guano and maize grows, all on the words. “Most crops cannot use them” shows wheat, maize, potato and turnip, each with a crossed-out N≡N.",
+  "files": [
+   {
+    "id": "6c8a7da876992c735b7d6aed61a0fefe",
+    "name": "fa0c3969-8267-4ff0-9796-d37bc3809ab1.png",
+    "size": 1812614,
+    "type": "image/png"
+   }
+  ]
+ },
+ {
+  "shot": "3b-1",
+  "n": 14,
+  "tc": "3:26.4",
+  "status": "done",
+  "sentAt": "2026-12-22T11:34:15.640Z",
+  "text": "Replace the background of the shot to previous shot, no notebook line should be in this shot and use a plain background. Show the proper map and cargo ship moving line/ shipping from Chincha Islands to England with animation.",
+  "reply": "Plain paper background, no notebook lines. A real Atlantic map now shows a loaded cargo ship drawing its route from the Chincha Islands round Cape Horn to England."
+ },
+ {
+  "shot": "3b-3",
+  "n": 16,
+  "tc": "3:53.3",
+  "status": "done",
+  "sentAt": "2026-12-22T11:39:28.096Z",
+  "text": "Replace the background of the shot to previous shot, no notebook line should be in this shot and use a plain background. Also, analyze all the visual animations in this shot, make improvements and sync with the voiceover properly. Use appropriate visual animation for the line 'A government was living on bird droppings.'",
+  "reply": "Plain paper, and every beat rebuilt on its own words. For the last line, seabirds fly over Lima and their droppings turn to coins that fall into the city, which stands on a mound of guano."
+ },
+ {
+  "shot": "3b-4",
+  "n": 17,
+  "tc": "4:19.1",
+  "status": "done",
+  "sentAt": "2026-12-22T11:49:39.721Z",
+  "text": "Replace the background of the shot to plain, no notebook line should be in this shot and use a plain background. Match the first frame of this shot to the last frame of the previous shot. Add the relevant content or visual animations in the last two lines of this shot and it must be proper sync with the VO.",
+  "reply": "Plain paper throughout, and it opens on the Lima picture that 3b-3 ends on. The last two lines now show the 15-storey mountain, a shovel that moves nothing and a waiting ship, then men digging on “dig it”."
+ },
+ {
+  "shot": "3c-1",
+  "n": 18,
+  "tc": "4:37.0",
+  "status": "done",
+  "sentAt": "2026-12-22T11:59:28.287Z",
+  "text": "Match the first frame of this shot to the last frame of the previous shot. Add the relevant content or visual animations after that so it would look engaging and in the same pace. The current visuals are good just improve a little more.",
+  "reply": "Opens on the digging picture 3b-4 ends on, and the same mountain grows into this scene. Added: Peck introduced large, his ship sailing in, a tally as he counts, a second island, and whips that crack on “heavy whips”."
+ },
+ {
+  "shot": "3c-2",
+  "n": 19,
+  "tc": "4:52.5",
+  "status": "done",
+  "sentAt": "2026-12-22T12:02:31.015Z",
+  "text": "The pace of this shot is looking slow as compared to previous shots. Match the pace of this shot to the previous shots for a smooth continuous motion.",
+  "reply": "Faster, with something moving the whole time. The mountain slides in from 3c-1, the man digs then runs barrow loads without stopping, and a see-saw weighs five tons against the elephant."
+ },
+ {
+  "shot": "3c-4",
+  "n": 21,
+  "tc": "5:23.5",
+  "status": "done",
+  "sentAt": "2026-12-22T12:09:05.183Z",
+  "text": "Replace the background of the shot to plain, no notebook line should be in this shot and use a plain background.",
+  "reply": "Plain paper background now, no notebook lines. Nothing else in the shot changed."
+ },
+ {
+  "shot": "4a-1",
+  "n": 22,
+  "tc": "5:32.6",
+  "status": "done",
+  "sentAt": "2026-12-22T12:13:55.246Z",
+  "text": "Replace the background of the shot to plain, no notebook line should be in this shot and use a plain background. Don't overlap the labels and contents, there should be some space amongst them without any negative space.",
+  "reply": "Plain paper, no notebook lines. The cards, labels, seal and gauge no longer touch each other, and each decree has its own picture below it, so the empty lower half is filled."
+ },
+ {
+  "shot": "4a-2",
+  "n": 23,
+  "tc": "5:43.5",
+  "status": "done",
+  "sentAt": "2026-12-22T12:20:36.559Z",
+  "text": "Replace the background of the shot to plain, no notebook line should be in this shot and use a plain background. \nOn the THE STATE • ≈×8-10 frame, the left half of the screen is empty. Balance the layout with supporting visuals e.g., rising revenue arrows and fade out, sync with the VO.",
+  "reply": "Plain paper. The left half now has a rising arrow and 1850 / 1870 bars that grow with the building on \"eight- to tenfold\", then fade out. The luxuries and old claims beats got left-side pictures too."
+ },
+ {
+  "shot": "4a-3",
+  "n": 24,
+  "tc": "6:07.7",
+  "status": "done",
+  "sentAt": "2026-12-22T12:30:44.687Z",
+  "text": "Replace the background of the shot to plain, no notebook line should be in this shot and use a plain background. Between the CONSUMED and PRODUCED cards, speed up the bar/meter fill animation to match the voiceover tightly and avoid visual pause.",
+  "reply": "Plain paper, including Pardo's sheet. CONSUMED fills on \"consuming far more\" and PRODUCED lands on \"produce\"; the still gap between the bars is down from about 0.55 s to 0.25 s, and the PRODUCED label appears inside it."
+ },
+ {
+  "shot": "4b-1",
+  "n": 25,
+  "tc": "6:33.7",
+  "status": "done",
+  "sentAt": "2026-12-22T12:39:41.224Z",
+  "text": "Replace the background of the shot to plain, no notebook line should be in this shot and use a plain background. Add short visual animation for the content line 'But it also borrowed against the guano itself.' so it would look more engaging.",
+  "reply": "Plain paper. \"But it also borrowed against the guano itself\" now plays as a loan deal: London coins come in, the guano heap is chained and padlocked, and an IOU flies back to the bank."
+ },
+ {
+  "shot": "4c-1",
+  "n": 28,
+  "tc": "7:25.5",
+  "status": "done",
+  "sentAt": "2026-12-22T13:11:05.182Z",
+  "text": "When showing the narrow Guano Share → Interest gauge on one side, fill the remaining empty space with supporting icons (e.g., London loan contract, rising debt arrows, or a shrinking guano mountain outline).",
+  "reply": "The space beside the gauge now holds a guano heap shrinking inside its old outline, coins flowing into a London loan contract stamped INTEREST DUE, and a rising debt arrow. They clear just before Pardo appears."
+ },
+ {
+  "shot": "4c-2",
+  "n": 29,
+  "tc": "7:44.1",
+  "status": "done",
+  "sentAt": "2026-12-22T13:14:20.686Z",
+  "text": "Sync VO of '1875, a state takeover of the nitrate works' with the visual animation.",
+  "reply": "\"1875\", \"state takeover\" and \"of the nitrate works\" now each appear as they are spoken; \"1875\" used to come 1.5 s late. On the map, three nitrate works appear and Peru's flag goes up beside each one on \"takeover\"."
+ },
+ {
+  "shot": "4c-4",
+  "n": 31,
+  "tc": "8:22.1",
+  "status": "done",
+  "sentAt": "2026-12-22T13:18:34.462Z",
+  "text": "The VO is not properly sync with the visual, make it proper sync. Also, improve the visuals a little bit for more engaging.",
+  "reply": "Every beat is re-timed to its words; the picture was running about 2 seconds behind. New: a small engine that stops partway and later crosses the summit, a larger Meiggs, Peru's creditors, gold on \"rich\", and TOMORROW fading with the heap."
+ },
+ {
+  "shot": "4c-5",
+  "n": 32,
+  "tc": "8:41.2",
+  "status": "done",
+  "sentAt": "2026-12-22T13:23:28.798Z",
+  "text": "Add animation visuals (like nitrogen turned to nitrate) for the first line of the shot and proper sync with the VO.",
+  "reply": "The first line has its own animated scene: starved farms need nitrogen, guano runs out, buyers switch to nitrate, and its nitrogen turns the crops gold. The Atacama map now opens on \"Desert\"."
+ },
+ {
+  "shot": "5a-1",
+  "n": 33,
+  "tc": "9:01.5",
+  "status": "done",
+  "sentAt": "2026-12-22T13:27:32.094Z",
+  "text": "The lecture hall opens mostly empty with bare wall space between the lamps. Bring in the BRITISH ASSOCIATION banner and William Crookes/podium slightly earlier to avoid a flat 2–3 second start.",
+  "reply": "The banner, Crookes and the podium are now in from the first frame. The bare right wall gets an 1898 card, then an arrow back 100 years to Malthus's book, timed to the voice."
+ },
+ {
+  "shot": "5a-2",
+  "n": 34,
+  "tc": "9:17.0",
+  "status": "done",
+  "sentAt": "2026-12-22T13:30:31.647Z",
+  "text": "The cream card shows only a single yellow line labeled WHEAT and a tiny black mark above 1898. Add a clear label or axis indicator (e.g., \"DEMAND\" or \"POPULATION\") so the chart communicates instantly.",
+  "reply": "The chart now has a title, a MORE axis and both names, WHEAT SUPPLY and DEMAND · BREAD-EATERS, before any line draws. After 1931 the gap turns red and is labelled SHORTAGE. Updated with 5b-1: the nitrogen circles no longer sit behind the chemist quote."
+ },
+ {
+  "shot": "5b-1",
+  "n": 35,
+  "tc": "9:37.1",
+  "status": "done",
+  "sentAt": "2026-12-22T13:37:54.652Z",
+  "text": "The visual is not properly sync. Please made some changes to fix visual animation and VO for proper sync. Currently, the Nitrogen circles are overlapping with the objects, fix them all, for engaged shot.",
+  "reply": "Haber, the visitors, the machine and the ammonia now each land on their own words, after an \"11 YEARS LATER\" title. The nitrogen pairs sit in clear rows above everything and only move when the machine pulls them in."
+ },
+ {
+  "shot": "5b-3",
+  "n": 37,
+  "tc": "10:09.2",
+  "status": "done",
+  "sentAt": "2026-12-22T14:14:11.790Z",
+  "text": "The lone N molecule icon sits in the center of a completely blank cream frame. Add faint radiating rings or subtle surrounding air molecule outlines to keep visual energy up.",
+  "reply": "The N now sends out soft gold rings and has faint N≡N air pairs drifting around it. They clear as the islands, deserts and Malthus's rows arrive."
+ },
+ {
+  "shot": "5b-4",
+  "n": 38,
+  "tc": "10:22.1",
+  "status": "done",
+  "sentAt": "2026-12-22T14:16:25.028Z",
+  "text": "Add contents or visuals for 'Sixty years after Haber's machine' which must be sync with the VO.",
+  "reply": "The line now has its own scene: a counter runs to 60 along a 1909–1969 timeline, Haber's machine lands on its words, then ANOTHER COUNTRY names the derrick."
+ },
+ {
+  "shot": "6a-2",
+  "n": 40,
+  "tc": "10:42.1",
+  "status": "empty",
+  "text": ""
+ },
+ {
+  "shot": "6b-1",
+  "n": 42,
+  "tc": "11:07.9",
+  "status": "done",
+  "sentAt": "2026-12-22T14:24:00.829Z",
+  "text": "The right side of the lined paper stays mostly empty while the gauge fills. Add subtle supporting labels or icons like Invested",
+  "reply": "The world map now arrives with the gauge, so the right side is filled while it fills. Small OIL MONEY, SAVED and INVESTED markers land under the map on their words."
+ },
+ {
+  "shot": "6b-2",
+  "n": 43,
+  "tc": "11:14.6",
+  "status": "done",
+  "sentAt": "2026-12-22T14:36:57.555Z",
+  "text": "Don't repeat the contents like 2.3 trillion dollar, remove similar contents from the top right part and make the visual proper aligned with the screen and objects.",
+  "reply": "The $2.3 trillion now appears once, under the gauge, and the repeated text at the top right is gone. The two halves share the same floor line and text line, and the rule card no longer repeats the 3%."
+ },
+ {
+  "shot": "6b-3",
+  "n": 44,
+  "tc": "11:32.3",
+  "status": "done",
+  "sentAt": "2026-12-22T14:34:28.653Z",
+  "text": "The visual animations are not properly matching with the VO in the middle of the screen. Make it properly aligned, visual sync with the VO, and don't change the last frame. Make the shot more engaging.",
+  "reply": "Each picture now lands on its own words: a tipping scale, Norway, Peru, a road that splits at \"a choice\", then the two gauges one at a time. The closing frame is the same as v7."
+ },
+ {
+  "shot": "6c-1",
+  "n": 45,
+  "tc": "11:54.5",
+  "status": "done",
+  "sentAt": "2026-12-22T14:40:58.347Z",
+  "text": "Nearly about 10 sec, there are no visual animation matching with the VO. Add some visual relevant to the contents in short and engaged way and properly sync with the VO. Starting frame should be same.",
+  "reply": "The quiet ten seconds now show the white gold and its cost, the diggers, then the witness's words \"worked to death\" as the figures fade. The mountain also gets scraped to bare stone. The opening frame is the same."
+ },
+ {
+  "shot": "6c-2",
+  "n": 46,
+  "tc": "12:12.7",
+  "status": "done",
+  "sentAt": "2026-12-22T14:44:40.661Z",
+  "text": "The cream box on the right next to the three shrinking islands contains blank grey horizontal bars. Replace them with the relevant visual which must be proper sync with the VO.",
+  "reply": "The grey bars are gone. The box now shows an island in cutaway: birds land, the white layer grows under them, a ruler reads 8 cm, then a hand of the same width is laid against it."
+ },
+ {
+  "shot": "6c-3",
+  "n": 47,
+  "tc": "12:32.6",
+  "status": "done",
+  "sentAt": "2026-12-22T15:18:38.066Z",
+  "text": "Keep the birds flying at a medium, steady pace with no sudden speed jumps. When they descend, make them land smoothly—not too fast—and ensure all birds land on the islands with none left hovering in the air. Only after every bird has settled should the layers begin to increase, keeping everything tightly synced with the voiceover.",
+  "reply": "Every bird now flies at one steady pace, slows down gently and lands. All 40 are on the islands before \"One layer\"; only then do the layers grow, one per word, with the birds standing on them."
+ }
+]

@@ -13,6 +13,7 @@ artifact's db (`notes-vN` collections), not in this HTML.
 | ep-002 The Machine That Doesn't Make Cold | 5-minute sample v1 review | https://claude.ai/artifact/4RpktEBaDxgD7WyBzwaMTp | 1795114021-91b7 | [ep-002-cold-machine-sample-v1-review.html](ep-002-cold-machine-sample-v1-review.html) |
 | ep-003 White Gold (guano) | Script | https://claude.ai/artifact/Kv83xTozASwdLtn3jYkpPs | 1795384101-327d | [ep-003-white-gold-script.html](ep-003-white-gold-script.html) |
 | ep-003 White Gold (guano) | Cut v7 review (rebuilt from scratch, new music) | https://claude.ai/artifact/1cTz714AvTp2WtawhyNGs3 | 1795420033-5f3e | [ep-003-white-gold-cut-v7-review.html](ep-003-white-gold-cut-v7-review.html) |
+| ep-003 White Gold (guano) | Cut v7 review, republished 2026-12-22 with attachments and Send to Claude (use this one) | https://claude.ai/artifact/TNWucdhdbVfrbEyh8wR9sY | - | [../../episodes/ep-003-guano/review/index.html](../../episodes/ep-003-guano/review/index.html) |
 | ep-004 The Cable | Outline v2 | https://claude.ai/artifact/MV65idovrcT9vDVEmuu6et | 1795373559-223d | [ep-004-cable-outline.html](ep-004-cable-outline.html) |
 | ep-004 The Cable | Cut v2 review | https://claude.ai/artifact/JESJEL7XUNUsG31Ji6UcTC | 1795473299-6ca5 | [ep-004-cable-cut-v2-review.html](ep-004-cable-cut-v2-review.html) |
 | ep-005 Mauve | Script | https://claude.ai/artifact/YRyZhk8ub9DCwa7pQgrxYw | 1795406783-1c0d | [ep-005-mauve-script.html](ep-005-mauve-script.html) |

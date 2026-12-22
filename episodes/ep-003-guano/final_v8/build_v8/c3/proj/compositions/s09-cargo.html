@@ -1,0 +1,113 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s09-cargo" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c3/c3.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="s09-cargo"]');
+      const tl = gsap.timeline({ paused: true });
+      const S0 = 69.4, SCENE_DUR = 21.8;
+      const w = (t) => Math.max(0, +(t - S0).toFixed(3));
+      const st = Kit.stage(root, { theme: "cream", date: "1840", reasons: WG.reasons, active: 1, channel: "STORY OF EVERYTHING" });
+      const bd = null;   // v8 (owner note 3b-1): plain cream like the shot before, no ruled ledger
+      const P = WG.P, C = C3, dark = false;
+      st.fadeIn(tl, 0, 0.5);
+      // 3b. Cream. (1) A real Atlantic map: a cargo ship draws its route from the Chinchas round Cape Horn to England. (2) The farm trial:
+      // a few sacks of guano (3 cwt) vs a huge cart of manure (20 tons); the guano plot's turnip pile grows taller.
+      // (3) 1851: sacks pile on an English dock; counter to 200,000+ tons.
+      
+      // (1) the map is a framed sheet on the plain paper; its projection is in screen space, so the ship rides the route directly
+      const IV = "#F1EBDC", BX = 80, BY = 140, BW = 1220, BH = 835;
+      const sheet = C.S("g", {}, st.svg), lift = C.S("g", { filter: Kit.filter(st.svg, "lift") }, sheet);
+      const map = Kit.flatMap(st.svg, { fitBounds: [[-100, -64], [20, 68]], width: 1380, height: 1080, pad: 100, land: "50m", landColor: P.sand, seaColor: P.sea, graticuleStep: 20 });
+      C.S("rect", { x: BX, y: BY, width: BW, height: BH, rx: 5 }, C.S("clipPath", { id: "c3atl" }, st.svg));
+      map.g.setAttribute("clip-path", "url(#c3atl)"); lift.appendChild(map.g);
+      tl.fromTo(sheet, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out", immediateRender: true }, w(69.6));
+      const tag = (x, y, text, wd, at) => C.cut(st, [{ rect: [-wd / 2, -27, wd, 54, 3], fill: IV }, { text, y: 11, size: 31, font: "mono", weight: 700, tracking: "0.08em" }], { x, y }).place(tl, w(at), { from: "bottom", dist: 16 });
+      const dot = (ll, at) => { const q = map.project(ll); return C.cut(st, [{ circle: [0, 0, 11], fill: "#C0392B" }, { circle: [0, 0, 4], fill: IV, flat: true }], { x: q[0], y: q[1] }).place(tl, w(at), { from: "top", dist: 14 }); };
+      // "a Peruvian" 70.9 "leased" 71.4: a man and his lease, in the margin
+      const man = WG.person(st, { x: 1455, y: 640, scale: 1.7 });
+      man.place(tl, w(70.75), { from: "right" });
+      const lease = C.cut(st, [{ rect: [-150, -190, 300, 380, 3], fill: IV }, { text: "LEASE", y: -118, size: 54, weight: 800 }, { d: "M-112,-92 L112,-92", stroke: P.ink, sw: 2.5, flat: true },
+        { text: "CHINCHA", y: -40, size: 32, font: "mono", weight: 700 }, { text: "ISLANDS", y: 0, size: 32, font: "mono", weight: 700 }, { text: "1840", y: 62, size: 46, weight: 700 },
+        { circle: [84, 130, 27], fill: "#C0392B" }, { d: "M-112,142 C-84,112 -70,162 -44,132 C-24,112 -10,152 20,132", stroke: P.ink2, sw: 3.5, flat: true }], { x: 1690, y: 560, rotate: 3 });
+      lease.place(tl, w(71.3), { from: "right" });
+      // "the Chincha Islands" 71.9
+      const cdot = dot([-76.4, -13.6], 71.8), cq = map.project([-76.4, -13.6]);
+      const isl = WG.islands(st, { x: 240, y: 800, size: 250, state: "revealed", birds: 14, flyers: 0, seed: 11 });
+      isl.place(tl, w(71.85), { from: "bottom" });
+      const tC = tag(258, cq[1] - 2, "CHINCHA ISLANDS", 334, 71.9);
+      // "shipped a cargo to England" 72.8–73.7: sacks go aboard, the ship draws the sea route round Cape Horn and up the Atlantic
+      const coords = [[-77.6, -14.6], [-80.5, -25], [-78.5, -42], [-72.5, -55.2], [-65, -58], [-56, -51], [-44, -32], [-33, -10], [-28, 8], [-25, 26], [-18, 40], [-9, 48], [-3, 50]];
+      const route = Kit.route(st.svg, map, coords, { greatCircle: false, smooth: true, color: "gold", width: 7 });
+      const V0 = 72.65, VD = 2.0;
+      route.drawOn(tl, w(V0), VD, "none");
+      const ship = WG.ship(st, { size: 135, load: true, seed: 4 });
+      // the ship stops just short, in the western approaches, so England stays visible
+      const px = { p: 0 }, sail = () => { const q = Kit.pathPoint(route, px.p); ship.el.setAttribute("transform", C.tf(q.x, q.y - 12, 0, ship.scale)); };
+      sail(); tl.fromTo(px, { p: 0 }, { p: 0.915, duration: VD, ease: "none", immediateRender: false, onUpdate: sail }, w(V0));
+      tl.fromTo(ship.body, { opacity: 0 }, { opacity: 1, duration: 0.25, immediateRender: true }, w(72.05));
+      const cargo = WG.sacks(st, { x: 330, y: 575, size: 100, rows: [2, 1] });
+      cargo.place(tl, w(72.0), { from: "top", dist: 20 });
+      cargo.moveTo(tl, w(72.32), { x: cq[0] - 8, y: cq[1] - 10, scale: cargo.scale * 0.45 }, 0.33, "power2.in");
+      C.fadeOut(tl, w(72.58), cargo.art, 0.12);
+      const edot = dot([-1.4, 52.4], 73.4), eq = map.project([-1.4, 52.4]);
+      const tE = tag(eq[0] + 122, eq[1] - 8, "ENGLAND", 190, 73.45);
+      // "It worked" 74.5: the cargo lands
+      const landed = WG.sacks(st, { x: eq[0] + 272, y: eq[1] + 12, size: 92, rows: [2, 1] });
+      landed.place(tl, w(74.55), { from: "top", dist: 30 });
+      C.gone(tl, w(75.45), [man, lease, isl, cdot, edot, tC, tE, ship, landed], { stagger: 0.01, dur: 0.4 });
+      C.fadeOut(tl, w(75.45), sheet, 0.4);
+
+      // (2) farm trial
+      const soilL = C.cut(st, C.soil(640), { x: 560, y: 880 }), soilR = C.cut(st, C.soil(700), { x: 1360, y: 880 });
+      soilL.place(tl, w(76.3), { from: "bottom" }); soilR.place(tl, w(76.5), { from: "bottom" });
+      const sk = WG.sacks(st, { x: 380, y: 832, size: 170, rows: [2, 1] });
+      sk.place(tl, w(77.8), { from: "top" });
+      const lG = C.lbl(st, 380, 975, "GUANO · 3 CWT", w(78.0), tl, { size: 36 });
+      const cart = C.cut(st, C.cart, { x: 1230, y: 880, scale: 0.72 });
+      cart.place(tl, w(80.1), { from: "right" });
+      const lM = C.lbl(st, 1230, 975, "MANURE · 20 TONS", w(80.4), tl, { size: 36 });
+      const pileOf = (cx, rows, t0, step) => {
+        const out = []; let k = 0;
+        rows.forEach((n, r) => { for (let i = 0; i < n; i++) {
+          const tp = C.cut(st, C.turnip, { x: cx + (i - (n - 1) / 2) * 64, y: 840 - r * 64, scale: 0.78 });
+          tl.fromTo(tp.body, { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.25, ease: "back.out(1.6)" }, w(t0 + k * step)); k++; out.push(tp);
+        } });
+        return out;
+      };
+      const tL = pileOf(690, [5, 4, 3, 2, 1], 78.7, 0.085);   // ≈23 tons of turnips
+      const tR = pileOf(1600, [5, 4, 3, 2], 81.0, 0.085);      // ≈19 tons
+      const lH = C.lbl(st, 1230, 560, "OVER 100× HEAVIER", w(82.4), tl, { size: 38 });
+      C.gone(tl, w(83.4), [sk, lG, cart, lM, lH, soilL, soilR, ...tL, ...tR], { stagger: 0.01 });
+      
+      // (3) 1851: the English dock
+      Kit.setDate(tl, w(84.2), "1851", st);
+      const dock = C.cut(st, [{ rect: [-760, 0, 1520, 36, 4], fill: P.wood }, { d: "M-700,36 L-700,120 M-350,36 L-350,120 M0,36 L0,120 M350,36 L350,120 M700,36 L700,120", stroke: P.woodDark, sw: 16 }], { x: 960, y: 900 });
+      dock.place(tl, w(83.8), { from: "bottom" });
+      [[320, 85.2], [610, 85.6], [900, 86.1], [1110, 87.2]].forEach(([x, t], i) => {
+        WG.sacks(st, { x, y: 826, size: 300, rows: [3, 2, 1], seed: i }).place(tl, w(t), { from: "top" });
+      });
+      const card = WG.card(st, { x: 1300, y: 330, w: 520, eyebrow: "ARRIVED IN ENGLAND", big: "0", small: "TONS · 1851", bigSize: 104, bigColor: "ink" });
+      card.in(tl, w(85.5), "place");
+      Kit.counter(card.parts.big, 0, 200000, { format: (v) => Math.round(v).toLocaleString("en-US") + (v >= 199999 ? "+" : ""), tl, at: w(85.9), dur: 1.4, ease: "power2.out" });
+      WG.drift(tl, WG.world(st), w(87.8), 3.2, { dx: -24 });
+      
+      tl.to({}, { duration: 0.01 }, SCENE_DUR - 0.01);
+      window.__timelines["s09-cargo"] = tl;
+    })();
+  </script>
+</template>

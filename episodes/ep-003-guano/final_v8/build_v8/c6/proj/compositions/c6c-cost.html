@@ -1,0 +1,85 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c6c-cost" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c6/c6.js"></script>
+  <script>
+    (function () {
+      const ID = "c6c-cost", S0 = 81.6, DUR = 19.0;
+      // 6c ¶49 (82.12–99.56): the cost. Dark slate, then ledger. Three objects land one by one: the shovel (THE DIGGERS),
+      // the drained budget gauge with its DEFAULT stamp, the unfinished railway halted on the mountain. Calm.
+      const sc = C6.scene(ID, S0, { theme: "navy", date: "PERU, 1876", active: 4 });
+      const { tl, st, T } = sc; const P = WG.P;
+      const ledger = WG.backdrop(st, "ledger", { visible: false });
+      const slate = WG.backdrop(st, "slate");
+      st.fadeIn(tl, 0, 0.5);
+      Kit.setReason(tl, T(81.75), -1);
+
+      // 1. the shovel lands on the first word (no blank slate)
+      const shovel = WG.shovel(st, { x: 400, y: 540, size: 400 });
+      shovel.place(tl, T(82.0), { from: "bottom", dist: 40 });
+      const lDig = WG.label(st.top, [400, 850], "THE DIGGERS", { anchor: "middle", size: 40, haloColor: "bg" });
+      lDig.in(tl, T(86.2));
+      WG.push(tl, WG.world(st), T(82.9), 8.8, { scale: 1.04 });
+
+      // v8 (owner note 6c-1): the ten seconds on slate, word by word. Opening frame (the shovel alone) unchanged.
+      const L = (x, y, t, o) => WG.label(st.top, [x, y], t, Object.assign({ anchor: "middle", size: 44, weight: 700, haloColor: "bg" }, o || {}));
+      const HX = 1200;
+      const heap = WG.heap(st, { x: HX, y: 680, size: 900 });                       // "Peru's white gold"
+      heap.place(tl, T(83.1), { from: "bottom", dist: 50 }); heap.gleam(tl, T(83.6), 1.6);
+      const l1 = L(HX, 790, "WHITE GOLD", { size: 48 }), l2 = L(HX, 900, "ITS COST", { font: "serif", size: 92, color: P.coral });
+      l1.in(tl, T(83.6)); l2.in(tl, T(84.2), "pop");
+      Kit.exit(tl, T(85.3), [l1.el, l2.el], { style: "lift", stagger: 0.02 });
+      const men = [0, 1, 2, 3, 4, 5].map((i) => {                                    // "the diggers of the Chinchas"
+        const m = WG.person(st, { x: HX - 325 + i * 130, y: 605, size: 230, pose: "stand", tone: "dark" });
+        m.place(tl, T(85.75 + i * 0.13), { from: "bottom", dist: 40, dur: 0.3 }); return m; });
+      const l3 = L(HX, 800, "THE CHINCHA ISLANDS"); l3.in(tl, T(86.6));
+      Kit.exit(tl, T(87.7), [l3.el], { style: "lift" });
+      const l4 = L(HX, 790, "AN AMERICAN WITNESS, 1853", { size: 38 }); l4.in(tl, T(88.4));
+      const l5 = L(HX, 890, "“worked to death”", { font: "serif", size: 92, upper: false, color: P.coral }); l5.in(tl, T(89.8), "pop");
+      [2, 5, 0, 3, 1, 4].forEach((k, i) => tl.fromTo(men[k].el, { opacity: 1 }, { opacity: 0.12, duration: 0.4, ease: "power1.in", immediateRender: false }, T(89.9 + i * 0.2)));
+      Kit.exit(tl, T(91.6), [heap, l4.el, l5.el], { style: "lift", stagger: 0.02 });
+      men.forEach((m) => tl.fromTo(m.el, { opacity: 0.12 }, { opacity: 0, duration: 0.3, immediateRender: false }, T(91.6)));
+
+      // slate → ledger on "an empty treasury"
+      ledger.show(tl, T(92.2), 0.4);
+      slate.hide(tl, T(92.2), 0.4);
+
+      // 2. the drained gauge, DEFAULT stamp (holds to the end of the scene)
+      const g = WG.gauge(st, { x: 960, y: 600, value: 0, text: "0%", sub: "1876", ticks: false });
+      g.place(tl, T(92.9), { from: "top", dist: 40 });
+      g.stamp(tl, T(93.4));
+
+      // "a mountain scraped to bare stone": the heap goes layer by layer, the rock under it is left
+      const rock = C6.cut(st, { x: 1580, y: 780 }, [{ d: "M-235,4 L-190,-38 L-120,-52 L-70,-88 L10,-74 L60,-98 L130,-56 L190,-44 L235,4Z", fill: P.rockDark }, { d: "M-70,-88 L-40,-40 L10,-74 M60,-98 L78,-46 L130,-56", stroke: P.ink2, sw: 3, flat: true }]);
+      const mt = WG.heap(st, { x: 1580, y: 780, size: 480 });
+      mt.place(tl, T(93.65), { from: "right", dist: 40 });
+      tl.fromTo(rock.el, { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: true }, T(94.3));
+      mt.shrink(tl, T(94.6), 1.0, { to: 0 });
+      const lBare = L(1580, 850, "BARE STONE", { size: 40, weight: 600 }); lBare.in(tl, T(95.45));
+      Kit.exit(tl, T(96.0), [rock, mt, lBare.el], { style: "lift", stagger: 0.02 });
+
+      // 3. the railway, drawn only part-way and halted on the mountain
+      const rail = WG.railway(st, { x: 1290, y: 420, w: 540, h: 360 });
+      rail.place(tl, T(96.6), { from: "right", dist: 40 });
+      rail.draw(tl, T(96.95), 1.3, { to: 0.55 });
+      const lRail = WG.label(st.top, [1560, 850], "THE RAILWAY", { anchor: "middle", size: 40, haloColor: "bg" });
+      lRail.in(tl, T(97.05));
+
+      Kit.themeFlip(tl, T(92.2), { to: "cream", dur: 0.4 });
+      C6.finish(sc, ID, DUR);
+    })();
+  </script>
+</template>

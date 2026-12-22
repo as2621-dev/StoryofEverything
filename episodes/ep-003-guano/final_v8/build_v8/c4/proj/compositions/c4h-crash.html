@@ -1,0 +1,274 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4h-crash" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="c4h-crash"]');
+      const tl = gsap.timeline({ paused: true });
+      const T0 = 155.9;
+      const A = (t) => Math.max(0, +(t - T0).toFixed(3));
+      const LEN = 53.05;
+      // 4c, paragraphs 33–35: too late (debt vs British revenue), DEFAULT · 1876 on the drained gauge, the unfinished railway,
+      // the white treasure borrowed away, then the Atacama: war in 1879, Chile wins, "but for how long?".
+      const P = WG.P;
+      const st = Kit.stage(root, { theme: "navy", date: "PERU, 1875", reasons: WG.reasons, active: 2, channel: "STORY OF EVERYTHING" });
+      const slate = WG.backdrop(st, "slate");
+      st.fadeIn(tl, 0, 0.25);
+
+      // ---------------------------------------------------------------- the atacama map (built first so it sits at the back; hidden)
+      const map = Kit.flatMap(st.svg, { projection: "equirect", fitBounds: [[-80, -30], [-60, -14]], land: "50m", graticule: false, landColor: P.sand, seaColor: P.sea });
+      const mapWrap = C4.S("g", { opacity: 0 }, st.svg); mapWrap.appendChild(map.g);
+
+      // ---------------------------------------------------------------- 1. "It was too late": Peru's debt beside Britain's revenue
+      const g = WG.gauge(st, { x: 1370, y: 590, value: 0.8, text: "→ INTEREST", sub: "1875", onDark: true });
+      g.parts.interest.textContent = "";
+      g.parts.value.setAttribute("font-size", 54); g.parts.value.setAttribute("fill", P.coral);
+      g.toInterest(tl, 0, 0.01);
+      g.fill(tl, 0.02, 0.8, 0.01);   // re-assert the fill at runtime (the later drain rewrites the build-time state)
+      const BX = 240, BMAX = 880, bars = C4.S("g", null, st.svg);
+      const barRect = (y, color) => { const r = C4.S("rect", { x: BX, y: y, width: 10, height: 74, rx: 4, fill: Kit.paperFill(st.svg, color), filter: Kit.filter(st.svg, "piece") }, bars); return r; };
+      const growBar = (r, w, t, dur) => { const px = { v: 0 }; tl.fromTo(px, { v: 0 }, { v: w, duration: dur, ease: "power2.out", immediateRender: false, onUpdate: () => r.setAttribute("width", Math.max(10, px.v).toFixed(1)) }, t); };
+      gsap.set(bars, { opacity: 1 });
+      const peruLab = WG.label(st.top, [BX, 716], "PERU (≈ 2.7M PEOPLE) · FOREIGN DEBT, 1875", { size: 30, color: P.inkLight, halo: false, weight: 700 });
+      const peruBar = barRect(596, P.red); gsap.set(peruBar, { opacity: 0 });
+      const peruNum = Kit.label(st.top, [BX + BMAX / 2 + 30, 652], "≈ £35M", { font: "serif", size: 62, weight: 700, color: P.inkLight, halo: false });
+      Kit.enter(tl, peruLab.el, A(158.6), "fadeUp");
+      tl.fromTo(peruBar, { opacity: 0 }, { opacity: 1, duration: 0.1, immediateRender: false }, A(158.75));
+      growBar(peruBar, BMAX * 35 / 75, A(158.8), 1.0);
+      Kit.enter(tl, peruNum.el, A(159.7), "fadeUp");
+      const largest = Kit.stamp(st, "LARGEST IN LATIN AMERICA", { x: 600, y: 830, size: 42, rotate: -4, color: "#DF716B" });
+      largest.in(tl, A(161.35));
+
+      const brLab = WG.label(st.top, [BX, 296], "BRITISH GOVERNMENT · REVENUE, 1874–75", { size: 30, color: P.inkLight, halo: false, weight: 700 });
+      const brBar = barRect(316, P.chalkShade); gsap.set(brBar, { opacity: 0 });
+      const brNum = Kit.label(st.top, [BX + BMAX - 24, 372], "≈ £75M", { font: "serif", size: 62, weight: 700, color: P.ink, halo: false, anchor: "end" });
+      Kit.enter(tl, brLab.el, A(162.4), "fadeUp");
+      tl.fromTo(brBar, { opacity: 0 }, { opacity: 1, duration: 0.1, immediateRender: false }, A(162.5));
+      growBar(brBar, BMAX, A(162.5), 1.2);
+      Kit.enter(tl, brNum.el, A(163.6), "fadeUp");
+      const half = C4.dashLine(st.svg, BX + BMAX / 2, 396, BX + BMAX / 2, 590, P.goldBright);
+      half.draw(tl, A(163.2), 0.6);
+      const halfLab = Kit.label(st.top, [BX + BMAX / 2 + 16, 506], "HALF", { size: 32, color: P.goldBright, halo: false, anchor: "start", weight: 700 });
+      Kit.enter(tl, halfLab.el, A(163.4), "fadeUp");
+
+      // ---------------------------------------------------------------- 2. 1876: the gauge drains, DEFAULT · 1876 lands and holds ≥ 3 s
+      Kit.exit(tl, A(166.6), [bars, half.el, peruLab.el, peruNum.el, brLab.el, brNum.el, halfLab.el, largest], { style: "lift", stagger: 0.04 });
+      Kit.setDate(tl, A(167.3), "PERU, 1876", st);
+      g.moveTo(tl, A(167.0), { x: 960 }, 0.8, "power2.inOut");
+      g.drain(tl, A(167.85), 1.05, { text: "0%", sub: "1876" });
+      tl.set(g.parts.value, { attr: { "font-size": 76, fill: P.inkLight } }, A(168.65));
+      g.stamp(tl, A(168.95));
+      g.moveTo(tl, A(169.2), { scale: 1.03 }, 0.7, "sine.inOut");   // a slow lean in while it holds
+      Kit.exit(tl, A(169.95), g, { style: "lift", dur: 0.35 });    // v8 (owner note 4c-4): clears for "The Andean railway"
+
+      // ---------------------------------------------------------------- 3. the Andes return: stopped partway, 1877 unfinished, 1893 over the top
+      const RX = 120, RY = 250, RW = 980, RH = 700;
+      const andes = WG.group(st);
+      gsap.set(andes, { opacity: 0 });
+      const route = [[0.04, 0.95], [0.3, 0.86], [0.16, 0.74], [0.4, 0.62], [0.26, 0.5], [0.5, 0.38]];
+      const ext = [[0.5, 0.38], [0.38, 0.27], [0.56, 0.15], [0.6, 0.08], [0.7, 0.24], [0.82, 0.4], [0.9, 0.52], [0.99, 0.66]];
+      const rw = WG.railway(st, { x: RX, y: RY, w: RW, h: RH, parent: andes, route: route, extension: ext, extInk: "#4F86B0" });
+      tl.fromTo(andes, { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.out", immediateRender: false }, A(170.2));
+      const callao = Kit.pin(andes, [RX + 0.04 * RW, RY + 0.95 * RH], "CALLAO", { pos: "t", size: 34, dy: -6, label: { halo: false, color: P.inkLight } });
+      callao.in(tl, A(170.45));
+      const meiggs = WG.person(st, { x: 1470, y: 560, size: 380, tone: "light" });
+      const T = { color: P.inkLight, halo: false, anchor: "middle", weight: 700 };
+      const r1 = Kit.label(st.top, [1470, 520], "THE ANDEAN RAILWAY", Object.assign({}, T, { size: 40 }));
+      const r2 = Kit.label(st.top, [1470, 580], "STOPPED PARTWAY", Object.assign({}, T, { size: 40, color: P.coral }));
+      Kit.enter(tl, r1.el, A(170.6), "fadeUp");
+      Kit.enter(tl, r2.el, A(171.4), "pop");
+      Kit.exit(tl, A(172.85), [r1.el, r2.el], { style: "lift", stagger: 0.03 });
+      const m1 = Kit.label(st.top, [1470, 830], "HENRY MEIGGS", Object.assign({}, T, { size: 40 }));
+      const m2 = Kit.label(st.top, [1470, 885], "DIED 1877", Object.assign({}, T, { size: 36, color: P.coral }));
+      Kit.enter(tl, m1.el, A(173.6), "fadeUp");
+      Kit.enter(tl, m2.el, A(174.25), "pop");
+      Kit.exit(tl, A(177.0), [m1.el, m2.el], { style: "lift", stagger: 0.03 });
+      meiggs.place(tl, A(173.35), { from: "bottom" });
+      const chip = C4.chip(st, "SCHEMATIC · NOT TO SCALE", { x: 66, y: 150 });
+      chip.in(tl, A(170.5));
+      rw.draw(tl, A(170.45), 1.0, { to: 1 });                    // the track climbs ... and stops on "stopped" (171.4)
+      // a small engine rides the end of the track: up to the stop, then over the summit sixteen years later
+      const eng = C4.shell(andes, 0, 0, 1);
+      WG.draw(eng.art, [
+        { rect: [-34, -34, 44, 22, 3], fill: P.red }, { rect: [8, -50, 28, 38, 2], fill: "#8E2F22" }, { rect: [14, -44, 14, 13, 1], fill: P.ivory, flat: true },
+        { rect: [-28, -52, 11, 20, 1], fill: P.ink }, { d: "M-34,-12 L-50,-4 L-34,-4Z", fill: P.ink },
+        { circle: [-22, -7, 8], fill: P.ink }, { circle: [-2, -7, 8], fill: P.ink }, { circle: [22, -8, 9], fill: P.ink }]);
+      const ride = (tr, v) => {
+        const at = Math.max(1, tr.L * v), q = tr.paths[1].getPointAtLength(at), b = tr.paths[1].getPointAtLength(Math.max(0, at - 14));
+        const right = q.x >= b.x, ang = Math.atan2(q.y - b.y, Math.abs(q.x - b.x)) * 180 / Math.PI;
+        eng.el.setAttribute("transform", "translate(" + (RX + q.x).toFixed(1) + "," + (RY + q.y - 6).toFixed(1) + ") scale(" + (right ? -1 : 1) + ",1) rotate(" + (-ang).toFixed(1) + ")");
+      };
+      const run = (tr, t, dur, from, to) => { const px = { v: from }; tl.fromTo(px, { v: from }, { v: to, duration: dur, ease: "power1.inOut", immediateRender: false, onUpdate: () => ride(tr, px.v) }, t); };
+      ride(rw.parts.track, 0.02);
+      gsap.set(eng.el, { opacity: 0 });
+      tl.fromTo(eng.el, { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: false }, A(170.45));
+      run(rw.parts.track, A(170.45), 1.0, 0.02, 0.9);
+      eng.wobble(tl, A(171.45), 0.5, { px: 3, deg: 2, fps: 12 });
+      const stopP = [RX + 0.5 * RW, RY + 0.38 * RH];
+      const stopper = C4.S("g", { opacity: 0 }, andes);
+      WG.draw(stopper, [{ rect: [stopP[0] - 26, stopP[1] - 18, 52, 14, 3], fill: P.red }, { d: `M${stopP[0] - 18},${stopP[1] - 4} L${stopP[0] - 18},${stopP[1] + 12} M${stopP[0] + 18},${stopP[1] - 4} L${stopP[0] + 18},${stopP[1] + 12}`, stroke: P.red, sw: 6 }]);
+      tl.fromTo(stopper, { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.35, ease: "bounce.out", immediateRender: false }, A(171.35));
+      tl.fromTo(meiggs.wob, { opacity: 1 }, { opacity: 0.35, duration: 0.8, ease: "power1.out", immediateRender: false }, A(174.25));
+      Kit.exit(tl, A(177.0), meiggs, { style: "lift" });   // "its contractor died"
+      const unf0 = Kit.label(andes, [130, 330], "1877", { size: 38, color: P.coral, halo: false, anchor: "start", weight: 700 });
+      const unf = Kit.label(andes, [258, 330], "· UNFINISHED", { size: 38, color: P.coral, halo: false, anchor: "start", weight: 700 });
+      const lead = C4.dashLine(andes, 330, 350, stopP[0] - 40, stopP[1] - 40, P.coral);
+      Kit.enter(tl, unf0.el, A(174.7), "pop");
+      Kit.enter(tl, unf.el, A(176.05), "pop");
+      lead.draw(tl, A(176.15), 0.4);
+      WG.push(tl, [andes], A(175.4), 4.0, { scale: 1.035, svgOrigin: "700 600" });
+      // "It crossed the Andes": the barrier lifts and the engine goes over the top; "only sixteen years later"; "under Peru's creditors"
+      tl.fromTo(stopper, { opacity: 1, y: 0 }, { opacity: 0, y: -40, duration: 0.25, ease: "power2.in", immediateRender: false }, A(177.4));
+      rw.extend(tl, A(177.6), 1.7);
+      run(rw.parts.extension, A(177.6), 1.7, 0.02, 0.9);
+      const B = { size: 34, color: "#9CC3E0", halo: false, weight: 700 };
+      const ov0 = Kit.label(andes, [1200, 330], "16 YEARS LATER", Object.assign({}, B, { size: 44, color: P.goldBright }));
+      const ov1 = Kit.label(andes, [1200, 400], "1893 · OVER THE ANDES,", B);
+      const ov2 = Kit.label(andes, [1200, 446], "UNDER THE BONDHOLDERS", B);
+      Kit.enter(tl, ov0.el, A(178.6), "pop");
+      Kit.enter(tl, ov1.el, A(179.2), "fadeUp");
+      const cred = [1270, 1420, 1570].map((x, k) => {
+        const c = WG.person(st, { x, y: 720, size: 210, tone: "light", seed: 70 + k, parent: andes });
+        const hat = C4.S("g", null, c.inner); WG.draw(hat, [{ rect: [-13, -141, 26, 27, 2], fill: "#8A8270" }, { rect: [-21, -116, 42, 6, 2], fill: "#8A8270" }]);
+        c.place(tl, A(179.7 + k * 0.2), { from: "bottom", seed: 70 + k }); return c; });
+      const credLab = Kit.label(andes, [1420, 880], "PERU'S CREDITORS", { size: 34, color: P.inkLight, halo: false, anchor: "middle", weight: 700 });
+      Kit.enter(tl, credLab.el, A(180.4), "fadeUp");
+      Kit.enter(tl, ov2.el, A(180.75), "fadeUp");
+      Kit.exit(tl, A(181.65), cred.concat([credLab.el]), { style: "lift", stagger: 0.02 });
+      Kit.setDate(tl, A(174.7), "PERU, 1877", st);
+      Kit.setDate(tl, A(178.7), "PERU, 1893", st);
+
+      // the white treasure, borrowed against tomorrow until tomorrow vanished
+      const heap = WG.heap(st, { x: 1460, y: 930, size: 380, parent: andes });
+      heap.place(tl, A(182.3), { from: "right" });
+      heap.gleam(tl, A(182.7), 1.2);
+      // "had made Peru rich": gold bursts off the heap
+      C4.coinRun(tl, andes, A(183.35), [1460, 720], null, 14, { targets: [[1260, 610], [1660, 590], [1370, 550], [1560, 540], [1200, 690], [1720, 680]], gap: 0.07, dur: 0.8, lift: 110 });
+      // "borrow against tomorrow ... until tomorrow vanished"
+      const tom = Kit.label(andes, [1460, 650], "TOMORROW", { size: 54, font: "serif", color: P.goldBright, halo: false, anchor: "middle", weight: 700 });
+      Kit.enter(tl, tom.el, A(186.15), "fadeUp");
+      tl.fromTo(tom.el, { opacity: 1 }, { opacity: 0, duration: 0.55, ease: "power1.in", immediateRender: false }, A(187.75));
+      const ious = [[1390, 870, 185.6], [1530, 860, 186.2]].map((p, i) => { const s = WG.iou(st, { x: p[0], y: p[1], size: 100, seed: 50 + i, parent: andes }); s.pin(tl, A(p[2])); return s; });
+      heap.shrink(tl, A(187.45), 0.95, { to: 0 });
+      Kit.exit(tl, A(187.5), ious, { style: "lift", stagger: 0.08 });
+
+      // ---------------------------------------------------------------- 4. the Atacama: white nitrate, war in 1879, Chile wins
+      tl.fromTo(andes, { opacity: 1 }, { opacity: 0, duration: 0.4, ease: "power2.inOut", immediateRender: false }, A(188.65));
+      tl.fromTo(chip.el, { opacity: 1 }, { opacity: 0, duration: 0.4, ease: "power2.inOut", immediateRender: false }, A(188.65));
+      slate.hide(tl, A(194.1), 0.4);
+      tl.fromTo(mapWrap, { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power2.inOut", immediateRender: false }, A(194.1));
+      // v8 (owner note 4c-5): "Europe's farms still needed nitrogen, so buyers turned to nitrate from the Atacama Desert" gets its own scene, then the map opens
+      Kit.setDate(tl, A(189.1), "EUROPE", st);
+      Kit.setDate(tl, A(194.1), "ATACAMA DESERT", st);
+      const farm = WG.group(st), LT = { color: P.inkLight, halo: false, anchor: "middle", weight: 700, size: 36 };
+      const soil = C4.shell(farm, 560, 860, 1);
+      WG.draw(soil.art, [{ rect: [-390, -30, 780, 70, 8], fill: "#6B4A2E" }, { d: "M-360,-8 C-200,-14 200,-2 360,-8 M-360,16 C-200,10 200,22 360,16", stroke: "#4E3520", sw: 5, flat: true }]);
+      Kit.place(tl, soil, A(189.05), { from: "bottom", dur: 0.35 });
+      const stalk = (x, fill, stem) => { const s = C4.shell(farm, x, 834, 1), pc = [{ d: "M0,0 C5,-50 -5,-100 0,-160", stroke: stem, sw: 7 }];
+        for (let k = 0; k < 4; k++) pc.push({ d: `M0,${-120 - k * 22} q-22,-8 -20,-30 q20,4 20,30Z`, fill }, { d: `M0,${-120 - k * 22} q22,-8 20,-30 q-20,4 -20,30Z`, fill });
+        pc.push({ d: "M0,-196 q-11,-16 0,-36 q11,20 0,36Z", fill }); WG.draw(s.art, pc); return s; };
+      const xs = [230, 312, 395, 478, 560, 642, 725, 808, 890];
+      xs.forEach((x, i) => {                                       // pale and drooping until nitrogen arrives
+        const dry = stalk(x, "#A79F83", "#8C8468"), rich = stalk(x, P.gold, "#7C8A3E"), lean = 14 + (i * 7) % 13;
+        gsap.set(dry.wob, { rotation: lean, scale: 0.62, svgOrigin: "0 0" });
+        Kit.place(tl, dry, A(189.1 + i * 0.05), { from: "bottom", dist: 30, dur: 0.3, seed: i });
+        const g = A(193.6 + i * 0.03);
+        tl.fromTo(dry.wob, { opacity: 1 }, { opacity: 0, duration: 0.2, immediateRender: false }, g);
+        tl.fromTo(rich.wob, { opacity: 0, rotation: lean, scale: 0.62, svgOrigin: "0 0" }, { opacity: 1, rotation: 0, scale: 1, svgOrigin: "0 0", duration: 0.45, ease: "back.out(1.5)", immediateRender: true }, g);
+      });
+      const fl = Kit.label(farm, [560, 960], "EUROPE'S FARMS", LT); Kit.enter(tl, fl.el, A(189.5), "fadeUp");
+      // "still needed nitrogen": five empty places for N
+      const need = Kit.label(farm, [560, 400], "NITROGEN NEEDED", Object.assign({}, LT, { size: 40, color: P.coral }));
+      Kit.enter(tl, need.el, A(190.8), "pop");
+      const slots = [270, 415, 560, 705, 850].map((x, i) => {
+        const c = C4.S("circle", { cx: x, cy: 500, r: 42, fill: "none", stroke: P.coral, "stroke-width": 5, "stroke-dasharray": "13 9", opacity: 0 }, farm);
+        tl.fromTo(c, { opacity: 0, scale: 0.4, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, transformOrigin: "50% 50%", duration: 0.25, ease: "back.out(2)", immediateRender: false }, A(190.95 + i * 0.09)); return [x, 500]; });
+      // the old answer, guano, is down to its last layer
+      const gh = WG.heap(st, { x: 1500, y: 860, size: 460, parent: farm });
+      gh.place(tl, A(189.15), { from: "right" }); gh.shrink(tl, A(189.9), 1.8, { to: 1 });
+      const gl = Kit.label(farm, [1500, 960], "GUANO", LT); Kit.enter(tl, gl.el, A(189.6), "fadeUp");
+      Kit.exit(tl, A(192.2), [gh, gl.el], { style: "lift", stagger: 0.02 });
+      // "so buyers turned to nitrate"
+      const buyers = [1090, 1200].map((x, i) => { const b = WG.person(st, { x, y: 750, size: 230, tone: "light", seed: 120 + i, parent: farm }); b.place(tl, A(192.0 + i * 0.12), { from: "bottom" }); return b; });
+      const bl = Kit.label(farm, [1145, 960], "BUYERS", LT); Kit.enter(tl, bl.el, A(192.35), "fadeUp");
+      const ns = WG.sack(st, { x: 1580, y: 745, size: 300, text: "NITRATE", parent: farm }); ns.place(tl, A(192.65), { from: "right" });
+      const gem = [[1400, 850, 34], [1455, 835, 46], [1505, 858, 30], [1690, 850, 36], [1745, 838, 44]].map(([x, y, s], i) => {
+        const c = C4.shell(farm, x, y, 1); WG.draw(c.art, [{ d: `M0,${-s} L${s * 0.7},0 L0,${s} L${-s * 0.7},0Z`, fill: P.chalk }, { d: `M0,${-s} L0,${s} M${-s * 0.7},0 L${s * 0.7},0`, stroke: P.gold, sw: 2.5, flat: true }]);
+        Kit.place(tl, c, A(192.75 + i * 0.05), { from: "top", dist: 40, dur: 0.25, seed: 130 + i }); return c; });
+      const nl = Kit.label(farm, [1580, 960], "NITRATE", LT); Kit.enter(tl, nl.el, A(193.0), "pop");
+      gem.forEach((c, i) => {                                      // the nitrogen inside the crystals goes to the empty places
+        const n = WG.nToken(st, { x: c.x, y: c.y - 20, size: 84, seed: i, parent: farm });
+        n.place(tl, A(193.0 + i * 0.04), { from: "bottom", dist: 20, dur: 0.15 });
+        n.moveTo(tl, A(193.15 + i * 0.05), { x: slots[i][0], y: slots[i][1] }, 0.5, "power2.inOut"); });
+      tl.fromTo(need.el, { opacity: 1 }, { opacity: 0, duration: 0.2, immediateRender: false }, A(193.45));
+      tl.fromTo(farm, { opacity: 1 }, { opacity: 0, duration: 0.35, ease: "power2.inOut", immediateRender: false }, A(194.15));
+      const crys = C4.S("g", { filter: Kit.filter(st.svg, "piece") }, mapWrap), rr = Kit.rng(91), cr = [];
+      for (let i = 0; i < 46; i++) {
+        const ll = [-70.1 + rr() * 1.6, -19.2 - rr() * 6.4], xy = map.project(ll), s = 8 + rr() * 7;
+        cr.push(C4.S("path", { d: `M${xy[0]},${xy[1] - s} L${xy[0] + s * 0.7},${xy[1]} L${xy[0]},${xy[1] + s} L${xy[0] - s * 0.7},${xy[1]}Z`, fill: P.chalk, stroke: P.gold, "stroke-width": 1.5, opacity: 0 }, crys));
+      }
+      cr.forEach((e, i) => tl.fromTo(e, { opacity: 0, scale: 0.3, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, transformOrigin: "50% 50%", duration: 0.25, ease: "back.out(2)", immediateRender: false }, A(194.3 + i * 0.02)));
+      const L = (ll, text, o) => { const xy = map.project(ll); return Kit.label(st.top, xy, text, Object.assign({ size: 36, color: P.ink, halo: false, anchor: "middle", weight: 700 }, o || {})); };
+      const lPeru = L([-71.5, -16.2], "PERU"), lBol = L([-65.2, -17.6], "BOLIVIA"), lChile = L([-70.0, -28.6], "CHILE");
+      const lAta = L([-68.3, -24.6], "ATACAMA DESERT", { size: 32, color: P.ink2, anchor: "start" });
+      [lPeru, lBol, lChile].forEach((l, i) => Kit.enter(tl, l.el, A(194.55 + i * 0.1), "fadeUp"));
+      Kit.enter(tl, lAta.el, A(194.3), "fadeUp");
+
+      // 1879: red arrows strike, each landing with weight (a hard ease-in, a red ring, a jolt of the map)
+      Kit.setDate(tl, A(195.6), "ATACAMA, 1879", st);
+      const arrows = [
+        { from: [[-70.25, -28.0], [-70.15, -26.2], [-69.95, -24.0]], t: 195.55 },
+        { from: [[-72.4, -26.5], [-71.9, -23.6], [-71.0, -20.9]], t: 196.45 },
+        { from: [[-68.0, -17.2], [-68.5, -19.0], [-69.1, -21.0]], t: 197.75 }
+      ].map((a) => {
+        const r = Kit.route(st.svg, map, a.from, { color: P.red, width: 12, dash: false, arrow: true, greatCircle: false, smooth: true });
+        r.drawOn(tl, A(a.t), 0.75, "power3.in");
+        const tip = map.project(a.from[a.from.length - 1]);
+        const ring = C4.S("circle", { cx: tip[0], cy: tip[1], r: 40, fill: "none", stroke: P.red, "stroke-width": 7, opacity: 0 }, st.svg);
+        tl.fromTo(ring, { opacity: 0.95, scale: 0.3, transformOrigin: "50% 50%" }, { opacity: 0, scale: 1.7, transformOrigin: "50% 50%", duration: 0.55, ease: "power2.out", immediateRender: false }, A(a.t + 0.75));
+        tl.to(mapWrap, { keyframes: [{ x: -9, y: 4, duration: 0.05 }, { x: 7, y: -3, duration: 0.05 }, { x: -4, y: 2, duration: 0.05 }, { x: 0, y: 0, duration: 0.07 }] }, A(a.t + 0.75));
+        return r;
+      });
+      const war = Kit.stamp(st, "WAR · 1879", { x: 1350, y: 830, size: 60, rotate: -6, color: "#B5301F" });
+      war.in(tl, A(197.4));
+
+      // "largely over those desert fields": the white fields flash
+      tl.fromTo(cr, { scale: 1, transformOrigin: "50% 50%" }, { scale: 1.6, transformOrigin: "50% 50%", duration: 0.28, ease: "sine.inOut", yoyo: true, repeat: 3, immediateRender: false }, A(199.75));
+
+      // Chile won: the arrows lift, a Chilean flag settles on the desert, gold N tokens rise off it
+      Kit.exit(tl, A(201.2), arrows.concat([war]), { style: "lift", stagger: 0.06 });
+      const fp = map.project([-69.4, -22.6]);
+      const flag = C4.chileFlag(st, { x: fp[0], y: fp[1], w: 200 });
+      flag.place(tl, A(201.75), { from: "top", dist: 60, ease: "bounce.out", dur: 0.6 });
+      const sup = Kit.label(st.top, [1240, 585], "THE WORLD'S NEW", { size: 32, color: P.ink, halo: false, weight: 700 });
+      const sup2 = Kit.label(st.top, [1240, 630], "NITROGEN SUPPLIER", { size: 32, color: P.ink, halo: false, weight: 700 });
+      Kit.enter(tl, sup.el, A(203.3), "fadeUp");
+      Kit.enter(tl, sup2.el, A(203.45), "fadeUp");
+      [[1250, 450], [1350, 500], [1450, 450]].forEach((d, i) => {
+        const n = WG.nToken(st, { x: d[0], y: d[1], size: 62, seed: i });
+        n.place(tl, A(203.9 + i * 0.15), { from: "bottom", dist: 40 });
+      });
+
+      // "But for how long?": an hourglass card lands beside it, sand already falling; calm hold to the end
+      const hc = C4.hourglassCard(st, { x: 1650, y: 800, w: 260, h: 330, hgSize: 230, level: 0.85 });
+      hc.place(tl, A(205.95), { from: "right" });
+      hc.hg.run(tl, A(206.0), LEN - A(206.0) - 0.05, { to: 0.55 });
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4h-crash"] = tl;
+    })();
+  </script>
+</template>

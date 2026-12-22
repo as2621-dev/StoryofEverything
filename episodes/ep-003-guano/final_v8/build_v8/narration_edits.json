@@ -1,0 +1,11 @@
+{
+ "note": "Silence added to the v7 narration for v8. at = v7 film time (s); every later cue, chapter start and sfx moves by add.",
+ "inserts": [
+  {
+   "at": 77.75,
+   "add": 0.5,
+   "frames": 15,
+   "why": "owner note 2a-1: pause after 'Start with the soil.'"
+  }
+ ]
+}

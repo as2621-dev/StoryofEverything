@@ -1,0 +1,51 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s04-reveal" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c3/c3.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="s04-reveal"]');
+      const tl = gsap.timeline({ paused: true });
+      const S0 = 29.1, SCENE_DUR = 8.1;
+      const w = (t) => Math.max(0, +(t - S0).toFixed(3));
+      const st = Kit.stage(root, { theme: "navy", date: "PERU", reasons: WG.reasons, active: 1, channel: "STORY OF EVERYTHING" });
+      const bd = null;
+      const P = WG.P, C = C3, dark = true;
+      st.fadeIn(tl, 0, 0.5);
+      // 3a THE REVEAL. "What looked like snow": the close islands (mystery state) gleam under a slow push. On "bird
+      // droppings" crossfade to the monumental white peak filling the frame; birds rise off it; on "Guano." the word lands
+      // big on the peak and holds through the pause.
+      const heap = WG.heap(st, { x: 960, y: 1150, size: 1900, parent: st.svg, seed: 5 });
+      heap.el.setAttribute("opacity", "0");
+      const isl = WG.islands(st, { x: 960, y: 880, size: 1400, state: "mystery", seed: 11 });
+      isl.gleam(tl, w(29.5), 2.6, 0.9);
+      isl.moveTo(tl, w(29.3), { scale: isl.scale * 1.05, y: 900 }, 3.2, "sine.inOut");
+      
+      tl.fromTo(heap.el, { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power1.inOut", immediateRender: false }, w(32.3));
+      C.fadeOut(tl, w(32.35), isl.el, 0.45);
+      
+      const f = WG.flock(st, { x: 960, y: 640, size: 1500, flyers: 44, flyColor: "bird", seed: 17 });
+      f.fly(tl, w(32.9), 7);
+      const stamp = Kit.stamp(st, "GUANO", { x: 960, y: 600, size: 250, color: "#C03F27", rotate: -4 });
+      stamp.in(tl, w(33.7));
+      heap.gleam(tl, w(34.4), 2.6);
+      WG.push(tl, WG.world(st), w(33.95), 3.2, { scale: 1.045, origin: "50% 52%", svgOrigin: "960 560" });
+      
+      tl.to({}, { duration: 0.01 }, SCENE_DUR - 0.01);
+      window.__timelines["s04-reveal"] = tl;
+    })();
+  </script>
+</template>

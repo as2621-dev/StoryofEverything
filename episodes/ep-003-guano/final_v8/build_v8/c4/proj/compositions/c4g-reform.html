@@ -1,0 +1,134 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4g-reform" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="c4g-reform"]');
+      const tl = gsap.timeline({ paused: true });
+      const T0 = 131.7;
+      const A = (t) => Math.max(0, +(t - T0).toFixed(3));
+      const LEN = 24.45;
+      // 4c, paragraph 32: Pardo's reforms land on their words; nitrate from the southern desert; the hope beat ("a reformer with a plan").
+      const P = WG.P;
+      const st = Kit.stage(root, { theme: "cream", date: "PERU, 1872–1875", reasons: WG.reasons, active: 2, channel: "STORY OF EVERYTHING" });
+      const led = WG.backdrop(st, "ledger");
+      // brighter tone: a thin ivory wash over the ledger, and a warm glow kept for the hope beat
+      const wash = document.createElement("div");
+      Object.assign(wash.style, { position: "absolute", left: 0, top: 0, width: "1920px", height: "1080px", background: "rgba(250,246,234,0.32)", pointerEvents: "none" });
+      st.el.insertBefore(wash, st.svg);
+      const glow = document.createElement("div");
+      Object.assign(glow.style, { position: "absolute", left: 0, top: 0, width: "1920px", height: "1080px", pointerEvents: "none", opacity: 0,
+        background: "radial-gradient(ellipse 60% 55% at 45% 45%, rgba(244,196,92,0.6), rgba(244,196,92,0.2) 55%, rgba(244,196,92,0) 80%)" });
+      st.el.insertBefore(glow, st.svg);
+      st.fadeIn(tl, 0, 0.5);
+
+      // Pardo, standing, with his sash
+      const pardo = WG.person(st, { x: 340, y: 400, size: 280, tone: "dark", label: "MANUEL PARDO", labelDy: 190 });
+      WG.draw(C4.S("g", null, pardo.inner), [{ d: "M-22,-84 L-10,-88 L26,-34 L22,-24Z", fill: P.red }, { circle: [20, -32, 6], fill: P.gold }]);
+      pardo.place(tl, A(132.3), { from: "left" });
+
+      // three reform cards (paper sheets in the map layer so the HTML stamp can sit on the third)
+      const CW = 340, CH = 350, CY = 175;
+      const cardAt = (x) => C4.sheet(st, { parent: st.svg, x: x, y: CY, w: CW, h: CH, rules: false });
+      const k1 = cardAt(500), k2 = cardAt(870), k3 = cardAt(1240);
+      const capt = (k, lines) => WG.draw(k.art, lines.map((t, i) => ({ text: t, y: CH / 2 - 30 - (lines.length - 1 - i) * 40, size: 32, font: "mono", weight: 700, fill: P.ink, tracking: "0.06em" })));
+
+      // 1 · army cut: a row of small soldiers shrinks
+      capt(k1, ["ARMY CUT"]);
+      const soldiers = [];
+      for (let i = 0; i < 6; i++) soldiers.push(WG.person(st, { parent: k1.art, x: -125 + i * 50, y: -20, size: 120, tone: "dark", paper: false, seed: 60 + i }));
+      k1.place(tl, A(135.85), { from: "top", seed: 1 });
+      Kit.exit(tl, A(136.45), soldiers.slice(3).reverse(), { style: "lift", stagger: 0.12 });
+      tl.fromTo(soldiers.slice(0, 3).map((s) => s.wob), { x: 0 }, { x: 125, immediateRender: false, duration: 0.5, ease: "power2.inOut" }, A(136.95));
+
+      // 2 · civil service cut: a bloated ministry trims down
+      capt(k2, ["CIVIL SERVICE", "CUT"]);
+      const m = C4.ministry(st, { parent: k2.art, x: 0, y: 60, scale: 0.5, floors: 8, shown: 8 });
+      k2.place(tl, A(136.95), { from: "top", seed: 2 });
+      m.trim(tl, A(137.4), 3, 0.9);
+
+      // 3 · taxes raised: a tax form takes a stamp
+      WG.draw(k3.art, [0, 1, 2, 3].map((i) => ({ d: "M-120," + (-110 + i * 50) + " L120," + (-110 + i * 50), stroke: P.ledgerRule, sw: 3, flat: true })));
+      WG.draw(k3.art, [{ text: "TAX", y: -130, size: 34, font: "mono", weight: 700, fill: P.ink2, tracking: "0.2em" }]);
+      k3.place(tl, A(138.1), { from: "top", seed: 3 });
+      const tax = Kit.stamp(st, "TAXES RAISED", { x: 1410, y: 380, size: 40, rotate: -8, color: "#C03F27" });
+      tax.in(tl, A(138.35));
+
+      // nitrate: a framed map of southern Peru, white desert crystals in Tarapacá
+      const BX = 500, BY = 565, BW = 600, BH = 420;
+      const map = Kit.flatMap(st.svg, { projection: "equirect", center: [-70.3, -20.4], scale: 75 * 180 / Math.PI, translate: [BX + BW / 2, BY + BH / 2],
+        land: "50m", graticule: false, landColor: P.sand, seaColor: P.sea });
+      const cid = "c4clip-map";
+      const cp = C4.S("clipPath", { id: cid }, st.svg); C4.S("rect", { x: BX, y: BY, width: BW, height: BH, rx: 6 }, cp);
+      const mapWrap = C4.S("g", { "clip-path": "url(#" + cid + ")" }, st.svg);
+      mapWrap.appendChild(map.g);
+      const frame = C4.S("rect", { x: BX, y: BY, width: BW, height: BH, rx: 6, fill: "none", stroke: P.ink, "stroke-width": 4 }, st.svg);
+      gsap.set([mapWrap, frame], { opacity: 0 });
+      tl.fromTo([mapWrap, frame], { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", immediateRender: false }, A(140.8));
+      const crystals = C4.S("g", { filter: Kit.filter(st.svg, "piece") }, mapWrap);
+      const rr = Kit.rng(73), cr = [];
+      for (let i = 0; i < 26; i++) {
+        const ll = [-70.05 + rr() * 1.0, -19.3 - rr() * 2.6], xy = map.project(ll), s = 9 + rr() * 8;
+        const e = C4.S("path", { d: `M${xy[0]},${xy[1] - s} L${xy[0] + s * 0.7},${xy[1]} L${xy[0]},${xy[1] + s} L${xy[0] - s * 0.7},${xy[1]}Z`, fill: P.chalk, stroke: P.gold, "stroke-width": 1.5, opacity: 0 }, crystals);
+        cr.push(e);
+      }
+      cr.forEach((e, i) => tl.fromTo(e, { opacity: 0, scale: 0.3, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, transformOrigin: "50% 50%", duration: 0.25, ease: "back.out(2)", immediateRender: false }, A(141.4 + i * 0.045)));
+      const tara = map.project([-69.0, -18.75]);
+      const tLab = Kit.label(st.svg, [tara[0], tara[1]], "TARAPACÁ", { size: 32, anchor: "middle", color: P.ink, halo: false, weight: 700 });
+      Kit.enter(tl, tLab.el, A(142.3), "fadeUp");
+      const sea = Kit.label(st.svg, [BX + 110, BY + BH - 40], "PACIFIC", { size: 30, anchor: "middle", color: P.surf, halo: false });
+      Kit.enter(tl, sea.el, A(142.0), "fadeUp");
+
+      const n1 = WG.label(st.top, [1150, 690], "1873 · STATE NITRATE MONOPOLY", { size: 31, weight: 700 });
+      Kit.enter(tl, n1.el, A(145.05), "pop");
+      // v8 (owner note 4c-2): "1875" / "a state takeover" / "of the nitrate works" each land on their own words
+      const n2y = WG.label(st.top, [1150, 800], "1875", { size: 31, weight: 700 });
+      const n2a = WG.label(st.top, [1264, 800], "· STATE TAKEOVER", { size: 31, weight: 700 });
+      const n2b = WG.label(st.top, [1150, 846], "OF THE NITRATE WORKS", { size: 31, weight: 700 });
+      Kit.enter(tl, n2y.el, A(146.75), "pop");
+      Kit.enter(tl, n2a.el, A(148.05), "pop");
+      Kit.enter(tl, n2b.el, A(149.1), "pop");
+      // on the map: the private works appear on "1875", the state's flag goes up over each on "takeover", they jump on "nitrate works"
+      [[925, 758], [930, 838], [922, 918]].forEach(([x, y], k) => {
+        const w = C4.shell(mapWrap, x, y, 1);
+        WG.draw(w.art, [{ rect: [14, -58, 12, 40, 1], fill: P.ink2 }, { d: "M-34,0 L-34,-24 L-14,-36 L-14,-24 L6,-36 L6,-24 L34,-24 L34,0Z", fill: "#8A5A3A" }, { rect: [-24, -14, 10, 14, 1], fill: P.ivory, flat: true }, { rect: [-4, -14, 10, 14, 1], fill: P.ivory, flat: true }]);
+        Kit.place(tl, w, A(146.85 + k * 0.2), { from: "bottom", dist: 20, seed: 80 + k, dur: 0.3 });
+        const f = C4.shell(mapWrap, x + 46, y, 1);
+        WG.draw(f.art, [{ rect: [-4, -68, 6, 68, 0], fill: P.ink }, { rect: [2, -66, 16, 32, 0], fill: P.red }, { rect: [18, -66, 16, 32, 0], fill: P.ivory }, { rect: [34, -66, 16, 32, 0], fill: P.red }]);
+        Kit.place(tl, f, A(148.35 + k * 0.14), { from: "top", dist: 36, seed: 90 + k, dur: 0.25 });
+        tl.fromTo([w.wob, f.wob], { y: 0 }, { y: -10, duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, A(149.3 + k * 0.12));
+      });
+
+      // the hope beat: warm light, a gold tick on each reform, the reformer steps up, a gold line under the whole plan
+      tl.fromTo(glow, { opacity: 0 }, { opacity: 1, duration: 1.6, ease: "sine.inOut", immediateRender: false }, A(150.6));
+      [[k1, 151.3], [k2, 151.75], [k3, 152.2]].forEach(([k, t]) => {
+        const tick = C4.S("path", { d: "M100,-125 L122,-99 L160,-151", fill: "none", stroke: P.goldDeep, "stroke-width": 10, "stroke-linecap": "round", "stroke-linejoin": "round" }, k.art);
+        const L = 110; tick.setAttribute("stroke-dasharray", L + " " + L); tick.setAttribute("stroke-dashoffset", L);
+        tl.fromTo(tick, { attr: { "stroke-dashoffset": L } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.3, ease: "power2.out", immediateRender: false }, A(t));
+      });
+      tl.fromTo(cr, { opacity: 1 }, { opacity: 0.55, duration: 0.6, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, A(151.6));
+      pardo.moveTo(tl, A(152.85), { y: 386, scale: 1.5 }, 0.6, "back.out(1.6)");
+      const plan = C4.S("path", { d: "M500,548 L1580,548", stroke: P.goldBright, "stroke-width": 8, "stroke-linecap": "round", fill: "none" }, st.svg);
+      plan.setAttribute("stroke-dasharray", "1080 1100");
+      tl.fromTo(plan, { attr: { "stroke-dashoffset": 1080 } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.8, ease: "power2.inOut", immediateRender: false }, A(153.55));
+      gsap.set(plan, { attr: { "stroke-dashoffset": 1080 } });
+      WG.push(tl, WG.world(st), A(150.7), 4.6, { scale: 1.03 });
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4g-reform"] = tl;
+    })();
+  </script>
+</template>

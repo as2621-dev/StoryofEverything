@@ -1,0 +1,238 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="peril" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c5/c5art.js"></script>
+  <script>
+    (function () {
+      // 5a "The peril": Bristol 1898 (local chapter seconds = scene seconds; this scene runs 0–28.4).
+      const root = document.querySelector('[data-composition-id="peril"]');
+      const tl = gsap.timeline({ paused: true });
+      const P = WG.P, S = C5.S;
+      const st = Kit.stage(root, { theme: "cream", date: "1879", reasons: WG.reasons, active: 2, channel: "STORY OF EVERYTHING" });
+      Kit.setDate(tl, 0.1, "BRISTOL, 1898");
+      Kit.setReason(tl, 0.15, 3);
+
+      // ---------------------------------------------------------------- the lecture hall (0 – 16.2)
+      // gaslight tint on the room (behind everything, above the desk)
+      const tint = document.createElement("div");
+      Object.assign(tint.style, { position: "absolute", left: "0", top: "0", width: "1920px", height: "1080px", pointerEvents: "none",
+        background: "radial-gradient(ellipse 60% 70% at 30% 40%, rgba(244,196,92,0.30), rgba(185,134,46,0.16) 55%, rgba(60,40,20,0.18) 100%)" });
+      st.el.insertBefore(tint, st.svg);
+      tl.fromTo(tint, { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "power1.out" }, 0);
+
+      const hall = WG.group(st);                    // whole hall: pushed slowly, lifted at 16.2
+      const room = WG.group(st, { parent: hall });
+      // wainscot, stage platform, pilasters
+      const wall = C5.art(room, { x: 0, y: 0 }, [
+        { rect: [-20, 700, 1960, 400], fill: "#D3C29C" },
+        { rect: [-20, 640, 1960, 70], fill: P.wood },
+        { rect: [-20, 632, 1960, 12], fill: P.woodDark },
+        { rect: [150, 170, 120, 470], fill: "#D9CBA9" },
+        { rect: [800, 170, 120, 470], fill: "#D9CBA9" },
+        { rect: [140, 160, 140, 22, 3], fill: "#C9B994" },
+        { rect: [790, 160, 140, 22, 3], fill: "#C9B994" },
+        { rect: [280, 745, 680, 40, 3], fill: P.woodDark },
+        { rect: [290, 735, 660, 14, 3], fill: P.woodLight }
+      ]);
+      wall.place(tl, 0.0, { from: "bottom", dist: 20, dur: 0.4 });
+
+      // two gaslights on the pilasters (clearly lamps: bracket, glass globe, flame, halo)
+      const lampL = C5.art(hall, { x: 210, y: 470, scale: 1.25 }, C5.gaslight());
+      const lampR = C5.art(hall, { x: 860, y: 470, scale: 1.25, flip: true }, C5.gaslight());
+      lampL.place(tl, 0.1, { from: "top", dist: 30, dur: 0.45 });
+      lampR.place(tl, 0.2, { from: "top", dist: 30, dur: 0.45 });
+      // flame life: stepped flicker 0.4 – 16.2, gutters low on "deadly peril"
+      [lampL, lampR].forEach(function (L, j) {
+        const px = { v: 0 }, fl = L.parts.flame, co = L.parts.core, ha = L.parts.halo;
+        tl.fromTo(px, { v: 0 }, { v: 15.8, duration: 15.8, ease: "none", immediateRender: false, onUpdate: function () {
+          const s = Math.floor(px.v * 10) / 10, k = Kit.hash2(31 + j, Math.floor(s * 10));
+          const low = s > 12.7 ? Math.max(0.55, 1 - (s - 12.7) * 0.6) : 1;
+          const sy = (0.9 + k * 0.18) * low;
+          const tf = "translate(78,-62) scale(" + (0.94 + k * 0.1) + "," + sy.toFixed(3) + ") translate(-78,62)";
+          fl.setAttribute("transform", tf); co.setAttribute("transform", tf);
+          ha.setAttribute("opacity", ((0.38 + k * 0.2) * low).toFixed(3));
+        } }, 0.4);
+      });
+      tl.to(tint, { opacity: 0.55, duration: 1.0, ease: "power1.inOut" }, 13.1);
+
+      // the banner of the meeting
+      const banner = C5.art(hall, { x: 540, y: 196 }, [
+        { d: "M-300,-44 L300,-44 L300,30 L0,46 L-300,30Z", fill: "#EADFC0" },
+        { text: "BRITISH ASSOCIATION", y: 4, size: 38, font: "mono", tracking: "0.1em", fill: P.ink }
+      ]);
+      // v8 (owner note 5a-1): banner and Crookes are in as the hall opens; each gets a small beat on its own words
+      banner.place(tl, 0.35, { from: "top", dist: 40 });
+      tl.fromTo(banner.el.firstChild, { scale: 1, svgOrigin: "0 0" }, { scale: 1.08, svgOrigin: "0 0", duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 6.8);
+
+      // Malthus's book: "a century after Malthus's book"
+      const book = C5.art(st.top, { x: 1150, y: 400, scale: 1.2 }, [
+        { rect: [-70, -95, 140, 190, 6], fill: P.ink2 },
+        { rect: [-70, -95, 18, 190, 4], fill: P.figDark },
+        { rect: [-40, -60, 96, 70, 3], fill: P.ivory },
+        { text: "1798", x: 8, y: -12, size: 36, weight: 700, fill: P.ink }
+      ]);
+      book.place(tl, 4.4, { from: "right" });
+      const bookLab = WG.label(st.top, [1150, 575], "MALTHUS'S BOOK", { anchor: "middle", size: 36 });
+      bookLab.in(tl, 4.7);
+      // "1898 … a century after": the year card, then a line back to 1798
+      const now = C5.art(st.top, { x: 1670, y: 400 }, [
+        { rect: [-135, -114, 270, 228, 6], fill: P.ivory },
+        { rect: [-135, -114, 270, 46, 6], fill: P.red },
+        { text: "1898", x: 0, y: 52, size: 96, weight: 700, fill: P.ink }
+      ]);
+      now.place(tl, 1.4, { from: "right" });
+      const nowLab = WG.label(st.top, [1670, 575], "BRISTOL", { anchor: "middle", size: 36 });
+      nowLab.in(tl, 1.8);
+      const back = S("path", { d: "M1512,410 L1258,410", stroke: P.red, "stroke-width": 6, fill: "none" }, st.top);
+      C5.drawOn(tl, back, 3.4, 0.6);
+      const tip = S("path", { d: "M1280,394 L1256,410 L1280,426", stroke: P.red, "stroke-width": 6, fill: "none", opacity: 0 }, st.top);
+      tl.fromTo(tip, { opacity: 0 }, { opacity: 1, duration: 0.1, immediateRender: false }, 3.95);
+      const cen = WG.label(st.top, [1385, 380], "100 YEARS", { anchor: "middle", size: 34, weight: 700, color: "red" });
+      cen.in(tl, 3.5);
+      Kit.exit(tl, 8.3, [book, bookLab.el, back, tip, cen.el, now, nowLab.el], { style: "lift", stagger: 0.02 });
+
+      // Crookes at the lectern (anonymous figure, name label)
+      const crookes = WG.person(st, { parent: hall, x: 520, y: 600, pose: "lecture", size: 300 });
+      crookes.place(tl, 0.6, { from: "bottom" });
+      const cLab = WG.label(hall, [600, 840], "SIR WILLIAM CROOKES", { anchor: "middle", size: 40, weight: 700 });
+      cLab.in(tl, 5.6);
+      // his raised arm gestures on "warning" and as the quote begins
+      const arm = crookes.parts.armR;
+      if (arm) {
+        tl.fromTo(arm, { rotation: 0, svgOrigin: "17 -78" }, { rotation: 12, svgOrigin: "17 -78", duration: 0.35, ease: "power2.inOut", yoyo: true, repeat: 1, immediateRender: false }, 2.6);
+        tl.fromTo(arm, { rotation: 0, svgOrigin: "17 -78" }, { rotation: -14, svgOrigin: "17 -78", duration: 0.35, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, 5.6);
+        tl.fromTo(arm, { rotation: 0, svgOrigin: "17 -78" }, { rotation: -14, svgOrigin: "17 -78", duration: 0.35, ease: "power2.out", immediateRender: false }, 7.8);
+        tl.to(arm, { rotation: 6, svgOrigin: "17 -78", duration: 0.4, ease: "power2.inOut" }, 9.0);
+        tl.to(arm, { rotation: -10, svgOrigin: "17 -78", duration: 0.4, ease: "power2.inOut" }, 13.1);
+      }
+
+      // the audience: heads and shoulders in the foreground
+      const aud = WG.group(st, { parent: hall });
+      const audArt = [];
+      const r = Kit.rng(77);
+      for (let i = 0; i < 16; i++) {
+        const x = 40 + i * 92 + (r() - 0.5) * 20, y = 1010 + (i % 2) * 34 + (r() - 0.5) * 10, s = 1.25 + r() * 0.15;
+        audArt.push({ group: [
+          { d: "M-46,60 C-46,20 -30,4 0,4 C30,4 46,20 46,60Z", fill: i % 2 ? P.figDarkAccent : P.figDark },
+          { circle: [0, -18, 20], fill: i % 2 ? P.figDarkAccent : P.figDark }
+        ], transform: "translate(" + x.toFixed(1) + "," + y.toFixed(1) + ") scale(" + s.toFixed(2) + ")" });
+      }
+      const audience = C5.art(aud, { x: 0, y: 0 }, audArt);
+      audience.place(tl, 0.3, { from: "bottom", dist: 40 });
+
+      WG.push(tl, hall, 0.8, 8, { scale: 1.04, svgOrigin: "560 600" });
+      WG.drift(tl, hall, 9.0, 6.6, { dx: -24, svgOrigin: "560 600" });
+
+      // quote 1 (on "England…": up 9.0 – 19.0 = 10 s, read twice)
+      const q1 = WG.quote(st, { x: 1000, y: 290, w: 800, size: 47,
+        text: "England and all civilised nations stand in deadly peril of not having enough to eat.", source: "— Sir William Crookes, 1898" });
+      q1.in(tl, 9.0, "place");
+
+      // hall leaves on "Chile's"
+      Kit.exit(tl, 16.1, [crookes, cLab.el, banner, lampL, lampR, audience, wall], { style: "lift", stagger: 0.04 });
+      tl.to(tint, { opacity: 0, duration: 0.4 }, 16.2);
+
+      // ---------------------------------------------------------------- Atacama map (16.2 – 21.4)
+      const mapWrap = S("g", { transform: "translate(110,170)" }, st.svg);
+      const mapBody = S("g", null, mapWrap);
+      const mapObj = { el: mapWrap, body: mapBody, x: 110, y: 170, scale: 1 };
+      S("rect", { x: -14, y: -14, width: 868, height: 808, fill: Kit.paperFill(st.svg, P.ivory), filter: Kit.filter(st.svg, "cut") }, mapBody);
+      const clipId = "c5-mapclip";
+      const cp = S("clipPath", { id: clipId }, mapBody); S("rect", { x: 0, y: 0, width: 840, height: 780 }, cp);
+      const mapG = S("g", { "clip-path": "url(#" + clipId + ")" }, mapBody);
+      const map = Kit.flatMap(mapG, { width: 840, height: 780, pad: 0, fitBounds: [[-77, -31], [-61, -15]], land: "50m",
+        landColor: P.sand, seaColor: "#2A4256", graticule: false });
+      // white nitrate crystals in the desert, thinning
+      const crys = [], rc = Kit.rng(11);
+      for (let i = 0; i < 22; i++) {
+        const ll = [-69.3 + rc() * 1.3, -26.0 + rc() * 7.0], xy = map.project(ll);
+        const c = C5.art(map.gPins, { x: xy[0], y: xy[1] + 14, scale: 0.8 + rc() * 0.4 }, C5.crystal(i + 3));
+        crys.push(c);
+      }
+      Kit.place(tl, mapObj, 16.2, { from: "left", dist: 50 });
+      const pinA = Kit.pin(map, [-69.0, -23.6], "ATACAMA", { pos: "r", size: 40, dx: 60 });
+      pinA.in(tl, 16.9);
+      const lab1 = WG.label(map.gLabels, [map.project([-68.2, -25.6])[0], map.project([-68.2, -25.6])[1]], "NITRATE", { anchor: "start", size: 40, weight: 700, haloColor: "land" });
+      lab1.in(tl, 17.0);
+      // crystals thin out 17.6 – 21.0 (16 of 22 go)
+      const order = crys.map((c, i) => i).sort((a, b) => Kit.hash2(5, a) - Kit.hash2(5, b)).slice(0, 16);
+      order.forEach((ci, k) => { tl.fromTo(crys[ci].body, { opacity: 1 }, { opacity: 0, duration: 0.35, ease: "power1.in", immediateRender: false }, 17.6 + k * 0.21); });
+
+      // quote 1 leaves; hourglass card "20–30 YEARS" on "20 to 30 years"
+      q1.out(tl, 18.9);
+      const hg = WG.hourglass(st, { x: 1180, y: 560, size: 300, level: 1 });
+      hg.place(tl, 19.45, { from: "right" });
+      hg.run(tl, 19.8, 2.2, { to: 0.25 });
+      const hgBig = WG.label(st.top, [1330, 520], "20–30", { size: 96, font: "serif", weight: 700, anchor: "start", upper: false });
+      const hgSmall = WG.label(st.top, [1336, 590], "YEARS", { size: 48, weight: 700, anchor: "start" });
+      hgBig.in(tl, 19.5); hgSmall.in(tl, 20.1);
+      const hgEye = WG.label(st.top, [1336, 410], "UNTIL IT RUNS OUT", { size: 34, anchor: "start" });
+      hgEye.in(tl, 19.6);
+
+      Kit.exit(tl, 20.85, [mapObj, hg, hgBig.el, hgSmall.el, hgEye.el], { style: "lift", stagger: 0.04 });
+
+      // ---------------------------------------------------------------- wheat vs bread-eaters (21.4 – 28)
+      const chart = WG.group(st);
+      const chartObj = { el: chart, body: S("g", null, chart), x: 960, y: 560, scale: 1 };
+      const cb = chartObj.body;
+      S("rect", { x: 240, y: 200, width: 1440, height: 770, fill: Kit.paperFill(cb, P.ivory), filter: Kit.filter(cb, "cut") }, cb);
+      const X = yr => 380 + (yr - 1898) * (1180 / 42);
+      S("path", { d: "M340,880 L1600,880", stroke: P.ink2, "stroke-width": 4, fill: "none" }, cb);
+      // v8 (owner note 5a-2): title, vertical axis and both line names are on the card before the lines draw
+      S("path", { d: "M340,880 L340,330 M326,352 L340,328 L354,352", stroke: P.ink2, "stroke-width": 4, fill: "none" }, cb);
+      [1898, 1910, 1920, 1940].forEach(function (yr) {
+        S("path", { d: "M" + X(yr) + ",872 L" + X(yr) + ",892", stroke: P.ink2, "stroke-width": 4 }, cb);
+        const t = S("text", { x: X(yr), y: 936, "text-anchor": "middle", "font-family": "IBM Plex Mono", "font-size": 36, "font-weight": 600, fill: P.ink2 }, cb);
+        t.textContent = String(yr);
+      });
+      const xc = X(1931), wy = x => 620 - 0.2 * (x - 380), py = x => 800 - ((800 - wy(xc)) / (xc - 380)) * (x - 380);
+      const wheatLine = S("path", { d: "M380," + wy(380) + " L" + 1600 + "," + wy(1600).toFixed(1), stroke: P.wheat, "stroke-width": 12, fill: "none", "stroke-linecap": "round", filter: Kit.filter(cb, "piece") }, cb);
+      const peopleLine = S("path", { d: "M380," + py(380) + " L" + 1600 + "," + py(1600).toFixed(1), stroke: P.ink, "stroke-width": 12, fill: "none", "stroke-linecap": "round", filter: Kit.filter(cb, "piece") }, cb);
+      Kit.place(tl, chartObj, 21.4, { from: "bottom", dist: 40 });
+      [[wy(380), P.wheat], [py(380), P.ink]].forEach(d => S("circle", { cx: 380, cy: d[0], r: 13, fill: d[1] }, cb));
+      const title = WG.label(st.top, [960, 275], "WHEAT SUPPLY VS. DEMAND", { size: 46, weight: 700, anchor: "middle" });
+      title.in(tl, 21.6);
+      const more = WG.label(st.top, [340, 308], "MORE", { size: 34, weight: 700, anchor: "middle" });
+      more.in(tl, 21.7);
+      C5.drawOn(tl, wheatLine, 22.6, 1.0);
+      C5.drawOn(tl, peopleLine, 24.2, 1.6, "none");      // reaches the crossing at ≈25.5
+      const wIcon = WG.icon(st, "wheat", { x: 425, y: 500, size: 110 });
+      wIcon.place(tl, 21.8, { from: "top" });
+      const wLab = WG.label(st.top, [480, 488], "WHEAT SUPPLY", { size: 44, weight: 700, color: "#8A5E22", anchor: "start" });
+      wLab.in(tl, 21.85);
+      const pLab = WG.label(st.top, [440, 850], "DEMAND · BREAD-EATERS", { size: 42, weight: 700, anchor: "start" });
+      pLab.in(tl, 22.05);
+      const eaters = [1160, 1208, 1256].map((x, i) => { const e = WG.person(st, { x: x, y: 822, size: 92, seed: 60 + i }); e.place(tl, 24.2 + i * 0.1, { from: "bottom", dist: 20 }); return e; });
+      // after the crossing demand outruns supply
+      const gap = S("path", { d: `M${xc},${wy(xc)} L1600,${py(1600)} L1600,${wy(1600)} Z`, fill: P.red, opacity: 0 }, cb);
+      cb.insertBefore(gap, wheatLine);
+      tl.fromTo(gap, { opacity: 0 }, { opacity: 0.4, duration: 0.3, immediateRender: false }, 26.1);
+      const sh = WG.label(st.top, [1500, 470], "SHORTAGE", { size: 40, weight: 700, color: "red", anchor: "middle" });
+      sh.in(tl, 26.2);
+      // crossing pin 1931
+      const drop = S("path", { d: "M" + xc + "," + wy(xc) + " L" + xc + ",880", stroke: P.red, "stroke-width": 4, "stroke-dasharray": "10 10", fill: "none", opacity: 0 }, st.top);
+      tl.fromTo(drop, { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: false }, 25.6);
+      const pin31 = Kit.pin(st.top, [xc, wy(xc)], "", { r: 16 });
+      pin31.in(tl, 25.6);
+      const y31 = WG.label(st.top, [xc - 62, wy(xc) - 44], "1931", { font: "serif", size: 96, weight: 700, color: "red", anchor: "middle" });
+      y31.in(tl, 25.65, "pop");
+      WG.drift(tl, st.top, 25.9, 1.9, { dx: -12 });
+
+      tl.to({}, { duration: 0.01 }, 28.39);
+      window.__timelines["peril"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #192733; }
+      #root { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- White Gold v7 · chapter c1 (1a The trap, 1b Five chapters). 2274 frames at 30 fps. -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="75.7833" data-width="1920" data-height="1080">
+      <div id="s1-england" class="clip" data-composition-id="s1-england" data-composition-src="compositions/s1-england.html"
+        data-start="0" data-duration="31.9" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="s2-globe" class="clip" data-composition-id="s2-globe" data-composition-src="compositions/s2-globe.html"
+        data-start="31.4" data-duration="12.3" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 2"></div>
+      <div id="s3-peru" class="clip" data-composition-id="s3-peru" data-composition-src="compositions/s3-peru.html"
+        data-start="43.15" data-duration="10.3" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 3"></div>
+      <div id="s4-questions" class="clip" data-composition-id="s4-questions" data-composition-src="compositions/s4-questions.html"
+        data-start="52.8" data-duration="22.9833" data-track-index="4" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 4"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

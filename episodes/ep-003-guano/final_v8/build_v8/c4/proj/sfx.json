@@ -1,0 +1,154 @@
+[
+ {
+  "t": 2.65,
+  "sfx": "paper_slide",
+  "note": "decree card 1854 · slavery ended placed",
+  "gain_db": -7
+ },
+ {
+  "t": 4.45,
+  "sfx": "chain",
+  "gain_db": -10,
+  "note": "the chain breaks on 'ended'"
+ },
+ {
+  "t": 9.3,
+  "sfx": "coins",
+  "note": "coins run from the guano seal to the slave owners",
+  "gain_db": -7
+ },
+ {
+  "t": 17.45,
+  "sfx": "paper_rustle",
+  "note": "ministry building grows floor by floor",
+  "gain_db": -8
+ },
+ {
+  "t": 22.1,
+  "sfx": "thud",
+  "note": "IMPORTED crates land on the Lima dock",
+  "gain_db": -7
+ },
+ {
+  "t": 28.1,
+  "sfx": "stamp",
+  "note": "claim papers turn red: fraudulent",
+  "gain_db": -8
+ },
+ {
+  "t": 39.0,
+  "sfx": "quill",
+  "note": "Pardo writes his sums",
+  "gain_db": -9
+ },
+ {
+  "t": 46.9,
+  "sfx": "clock_tick",
+  "note": "hourglass 10–12 YEARS starts to run (bed)",
+  "gain_db": -13,
+  "dur": 5.5
+ },
+ {
+  "t": 53.8,
+  "sfx": "scroll",
+  "note": "Pardo's cure: the rail line draws itself",
+  "gain_db": -9
+ },
+ {
+  "t": 66.9,
+  "sfx": "chain",
+  "gain_db": -10,
+  "note": "the guano heap is chained up as security"
+ },
+ {
+  "t": 70.45,
+  "sfx": "stamp",
+  "note": "London loan certificates stamp in",
+  "gain_db": -6
+ },
+ {
+  "t": 74.4,
+  "sfx": "ui_pop",
+  "note": "IOU slips pin into the heap",
+  "gain_db": -9
+ },
+ {
+  "t": 77.1,
+  "sfx": "ui_whoosh_short",
+  "note": "cutaway to the Andes",
+  "gain_db": -9
+ },
+ {
+  "t": 96.9,
+  "sfx": "gulls",
+  "note": "birds lift off the Chinchas as they are stripped (bed)",
+  "gain_db": -14,
+  "dur": 9
+ },
+ {
+  "t": 108.7,
+  "sfx": "ui_whoosh_short",
+  "note": "hourglass flips: centuries to thirty years",
+  "gain_db": -9
+ },
+ {
+  "t": 116.6,
+  "sfx": "coins",
+  "gain_db": -13,
+  "note": "income streams into the loan contract"
+ },
+ {
+  "t": 121.6,
+  "sfx": "paper_slide",
+  "note": "presidential sash card: Pardo, 1872–1876",
+  "gain_db": -7
+ },
+ {
+  "t": 138.35,
+  "sfx": "stamp",
+  "note": "TAXES RAISED",
+  "gain_db": -6
+ },
+ {
+  "t": 148.35,
+  "sfx": "flag",
+  "gain_db": -13,
+  "note": "state flags go up over the nitrate works"
+ },
+ {
+  "t": 161.35,
+  "sfx": "stamp",
+  "note": "LARGEST IN LATIN AMERICA",
+  "gain_db": -6
+ },
+ {
+  "t": 168.95,
+  "sfx": "stamp",
+  "note": "DEFAULT · 1876 lands on the drained gauge",
+  "gain_db": -3
+ },
+ {
+  "t": 192.75,
+  "sfx": "thud",
+  "gain_db": -12,
+  "note": "nitrate sack lands"
+ },
+ {
+  "t": 196.3,
+  "sfx": "thud",
+  "note": "1879 war arrows land on the Atacama",
+  "gain_db": -5
+ },
+ {
+  "t": 201.95,
+  "sfx": "flag",
+  "note": "Chilean flag settles on the desert",
+  "gain_db": -8
+ },
+ {
+  "t": 205.95,
+  "sfx": "paper_slide",
+  "note": "hourglass card lands: but for how long?",
+  "gain_db": -9
+ }
+]

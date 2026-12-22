@@ -1,0 +1,117 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c6c-guards" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c6/c6.js"></script>
+  <script>
+    (function () {
+      const ID = "c6c-guards", S0 = 100.1, DUR = 20.0;
+      // 6c ¶50 (100.25–119.35): the three rocks, bare grey stone. 1909: pull out to a coast map, guard huts land on the
+      // guano islands. The birds return and settle; a first white-gold layer. A placed paper ruler measures it: ≈ 8 CM A YEAR,
+      // about a hand's width. (No hand: a ruler on a specimen card.)
+      const sc = C6.scene(ID, S0, { theme: "navy", date: "PERU, 1909", active: -1 });
+      const { tl, st, T } = sc; const P = WG.P;
+      st.fadeIn(tl, 0, 0.5);
+
+      // the three rocks, bare (stripped)
+      const bare = WG.islands(st, { x: 960, y: 840, size: 1300, state: "stripped", flyers: 0, birds: 0 });
+      WG.push(tl, WG.world(st), T(100.4), 3.6, { scale: 1.04 });
+      WG.push(tl, WG.world(st), T(104.2), 0.5, { scale: 1.0 });
+      bare.out(tl, T(104.2));
+
+      // pull out: the coast map with a string of small guano islands
+      const mc = C6.mapCard(st, sc, { box: [690, 175, 600, 790], bounds: [[-82.2, -14.4], [-75.0, -5.6]], frame: P.ivory });
+      mc.place(tl, T(104.4), { from: "bottom", dist: 40 });
+      const isles = [[-80.85, -6.43], [-80.7, -6.94], [-79.43, -7.81], [-78.96, -8.56], [-77.73, -10.5], [-77.25, -11.77], [-76.4, -13.74], [-76.24, -13.64]];
+      const rockG = C6.S("g", { filter: Kit.filter(st.top, "piece") }, Kit.svg(st, "top"));
+      isles.forEach((ll) => { const p = mc.at(ll); WG.draw(rockG, [{ d: `M${p[0] - 14},${p[1] + 5} C${p[0] - 10},${p[1] - 8} ${p[0] + 8},${p[1] - 10} ${p[0] + 14},${p[1] + 5}Z`, fill: P.rockGrey, flat: true }]); });
+      tl.fromTo(rockG, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: true }, T(104.7));
+      const lPeru = WG.label(st.top, mc.at([-77.4, -8.4]), "PERU", { anchor: "middle", size: 44, color: "#242018", halo: false });
+      lPeru.in(tl, T(105.2));
+      const ch = mc.at([-76.24, -13.64]);
+      const lCh = WG.label(st.top, [ch[0] - 30, ch[1] + 50], "CHINCHA ISLANDS", { anchor: "end", size: 30, color: "#EFE9D9", halo: false });
+      lCh.in(tl, T(104.9));
+      // guard huts land on several islands, on "guards"
+      const huts = [0, 2, 3, 5, 7].map((k, i) => {
+        const p = mc.at(isles[k]);
+        const h = C6.cut(st, { x: p[0], y: p[1] - 2, scale: 0.9 }, C6.hutPieces());
+        h.place(tl, T(106.8 + i * 0.16), { from: "top", dist: 30, dur: 0.4 });
+        return h;
+      });
+      const lGu = WG.label(st.top, [380, 560], "PERMANENT", { anchor: "middle", size: 40 });
+      const lGu2 = WG.label(st.top, [380, 612], "GUARDS · 1909", { anchor: "middle", size: 40 });
+      lGu.in(tl, T(106.9)); lGu2.in(tl, T(107.0));
+      Kit.exit(tl, T(108.5), [mc, lPeru, lCh, lGu, lGu2, rockG].concat(huts), { style: "lift", stagger: 0.02 });
+
+      // back on the rocks: the birds return and settle; a first white-gold layer forms under them
+      const isl = WG.islands(st, { x: 960, y: 840, size: 1300, state: "regrowth", grown: 0, layers: 3, grow: 34, restLayers: 1, flyers: 30 });
+      isl.place(tl, T(108.9), { from: "bottom", dist: 30 });
+      isl.settle(tl, T(109.3), 2.8);
+      isl.addLayer(tl, T(110.6));
+
+      // v8 (owner note 6c-2): a cutaway of one island instead of grey bars. Birds land, the white layer grows under their
+      // feet, a ruler reads 8 cm, then a hand of the same width is laid against it. Scale: 20 px = 1 cm.
+      isl.moveTo(tl, T(111.0), { x: 600, y: 840, scale: 0.95 }, 0.7);
+      const CX = 1420, CY = 560, TOP = -50, BASE = 110;                            // layer: 160 px = 8 cm
+      const spec = C6.cut(st, { x: CX, y: CY }, [
+        { rect: [-330, -300, 660, 600, 8], fill: "#C9D6DC", filter: "cut" },
+        { d: "M-330,175 C-250,168 -180,182 -100,175 C0,168 60,182 330,174 L330,292 Q330,300 322,300 L-322,300 Q-330,300 -330,292Z", fill: "#35566B", flat: true }]);
+      spec.place(tl, T(111.45), { from: "right", dist: 50, dur: 0.4 });
+      const cutG = C6.S("g", { transform: `translate(${CX},${CY})` }, st.top);
+      const land = C6.S("g", { opacity: 0 }, cutG);
+      WG.draw(land, [{ d: "M-296,220 C-290,170 -272,130 -250,110 L40,110 C62,132 72,172 78,220Z", fill: P.rockGrey }, { d: "M-278,150 C-180,142 -60,158 60,148 M-290,188 C-180,180 -40,196 72,186", stroke: P.rockGreyDark, sw: 4, flat: true }]);
+      const lay = C6.S("g", null, land), cid = "c6c-layer-clip", cp = C6.S("clipPath", { id: cid }, land);
+      const clip = C6.S("rect", { x: -330, y: BASE, width: 660, height: 0 }, cp); lay.setAttribute("clip-path", `url(#${cid})`);
+      WG.draw(lay, [{ d: `M-250,${BASE} C-262,60 -250,0 -226,${TOP} L16,${TOP} C40,0 50,60 40,${BASE}Z`, fill: P.chalk, flat: true }, { d: "M-256,72 C-160,64 -60,80 46,70 M-250,30 C-160,22 -60,38 40,28 M-238,-12 C-160,-20 -60,-4 30,-14", stroke: P.chalkDeep, sw: 3, flat: true }]);
+      const edge = C6.S("path", { d: "M-240,0 L30,0", stroke: P.goldBright, "stroke-width": 7, "stroke-linecap": "round", opacity: 0 }, land);
+      const flock = C6.S("g", null, land), birds = [];
+      [-216, -170, -124, -78, -32, 12].forEach((x, i) => {
+        const g = C6.S("g", null, flock), f = 1;
+        WG.draw(C6.S("g", { transform: `translate(${x},0) scale(${4.6 * f},4.6)` }, g), [
+          { ellipse: [0, -6.5, 4.4, 6.5], fill: "#2B2A2C", solid: true, flat: true }, { ellipse: [1.6, -5, 2.4, 4.3], fill: P.chalk, solid: true, flat: true },
+          { circle: [1.4, -14, 2.9], fill: "#2B2A2C", solid: true, flat: true }, { d: "M4,-14.6 L8.2,-13.6 L4,-12.8Z", fill: P.goldDeep, solid: true, flat: true }]);
+        birds.push(g);
+        tl.fromTo(g, { opacity: 0, y: -90 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out", immediateRender: true }, T(111.95 + i * 0.16));
+        [112.95, 116.2].forEach((t) => tl.to(g, { y: -9, duration: 0.12, yoyo: true, repeat: 1, ease: "sine.out" }, T(t + (i * 7 % 6) * 0.07)));
+      });
+      tl.fromTo(land, { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: true }, T(111.6));
+      const g8 = { v: 0 }, setH = () => { const y = BASE + (TOP - BASE) * g8.v; clip.setAttribute("y", y.toFixed(1)); clip.setAttribute("height", (BASE - y).toFixed(1)); edge.setAttribute("transform", `translate(0,${y.toFixed(1)})`); flock.setAttribute("transform", `translate(0,${y.toFixed(1)})`); };
+      setH();
+      tl.fromTo(edge, { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, T(113.4));
+      tl.fromTo(g8, { v: 0 }, { v: 1, duration: 1.3, ease: "sine.inOut", immediateRender: false, onUpdate: setH }, T(113.35));
+      // two guide lines mark the layer's height; the ruler, then the hand, sit between them
+      const guide = C6.S("path", { d: `M44,${TOP} L306,${TOP} M44,${BASE} L306,${BASE}`, stroke: P.red, "stroke-width": 5, "stroke-dasharray": "14 9", opacity: 0 }, cutG);
+      tl.fromTo(guide, { opacity: 0 }, { opacity: 1, duration: 0.25, immediateRender: false }, T(114.7));
+      const rulerP = [{ rect: [-40, TOP - 20, 80, 200, 4], fill: P.woodLight }];
+      for (let i = 0; i <= 8; i++) rulerP.push({ d: `M-40,${BASE - i * 20} L${i % 8 ? -14 : 14},${BASE - i * 20}`, stroke: P.woodDark, sw: 4, flat: true });
+      const ruler = C6.cut(st, { x: CX + 170, y: CY }, rulerP);
+      ruler.place(tl, T(114.75), { from: "right", dist: 40, dur: 0.35 });
+      const l8 = WG.label(st.top, [CX, 340], "≈ 8 CM A YEAR", { anchor: "middle", size: 56, color: "#242018", halo: false, weight: 700 });
+      l8.in(tl, T(115.0), "pop");
+      const lSc = WG.label(st.top, [CX, 392], "BIRDS NOT TO SCALE", { anchor: "middle", size: 30, color: "#4B5A62", halo: false }); lSc.in(tl, T(115.2));
+      Kit.exit(tl, T(116.55), [ruler], { style: "lift" });
+      const hand = C6.cut(st, { x: CX, y: CY }, C6.handPieces());
+      hand.place(tl, T(116.95), { from: "right", dist: 90, dur: 0.45 });
+      const lHand = WG.label(st.top, [CX, 822], "THE WIDTH OF A HAND", { anchor: "middle", size: 40, color: "#EFE9D9", halo: false, weight: 700 });
+      lHand.in(tl, T(118.05));
+
+      // back to the full rocks for the dusk coda
+      Kit.exit(tl, T(118.9), [spec, cutG, hand, l8, lSc, lHand], { style: "lift", stagger: 0.03 });
+      isl.moveTo(tl, T(118.9), { x: 960, y: 840, scale: 1300 / 860 }, 0.8);
+      const gk = { v: 0 }; tl.fromTo(gk, { v: 0 }, { v: 1, duration: 0.8, ease: "power2.inOut", immediateRender: false, onUpdate: () => C6.growRocks(isl, gk.v) }, T(118.9));   // matches the dusk scene
+      C6.finish(sc, ID, DUR);
+    })();
+  </script>
+</template>

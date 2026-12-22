@@ -1,0 +1,96 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c6a-spend" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c6/c6.js"></script>
+  <script>
+    (function () {
+      const ID = "c6a-spend", S0 = 17.4, DUR = 17.9;
+      // 6a ¶44–45 (17.89–33.90): ledger, Norwegian colours (red, blue). Coins flow from the rig into a spending column that
+      // climbs through the 1970s; at "1986" the oil-price line drops off a cliff; Noreng's quote; "what Norway did next".
+      const sc = C6.scene(ID, S0, { theme: "cream", date: "NORWAY, 1970s", active: 4 });
+      const { tl, st, T } = sc; const P = WG.P; const RED = "#C03F27", BLUE = "#24506C";
+      WG.backdrop(st, "ledger");
+      st.fadeIn(tl, 0, 0.5);
+
+      // the rig
+      const der = WG.derrick(st, { x: 330, y: 520, size: 280, state: "solid" });
+      der.place(tl, T(17.7), { from: "left", dist: 40 });
+
+      // spending column (red paper fill in an ink frame), label, year readout
+      const colX = 640, colTop = 300, colBot = 780, colW = 130;
+      const column = C6.cut(st, { x: 0, y: 0 }, [
+        { rect: [colX - 8, colTop - 8, colW + 16, colBot - colTop + 16, 8], fill: P.ivory, filter: "cut" }
+      ]);
+      const fill = C6.S("rect", { x: colX + 6, y: colBot - 6, width: colW - 12, height: 0, fill: Kit.paperFill(st.top, RED) }, column.art);
+      column.place(tl, T(17.9), { from: "bottom", dist: 40 });
+      const lSp = WG.label(st.top, [colX + colW / 2, 262], "SPENDING", { anchor: "middle", size: 36, color: BLUE });
+      lSp.in(tl, T(20.5));
+      const yr = C6.S("text", { x: colX + colW / 2, y: 862, "text-anchor": "middle", "font-family": "Newsreader", "font-size": 64, "font-weight": 700, fill: P.ink, opacity: 0 }, Kit.svg(st, "top"));
+      yr.textContent = "1974";
+      tl.fromTo(yr, { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.out", immediateRender: false }, T(18.4));
+      const fpx = { v: 0 };
+      tl.fromTo(fpx, { v: 0 }, { v: 1, duration: 4.4, ease: "power1.inOut", immediateRender: false, onUpdate: () => {
+        const h = (colBot - colTop - 12) * 0.88 * fpx.v;
+        fill.setAttribute("y", colBot - 6 - h); fill.setAttribute("height", h);
+        yr.textContent = String(Math.round(1974 + 11 * fpx.v));
+      } }, T(18.4));
+
+      // coins arc from the rig into the top of the column
+      const coinG = C6.S("g", { filter: Kit.filter(st.top, "pinlift") }, Kit.svg(st, "top"));
+      for (let i = 0; i < 9; i++) {
+        const c = C6.S("g", { opacity: 0 }, coinG); WG.draw(c, C6.coinPieces(20));
+        const t0 = T(18.4 + i * 0.46), px = { v: 0 };
+        const x0 = 360, y0 = 420, x1 = colX + colW / 2;
+        tl.fromTo(px, { v: 0 }, { v: 1, duration: 0.9, ease: "power1.inOut", immediateRender: false, onUpdate: () => {
+          const v = px.v, top = colBot - 6 - (colBot - colTop - 12) * 0.88 * Math.min(1, (i * 0.46 + v * 0.9) / 4.4);
+          const x = x0 + (x1 - x0) * v, y = y0 + (top - 10 - y0) * v - Math.sin(v * Math.PI) * 120;
+          c.setAttribute("transform", "translate(" + x.toFixed(1) + "," + y.toFixed(1) + ")");
+          c.setAttribute("opacity", v <= 0 || v >= 1 ? 0 : 1);
+        } }, t0);
+      }
+
+      // oil price chart card (right): high through the 1970s–80s, then the 1986 cliff
+      const card = C6.cut(st, { x: 1420, y: 520 }, [
+        { rect: [-340, -230, 680, 460, 8], fill: P.ivory, filter: "cut" },
+        { d: "M-290,-180 L-290,180 L300,180", stroke: P.ink2, sw: 4, flat: true }
+      ]);
+      card.place(tl, T(18.6), { from: "right", dist: 50 });
+      const lOp = WG.label(st.top, [1420, 260], "OIL PRICE", { anchor: "middle", size: 36 });
+      lOp.in(tl, T(18.9));
+      const lineD = "M-280,-40 C-220,-70 -170,-110 -120,-120 C-60,-130 -10,-90 40,-100 C80,-108 100,-112 120,-110 L150,130 C190,126 240,132 290,128";
+      const line = C6.S("path", { d: lineD, fill: "none", stroke: RED, "stroke-width": 8, "stroke-linecap": "round", "stroke-linejoin": "round" }, card.art);
+      const L = 1150; line.setAttribute("stroke-dasharray", L + " " + L); line.setAttribute("stroke-dashoffset", L);
+      const lpx = { v: 0 };
+      // fraction of the length up to the cliff top ~0.62
+      tl.fromTo(lpx, { v: 0 }, { v: 0.6, duration: 3.6, ease: "power1.inOut", immediateRender: false, onUpdate: () => line.setAttribute("stroke-dashoffset", L * (1 - lpx.v)) }, T(19.2));
+      tl.fromTo(lpx, { v: 0.6 }, { v: 1, duration: 0.8, ease: "power2.in", immediateRender: false, onUpdate: () => line.setAttribute("stroke-dashoffset", L * (1 - lpx.v)) }, T(23.4));
+      const l86 = WG.label(st.top, [1420, 260], "OIL PRICE · 1986", { anchor: "middle", size: 36, color: RED });
+      tl.to(lOp.el, { opacity: 0, duration: 0.25, ease: "power1.in" }, T(23.4));
+      l86.in(tl, T(23.6));
+      Kit.setDate(tl, T(23.4), "NORWAY, 1986");
+      card.wobble(tl, T(24.4), 3.6);
+
+      // "we were caught with our pants down." — the rig and the column lift, the quote takes the left
+      Kit.exit(tl, T(27.8), [der, column, yr, lSp], { style: "lift", stagger: 0.05 });
+      const q = WG.quote(st, { x: 200, y: 330, w: 830, text: "we were caught with our pants down.", source: "Øystein Noreng, economist", size: 56 });
+      q.in(tl, T(28.3), "place");
+      // life during the hold, then clear before the section break
+      WG.push(tl, WG.world(st), T(28.9), 4.0, { scale: 1.03 });
+      Kit.exit(tl, T(33.3), [q.el, card, l86], { style: "lift", stagger: 0.06 });
+      C6.finish(sc, ID, DUR);
+    })();
+  </script>
+</template>

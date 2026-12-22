@@ -1,0 +1,56 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="census" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c2/c2.js"></script>
+  <script>
+    (function () {
+      const SID = "census", START = 18.1, LEN = 11.8;
+      const T = (g) => g - START;            // global chapter seconds -> scene seconds
+      const root = document.querySelector('[data-composition-id="census"]');
+      const tl = gsap.timeline({ paused: true });
+      // 2b ¶7 (18.85–28.99): Malthus's two rows return; census cards 1801 · 8.9 MILLION and 1851 · 17.9 MILLION; the people row doubles.
+      const st = Kit.stage(root, { theme: "cream", date: "ENGLAND, 1700s", reasons: WG.reasons, active: 0, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 0, 0.5);
+      Kit.setDate(tl, T(18.45), "ENGLAND, 1801–1851");
+
+      // the rows return as they were left in 1a's callback: 8 people, 4 loaves
+      const m = WG.malthus(st, { x: 250, y: 290, scale: 1.15, peopleStep: 3, loafCount: 4 });
+      m.place(tl, T(18.6), { from: "left", dist: 50 });
+      m.wobble(tl, T(19.5), 0.8, { px: 1.0, deg: 0.4 });          // "the mouths multiplied"
+
+      // census cards: the YEAR is the hero (120 px serif), the count under it (60 px)
+      function census(x, year, count) {
+        const c = WG.card(st, { x, y: 640, w: 560, big: year, small: count, bigSize: 124, bigColor: "ink" });
+        c.parts.big.style.lineHeight = "1"; c.parts.big.style.letterSpacing = "-0.01em";
+        Object.assign(c.parts.small.style, { fontSize: "60px", opacity: "1", fontWeight: "700", letterSpacing: "0.04em", marginTop: "10px" });
+        return c;
+      }
+      const c1 = census(250, "1801", "8.9 MILLION"), c2 = census(1060, "1851", "17.9 MILLION");
+      c1.in(tl, T(23.6), "place");                                   // "almost nine million"
+      c2.in(tl, T(27.0), "place");                                   // "nearly eighteen million"
+      m.peopleStep(tl, T(27.05), 4);                                 // the people row doubles to match: 8 → 16
+
+      // "Double." 28.2: a ×2 stamp between the two cards, then hold
+      const x2 = Kit.stamp(st, "×2", { x: 935, y: 790, size: 76, rotate: -6, color: "#C03F27" });
+      x2.in(tl, T(28.2));
+
+      // keep the long paragraph alive: one slow push, done before the section break
+      WG.push(tl, WG.world(st), T(19.0), 9.0, { scale: 1.04, origin: "50% 45%" });
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines[SID] = tl;
+    })();
+  </script>
+</template>

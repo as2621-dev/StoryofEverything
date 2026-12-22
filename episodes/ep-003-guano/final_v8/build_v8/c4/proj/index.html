@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #192733; }
+      #root { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- White Gold v7, chapter c4 "The warning" (4a spending, 4b railway, 4c crash). 6269 frames at 30 fps. -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="208.9500" data-width="1920" data-height="1080">
+      <div id="c4a-spend" data-composition-id="c4a-spend" data-composition-src="compositions/c4a-spend.html" data-start="0.0" data-duration="36.4" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="c4b-pardo" data-composition-id="c4b-pardo" data-composition-src="compositions/c4b-pardo.html" data-start="35.9" data-duration="26.1" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 2"></div>
+      <div id="c4c-loans" data-composition-id="c4c-loans" data-composition-src="compositions/c4c-loans.html" data-start="61.5" data-duration="15.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 3"></div>
+      <div id="c4d-andes" data-composition-id="c4d-andes" data-composition-src="compositions/c4d-andes.html" data-start="76.8" data-duration="13.6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 4"></div>
+      <div id="c4e-split" data-composition-id="c4e-split" data-composition-src="compositions/c4e-split.html" data-start="89.9" data-duration="24.0" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5"></div>
+      <div id="c4f-president" data-composition-id="c4f-president" data-composition-src="compositions/c4f-president.html" data-start="113.4" data-duration="18.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 6"></div>
+      <div id="c4g-reform" data-composition-id="c4g-reform" data-composition-src="compositions/c4g-reform.html" data-start="131.7" data-duration="24.45" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 7"></div>
+      <div id="c4h-crash" data-composition-id="c4h-crash" data-composition-src="compositions/c4h-crash.html" data-start="155.9" data-duration="53.05" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 8"></div>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #E7DEC8; }
+      #root { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- White Gold v7, chapter c5 "The air": 5a The peril (Crookes, 1898), 5b The air (Haber, 1909). 2750 frames. -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="91.6500" data-width="1920" data-height="1080">
+      <div id="peril" class="clip" data-composition-id="peril" data-composition-src="compositions/peril.html"
+        data-start="0" data-duration="28.4" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="air" class="clip" data-composition-id="air" data-composition-src="compositions/air.html"
+        data-start="0" data-duration="91.65" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 2"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

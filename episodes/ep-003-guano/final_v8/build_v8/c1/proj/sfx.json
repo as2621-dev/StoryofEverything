@@ -1,0 +1,22 @@
+[
+  { "t": 0.7, "sfx": "paper_slide", "note": "crowd placed at the bakery door", "gain_db": -8 },
+  { "t": 3.7, "sfx": "paper_rustle", "note": "BREAD price tag climbs, red arrow", "gain_db": -7 },
+  { "t": 7.15, "sfx": "ui_whoosh", "note": "pan to the church in Surrey", "gain_db": -8 },
+  { "t": 9.15, "sfx": "paper_slide", "note": "book cover placed: ANONYMOUS, 1798", "gain_db": -6 },
+  { "t": 12.05, "sfx": "paper_rustle", "note": "Malthus quote card placed", "gain_db": -7 },
+  { "t": 16.6, "sfx": "ui_pop", "note": "people row: one", "gain_db": -9 },
+  { "t": 19.1, "sfx": "ui_pop", "note": "people row: eight", "gain_db": -8 },
+  { "t": 22.8, "sfx": "ui_pop", "note": "loaves: one", "gain_db": -9 },
+  { "t": 28.8, "sfx": "ui_whoosh_short", "note": "people run off past the edge (16, 32)", "gain_db": -6 },
+  { "t": 31.2, "sfx": "paper_rustle", "note": "rows lift off; globe placed", "gain_db": -8 },
+  { "t": 34.3, "sfx": "paper_slide", "note": "TODAY over 8 billion card", "gain_db": -7 },
+  { "t": 41.4, "sfx": "ui_whoosh", "note": "globe pulls in to Peru's coast", "gain_db": -7 },
+  { "t": 43.4, "sfx": "waves", "note": "navy sea bed under the three islands (no gulls)", "gain_db": -13, "dur": 9.8 },
+  { "t": 46.4, "sfx": "coins", "note": "gold line runs ashore: made Peru rich", "gain_db": -9 },
+  { "t": 50.4, "sfx": "stamp", "note": "DEFAULT · 1876 stamp on the mainland", "gain_db": -4 },
+  { "t": 58.4, "sfx": "paper_slide", "note": "IOU pinned on Peru's seal (bankrupt)", "gain_db": -8 },
+  { "t": 61.2, "sfx": "paper_rustle", "note": "caps lift off: the rocks run bare", "gain_db": -8 },
+  { "t": 66.75, "sfx": "paper_slide", "note": "five chapter tiles placed", "gain_db": -7 },
+  { "t": 67.3, "sfx": "ui_click_soft", "note": "chapter icons light one by one (soil)", "gain_db": -8 },
+  { "t": 72.8, "sfx": "ui_click_soft", "note": "last chapter icon: the other treasure", "gain_db": -8 }
+]

@@ -1,0 +1,48 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="islands" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c2/c2.js"></script>
+  <script>
+    (function () {
+      const SID = "islands", START = 46.8, LEN = 14.2167;
+      const T = (g) => g - START;            // global chapter seconds -> scene seconds
+      const root = document.querySelector('[data-composition-id="islands"]');
+      const tl = gsap.timeline({ paused: true });
+      // 2b ¶9 (47.0–58.63 + pause): the three chalky white islands, far view, MYSTERY state (no birds, no word);
+      // the 1609 quote card is the clue; the scene keeps moving under it (slow push + gleams), then a calm hold.
+      const st = Kit.stage(root, { theme: "navy", date: "PERU", reasons: WG.reasons, active: 0, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 0, 0.5);
+      // islands in the MAP layer so the quote card sits on top of them
+      const isl = WG.islands(st, { x: 950, y: 950, size: 1300, view: "far", parent: st.svg });
+      isl.place(tl, T(47.0), { from: "bottom", dist: 50 });          // "three desert rocks"
+      isl.gleam(tl, T(48.0), 1.6, 0.75);
+      // "In 1609" 49.6: the caps gleam like snow, the quote card lands
+      isl.gleam(tl, T(49.6), 3.0, 0.95);
+      const q = WG.quote(st, { x: 330, y: 200, w: 1260, text: "like the peaks of snowy mountains", source: "— GARCILASO DE LA VEGA, ROYAL COMMENTARIES, 1609", size: 76 });
+      q.in(tl, T(49.65), "place");
+      isl.gleam(tl, T(52.9), 2.6, 0.85);                                // "the white heaps"
+      isl.gleam(tl, T(55.5), 2.0, 0.95);                                // "peaks of snowy mountains"
+      // slow push the whole time the card is up (never a freeze)
+      WG.push(tl, WG.world(st), T(47.8), 9.6, { scale: 1.06, origin: "50% 70%" });
+      // "They weren't snow" 57.5: the card lifts off; calm hold on the white caps
+      Kit.exit(tl, T(57.5), q.el, { style: "lift" });
+      WG.drift(tl, WG.world(st), T(57.5), 2.3, { dy: -10, ease: "sine.inOut" });
+      isl.gleam(tl, T(57.9), 1.9, 0.8);
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines[SID] = tl;
+    })();
+  </script>
+</template>

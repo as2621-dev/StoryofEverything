@@ -1,0 +1,209 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4a-spend" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="c4a-spend"]');
+      const tl = gsap.timeline({ paused: true });
+      const T0 = 0.0;
+      const A = (t) => Math.max(0, +(t - T0).toFixed(3));
+      const LEN = 36.4;
+      // 4a, paragraphs 23–24: what guano money did (1854), then where it went (state, luxuries, old claims), then "oil emirate".
+      const P = WG.P;
+      const st = Kit.stage(root, { theme: "cream", date: "PERU, 1854", reasons: WG.reasons, active: 2, channel: "STORY OF EVERYTHING" });
+      // v8 (owner note 4a-1): plain cream, no ruled ledger
+      const front = WG.group(st);
+
+      // budget gauge in the corner (≈80%), there for all of 4a–4b
+      const gauge = WG.gauge(st, { x: 1690, y: 560, mini: true, value: 0.8, text: "≈80%" });
+      gauge.place(tl, 0.15, { from: "right" });
+
+      // --- paragraph 23 (v8): two columns (centres 420 and 1130) beside the gauge; cards on top, one picture under each, nothing touching
+      const L = 420, R = 1130;
+      const mkSeal = (x, y, size) => { const s = WG.seal(st, { x, y, size, text: "GUANO" }); const t = s.art.querySelector("text"); t.setAttribute("font-size", 30); t.style.fontSize = "30px"; t.setAttribute("y", 11); return s; };
+      // "Some of it did real good": the guano money
+      const seal0 = mkSeal(775, 500, 400);
+      seal0.place(tl, A(0.75), { from: "top" });
+      const lab0 = C4.lab(st, [775, 770], "GUANO MONEY");
+      Kit.enter(tl, lab0.el, A(1.1), "fadeUp");
+      seal0.wobble(tl, A(1.3), 0.8, { px: 2, deg: 1.5, fps: 8 });
+      Kit.exit(tl, A(2.25), [seal0, lab0.el], { style: "lift", stagger: 0.03 });
+      // "In 1854, Peru ended slavery": three chained people; the chain breaks on "ended"
+      const held = [L - 190, L, L + 190].map((x, i) => WG.person(st, { x, y: 620, size: 330, tone: "dark", seed: 60 + i }));
+      held.forEach((o, i) => o.place(tl, A(2.7 + i * 0.12), { from: "bottom", seed: 60 + i }));
+      const chain = [-1, 1].map((s) => { const c = C4.shell(st.top, L, 640, 1), n = [];
+        for (let k = 0; k < 6; k++) n.push({ ellipse: [s * (17 + k * 34), 10 * Math.sin((k + 0.5) / 6 * Math.PI), k % 2 ? 11 : 21, k % 2 ? 6 : 11], stroke: P.steel || "#8E979E", sw: 7 });
+        WG.draw(c.art, n); Kit.place(tl, c, A(3.1), { from: "top", dist: 30, dur: 0.3 });
+        tl.fromTo(c.wob, { x: 0, y: 0, rotation: 0, opacity: 1 }, { x: s * 40, y: 200, rotation: s * 24, opacity: 0, svgOrigin: "0 0", duration: 0.6, ease: "power2.in", immediateRender: false }, A(4.45)); return c; });
+      held.forEach((o, i) => tl.fromTo(o.wob, { y: 0 }, { y: -26, duration: 0.18, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, A(4.75 + i * 0.08)));
+      const c1 = WG.card(st, { x: 105, y: 180, w: 566, eyebrow: "DECREE · 1854", big: "Slavery *ended*", bigSize: 50 });
+      c1.in(tl, A(4.35), "place");
+      // "dropped the head tax": the tax paper is struck out and falls away
+      const tax = C4.shell(st.top, R, 610, 1);
+      WG.draw(tax.art, [{ rect: [-150, -195, 300, 390, 4], fill: P.ivory, filter: "cut" }, { text: "HEAD TAX", y: -130, size: 38, font: "mono", weight: 700, fill: P.ink, tracking: "0.06em" },
+        { d: "M-115,-105 L115,-105", stroke: P.ink2, sw: 3, flat: true }, { circle: [0, -45, 34], fill: P.ink }, { d: "M-62,55 C-62,-5 62,-5 62,55Z", fill: P.ink },
+        { circle: [-55, 125, 28], fill: P.gold }, { circle: [0, 125, 28], fill: P.gold }, { circle: [55, 125, 28], fill: P.gold }]);
+      Kit.place(tl, tax, A(5.15), { from: "right", seed: 9 });
+      const cross = C4.shell(tax.art, 0, 20, 1);
+      WG.draw(cross.art, [{ d: "M-115,-140 L115,140 M115,-140 L-115,140", stroke: P.red, sw: 20 }]);
+      Kit.place(tl, cross, A(6.1), { from: "top", dist: 20, dur: 0.22 });
+      const c2 = WG.card(st, { x: 815, y: 180, w: 566, eyebrow: "DECREE · 1854", big: "Indian head tax *dropped*", bigSize: 50, seed: 3 });
+      c2.in(tl, A(5.8), "place");
+      tl.fromTo(tax.wob, { y: 0, rotation: 0, opacity: 1 }, { y: 260, rotation: 14, opacity: 0, svgOrigin: "0 0", duration: 0.55, ease: "power2.in", immediateRender: false }, A(7.75));
+      Kit.exit(tl, A(7.95), held, { style: "lift", stagger: 0.03 });
+
+      // "Guano money paid off the slave owners"
+      const seal = mkSeal(L, 610, 330);
+      seal.place(tl, A(8.35), { from: "left" });
+      const sealLab = C4.lab(st, [L, 850], "GUANO MONEY");
+      Kit.enter(tl, sealLab.el, A(8.6), "fadeUp");
+      const owners = [-210, -70, 70, 210].map((dx, i) => WG.person(st, { x: R + dx, y: 640, size: 280, tone: "dark", seed: 30 + i }));
+      owners.forEach((o, i) => o.place(tl, A(8.8 + i * 0.1), { from: "right", seed: 40 + i }));
+      const ownLab = C4.lab(st, [R, 850], "SLAVE OWNERS");
+      Kit.enter(tl, ownLab.el, A(9.6), "fadeUp");
+      C4.coinRun(tl, st.top, A(9.2), [L + 190, 560], null, 10, { targets: owners.map((o) => [o.x, 455]), gap: 0.14, dur: 0.7, lift: 50 });
+      Kit.exit(tl, A(11.1), [c1.el, c2.el, seal, sealLab.el, ownLab.el].concat(owners), { style: "lift", stagger: 0.03 });
+
+      // --- paragraph 24: four ledger lines, each with its picture on the right
+      const lines = [
+        [A(12.9), "— THE STATE", "ink"],
+        [A(22.1), "— IMPORTED LUXURIES", "ink"],
+        [A(25.5), "— OLD CLAIMS", "ink"],
+        [A(28.1), "— SOME FRAUDULENT", "red"]
+      ].map((l, i) => {
+        const lb = Kit.label(st.top, [240, 316 + i * 108], l[1], { size: 40, color: l[2] === "red" ? P.red : P.ink, halo: false, weight: 700 });
+        Kit.enter(tl, lb.el, l[0], "pop");
+        return lb;
+      });
+
+      // the state: a ministry building grows floor by floor (≈×8–10)
+      const min = C4.ministry(st, { x: 1130, y: 880, floors: 8, shown: 1 });
+      min.place(tl, A(12.2), { from: "bottom" });
+      // v8 (owner note 4a-2): the left half carries its own picture on every beat
+      // "much of it went into the state itself": guano money runs into the state building
+      const src = WG.heap(st, { x: 420, y: 880, size: 520 });
+      src.place(tl, A(11.75), { from: "left" });
+      const srcLab = C4.lab(st, [420, 960], "GUANO MONEY");
+      Kit.enter(tl, srcLab.el, A(12.0), "fadeUp");
+      C4.coinRun(tl, st.top, A(12.3), [560, 690], [1130, 800], 8, { gap: 0.14, dur: 0.75, lift: 120 });
+      Kit.exit(tl, A(13.6), [src, srcLab.el], { style: "lift", stagger: 0.03 });
+      // "Between 1850 and 1870 it grew roughly eight- to tenfold": two bars (only the two known points), an arrow rising between them
+      Kit.setDate(tl, A(14.7), "PERU, 1850–1870", st);
+      const U = 40, BY = 880, chart = [], bar = (x, hgt, fill, t, dur) => { const b = C4.shell(st.top, x, BY, 1); WG.draw(b.art, [{ rect: [-70, -hgt, 140, hgt, 3], fill }]);
+        tl.fromTo(b.wob, { scaleY: 0, svgOrigin: "0 0" }, { scaleY: 1, svgOrigin: "0 0", duration: dur, ease: "power2.out", immediateRender: true }, t); chart.push(b); return b; };
+      const base = C4.shell(st.top, 450, BY, 1); WG.draw(base.art, [{ rect: [-290, 0, 580, 14, 2], fill: P.woodDark }]); Kit.place(tl, base, A(14.4), { from: "left", dur: 0.35 }); chart.push(base);
+      bar(290, U, P.gold, A(14.75), 0.3);
+      const y50 = C4.lab(st, [290, 960], "1850"); Kit.enter(tl, y50.el, A(14.75), "fadeUp");
+      const y70 = C4.lab(st, [610, 960], "1870"); Kit.enter(tl, y70.el, A(15.7), "fadeUp");
+      const ghost = C4.shell(st.top, 610, BY, 1, 0, false); WG.draw(ghost.art, [{ rect: [-70, -10 * U, 140, 10 * U, 3], fill: P.gold, flat: true, opacity: 0.32 }]);
+      tl.fromTo(ghost.wob, { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: true }, A(18.3)); chart.push(ghost);
+      bar(610, 8 * U, P.gold, A(17.45), 1.0);
+      const arr = C4.shell(st.top, 0, 0, 1), ap = [];
+      WG.draw(arr.art, [{ d: "M290,790 C380,770 440,690 500,545", stroke: P.red, sw: 14, name: "a" }, { d: "M462,572 L506,528 L518,590", stroke: P.red, sw: 14, name: "b" }], arr.parts);
+      tl.fromTo(arr.parts.a, { strokeDasharray: 360, strokeDashoffset: 360 }, { strokeDashoffset: 0, duration: 0.75, ease: "power2.inOut", immediateRender: true }, A(17.0));
+      tl.fromTo(arr.parts.b, { opacity: 0 }, { opacity: 1, duration: 0.12, immediateRender: true }, A(17.68)); chart.push(arr);
+      const x10 = C4.lab(st, [610, 445], "≈ ×8–10", { size: 44 }); Kit.enter(tl, x10.el, A(17.9), "pop");
+      Kit.exit(tl, A(19.2), chart.concat([y50.el, y70.el, x10.el]), { style: "lift", stagger: 0.01 });
+      min.grow(tl, A(17.45), 8, 1.3);
+      const minLab = C4.lab(st, [1130, 960], "THE STATE");
+      Kit.enter(tl, minLab.el, A(12.8), "fadeUp");
+      Kit.exit(tl, A(19.2), [min, minLab.el], { style: "lift", stagger: 0.05 });
+
+      // Lima dock: water, planks, a ship; crates stamped IMPORTED land on their word
+      const dock = C4.shell(st.top, 0, 0, 1, 0, false);
+      WG.draw(dock.art, [
+        { rect: [820, 884, 720, 70, 4], fill: P.seaLight },
+        { d: "M830,906 Q900,896 970,906 T1110,906 T1250,906 T1390,906 T1530,906", stroke: P.surf, sw: 3, flat: true },
+        { rect: [860, 852, 430, 30, 3], fill: P.wood },
+        { d: "M890,882 L890,940 M1010,882 L1010,940 M1130,882 L1130,940 M1250,882 L1250,940", stroke: P.woodDark, sw: 10 }
+      ]);
+      Kit.place(tl, dock, A(20.2), { from: "bottom", seed: 5 });
+      const ship = WG.ship(st, { x: 1400, y: 900, size: 280 });
+      ship.place(tl, A(20.35), { from: "right" });
+      ship.bob(tl, A(20.4), 4.2);
+      const dockLab = C4.lab(st, [1075, 1010], "LIMA");
+      Kit.enter(tl, dockLab.el, A(20.5), "fadeUp");
+      // "Lima's rich families filled their houses": a town house whose rooms fill as the crates land
+      const hs = C4.shell(st.top, 420, 880, 1), W2 = "#E9DDC0";
+      WG.draw(hs.art, [{ d: "M-285,-300 L0,-400 L285,-300Z", fill: "#9A6B3F" }, { rect: [-260, -300, 520, 300, 2], fill: "#CDB48E" },
+        { rect: [-240, -285, 230, 130, 2], fill: W2, flat: true }, { rect: [10, -285, 230, 130, 2], fill: W2, flat: true }, { rect: [-240, -140, 230, 130, 2], fill: W2, flat: true }, { rect: [10, -140, 230, 130, 2], fill: W2, flat: true }]);
+      Kit.place(tl, hs, A(19.8), { from: "bottom", seed: 12 });
+      const hsLab = C4.lab(st, [420, 940], "LIMA'S RICH FAMILIES");
+      Kit.enter(tl, hsLab.el, A(20.1), "fadeUp");
+      const lux = [
+        [-125, -285, [{ d: "M0,0 L0,34 M-52,58 C-40,34 40,34 52,58", stroke: P.gold, sw: 7 }, { circle: [-52, 66, 9], fill: P.gold }, { circle: [0, 50, 9], fill: P.gold }, { circle: [52, 66, 9], fill: P.gold }]],
+        [125, -157, [{ rect: [-32, -112, 64, 110, 6], fill: P.woodDark }, { circle: [0, -78, 22], fill: P.ivory }, { d: "M0,-78 L0,-92 M0,-78 L10,-72", stroke: P.ink, sw: 4, flat: true }, { circle: [0, -30, 10], fill: P.gold }]],
+        [-125, -12, [{ d: "M-80,-88 L80,-88 L80,-34 L-80,-34Z", fill: "#3A2A1E" }, { rect: [-84, -46, 168, 14, 2], fill: P.ivory }, { d: "M-66,-34 L-66,0 M66,-34 L66,0", stroke: "#3A2A1E", sw: 10 }]],
+        [125, -12, [{ d: "M-26,0 C-52,-34 -40,-64 -15,-74 L-18,-94 L18,-94 L15,-74 C40,-64 52,-34 26,0Z", fill: "#3F6E8C" }, { d: "M-38,-40 C-14,-28 14,-28 38,-40", stroke: P.ivory, sw: 6, flat: true }]]
+      ].map(([x, y, pcs], i) => { const o = C4.shell(hs.art, x, y, 1); WG.draw(o.art, pcs); Kit.place(tl, o, A(21.35 + i * 0.4), { from: "top", dist: 40, seed: 30 + i, dur: 0.35 }); return o; });
+      const crate = (x, y) => {
+        const c = C4.shell(st.top, x, y, 1);
+        WG.draw(c.art, [
+          { rect: [-100, -60, 200, 120, 3], fill: P.woodLight },
+          { d: "M-100,-60 L100,60 M-100,60 L100,-60", stroke: P.wood, sw: 6, flat: true, opacity: 0.45 },
+          { rect: [-90, -22, 180, 44, 2], fill: P.ivory, flat: true },
+          { text: "IMPORTED", y: 11, size: 30, font: "mono", weight: 700, fill: P.red, tracking: "0.04em" }
+        ]);
+        return c;
+      };
+      const crates = [crate(970, 790), crate(1180, 790), crate(1075, 668)];
+      [A(22.1), A(22.4), A(22.75)].forEach((t, i) => Kit.place(tl, crates[i], t, { from: "top", dist: 60, seed: 7 + i, ease: "bounce.out", dur: 0.5 }));
+      Kit.exit(tl, A(23.85), [hs, hsLab.el], { style: "lift", stagger: 0.02 });
+      Kit.exit(tl, A(24.2), [dock, ship, dockLab.el].concat(crates), { style: "lift", stagger: 0.04 });
+
+      // old claims: a fanned stack of claim papers; several turn red at "fraudulent"
+      const claims = [];
+      for (let i = 0; i < 7; i++) {
+        const c = C4.shell(st.top, 1010 + i * 42, 640 + (i % 2) * 18, 1, -9 + i * 3);
+        WG.draw(c.art, [
+          { rect: [-120, -160, 240, 320, 3], fill: P.ivory, filter: "cut" },
+          { rect: [-120, -160, 240, 320, 3], fill: P.red, flat: true, opacity: 0, name: "red" },
+          { d: "M-90,-110 L90,-110 M-90,-70 L90,-70 M-90,-30 L60,-30 M-90,10 L90,10 M-90,50 L40,50", stroke: P.ink2, sw: 5, flat: true, opacity: 0.5 },
+          i === 6 ? { text: "CLAIM", y: 118, size: 34, font: "mono", weight: 700, fill: P.ink, tracking: "0.1em" } : null
+        ], c.parts);
+        claims.push(c);
+      }
+      claims.forEach((c, i) => Kit.place(tl, c, A(25.2 + i * 0.09), { from: "top", dist: 40, seed: 20 + i, dur: 0.4 }));
+      // "millions went to pay off old claims against the treasury": the treasury pays out, coin by coin
+      const tre = C4.ministry(st, { x: 420, y: 900, floors: 1, shown: 1 });
+      tre.place(tl, A(24.5), { from: "bottom" });
+      const treLab = C4.lab(st, [420, 960], "THE TREASURY");
+      Kit.enter(tl, treLab.el, A(24.8), "fadeUp");
+      C4.coinRun(tl, st.top, A(25.0), [600, 800], [985, 700], 18, { gap: 0.17, dur: 0.7, lift: 60 });
+      const clLab = C4.lab(st, [1135, 880], "$25 MILLION · OLD CLAIMS");
+      Kit.enter(tl, clLab.el, A(25.6), "fadeUp");
+      [1, 3, 4, 6].forEach((i, k) => tl.fromTo(claims[i].parts.red, { opacity: 0 }, { opacity: 0.88, duration: 0.25, ease: "power2.out", immediateRender: false }, A(28.1 + k * 0.12)));
+      claims.forEach((c, i) => c.wobble(tl, A(26.2), 2.6, { px: 0.8, seed: i }));
+      Kit.exit(tl, A(29.0), lines.map((l) => l.el).concat([clLab.el, tre, treLab.el], claims), { style: "lift", stagger: 0.03 });
+
+      // "oil emirate": cream ground, the white heap and a faint derrick side by side; hold on the pair
+      const pair = WG.group(st);
+      const heap = WG.heap(st, { x: 720, y: 880, size: 620, parent: pair });
+      heap.place(tl, A(30.55), { from: "bottom" });
+      const hLab = C4.lab(st, [720, 980], "GUANO-AGE PERU");
+      Kit.enter(tl, hLab.el, A(30.9), "fadeUp");
+      const der = WG.derrick(st, { x: 1220, y: 740, size: 380, parent: pair });
+      der.place(tl, A(32.15), { from: "bottom" });
+      const dLab = C4.lab(st, [1220, 980], "AN OIL EMIRATE");
+      Kit.enter(tl, dLab.el, A(32.5), "fadeUp");
+      heap.gleam(tl, A(33.2), 2.6);
+      WG.drift(tl, pair, A(31.0), 4.6, { dx: -24 });
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4a-spend"] = tl;
+    })();
+  </script>
+</template>
