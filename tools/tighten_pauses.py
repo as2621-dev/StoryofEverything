@@ -10,7 +10,7 @@ frames at a time, at the stillest moment of the picture inside that silence.
 
 <workdir>/ep is an edited copy of the episode's mix inputs, ready for `tools/sound_mix.py <workdir>/ep build_r5`;
 <workdir>/edits.json lists every edit (frame, frames added/removed, kind, the picture's jump cost).
-Chapter videos: build/<ch>/chapter_v6.mp4 when present, else build/<ch>/proj/chapter.mp4.
+Chapter videos: the newest build/<ch>/chapter_vN.mp4 when present, else build/<ch>/proj/chapter.mp4.
 """
 import json, math, pathlib, shutil, subprocess, sys
 import numpy as np
@@ -30,8 +30,8 @@ chap = {x["id"]: x.get("chapter", x["id"]) for x in json.loads((ep / "sections.j
 # ---- chapter videos, checked against the plan
 vids = []
 for c in plan:
-    f = ep / BUILD / c["id"] / "chapter_v6.mp4"
-    f = f if f.exists() else ep / BUILD / c["id"] / "proj" / "chapter.mp4"
+    vs = sorted((ep / BUILD / c["id"]).glob("chapter_v*.mp4"), key=lambda q: int(q.stem.split("_v")[1]))
+    f = vs[-1] if vs else ep / BUILD / c["id"] / "proj" / "chapter.mp4"  # the newest chapter_vN render
     n = int(subprocess.run(["ffprobe", "-v", "error", "-count_packets", "-select_streams", "v:0", "-show_entries",
                             "stream=nb_read_packets", "-of", "csv=p=0", str(f)], capture_output=True, text=True).stdout)
     if n != c["frames"]:

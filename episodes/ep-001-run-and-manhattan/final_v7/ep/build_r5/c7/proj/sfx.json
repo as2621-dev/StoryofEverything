@@ -1,0 +1,195 @@
+[
+ {
+  "t": 1.55,
+  "sfx": "paper_rustle",
+  "gain_db": -2,
+  "note": "hairline crack in the VOC line splits open on 'cracked'"
+ },
+ {
+  "t": 2.867,
+  "sfx": "paper_slide",
+  "gain_db": -3,
+  "note": "French royal flag rises"
+ },
+ {
+  "t": 5.517,
+  "sfx": "paper_slide",
+  "gain_db": 0,
+  "note": "Poivre portrait placed"
+ },
+ {
+  "t": 10.017,
+  "sfx": "waves",
+  "dur": 3.2,
+  "gain_db": -9,
+  "note": "smuggling boats cross to Mauritius"
+ },
+ {
+  "t": 10.867,
+  "sfx": "ui_pop",
+  "gain_db": -4,
+  "note": "POIVRE = 'PEPPER' card pins on"
+ },
+ {
+  "t": 15.6,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "Pamplemousses garden placed"
+ },
+ {
+  "t": 16.75,
+  "sfx": "paper_rustle",
+  "gain_db": -7,
+  "note": "crack widens"
+ },
+ {
+  "t": 17.65,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -4,
+  "note": "portrait, flag and garden lift off"
+ },
+ {
+  "t": 18.917,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "table card slides in"
+ },
+ {
+  "t": 19.717,
+  "sfx": "paper_rustle",
+  "gain_db": 0,
+  "note": "card flips Dutch to British"
+ },
+ {
+  "t": 20.517,
+  "sfx": "ship_creak",
+  "dur": 2.9,
+  "gain_db": -6,
+  "note": "British warships sail in to Banda"
+ },
+ {
+  "t": 20.517,
+  "sfx": "waves",
+  "dur": 3.4,
+  "gain_db": -10,
+  "note": "sea under the warships"
+ },
+ {
+  "t": 25.017,
+  "sfx": "ui_whoosh",
+  "gain_db": -5,
+  "note": "cut to Banda Neira at dawn"
+ },
+ {
+  "t": 25.667,
+  "sfx": "march",
+  "dur": 1.7,
+  "gain_db": -9,
+  "note": "sailors climb to Fort Belgica"
+ },
+ {
+  "t": 26.167,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "card THE WARS WITH FRANCE"
+ },
+ {
+  "t": 26.867,
+  "sfx": "flag",
+  "dur": 1.6,
+  "gain_db": -6,
+  "note": "VOC flag down, British flag up"
+ },
+ {
+  "t": 29.567,
+  "sfx": "paper_slide",
+  "gain_db": -6,
+  "note": "sailors kneel at the trees"
+ },
+ {
+  "t": 31.317,
+  "sfx": "paper_rustle",
+  "gain_db": -3,
+  "note": "'dug up': trees lift out of the soil"
+ },
+ {
+  "t": 32.117,
+  "sfx": "ui_pop",
+  "gain_db": -5,
+  "note": "'packed': seedling pots appear"
+ },
+ {
+  "t": 33.217,
+  "sfx": "paper_slide",
+  "gain_db": -3,
+  "note": "pots loaded onto the ship"
+ },
+ {
+  "t": 34.667,
+  "sfx": "ui_pop",
+  "gain_db": -5,
+  "note": "Penang pin"
+ },
+ {
+  "t": 35.767,
+  "sfx": "ui_pop",
+  "gain_db": -5,
+  "note": "Ceylon pin"
+ },
+ {
+  "t": 36.767,
+  "sfx": "ui_pop",
+  "gain_db": -5,
+  "note": "Singapore pin"
+ },
+ {
+  "t": 38.133,
+  "sfx": "waves",
+  "dur": 1.7,
+  "gain_db": -10,
+  "note": "long arrow to Grenada"
+ },
+ {
+  "t": 39.733,
+  "sfx": "ui_pop",
+  "gain_db": -3,
+  "note": "Grenada pin"
+ },
+ {
+  "t": 41.633,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -4,
+  "note": "arrows lift off"
+ },
+ {
+  "t": 42.483,
+  "sfx": "flag",
+  "dur": 7.0,
+  "gain_db": -9,
+  "note": "Grenada flag rises and waves"
+ },
+ {
+  "t": 43.583,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "Nutmeg card placed"
+ },
+ {
+  "t": 46.933,
+  "sfx": "quill",
+  "gain_db": -4,
+  "note": "flag adopted at independence label"
+ },
+ {
+  "t": 47.883,
+  "sfx": "ui_whoosh_cinematic",
+  "gain_db": -12.0,
+  "note": "camera pushes onto the nutmeg (r5: -8 dB, it masked 'seed')"
+ },
+ {
+  "t": 49.583,
+  "sfx": "ui_click_soft",
+  "gain_db": -3,
+  "note": "chapter bar lights all five"
+ }
+]

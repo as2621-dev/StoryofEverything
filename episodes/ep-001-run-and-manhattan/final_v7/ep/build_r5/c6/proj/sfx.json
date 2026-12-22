@@ -1,0 +1,287 @@
+[
+ {
+  "t": 0.503,
+  "sfx": "ui_click_soft",
+  "gain_db": -6,
+  "note": "r6 6a-1: Chapter 5 card, fifth icon lights"
+ },
+ {
+  "t": 1.693,
+  "sfx": "paper_slide",
+  "gain_db": -5,
+  "note": "r6 6a-1: treaty scroll pops in"
+ },
+ {
+  "t": 3.36,
+  "sfx": "ui_whoosh",
+  "gain_db": -7,
+  "note": "dotted line runs west from the Banda Sea to the Hudson"
+ },
+ {
+  "t": 5.4,
+  "sfx": "ui_pop",
+  "gain_db": -6,
+  "note": "amber pin on the mouth of the Hudson"
+ },
+ {
+  "t": 6.34,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "harbour map sheet lands"
+ },
+ {
+  "t": 7.4,
+  "sfx": "thud",
+  "gain_db": -4,
+  "note": "Dutch fort placed on the southern tip"
+ },
+ {
+  "t": 7.63,
+  "sfx": "flag",
+  "dur": 2.5,
+  "gain_db": -10,
+  "note": "plain Dutch flag raised and waving"
+ },
+ {
+  "t": 9.72,
+  "sfx": "scroll",
+  "gain_db": -2,
+  "note": "Schaghen's letter unrolls"
+ },
+ {
+  "t": 12.16,
+  "sfx": "quill",
+  "gain_db": -6,
+  "note": "letter writes on"
+ },
+ {
+  "t": 17.433,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "scroll lifts, ship slides in"
+ },
+ {
+  "t": 18.203,
+  "sfx": "waves",
+  "dur": 4.5,
+  "gain_db": -12,
+  "note": "sea bed under the ship"
+ },
+ {
+  "t": 19.133,
+  "sfx": "coins",
+  "gain_db": -6,
+  "note": "pelt counter runs to 7,246"
+ },
+ {
+  "t": 22.333,
+  "sfx": "paper_slide",
+  "gain_db": -3,
+  "note": "modern-estimate card placed"
+ },
+ {
+  "t": 25.677,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -6,
+  "note": "scale bar grows to 1,000x"
+ },
+ {
+  "t": 30.663,
+  "sfx": "stamp",
+  "gain_db": 0,
+  "note": "ALMOST FREE stamp on Manhattan"
+ },
+ {
+  "t": 33.263,
+  "sfx": "ui_whoosh",
+  "gain_db": -4,
+  "note": "ship and cards lift off; 1664"
+ },
+ {
+  "t": 36.153,
+  "sfx": "waves",
+  "dur": 3.0,
+  "gain_db": -10,
+  "note": "English squadron sails into the harbour"
+ },
+ {
+  "t": 39.623,
+  "sfx": "flag",
+  "dur": 1.8,
+  "gain_db": -8,
+  "note": "union flag raised over the fort"
+ },
+ {
+  "t": 40.873,
+  "sfx": "stamp",
+  "gain_db": -2,
+  "note": "PEACETIME stamp"
+ },
+ {
+  "t": 43.403,
+  "sfx": "ui_click_soft",
+  "gain_db": -4,
+  "note": "NEW AMSTERDAM flips to NEW YORK"
+ },
+ {
+  "t": 45.603,
+  "sfx": "ui_whoosh_cinematic",
+  "gain_db": -3,
+  "note": "navy, the Medway map"
+ },
+ {
+  "t": 47.813,
+  "sfx": "waves",
+  "dur": 4.0,
+  "gain_db": -10,
+  "note": "Dutch ships sail upriver"
+ },
+ {
+  "t": 51.753,
+  "sfx": "fire",
+  "dur": 3.2,
+  "gain_db": -6,
+  "note": "English fleet burns"
+ },
+ {
+  "t": 54.127,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -6,
+  "note": "navy world map fades in (Breda, 1667)"
+ },
+ {
+  "t": 56.517,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "English envoy slides in"
+ },
+ {
+  "t": 57.587,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "Dutch envoy slides in"
+ },
+ {
+  "t": 58.317,
+  "sfx": "scroll",
+  "gain_db": -3,
+  "note": "treaty scroll drops between them"
+ },
+ {
+  "t": 61.17,
+  "sfx": "scroll",
+  "gain_db": -3,
+  "note": "envoys step back; parchment unrolls (uti possidetis)"
+ },
+ {
+  "t": 63.95,
+  "sfx": "ui_typing",
+  "dur": 2.9,
+  "gain_db": -9,
+  "note": "UTI POSSIDETIS / WHAT YOU HAVE, YOU HOLD types on"
+ },
+ {
+  "t": 67.983,
+  "sfx": "scroll",
+  "gain_db": -6,
+  "note": "parchment unrolls further for the two columns"
+ },
+ {
+  "t": 72.693,
+  "sfx": "ui_pop",
+  "gain_db": -6,
+  "note": "Suriname pin drops"
+ },
+ {
+  "t": 74.773,
+  "sfx": "quill",
+  "gain_db": -8,
+  "note": "New Netherland writes on"
+ },
+ {
+  "t": 78.4,
+  "sfx": "ui_whoosh",
+  "gain_db": -4,
+  "note": "scroll and envoys lift off; Run fills the frame"
+ },
+ {
+  "t": 80.83,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "Manhattan slides in beside Run"
+ },
+ {
+  "t": 81.66,
+  "sfx": "paper_slide",
+  "gain_db": -6,
+  "note": "Run settles over Central Park"
+ },
+ {
+  "t": 83.37,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "balance scale appears"
+ },
+ {
+  "t": 84.53,
+  "sfx": "ui_pop",
+  "gain_db": -5,
+  "note": "amber pin lands on Run"
+ },
+ {
+  "t": 86.107,
+  "sfx": "ui_whoosh",
+  "gain_db": -4,
+  "note": "scale lifts off; world map"
+ },
+ {
+  "t": 90.153,
+  "sfx": "paper_rustle",
+  "gain_db": -4,
+  "note": "English claim arrow lifts off"
+ },
+ {
+  "t": 92.853,
+  "sfx": "paper_rustle",
+  "gain_db": -4,
+  "note": "Dutch claim arrow lifts off"
+ },
+ {
+  "t": 94.243,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -6,
+  "note": "orange VOC line returns"
+ },
+ {
+  "t": 97.4,
+  "sfx": "ui_impact_bass_1",
+  "gain_db": -4,
+  "note": "gap at Run closes"
+ },
+ {
+  "t": 98.083,
+  "sfx": "flag",
+  "dur": 3.5,
+  "gain_db": -10,
+  "note": "VOC logo raises its two flags"
+ },
+ {
+  "t": 104.125,
+  "sfx": "paper_slide",
+  "gain_db": -5,
+  "note": "r6 6b-9: hundred-years card fades in"
+ },
+ {
+  "t": 105.025,
+  "sfx": "clock_tick",
+  "dur": 1.0,
+  "gain_db": -12,
+  "note": "r6 6b-9: counts to 100 years"
+ },
+ {
+  "t": 105.377,
+  "sfx": "ui_click_soft",
+  "gain_db": -8,
+  "note": "hairline crack at the western end"
+ }
+]

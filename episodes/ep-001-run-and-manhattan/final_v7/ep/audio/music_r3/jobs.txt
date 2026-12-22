@@ -1,0 +1,28 @@
+curious_01	100	Curious storybook documentary underscore, plucked pizzicato strings, soft marimba, warm cello, light frame drum, gentle mystery, sparse, 92 bpm, minor key
+curious_02	117	Curious storybook documentary underscore, plucked pizzicato strings, soft marimba, warm cello, light frame drum, gentle mystery, sparse, 92 bpm, minor key
+curious_03	134	Curious storybook documentary underscore, plucked pizzicato strings, soft marimba, warm cello, light frame drum, gentle mystery, sparse, 92 bpm, minor key
+curious_04	151	Curious storybook documentary underscore, plucked pizzicato strings, soft marimba, warm cello, light frame drum, gentle mystery, sparse, 92 bpm, minor key
+curious_05	168	Curious storybook documentary underscore, plucked pizzicato strings, soft marimba, warm cello, light frame drum, gentle mystery, sparse, 92 bpm, minor key
+curious_06	185	Curious storybook documentary underscore, plucked pizzicato strings, soft marimba, warm cello, light frame drum, gentle mystery, sparse, 92 bpm, minor key
+curious_07	202	Curious storybook documentary underscore, plucked pizzicato strings, soft marimba, warm cello, light frame drum, gentle mystery, sparse, 92 bpm, minor key
+curious_08	219	Curious storybook documentary underscore, plucked pizzicato strings, soft marimba, warm cello, light frame drum, gentle mystery, sparse, 92 bpm, minor key
+curious_09	236	Curious storybook documentary underscore, plucked pizzicato strings, soft marimba, warm cello, light frame drum, gentle mystery, sparse, 92 bpm, minor key
+curious_10	253	Curious storybook documentary underscore, plucked pizzicato strings, soft marimba, warm cello, light frame drum, gentle mystery, sparse, 92 bpm, minor key
+kitchen_01	100	Warm cozy acoustic underscore, gentle felt piano, celesta, soft strings, homely and inviting, slow, 80 bpm, major key
+kitchen_02	117	Warm cozy acoustic underscore, gentle felt piano, celesta, soft strings, homely and inviting, slow, 80 bpm, major key
+dark_01	100	Dark tense documentary underscore, low sustained cellos and basses, ominous drones, distant soft taiko pulses, slow and brooding, 70 bpm, minor key, cinematic
+dark_02	117	Dark tense documentary underscore, low sustained cellos and basses, ominous drones, distant soft taiko pulses, slow and brooding, 70 bpm, minor key, cinematic
+dark_03	134	Dark tense documentary underscore, low sustained cellos and basses, ominous drones, distant soft taiko pulses, slow and brooding, 70 bpm, minor key, cinematic
+dark_04	151	Dark tense documentary underscore, low sustained cellos and basses, ominous drones, distant soft taiko pulses, slow and brooding, 70 bpm, minor key, cinematic
+dark_05	168	Dark tense documentary underscore, low sustained cellos and basses, ominous drones, distant soft taiko pulses, slow and brooding, 70 bpm, minor key, cinematic
+dark_06	185	Dark tense documentary underscore, low sustained cellos and basses, ominous drones, distant soft taiko pulses, slow and brooding, 70 bpm, minor key, cinematic
+dark_07	202	Dark tense documentary underscore, low sustained cellos and basses, ominous drones, distant soft taiko pulses, slow and brooding, 70 bpm, minor key, cinematic
+dark_08	219	Dark tense documentary underscore, low sustained cellos and basses, ominous drones, distant soft taiko pulses, slow and brooding, 70 bpm, minor key, cinematic
+dark_09	236	Dark tense documentary underscore, low sustained cellos and basses, ominous drones, distant soft taiko pulses, slow and brooding, 70 bpm, minor key, cinematic
+dark_10	253	Dark tense documentary underscore, low sustained cellos and basses, ominous drones, distant soft taiko pulses, slow and brooding, 70 bpm, minor key, cinematic
+voyage_01	100	Hopeful seafaring documentary underscore, flowing strings, soft french horn, harp arpeggios, gentle forward motion, 96 bpm, major key
+voyage_02	117	Hopeful seafaring documentary underscore, flowing strings, soft french horn, harp arpeggios, gentle forward motion, 96 bpm, major key
+voyage_03	134	Hopeful seafaring documentary underscore, flowing strings, soft french horn, harp arpeggios, gentle forward motion, 96 bpm, major key
+ending_01	100	Reflective melancholic solo piano with soft string pad, sparse, contemplative documentary ending, 72 bpm, minor key
+ending_02	117	Reflective melancholic solo piano with soft string pad, sparse, contemplative documentary ending, 72 bpm, minor key
+ending_03	134	Reflective melancholic solo piano with soft string pad, sparse, contemplative documentary ending, 72 bpm, minor key

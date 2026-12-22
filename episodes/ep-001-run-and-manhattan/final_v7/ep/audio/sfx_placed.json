@@ -1,0 +1,2424 @@
+[
+ {
+  "ch": "c1",
+  "t_global": 0.73,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "grater and nutmeg slide in from the right"
+ },
+ {
+  "ch": "c1",
+  "t_global": 3.62,
+  "sfx": "grater",
+  "file": "grater_1.mp3",
+  "note": "the seed rubs down the grater (3 strokes, 3.62-4.46; v6 owner note 1a-1)"
+ },
+ {
+  "ch": "c1",
+  "t_global": 7.15,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "apothecary jar slides in at 'as medicine'"
+ },
+ {
+  "ch": "c1",
+  "t_global": 8.3,
+  "sfx": "ui_whoosh_cinematic",
+  "file": "whoosh-cinematic.mp3",
+  "note": "kitchen and seed lift off, night, map slides in (1600s)"
+ },
+ {
+  "ch": "c1",
+  "t_global": 9.89,
+  "sfx": "sword",
+  "file": "sword_1.mp3",
+  "note": "crossed swords stamp big over Banda at 'wars were fought'"
+ },
+ {
+  "ch": "c1",
+  "t_global": 13.06,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "camera pushes in, the shore slides up with fifteen islanders"
+ },
+ {
+  "ch": "c1",
+  "t_global": 20.617,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "Grenada flag rises and waves (1974)"
+ },
+ {
+  "ch": "c1",
+  "t_global": 22.117,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "camera pushes in on the nutmeg in the hoist"
+ },
+ {
+  "ch": "c1",
+  "t_global": 25.917,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "flag lifts, navy world map (1667), seed on Banda"
+ },
+ {
+  "ch": "c1",
+  "t_global": 28.487,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "Manhattan slides in at the mouth of the Hudson"
+ },
+ {
+  "ch": "c1",
+  "t_global": 29.597,
+  "sfx": "stamp",
+  "file": "stamp_1.mp3",
+  "note": "SIGNED AWAY seal stamps across Manhattan"
+ },
+ {
+  "ch": "c1",
+  "t_global": 30.237,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "Manhattan slides off west, the seed on Banda glows"
+ },
+ {
+  "ch": "c1",
+  "t_global": 33.573,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "cut to cream (Today), headline"
+ },
+ {
+  "ch": "c1",
+  "t_global": 35.343,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "seed pops in under the headline"
+ },
+ {
+  "ch": "c1",
+  "t_global": 37.303,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "flag pops in"
+ },
+ {
+  "ch": "c1",
+  "t_global": 39.313,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "Manhattan pops in"
+ },
+ {
+  "ch": "c1",
+  "t_global": 43.137,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "icon: THE SEED (v6: on the name's word, owner note 1b-2)"
+ },
+ {
+  "ch": "c1",
+  "t_global": 44.017,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "icon: THE ROUTE (v6: on the name's word, owner note 1b-2)"
+ },
+ {
+  "ch": "c1",
+  "t_global": 44.987,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "icon: THE COMPANY (v6: on the name's word, owner note 1b-2)"
+ },
+ {
+  "ch": "c1",
+  "t_global": 46.037,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "icon: THE ISLAND (v6: on the name's word, owner note 1b-2)"
+ },
+ {
+  "ch": "c1",
+  "t_global": 47.237,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "icon: THE TREATY (v6: on the name's word, owner note 1b-2)"
+ },
+ {
+  "ch": "c1",
+  "t_global": 47.957,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "big icons shrink up into the chapter bar"
+ },
+ {
+  "ch": "c2",
+  "t_global": 51.727,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "v6 (owner note 2a-1): nutmeg seed pops in on 'the seed'"
+ },
+ {
+  "ch": "c2",
+  "t_global": 54.097,
+  "sfx": "quill",
+  "file": "quill_1x.mp3",
+  "note": "Moluccas group outlines draw on"
+ },
+ {
+  "ch": "c2",
+  "t_global": 54.857,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "nutmeg icon slides in"
+ },
+ {
+  "ch": "c2",
+  "t_global": 56.657,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "THE MOLUCCAS label"
+ },
+ {
+  "ch": "c2",
+  "t_global": 59.937,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "clove drops in"
+ },
+ {
+  "ch": "c2",
+  "t_global": 61.797,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "camera pushes into Banda"
+ },
+ {
+  "ch": "c2",
+  "t_global": 64.247,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "v6 (owner note 2a-2): soft surf under 'a handful of small volcanic islands'"
+ },
+ {
+  "ch": "c2",
+  "t_global": 64.287,
+  "sfx": "gulls",
+  "file": "gulls_1.mp3",
+  "note": "v6 (owner note 2a-2): distant gulls as the islands settle"
+ },
+ {
+  "ch": "c2",
+  "t_global": 65.047,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "v6 (owner note 2a-2): low rumble on 'volcanic' (Gunung Api)"
+ },
+ {
+  "ch": "c2",
+  "t_global": 66.867,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "v6 (owner note 2a-2): Run outlined on 'Run'"
+ },
+ {
+  "ch": "c2",
+  "t_global": 67.567,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "v6 (owner note 2a-2): WESTERN END label"
+ },
+ {
+  "ch": "c2",
+  "t_global": 69.277,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "nutmeg tree grows on Run"
+ },
+ {
+  "ch": "c2",
+  "t_global": 69.897,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "branch with fruit placed"
+ },
+ {
+  "ch": "c2",
+  "t_global": 70.817,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "fruit opens like a flower"
+ },
+ {
+  "ch": "c2",
+  "t_global": 72.627,
+  "sfx": "quill",
+  "file": "quill_2x.mp3",
+  "note": "mace strands draw on"
+ },
+ {
+  "ch": "c2",
+  "t_global": 75.287,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "NUTMEG label"
+ },
+ {
+  "ch": "c2",
+  "t_global": 76.917,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "MACE label"
+ },
+ {
+  "ch": "c2",
+  "t_global": 78.247,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "tree lifts off, world map"
+ },
+ {
+  "ch": "c2",
+  "t_global": 78.887,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "Banda glows amber"
+ },
+ {
+  "ch": "c2",
+  "t_global": 80.567,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "THE WORLD'S ONLY SOURCE card"
+ },
+ {
+  "ch": "c2",
+  "t_global": 82.807,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "ground and sapling, tree timeline"
+ },
+ {
+  "ch": "c2",
+  "t_global": 83.567,
+  "sfx": "clock_tick",
+  "file": "clock_tick_1.mp3",
+  "note": "years ticking as the marker runs 0 to 20"
+ },
+ {
+  "ch": "c2",
+  "t_global": 85.647,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "first fruit pops on"
+ },
+ {
+  "ch": "c2",
+  "t_global": 86.447,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "FULL CROP"
+ },
+ {
+  "ch": "c2",
+  "t_global": 90.07,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "v6 (owner note 2b-1): route emblem pops in on 'the route'"
+ },
+ {
+  "ch": "c2",
+  "t_global": 91.847,
+  "sfx": "ui_whoosh_cinematic",
+  "file": "whoosh-cinematic.mp3",
+  "note": "map zooms out, chapter two (v6: after the chapter card, owner note 2b-1)"
+ },
+ {
+  "ch": "c2",
+  "t_global": 92.517,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "nutmeg token and Banda x1 tag"
+ },
+ {
+  "ch": "c2",
+  "t_global": 93.707,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "praus sail Banda to Malacca"
+ },
+ {
+  "ch": "c2",
+  "t_global": 95.167,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "3,000 km card"
+ },
+ {
+  "ch": "c2",
+  "t_global": 99.647,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "CALICUT pin"
+ },
+ {
+  "ch": "c2",
+  "t_global": 100.207,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "ADEN pin"
+ },
+ {
+  "ch": "c2",
+  "t_global": 101.027,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "ALEXANDRIA pin"
+ },
+ {
+  "ch": "c2",
+  "t_global": 102.407,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "VENICE pin"
+ },
+ {
+  "ch": "c2",
+  "t_global": 103.387,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "14,400 km card"
+ },
+ {
+  "ch": "c2",
+  "t_global": 105.527,
+  "sfx": "quill",
+  "file": "quill_1x.mp3",
+  "note": "straight dotted line draws"
+ },
+ {
+  "ch": "c2",
+  "t_global": 107.027,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "price ladder card"
+ },
+ {
+  "ch": "c2",
+  "t_global": 107.567,
+  "sfx": "coins",
+  "file": "coins_1.mp3",
+  "note": "Malacca bar"
+ },
+ {
+  "ch": "c2",
+  "t_global": 108.217,
+  "sfx": "coins",
+  "file": "coins_2.mp3",
+  "note": "Calicut bar"
+ },
+ {
+  "ch": "c2",
+  "t_global": 109.067,
+  "sfx": "coins",
+  "file": "coins_3.mp3",
+  "note": "Aden bar"
+ },
+ {
+  "ch": "c2",
+  "t_global": 109.997,
+  "sfx": "coins",
+  "file": "coins_1.mp3",
+  "note": "Alexandria bar"
+ },
+ {
+  "ch": "c2",
+  "t_global": 110.777,
+  "sfx": "coins",
+  "file": "coins_2.mp3",
+  "note": "Venice bar"
+ },
+ {
+  "ch": "c2",
+  "t_global": 112.577,
+  "sfx": "quill",
+  "file": "quill_2x.mp3",
+  "note": "source line Amy Jordan 2016"
+ },
+ {
+  "ch": "c2",
+  "t_global": 115.737,
+  "sfx": "ui_impact_bass_1",
+  "file": "impact-bass-1.mp3",
+  "note": "Venice bar shoots past, x100+"
+ },
+ {
+  "ch": "c2",
+  "t_global": 117.944,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "coffee cup"
+ },
+ {
+  "ch": "c2",
+  "t_global": 120.264,
+  "sfx": "coins",
+  "file": "coins_3.mp3",
+  "note": "$2 swells to $200+"
+ },
+ {
+  "ch": "c2",
+  "t_global": 121.964,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "price climb lifts off"
+ },
+ {
+  "ch": "c2",
+  "t_global": 122.504,
+  "sfx": "ship_creak",
+  "file": "ship_creak_2.mp3",
+  "note": "v6 (owner note 2b-5): ship sails Europe to Banda on 'sailed'"
+ },
+ {
+  "ch": "c2",
+  "t_global": 124.074,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "question mark"
+ },
+ {
+  "ch": "c2",
+  "t_global": 124.394,
+  "sfx": "coins",
+  "file": "coins_1.mp3",
+  "note": "v6 (owner note 2b-5): coins and 'Rich' at Banda on 'rich'"
+ },
+ {
+  "ch": "c3",
+  "t_global": 127.723,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "v6 (owner note 3a-1): chapter icon switches to THE COMPANY on 'Chapter'"
+ },
+ {
+  "ch": "c3",
+  "t_global": 130.466,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "v7 (owner note 3a-1): Portuguese carrack sails in to Banda and moors"
+ },
+ {
+  "ch": "c3",
+  "t_global": 128.733,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "v6 (owner note 3a-1): VOC flag pops in on 'the company'"
+ },
+ {
+  "ch": "c3",
+  "t_global": 132.466,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "1512 stamp"
+ },
+ {
+  "ch": "c3",
+  "t_global": 135.3,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "v6 (owner note 3a-2): fort walls rise on 'build a fort'"
+ },
+ {
+  "ch": "c3",
+  "t_global": 135.44,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "v6 (owner note 3a-2): towers rise"
+ },
+ {
+  "ch": "c3",
+  "t_global": 135.62,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "v6 (owner note 3a-2): Portuguese flag up"
+ },
+ {
+  "ch": "c3",
+  "t_global": 135.82,
+  "sfx": "march",
+  "file": "march_1.mp3",
+  "note": "v6 (owner note 3a-2): Bandanese rush the fort"
+ },
+ {
+  "ch": "c3",
+  "t_global": 136.42,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "v6 (owner note 3a-2): arrows fly on 'attacked'"
+ },
+ {
+  "ch": "c3",
+  "t_global": 136.7,
+  "sfx": "ui_impact_bass_1",
+  "file": "impact-bass-1.mp3",
+  "note": "v6 (owner note 3a-2): arrows hit, fort shakes"
+ },
+ {
+  "ch": "c3",
+  "t_global": 136.76,
+  "sfx": "fire",
+  "file": "fire_1.mp3",
+  "note": "v6 (owner note 3a-2): fort catches fire"
+ },
+ {
+  "ch": "c3",
+  "t_global": 137.15,
+  "sfx": "crowd_cheer",
+  "file": "crowd_cheer_1.mp3",
+  "note": "v6 (owner note 3a-2): attackers' shout as the fort falls"
+ },
+ {
+  "ch": "c3",
+  "t_global": 137.5,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "council mat and orang kaya figures land"
+ },
+ {
+  "ch": "c3",
+  "t_global": 138.32,
+  "sfx": "quill",
+  "file": "quill_1x.mp3",
+  "note": "red strike through the crown (no king)"
+ },
+ {
+  "ch": "c3",
+  "t_global": 140.84,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "v6 (owner note 3a-3): village huts and links to the council"
+ },
+ {
+  "ch": "c3",
+  "t_global": 141.96,
+  "sfx": "coins",
+  "file": "coins_2.mp3",
+  "note": "v6 (owner note 3a-3): coins over the council on 'rich men'"
+ },
+ {
+  "ch": "c3",
+  "t_global": 143.25,
+  "sfx": "stamp",
+  "file": "stamp_3x.mp3",
+  "note": "ORANG KAYA card stamps on large"
+ },
+ {
+  "ch": "c3",
+  "t_global": 145.15,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "council lifts off"
+ },
+ {
+  "ch": "c3",
+  "t_global": 145.4,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "arrow Banda to Malacca draws"
+ },
+ {
+  "ch": "c3",
+  "t_global": 148.53,
+  "sfx": "stamp",
+  "file": "stamp_1.mp3",
+  "note": "MALACCA stamp"
+ },
+ {
+  "ch": "c3",
+  "t_global": 149.73,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "sea strip, Dutch East Indiamen arrive"
+ },
+ {
+  "ch": "c3",
+  "t_global": 153.133,
+  "sfx": "quill",
+  "file": "quill_2x.mp3",
+  "note": "V O C draw on like ink"
+ },
+ {
+  "ch": "c3",
+  "t_global": 154.733,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "VOC seal stamps behind the letters"
+ },
+ {
+  "ch": "c3",
+  "t_global": 155.133,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "mirror VOC flags rise and wave"
+ },
+ {
+  "ch": "c3",
+  "t_global": 157.8,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "crossed swords stamp down"
+ },
+ {
+  "ch": "c3",
+  "t_global": 158.8,
+  "sfx": "stamp",
+  "file": "stamp_3x.mp3",
+  "note": "treaty seal stamps down"
+ },
+ {
+  "ch": "c3",
+  "t_global": 160.0,
+  "sfx": "coins",
+  "file": "coins_3.mp3",
+  "note": "guilder coin stamps down"
+ },
+ {
+  "ch": "c3",
+  "t_global": 161.0,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "fort stamps down"
+ },
+ {
+  "ch": "c3",
+  "t_global": 162.463,
+  "sfx": "stamp",
+  "file": "stamp_1.mp3",
+  "note": "A BUSINESS WITH ITS OWN ARMY"
+ },
+ {
+  "ch": "c3",
+  "t_global": 165.8,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "power icons lift off"
+ },
+ {
+  "ch": "c3",
+  "t_global": 165.8,
+  "sfx": "ui_whoosh_cinematic",
+  "file": "whoosh-cinematic.mp3",
+  "note": "world map fades in, logo shrinks to Banda"
+ },
+ {
+  "ch": "c3",
+  "t_global": 167.33,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "relay pins lift off one by one"
+ },
+ {
+  "ch": "c3",
+  "t_global": 168.0,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "orange line draws Banda to Amsterdam"
+ },
+ {
+  "ch": "c3",
+  "t_global": 170.433,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "orange line and logo lift off"
+ },
+ {
+  "ch": "c3",
+  "t_global": 171.303,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "navy Banda, Dutch ships anchor"
+ },
+ {
+  "ch": "c3",
+  "t_global": 171.303,
+  "sfx": "ship_creak",
+  "file": "ship_creak_2.mp3",
+  "note": "Dutch ships anchor off Neira"
+ },
+ {
+  "ch": "c3",
+  "t_global": 172.963,
+  "sfx": "march",
+  "file": "march_2.mp3",
+  "note": "Bandanese close in from the trees"
+ },
+ {
+  "ch": "c3",
+  "t_global": 175.336,
+  "sfx": "ui_impact_bass_1",
+  "file": "impact-bass-1.mp3",
+  "note": "46 DUTCH KILLED counter card"
+ },
+ {
+  "ch": "c3",
+  "t_global": 178.953,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "VOC flag plants on Banda Neira"
+ },
+ {
+  "ch": "c3",
+  "t_global": 180.133,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "Fort Nassau cutout drops in"
+ },
+ {
+  "ch": "c3",
+  "t_global": 182.15,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "camera pans west to Ai"
+ },
+ {
+  "ch": "c3",
+  "t_global": 183.5,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "Englishman and islander step in"
+ },
+ {
+  "ch": "c3",
+  "t_global": 185.28,
+  "sfx": "coins",
+  "file": "coins_1.mp3",
+  "note": "coin handed over for nutmeg"
+ },
+ {
+  "ch": "c3",
+  "t_global": 187.733,
+  "sfx": "ship_creak",
+  "file": "ship_creak_2.mp3",
+  "note": "VOC ships wait off Ai"
+ },
+ {
+  "ch": "c3",
+  "t_global": 190.526,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "Dutch boats land on Ai, then the strait crossing"
+ },
+ {
+  "ch": "c3",
+  "t_global": 192.326,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "VOC flag replaces England's on Ai"
+ },
+ {
+  "ch": "c3",
+  "t_global": 192.866,
+  "sfx": "splash",
+  "file": "splash_1.mp3",
+  "note": "islanders take to the water"
+ },
+ {
+  "ch": "c3",
+  "t_global": 193.726,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "400 DROWNED counter card"
+ },
+ {
+  "ch": "c3",
+  "t_global": 198.0,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "camera settles on Run"
+ },
+ {
+  "ch": "c3",
+  "t_global": 199.033,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "RUN pin"
+ },
+ {
+  "ch": "c3",
+  "t_global": 203.363,
+  "sfx": "ship_creak",
+  "file": "ship_creak_2.mp3",
+  "note": "English ship on the western horizon"
+ },
+ {
+  "ch": "c3",
+  "t_global": 203.393,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "St George flag waving on the English ship"
+ },
+ {
+  "ch": "c4",
+  "t_global": 207.57,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "v6 (owner note 4a-1): chapter icon switches to THE ISLAND on 'Chapter'"
+ },
+ {
+  "ch": "c4",
+  "t_global": 208.8,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "v6 (owner note 4a-1): Run island pops in on 'the island'"
+ },
+ {
+  "ch": "c4",
+  "t_global": 208.84,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "v6 (owner note 4a-1): soft surf under the island"
+ },
+ {
+  "ch": "c4",
+  "t_global": 211.94,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "London pin"
+ },
+ {
+  "ch": "c4",
+  "t_global": 216.77,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "VOC seal stamps behind the monogram"
+ },
+ {
+  "ch": "c4",
+  "t_global": 217.06,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "card: a string of trading posts"
+ },
+ {
+  "ch": "c4",
+  "t_global": 217.78,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "Surat pin"
+ },
+ {
+  "ch": "c4",
+  "t_global": 219.3,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "Hirado pin"
+ },
+ {
+  "ch": "c4",
+  "t_global": 221.56,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "one English ship sets off; crowd of VOC ships"
+ },
+ {
+  "ch": "c4",
+  "t_global": 223.223,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "London map lifts off"
+ },
+ {
+  "ch": "c4",
+  "t_global": 223.603,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "orang kaya placed on Run"
+ },
+ {
+  "ch": "c4",
+  "t_global": 227.073,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "card: asked England for protection"
+ },
+ {
+  "ch": "c4",
+  "t_global": 231.6,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "the Swan and the Defence sail from Bantam"
+ },
+ {
+  "ch": "c4",
+  "t_global": 236.036,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "Courthope silhouette frame placed"
+ },
+ {
+  "ch": "c4",
+  "t_global": 238.406,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "silhouette lifts off; deck scene"
+ },
+ {
+  "ch": "c4",
+  "t_global": 242.526,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "nutmeg sapling laid down"
+ },
+ {
+  "ch": "c4",
+  "t_global": 243.863,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "clod of earth laid down"
+ },
+ {
+  "ch": "c4",
+  "t_global": 245.593,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "goat laid down"
+ },
+ {
+  "ch": "c4",
+  "t_global": 245.923,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "English flag runs up the pole on Run"
+ },
+ {
+  "ch": "c4",
+  "t_global": 249.18,
+  "sfx": "cannon",
+  "file": "cannon_1.mp3",
+  "note": "first puffs along the Swan's side"
+ },
+ {
+  "ch": "c4",
+  "t_global": 249.65,
+  "sfx": "cannon",
+  "file": "cannon_1.mp3",
+  "note": "puffs continue; 30 guns"
+ },
+ {
+  "ch": "c4",
+  "t_global": 251.28,
+  "sfx": "scroll",
+  "file": "scroll_2.mp3",
+  "note": "parchment scroll unrolls"
+ },
+ {
+  "ch": "c4",
+  "t_global": 252.39,
+  "sfx": "quill",
+  "file": "quill_1x.mp3",
+  "note": "'They agreed to' writes on"
+ },
+ {
+  "ch": "c4",
+  "t_global": 253.14,
+  "sfx": "ui_typing",
+  "file": "typing.mp3",
+  "note": "quote types on"
+ },
+ {
+  "ch": "c4",
+  "t_global": 253.81,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "Run cutout"
+ },
+ {
+  "ch": "c4",
+  "t_global": 255.88,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "scroll lifts off; split frame"
+ },
+ {
+  "ch": "c4",
+  "t_global": 256.46,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "Run, fort and flag placed"
+ },
+ {
+  "ch": "c4",
+  "t_global": 257.91,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "39 figures fill in"
+ },
+ {
+  "ch": "c4",
+  "t_global": 259.606,
+  "sfx": "stamp",
+  "file": "stamp_3x.mp3",
+  "note": "VOC seal stamps; the army side"
+ },
+ {
+  "ch": "c4",
+  "t_global": 259.636,
+  "sfx": "march",
+  "file": "march_1.mp3",
+  "note": "rows of VOC soldiers stack up"
+ },
+ {
+  "ch": "c4",
+  "t_global": 262.906,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "sea around Run (hard cut in)"
+ },
+ {
+  "ch": "c4",
+  "t_global": 263.056,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "cannon cutouts roll off; forts draw on"
+ },
+ {
+  "ch": "c4",
+  "t_global": 264.076,
+  "sfx": "ship_creak",
+  "file": "ship_creak_2.mp3",
+  "note": "three Dutch ships anchor"
+ },
+ {
+  "ch": "c4",
+  "t_global": 268.696,
+  "sfx": "cannon",
+  "file": "cannon_1.mp3",
+  "note": "the fight for the Swan"
+ },
+ {
+  "ch": "c4",
+  "t_global": 269.076,
+  "sfx": "clock_tick",
+  "file": "clock_tick_1.mp3",
+  "note": "card: 90 minutes"
+ },
+ {
+  "ch": "c4",
+  "t_global": 269.396,
+  "sfx": "musket",
+  "file": "musket_1.mp3",
+  "note": "fight on deck"
+ },
+ {
+  "ch": "c4",
+  "t_global": 271.426,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "card: 9 men · mutiny"
+ },
+ {
+  "ch": "c4",
+  "t_global": 271.886,
+  "sfx": "sword",
+  "file": "sword_1.mp3",
+  "note": "the Defence's cable is cut"
+ },
+ {
+  "ch": "c4",
+  "t_global": 273.016,
+  "sfx": "ship_creak",
+  "file": "ship_creak_2.mp3",
+  "note": "the Defence sails to the Dutch"
+ },
+ {
+  "ch": "c4",
+  "t_global": 275.64,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "card: both ships lost"
+ },
+ {
+  "ch": "c4",
+  "t_global": 277.166,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "the English flag rises again"
+ },
+ {
+  "ch": "c4",
+  "t_global": 278.93,
+  "sfx": "clock_tick",
+  "file": "clock_tick_1.mp3",
+  "note": "day counter climbs"
+ },
+ {
+  "ch": "c4",
+  "t_global": 281.286,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "canoes slip in from Seram"
+ },
+ {
+  "ch": "c4",
+  "t_global": 287.91,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "three English relief ships set out"
+ },
+ {
+  "ch": "c4",
+  "t_global": 292.276,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "card: 2 captured · 1 vanished"
+ },
+ {
+  "ch": "c4",
+  "t_global": 292.596,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "to London, 1619"
+ },
+ {
+  "ch": "c4",
+  "t_global": 293.506,
+  "sfx": "quill",
+  "file": "quill_2x.mp3",
+  "note": "the two men sign"
+ },
+ {
+  "ch": "c4",
+  "t_global": 295.546,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "card: peace in Europe"
+ },
+ {
+  "ch": "c4",
+  "t_global": 298.426,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "camera swings back to Run"
+ },
+ {
+  "ch": "c4",
+  "t_global": 298.556,
+  "sfx": "clock_tick",
+  "file": "clock_tick_1.mp3",
+  "note": "day counter still climbing"
+ },
+ {
+  "ch": "c4",
+  "t_global": 302.06,
+  "sfx": "ui_whoosh_cinematic",
+  "file": "whoosh-cinematic.mp3",
+  "note": "night over Banda, October 1620"
+ },
+ {
+  "ch": "c4",
+  "t_global": 302.46,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "night sea under the whole Lonthor shot"
+ },
+ {
+  "ch": "c4",
+  "t_global": 308.36,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "card: ready to defy the Dutch"
+ },
+ {
+  "ch": "c4",
+  "t_global": 312.823,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "paper moon"
+ },
+ {
+  "ch": "c4",
+  "t_global": 317.326,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "tag: a spy · one account"
+ },
+ {
+  "ch": "c4",
+  "t_global": 322.87,
+  "sfx": "ui_impact_bass_1",
+  "file": "impact-bass-1.mp3",
+  "note": "Dutch boats close in from the dark"
+ },
+ {
+  "ch": "c4",
+  "t_global": 325.486,
+  "sfx": "musket",
+  "file": "musket_2.mp3",
+  "note": "musket flashes"
+ },
+ {
+  "ch": "c4",
+  "t_global": 325.716,
+  "sfx": "musket",
+  "file": "musket_1.mp3",
+  "note": "musket flashes"
+ },
+ {
+  "ch": "c4",
+  "t_global": 326.026,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "paraphrase card"
+ },
+ {
+  "ch": "c4",
+  "t_global": 327.53,
+  "sfx": "splash",
+  "file": "splash_2.mp3",
+  "note": "Courthope goes over the side"
+ },
+ {
+  "ch": "c4",
+  "t_global": 330.526,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "siege ends; cards lift"
+ },
+ {
+  "ch": "c4",
+  "t_global": 330.906,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "English flag on Run lowered"
+ },
+ {
+  "ch": "c4",
+  "t_global": 331.286,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "Coen's letter slides in"
+ },
+ {
+  "ch": "c4",
+  "t_global": 331.676,
+  "sfx": "stamp",
+  "file": "stamp_1.mp3",
+  "note": "orange wax seal stamps"
+ },
+ {
+  "ch": "c5",
+  "t_global": 338.91,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "Coen's letter opens"
+ },
+ {
+  "ch": "c5",
+  "t_global": 340.89,
+  "sfx": "quill",
+  "file": "quill_1x.mp3",
+  "note": "quote writes on"
+ },
+ {
+  "ch": "c5",
+  "t_global": 345.824,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "motto card slides under"
+ },
+ {
+  "ch": "c5",
+  "t_global": 347.164,
+  "sfx": "quill",
+  "file": "quill_2x.mp3",
+  "note": "motto writes on"
+ },
+ {
+  "ch": "c5",
+  "t_global": 350.584,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "portrait and cards lift off"
+ },
+ {
+  "ch": "c5",
+  "t_global": 351.884,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "route draws Batavia to Banda"
+ },
+ {
+  "ch": "c5",
+  "t_global": 353.264,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "19 ships slide in"
+ },
+ {
+  "ch": "c5",
+  "t_global": 354.484,
+  "sfx": "march",
+  "file": "march_2.mp3",
+  "note": "Dutch soldiers and mercenaries line up"
+ },
+ {
+  "ch": "c5",
+  "t_global": 359.967,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "TOTAL SUBJUGATION stamp"
+ },
+ {
+  "ch": "c5",
+  "t_global": 363.1,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "\"In March\": fleet lifts off, Banda map"
+ },
+ {
+  "ch": "c5",
+  "t_global": 365.32,
+  "sfx": "march",
+  "file": "march_1.mp3",
+  "note": "soldiers march ashore, flags run up"
+ },
+ {
+  "ch": "c5",
+  "t_global": 366.18,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "camera moves in on Banda Neira"
+ },
+ {
+  "ch": "c5",
+  "t_global": 366.49,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "orang kaya row stands"
+ },
+ {
+  "ch": "c5",
+  "t_global": 367.267,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "three mercenaries placed behind"
+ },
+ {
+  "ch": "c5",
+  "t_global": 373.0,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "all lift off together"
+ },
+ {
+  "ch": "c5",
+  "t_global": 374.354,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "15 figures slide up"
+ },
+ {
+  "ch": "c5",
+  "t_global": 376.224,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "counter 15,000 appears"
+ },
+ {
+  "ch": "c5",
+  "t_global": 380.947,
+  "sfx": "ui_impact_bass_1",
+  "file": "impact-bass-1.mp3",
+  "note": "counter lands on 1,000"
+ },
+ {
+  "ch": "c5",
+  "t_global": 381.764,
+  "sfx": "ui_typing",
+  "file": "typing.mp3",
+  "note": "sum card types 15,000 - 1,000 = 14,000 GONE"
+ },
+ {
+  "ch": "c5",
+  "t_global": 385.924,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "boat slides in for the driven away"
+ },
+ {
+  "ch": "c5",
+  "t_global": 386.634,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "boat rows away east"
+ },
+ {
+  "ch": "c5",
+  "t_global": 388.144,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "1 IN 15 REMAINED"
+ },
+ {
+  "ch": "c5",
+  "t_global": 392.137,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "last figure lifts off, map returns"
+ },
+ {
+  "ch": "c5",
+  "t_global": 392.587,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "land cut into plots"
+ },
+ {
+  "ch": "c5",
+  "t_global": 393.117,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "68 PLANTATIONS card"
+ },
+ {
+  "ch": "c5",
+  "t_global": 398.72,
+  "sfx": "ui_whoosh_cinematic",
+  "file": "whoosh-cinematic.mp3",
+  "note": "Run alone on the map"
+ },
+ {
+  "ch": "c5",
+  "t_global": 402.3,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "boat takes the women and children away"
+ },
+ {
+  "ch": "c5",
+  "t_global": 404.497,
+  "sfx": "tree_fall",
+  "file": "tree_fall_1.mp3",
+  "note": "first trees tip over"
+ },
+ {
+  "ch": "c5",
+  "t_global": 405.567,
+  "sfx": "tree_fall",
+  "file": "tree_fall_2.mp3",
+  "note": "more trees tip over"
+ },
+ {
+  "ch": "c5",
+  "t_global": 406.757,
+  "sfx": "tree_fall",
+  "file": "tree_fall_1.mp3",
+  "note": "last trees tip over"
+ },
+ {
+  "ch": "c5",
+  "t_global": 409.2,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "WHY NOT JUST HOLD IT card"
+ },
+ {
+  "ch": "c5",
+  "t_global": 414.094,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "red English claim arrow draws in"
+ },
+ {
+  "ch": "c5",
+  "t_global": 418.044,
+  "sfx": "ship_creak",
+  "file": "ship_creak_2.mp3",
+  "note": "English ships 1622, 1638 appear"
+ },
+ {
+  "ch": "c5",
+  "t_global": 420.944,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "tree dial returns"
+ },
+ {
+  "ch": "c5",
+  "t_global": 422.414,
+  "sfx": "clock_tick",
+  "file": "clock_tick_1.mp3",
+  "note": "dial runs to year 9"
+ },
+ {
+  "ch": "c5",
+  "t_global": 425.134,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "dial runs back to zero"
+ },
+ {
+  "ch": "c5",
+  "t_global": 425.814,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "logic card"
+ },
+ {
+  "ch": "c5",
+  "t_global": 426.714,
+  "sfx": "ship_creak",
+  "file": "ship_creak_2.mp3",
+  "note": "r6 5b-3: English ship returns"
+ },
+ {
+  "ch": "c5",
+  "t_global": 428.284,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "r6 5b-3: empty sack drops"
+ },
+ {
+  "ch": "c5",
+  "t_global": 428.584,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "r6 5b-3: red strike, NOTHING TO SELL"
+ },
+ {
+  "ch": "c5",
+  "t_global": 431.29,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "Dutch boat circles Run"
+ },
+ {
+  "ch": "c5",
+  "t_global": 432.13,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "INSPECTED EVERY YEAR card"
+ },
+ {
+  "ch": "c5",
+  "t_global": 436.417,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "EMPTY"
+ },
+ {
+  "ch": "c5",
+  "t_global": 437.617,
+  "sfx": "ui_whoosh_cinematic",
+  "file": "whoosh-cinematic.mp3",
+  "note": "English claim glows and points on"
+ },
+ {
+  "ch": "c6",
+  "t_global": 442.336,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "r6 6a-1: Chapter 5 card, fifth icon lights"
+ },
+ {
+  "ch": "c6",
+  "t_global": 443.526,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "r6 6a-1: treaty scroll pops in"
+ },
+ {
+  "ch": "c6",
+  "t_global": 445.193,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "dotted line runs west from the Banda Sea to the Hudson"
+ },
+ {
+  "ch": "c6",
+  "t_global": 447.233,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "amber pin on the mouth of the Hudson"
+ },
+ {
+  "ch": "c6",
+  "t_global": 448.173,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "harbour map sheet lands"
+ },
+ {
+  "ch": "c6",
+  "t_global": 449.233,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "Dutch fort placed on the southern tip"
+ },
+ {
+  "ch": "c6",
+  "t_global": 449.463,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "plain Dutch flag raised and waving"
+ },
+ {
+  "ch": "c6",
+  "t_global": 451.553,
+  "sfx": "scroll",
+  "file": "scroll_2.mp3",
+  "note": "Schaghen's letter unrolls"
+ },
+ {
+  "ch": "c6",
+  "t_global": 453.993,
+  "sfx": "quill",
+  "file": "quill_1x.mp3",
+  "note": "letter writes on"
+ },
+ {
+  "ch": "c6",
+  "t_global": 459.266,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "scroll lifts, ship slides in"
+ },
+ {
+  "ch": "c6",
+  "t_global": 460.036,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "sea bed under the ship"
+ },
+ {
+  "ch": "c6",
+  "t_global": 460.966,
+  "sfx": "coins",
+  "file": "coins_2.mp3",
+  "note": "pelt counter runs to 7,246"
+ },
+ {
+  "ch": "c6",
+  "t_global": 464.166,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "modern-estimate card placed"
+ },
+ {
+  "ch": "c6",
+  "t_global": 467.51,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "scale bar grows to 1,000x"
+ },
+ {
+  "ch": "c6",
+  "t_global": 472.496,
+  "sfx": "stamp",
+  "file": "stamp_3x.mp3",
+  "note": "ALMOST FREE stamp on Manhattan"
+ },
+ {
+  "ch": "c6",
+  "t_global": 475.096,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "ship and cards lift off; 1664"
+ },
+ {
+  "ch": "c6",
+  "t_global": 477.986,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "English squadron sails into the harbour"
+ },
+ {
+  "ch": "c6",
+  "t_global": 481.456,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "union flag raised over the fort"
+ },
+ {
+  "ch": "c6",
+  "t_global": 482.706,
+  "sfx": "stamp",
+  "file": "stamp_1.mp3",
+  "note": "PEACETIME stamp"
+ },
+ {
+  "ch": "c6",
+  "t_global": 485.236,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "NEW AMSTERDAM flips to NEW YORK"
+ },
+ {
+  "ch": "c6",
+  "t_global": 487.436,
+  "sfx": "ui_whoosh_cinematic",
+  "file": "whoosh-cinematic.mp3",
+  "note": "navy, the Medway map"
+ },
+ {
+  "ch": "c6",
+  "t_global": 489.646,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "Dutch ships sail upriver"
+ },
+ {
+  "ch": "c6",
+  "t_global": 493.586,
+  "sfx": "fire",
+  "file": "fire_1.mp3",
+  "note": "English fleet burns"
+ },
+ {
+  "ch": "c6",
+  "t_global": 495.96,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "navy world map fades in (Breda, 1667)"
+ },
+ {
+  "ch": "c6",
+  "t_global": 498.35,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "English envoy slides in"
+ },
+ {
+  "ch": "c6",
+  "t_global": 499.42,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "Dutch envoy slides in"
+ },
+ {
+  "ch": "c6",
+  "t_global": 500.15,
+  "sfx": "scroll",
+  "file": "scroll_2.mp3",
+  "note": "treaty scroll drops between them"
+ },
+ {
+  "ch": "c6",
+  "t_global": 503.003,
+  "sfx": "scroll",
+  "file": "scroll_2.mp3",
+  "note": "envoys step back; parchment unrolls (uti possidetis)"
+ },
+ {
+  "ch": "c6",
+  "t_global": 505.783,
+  "sfx": "ui_typing",
+  "file": "typing.mp3",
+  "note": "UTI POSSIDETIS / WHAT YOU HAVE, YOU HOLD types on"
+ },
+ {
+  "ch": "c6",
+  "t_global": 509.816,
+  "sfx": "scroll",
+  "file": "scroll_2.mp3",
+  "note": "parchment unrolls further for the two columns"
+ },
+ {
+  "ch": "c6",
+  "t_global": 514.526,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "Suriname pin drops"
+ },
+ {
+  "ch": "c6",
+  "t_global": 516.606,
+  "sfx": "quill",
+  "file": "quill_2x.mp3",
+  "note": "New Netherland writes on"
+ },
+ {
+  "ch": "c6",
+  "t_global": 520.233,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "scroll and envoys lift off; Run fills the frame"
+ },
+ {
+  "ch": "c6",
+  "t_global": 522.663,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "Manhattan slides in beside Run"
+ },
+ {
+  "ch": "c6",
+  "t_global": 523.493,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "Run settles over Central Park"
+ },
+ {
+  "ch": "c6",
+  "t_global": 525.203,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "balance scale appears"
+ },
+ {
+  "ch": "c6",
+  "t_global": 526.363,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "amber pin lands on Run"
+ },
+ {
+  "ch": "c6",
+  "t_global": 527.94,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "scale lifts off; world map"
+ },
+ {
+  "ch": "c6",
+  "t_global": 531.986,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "English claim arrow lifts off"
+ },
+ {
+  "ch": "c6",
+  "t_global": 534.686,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "Dutch claim arrow lifts off"
+ },
+ {
+  "ch": "c6",
+  "t_global": 536.076,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "orange VOC line returns"
+ },
+ {
+  "ch": "c6",
+  "t_global": 539.233,
+  "sfx": "ui_impact_bass_1",
+  "file": "impact-bass-1.mp3",
+  "note": "gap at Run closes"
+ },
+ {
+  "ch": "c6",
+  "t_global": 539.916,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "VOC logo raises its two flags"
+ },
+ {
+  "ch": "c6",
+  "t_global": 545.958,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "r6 6b-9: hundred-years card fades in"
+ },
+ {
+  "ch": "c6",
+  "t_global": 546.858,
+  "sfx": "clock_tick",
+  "file": "clock_tick_1.mp3",
+  "note": "r6 6b-9: counts to 100 years"
+ },
+ {
+  "ch": "c6",
+  "t_global": 547.21,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "hairline crack at the western end"
+ },
+ {
+  "ch": "c7",
+  "t_global": 551.517,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "hairline crack in the VOC line splits open on 'cracked'"
+ },
+ {
+  "ch": "c7",
+  "t_global": 552.834,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "French royal flag rises"
+ },
+ {
+  "ch": "c7",
+  "t_global": 555.484,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "Poivre portrait placed"
+ },
+ {
+  "ch": "c7",
+  "t_global": 559.984,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "smuggling boats cross to Mauritius"
+ },
+ {
+  "ch": "c7",
+  "t_global": 560.834,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "POIVRE = 'PEPPER' card pins on"
+ },
+ {
+  "ch": "c7",
+  "t_global": 565.567,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "Pamplemousses garden placed"
+ },
+ {
+  "ch": "c7",
+  "t_global": 566.717,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "crack widens"
+ },
+ {
+  "ch": "c7",
+  "t_global": 567.617,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "portrait, flag and garden lift off"
+ },
+ {
+  "ch": "c7",
+  "t_global": 568.884,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "table card slides in"
+ },
+ {
+  "ch": "c7",
+  "t_global": 569.684,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "card flips Dutch to British"
+ },
+ {
+  "ch": "c7",
+  "t_global": 570.484,
+  "sfx": "ship_creak",
+  "file": "ship_creak_2.mp3",
+  "note": "British warships sail in to Banda"
+ },
+ {
+  "ch": "c7",
+  "t_global": 570.484,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "sea under the warships"
+ },
+ {
+  "ch": "c7",
+  "t_global": 574.984,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "cut to Banda Neira at dawn"
+ },
+ {
+  "ch": "c7",
+  "t_global": 575.634,
+  "sfx": "march",
+  "file": "march_2.mp3",
+  "note": "sailors climb to Fort Belgica"
+ },
+ {
+  "ch": "c7",
+  "t_global": 576.134,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "card THE WARS WITH FRANCE"
+ },
+ {
+  "ch": "c7",
+  "t_global": 576.834,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "VOC flag down, British flag up"
+ },
+ {
+  "ch": "c7",
+  "t_global": 579.534,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "sailors kneel at the trees"
+ },
+ {
+  "ch": "c7",
+  "t_global": 581.284,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "'dug up': trees lift out of the soil"
+ },
+ {
+  "ch": "c7",
+  "t_global": 582.084,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "'packed': seedling pots appear"
+ },
+ {
+  "ch": "c7",
+  "t_global": 583.184,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "pots loaded onto the ship"
+ },
+ {
+  "ch": "c7",
+  "t_global": 584.634,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "Penang pin"
+ },
+ {
+  "ch": "c7",
+  "t_global": 585.734,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "Ceylon pin"
+ },
+ {
+  "ch": "c7",
+  "t_global": 586.734,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "Singapore pin"
+ },
+ {
+  "ch": "c7",
+  "t_global": 588.1,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "long arrow to Grenada"
+ },
+ {
+  "ch": "c7",
+  "t_global": 589.7,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "Grenada pin"
+ },
+ {
+  "ch": "c7",
+  "t_global": 591.6,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "arrows lift off"
+ },
+ {
+  "ch": "c7",
+  "t_global": 592.45,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "Grenada flag rises and waves"
+ },
+ {
+  "ch": "c7",
+  "t_global": 593.55,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "Nutmeg card placed"
+ },
+ {
+  "ch": "c7",
+  "t_global": 596.9,
+  "sfx": "quill",
+  "file": "quill_1x.mp3",
+  "note": "flag adopted at independence label"
+ },
+ {
+  "ch": "c7",
+  "t_global": 597.85,
+  "sfx": "ui_whoosh_cinematic",
+  "file": "whoosh-cinematic.mp3",
+  "note": "camera pushes onto the nutmeg (r5: -8 dB, it masked 'seed')"
+ },
+ {
+  "ch": "c7",
+  "t_global": 599.55,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "chapter bar lights all five"
+ },
+ {
+  "ch": "c8",
+  "t_global": 603.1,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "'Now, back to the kitchen': 1a's mug of eggnog slides back in"
+ },
+ {
+  "ch": "c8",
+  "t_global": 603.4,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "1a's grater slides back in"
+ },
+ {
+  "ch": "c8",
+  "t_global": 604.4,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "mug and grater lift off before the 1626 card"
+ },
+ {
+  "ch": "c8",
+  "t_global": 605.05,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "1626 price card and the labourer slide in"
+ },
+ {
+  "ch": "c8",
+  "t_global": 608.13,
+  "sfx": "quill",
+  "file": "quill_2x.mp3",
+  "note": "'4 guilders' writes on"
+ },
+ {
+  "ch": "c8",
+  "t_global": 611.14,
+  "sfx": "coins",
+  "file": "coins_3.mp3",
+  "note": "the week of days fills red: a week's pay"
+ },
+ {
+  "ch": "c8",
+  "t_global": 614.856,
+  "sfx": "coins",
+  "file": "coins_1.mp3",
+  "note": "the $75 bar grows"
+ },
+ {
+  "ch": "c8",
+  "t_global": 616.273,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "right card lands: about $6 to the farmer"
+ },
+ {
+  "ch": "c8",
+  "t_global": 619.683,
+  "sfx": "coins",
+  "file": "coins_2.mp3",
+  "note": "the small $6 bar grows"
+ },
+ {
+  "ch": "c8",
+  "t_global": 621.443,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "kitchen lifts off, navy"
+ },
+ {
+  "ch": "c8",
+  "t_global": 621.923,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "Courthope silhouette and the nutmeg tree placed"
+ },
+ {
+  "ch": "c8",
+  "t_global": 625.383,
+  "sfx": "tree_fall",
+  "file": "tree_fall_2.mp3",
+  "note": "Run's nutmeg tree tips over and lands"
+ },
+ {
+  "ch": "c8",
+  "t_global": 628.43,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "row of fifteen figures slides in"
+ },
+ {
+  "ch": "c8",
+  "t_global": 631.48,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "everything lifts off; the Banda map"
+ },
+ {
+  "ch": "c8",
+  "t_global": 633.01,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "sea bed under the boat sailing east to Kei"
+ },
+ {
+  "ch": "c8",
+  "t_global": 639.196,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "village pins Banda Eli, Banda Elat"
+ },
+ {
+  "ch": "c8",
+  "t_global": 639.706,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "Banda language card at 'still speak'"
+ },
+ {
+  "ch": "c8",
+  "t_global": 643.866,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "back to the two-island map, cream"
+ },
+ {
+  "ch": "c8",
+  "t_global": 644.516,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "Run's trees grow back"
+ },
+ {
+  "ch": "c8",
+  "t_global": 646.983,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "islands lift off; Manhattan cutout slides in (counters)"
+ },
+ {
+  "ch": "c8",
+  "t_global": 650.7,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "Run and the nutmeg sack slide in"
+ },
+ {
+  "ch": "c8",
+  "t_global": 653.54,
+  "sfx": "clock_tick",
+  "file": "clock_tick_1.mp3",
+  "note": "stopwatch ticks 0 to 10, coins stack"
+ },
+ {
+  "ch": "c8",
+  "t_global": 655.66,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "the balance returns"
+ },
+ {
+  "ch": "c8",
+  "t_global": 656.25,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "the two flags wave over the pans"
+ },
+ {
+  "ch": "c8",
+  "t_global": 663.683,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "'Tell us in the comments' card"
+ },
+ {
+  "ch": "c8",
+  "t_global": 666.103,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "the balance lifts off; dissolve to the kitchen"
+ },
+ {
+  "ch": "c8",
+  "t_global": 666.523,
+  "sfx": "grater",
+  "file": "grater_2.mp3",
+  "note": "r6 7b-7: four strokes from \"grate\""
+ },
+ {
+  "ch": "c8",
+  "t_global": 669.113,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "r6 7b-7: the seed glows on \"seed\""
+ },
+ {
+  "ch": "c8",
+  "t_global": 671.46,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "end card: logo moves to the centre, navy"
+ },
+ {
+  "ch": "c8",
+  "t_global": 677.3,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "subscribe button slides in"
+ },
+ {
+  "ch": "c8",
+  "t_global": 677.8,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "subscribe pressed"
+ },
+ {
+  "ch": "turn",
+  "t_global": 49.76,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 88.273,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 126.84,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 206.717,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 441.3,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 549.97,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 602.3,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ }
+]

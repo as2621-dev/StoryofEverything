@@ -96,7 +96,7 @@ Chapter two, the route.
 
 Bandanese, Javanese and Malay boats carried nutmeg more than three thousand kilometers west, to Malacca.
 
-[VISUAL @ "From there,": The token travels on, pins popping in rhythm: CALICUT, ADEN, ALEXANDRIA, VENICE. A distance counter ticks to "≈ 14,400 KM"; mono label "STRAIGHT LINE · REAL ROUTES WERE LONGER".]
+[VISUAL @ "From there,": The token travels on, pins popping in rhythm: CALICUT, ADEN, ALEXANDRIA, VENICE. A distance counter ticks to "≈ 14,000 KM"; mono label "STRAIGHT LINE · REAL ROUTES WERE LONGER".]
 
 From there, to India, Arabia, Egypt and Venice. About fourteen thousand kilometers in a straight line.
 

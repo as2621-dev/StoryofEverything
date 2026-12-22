@@ -121,3 +121,23 @@ publish to the same artifact (≤255 files per publish; ≤512 per version; drop
 - Notes collection `notes-v6`. "Send to Claude" does not wake the session (wake not_armed): read `notes-v6` when asked.
 - Shot times: `review/clips.v6.json` = v5 `clips.json` mapped through `final_v6/edits.json`. Posters are embedded in
   index.html (one publish takes at most 256 paths); v4 clips removed, v5 kept.
+- 2026-12-21, later: the owner's own page https://claude.ai/artifact/EGhudnx5YQUr92fTC49i3b (slug 6b782b54-…, account of
+  the nutmeg session, holds the 18 v5 notes) now also holds v6: same `review/index.html` and `v6/clips`, collection
+  `notes-v6`, prev `notes-v5`. This is the link given to the owner. The BTj3… page above is a second v6 page on another
+  account: check BOTH `notes-v6` collections if a note seems missing.
+
+## v7 changes (notes on the v6 page, collection `notes-v6`)
+- 1a-1 done 2026-12-21: `build_r5/c1/proj/compositions/c1-seed.html`: after the last stroke (4.46) the seed glides back
+  to its start (4.58-5.38). Backup `c1-seed.r7pre1a1.html`. Render `build_r5/c1/chapter_v7.mp4`; preview
+  `review/v7-preview/1a-1.mp4`. No sfx change.
+- 1a-2 done: `c1-seed.html`: "400 YEARS AGO" title upper right, words at 8.70/9.02/9.40, fades 10.5-11.1. Backup
+  `c1-seed.r7pre1a2.html`. No sfx. In `build_r5/c1/chapter_v7.mp4`.
+- 2b-2: `c2-route.html` distance counter 14,400 -> 14,000 km (also in script_annotated.md and cues.json visual cues).
+  facts.md 2.9 keeps the calculated 14,400. Backup `c2-route.r7pre2b2.html`. Render `build_r5/c2/chapter_v7.mp4`.
+- 3a-1 done: `c3-portugal.html`: carrack sails Malacca -> just west of Banda once (2.60-4.15, on "The Portuguese came
+  first") and stays; return trip and nutmeg sacks removed. c3 sfx: waves 1.48 -> 2.6 (dur 4), sack paper_slide 3.26
+  removed. Backups `*.r7pre3a1.*`. Render `build_r5/c3/chapter_v7.mp4`. c3 check: the same 5 old overlap errors.
+- `tools/tighten_pauses.py` now takes the newest `chapter_vN.mp4` per chapter. v7 mix inputs and mix: `final_v7/ep`.
+- v7 final built 2026-12-21: `final_v7/ep-001-nutmeg-v7-final.mp4` (683.1 s), on the channel Drive (`H:`, see DELIVERABLES.md). Later
+  paper_slide cues use the next take in the rotation because the sack slide is gone; same timings.
+- `build_r5/` compositions are git-ignored: the shot animation sources exist only on this PC.
