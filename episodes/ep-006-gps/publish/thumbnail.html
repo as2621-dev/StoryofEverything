@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>ep-006 thumbnails: open with #captain, #blind or #dot</title>
+<style>
+@font-face{font-family:Newsreader;src:url(../../../kit/assets/fonts/Newsreader.woff2) format("woff2");font-weight:400 800}
+body{margin:0;background:#0d1b28}#r{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden}
+.bg{position:absolute;left:0;top:0;width:1920px;height:1080px}.sh{position:absolute;inset:0}
+.t{position:absolute;font:800 220px/.94 Newsreader,serif;letter-spacing:-.022em;color:#F8F0DD;white-space:nowrap;text-shadow:0 4px 0 rgba(6,18,28,.35),0 10px 14px rgba(4,14,22,.5),0 24px 60px rgba(4,14,22,.55)}
+.t b{font-weight:800;color:#FFC247}.t i{font-style:normal;font-size:.5em;letter-spacing:-.01em;margin-right:-.06em}
+</style><div id="r"></div><script>
+const r=document.getElementById("r"),v=location.hash.slice(1)||"captain",A="thumb_art/";
+const wide=(f,dx)=>`<div class="sh" style="left:${dx-1920}px;width:1920px;background:url(${A}${f});transform:scaleX(-1)"></div><img class="bg" src="${A}${f}" style="left:${dx}px">`;
+const D={
+captain:`<div class="sh" style="background:url(${A}dot-1920.png) 0 0/2800px auto"></div><img class="bg" src="${A}captain-1920.png" style="left:150px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 70px)">`+`<div class="t" style="left:76px;top:520px;font-size:212px;line-height:1"><i>From</i> Stars<br><i>to</i> <b>GPS</b></div>`,
+blind:wide("blind-1920.png",40)+`<div class="t" style="left:80px;top:486px;font-size:224px">It <b>can’t</b><br>see you.</div>`,
+dot:wide("dot-1920.png",150)+`<div class="t" style="left:80px;top:130px;font-size:190px">This dot<br>took<br><b>300 years.</b></div>`};
+r.innerHTML=D[v];document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))).then(()=>window.ready=true);
+</script>

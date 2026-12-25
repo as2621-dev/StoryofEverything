@@ -1,0 +1,110 @@
+[
+ {
+  "shot": "v1-1-4",
+  "n": 9,
+  "tc": "1:28.5",
+  "text": "Redo this section. Think creatively about how we should do this. Notice is not very clearly explained. ",
+  "next": [
+   "v2-1-4",
+   "v2-1-5"
+  ],
+  "reply": "Told again from scratch: one star, two ships, four hours apart. Both see the same sky, so the sky can't tell them apart."
+ },
+ {
+  "shot": "v1-1-5",
+  "n": 10,
+  "tc": "1:42.6",
+  "text": "This, I think, also needs to be redone. This is not very clear: how we are adding and how it is helping the ship to go in the right direction. How is it possible? ",
+  "next": [
+   "v2-1-6",
+   "v2-1-7",
+   "v2-1-8"
+  ],
+  "reply": "One day at sea is now one sum and one mark on the map. A line from the mark to the port shows which way to steer."
+ },
+ {
+  "shot": "v1-1-8",
+  "n": 13,
+  "tc": "2:22.2",
+  "text": "We need to say that because of that miscalculation they hit the four rocks. ",
+  "next": [
+   "v2-1-11"
+  ],
+  "reply": "The line is in: \"Because of that mistake, four ships hit the rocks.\""
+ },
+ {
+  "shot": "v1-1-9",
+  "n": 14,
+  "tc": "2:27.9",
+  "text": "Didn't we sort of cover this already? We were talking about how they were able to see stars at night. I think this is misplaced, right? We need to arrange this a little better. No it shouldn't be here. I mean I understand you want to raise a question so we can easily flow in Chapter 2 but think: what is a different way of doing this? ",
+  "next": [
+   "v2-1-12"
+  ],
+  "reply": "The stars are gone from here. The 1714 prize now leads into chapter 2: the man who did it was a carpenter."
+ },
+ {
+  "shot": "v1-2-4",
+  "n": 18,
+  "tc": "2:57.6",
+  "text": "Remove the story. ",
+  "next": [
+   "v2-2-2"
+  ],
+  "reply": "The story is out. Chapter 2 goes from Harrison straight to his clock."
+ },
+ {
+  "shot": "v1-2-5",
+  "n": 19,
+  "tc": "2:59.8",
+  "text": "Remove this section. We are going to directly prove the accuracy of the swatch in the Barbados section. ",
+  "next": [
+   "v2-2-9"
+  ],
+  "reply": "The section is out. The Barbados voyage alone proves the watch."
+ },
+ {
+  "shot": "v1-5-10",
+  "n": 62,
+  "tc": "9:19.2",
+  "text": "Make this 4 satellites not 5. ",
+  "next": [
+   "v2-5-10"
+  ],
+  "reply": "Four satellites now."
+ },
+ {
+  "shot": "v1-6-3",
+  "n": 68,
+  "tc": "10:08.2",
+  "text": "Remove this one study topic, right? No need to say how many billions it costs, just that section. ",
+  "next": [
+   "v2-6-3"
+  ],
+  "reply": "The billion-dollar study is out."
+ },
+ {
+  "shot": "v1-6-6",
+  "n": 71,
+  "tc": "10:34.1",
+  "text": "I think before this clip we need to say this about this new company, which is sending satellites into space. On October 28, which it sent already, now we are going to get into inches, get it. Now a car can drive the tractor, the California thing. Now you can go to the gate, an ambulance can reach your door, and all of that. We need to structure this a little bit better. ",
+  "next": [
+   "v2-6-6",
+   "v2-6-7",
+   "v2-6-8",
+   "v2-6-9",
+   "v2-6-13",
+   "v2-6-14"
+  ],
+  "reply": "New order: 16 feet, 3 feet, Xona's new satellites, then the inches: car, tractor, California, gate, ambulance. The launch was 20 October, so we say 'October 2026'."
+ },
+ {
+  "shot": "v1-6-18",
+  "n": 83,
+  "tc": "12:01.5",
+  "text": "Remove the section where we are saying that Europe is planning to have satellites on the moon. ",
+  "next": [
+   "v2-6-17"
+  ],
+  "reply": "Europe's Moon plan is out. The part now ends on the dot on the Moon."
+ }
+]

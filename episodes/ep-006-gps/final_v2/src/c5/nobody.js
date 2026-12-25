@@ -1,0 +1,8 @@
+// p42: four satellites, eyes shut: nobody up there has seen you; the phone found the dot by itself, by listening
+const sc = GPS.open(PART, { date: "", theme: "navy" }), st = sc.st, G0 = sc.world(-1, B + 1), tN = W(42, "nobody"), tP = W(42, "your phone"), tF = W(42, "the dot"), tB = W(42, "by itself"), tL = W(42, "by listening"); GPS.sky(G0, "night"); const s1 = V4.stars(G0, "nb-a", 280, [0, 0, 1920, 760]); V4.strip(S("g", { filter: FX.tint(st, "nb-" + st.ctx.id, FX.DIM(0.42, 0.5, 0.64)) }, G0), "city-now", { w: 1900, x: -420, y: -66, tiles: [-1, 0, 1] }); S("rect", { x: -200, y: 940, width: 2400, height: 300, fill: Kit.paperFill(st.svg, "#38474F") }, G0); S("rect", { x: -200, y: 928, width: 2400, height: 14, fill: "#5E6E76" }, G0);
+const SX = [300, 740, 1180, 1620], SY = [290, 214, 214, 290], rad = SX.map(() => V4.radio(G0, { n: 6, w: 7, speed: 330, gap: 92, spread: 0.2, color: C.tealLight })), sats = SX.map(() => GPS.sat(G0, 210, { eye: true })), WM = V4.pic(G0, "traveler", { h: 520, ax: 0.5, ay: 0.985 }), ph = GPS.mini(G0, 500), d = GPS.dot(ph.screen);
+sc.on((t) => {
+  s1(t); const PX = 1250, PY = 660; sats.forEach((s, i) => { const y = SY[i] + 5 * Math.sin(t * 0.9 + i); s.at(SX[i], y, { r: (SX[i] - 960) * 0.012, eye: 0 }); const dx = PX - SX[i], dy = PY - y, n = Math.hypot(dx, dy); rad[i].paint(t, SX[i] + dx / n * 70, y + dy / n * 70, PX - dx / n * 170, PY - dy / n * 250, seg(t, A + 0.2, A + 0.6), 1); });
+  WM.at(690, 1010); const l = land(t, tP - 0.1, 0.45), a = land(t, tF); ph.at(PX, PY, { s: l.s, o: l.o }); d.at(0, 6, { s: 0.9 * a.s, r: 62 * a.s + 3 * Math.sin(t * 3), o: a.o, t: t }); tN; tB; tL;
+}, -1, B + 1);
+sc.done();

@@ -1,0 +1,13 @@
+// p10: four ships on the rocks; their lights go out; the empty sea
+const sc = GPS.open(PART, { date: "October 1707", theme: "navy" }), st = sc.st, G0 = sc.world(-1, B + 1), tH = W(11, "hit the rocks"), tMo = W(11, "more than"); GPS.sky(G0, "night"); S("rect", { x: 0, y: 0, width: 1920, height: 1080, fill: "#0D1B29", opacity: 0.35 }, G0);
+const CLD = S("g", { filter: FX.tint(st, "wrc-" + st.ctx.id, FX.DIM(0.2, 0.28, 0.36)) }, G0), cl = V4.clouds(CLD, [[1, 260, 190, 900, 12], [2, 1240, 150, 980, 9], [3, 1780, 300, 760, 14], [2, -100, 360, 760, 10]]), rn = GPS.rain(G0, { n: 110, color: "#7F98A8", w: 2.6 });
+const s0 = V4.sea(G0, { x0: -200, x1: 2120, y: 690, rows: 1, wl: 160, amp: 16, to: 1400, colors: ["#28465A"] }), dk = FX.tint(st, "wrs-" + st.ctx.id, FX.DIM(0.58, 0.63, 0.74)), RK0 = S("g", { filter: FX.tint(st, "wrr-" + st.ctx.id, FX.DIM(0.42, 0.5, 0.6)) }, G0); V4.strip(RK0, "rocks", { w: 860, x: 1010, y: 318, tiles: [0] });
+const SH = [[1650, 806, 330, 1], [330, 812, 380, 3], [800, 834, 410, 0], [1230, 824, 370, 2]].map(([x, y, w, k]) => { const g = S("g", null, G0), h = S("g", { filter: dk }, g), p = V4.pic(h, "ship3", { w: w, ax: 0.5, ay: 0.93 }), l = [[-0.46, -0.13], [-0.24, -0.11], [0.02, -0.105], [0.26, -0.115]].map((q) => [V4.glow(g, "warm", w * 0.052), q[0] * w, q[1] * w]); return { g, p, l, x, y, k, hit: tH + 0.05 + k * 0.34, off: tMo + 0.25 + k * 0.42 }; });
+const s1 = V4.sea(G0, { x0: -200, x1: 2120, y: 806, rows: 2, wl: 210, amp: 20, step: 60, to: 1500, colors: ["#224054", "#1D364A"] }), RK = S("g", { filter: FX.tint(st, "wrq-" + st.ctx.id, FX.DIM(0.3, 0.36, 0.44)) }, G0); V4.strip(RK, "rocks", { w: 1300, x: -210, y: 446, tiles: [0, 1] });
+const s2 = V4.sea(G0, { x0: -200, x1: 2120, y: 976, rows: 2, wl: 230, amp: 18, step: 58, to: 1500, colors: ["#1A3144", "#14283A"] });
+sc.on((t) => {
+  cl(t); rn.paint(t, 0.5, { vx: -520, vy: 1500 }); s0.paint(t * 1.3); s1.paint(t * 1.4 + 2); s2.paint(t * 1.3 + 4);
+  SH.forEach((s) => { const a = seg(t, s.hit, s.hit + 0.5, E.out3), go = 1 - a, sink = seg(t, s.off - 0.2, s.off + 2.2, E.in2), x = s.x - 150 * (1 - seg(t, A - 0.4, s.hit, E.lin)), r = go * 3.4 * Math.sin(t * 1.5 + s.k) + a * (12 + 4 * s.k * (s.k % 2 ? 1 : 0.6)) + 1.2 * a * Math.sin(t * 1.1 + s.k) + 9 * sink;
+    s.g.setAttribute("transform", `translate(${f2(x)},${f2(s.y + go * 7 * Math.sin(t * 1.4 + s.k * 1.7) + 10 * a + 330 * sink)}) rotate(${f2(r)})`); s.p.at(0, 0); V4.op(s.g, sink >= 1 ? 0 : 1); const on = 1 - seg(t, s.off, s.off + 0.25, E.lin); s.l.forEach((q, i) => q[0].at(q[1], q[2], on * (0.85 + 0.15 * Math.sin(t * 11 + i * 2 + s.k)), 1)); });
+}, -1, B + 1);
+sc.done();

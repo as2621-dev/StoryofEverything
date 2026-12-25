@@ -1,0 +1,5 @@
+// p29: the same with a fire engine
+const sc = GPS.open(PART, { date: "" }), G0 = sc.world(-1, B + 1), T0 = W(30, "past you") - 0.1, V = 1000; GPS.sky(G0, "day"); V4.strip(G0, "city-now", { w: 1900, x: -420, y: -262, tiles: [-1, 0, 1] }); S("rect", { x: -200, y: 716, width: 2400, height: 500, fill: Kit.paperFill(sc.st.svg, "#77736A") }, G0); S("rect", { x: -200, y: 706, width: 2400, height: 14, fill: "#B7AB8C" }, G0);
+const sq = GPS.squeeze(G0, { n: 16, every: 0.1, c: 1480, w: 7, color: "#FFF6DC" }), man = V4.pic(G0, "walk-man", { h: 330, ax: 0.5, ay: 1 }), fe = V4.pic(G0, "fire-engine", { w: 560, ax: 0.5, ay: 1 }), li = V4.glow(G0, "red", 120), tn = GPS.tone(G0, 1180, 200), pos = (t) => [960 + V * (t - T0), 640];
+sc.on((t) => { const p = pos(t); sq.paint(t, (q) => [pos(q)[0] + 90, 610], 0.9); man.at(960, 730); fe.at(p[0], 786 + 2 * Math.sin(t * 40)); li.at(p[0] + 118, 560, 0.5 + 0.5 * Math.sin(t * 22), 0.9); tn.at(960, 896); tn.paint(0, clamp(0.5 + (t - T0) / 1.7, 0, 0.995), 11, t > T0 - 0.85 ? 1 : 0); }, -1, B + 1);
+sc.done();

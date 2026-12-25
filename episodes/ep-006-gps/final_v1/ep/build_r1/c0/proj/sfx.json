@@ -1,0 +1,311 @@
+[
+ {
+  "t": 0.05,
+  "sfx": "rumble",
+  "note": "the train rolls in",
+  "gain_db": -13,
+  "dur": 2.4
+ },
+ {
+  "t": 1.75,
+  "sfx": "hiss",
+  "note": "the doors",
+  "gain_db": -12
+ },
+ {
+  "t": 2.15,
+  "sfx": "ui_click_soft",
+  "note": "she steps out",
+  "gain_db": -15
+ },
+ {
+  "t": 4.15,
+  "sfx": "ui_whoosh_short",
+  "note": "the phone comes up",
+  "gain_db": -12
+ },
+ {
+  "t": 6.01,
+  "sfx": "ui_pop",
+  "note": "the blue dot lands",
+  "gain_db": -8
+ },
+ {
+  "t": 8.24,
+  "sfx": "ui_whoosh",
+  "note": "the map comes closer",
+  "gain_db": -13
+ },
+ {
+  "t": 11.39,
+  "sfx": "ui_click_soft",
+  "note": "the measuring line",
+  "gain_db": -12
+ },
+ {
+  "t": 11.64,
+  "sfx": "stamp",
+  "note": "16 feet",
+  "gain_db": -8
+ },
+ {
+  "t": 13.31,
+  "sfx": "thud",
+  "note": "one car long",
+  "gain_db": -12
+ },
+ {
+  "t": 14.71,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "out to the satellites",
+  "gain_db": -10
+ },
+ {
+  "t": 16.37,
+  "sfx": "glass_clink",
+  "note": "a satellite",
+  "gain_db": -16
+ },
+ {
+  "t": 16.46,
+  "sfx": "glass_clink",
+  "note": "a satellite",
+  "gain_db": -17
+ },
+ {
+  "t": 16.55,
+  "sfx": "glass_clink",
+  "note": "a satellite",
+  "gain_db": -18
+ },
+ {
+  "t": 16.64,
+  "sfx": "glass_clink",
+  "note": "a satellite",
+  "gain_db": -16
+ },
+ {
+  "t": 16.73,
+  "sfx": "glass_clink",
+  "note": "a satellite",
+  "gain_db": -17
+ },
+ {
+  "t": 16.82,
+  "sfx": "glass_clink",
+  "note": "a satellite",
+  "gain_db": -18
+ },
+ {
+  "t": 16.91,
+  "sfx": "glass_clink",
+  "note": "a satellite",
+  "gain_db": -16
+ },
+ {
+  "t": 17.83,
+  "sfx": "ui_whoosh_short",
+  "note": "the ruler goes up",
+  "gain_db": -14
+ },
+ {
+  "t": 18.663,
+  "sfx": "stamp",
+  "note": "12,500 miles",
+  "gain_db": -8
+ },
+ {
+  "t": 22.51,
+  "sfx": "ui_click_soft",
+  "note": "the other side of the world",
+  "gain_db": -12
+ },
+ {
+  "t": 26.51,
+  "sfx": "ui_click_soft",
+  "note": "the eyes open",
+  "gain_db": -11
+ },
+ {
+  "t": 26.63,
+  "sfx": "ui_click_soft",
+  "note": "the eyes open",
+  "gain_db": -14
+ },
+ {
+  "t": 28.2,
+  "sfx": "thud",
+  "note": "the eyes shut",
+  "gain_db": -13
+ },
+ {
+  "t": 31.02,
+  "sfx": "ui_whoosh_short",
+  "note": "the phone",
+  "gain_db": -14
+ },
+ {
+  "t": 31.37,
+  "sfx": "ui_pop",
+  "note": "its dot",
+  "gain_db": -11
+ },
+ {
+  "t": 33.16,
+  "sfx": "radio_ping",
+  "note": "they send",
+  "gain_db": -11.5
+ },
+ {
+  "t": 33.36,
+  "sfx": "ui_click_soft",
+  "note": "only send",
+  "gain_db": -12
+ },
+ {
+  "t": 34.21,
+  "sfx": "radio_ping",
+  "note": "they send",
+  "gain_db": -14.5
+ },
+ {
+  "t": 35.49,
+  "sfx": "ui_click_soft",
+  "note": "only listens",
+  "gain_db": -12
+ },
+ {
+  "t": 35.94,
+  "sfx": "radio_ping",
+  "note": "it listens",
+  "gain_db": -16.5
+ },
+ {
+  "t": 37.45,
+  "sfx": "paper_slide",
+  "note": "the map",
+  "gain_db": -10
+ },
+ {
+  "t": 38.29,
+  "sfx": "ui_pop",
+  "note": "the dot",
+  "gain_db": -11
+ },
+ {
+  "t": 41.6,
+  "sfx": "ui_whoosh",
+  "note": "back three hundred years",
+  "gain_db": -12
+ },
+ {
+  "t": 42.62,
+  "sfx": "stamp",
+  "note": "300 years",
+  "gain_db": -9
+ },
+ {
+  "t": 44.2,
+  "sfx": "ui_pop",
+  "note": "that dot",
+  "gain_db": -8
+ },
+ {
+  "t": 45.66,
+  "sfx": "ui_pop",
+  "note": "the hourglass",
+  "gain_db": -13.0
+ },
+ {
+  "t": 46.34,
+  "sfx": "clock_tick",
+  "note": "they tick",
+  "gain_db": -8,
+  "dur": 2.4
+ },
+ {
+  "t": 46.4,
+  "sfx": "ui_pop",
+  "note": "the tall clock",
+  "gain_db": -13.5
+ },
+ {
+  "t": 47.14,
+  "sfx": "ui_pop",
+  "note": "the watch",
+  "gain_db": -14.0
+ },
+ {
+  "t": 47.88,
+  "sfx": "ui_pop",
+  "note": "the clock in space",
+  "gain_db": -14.5
+ },
+ {
+  "t": 49.16,
+  "sfx": "paper_slide",
+  "note": "five covers",
+  "gain_db": -14
+ },
+ {
+  "t": 49.25,
+  "sfx": "paper_slide",
+  "note": "five covers",
+  "gain_db": -15
+ },
+ {
+  "t": 49.34,
+  "sfx": "paper_slide",
+  "note": "five covers",
+  "gain_db": -16
+ },
+ {
+  "t": 49.43,
+  "sfx": "paper_slide",
+  "note": "five covers",
+  "gain_db": -14
+ },
+ {
+  "t": 49.52,
+  "sfx": "paper_slide",
+  "note": "five covers",
+  "gain_db": -15
+ },
+ {
+  "t": 50.52,
+  "sfx": "ui_click_soft",
+  "note": "Five chapters",
+  "gain_db": -12
+ },
+ {
+  "t": 52.1,
+  "sfx": "glass_clink",
+  "note": "chapter one, the star",
+  "gain_db": -10
+ },
+ {
+  "t": 52.73,
+  "sfx": "clock_tick",
+  "note": "chapter two, the clock",
+  "gain_db": -5,
+  "dur": 1.1
+ },
+ {
+  "t": 54.01,
+  "sfx": "radio_ping",
+  "note": "chapter three, the radio",
+  "gain_db": -10.5
+ },
+ {
+  "t": 55.19,
+  "sfx": "sputnik_beep",
+  "note": "chapter four, the satellite",
+  "gain_db": -15
+ },
+ {
+  "t": 57.47,
+  "sfx": "ui_pop",
+  "note": "chapter five, the dot",
+  "gain_db": -7
+ }
+]

@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Dot (GPS), cut v2 review</title>
+<meta name="claude:search" content="Clip-by-clip review page for an animated video, The Dot (GPS), cut v2. Each of the 84 shots plays on the left with its script line; on the right is a note box with file attachments and a Send to Claude button. Also called a video review page or cutting list.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an editor's cutting list. Each shot is a row: clip on the left, a large note pad on the right. */
+:root {
+  --bg: #eceeed; --panel: #f8f9f8; --ink: #17191a; --muted: #5d6366; --line: #cfd4d3;
+  --red: #b3261e; --red-soft: #f6dcd9; --ok: #2f6b3f; --ok-soft: #dcebdf;
+  --f-head: "Archivo Narrow", "Arial Narrow", system-ui, sans-serif;
+  --f-text: "Source Serif 4", Georgia, serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-head); }
+.wrap { max-width: 1320px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 80px; }
+header.top { display: grid; gap: 10px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
+h1 { font-size: clamp(26px, 4vw, 40px); margin: 0; letter-spacing: .01em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--red); }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; color: var(--muted); font-size: 15px; }
+.meta a { color: var(--red); font-weight: 700; }
+.tools { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding-block: 12px; border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.count { font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.count b { color: var(--red); font-weight: 500; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: 600 14px var(--f-head); padding: 6px 12px; background: var(--panel); color: var(--ink); border: 0; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+label.chk { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; cursor: pointer; }
+.status { margin-left: auto; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.status.bad { color: var(--red); }
+h2.sec { font-size: 20px; margin: 34px 0 6px; display: flex; gap: 10px; align-items: baseline; }
+h2.sec span { font-family: var(--f-mono); font-size: 13px; color: var(--red); font-weight: 500; }
+.shot { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding: 18px 0;
+  border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+.shot.playing .clip video { outline: 3px solid var(--red); outline-offset: 2px; }
+.clip { display: grid; gap: 8px; min-width: 0; }
+.clip video { width: 100%; max-width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; }
+.tag { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.tag .id { color: var(--ink); font-weight: 500; font-size: 15px; }
+.tag .tc { color: var(--red); }
+.line { font-family: var(--f-text); font-size: 16px; line-height: 1.5; margin: 0; max-width: 65ch; }
+.note { display: grid; gap: 8px; align-content: start; min-width: 0; }
+textarea { width: 100%; box-sizing: border-box; min-height: 190px; resize: vertical; padding: 12px 14px;
+  font: 16px/1.5 var(--f-text); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: transparent; }
+textarea:disabled { opacity: .6; }
+.foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.pill { padding: 2px 8px; border-radius: 99px; font-weight: 500; }
+.pill.open { background: var(--red-soft); color: var(--red); }
+.pill.done { background: var(--ok-soft); color: var(--ok); }
+.reply { font-family: var(--f-text); font-size: 15px; line-height: 1.45; background: var(--ok-soft); color: var(--ink);
+  border-radius: 6px; padding: 8px 12px; margin: 0; }
+.reply b { font-family: var(--f-head); color: var(--ok); }
+.mic { font: 600 13px var(--f-head); padding: 5px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.mic.rec { background: var(--red); color: #fff; border-color: var(--red); }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.acts button { font: 600 14px var(--f-head); min-height: 40px; padding: 6px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.acts .send { background: var(--red); color: #fff; border-color: var(--red); }
+.acts button:disabled { opacity: .5; cursor: default; }
+.acts .sent { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.files { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.files li { display: flex; gap: 10px; align-items: center; font-family: var(--f-mono); font-size: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; min-width: 0; }
+.files img, .files video { width: 72px; height: 48px; object-fit: cover; border-radius: 3px; background: #000; flex: none; }
+.files a { color: var(--ink); overflow-wrap: anywhere; flex: 1; }
+.files .x { font: 600 12px var(--f-head); border: 0; background: none; color: var(--red); cursor: pointer; padding: 4px 6px; }
+.pill.working { background: #fdf0c8; color: #7a5600; }
+.pv { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; outline: 3px solid var(--ok); outline-offset: 2px; }
+.partial { font-family: var(--f-mono); font-size: 12px; color: var(--muted); margin: 0; }
+.hist { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.hist summary { cursor: pointer; padding: 4px 0; list-style: none; }
+.hist summary::-webkit-details-marker { display: none; }
+.hist summary::before { content: "▸ "; }
+.hist[open] summary::before { content: "▾ "; }
+.hist .h { display: grid; gap: 4px; padding: 8px 0 4px; border-top: 1px dashed var(--line); }
+.hist .q { font-family: var(--f-text); font-size: 15px; line-height: 1.45; margin: 0; color: var(--ink); }
+.hist .q b, .hist .reply b { font-family: var(--f-head); font-weight: 700; }
+.hist .reply { margin: 0; }
+button:focus-visible, a:focus-visible, video:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 760px) { .shot { grid-template-columns: minmax(0, 1fr); } textarea { min-height: 140px; } .status { margin-left: 0; width: 100%; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <h1 id="h1"></h1>
+    <div class="meta" id="meta"></div>
+  </header>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Show">
+      <button id="f-all" aria-pressed="true">All shots</button>
+      <button id="f-noted" aria-pressed="false">With notes</button>
+      <button id="f-open" aria-pressed="false">Open notes</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="auto" checked> Play next clip automatically</label>
+    <span class="count" id="count"></span>
+    <span class="status" id="status">Connecting to the notes store…</span>
+  </div>
+  <main id="list"></main>
+</div>
+
+<script>
+const DATA = {"title": "The Dot (GPS), cut v2", "drive": "https://drive.google.com/file/d/1I_KMayWuK0xtrotRbqYYEugS_WQMn6Oj/view", "total": 792.8, "shots": [{"id": "v2-0-1", "n": 1, "sec": "c0", "secTitle": "Intro: the blue dot", "start": 0.0, "dur": 14.78, "kind": "A train, a platform, a phone: the blue dot, then 16 feet, one car long", "line": "You get off a train in a city you have never seen, and you take out your phone. A blue dot shows you where you are. Under open sky, it is usually right to within sixteen feet, about the length of a car.", "clip": "v2/clips/v2-0-1.mp4", "poster": "v2/posters/v2-0-1.jpg"}, {"id": "v2-0-2", "n": 2, "sec": "c0", "secTitle": "Intro: the blue dot", "start": 14.78, "dur": 13.26, "kind": "The satellites, 12,500 miles up. It is easy to think they look down at you", "line": "That dot comes from GPS satellites, twelve and a half thousand miles up. That is about as far as the other side of the world. So it is easy to think that they are looking down at you.", "clip": "v2/clips/v2-0-2.mp4", "poster": "v2/posters/v2-0-2.jpg"}, {"id": "v2-0-3", "n": 3, "sec": "c0", "secTitle": "Intro: the blue dot", "start": 28.04, "dur": 9.32, "kind": "Their eyes shut: they only send, and the phone only listens", "line": "They are not. Not one of them knows that your phone is there. The satellites only send, and your phone only listens.", "clip": "v2/clips/v2-0-3.mp4", "poster": "v2/posters/v2-0-3.jpg"}, {"id": "v2-0-4", "n": 4, "sec": "c0", "secTitle": "Intro: the blue dot", "start": 37.36, "dur": 10.52, "kind": "The year runs back three hundred years; four ways to tell the time land one by one", "line": "So how does your phone know where it is? It took about three hundred years to get to that dot, and almost every step came from telling the time better.", "clip": "v2/clips/v2-0-4.mp4", "poster": "v2/posters/v2-0-4.jpg"}, {"id": "v2-0-5", "n": 5, "sec": "c0", "secTitle": "Intro: the blue dot", "start": 47.88, "dur": 11.42, "kind": "Five covers; each one opens on its word", "line": "The story has five chapters. The star. The clock. The radio. The satellite. And the dot.", "clip": "v2/clips/v2-0-5.mp4", "poster": "v2/posters/v2-0-5.jpg"}, {"id": "v2-1-1", "n": 6, "sec": "c1", "secTitle": "Chapter 1: The Star", "start": 59.3, "dur": 3.42, "kind": "Card 1 opens to the full picture", "line": "Chapter one, the star.", "clip": "v2/clips/v2-1-1.mp4", "poster": "v2/posters/v2-1-1.jpg"}, {"id": "v2-1-2", "n": 7, "sec": "c1", "secTitle": "Chapter 1: The Star", "start": 62.72, "dur": 11.1, "kind": "A ship at night: the whole sky turns round one star", "line": "Three hundred years ago, a sailor in the middle of the ocean had the sky to go by. North of the equator, there is one star that helps: the Pole Star.", "clip": "v2/clips/v2-1-2.mp4", "poster": "v2/posters/v2-1-2.jpg"}, {"id": "v2-1-3", "n": 8, "sec": "c1", "secTitle": "Chapter 1: The Star", "start": 73.82, "dur": 14.6, "kind": "What a sailor sees at the North Pole, at the equator, and in between", "line": "It stands almost directly above the North Pole. At the Pole, it is straight over your head. At the equator, it sits on the horizon. In between, the higher the star, the further north you are.", "clip": "v2/clips/v2-1-3.mp4", "poster": "v2/posters/v2-1-3.jpg"}, {"id": "v2-1-4", "n": 9, "sec": "c1", "secTitle": "Chapter 1: The Star", "start": 88.42, "dur": 18.79, "kind": "New: one star, the Earth turns, and four hours later the second ship has the same star above it", "line": "How far east or west you are is much harder to tell. Say a ship near Europe has a bright star right above it. The Earth keeps turning, and four hours later, a ship near America has the same star right above it. The two ships are three thousand miles apart, but", "clip": "v2/clips/v2-1-4.mp4", "poster": "v2/posters/v2-1-4.jpg"}, {"id": "v2-1-5", "n": 10, "sec": "c1", "secTitle": "Chapter 1: The Star", "start": 107.21, "dur": 6.76, "kind": "New: the two skies laid on top of each other. They are the same, so they cannot tell you where you are", "line": "they have both seen exactly the same sky. So the stars cannot tell you which side of the ocean you are on.", "clip": "v2/clips/v2-1-5.mp4", "poster": "v2/posters/v2-1-5.jpg"}, {"id": "v2-1-6", "n": 11, "sec": "c1", "secTitle": "Chapter 1: The Star", "start": 113.97, "dur": 17.73, "kind": "New: one day at sea is one sum, one line and one mark on the map", "line": "So sailors kept track on a map. Say you leave port and sail west for a day, at five miles an hour. That makes a hundred and twenty miles. So you draw a line on your map, a hundred and twenty miles to the west, and put a mark at the end. That mark is where you are.", "clip": "v2/clips/v2-1-6.mp4", "poster": "v2/posters/v2-1-6.jpg"}, {"id": "v2-1-7", "n": 12, "sec": "c1", "secTitle": "Chapter 1: The Star", "start": 131.7, "dur": 9.31, "kind": "New: from the mark, a line to the port shows which way to steer; the next day starts from the mark", "line": "Now draw a line from there to the port you want to reach, and you know which way to steer. The next day, you do it all again, starting from the mark.", "clip": "v2/clips/v2-1-7.mp4", "poster": "v2/posters/v2-1-7.jpg"}, {"id": "v2-1-8", "n": 13, "sec": "c1", "secTitle": "Chapter 1: The Star", "start": 141.01, "dur": 19.58, "kind": "New: the sea pushes the ship (blue) off the crew's line (red), a little more every day", "line": "But the sea itself is moving. It pushes the ship sideways, and nobody on board notices. So each mark is a little wrong. The next one starts from there, and the mistakes add up. After weeks at sea, the ship could be a long way from where the map said it was.", "clip": "v2/clips/v2-1-8.mp4", "poster": "v2/posters/v2-1-8.jpg"}, {"id": "v2-1-9", "n": 14, "sec": "c1", "secTitle": "Chapter 1: The Star", "start": 160.59, "dur": 10.57, "kind": "1707: the fleet comes home and the sky closes", "line": "In October 1707, a British fleet was coming home from the Mediterranean. For days, bad weather had hidden the sun and the stars.", "clip": "v2/clips/v2-1-9.mp4", "poster": "v2/posters/v2-1-9.jpg"}, {"id": "v2-1-10", "n": 15, "sec": "c1", "secTitle": "Chapter 1: The Star", "start": 171.16, "dur": 12.0, "kind": "Where the officers thought they were, and where they were: 100 miles", "line": "The officers believed they were off Brittany, in France. They were wrong by about a hundred miles. They were at the Isles of Scilly, off the southwest tip of England, and", "clip": "v2/clips/v2-1-10.mp4", "poster": "v2/posters/v2-1-10.jpg"}, {"id": "v2-1-11", "n": 16, "sec": "c1", "secTitle": "Chapter 1: The Star", "start": 183.16, "dur": 8.52, "kind": "Because of that mistake, four ships hit the rocks", "line": "it was night. Because of that mistake, four ships hit the rocks. More than thirteen hundred men died.", "clip": "v2/clips/v2-1-11.mp4", "poster": "v2/posters/v2-1-11.jpg"}, {"id": "v2-1-12", "n": 17, "sec": "c1", "secTitle": "Chapter 1: The Star", "start": 191.68, "dur": 14.15, "kind": "New: the prize of 1714, and the bench of the carpenter who did it. This leads into chapter 2", "line": "Seven years later, Britain promised a fortune to anyone who could tell how far east or west a ship was: up to twenty thousand pounds. The man who did it was a carpenter.", "clip": "v2/clips/v2-1-12.mp4", "poster": "v2/posters/v2-1-12.jpg"}, {"id": "v2-2-1", "n": 18, "sec": "c2", "secTitle": "Chapter 2: The Clock", "start": 205.83, "dur": 3.23, "kind": "Card 2 opens to the full picture", "line": "Chapter two, the clock.", "clip": "v2/clips/v2-2-1.mp4", "poster": "v2/posters/v2-2-1.jpg"}, {"id": "v2-2-2", "n": 19, "sec": "c2", "secTitle": "Chapter 2: The Clock", "start": 209.06, "dur": 9.72, "kind": "John Harrison (his real portrait) in his workshop, and his first sea clock", "line": "His name was John Harrison, and he had taught himself to make clocks. In 1735, he finished his first sea clock.", "clip": "v2/clips/v2-2-2.mp4", "poster": "v2/posters/v2-2-2.jpg"}, {"id": "v2-2-3", "n": 20, "sec": "c2", "secTitle": "Chapter 2: The Clock", "start": 218.78, "dur": 9.27, "kind": "Noon comes to the east first", "line": "So how can a clock tell you where you are? The sun reaches the east first, so the further west you go, the later noon comes.", "clip": "v2/clips/v2-2-3.mp4", "poster": "v2/posters/v2-2-3.jpg"}, {"id": "v2-2-4", "n": 21, "sec": "c2", "secTitle": "Chapter 2: The Clock", "start": 228.05, "dur": 8.97, "kind": "A clock that keeps home time goes along to sea", "line": "Take a clock that keeps the time at home. At sea, wait until the sun is at its highest. That is noon where you are.", "clip": "v2/clips/v2-2-4.mp4", "poster": "v2/posters/v2-2-4.jpg"}, {"id": "v2-2-5", "n": 22, "sec": "c2", "secTitle": "Chapter 2: The Clock", "start": 237.02, "dur": 13.2, "kind": "Three hours behind home is an eighth of the way round the world", "line": "Now look at the clock. If it says three in the afternoon, you are three hours behind home. Three hours out of twenty-four is an eighth of a full turn, so you are an eighth of the way around the world.", "clip": "v2/clips/v2-2-5.mp4", "poster": "v2/posters/v2-2-5.jpg"}, {"id": "v2-2-6", "n": 23, "sec": "c2", "secTitle": "Chapter 2: The Clock", "start": 250.22, "dur": 6.54, "kind": "One minute wrong: 17 miles off", "line": "But it has to be a very good clock. One minute wrong can put you seventeen miles off.", "clip": "v2/clips/v2-2-6.mp4", "poster": "v2/posters/v2-2-6.jpg"}, {"id": "v2-2-7", "n": 24, "sec": "c2", "secTitle": "Chapter 2: The Clock", "start": 256.76, "dur": 9.48, "kind": "A pendulum loses the beat on a rolling ship; Harrison's springs keep it", "line": "And the best clocks of the day had a pendulum, which cannot keep good time on a ship that rolls. Harrison's had springs instead.", "clip": "v2/clips/v2-2-7.mp4", "poster": "v2/posters/v2-2-7.jpg"}, {"id": "v2-2-8", "n": 25, "sec": "c2", "secTitle": "Chapter 2: The Clock", "start": 266.24, "dur": 7.76, "kind": "1759: the fourth sea clock, a big pocket watch", "line": "Harrison kept building. His fourth sea clock, finished in 1759, looked like a big pocket watch.", "clip": "v2/clips/v2-2-8.mp4", "poster": "v2/posters/v2-2-8.jpg"}, {"id": "v2-2-9", "n": 26, "sec": "c2", "secTitle": "Chapter 2: The Clock", "start": 274.0, "dur": 16.65, "kind": "The proof: 47 days to Barbados, 39 seconds off. The circle shrinks from 100 miles to 10", "line": "In 1764, it was tested on a voyage to Barbados. After forty-seven days at sea, it was only thirty-nine seconds off. That is about ten miles, three times better than the prize had asked for. A hundred miles had become ten.", "clip": "v2/clips/v2-2-9.mp4", "poster": "v2/posters/v2-2-9.jpg"}, {"id": "v2-2-10", "n": 27, "sec": "c2", "secTitle": "Chapter 2: The Clock", "start": 290.65, "dur": 10.28, "kind": "A cloudy sky: the watch alone is not enough", "line": "But the watch only helps if you can also see the sun or a star. What do you do when there is nothing in the sky but cloud?", "clip": "v2/clips/v2-2-10.mp4", "poster": "v2/posters/v2-2-10.jpg"}, {"id": "v2-3-1", "n": 28, "sec": "c3", "secTitle": "Chapter 3: The Radio", "start": 300.93, "dur": 3.81, "kind": "Card 3 opens to the full picture", "line": "Chapter three, the radio.", "clip": "v2/clips/v2-3-1.mp4", "poster": "v2/posters/v2-3-1.jpg"}, {"id": "v2-3-2", "n": 29, "sec": "c3", "secTitle": "Chapter 3: The Radio", "start": 304.74, "dur": 9.78, "kind": "1910: the Eiffel Tower sends out the time by radio", "line": "In 1910, the Eiffel Tower started to send out the time by radio. Any clock slips a little on a long trip.", "clip": "v2/clips/v2-3-2.mp4", "poster": "v2/posters/v2-3-2.jpg"}, {"id": "v2-3-3", "n": 30, "sec": "c3", "secTitle": "Chapter 3: The Radio", "start": 314.52, "dur": 11.45, "kind": "A ship far out at sea sets its clock again. But where is it?", "line": "Now a ship could hear the right time far out at sea, under any cloud, and set its clock again. But to find its place, the crew still had to see the sun or a star.", "clip": "v2/clips/v2-3-3.mp4", "poster": "v2/posters/v2-3-3.jpg"}, {"id": "v2-3-4", "n": 31, "sec": "c3", "secTitle": "Chapter 3: The Radio", "start": 325.97, "dur": 4.21, "kind": "A radio signal can also say how far it has come", "line": "A radio signal can also tell you how far it has come.", "clip": "v2/clips/v2-3-4.mp4", "poster": "v2/posters/v2-3-4.jpg"}, {"id": "v2-3-5", "n": 32, "sec": "c3", "secTitle": "Chapter 3: The Radio", "start": 330.18, "dur": 10.15, "kind": "Lightning, five seconds, thunder: a mile away", "line": "It works like a thunderstorm. You see the lightning, you count the seconds, and then you hear the thunder. Five seconds is about a mile.", "clip": "v2/clips/v2-3-5.mp4", "poster": "v2/posters/v2-3-5.jpg"}, {"id": "v2-3-6", "n": 33, "sec": "c3", "secTitle": "Chapter 3: The Radio", "start": 340.33, "dur": 12.23, "kind": "Radio: 1,000 feet in a millionth of a second", "line": "A radio signal is the same, only much faster: it travels about a thousand feet in a millionth of a second. If you can measure how late it is, you know how far it has come.", "clip": "v2/clips/v2-3-6.mp4", "poster": "v2/posters/v2-3-6.jpg"}, {"id": "v2-3-7", "n": 34, "sec": "c3", "secTitle": "Chapter 3: The Radio", "start": 352.56, "dur": 14.78, "kind": "LORAN: two stations send at the same moment, and one signal arrives later", "line": "In the Second World War, engineers at MIT, near Boston, built a system on that idea, called LORAN. Two stations on the coast sent out signals. On the ship, one arrived a little later than the other.", "clip": "v2/clips/v2-3-7.mp4", "poster": "v2/posters/v2-3-7.jpg"}, {"id": "v2-3-8", "n": 35, "sec": "c3", "secTitle": "Chapter 3: The Radio", "start": 367.34, "dur": 10.98, "kind": "The gap gives one curved line on the map; a second pair crosses it", "line": "Only one curved line on the map fits that gap, so the ship was somewhere on it. A second pair of stations gave a second line. The ship was where the two lines crossed.", "clip": "v2/clips/v2-3-8.mp4", "poster": "v2/posters/v2-3-8.jpg"}, {"id": "v2-3-9", "n": 36, "sec": "c3", "secTitle": "Chapter 3: The Radio", "start": 378.32, "dur": 6.9, "kind": "Any weather, by day and by night, within a few miles", "line": "It worked in any weather, by day and by night, and it put a ship within a few miles.", "clip": "v2/clips/v2-3-9.mp4", "poster": "v2/posters/v2-3-9.jpg"}, {"id": "v2-3-10", "n": 37, "sec": "c3", "secTitle": "Chapter 3: The Radio", "start": 385.22, "dur": 10.65, "kind": "About 70 stations, a third of the Earth", "line": "By the end of the war, about seventy stations covered almost a third of the Earth at night. But a station has to stand on land, and most of the Earth is water.", "clip": "v2/clips/v2-3-10.mp4", "poster": "v2/posters/v2-3-10.jpg"}, {"id": "v2-3-11", "n": 38, "sec": "c3", "secTitle": "Chapter 3: The Radio", "start": 395.87, "dur": 6.53, "kind": "Where do you put a station so that the whole world can hear it?", "line": "Where do you put a station so that the whole world can hear it?", "clip": "v2/clips/v2-3-11.mp4", "poster": "v2/posters/v2-3-11.jpg"}, {"id": "v2-4-1", "n": 39, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 402.4, "dur": 4.25, "kind": "Card 4 opens to the full picture", "line": "Chapter four, the satellite.", "clip": "v2/clips/v2-4-1.mp4", "poster": "v2/posters/v2-4-1.jpg"}, {"id": "v2-4-2", "n": 40, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 406.65, "dur": 8.9, "kind": "October 1957: Sputnik goes up, and it beeps", "line": "In October 1957, the Soviet Union put the first satellite into space. It was called Sputnik, and it beeped.", "clip": "v2/clips/v2-4-2.mp4", "poster": "v2/posters/v2-4-2.jpg"}, {"id": "v2-4-3", "n": 41, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 415.55, "dur": 8.0, "kind": "The next Monday, over lunch in Maryland", "line": "The next Monday, at a laboratory in Maryland, people were talking about it over lunch. But nobody there had tried to listen to it.", "clip": "v2/clips/v2-4-3.mp4", "poster": "v2/posters/v2-4-3.jpg"}, {"id": "v2-4-4", "n": 42, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 423.55, "dur": 9.77, "kind": "Guier and Weiffenbach, a good radio and two feet of wire", "line": "So two physicists did. William Guier and George Weiffenbach had a good radio, and two feet of wire was enough to catch the beep.", "clip": "v2/clips/v2-4-4.mp4", "poster": "v2/posters/v2-4-4.jpg"}, {"id": "v2-4-5", "n": 43, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 433.32, "dur": 7.44, "kind": "Sputnik flies over: you hear the beep fall as it passes. No music here", "line": "While Sputnik came towards them, the beep sounded a little higher. When it flew away, it sounded a little lower.", "clip": "v2/clips/v2-4-5.mp4", "poster": "v2/posters/v2-4-5.jpg"}, {"id": "v2-4-6", "n": 44, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 440.76, "dur": 3.18, "kind": "The same thing with a fire engine", "line": "You hear the same thing when a fire engine goes past you.", "clip": "v2/clips/v2-4-6.mp4", "poster": "v2/posters/v2-4-6.jpg"}, {"id": "v2-4-7", "n": 45, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 443.94, "dur": 3.4, "kind": "The closer it passes, the more suddenly the sound drops", "line": "The closer it passes, the more suddenly the sound drops.", "clip": "v2/clips/v2-4-7.mp4", "poster": "v2/posters/v2-4-7.jpg"}, {"id": "v2-4-8", "n": 46, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 447.34, "dur": 5.55, "kind": "From that drop, the whole path round the Earth", "line": "From that drop alone, they worked out Sputnik's whole path around the Earth.", "clip": "v2/clips/v2-4-8.mp4", "poster": "v2/posters/v2-4-8.jpg"}, {"id": "v2-4-9", "n": 47, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 452.89, "dur": 5.06, "kind": "March 1958: the boss asks them to close the door", "line": "The next March, their boss called them in and asked them to close the door.", "clip": "v2/clips/v2-4-9.mp4", "poster": "v2/posters/v2-4-9.jpg"}, {"id": "v2-4-10", "n": 48, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 457.95, "dur": 11.64, "kind": "The drawing turns round: from the satellite to you", "line": "They knew where they were, and they had found the satellite. Could they do it the other way round? If you know where the satellite is, can you find out where you are?", "clip": "v2/clips/v2-4-10.mp4", "poster": "v2/posters/v2-4-10.jpg"}, {"id": "v2-4-11", "n": 49, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 469.59, "dur": 9.92, "kind": "A missile submarine has to know where it is without giving itself away", "line": "They could. And the Navy needed exactly that for its missile submarines, which had to know where they were without giving themselves away.", "clip": "v2/clips/v2-4-11.mp4", "poster": "v2/posters/v2-4-11.jpg"}, {"id": "v2-4-12", "n": 50, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 479.51, "dur": 10.77, "kind": "1964: the Navy's own satellites, Transit: within 600 feet", "line": "By 1964, the Navy had its own satellites for it, called Transit. A submarine only had to listen, and it knew its place to within about six hundred feet.", "clip": "v2/clips/v2-4-12.mp4", "poster": "v2/posters/v2-4-12.jpg"}, {"id": "v2-4-13", "n": 51, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 490.28, "dur": 8.96, "kind": "A ship can wait for a satellite; a plane cannot", "line": "But you could wait an hour or more for a satellite to come over. A ship can wait that long. A plane cannot.", "clip": "v2/clips/v2-4-13.mp4", "poster": "v2/posters/v2-4-13.jpg"}, {"id": "v2-4-14", "n": 52, "sec": "c4", "secTitle": "Chapter 4: The Satellite", "start": 499.24, "dur": 5.33, "kind": "At any moment, anywhere", "line": "What would it take to know where you are at any moment, anywhere?", "clip": "v2/clips/v2-4-14.mp4", "poster": "v2/posters/v2-4-14.jpg"}, {"id": "v2-5-1", "n": 53, "sec": "c5", "secTitle": "Chapter 5: The Dot", "start": 504.57, "dur": 4.03, "kind": "Card 5 opens to the full picture", "line": "Chapter five, the dot.", "clip": "v2/clips/v2-5-1.mp4", "poster": "v2/posters/v2-5-1.jpg"}, {"id": "v2-5-2", "n": 54, "sec": "c5", "secTitle": "Chapter 5: The Dot", "start": 508.6, "dur": 15.58, "kind": "1973: the question marks turn into dots. Today, about 30 satellites", "line": "In 1973, the American military got the go-ahead for a system where you do not have to wait: GPS. Today it has about thirty satellites, so high up that at least four are above you almost anywhere on Earth.", "clip": "v2/clips/v2-5-2.mp4", "poster": "v2/posters/v2-5-2.jpg"}, {"id": "v2-5-3", "n": 55, "sec": "c5", "secTitle": "Chapter 5: The Dot", "start": 524.18, "dur": 8.16, "kind": "Time runs slightly faster up there, so the clocks are set slightly slow before launch", "line": "Each satellite carries a very good clock. Time runs slightly faster up there, so the clocks are set slightly slow before launch.", "clip": "v2/clips/v2-5-3.mp4", "poster": "v2/posters/v2-5-3.jpg"}, {"id": "v2-5-4", "n": 56, "sec": "c5", "secTitle": "Chapter 5: The Dot", "start": 532.34, "dur": 7.76, "kind": "Each satellite sends two things: where it is, and what time it is", "line": "And each satellite sends the same two things, over and over: where it is, and what time it is.", "clip": "v2/clips/v2-5-4.mp4", "poster": "v2/posters/v2-5-4.jpg"}, {"id": "v2-5-5", "n": 57, "sec": "c5", "secTitle": "Chapter 5: The Dot", "start": 540.1, "dur": 16.45, "kind": "A fifteenth of a second on the way: how late it is tells you how far away it is", "line": "The signal takes about a fifteenth of a second to come down. That is less than the blink of an eye. But it means that the time in the signal is always a little late, like thunder. How late it is tells your phone how far away that satellite is.", "clip": "v2/clips/v2-5-5.mp4", "poster": "v2/posters/v2-5-5.jpg"}, {"id": "v2-5-6", "n": 58, "sec": "c5", "secTitle": "Chapter 5: The Dot", "start": 556.55, "dur": 8.84, "kind": "One satellite, a circle. Two, two places. Three, one place", "line": "On the map, one satellite puts you somewhere on a circle. A second one leaves two places. A third one leaves one.", "clip": "v2/clips/v2-5-6.mp4", "poster": "v2/posters/v2-5-6.jpg"}, {"id": "v2-5-7", "n": 59, "sec": "c5", "secTitle": "Chapter 5: The Dot", "start": 565.39, "dur": 13.87, "kind": "But the phone's clock is a cheap one, and every circle is wrong", "line": "But that only works if your phone knows the exact time, and the clock in your phone is a cheap one. If it is a thousandth of a second wrong, every distance is a hundred and eighty-six miles wrong. The circles miss each other.", "clip": "v2/clips/v2-5-7.mp4", "poster": "v2/posters/v2-5-7.jpg"}, {"id": "v2-5-8", "n": 60, "sec": "c5", "secTitle": "Chapter 5: The Dot", "start": 579.26, "dur": 11.34, "kind": "The phone moves its own clock until the circles meet in one point", "line": "So the phone moves its own clock, forward or back. The circles grow or shrink with it, until they all meet in one point. That point is you.", "clip": "v2/clips/v2-5-8.mp4", "poster": "v2/posters/v2-5-8.jpg"}, {"id": "v2-5-9", "n": 61, "sec": "c5", "secTitle": "Chapter 5: The Dot", "start": 590.6, "dur": 17.59, "kind": "The map is flat, the world is not: four things to find, four satellites", "line": "The map is flat, but the world is not. So your phone has four things to find: how far north, how far east, how high up, and the exact time. Four things, so it takes four satellites.", "clip": "v2/clips/v2-5-9.mp4", "poster": "v2/posters/v2-5-9.jpg"}, {"id": "v2-5-10", "n": 62, "sec": "c5", "secTitle": "Chapter 5: The Dot", "start": 608.19, "dur": 6.79, "kind": "Four satellites now, not five: nobody up there has seen you. No music here", "line": "Nobody up there has seen you. Your phone found the dot by itself, just by listening.", "clip": "v2/clips/v2-5-10.mp4", "poster": "v2/posters/v2-5-10.jpg"}, {"id": "v2-5-11", "n": 63, "sec": "c5", "secTitle": "Chapter 5: The Dot", "start": 614.98, "dur": 12.27, "kind": "The public signal, made worse on purpose until 2 May 2000", "line": "Until the year 2000, the American government made the public signal worse on purpose, for security reasons. Just after midnight on the second of May, it stopped.", "clip": "v2/clips/v2-5-11.mp4", "poster": "v2/posters/v2-5-11.jpg"}, {"id": "v2-5-12", "n": 64, "sec": "c5", "secTitle": "Chapter 5: The Dot", "start": 627.25, "dur": 9.51, "kind": "300 feet, 60 feet, and today 16", "line": "The dot shrank from about the size of a football field to about sixty feet. Today, on a phone, it is usually about sixteen.", "clip": "v2/clips/v2-5-12.mp4", "poster": "v2/posters/v2-5-12.jpg"}, {"id": "v2-5-13", "n": 65, "sec": "c5", "secTitle": "Chapter 5: The Dot", "start": 636.76, "dur": 5.41, "kind": "The city: so why does it matter to know exactly where you are?", "line": "So why does it matter to know exactly where you are?", "clip": "v2/clips/v2-5-13.mp4", "poster": "v2/posters/v2-5-13.jpg"}, {"id": "v2-6-1", "n": 66, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 642.17, "dur": 6.55, "kind": "A 911 call: the phone passes the dot on", "line": "When you call nine one one, your phone passes the dot on, and the ambulance can find you.", "clip": "v2/clips/v2-6-1.mp4", "poster": "v2/posters/v2-6-1.jpg"}, {"id": "v2-6-2", "n": 67, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 648.72, "dur": 8.65, "kind": "A plane follows the dot down through the clouds, to 200 feet", "line": "In bad weather, with some help from the ground, a plane can follow GPS down through the clouds to two hundred feet above the runway.", "clip": "v2/clips/v2-6-2.mp4", "poster": "v2/posters/v2-6-2.jpg"}, {"id": "v2-6-3", "n": 68, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 657.37, "dur": 7.68, "kind": "Phone networks, banks and power grids run on the satellites' time", "line": "The satellites also give out the time. Phone networks, banks and power grids set their clocks by it.", "clip": "v2/clips/v2-6-3.mp4", "poster": "v2/posters/v2-6-3.jpg"}, {"id": "v2-6-4", "n": 69, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 665.05, "dur": 6.83, "kind": "The dot gets smaller. 16 feet: which house you are at", "line": "What do you gain when the dot gets smaller? At sixteen feet, your phone knows which house you are at.", "clip": "v2/clips/v2-6-4.mp4", "poster": "v2/posters/v2-6-4.jpg"}, {"id": "v2-6-5", "n": 70, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 671.88, "dur": 3.76, "kind": "3 feet: right to the door", "line": "At three feet, it could lead a blind person right to the door.", "clip": "v2/clips/v2-6-5.mp4", "poster": "v2/posters/v2-6-5.jpg"}, {"id": "v2-6-6", "n": 71, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 675.64, "dur": 12.22, "kind": "Moved up: it may shrink to inches. October 2026: Xona, of California, sends up six low satellites", "line": "And now it may shrink to inches. In October 2026, a California company called Xona sent up six navigation satellites that fly much lower than GPS.", "clip": "v2/clips/v2-6-6.mp4", "poster": "v2/posters/v2-6-6.jpg"}, {"id": "v2-6-7", "n": 72, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 687.86, "dur": 9.74, "kind": "What the company says, then: no phone uses them yet, today it is still 16 feet", "line": "The company says that their signal is up to a hundred times stronger, works indoors, and can shrink the dot to an inch or two. No phone uses them yet.", "clip": "v2/clips/v2-6-7.mp4", "poster": "v2/posters/v2-6-7.jpg"}, {"id": "v2-6-8", "n": 73, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 697.6, "dur": 4.49, "kind": "With a dot that small, a car knows where it is in its lane", "line": "With a dot that small, a car could tell where it is in its lane.", "clip": "v2/clips/v2-6-8.mp4", "poster": "v2/posters/v2-6-8.jpg"}, {"id": "v2-6-9", "n": 74, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 702.09, "dur": 10.43, "kind": "Some machines already have one: the tractor, and the station that corrects it", "line": "Some machines already have one. A station on the ground nearby tells them how far off the signal is. In America, tractors steer by it to within an inch or two.", "clip": "v2/clips/v2-6-9.mp4", "poster": "v2/posters/v2-6-9.jpg"}, {"id": "v2-6-10", "n": 75, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 712.52, "dur": 7.4, "kind": "Alaska: the snowplow driver sees the lane on a screen", "line": "In Alaska, when the snow blows so hard that a snowplow driver cannot see the road, a screen shows where the lane is.", "clip": "v2/clips/v2-6-10.mp4", "poster": "v2/posters/v2-6-10.jpg"}, {"id": "v2-6-11", "n": 76, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 719.92, "dur": 8.8, "kind": "The ground itself moves: California, two inches a year", "line": "You can even watch the ground move. In California, two huge pieces of ground slide past each other by up to two inches a year.", "clip": "v2/clips/v2-6-11.mp4", "poster": "v2/posters/v2-6-11.jpg"}, {"id": "v2-6-12", "n": 77, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 728.72, "dur": 4.88, "kind": "GPS stations see it move and help to warn people", "line": "GPS stations see it happen, and they now help to warn people when an earthquake starts.", "clip": "v2/clips/v2-6-12.mp4", "poster": "v2/posters/v2-6-12.jpg"}, {"id": "v2-6-13", "n": 78, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 733.6, "dur": 7.11, "kind": "What the new satellites could bring to your phone: the way to your gate", "line": "The new satellites could bring a dot like that to your phone. It could lead you to your gate inside an airport,", "clip": "v2/clips/v2-6-13.mp4", "poster": "v2/posters/v2-6-13.jpg"}, {"id": "v2-6-14", "n": 79, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 740.71, "dur": 3.39, "kind": "Or an ambulance crew, to the right door", "line": "or an ambulance crew to the right door.", "clip": "v2/clips/v2-6-14.mp4", "poster": "v2/posters/v2-6-14.jpg"}, {"id": "v2-6-15", "n": 80, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 744.1, "dur": 3.67, "kind": "The dot leaves the Earth", "line": "And the dot has already left the Earth.", "clip": "v2/clips/v2-6-15.mp4", "poster": "v2/posters/v2-6-15.jpg"}, {"id": "v2-6-16", "n": 81, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 747.77, "dur": 12.66, "kind": "March 2025: a lander on the Moon listens for the same satellites and hears four", "line": "In March 2025, a lander on the Moon listened for the same satellites as your phone, from two hundred and twenty-five thousand miles away. It picked up four. Four was enough.", "clip": "v2/clips/v2-6-16.mp4", "poster": "v2/posters/v2-6-16.jpg"}, {"id": "v2-6-17", "n": 82, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 760.43, "dur": 5.86, "kind": "The first dot on the Moon", "line": "For the first time, something on the Moon found its place the way your phone does.", "clip": "v2/clips/v2-6-17.mp4", "poster": "v2/posters/v2-6-17.jpg"}, {"id": "v2-6-18", "n": 83, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 766.29, "dur": 8.13, "kind": "The sailor and his one star, and the dot on the Moon", "line": "Three hundred years ago, a sailor looked up at one star. Now there is a dot on the Moon.", "clip": "v2/clips/v2-6-18.mp4", "poster": "v2/posters/v2-6-18.jpg"}, {"id": "v2-6-19", "n": 84, "sec": "c6", "secTitle": "The end: what a smaller dot can do", "start": 774.42, "dur": 18.35, "kind": "New: the dot comes to us and opens into our logo. Twice a week, follow, subscribe", "line": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more.", "clip": "v2/clips/v2-6-19.mp4", "poster": "v2/posters/v2-6-19.jpg"}], "collection": "notes-v2", "prev": "notes-v1"};
+const prevBy = {};       // this version's shot id -> earlier notes that point at it
+const $ = (s, el = document) => el.querySelector(s);
+const tc = t => { const m = Math.floor(t / 60), s = t - m * 60; return m + ":" + s.toFixed(1).padStart(4, "0"); };
+const docs = {};          // shot id -> stored doc body
+const rowsById = {};
+let db = null, canWrite = true, filter = "all", dictating = false;
+function pauseAll() { document.querySelectorAll("video").forEach(v => v.pause()); }
+
+document.title = DATA.title + " review";
+$("#h1").innerHTML = "";
+$("#h1").append(DATA.title + " ", Object.assign(document.createElement("em"), { textContent: "clip review" }));
+const meta = $("#meta");
+meta.append(`${DATA.shots.length} shots · ${tc(DATA.total)} · type a note beside any clip; it saves by itself`);
+if (DATA.drive) { const a = document.createElement("a"); a.href = DATA.drive; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Full video on Google Drive"; meta.append(a); }
+
+function status(msg, bad) { const s = $("#status"); s.textContent = msg; s.classList.toggle("bad", !!bad); }
+
+let lastSec = null;
+const list = $("#list");
+DATA.shots.forEach((s, i) => {
+  if (s.sec !== lastSec) {
+    lastSec = s.sec;
+    const h = document.createElement("h2"); h.className = "sec";
+    h.append(s.secTitle);
+    list.append(h);
+  }
+  const row = document.createElement("article"); row.className = "shot"; row.id = s.id;
+  row.innerHTML = `
+    <div class="clip">
+      <video controls preload="none" playsinline poster="${s.poster}" src="${s.clip}"></video>
+      <div class="tag"><span class="id"></span><span class="tc"></span><span class="kind"></span></div>
+      <p class="line"></p>
+    </div>
+    <div class="note">
+      <textarea id="note-${s.id}" placeholder="What should change in this shot? Script, image, marks, motion, sound, timing…"></textarea>
+      <div class="foot"><span class="saved"></span><span class="state"></span><button type="button" class="mic" hidden>Dictate</button></div>
+      <p class="partial" hidden></p>
+      <ul class="files"></ul>
+      <div class="acts">
+        <button type="button" class="att" hidden>Attach files</button>
+        <input type="file" class="pick" multiple hidden>
+        <button type="button" class="send">Send to Claude</button>
+        <span class="sent"></span>
+      </div>
+      <p class="reply" hidden></p>
+      <details class="hist" hidden><summary></summary><div class="hlist"></div></details>
+    </div>`;
+  $(".id", row).textContent = "Shot " + s.n + " · " + s.id;
+  $(".tc", row).textContent = tc(s.start) + " – " + tc(s.start + s.dur);
+  $(".kind", row).textContent = s.kind;
+  $(".line", row).textContent = s.line;
+  const ta = $("textarea", row);
+  let timer = null;
+  ta.addEventListener("focus", pauseAll);
+  ta.addEventListener("input", () => { $(".saved", row).textContent = "typing…"; clearTimeout(timer); timer = setTimeout(() => save(s, row), 1200); });
+  ta.addEventListener("blur", () => { if (timer) { clearTimeout(timer); timer = null; save(s, row); } });
+  $(".att", row).addEventListener("click", () => $(".pick", row).click());
+  $(".pick", row).addEventListener("change", e => { attach(s, row, [...e.target.files]); e.target.value = ""; });
+  $(".send", row).addEventListener("click", () => { clearTimeout(timer); timer = null; send(s, row); });
+  const v = $("video", row);
+  v.addEventListener("play", () => { document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); }); document.querySelectorAll(".shot.playing").forEach(r => r.classList.remove("playing")); row.classList.add("playing"); });
+  v.addEventListener("ended", () => {
+    row.classList.remove("playing");
+    // Reason: never move on while a note is being typed or dictated.
+    if (!$("#auto").checked || (document.activeElement && document.activeElement.tagName === "TEXTAREA") || dictating) return;
+    let j = i + 1; while (j < DATA.shots.length && rowsById[DATA.shots[j].id].hidden) j++;
+    if (j >= DATA.shots.length) return;
+    const next = rowsById[DATA.shots[j].id];
+    next.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    $("video", next).play().catch(() => {});
+  });
+  rowsById[s.id] = row;
+  list.append(row);
+});
+
+
+const pending = {}, inflight = {};
+async function save(s, row) {
+  if (!db || !canWrite) { $(".saved", row).textContent = db ? "read-only" : "not saved: notes store unavailable"; return; }
+  const body = { shot: s.id, n: s.n, tc: tc(s.start), text: $("textarea", row).value };
+  const old = docs[s.id];
+  if (old && old.text === body.text) { $(".saved", row).textContent = old.updatedAt ? "saved" : ""; return; }
+  if (inflight[s.id]) { pending[s.id] = true; return; }
+  inflight[s.id] = true;
+  body.updatedAt = new Date().toISOString();
+  body.status = (body.text.trim() || (old && old.files && old.files.length)) ? (old && old.status === "done" && old.text === body.text ? "done" : "open") : "empty";
+  $(".saved", row).textContent = "saving…";
+  try {
+    const ref = db.collection(DATA.collection || "notes").doc(s.id);
+    if (old) await ref.update(body); else await ref.set(body);
+    docs[s.id] = { ...(old || {}), ...body };
+    $(".saved", row).textContent = "saved " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    paint(s.id);
+  } catch (e) {
+    if (e && e.code === "invalid_argument" && !old) { canWrite = false; status("You can read these notes but not write them.", true); }
+    $(".saved", row).textContent = "not saved (" + (e && e.code || "error") + ")";
+  } finally {
+    inflight[s.id] = false;
+    if (pending[s.id]) { pending[s.id] = false; save(s, row); }
+  }
+}
+
+// Write some fields of a shot's note (attachments, the sent mark) without touching the rest.
+async function patch(s, fields) {
+  const old = docs[s.id];
+  const ref = db.collection(DATA.collection || "notes").doc(s.id);
+  const body = { ...fields, updatedAt: new Date().toISOString() };
+  if (old) await ref.update(body); else await ref.set({ shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open", ...body });
+  docs[s.id] = { ...(old || {}), ...(old ? {} : { shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open" }), ...body };
+  paint(s.id);
+}
+
+// ---- Attachments: reference images, videos or other files, stored with the artifact, listed on the note ----
+let assets = null;
+async function attach(s, row, files) {
+  if (!assets || !db || !canWrite || !files.length) return;
+  const sent = $(".sent", row);
+  const list = [...((docs[s.id] && docs[s.id].files) || [])];
+  for (const f of files) {
+    sent.textContent = "uploading " + f.name + "…";
+    try {
+      const a = await assets.upload(f);
+      list.push({ id: a.id, name: f.name, type: a.contentType || f.type || "", size: a.sizeBytes || f.size });
+    } catch (e) {
+      sent.textContent = f.name + ": not uploaded (" + ((e && e.message) || (e && e.code) || "error") + ")";
+      continue;
+    }
+    try { await patch(s, { files: list }); sent.textContent = "attached " + f.name; }
+    catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; }
+  }
+}
+async function detach(s, fileId) {
+  const list = ((docs[s.id] && docs[s.id].files) || []).filter(f => f.id !== fileId);
+  try { await patch(s, { files: list }); } catch {}
+}
+function paintFiles(id) {
+  const row = rowsById[id], ul = $(".files", row), fs = (docs[id] && docs[id].files) || [];
+  ul.innerHTML = "";
+  fs.forEach(f => {
+    const li = document.createElement("li"), url = "/_blob/" + encodeURIComponent(f.id);
+    if (/^image\//.test(f.type)) li.append(Object.assign(document.createElement("img"), { src: url, alt: "" }));
+    else if (/^video\//.test(f.type)) li.append(Object.assign(document.createElement("video"), { src: url, muted: true, preload: "metadata" }));
+    const a = Object.assign(document.createElement("a"), { href: url, target: "_blank", rel: "noopener", textContent: f.name || f.id });
+    const x = Object.assign(document.createElement("button"), { type: "button", className: "x", textContent: "Remove" });
+    x.setAttribute("aria-label", "Remove " + (f.name || "file"));
+    x.addEventListener("click", () => detach(DATA.shots.find(s => s.id === id), f.id));
+    li.append(a, x); ul.append(li);
+  });
+}
+
+// ---- Send to Claude: saves the note, marks it sent, and pings the Claude session through the comment channel ----
+let comments = null;
+async function send(s, row) {
+  const sent = $(".sent", row), btn = $(".send", row);
+  const text = $("textarea", row).value.trim(), fs = (docs[s.id] && docs[s.id].files) || [];
+  if (!text && !fs.length) { sent.textContent = "write a note or attach a file first"; return; }
+  if (!db || !canWrite) { sent.textContent = "not sent: notes store unavailable"; return; }
+  btn.disabled = true; sent.textContent = "sending…";
+  try {
+    await save(s, row);
+    await patch(s, { sentAt: new Date().toISOString(), status: "open" });
+  } catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; btn.disabled = false; return; }
+  let pinged = false;
+  try {
+    if (comments && (await comments.canSendToClaude()) === "available") {
+      const msg = "Review note for shot " + s.n + " (" + s.id + ", " + tc(s.start) + "), saved in " + (DATA.collection || "notes") + "/" + s.id +
+        (fs.length ? " with " + fs.length + " attachment" + (fs.length > 1 ? "s" : "") : "") + ":\n" + text.slice(0, 3000);
+      await comments.sendToClaude({ anchor: await comments.anchorFor(row), text: msg });
+      pinged = true;
+    }
+  } catch {}
+  sent.textContent = pinged ? "sent: Claude is starting on it" : "saved as sent; Claude will pick it up at the next check";
+  btn.disabled = false;
+}
+
+function paint(id) {
+  const row = rowsById[id], d = docs[id];
+  if (!row) return;
+  const ta = $("textarea", row);
+  if (d && document.activeElement !== ta && !inflight[id]) {
+    ta.value = d.text || "";
+  }
+  const st = $(".state", row);
+  st.textContent = ""; st.className = "state";
+  if (d && hasNote(id) && (d.status === "open" || d.status === "done" || d.status === "working")) {
+    st.textContent = d.status === "done" ? "done" : d.status === "working" ? "Claude working" : d.sentAt ? "sent" : "open";
+    st.className = "state pill " + d.status;
+  }
+  paintFiles(id);
+  const rep = $(".reply", row);
+  if (d && d.reply) { rep.hidden = false; rep.innerHTML = ""; rep.append(Object.assign(document.createElement("b"), { textContent: "Claude: " }), d.reply); } else rep.hidden = true;
+  // the changed shot, when Claude has rendered one: an asset id in `preview`
+  let pv = $(".pv", row);
+  if (d && d.preview) {
+    const src = "/_blob/" + encodeURIComponent(d.preview);
+    if (!pv) { pv = Object.assign(document.createElement("video"), { className: "pv", controls: true, preload: "metadata", playsInline: true }); rep.after(pv); }
+    if (pv.getAttribute("src") !== src) pv.src = src;
+  } else if (pv) pv.remove();
+  applyFilter();
+}
+
+function hasNote(id) { const d = docs[id]; return d && ((d.text || "").trim() || (d.files && d.files.length)); }
+function applyFilter() {
+  let noted = 0, open = 0;
+  DATA.shots.forEach(s => {
+    const n = hasNote(s.id), o = n && docs[s.id].status !== "done";
+    if (n) noted++; if (o) open++;
+    rowsById[s.id].hidden = filter === "noted" ? !n : filter === "open" ? !o : false;
+  });
+  document.querySelectorAll("h2.sec").forEach(h => {
+    let el = h.nextElementSibling, any = false;
+    while (el && el.tagName !== "H2") { if (!el.hidden) any = true; el = el.nextElementSibling; }
+    h.hidden = !any;
+  });
+  $("#count").innerHTML = "";
+  $("#count").append("Notes: ", Object.assign(document.createElement("b"), { textContent: open + " open" }), " · " + (noted - open) + " done");
+}
+["all", "noted", "open"].forEach(f => $("#f-" + f).addEventListener("click", () => {
+  filter = f; ["all", "noted", "open"].forEach(g => $("#f-" + g).setAttribute("aria-pressed", g === f ? "true" : "false")); applyFilter();
+}));
+applyFilter();
+
+// ---- Dictate button on every box: Claude's own speech-to-text, a fallback for outside dictation tools ----
+(async () => {
+  let dict = null;
+  try { dict = window.claude ? await window.claude.use("dictation") : null; } catch { dict = null; }
+  if (!dict) return;
+  let target = null;   // the row being dictated into
+  document.querySelectorAll(".mic").forEach(b => b.hidden = false);
+  dict.onPartial(({ text }) => { if (!target) return; const p = $(".partial", target); p.hidden = !text; p.textContent = text; });
+  dict.onFinal(({ text }) => {
+    if (!text || !target) return;
+    const ta = $("textarea", target), sep = ta.value && !/\s$/.test(ta.value) ? " " : "";
+    ta.value = ta.value + sep + text.trim();
+    ta.dispatchEvent(new Event("input"));
+    $(".partial", target).hidden = true;
+  });
+  dict.onState(({ state, reason }) => {
+    dictating = state !== "idle";
+    document.querySelectorAll(".mic").forEach(b => { const on = dictating && target && b.closest(".shot") === target; b.textContent = on ? "Stop" : "Dictate"; b.classList.toggle("rec", on); });
+    if (state === "idle") {
+      if (target) { $(".partial", target).hidden = true; $("textarea", target).dispatchEvent(new Event("blur")); }
+      target = null;
+      if (reason === "not_granted" || reason === "unavailable") document.querySelectorAll(".mic").forEach(b => b.hidden = true);
+    }
+  });
+  document.querySelectorAll(".mic").forEach(b => b.addEventListener("click", () => {
+    if (dictating) { dict.stop().catch(() => {}); return; }
+    pauseAll(); target = b.closest(".shot");
+    dict.start().catch(() => {});
+  }));
+})();
+
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) { status("Notes store unavailable here: open this page on claude.ai, signed in, to save notes.", true); return; }
+  const loading = setTimeout(() => status("Notes store not answering yet; notes typed now may not save.", true), 10000);
+  db.collection(DATA.collection || "notes").onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(loading); status("Notes save automatically"); }
+    snap.docChanges().forEach(ch => {
+      if (ch.type === "removed") delete docs[ch.doc.id]; else docs[ch.doc.id] = ch.doc.data();
+      paint(ch.doc.id);
+    });
+  }, e => { clearTimeout(loading); status("Notes store stopped (" + e.code + "). Reload the page.", true); });
+  // Earlier round's notes sit under the shot they now belong to, folded: a note's `next` lists this version's shot ids.
+  if (DATA.prev) db.collection(DATA.prev).onSnapshot(snap => {
+    Object.keys(prevBy).forEach(k => delete prevBy[k]);
+    snap.docs.map(d => d.data()).filter(d => (d.text || "").trim()).forEach(d => {
+      (Array.isArray(d.next) && d.next.length ? d.next : [d.shot]).forEach(id => { if (rowsById[id]) (prevBy[id] = prevBy[id] || []).push(d); });
+    });
+    DATA.shots.forEach(s => {
+      const box = $(".hist", rowsById[s.id]), ps = prevBy[s.id] || [];
+      box.hidden = ps.length === 0;
+      if (!ps.length) return;
+      const done = ps.filter(d => d.status === "done").length;
+      $("summary", box).textContent = "Last round: " + ps.length + (ps.length === 1 ? " note" : " notes") + " · " + (done === ps.length ? "all changed" : (ps.length - done) + " still open");
+      const hl = $(".hlist", box); hl.innerHTML = "";
+      ps.sort((x, y) => (x.n || 0) - (y.n || 0)).forEach(d => {
+        const w = document.createElement("div"); w.className = "h";
+        const q = document.createElement("p"); q.className = "q";
+        q.append(Object.assign(document.createElement("b"), { textContent: "You said" + (d.n ? " (old shot " + d.n + ")" : "") + ": " }), d.text);
+        const r = document.createElement("p"); r.className = "reply";
+        r.append(Object.assign(document.createElement("b"), { textContent: "What changed: " }), d.reply || "Not changed yet.");
+        w.append(q, r); hl.append(w);
+      });
+    });
+  }, () => {});
+  try {
+    const user = window.claude ? await window.claude.use("user") : null;
+    const w = user && user.can ? await user.can("data.write") : null;
+    if (w === false) { canWrite = false; document.querySelectorAll("textarea, .acts button").forEach(t => t.disabled = true); status("You can read these notes but not write them."); }
+  } catch {}
+  try { assets = window.claude ? await window.claude.use("assets") : null; } catch { assets = null; }
+  if (assets && canWrite) document.querySelectorAll(".att").forEach(b => b.hidden = false);
+  try { comments = window.claude ? await window.claude.use("comments") : null; } catch { comments = null; }
+})();
+</script>
+</body>
+</html>

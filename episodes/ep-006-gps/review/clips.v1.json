@@ -1,0 +1,674 @@
+[
+ {
+  "id": "v1-0-1",
+  "ch": "c0",
+  "start": 0.0,
+  "kind": "A train, a platform, a phone: the blue dot, then 16 feet, one car long",
+  "end": 14.71,
+  "line": "You get off a train in a city you have never seen, and you take out your phone. A blue dot shows you where you are. Under open sky, it is usually right to within sixteen feet, about the length of a car."
+ },
+ {
+  "id": "v1-0-2",
+  "ch": "c0",
+  "start": 14.71,
+  "kind": "The satellites, 12,500 miles up. It is easy to think they look down at you",
+  "end": 28.0,
+  "line": "That dot comes from GPS satellites, twelve and a half thousand miles up. That is about as far as the other side of the world. So it is easy to think that they are looking down at you."
+ },
+ {
+  "id": "v1-0-3",
+  "ch": "c0",
+  "start": 28.0,
+  "kind": "Their eyes shut: they only send, and the phone only listens",
+  "end": 37.4,
+  "line": "They are not. Not one of them knows that your phone is there. The satellites only send, and your phone only listens."
+ },
+ {
+  "id": "v1-0-4",
+  "ch": "c0",
+  "start": 37.4,
+  "kind": "The year runs back three hundred years; four ways to tell the time land one by one",
+  "end": 49.07,
+  "line": "So how does your phone know where it is? It took about three hundred years to get to that dot, and almost every step came from telling the time better."
+ },
+ {
+  "id": "v1-0-5",
+  "ch": "c0",
+  "start": 49.07,
+  "kind": "Five covers; each one opens on its word",
+  "end": 59.9,
+  "line": "The story has five chapters. The star. The clock. The radio. The satellite. And the dot."
+ },
+ {
+  "id": "v1-1-1",
+  "ch": "c1",
+  "start": 59.9,
+  "kind": "Card 1 opens to the full picture",
+  "end": 63.37,
+  "line": "Chapter one, the star."
+ },
+ {
+  "id": "v1-1-2",
+  "ch": "c1",
+  "start": 63.37,
+  "kind": "A ship at night: the whole sky turns round one star",
+  "end": 74.2,
+  "line": "Three hundred years ago, a sailor in the middle of the ocean had the sky to go by. North of the equator, there is one star that helps: the Pole Star."
+ },
+ {
+  "id": "v1-1-3",
+  "ch": "c1",
+  "start": 74.2,
+  "kind": "What a sailor sees at the North Pole, at the equator, and in between",
+  "end": 88.5,
+  "line": "It stands almost directly above the North Pole. At the Pole, it is straight over your head. At the equator, it sits on the horizon. In between, the higher the star, the further north you are."
+ },
+ {
+  "id": "v1-1-4",
+  "ch": "c1",
+  "start": 88.5,
+  "kind": "The Earth turns: a star over Europe is over America a few hours later",
+  "end": 102.62,
+  "line": "But no star tells you how far east or west you are. The Earth keeps turning, so a ship near Europe and a ship near America see the same stars pass over, only a few hours apart."
+ },
+ {
+  "id": "v1-1-5",
+  "ch": "c1",
+  "start": 102.62,
+  "kind": "Speed, direction, hours: a mark on the chart, and a mistake that grows",
+  "end": 120.78,
+  "line": "So sailors made a guess. How fast are we going, in which direction, and for how many hours? They put a mark on the map, and the next guess started from that mark. That way, a mistake never went away. The next one was added to it."
+ },
+ {
+  "id": "v1-1-6",
+  "ch": "c1",
+  "start": 120.78,
+  "kind": "1707: the fleet comes home and the sky closes",
+  "end": 131.53,
+  "line": "In October 1707, a British fleet was coming home from the Mediterranean. For days, bad weather had hidden the sun and the stars."
+ },
+ {
+  "id": "v1-1-7",
+  "ch": "c1",
+  "start": 131.53,
+  "kind": "Where the officers thought they were, and where they were",
+  "end": 142.2,
+  "line": "The officers believed they were off Brittany, in France. They were wrong. They were at the Isles of Scilly, off the southwest tip of England, and it was night."
+ },
+ {
+  "id": "v1-1-8",
+  "ch": "c1",
+  "start": 142.2,
+  "kind": "The ships on the rocks at night",
+  "end": 147.95,
+  "line": "Four ships hit the rocks. More than thirteen hundred men died."
+ },
+ {
+  "id": "v1-1-9",
+  "ch": "c1",
+  "start": 147.95,
+  "kind": "The Pole Star gives one line on the map: how far north, but not how far east or west",
+  "end": 158.767,
+  "line": "And even on a clear night, the Pole Star only tells you how far north you are. What tells you how far east or west?"
+ },
+ {
+  "id": "v1-2-1",
+  "ch": "c2",
+  "start": 158.767,
+  "kind": "Card 2 opens to the full picture",
+  "end": 163.03,
+  "line": "Chapter two, the clock."
+ },
+ {
+  "id": "v1-2-2",
+  "ch": "c2",
+  "start": 163.03,
+  "kind": "1736: the Orford sails home from Lisbon",
+  "end": 169.01,
+  "line": "In 1736, a navy ship called the Orford was sailing home from Lisbon."
+ },
+ {
+  "id": "v1-2-3",
+  "ch": "c2",
+  "start": 169.01,
+  "kind": "John Harrison (his real portrait) and his first sea clock",
+  "end": 177.58,
+  "line": "On board was John Harrison, a carpenter who had taught himself to make clocks. With him was the first sea clock he had built."
+ },
+ {
+  "id": "v1-2-4",
+  "ch": "c2",
+  "start": 177.58,
+  "kind": "Land in the haze",
+  "end": 179.79,
+  "line": "When the officers saw land,"
+ },
+ {
+  "id": "v1-2-5",
+  "ch": "c2",
+  "start": 179.79,
+  "kind": "Start Point or the Lizard: 60 miles apart",
+  "end": 191.91,
+  "line": "they took it for Start Point, on the south coast of England. Harrison said it was the Lizard, further west. He was right. The ship was sixty miles off course, and in danger."
+ },
+ {
+  "id": "v1-2-6",
+  "ch": "c2",
+  "start": 191.91,
+  "kind": "Noon comes to the east first",
+  "end": 201.52,
+  "line": "So how can a clock tell you where you are? The sun reaches the east first, so the further west you go, the later noon comes."
+ },
+ {
+  "id": "v1-2-7",
+  "ch": "c2",
+  "start": 201.52,
+  "kind": "A clock that keeps home time goes along to sea",
+  "end": 209.32,
+  "line": "Take a clock that keeps the time at home. At sea, wait until the sun is at its highest. That is noon where you are."
+ },
+ {
+  "id": "v1-2-8",
+  "ch": "c2",
+  "start": 209.32,
+  "kind": "Three hours behind home is an eighth of the way round the world",
+  "end": 222.0,
+  "line": "Now look at the clock. If it says three in the afternoon, you are three hours behind home. Three hours out of twenty-four is an eighth of a full turn, so you are an eighth of the way around the world."
+ },
+ {
+  "id": "v1-2-9",
+  "ch": "c2",
+  "start": 222.0,
+  "kind": "One minute wrong: 17 miles off",
+  "end": 227.81,
+  "line": "But it has to be a very good clock. One minute wrong can put you seventeen miles off."
+ },
+ {
+  "id": "v1-2-10",
+  "ch": "c2",
+  "start": 227.81,
+  "kind": "A pendulum loses the beat on a rolling ship; Harrison's springs keep it",
+  "end": 237.05,
+  "line": "And the best clocks of the day had a pendulum, which cannot keep good time on a ship that rolls. Harrison's had springs instead."
+ },
+ {
+  "id": "v1-2-11",
+  "ch": "c2",
+  "start": 237.05,
+  "kind": "1759: the fourth sea clock, a big pocket watch",
+  "end": 244.39,
+  "line": "Harrison kept building. His fourth sea clock, finished in 1759, looked like a big pocket watch."
+ },
+ {
+  "id": "v1-2-12",
+  "ch": "c2",
+  "start": 244.39,
+  "kind": "47 days to Barbados and 39 seconds out: the circle shrinks from 60 miles to 10",
+  "end": 257.04,
+  "line": "In 1764, it sailed to Barbados. After forty-seven days at sea, it was only thirty-nine seconds out. That is about ten miles. Sixty miles had become ten."
+ },
+ {
+  "id": "v1-2-13",
+  "ch": "c2",
+  "start": 257.04,
+  "kind": "A cloudy sky: the watch alone is not enough",
+  "end": 266.167,
+  "line": "But the watch only helps if you can also see the sun or a star. What do you do when there is nothing in the sky but cloud?"
+ },
+ {
+  "id": "v1-3-1",
+  "ch": "c3",
+  "start": 266.167,
+  "kind": "Card 3 opens to the full picture",
+  "end": 270.27,
+  "line": "Chapter three, the radio."
+ },
+ {
+  "id": "v1-3-2",
+  "ch": "c3",
+  "start": 270.27,
+  "kind": "1910: the Eiffel Tower sends out the time by radio",
+  "end": 278.33,
+  "line": "In 1910, the Eiffel Tower started to send out the time by radio. Any clock slips a little on a long trip."
+ },
+ {
+  "id": "v1-3-3",
+  "ch": "c3",
+  "start": 278.33,
+  "kind": "A ship far out at sea sets its clock again. But where is it?",
+  "end": 288.66,
+  "line": "Now a ship could hear the right time far out at sea, under any cloud, and set its clock again. But to find its place, the crew still had to see the sun or a star."
+ },
+ {
+  "id": "v1-3-4",
+  "ch": "c3",
+  "start": 288.66,
+  "kind": "A radio signal can also say how far it has come",
+  "end": 292.2,
+  "line": "A radio signal can also tell you how far it has come."
+ },
+ {
+  "id": "v1-3-5",
+  "ch": "c3",
+  "start": 292.2,
+  "kind": "Lightning, five seconds, thunder: a mile away",
+  "end": 300.87,
+  "line": "It works like a thunderstorm. You see the lightning, you count the seconds, and then you hear the thunder. Five seconds is about a mile."
+ },
+ {
+  "id": "v1-3-6",
+  "ch": "c3",
+  "start": 300.87,
+  "kind": "Radio: 1,000 feet in a millionth of a second",
+  "end": 313.3,
+  "line": "A radio signal is the same, only much faster: it travels about a thousand feet in a millionth of a second. If you can measure how late it is, you know how far it has come."
+ },
+ {
+  "id": "v1-3-7",
+  "ch": "c3",
+  "start": 313.3,
+  "kind": "LORAN: two stations send at the same moment, and one signal arrives later",
+  "end": 327.65,
+  "line": "In the Second World War, engineers at MIT, near Boston, built a system on that idea, called LORAN. Two stations on the coast sent out signals. On the ship, one arrived a little later than the other."
+ },
+ {
+  "id": "v1-3-8",
+  "ch": "c3",
+  "start": 327.65,
+  "kind": "The gap gives one curved line on the map; a second pair crosses it",
+  "end": 339.26,
+  "line": "Only one curved line on the map fits that gap, so the ship was somewhere on it. A second pair of stations gave a second line. The ship was where the two lines crossed."
+ },
+ {
+  "id": "v1-3-9",
+  "ch": "c3",
+  "start": 339.26,
+  "kind": "Any weather, by day and by night, within a few miles",
+  "end": 344.69,
+  "line": "It worked in any weather, by day and by night, and it put a ship within a few miles."
+ },
+ {
+  "id": "v1-3-10",
+  "ch": "c3",
+  "start": 344.69,
+  "kind": "About 70 stations, a third of the Earth",
+  "end": 354.88,
+  "line": "By the end of the war, about seventy stations covered almost a third of the Earth at night. But a station has to stand on land, and most of the Earth is water."
+ },
+ {
+  "id": "v1-3-11",
+  "ch": "c3",
+  "start": 354.88,
+  "kind": "Where do you put a station so that the whole world can hear it?",
+  "end": 360.133,
+  "line": "Where do you put a station so that the whole world can hear it?"
+ },
+ {
+  "id": "v1-4-1",
+  "ch": "c4",
+  "start": 360.133,
+  "kind": "Card 4 opens to the full picture",
+  "end": 363.87,
+  "line": "Chapter four, the satellite."
+ },
+ {
+  "id": "v1-4-2",
+  "ch": "c4",
+  "start": 363.87,
+  "kind": "October 1957: Sputnik goes up, and it beeps",
+  "end": 373.06,
+  "line": "In October 1957, the Soviet Union put the first satellite into space. It was called Sputnik, and it beeped."
+ },
+ {
+  "id": "v1-4-3",
+  "ch": "c4",
+  "start": 373.06,
+  "kind": "The next Monday, over lunch in Maryland",
+  "end": 380.88,
+  "line": "The next Monday, at a laboratory in Maryland, people were talking about it over lunch. But nobody there had tried to listen to it."
+ },
+ {
+  "id": "v1-4-4",
+  "ch": "c4",
+  "start": 380.88,
+  "kind": "Guier and Weiffenbach, a good radio and two feet of wire",
+  "end": 389.54,
+  "line": "So two physicists did. William Guier and George Weiffenbach had a good radio, and two feet of wire was enough to catch the beep."
+ },
+ {
+  "id": "v1-4-5",
+  "ch": "c4",
+  "start": 389.54,
+  "kind": "Sputnik flies over: you hear the beep fall as it passes. No music here",
+  "end": 396.42,
+  "line": "While Sputnik came towards them, the beep sounded a little higher. When it flew away, it sounded a little lower."
+ },
+ {
+  "id": "v1-4-6",
+  "ch": "c4",
+  "start": 396.42,
+  "kind": "The same thing with a fire engine",
+  "end": 399.73,
+  "line": "You hear the same thing when a fire engine goes past you."
+ },
+ {
+  "id": "v1-4-7",
+  "ch": "c4",
+  "start": 399.73,
+  "kind": "The closer it passes, the more suddenly the sound drops",
+  "end": 403.79,
+  "line": "The closer it passes, the more suddenly the sound drops."
+ },
+ {
+  "id": "v1-4-8",
+  "ch": "c4",
+  "start": 403.79,
+  "kind": "From that drop, the whole path round the Earth",
+  "end": 408.49,
+  "line": "From that drop alone, they worked out Sputnik's whole path around the Earth."
+ },
+ {
+  "id": "v1-4-9",
+  "ch": "c4",
+  "start": 408.49,
+  "kind": "March 1958: the boss asks them to close the door",
+  "end": 413.26,
+  "line": "The next March, their boss called them in and asked them to close the door."
+ },
+ {
+  "id": "v1-4-10",
+  "ch": "c4",
+  "start": 413.26,
+  "kind": "The drawing turns round: from the satellite to you",
+  "end": 423.52,
+  "line": "They knew where they were, and they had found the satellite. Could they do it the other way round? If you know where the satellite is, can you find out where you are?"
+ },
+ {
+  "id": "v1-4-11",
+  "ch": "c4",
+  "start": 423.52,
+  "kind": "A missile submarine has to know where it is without giving itself away",
+  "end": 431.58,
+  "line": "They could. And the Navy needed exactly that for its missile submarines, which had to know where they were without giving themselves away."
+ },
+ {
+  "id": "v1-4-12",
+  "ch": "c4",
+  "start": 431.58,
+  "kind": "1964: the Navy's own satellites, Transit: within 600 feet",
+  "end": 442.86,
+  "line": "By 1964, the Navy had its own satellites for it, called Transit. A submarine only had to listen, and it knew its place to within about six hundred feet."
+ },
+ {
+  "id": "v1-4-13",
+  "ch": "c4",
+  "start": 442.86,
+  "kind": "A ship can wait for a satellite; a plane cannot",
+  "end": 450.71,
+  "line": "But you could wait an hour or more for a satellite to come over. A ship can wait that long. A plane cannot."
+ },
+ {
+  "id": "v1-4-14",
+  "ch": "c4",
+  "start": 450.71,
+  "kind": "At any moment, anywhere",
+  "end": 457.5,
+  "line": "What would it take to know where you are at any moment, anywhere?"
+ },
+ {
+  "id": "v1-5-1",
+  "ch": "c5",
+  "start": 457.5,
+  "kind": "Card 5 opens to the full picture",
+  "end": 462.03,
+  "line": "Chapter five, the dot."
+ },
+ {
+  "id": "v1-5-2",
+  "ch": "c5",
+  "start": 462.03,
+  "kind": "1973: the question marks turn into dots. Today, about 30 satellites",
+  "end": 477.52,
+  "line": "In 1973, the American military got the go-ahead for a system where you do not have to wait: GPS. Today it has about thirty satellites, so high up that at least four are above you almost anywhere on Earth."
+ },
+ {
+  "id": "v1-5-3",
+  "ch": "c5",
+  "start": 477.52,
+  "kind": "Time runs slightly faster up there, so the clocks are set slightly slow before launch",
+  "end": 486.51,
+  "line": "Each satellite carries a very good clock. Time runs slightly faster up there, so the clocks are set slightly slow before launch."
+ },
+ {
+  "id": "v1-5-4",
+  "ch": "c5",
+  "start": 486.51,
+  "kind": "Each satellite sends two things: where it is, and what time it is",
+  "end": 493.68,
+  "line": "And each satellite sends the same two things, over and over: where it is, and what time it is."
+ },
+ {
+  "id": "v1-5-5",
+  "ch": "c5",
+  "start": 493.68,
+  "kind": "A fifteenth of a second on the way: how late it is tells you how far away it is",
+  "end": 510.46,
+  "line": "The signal takes about a fifteenth of a second to come down. That is less than the blink of an eye. But it means that the time in the signal is always a little late, like thunder. How late it is tells your phone how far away that satellite is."
+ },
+ {
+  "id": "v1-5-6",
+  "ch": "c5",
+  "start": 510.46,
+  "kind": "One satellite, a circle. Two, two places. Three, one place",
+  "end": 519.61,
+  "line": "On the map, one satellite puts you somewhere on a circle. A second one leaves two places. A third one leaves one."
+ },
+ {
+  "id": "v1-5-7",
+  "ch": "c5",
+  "start": 519.61,
+  "kind": "But the phone's clock is a cheap one, and every circle is wrong",
+  "end": 533.32,
+  "line": "But that only works if your phone knows the exact time, and the clock in your phone is a cheap one. If it is a thousandth of a second wrong, every distance is a hundred and eighty-six miles wrong. The circles miss each other."
+ },
+ {
+  "id": "v1-5-8",
+  "ch": "c5",
+  "start": 533.32,
+  "kind": "The phone moves its own clock until the circles meet in one point",
+  "end": 544.22,
+  "line": "So the phone moves its own clock, forward or back. The circles grow or shrink with it, until they all meet in one point. That point is you."
+ },
+ {
+  "id": "v1-5-9",
+  "ch": "c5",
+  "start": 544.22,
+  "kind": "The map is flat, the world is not: four things to find, four satellites",
+  "end": 559.24,
+  "line": "The map is flat, but the world is not. So your phone has four things to find: how far north, how far east, how high up, and the exact time. Four things, so it takes four satellites."
+ },
+ {
+  "id": "v1-5-10",
+  "ch": "c5",
+  "start": 559.24,
+  "kind": "Nobody up there has seen you: the phone found the dot by listening. No music here",
+  "end": 566.13,
+  "line": "Nobody up there has seen you. Your phone found the dot by itself, just by listening."
+ },
+ {
+  "id": "v1-5-11",
+  "ch": "c5",
+  "start": 566.13,
+  "kind": "The public signal, made worse on purpose until 2 May 2000",
+  "end": 576.41,
+  "line": "Until the year 2000, the American government made the public signal worse on purpose, for security reasons. Just after midnight on the second of May, it stopped."
+ },
+ {
+  "id": "v1-5-12",
+  "ch": "c5",
+  "start": 576.41,
+  "kind": "300 feet, 60 feet, and today 16",
+  "end": 586.98,
+  "line": "The dot shrank from about the size of a football field to about sixty feet. Today, on a phone, it is usually about sixteen."
+ },
+ {
+  "id": "v1-5-13",
+  "ch": "c5",
+  "start": 586.98,
+  "kind": "The city: so why does it matter to know exactly where you are?",
+  "end": 593.3,
+  "line": "So why does it matter to know exactly where you are?"
+ },
+ {
+  "id": "v1-6-1",
+  "ch": "c6",
+  "start": 593.3,
+  "kind": "A 911 call: the phone passes the dot on",
+  "end": 599.63,
+  "line": "When you call nine one one, your phone passes the dot on, and the ambulance can find you."
+ },
+ {
+  "id": "v1-6-2",
+  "ch": "c6",
+  "start": 599.63,
+  "kind": "A plane follows the dot down through the clouds, to 200 feet",
+  "end": 608.17,
+  "line": "In bad weather, with some help from the ground, a plane can follow GPS down through the clouds to two hundred feet above the runway."
+ },
+ {
+  "id": "v1-6-3",
+  "ch": "c6",
+  "start": 608.17,
+  "kind": "Phone networks, banks and power grids run on the satellites' time; a day without it",
+  "end": 622.55,
+  "line": "The satellites also give out the time. Phone networks, banks and power grids set their clocks by it. One study puts a day without GPS at about a billion dollars, for America alone."
+ },
+ {
+  "id": "v1-6-4",
+  "ch": "c6",
+  "start": 622.55,
+  "kind": "The dot gets smaller. 16 feet: which house you are at",
+  "end": 629.91,
+  "line": "What do you gain when the dot gets smaller? At sixteen feet, your phone knows which house you are at."
+ },
+ {
+  "id": "v1-6-5",
+  "ch": "c6",
+  "start": 629.91,
+  "kind": "3 feet: right to the door",
+  "end": 634.12,
+  "line": "At three feet, it could lead a blind person right to the door."
+ },
+ {
+  "id": "v1-6-6",
+  "ch": "c6",
+  "start": 634.12,
+  "kind": "4 inches: a car stays in its lane",
+  "end": 638.33,
+  "line": "At four inches, a car could tell where it is in its lane."
+ },
+ {
+  "id": "v1-6-7",
+  "ch": "c6",
+  "start": 638.33,
+  "kind": "An inch or two: the tractor, and the station that corrects it",
+  "end": 650.81,
+  "line": "Some machines already have an even smaller dot. A station on the ground nearby tells them how far off the signal is. In America, tractors steer by it to within an inch or two."
+ },
+ {
+  "id": "v1-6-8",
+  "ch": "c6",
+  "start": 650.81,
+  "kind": "Alaska: the snowplow driver sees the lane on a screen",
+  "end": 658.91,
+  "line": "In Alaska, when the snow blows so hard that a snowplow driver cannot see the road, a screen shows where the lane is."
+ },
+ {
+  "id": "v1-6-9",
+  "ch": "c6",
+  "start": 658.91,
+  "kind": "The ground itself moves: California, two inches a year",
+  "end": 669.53,
+  "line": "With a dot that small, you can even watch the ground move. In California, two huge pieces of ground slide past each other by up to two inches a year."
+ },
+ {
+  "id": "v1-6-10",
+  "ch": "c6",
+  "start": 669.53,
+  "kind": "GPS stations see it move and help to warn people",
+  "end": 675.53,
+  "line": "GPS stations see it happen, and they now help to warn people when an earthquake starts."
+ },
+ {
+  "id": "v1-6-11",
+  "ch": "c6",
+  "start": 675.53,
+  "kind": "October 2026: the first six satellites of a new kind, much lower than GPS",
+  "end": 685.49,
+  "line": "Your phone is not that good yet. But in October 2026, the first six satellites of a new kind went up, much lower than GPS."
+ },
+ {
+  "id": "v1-6-12",
+  "ch": "c6",
+  "start": 685.49,
+  "kind": "The company says: a hundred times stronger, works indoors, a dot of an inch or two",
+  "end": 694.31,
+  "line": "The company behind them says that their signal is up to a hundred times stronger, works indoors, and can shrink the dot to an inch or two."
+ },
+ {
+  "id": "v1-6-13",
+  "ch": "c6",
+  "start": 694.31,
+  "kind": "Inside an airport, to the gate",
+  "end": 698.6,
+  "line": "If that works, the dot could lead you to your gate inside an airport,"
+ },
+ {
+  "id": "v1-6-14",
+  "ch": "c6",
+  "start": 698.6,
+  "kind": "An ambulance crew, to the right door",
+  "end": 701.36,
+  "line": "or an ambulance crew to the right door."
+ },
+ {
+  "id": "v1-6-15",
+  "ch": "c6",
+  "start": 701.36,
+  "kind": "The dot leaves the Earth",
+  "end": 704.03,
+  "line": "And the dot has already left the Earth."
+ },
+ {
+  "id": "v1-6-16",
+  "ch": "c6",
+  "start": 704.03,
+  "kind": "March 2025: a lander on the Moon listens for the same satellites and hears four",
+  "end": 715.73,
+  "line": "In March 2025, a lander on the Moon listened for the same satellites as your phone, from two hundred and twenty-five thousand miles away. It picked up four. Four was enough."
+ },
+ {
+  "id": "v1-6-17",
+  "ch": "c6",
+  "start": 715.73,
+  "kind": "The first dot on the Moon",
+  "end": 721.51,
+  "line": "For the first time, something on the Moon found its place the way your phone does."
+ },
+ {
+  "id": "v1-6-18",
+  "ch": "c6",
+  "start": 721.51,
+  "kind": "Europe's plan: four satellites round the Moon itself by 2030",
+  "end": 727.81,
+  "line": "By 2030, Europe plans to have satellites like these around the Moon itself."
+ },
+ {
+  "id": "v1-6-19",
+  "ch": "c6",
+  "start": 727.81,
+  "kind": "The sailor and his one star, and the dot on the Moon",
+  "end": 740.7666666666667,
+  "line": "Three hundred years ago, a sailor looked up at one star. Now there is a dot on the Moon."
+ }
+]

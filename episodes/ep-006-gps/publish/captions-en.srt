@@ -1,0 +1,969 @@
+1
+00:00:00,000 --> 00:00:05,070
+You get off a train in a city you have
+never seen, and you take out your phone.
+
+2
+00:00:05,230 --> 00:00:07,720
+A blue dot shows you where you are.
+
+3
+00:00:08,090 --> 00:00:12,230
+Under open sky, it is usually
+right to within 16 feet,
+
+4
+00:00:12,270 --> 00:00:14,710
+about the length of a car.
+
+5
+00:00:15,470 --> 00:00:21,670
+That dot comes from GPS
+satellites, 12,500 miles up.
+
+6
+00:00:22,235 --> 00:00:24,410
+That is about as far as the
+other side of the world.
+
+7
+00:00:24,450 --> 00:00:27,930
+So it is easy to think that
+they are looking down at you.
+
+8
+00:00:28,660 --> 00:00:32,200
+They are not. Not one of them
+knows that your phone is there.
+
+9
+00:00:32,510 --> 00:00:36,750
+The satellites only send,
+and your phone only listens.
+
+10
+00:00:38,150 --> 00:00:40,180
+So how does your phone know where it is?
+
+11
+00:00:40,695 --> 00:00:43,970
+It took about 300 years
+to get to that dot,
+
+12
+00:00:44,375 --> 00:00:47,970
+and almost every step came
+from telling the time better.
+
+13
+00:00:48,670 --> 00:00:55,650
+The story has five chapters. The star.
+The clock. The radio. The satellite.
+
+14
+00:00:55,690 --> 00:00:57,320
+And the dot.
+
+15
+00:01:00,090 --> 00:01:02,190
+Chapter 1: the star.
+
+16
+00:01:03,860 --> 00:01:08,530
+300 years ago, a sailor in the middle
+of the ocean had the sky to go by.
+
+17
+00:01:08,970 --> 00:01:13,800
+North of the equator, there is one
+star that helps: the Pole Star.
+
+18
+00:01:14,030 --> 00:01:17,180
+It stands almost directly
+above the North Pole.
+
+19
+00:01:17,450 --> 00:01:20,380
+At the Pole, it is
+straight over your head.
+
+20
+00:01:20,690 --> 00:01:23,690
+At the equator, it sits on the horizon.
+
+21
+00:01:24,160 --> 00:01:28,490
+In between, the higher the star,
+the further north you are.
+
+22
+00:01:29,190 --> 00:01:32,890
+How far east or west you
+are is much harder to tell.
+
+23
+00:01:33,150 --> 00:01:36,740
+Say a ship near Europe has a
+bright star right above it.
+
+24
+00:01:36,950 --> 00:01:39,680
+The Earth keeps turning,
+and four hours later,
+
+25
+00:01:39,720 --> 00:01:43,630
+a ship near America has the
+same star right above it.
+
+26
+00:01:43,920 --> 00:01:46,340
+The two ships are 3,000 miles apart,
+
+27
+00:01:46,380 --> 00:01:49,840
+but they have both seen
+exactly the same sky.
+
+28
+00:01:50,060 --> 00:01:54,050
+So the stars cannot tell you which
+side of the ocean you are on.
+
+29
+00:01:54,750 --> 00:01:56,660
+So sailors kept track on a map.
+
+30
+00:01:57,005 --> 00:02:01,460
+Say you leave port and sail west
+for a day, at five miles an hour.
+
+31
+00:02:01,670 --> 00:02:03,760
+That makes 120 miles.
+
+32
+00:02:04,210 --> 00:02:05,970
+So you draw a line on your map,
+
+33
+00:02:06,100 --> 00:02:09,330
+120 miles to the west,
+and put a mark at the end.
+
+34
+00:02:09,620 --> 00:02:11,630
+That mark is where you are.
+
+35
+00:02:11,690 --> 00:02:14,510
+Now draw a line from there to
+the port you want to reach,
+
+36
+00:02:14,550 --> 00:02:16,500
+and you know which way to steer.
+
+37
+00:02:16,790 --> 00:02:20,720
+The next day, you do it all
+again, starting from the mark.
+
+38
+00:02:21,340 --> 00:02:23,090
+But the sea itself is moving.
+
+39
+00:02:23,340 --> 00:02:27,450
+It pushes the ship sideways,
+and nobody on board notices.
+
+40
+00:02:27,760 --> 00:02:30,910
+So each mark is a little wrong.
+
+41
+00:02:31,130 --> 00:02:35,220
+The next one starts from there,
+and the mistakes add up.
+
+42
+00:02:35,690 --> 00:02:40,340
+After weeks at sea, the ship could be a
+long way from where the map said it was.
+
+43
+00:02:41,650 --> 00:02:46,780
+In October 1707, a British fleet was
+coming home from the Mediterranean.
+
+44
+00:02:47,110 --> 00:02:51,220
+For days, bad weather had
+hidden the sun and the stars.
+
+45
+00:02:51,450 --> 00:02:55,150
+The officers believed they
+were off Brittany, in France.
+
+46
+00:02:55,800 --> 00:02:58,220
+They were wrong by about 100 miles.
+
+47
+00:02:58,260 --> 00:03:00,360
+They were at the Isles of Scilly,
+
+48
+00:03:00,400 --> 00:03:03,580
+off the southwest tip of
+England, and it was night.
+
+49
+00:03:03,620 --> 00:03:07,500
+Because of that mistake,
+four ships hit the rocks.
+
+50
+00:03:07,540 --> 00:03:10,910
+More than 1,300 men died.
+
+51
+00:03:12,180 --> 00:03:15,570
+Seven years later, Britain
+promised a fortune to anyone
+
+52
+00:03:15,610 --> 00:03:20,710
+who could tell how far east or
+west a ship was: up to £20,000.
+
+53
+00:03:20,750 --> 00:03:23,950
+The man who did it was a carpenter.
+
+54
+00:03:26,630 --> 00:03:28,550
+Chapter 2: the clock.
+
+55
+00:03:30,180 --> 00:03:34,310
+His name was John Harrison, and he
+had taught himself to make clocks.
+
+56
+00:03:34,540 --> 00:03:38,690
+In 1735, he finished his first sea clock.
+
+57
+00:03:39,600 --> 00:03:42,030
+So how can a clock tell you where you are?
+
+58
+00:03:42,460 --> 00:03:44,290
+The sun reaches the east first,
+
+59
+00:03:44,330 --> 00:03:48,120
+so the further west you go,
+the later noon comes.
+
+60
+00:03:48,435 --> 00:03:50,790
+Take a clock that keeps the time at home.
+
+61
+00:03:50,950 --> 00:03:54,380
+At sea, wait until the
+sun is at its highest.
+
+62
+00:03:54,710 --> 00:03:56,840
+That is noon where you are.
+
+63
+00:03:57,540 --> 00:03:58,740
+Now look at the clock.
+
+64
+00:03:58,860 --> 00:04:03,290
+If it says three in the afternoon,
+you are three hours behind home.
+
+65
+00:04:03,645 --> 00:04:07,190
+Three hours out of 24 is
+an eighth of a full turn,
+
+66
+00:04:07,230 --> 00:04:10,120
+so you are an eighth of
+the way around the world.
+
+67
+00:04:10,850 --> 00:04:12,870
+But it has to be a very good clock.
+
+68
+00:04:13,120 --> 00:04:16,730
+One minute wrong can put you 17 miles off.
+
+69
+00:04:17,040 --> 00:04:19,720
+And the best clocks of
+the day had a pendulum,
+
+70
+00:04:19,760 --> 00:04:22,790
+which cannot keep good
+time on a ship that rolls.
+
+71
+00:04:23,345 --> 00:04:25,620
+Harrison's had springs instead.
+
+72
+00:04:27,030 --> 00:04:28,280
+Harrison kept building.
+
+73
+00:04:28,320 --> 00:04:34,030
+His fourth sea clock, finished in 1759,
+looked like a big pocket watch.
+
+74
+00:04:34,220 --> 00:04:38,490
+In 1764, it was tested
+on a voyage to Barbados.
+
+75
+00:04:38,650 --> 00:04:43,040
+After 47 days at sea,
+it was only 39 seconds off.
+
+76
+00:04:43,150 --> 00:04:47,760
+That is about 10 miles, three times
+better than the prize had asked for.
+
+77
+00:04:47,950 --> 00:04:50,500
+100 miles had become 10.
+
+78
+00:04:51,550 --> 00:04:55,300
+But the watch only helps if you
+can also see the sun or a star.
+
+79
+00:04:55,610 --> 00:04:58,960
+What do you do when there is
+nothing in the sky but cloud?
+
+80
+00:05:01,720 --> 00:05:03,630
+Chapter 3: the radio.
+
+81
+00:05:05,440 --> 00:05:10,370
+In 1910, the Eiffel Tower started
+to send out the time by radio.
+
+82
+00:05:10,670 --> 00:05:13,900
+Any clock slips a little on a long trip.
+
+83
+00:05:14,510 --> 00:05:17,480
+Now a ship could hear the
+right time far out at sea,
+
+84
+00:05:17,520 --> 00:05:20,550
+under any cloud, and set its clock again.
+
+85
+00:05:21,100 --> 00:05:25,420
+But to find its place, the crew
+still had to see the sun or a star.
+
+86
+00:05:26,370 --> 00:05:30,100
+A radio signal can also tell
+you how far it has come.
+
+87
+00:05:30,370 --> 00:05:31,970
+It works like a thunderstorm.
+
+88
+00:05:32,340 --> 00:05:36,910
+You see the lightning, you count the
+seconds, and then you hear the thunder.
+
+89
+00:05:37,260 --> 00:05:39,440
+Five seconds is about a mile.
+
+90
+00:05:40,670 --> 00:05:44,070
+A radio signal is the
+same, only much faster:
+
+91
+00:05:44,110 --> 00:05:47,440
+it travels about 1,000 feet
+in a millionth of a second.
+
+92
+00:05:47,690 --> 00:05:51,600
+If you can measure how late it is,
+you know how far it has come.
+
+93
+00:05:52,960 --> 00:05:57,140
+In the Second World War,
+engineers at MIT, near Boston,
+
+94
+00:05:57,180 --> 00:06:00,610
+built a system on that idea, called LORAN.
+
+95
+00:06:01,040 --> 00:06:03,810
+Two stations on the
+coast sent out signals.
+
+96
+00:06:04,010 --> 00:06:07,500
+On the ship, one arrived a
+little later than the other.
+
+97
+00:06:07,890 --> 00:06:12,660
+Only one curved line on the map fits that
+gap, so the ship was somewhere on it.
+
+98
+00:06:12,910 --> 00:06:15,690
+A second pair of stations
+gave a second line.
+
+99
+00:06:15,730 --> 00:06:18,240
+The ship was where the two lines crossed.
+
+100
+00:06:19,090 --> 00:06:22,030
+It worked in any weather,
+by day and by night,
+
+101
+00:06:22,070 --> 00:06:24,860
+and it put a ship within a few miles.
+
+102
+00:06:25,530 --> 00:06:26,750
+By the end of the war,
+
+103
+00:06:26,790 --> 00:06:31,040
+about 70 stations covered almost
+a third of the Earth at night.
+
+104
+00:06:31,740 --> 00:06:35,850
+But a station has to stand on land,
+and most of the Earth is water.
+
+105
+00:06:36,250 --> 00:06:39,800
+Where do you put a station so
+that the whole world can hear it?
+
+106
+00:06:43,350 --> 00:06:45,660
+Chapter 4: the satellite.
+
+107
+00:06:47,350 --> 00:06:52,440
+In October 1957, the Soviet Union
+put the first satellite into space.
+
+108
+00:06:52,630 --> 00:06:55,620
+It was called Sputnik, and it beeped.
+
+109
+00:06:55,950 --> 00:06:58,670
+The next Monday, at a
+laboratory in Maryland,
+
+110
+00:06:58,710 --> 00:07:00,960
+people were talking about it over lunch.
+
+111
+00:07:01,150 --> 00:07:03,520
+But nobody there had
+tried to listen to it.
+
+112
+00:07:04,110 --> 00:07:06,320
+So two physicists did.
+
+113
+00:07:06,650 --> 00:07:10,200
+William Guier and George
+Weiffenbach had a good radio,
+
+114
+00:07:10,350 --> 00:07:12,940
+and two feet of wire was
+enough to catch the beep.
+
+115
+00:07:13,705 --> 00:07:17,720
+While Sputnik came towards them,
+the beep sounded a little higher.
+
+116
+00:07:17,870 --> 00:07:20,620
+When it flew away,
+it sounded a little lower.
+
+117
+00:07:21,170 --> 00:07:24,120
+You hear the same thing when
+a fire engine goes past you.
+
+118
+00:07:24,190 --> 00:07:27,330
+The closer it passes, the more
+suddenly the sound drops.
+
+119
+00:07:27,370 --> 00:07:32,300
+From that drop alone, they worked out
+Sputnik's whole path around the Earth.
+
+120
+00:07:33,280 --> 00:07:38,050
+The next March, their boss called them
+in and asked them to close the door.
+
+121
+00:07:38,330 --> 00:07:42,040
+They knew where they were, and
+they had found the satellite.
+
+122
+00:07:42,730 --> 00:07:44,740
+Could they do it the other way round?
+
+123
+00:07:45,090 --> 00:07:49,640
+If you know where the satellite is,
+can you find out where you are?
+
+124
+00:07:50,380 --> 00:07:51,335
+They could.
+
+125
+00:07:51,375 --> 00:07:55,240
+And the Navy needed exactly that
+for its missile submarines,
+
+126
+00:07:55,280 --> 00:07:59,130
+which had to know where they were
+without giving themselves away.
+
+127
+00:07:59,840 --> 00:08:04,550
+By 1964, the Navy had its own
+satellites for it, called Transit.
+
+128
+00:08:04,920 --> 00:08:10,380
+A submarine only had to listen, and it
+knew its place to within about 600 feet.
+
+129
+00:08:11,170 --> 00:08:14,760
+But you could wait an hour or more
+for a satellite to come over.
+
+130
+00:08:15,150 --> 00:08:16,830
+A ship can wait that long.
+
+131
+00:08:17,060 --> 00:08:18,770
+A plane cannot.
+
+132
+00:08:19,235 --> 00:08:24,020
+What would it take to know where
+you are at any moment, anywhere?
+
+133
+00:08:25,740 --> 00:08:28,170
+Chapter 5: the dot.
+
+134
+00:08:29,470 --> 00:08:32,820
+In 1973, the American
+military got the go-ahead
+
+135
+00:08:32,860 --> 00:08:36,370
+for a system where you do
+not have to wait: GPS.
+
+136
+00:08:36,950 --> 00:08:39,250
+Today it has about 30 satellites,
+
+137
+00:08:39,290 --> 00:08:43,780
+so high up that at least four are
+above you almost anywhere on Earth.
+
+138
+00:08:44,490 --> 00:08:47,000
+Each satellite carries a very good clock.
+
+139
+00:08:47,390 --> 00:08:49,500
+Time runs slightly faster up there,
+
+140
+00:08:49,540 --> 00:08:52,300
+so the clocks are set
+slightly slow before launch.
+
+141
+00:08:52,340 --> 00:08:55,350
+And each satellite sends
+the same two things,
+
+142
+00:08:55,390 --> 00:09:00,220
+over and over: where it is,
+and what time it is.
+
+143
+00:09:00,870 --> 00:09:03,740
+The signal takes about a fifteenth
+of a second to come down.
+
+144
+00:09:03,890 --> 00:09:05,990
+That is less than the blink of an eye.
+
+145
+00:09:06,030 --> 00:09:11,580
+But it means that the time in the signal
+is always a little late, like thunder.
+
+146
+00:09:11,830 --> 00:09:16,180
+How late it is tells your phone
+how far away that satellite is.
+
+147
+00:09:16,910 --> 00:09:19,860
+On the map, one satellite puts
+you somewhere on a circle.
+
+148
+00:09:19,900 --> 00:09:22,020
+A second one leaves two places.
+
+149
+00:09:22,060 --> 00:09:24,450
+A third one leaves one.
+
+150
+00:09:25,790 --> 00:09:28,470
+But that only works if your
+phone knows the exact time,
+
+151
+00:09:28,510 --> 00:09:30,870
+and the clock in your
+phone is a cheap one.
+
+152
+00:09:30,910 --> 00:09:36,570
+If it is a thousandth of a second wrong,
+every distance is 186 miles wrong.
+
+153
+00:09:36,610 --> 00:09:38,920
+The circles miss each other.
+
+154
+00:09:39,610 --> 00:09:43,000
+So the phone moves its own
+clock, forward or back.
+
+155
+00:09:43,040 --> 00:09:48,010
+The circles grow or shrink with it,
+until they all meet in one point.
+
+156
+00:09:48,260 --> 00:09:50,340
+That point is you.
+
+157
+00:09:51,260 --> 00:09:54,460
+The map is flat, but the world is not.
+
+158
+00:09:54,610 --> 00:09:59,120
+So your phone has four things
+to find: how far north,
+
+159
+00:09:59,510 --> 00:10:04,310
+how far east, how high up,
+and the exact time.
+
+160
+00:10:04,535 --> 00:10:08,020
+Four things, so it takes four satellites.
+
+161
+00:10:08,900 --> 00:10:10,480
+Nobody up there has seen you.
+
+162
+00:10:10,600 --> 00:10:14,170
+Your phone found the dot by
+itself, just by listening.
+
+163
+00:10:15,830 --> 00:10:20,100
+Until the year 2000, the American
+government made the public signal worse
+
+164
+00:10:20,140 --> 00:10:23,210
+on purpose, for security reasons.
+
+165
+00:10:23,460 --> 00:10:27,070
+Just after midnight on the
+2nd of May, it stopped.
+
+166
+00:10:27,370 --> 00:10:32,880
+The dot shrank from about the size of
+a football field to about 60 feet.
+
+167
+00:10:33,230 --> 00:10:36,060
+Today, on a phone, it is usually about 16.
+
+168
+00:10:37,130 --> 00:10:40,380
+So why does it matter to
+know exactly where you are?
+
+169
+00:10:42,950 --> 00:10:48,410
+When you call 911, your phone passes the
+dot on, and the ambulance can find you.
+
+170
+00:10:48,720 --> 00:10:51,950
+In bad weather, with some
+help from the ground,
+
+171
+00:10:51,990 --> 00:10:56,820
+a plane can follow GPS down through the
+clouds to 200 feet above the runway.
+
+172
+00:10:57,910 --> 00:10:59,960
+The satellites also give out the time.
+
+173
+00:11:00,210 --> 00:11:04,760
+Phone networks, banks and power
+grids set their clocks by it.
+
+174
+00:11:06,070 --> 00:11:08,010
+What do you gain when
+the dot gets smaller?
+
+175
+00:11:08,400 --> 00:11:11,840
+At 16 feet, your phone knows
+which house you are at.
+
+176
+00:11:11,880 --> 00:11:15,710
+At three feet, it could lead a
+blind person right to the door.
+
+177
+00:11:16,430 --> 00:11:18,490
+And now it may shrink to inches.
+
+178
+00:11:18,840 --> 00:11:20,690
+In October 2026,
+
+179
+00:11:20,760 --> 00:11:24,820
+a California company called Xona
+sent up six navigation satellites
+
+180
+00:11:24,860 --> 00:11:27,490
+that fly much lower than GPS.
+
+181
+00:11:27,860 --> 00:11:31,340
+The company says that their signal
+is up to 100 times stronger,
+
+182
+00:11:31,380 --> 00:11:35,250
+works indoors, and can shrink
+the dot to an inch or two.
+
+183
+00:11:35,600 --> 00:11:37,280
+No phone uses them yet.
+
+184
+00:11:38,010 --> 00:11:41,650
+With a dot that small, a car could
+tell where it is in its lane.
+
+185
+00:11:42,180 --> 00:11:44,080
+Some machines already have one.
+
+186
+00:11:44,120 --> 00:11:48,050
+A station on the ground nearby tells
+them how far off the signal is.
+
+187
+00:11:48,460 --> 00:11:52,290
+In America, tractors steer by
+it to within an inch or two.
+
+188
+00:11:52,520 --> 00:11:55,400
+In Alaska, when the snow blows so hard
+
+189
+00:11:55,440 --> 00:11:57,520
+that a snowplow driver
+cannot see the road,
+
+190
+00:11:57,560 --> 00:11:59,990
+a screen shows where the lane is.
+
+191
+00:12:00,690 --> 00:12:02,390
+You can even watch the ground move.
+
+192
+00:12:02,800 --> 00:12:04,800
+In California, two huge pieces
+
+193
+00:12:04,840 --> 00:12:08,250
+of ground slide past each other
+by up to two inches a year.
+
+194
+00:12:08,750 --> 00:12:11,550
+GPS stations see it happen,
+and they now help
+
+195
+00:12:11,590 --> 00:12:13,620
+to warn people when an earthquake starts.
+
+196
+00:12:13,990 --> 00:12:17,190
+The new satellites could bring
+a dot like that to your phone.
+
+197
+00:12:17,230 --> 00:12:20,870
+It could lead you to your
+gate inside an airport,
+
+198
+00:12:20,910 --> 00:12:23,560
+or an ambulance crew to the right door.
+
+199
+00:12:24,830 --> 00:12:27,850
+And the dot has already left the Earth.
+
+200
+00:12:28,100 --> 00:12:31,620
+In March 2025, a lander
+on the Moon listened
+
+201
+00:12:31,660 --> 00:12:36,930
+for the same satellites as your
+phone, from 225,000 miles away.
+
+202
+00:12:37,380 --> 00:12:38,630
+It picked up four.
+
+203
+00:12:39,010 --> 00:12:40,370
+Four was enough.
+
+204
+00:12:40,870 --> 00:12:41,990
+For the first time,
+
+205
+00:12:42,030 --> 00:12:46,260
+something on the Moon found its
+place the way your phone does.
+
+206
+00:12:46,890 --> 00:12:50,310
+300 years ago, a sailor
+looked up at one star.
+
+207
+00:12:50,740 --> 00:12:53,570
+Now there is a dot on the Moon.
+
+208
+00:12:56,260 --> 00:12:58,630
+This is Story of Everything Interesting.
+
+209
+00:12:58,780 --> 00:13:00,840
+We tell stories like this twice a week,
+
+210
+00:13:00,880 --> 00:13:03,950
+so please follow us and
+subscribe for more.

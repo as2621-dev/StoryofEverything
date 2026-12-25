@@ -1,0 +1,8 @@
+// p29: a near pass and a far one: the nearer, the more sudden the drop
+const sc = GPS.open(PART, { date: "October 1957", theme: "navy" }), G0 = sc.world(-1, B + 1), tC = W(30, "the closer"), tS = W(30, "suddenly"), tD = W(30, "sound drops"), T0 = tS + 0.32, V = 560, BL = "#7FA9C4"; GPS.sky(G0, "night"); const s1 = V4.stars(G0, "cl-a", 240, [0, 0, 1920, 760]); S("path", { d: "M-100,800 C260,764 620,752 960,754 C1300,752 1680,764 2020,800 V1200 H-100 Z", fill: Kit.paperFill(sc.st.svg, "#2B3F45") }, G0);
+const ln = [[C.red, 420], [BL, 200]].map((q) => S("path", { d: `M-40,${q[1] + 70} Q960,${q[1] - 70} 1960,${q[1] + 70}`, fill: "none", stroke: q[0] === C.red ? "#F2705C" : BL, "stroke-width": 6, "stroke-dasharray": "3 17", "stroke-linecap": "round" }, G0)), sps = [420, 200].map((y, i) => GPS.sputnik(G0, i ? 22 : 34)), men = V4.pic(G0, "radio-men", { w: 380, ax: 0.5, ay: 1 }), tn = GPS.tone(G0, 1180, 200, { lines: ["#5E8BA8", C.red] }), nr = V4.txt(tn.g, "close", { size: 50, fill: C.red }), fa = V4.txt(tn.g, "far", { size: 50, fill: "#5E8BA8" });
+sc.on((t) => {
+  s1(t); men.at(960, 770); ln.forEach((l, i) => V4.op(l, 0.9 * seg(t, tC - 0.3 + i * 0.1, tC + 0.1 + i * 0.1))); [420, 200].forEach((y, i) => { const x = 960 + V * (t - T0), u = (x + 40) / 2000, yy = y + 70 - 280 * u * (1 - u); sps[i].at(x, yy, { r: 90 + 0.007 * (x - 960) }); });
+  tn.at(960, 896); const u = clamp(0.5 + (t - T0) / 2.3, 0, 0.995); tn.paint(0, u, 3.4, 0); tn.paint(1, u, 22, 1); const a = land(t, tC + 0.35), b = land(t, tC + 0.75); nr.at(tn.x(0.3), 46, { s: a.s, o: a.o }); fa.at(tn.x(0.07), 34, { s: b.s, o: b.o });
+}, -1, B + 1);
+sc.done();

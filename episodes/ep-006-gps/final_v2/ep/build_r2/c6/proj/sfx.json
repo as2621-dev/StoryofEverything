@@ -1,0 +1,793 @@
+[
+ {
+  "t": 0.1,
+  "sfx": "paper_slide",
+  "note": "the phone",
+  "gain_db": -12
+ },
+ {
+  "t": 1.293,
+  "sfx": "key_down",
+  "note": "a key",
+  "gain_db": -4
+ },
+ {
+  "t": 1.533,
+  "sfx": "key_down",
+  "note": "a key",
+  "gain_db": -5
+ },
+ {
+  "t": 1.773,
+  "sfx": "key_down",
+  "note": "a key",
+  "gain_db": -6
+ },
+ {
+  "t": 2.753,
+  "sfx": "ui_whoosh",
+  "note": "the dot goes over",
+  "gain_db": -11
+ },
+ {
+  "t": 3.773,
+  "sfx": "engine_pass",
+  "note": "the ambulance sets off",
+  "gain_db": -6,
+  "dur": 2.2
+ },
+ {
+  "t": 5.433,
+  "sfx": "ui_pop",
+  "note": "found",
+  "gain_db": -8
+ },
+ {
+  "t": 6.203,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "in the clouds",
+  "gain_db": -9
+ },
+ {
+  "t": 6.453,
+  "sfx": "rumble",
+  "note": "the engines",
+  "gain_db": -14,
+  "dur": 7.8
+ },
+ {
+  "t": 8.283,
+  "sfx": "radio_ping",
+  "note": "a little help",
+  "gain_db": -13.5
+ },
+ {
+  "t": 9.823,
+  "sfx": "ui_click_soft",
+  "note": "a plane",
+  "gain_db": -14
+ },
+ {
+  "t": 10.723,
+  "sfx": "ui_whoosh_short",
+  "note": "down the line",
+  "gain_db": -14
+ },
+ {
+  "t": 12.883,
+  "sfx": "stamp",
+  "note": "200 feet",
+  "gain_db": -8
+ },
+ {
+  "t": 14.753,
+  "sfx": "paper_slide",
+  "note": "the same time",
+  "gain_db": -10
+ },
+ {
+  "t": 17.003,
+  "sfx": "clock_tick",
+  "note": "the time",
+  "gain_db": -6,
+  "dur": 1.8
+ },
+ {
+  "t": 18.043,
+  "sfx": "ui_click_soft",
+  "note": "phone networks",
+  "gain_db": -12
+ },
+ {
+  "t": 19.323,
+  "sfx": "coins",
+  "note": "banks",
+  "gain_db": -13
+ },
+ {
+  "t": 20.003,
+  "sfx": "spark",
+  "note": "power grids",
+  "gain_db": -13
+ },
+ {
+  "t": 21.783,
+  "sfx": "clock_tick",
+  "note": "all on one time",
+  "gain_db": -2,
+  "dur": 1.3
+ },
+ {
+  "t": 22.903,
+  "sfx": "ui_whoosh",
+  "note": "the street",
+  "gain_db": -12
+ },
+ {
+  "t": 24.553,
+  "sfx": "ui_pop",
+  "note": "the dot",
+  "gain_db": -10
+ },
+ {
+  "t": 25.013,
+  "sfx": "ui_whoosh_short",
+  "note": "smaller",
+  "gain_db": -11
+ },
+ {
+  "t": 26.653,
+  "sfx": "stamp",
+  "note": "16 feet",
+  "gain_db": -10
+ },
+ {
+  "t": 28.173,
+  "sfx": "ui_click_soft",
+  "note": "this one, or that one",
+  "gain_db": -11
+ },
+ {
+  "t": 28.473,
+  "sfx": "ui_click_soft",
+  "note": "this one, or that one",
+  "gain_db": -12
+ },
+ {
+  "t": 29.363,
+  "sfx": "paper_slide",
+  "note": "the path",
+  "gain_db": -10
+ },
+ {
+  "t": 30.273,
+  "sfx": "stamp",
+  "note": "3 feet",
+  "gain_db": -9
+ },
+ {
+  "t": 31.813,
+  "sfx": "march",
+  "note": "steps",
+  "gain_db": -8,
+  "dur": 1.2
+ },
+ {
+  "t": 32.853,
+  "sfx": "ui_pop",
+  "note": "the door",
+  "gain_db": -8
+ },
+ {
+  "t": 33.343,
+  "sfx": "ui_whoosh_short",
+  "note": "the phone",
+  "gain_db": -13
+ },
+ {
+  "t": 33.793,
+  "sfx": "ui_click_soft",
+  "note": "16 feet",
+  "gain_db": -13
+ },
+ {
+  "t": 34.933,
+  "sfx": "ui_whoosh_short",
+  "note": "the dot shrinks",
+  "gain_db": -11
+ },
+ {
+  "t": 35.573,
+  "sfx": "ui_click_soft",
+  "note": "inches?",
+  "gain_db": -11
+ },
+ {
+  "t": 36.413,
+  "sfx": "ui_whoosh",
+  "note": "out to space",
+  "gain_db": -11
+ },
+ {
+  "t": 38.543,
+  "sfx": "ui_pop",
+  "note": "California",
+  "gain_db": -13
+ },
+ {
+  "t": 40.173,
+  "sfx": "ui_click_soft",
+  "note": "Xona",
+  "gain_db": -10
+ },
+ {
+  "t": 40.453,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "they go up",
+  "gain_db": -10
+ },
+ {
+  "t": 40.703,
+  "sfx": "glass_clink",
+  "note": "a new satellite",
+  "gain_db": -11
+ },
+ {
+  "t": 40.823,
+  "sfx": "glass_clink",
+  "note": "a new satellite",
+  "gain_db": -12
+ },
+ {
+  "t": 40.943,
+  "sfx": "glass_clink",
+  "note": "a new satellite",
+  "gain_db": -13
+ },
+ {
+  "t": 41.063,
+  "sfx": "glass_clink",
+  "note": "a new satellite",
+  "gain_db": -11
+ },
+ {
+  "t": 41.183,
+  "sfx": "glass_clink",
+  "note": "a new satellite",
+  "gain_db": -12
+ },
+ {
+  "t": 41.303,
+  "sfx": "glass_clink",
+  "note": "a new satellite",
+  "gain_db": -13
+ },
+ {
+  "t": 41.493,
+  "sfx": "ui_click_soft",
+  "note": "6 new satellites",
+  "gain_db": -11
+ },
+ {
+  "t": 43.413,
+  "sfx": "ui_whoosh_short",
+  "note": "much lower",
+  "gain_db": -13
+ },
+ {
+  "t": 44.473,
+  "sfx": "ui_click_soft",
+  "note": "GPS",
+  "gain_db": -11
+ },
+ {
+  "t": 45.343,
+  "sfx": "paper_slide",
+  "note": "the room",
+  "gain_db": -11
+ },
+ {
+  "t": 46.793,
+  "sfx": "radio_ping",
+  "note": "the old signal",
+  "gain_db": -15.5
+ },
+ {
+  "t": 47.493,
+  "sfx": "radio_ping",
+  "note": "the new signal",
+  "gain_db": -7.5
+ },
+ {
+  "t": 47.893,
+  "sfx": "stamp",
+  "note": "100 times stronger",
+  "gain_db": -8
+ },
+ {
+  "t": 49.163,
+  "sfx": "ui_whoosh_short",
+  "note": "through the roof",
+  "gain_db": -13
+ },
+ {
+  "t": 49.853,
+  "sfx": "ui_click_soft",
+  "note": "the lamp",
+  "gain_db": -11
+ },
+ {
+  "t": 51.013,
+  "sfx": "ui_whoosh_short",
+  "note": "the dot shrinks",
+  "gain_db": -11
+ },
+ {
+  "t": 51.993,
+  "sfx": "stamp",
+  "note": "an inch or two",
+  "gain_db": -9
+ },
+ {
+  "t": 53.333,
+  "sfx": "ui_whoosh_short",
+  "note": "back to today",
+  "gain_db": -12
+ },
+ {
+  "t": 53.883,
+  "sfx": "ui_click_soft",
+  "note": "today: 16 feet",
+  "gain_db": -10
+ },
+ {
+  "t": 55.083,
+  "sfx": "ui_whoosh",
+  "note": "a car on the road",
+  "gain_db": -10
+ },
+ {
+  "t": 56.193,
+  "sfx": "stamp",
+  "note": "an inch or two",
+  "gain_db": -8
+ },
+ {
+  "t": 58.093,
+  "sfx": "ui_pop",
+  "note": "the car's own dot",
+  "gain_db": -9
+ },
+ {
+  "t": 58.633,
+  "sfx": "ui_click_soft",
+  "note": "in its lane",
+  "gain_db": -12
+ },
+ {
+  "t": 59.623,
+  "sfx": "paper_slide",
+  "note": "the field",
+  "gain_db": -10
+ },
+ {
+  "t": 60.733,
+  "sfx": "ui_pop",
+  "note": "a smaller dot",
+  "gain_db": -10
+ },
+ {
+  "t": 61.953,
+  "sfx": "thud",
+  "note": "the station",
+  "gain_db": -11
+ },
+ {
+  "t": 63.473,
+  "sfx": "radio_ping",
+  "note": "it tells them",
+  "gain_db": -12.5
+ },
+ {
+  "t": 64.213,
+  "sfx": "ui_click_soft",
+  "note": "how far off",
+  "gain_db": -13
+ },
+ {
+  "t": 66.893,
+  "sfx": "rumble",
+  "note": "the tractor",
+  "gain_db": -13,
+  "dur": 3.2
+ },
+ {
+  "t": 69.093,
+  "sfx": "stamp",
+  "note": "an inch or two",
+  "gain_db": -8
+ },
+ {
+  "t": 70.003,
+  "sfx": "storm",
+  "note": "snow",
+  "gain_db": -3.5,
+  "dur": 8.0
+ },
+ {
+  "t": 70.833,
+  "sfx": "ui_click_soft",
+  "note": "Alaska",
+  "gain_db": -12
+ },
+ {
+  "t": 73.033,
+  "sfx": "rumble",
+  "note": "the snowplow",
+  "gain_db": -11,
+  "dur": 4.6
+ },
+ {
+  "t": 75.293,
+  "sfx": "ui_whoosh_short",
+  "note": "the screen",
+  "gain_db": -13
+ },
+ {
+  "t": 75.593,
+  "sfx": "ui_pop",
+  "note": "on the screen",
+  "gain_db": -10
+ },
+ {
+  "t": 76.933,
+  "sfx": "ui_click_soft",
+  "note": "the lane",
+  "gain_db": -11
+ },
+ {
+  "t": 77.763,
+  "sfx": "paper_slide",
+  "note": "the ground",
+  "gain_db": -10
+ },
+ {
+  "t": 79.513,
+  "sfx": "rumble",
+  "note": "the ground moves",
+  "gain_db": -8,
+  "dur": 2.2
+ },
+ {
+  "t": 79.613,
+  "sfx": "ice_crack",
+  "note": "the crack",
+  "gain_db": -11
+ },
+ {
+  "t": 80.553,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "California from above",
+  "gain_db": -9
+ },
+ {
+  "t": 81.403,
+  "sfx": "ui_click_soft",
+  "note": "California",
+  "gain_db": -12
+ },
+ {
+  "t": 83.153,
+  "sfx": "rumble",
+  "note": "they slide",
+  "gain_db": -9,
+  "dur": 2.4
+ },
+ {
+  "t": 84.933,
+  "sfx": "stamp",
+  "note": "2 inches a year",
+  "gain_db": -8
+ },
+ {
+  "t": 86.583,
+  "sfx": "ui_pop",
+  "note": "a station's dot",
+  "gain_db": -15
+ },
+ {
+  "t": 86.683,
+  "sfx": "ui_pop",
+  "note": "a station's dot",
+  "gain_db": -16
+ },
+ {
+  "t": 86.783,
+  "sfx": "ui_pop",
+  "note": "a station's dot",
+  "gain_db": -17
+ },
+ {
+  "t": 86.883,
+  "sfx": "ui_pop",
+  "note": "a station's dot",
+  "gain_db": -15
+ },
+ {
+  "t": 86.983,
+  "sfx": "ui_pop",
+  "note": "a station's dot",
+  "gain_db": -16
+ },
+ {
+  "t": 87.083,
+  "sfx": "ui_pop",
+  "note": "a station's dot",
+  "gain_db": -17
+ },
+ {
+  "t": 87.183,
+  "sfx": "ui_pop",
+  "note": "a station's dot",
+  "gain_db": -15
+ },
+ {
+  "t": 87.283,
+  "sfx": "ui_pop",
+  "note": "a station's dot",
+  "gain_db": -16
+ },
+ {
+  "t": 89.113,
+  "sfx": "rumble",
+  "note": "an earthquake",
+  "gain_db": -6,
+  "dur": 2.8
+ },
+ {
+  "t": 89.163,
+  "sfx": "ui_whoosh_short",
+  "note": "a phone",
+  "gain_db": -14
+ },
+ {
+  "t": 89.283,
+  "sfx": "ui_whoosh_short",
+  "note": "a phone",
+  "gain_db": -15
+ },
+ {
+  "t": 89.663,
+  "sfx": "key_down",
+  "note": "the warning",
+  "gain_db": -3
+ },
+ {
+  "t": 89.903,
+  "sfx": "key_down",
+  "note": "the warning",
+  "gain_db": -4
+ },
+ {
+  "t": 90.143,
+  "sfx": "key_down",
+  "note": "the warning",
+  "gain_db": -5
+ },
+ {
+  "t": 90.383,
+  "sfx": "key_down",
+  "note": "the warning",
+  "gain_db": -3
+ },
+ {
+  "t": 91.373,
+  "sfx": "ui_whoosh_short",
+  "note": "the airport",
+  "gain_db": -13
+ },
+ {
+  "t": 93.263,
+  "sfx": "ui_whoosh_short",
+  "note": "the dot shrinks",
+  "gain_db": -12
+ },
+ {
+  "t": 94.563,
+  "sfx": "ui_click_soft",
+  "note": "your phone",
+  "gain_db": -14
+ },
+ {
+  "t": 96.263,
+  "sfx": "march",
+  "note": "steps",
+  "gain_db": -9,
+  "dur": 1.2
+ },
+ {
+  "t": 97.343,
+  "sfx": "ui_pop",
+  "note": "the gate",
+  "gain_db": -8
+ },
+ {
+  "t": 98.493,
+  "sfx": "ui_whoosh_short",
+  "note": "the corridor",
+  "gain_db": -13
+ },
+ {
+  "t": 99.323,
+  "sfx": "march",
+  "note": "the crew",
+  "gain_db": -6,
+  "dur": 1.6
+ },
+ {
+  "t": 100.803,
+  "sfx": "ui_pop",
+  "note": "the right door",
+  "gain_db": -8
+ },
+ {
+  "t": 102.153,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "the dot leaves the earth",
+  "gain_db": -6
+ },
+ {
+  "t": 105.633,
+  "sfx": "rumble",
+  "note": "the moon",
+  "gain_db": -14,
+  "dur": 3.4
+ },
+ {
+  "t": 107.713,
+  "sfx": "ui_click_soft",
+  "note": "the lander",
+  "gain_db": -14
+ },
+ {
+  "t": 109.053,
+  "sfx": "radio_ping",
+  "note": "it listens",
+  "gain_db": -11.5
+ },
+ {
+  "t": 109.593,
+  "sfx": "ui_whoosh_short",
+  "note": "the same satellites",
+  "gain_db": -15
+ },
+ {
+  "t": 112.463,
+  "sfx": "stamp",
+  "note": "225,000 miles",
+  "gain_db": -8
+ },
+ {
+  "t": 115.653,
+  "sfx": "radio_ping",
+  "note": "one, two, three, four",
+  "gain_db": -11.5
+ },
+ {
+  "t": 115.923,
+  "sfx": "radio_ping",
+  "note": "one, two, three, four",
+  "gain_db": -12.5
+ },
+ {
+  "t": 116.193,
+  "sfx": "radio_ping",
+  "note": "one, two, three, four",
+  "gain_db": -13.5
+ },
+ {
+  "t": 116.463,
+  "sfx": "radio_ping",
+  "note": "one, two, three, four",
+  "gain_db": -11.5
+ },
+ {
+  "t": 121.143,
+  "sfx": "ui_whoosh_short",
+  "note": "the circle",
+  "gain_db": -12
+ },
+ {
+  "t": 122.043,
+  "sfx": "ui_pop",
+  "note": "the dot on the moon",
+  "gain_db": -6
+ },
+ {
+  "t": 124.173,
+  "sfx": "waves",
+  "note": "a sailor at sea",
+  "gain_db": -9,
+  "dur": 5.2
+ },
+ {
+  "t": 125.023,
+  "sfx": "ship_creak",
+  "note": "the ship",
+  "gain_db": -13,
+  "dur": 2.0
+ },
+ {
+  "t": 127.193,
+  "sfx": "glass_clink",
+  "note": "one star",
+  "gain_db": -9
+ },
+ {
+  "t": 127.893,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "up from the sea",
+  "gain_db": -10
+ },
+ {
+  "t": 130.033,
+  "sfx": "ui_pop",
+  "note": "the dot on the moon",
+  "gain_db": -6
+ },
+ {
+  "t": 132.403,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "the dot comes to us",
+  "gain_db": -12
+ },
+ {
+  "t": 132.553,
+  "sfx": "waves",
+  "note": "the paper sea",
+  "gain_db": -13,
+  "dur": 17.0
+ },
+ {
+  "t": 134.083,
+  "sfx": "ui_pop",
+  "note": "it opens",
+  "gain_db": -8
+ },
+ {
+  "t": 134.133,
+  "sfx": "paper_slide",
+  "note": "the logo",
+  "gain_db": -10
+ },
+ {
+  "t": 134.633,
+  "sfx": "glass_clink",
+  "note": "the needle settles",
+  "gain_db": -12
+ },
+ {
+  "t": 135.653,
+  "sfx": "ui_click_soft",
+  "note": "the name",
+  "gain_db": -11
+ },
+ {
+  "t": 137.463,
+  "sfx": "ui_click_soft",
+  "note": "twice a week",
+  "gain_db": -13
+ },
+ {
+  "t": 139.593,
+  "sfx": "ui_click_soft",
+  "note": "the button",
+  "gain_db": -11
+ },
+ {
+  "t": 140.593,
+  "sfx": "key_down",
+  "note": "subscribe",
+  "gain_db": -3
+ }
+]

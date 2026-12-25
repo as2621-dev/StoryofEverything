@@ -1,0 +1,493 @@
+[
+ {
+  "t": 0.32,
+  "sfx": "paper_slide",
+  "note": "chapter card",
+  "gain_db": -8
+ },
+ {
+  "t": 0.487,
+  "sfx": "ui_click_soft",
+  "note": "chapter",
+  "gain_db": -12
+ },
+ {
+  "t": 1.567,
+  "sfx": "stamp",
+  "note": "the radio",
+  "gain_db": -10
+ },
+ {
+  "t": 3.857,
+  "sfx": "ui_whoosh",
+  "note": "Paris",
+  "gain_db": -12
+ },
+ {
+  "t": 5.747,
+  "sfx": "ui_click_soft",
+  "note": "the Eiffel Tower",
+  "gain_db": -13
+ },
+ {
+  "t": 7.267,
+  "sfx": "telegraph_run",
+  "note": "the time, by radio",
+  "gain_db": -10,
+  "dur": 2.0
+ },
+ {
+  "t": 7.667,
+  "sfx": "radio_ping",
+  "note": "the waves go out",
+  "gain_db": -12.5
+ },
+ {
+  "t": 9.737,
+  "sfx": "clock_tick",
+  "note": "a clock slips",
+  "gain_db": -6,
+  "dur": 2.2
+ },
+ {
+  "t": 13.477,
+  "sfx": "paper_slide",
+  "note": "the ship",
+  "gain_db": -12
+ },
+ {
+  "t": 13.577,
+  "sfx": "waves",
+  "note": "far out at sea",
+  "gain_db": -10,
+  "dur": 5.2
+ },
+ {
+  "t": 14.547,
+  "sfx": "telegraph_run",
+  "note": "she hears it",
+  "gain_db": -13,
+  "dur": 1.6
+ },
+ {
+  "t": 18.487,
+  "sfx": "key_down",
+  "note": "the clock is set",
+  "gain_db": -4
+ },
+ {
+  "t": 18.887,
+  "sfx": "clock_tick",
+  "note": "right again",
+  "gain_db": -7,
+  "dur": 1.4
+ },
+ {
+  "t": 20.837,
+  "sfx": "ui_whoosh_short",
+  "note": "but where?",
+  "gain_db": -14
+ },
+ {
+  "t": 23.017,
+  "sfx": "ui_click_soft",
+  "note": "the sun",
+  "gain_db": -14
+ },
+ {
+  "t": 23.817,
+  "sfx": "glass_clink",
+  "note": "a star",
+  "gain_db": -12
+ },
+ {
+  "t": 25.087,
+  "sfx": "paper_slide",
+  "note": "the sea from above",
+  "gain_db": -10
+ },
+ {
+  "t": 25.437,
+  "sfx": "radio_ping",
+  "note": "a signal",
+  "gain_db": -12.5
+ },
+ {
+  "t": 27.717,
+  "sfx": "ui_click_soft",
+  "note": "how far?",
+  "gain_db": -11
+ },
+ {
+  "t": 29.287,
+  "sfx": "storm",
+  "note": "rain",
+  "gain_db": -7.5,
+  "dur": 8.4
+ },
+ {
+  "t": 32.067,
+  "sfx": "spark",
+  "note": "the lightning",
+  "gain_db": -6
+ },
+ {
+  "t": 33.167,
+  "sfx": "ui_click_soft",
+  "note": "one second",
+  "gain_db": -10
+ },
+ {
+  "t": 33.587,
+  "sfx": "ui_click_soft",
+  "note": "one second",
+  "gain_db": -11
+ },
+ {
+  "t": 34.007,
+  "sfx": "ui_click_soft",
+  "note": "one second",
+  "gain_db": -12
+ },
+ {
+  "t": 34.427,
+  "sfx": "ui_click_soft",
+  "note": "one second",
+  "gain_db": -10
+ },
+ {
+  "t": 34.847,
+  "sfx": "ui_click_soft",
+  "note": "one second",
+  "gain_db": -11
+ },
+ {
+  "t": 35.147,
+  "sfx": "rumble",
+  "note": "the thunder",
+  "gain_db": -3,
+  "dur": 4.0
+ },
+ {
+  "t": 36.427,
+  "sfx": "stamp",
+  "note": "5 seconds",
+  "gain_db": -10
+ },
+ {
+  "t": 37.837,
+  "sfx": "stamp",
+  "note": "1 mile",
+  "gain_db": -8
+ },
+ {
+  "t": 39.387,
+  "sfx": "ui_whoosh_short",
+  "note": "to the radio",
+  "gain_db": -12
+ },
+ {
+  "t": 42.137,
+  "sfx": "ui_whoosh",
+  "note": "much faster",
+  "gain_db": -9
+ },
+ {
+  "t": 44.197,
+  "sfx": "stamp",
+  "note": "1,000 feet",
+  "gain_db": -8
+ },
+ {
+  "t": 45.217,
+  "sfx": "ui_click_soft",
+  "note": "a millionth of a second",
+  "gain_db": -11
+ },
+ {
+  "t": 47.437,
+  "sfx": "ui_click_soft",
+  "note": "measure",
+  "gain_db": -13
+ },
+ {
+  "t": 47.917,
+  "sfx": "ui_click_soft",
+  "note": "how late",
+  "gain_db": -13
+ },
+ {
+  "t": 49.277,
+  "sfx": "ui_whoosh_short",
+  "note": "how far",
+  "gain_db": -13
+ },
+ {
+  "t": 50.017,
+  "sfx": "stamp",
+  "note": "the distance",
+  "gain_db": -11
+ },
+ {
+  "t": 51.677,
+  "sfx": "paper_slide",
+  "note": "the coast",
+  "gain_db": -10
+ },
+ {
+  "t": 54.747,
+  "sfx": "ui_click_soft",
+  "note": "MIT",
+  "gain_db": -12
+ },
+ {
+  "t": 55.627,
+  "sfx": "ui_click_soft",
+  "note": "Boston",
+  "gain_db": -13
+ },
+ {
+  "t": 58.787,
+  "sfx": "stamp",
+  "note": "LORAN",
+  "gain_db": -9
+ },
+ {
+  "t": 60.107,
+  "sfx": "thud",
+  "note": "a station",
+  "gain_db": -13
+ },
+ {
+  "t": 60.327,
+  "sfx": "thud",
+  "note": "a station",
+  "gain_db": -14
+ },
+ {
+  "t": 61.587,
+  "sfx": "radio_ping",
+  "note": "both send",
+  "gain_db": -10.5
+ },
+ {
+  "t": 61.787,
+  "sfx": "radio_ping",
+  "note": "both send",
+  "gain_db": -12.5
+ },
+ {
+  "t": 64.037,
+  "sfx": "ui_click_soft",
+  "note": "the first signal",
+  "gain_db": -11
+ },
+ {
+  "t": 65.877,
+  "sfx": "ui_click_soft",
+  "note": "the second signal",
+  "gain_db": -11
+ },
+ {
+  "t": 67.257,
+  "sfx": "quill",
+  "note": "a line on the map",
+  "gain_db": -10,
+  "dur": 1.5
+ },
+ {
+  "t": 69.057,
+  "sfx": "ui_whoosh_short",
+  "note": "the gap",
+  "gain_db": -15
+ },
+ {
+  "t": 70.737,
+  "sfx": "ui_click_soft",
+  "note": "the ship, somewhere on it",
+  "gain_db": -13
+ },
+ {
+  "t": 72.257,
+  "sfx": "thud",
+  "note": "a station",
+  "gain_db": -13
+ },
+ {
+  "t": 72.457,
+  "sfx": "thud",
+  "note": "a station",
+  "gain_db": -14
+ },
+ {
+  "t": 73.297,
+  "sfx": "radio_ping",
+  "note": "the second pair",
+  "gain_db": -12.5
+ },
+ {
+  "t": 73.857,
+  "sfx": "quill",
+  "note": "the second line",
+  "gain_db": -10,
+  "dur": 1.5
+ },
+ {
+  "t": 76.617,
+  "sfx": "ui_pop",
+  "note": "where the lines cross",
+  "gain_db": -7
+ },
+ {
+  "t": 77.327,
+  "sfx": "storm",
+  "note": "any weather",
+  "gain_db": -1.5,
+  "dur": 5.4
+ },
+ {
+  "t": 79.257,
+  "sfx": "ui_click_soft",
+  "note": "by day",
+  "gain_db": -13
+ },
+ {
+  "t": 80.477,
+  "sfx": "ui_whoosh_short",
+  "note": "by night",
+  "gain_db": -14
+ },
+ {
+  "t": 82.977,
+  "sfx": "stamp",
+  "note": "a few miles",
+  "gain_db": -9
+ },
+ {
+  "t": 84.347,
+  "sfx": "ui_whoosh",
+  "note": "the world",
+  "gain_db": -12
+ },
+ {
+  "t": 85.807,
+  "sfx": "ui_pop",
+  "note": "a station",
+  "gain_db": -17
+ },
+ {
+  "t": 85.917,
+  "sfx": "ui_pop",
+  "note": "a station",
+  "gain_db": -18
+ },
+ {
+  "t": 85.957,
+  "sfx": "ui_click_soft",
+  "note": "70 stations",
+  "gain_db": -11
+ },
+ {
+  "t": 86.027,
+  "sfx": "ui_pop",
+  "note": "a station",
+  "gain_db": -19
+ },
+ {
+  "t": 86.137,
+  "sfx": "ui_pop",
+  "note": "a station",
+  "gain_db": -17
+ },
+ {
+  "t": 86.247,
+  "sfx": "ui_pop",
+  "note": "a station",
+  "gain_db": -18
+ },
+ {
+  "t": 86.357,
+  "sfx": "ui_pop",
+  "note": "a station",
+  "gain_db": -19
+ },
+ {
+  "t": 86.467,
+  "sfx": "ui_pop",
+  "note": "a station",
+  "gain_db": -17
+ },
+ {
+  "t": 86.577,
+  "sfx": "ui_pop",
+  "note": "a station",
+  "gain_db": -18
+ },
+ {
+  "t": 86.687,
+  "sfx": "ui_pop",
+  "note": "a station",
+  "gain_db": -19
+ },
+ {
+  "t": 86.797,
+  "sfx": "ui_pop",
+  "note": "a station",
+  "gain_db": -17
+ },
+ {
+  "t": 87.157,
+  "sfx": "radio_ping",
+  "note": "covered",
+  "gain_db": -13.5
+ },
+ {
+  "t": 88.037,
+  "sfx": "stamp",
+  "note": "a third of the earth",
+  "gain_db": -9
+ },
+ {
+  "t": 89.057,
+  "sfx": "ui_click_soft",
+  "note": "at night",
+  "gain_db": -14
+ },
+ {
+  "t": 92.207,
+  "sfx": "thud",
+  "note": "a station stands on land",
+  "gain_db": -13
+ },
+ {
+  "t": 93.367,
+  "sfx": "waves",
+  "note": "most of it is water",
+  "gain_db": -9,
+  "dur": 2.4
+ },
+ {
+  "t": 95.017,
+  "sfx": "ui_whoosh_short",
+  "note": "where, then?",
+  "gain_db": -13
+ },
+ {
+  "t": 95.757,
+  "sfx": "thud",
+  "note": "a station",
+  "gain_db": -13
+ },
+ {
+  "t": 96.477,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "up",
+  "gain_db": -9
+ },
+ {
+  "t": 98.117,
+  "sfx": "radio_ping",
+  "note": "the whole world",
+  "gain_db": -12.5
+ }
+]

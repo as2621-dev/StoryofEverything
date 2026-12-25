@@ -1,0 +1,454 @@
+[
+ {
+  "t": 0.32,
+  "sfx": "paper_slide",
+  "note": "chapter card",
+  "gain_db": -8
+ },
+ {
+  "t": 1.017,
+  "sfx": "ui_click_soft",
+  "note": "chapter",
+  "gain_db": -12
+ },
+ {
+  "t": 2.177,
+  "sfx": "stamp",
+  "note": "the satellite",
+  "gain_db": -10
+ },
+ {
+  "t": 3.837,
+  "sfx": "rumble",
+  "note": "the rocket",
+  "gain_db": -8,
+  "dur": 4.6
+ },
+ {
+  "t": 7.577,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "into space",
+  "gain_db": -7
+ },
+ {
+  "t": 10.857,
+  "sfx": "stamp",
+  "note": "Sputnik",
+  "gain_db": -10
+ },
+ {
+  "t": 12.357,
+  "sfx": "sputnik_beep",
+  "note": "it beeped",
+  "gain_db": -8
+ },
+ {
+  "t": 12.807,
+  "sfx": "paper_slide",
+  "note": "the lunch table",
+  "gain_db": -10
+ },
+ {
+  "t": 14.497,
+  "sfx": "mug",
+  "note": "a cup goes down",
+  "gain_db": -13
+ },
+ {
+  "t": 15.277,
+  "sfx": "ui_click_soft",
+  "note": "Maryland",
+  "gain_db": -14
+ },
+ {
+  "t": 17.157,
+  "sfx": "glass_clink",
+  "note": "over lunch",
+  "gain_db": -12
+ },
+ {
+  "t": 18.557,
+  "sfx": "ui_click_soft",
+  "note": "nobody had tried",
+  "gain_db": -13
+ },
+ {
+  "t": 20.347,
+  "sfx": "paper_slide",
+  "note": "the radio room",
+  "gain_db": -10
+ },
+ {
+  "t": 23.127,
+  "sfx": "ui_click_soft",
+  "note": "William Guier",
+  "gain_db": -12
+ },
+ {
+  "t": 24.187,
+  "sfx": "ui_click_soft",
+  "note": "George Weiffenbach",
+  "gain_db": -12
+ },
+ {
+  "t": 25.427,
+  "sfx": "thud",
+  "note": "the radio",
+  "gain_db": -11
+ },
+ {
+  "t": 26.487,
+  "sfx": "ui_whoosh_short",
+  "note": "two feet of wire",
+  "gain_db": -13
+ },
+ {
+  "t": 27.187,
+  "sfx": "spark",
+  "note": "the wire goes in",
+  "gain_db": -15
+ },
+ {
+  "t": 28.527,
+  "sfx": "sputnik_beep",
+  "note": "they catch it",
+  "gain_db": -8
+ },
+ {
+  "t": 29.047,
+  "sfx": "paper_slide",
+  "note": "it comes over",
+  "gain_db": -12
+ },
+ {
+  "t": 30.347,
+  "sfx": "sputnik_pass",
+  "note": "the beep falls as it passes",
+  "gain_db": 1,
+  "dur": 6.0
+ },
+ {
+  "t": 32.597,
+  "sfx": "ui_click_soft",
+  "note": "higher",
+  "gain_db": -14
+ },
+ {
+  "t": 35.617,
+  "sfx": "ui_click_soft",
+  "note": "lower",
+  "gain_db": -14
+ },
+ {
+  "t": 36.727,
+  "sfx": "engine_pass",
+  "note": "a fire engine passes",
+  "gain_db": 1,
+  "dur": 3.4
+ },
+ {
+  "t": 39.417,
+  "sfx": "paper_slide",
+  "note": "near and far",
+  "gain_db": -12
+ },
+ {
+  "t": 39.667,
+  "sfx": "ui_whoosh_short",
+  "note": "far away",
+  "gain_db": -14
+ },
+ {
+  "t": 41.547,
+  "sfx": "ui_whoosh",
+  "note": "close by",
+  "gain_db": -13
+ },
+ {
+  "t": 42.447,
+  "sfx": "ui_click_soft",
+  "note": "it drops at once",
+  "gain_db": -11
+ },
+ {
+  "t": 43.337,
+  "sfx": "quill",
+  "note": "the curve",
+  "gain_db": -11,
+  "dur": 1.6
+ },
+ {
+  "t": 44.137,
+  "sfx": "ui_click_soft",
+  "note": "that drop",
+  "gain_db": -12
+ },
+ {
+  "t": 46.337,
+  "sfx": "ui_whoosh",
+  "note": "the whole path",
+  "gain_db": -12
+ },
+ {
+  "t": 47.297,
+  "sfx": "glass_clink",
+  "note": "round the earth",
+  "gain_db": -12
+ },
+ {
+  "t": 48.407,
+  "sfx": "paper_slide",
+  "note": "the corridor",
+  "gain_db": -10
+ },
+ {
+  "t": 50.357,
+  "sfx": "march",
+  "note": "they come in",
+  "gain_db": -7,
+  "dur": 1.5
+ },
+ {
+  "t": 52.727,
+  "sfx": "thud",
+  "note": "the door shuts",
+  "gain_db": -3
+ },
+ {
+  "t": 53.117,
+  "sfx": "paper_slide",
+  "note": "the drawing",
+  "gain_db": -12
+ },
+ {
+  "t": 54.127,
+  "sfx": "ui_pop",
+  "note": "where they were",
+  "gain_db": -8
+ },
+ {
+  "t": 56.187,
+  "sfx": "glass_clink",
+  "note": "the satellite",
+  "gain_db": -10
+ },
+ {
+  "t": 58.207,
+  "sfx": "ui_whoosh",
+  "note": "the drawing turns round",
+  "gain_db": -8
+ },
+ {
+  "t": 60.357,
+  "sfx": "glass_clink",
+  "note": "the satellite is known",
+  "gain_db": -10
+ },
+ {
+  "t": 62.397,
+  "sfx": "ui_pop",
+  "note": "where you are",
+  "gain_db": -8
+ },
+ {
+  "t": 63.437,
+  "sfx": "deep_sea",
+  "note": "under the sea",
+  "gain_db": -8,
+  "dur": 7.8
+ },
+ {
+  "t": 67.767,
+  "sfx": "ui_click_soft",
+  "note": "a missile submarine",
+  "gain_db": -12
+ },
+ {
+  "t": 69.487,
+  "sfx": "ui_click_soft",
+  "note": "where am I?",
+  "gain_db": -13
+ },
+ {
+  "t": 70.087,
+  "sfx": "radio_ping",
+  "note": "without a sound",
+  "gain_db": -18.5
+ },
+ {
+  "t": 71.097,
+  "sfx": "ui_whoosh",
+  "note": "up to orbit",
+  "gain_db": -12
+ },
+ {
+  "t": 74.367,
+  "sfx": "glass_clink",
+  "note": "a navy satellite",
+  "gain_db": -12
+ },
+ {
+  "t": 74.507,
+  "sfx": "glass_clink",
+  "note": "a navy satellite",
+  "gain_db": -13
+ },
+ {
+  "t": 74.647,
+  "sfx": "glass_clink",
+  "note": "a navy satellite",
+  "gain_db": -14
+ },
+ {
+  "t": 74.787,
+  "sfx": "glass_clink",
+  "note": "a navy satellite",
+  "gain_db": -12
+ },
+ {
+  "t": 76.387,
+  "sfx": "stamp",
+  "note": "Transit",
+  "gain_db": -9
+ },
+ {
+  "t": 78.927,
+  "sfx": "radio_ping",
+  "note": "she listens",
+  "gain_db": -11.5
+ },
+ {
+  "t": 80.247,
+  "sfx": "ui_pop",
+  "note": "her place",
+  "gain_db": -8
+ },
+ {
+  "t": 81.567,
+  "sfx": "stamp",
+  "note": "600 feet",
+  "gain_db": -8
+ },
+ {
+  "t": 82.747,
+  "sfx": "paper_slide",
+  "note": "waiting",
+  "gain_db": -10
+ },
+ {
+  "t": 84.317,
+  "sfx": "clock_tick",
+  "note": "an hour or more",
+  "gain_db": -5,
+  "dur": 2.4
+ },
+ {
+  "t": 86.557,
+  "sfx": "radio_ping",
+  "note": "it comes over",
+  "gain_db": -13.5
+ },
+ {
+  "t": 86.837,
+  "sfx": "waves",
+  "note": "a ship can wait",
+  "gain_db": -10,
+  "dur": 2.4
+ },
+ {
+  "t": 89.057,
+  "sfx": "ui_whoosh",
+  "note": "a plane",
+  "gain_db": -9
+ },
+ {
+  "t": 90.237,
+  "sfx": "thud",
+  "note": "cannot",
+  "gain_db": -10
+ },
+ {
+  "t": 90.357,
+  "sfx": "ui_whoosh",
+  "note": "the whole earth",
+  "gain_db": -13
+ },
+ {
+  "t": 93.267,
+  "sfx": "ui_pop",
+  "note": "a dot",
+  "gain_db": -8
+ },
+ {
+  "t": 94.287,
+  "sfx": "ui_pop",
+  "note": "a dot",
+  "gain_db": -13
+ },
+ {
+  "t": 94.377,
+  "sfx": "ui_pop",
+  "note": "a dot",
+  "gain_db": -14
+ },
+ {
+  "t": 94.467,
+  "sfx": "ui_pop",
+  "note": "a dot",
+  "gain_db": -15
+ },
+ {
+  "t": 94.557,
+  "sfx": "ui_pop",
+  "note": "a dot",
+  "gain_db": -13
+ },
+ {
+  "t": 94.647,
+  "sfx": "ui_pop",
+  "note": "a dot",
+  "gain_db": -14
+ },
+ {
+  "t": 94.827,
+  "sfx": "ui_pop",
+  "note": "a dot",
+  "gain_db": -14
+ },
+ {
+  "t": 94.907,
+  "sfx": "ui_pop",
+  "note": "a dot",
+  "gain_db": -15
+ },
+ {
+  "t": 94.987,
+  "sfx": "ui_pop",
+  "note": "a dot",
+  "gain_db": -16
+ },
+ {
+  "t": 95.067,
+  "sfx": "ui_pop",
+  "note": "a dot",
+  "gain_db": -14
+ },
+ {
+  "t": 95.147,
+  "sfx": "ui_pop",
+  "note": "a dot",
+  "gain_db": -15
+ },
+ {
+  "t": 95.227,
+  "sfx": "ui_pop",
+  "note": "a dot",
+  "gain_db": -16
+ },
+ {
+  "t": 95.307,
+  "sfx": "ui_pop",
+  "note": "a dot",
+  "gain_db": -14
+ }
+]

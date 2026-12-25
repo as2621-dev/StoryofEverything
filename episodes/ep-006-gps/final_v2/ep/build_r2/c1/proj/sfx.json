@@ -1,0 +1,588 @@
+[
+ {
+  "t": 0.32,
+  "sfx": "paper_slide",
+  "note": "chapter card",
+  "gain_db": -8
+ },
+ {
+  "t": 0.54,
+  "sfx": "ui_click_soft",
+  "note": "chapter",
+  "gain_db": -12
+ },
+ {
+  "t": 1.86,
+  "sfx": "stamp",
+  "note": "the star",
+  "gain_db": -10
+ },
+ {
+  "t": 3.47,
+  "sfx": "waves",
+  "note": "the sea at night",
+  "gain_db": -8,
+  "dur": 11.0
+ },
+ {
+  "t": 5.62,
+  "sfx": "ship_creak",
+  "note": "the ship",
+  "gain_db": -11,
+  "dur": 2.1
+ },
+ {
+  "t": 9.82,
+  "sfx": "ship_creak",
+  "note": "the ship",
+  "gain_db": -13,
+  "dur": 2.1
+ },
+ {
+  "t": 11.25,
+  "sfx": "glass_clink",
+  "note": "one star stays",
+  "gain_db": -11
+ },
+ {
+  "t": 13.65,
+  "sfx": "ui_click_soft",
+  "note": "the Pole Star",
+  "gain_db": -12
+ },
+ {
+  "t": 14.43,
+  "sfx": "ui_whoosh",
+  "note": "up to the north pole",
+  "gain_db": -12
+ },
+ {
+  "t": 15.97,
+  "sfx": "ui_whoosh_short",
+  "note": "straight up",
+  "gain_db": -14
+ },
+ {
+  "t": 17.05,
+  "sfx": "ui_click_soft",
+  "note": "North Pole",
+  "gain_db": -12
+ },
+ {
+  "t": 18.15,
+  "sfx": "ui_click_soft",
+  "note": "a sailor at the pole",
+  "gain_db": -13
+ },
+ {
+  "t": 21.39,
+  "sfx": "ui_click_soft",
+  "note": "a sailor at the equator",
+  "gain_db": -13
+ },
+ {
+  "t": 22.34,
+  "sfx": "glass_clink",
+  "note": "the star on the horizon",
+  "gain_db": -14
+ },
+ {
+  "t": 24.86,
+  "sfx": "ui_whoosh_short",
+  "note": "in between",
+  "gain_db": -14
+ },
+ {
+  "t": 25.78,
+  "sfx": "ui_click_soft",
+  "note": "higher",
+  "gain_db": -14
+ },
+ {
+  "t": 27.22,
+  "sfx": "ui_click_soft",
+  "note": "further north",
+  "gain_db": -12
+ },
+ {
+  "t": 29.17,
+  "sfx": "ui_whoosh",
+  "note": "the turning Earth",
+  "gain_db": -13
+ },
+ {
+  "t": 29.67,
+  "sfx": "ui_click_soft",
+  "note": "east",
+  "gain_db": -13
+ },
+ {
+  "t": 30.74,
+  "sfx": "ui_click_soft",
+  "note": "west",
+  "gain_db": -13
+ },
+ {
+  "t": 34.08,
+  "sfx": "ui_whoosh_short",
+  "note": "a ship",
+  "gain_db": -14
+ },
+ {
+  "t": 35.07,
+  "sfx": "ui_click_soft",
+  "note": "near Europe",
+  "gain_db": -12
+ },
+ {
+  "t": 35.81,
+  "sfx": "glass_clink",
+  "note": "one star",
+  "gain_db": -10
+ },
+ {
+  "t": 37.95,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "the Earth turns",
+  "gain_db": -11
+ },
+ {
+  "t": 37.95,
+  "sfx": "clock_tick",
+  "note": "four hours",
+  "gain_db": -6,
+  "dur": 4.0
+ },
+ {
+  "t": 39.56,
+  "sfx": "stamp",
+  "note": "4 hours later",
+  "gain_db": -11
+ },
+ {
+  "t": 41.38,
+  "sfx": "ui_click_soft",
+  "note": "near America",
+  "gain_db": -12
+ },
+ {
+  "t": 43.16,
+  "sfx": "glass_clink",
+  "note": "the same star",
+  "gain_db": -10
+ },
+ {
+  "t": 45.54,
+  "sfx": "ui_whoosh_short",
+  "note": "between them",
+  "gain_db": -14
+ },
+ {
+  "t": 45.79,
+  "sfx": "stamp",
+  "note": "3,000 miles",
+  "gain_db": -9
+ },
+ {
+  "t": 47.29,
+  "sfx": "paper_slide",
+  "note": "two skies",
+  "gain_db": -10
+ },
+ {
+  "t": 48.63,
+  "sfx": "paper_rustle",
+  "note": "one sky is lifted",
+  "gain_db": -4,
+  "dur": 1.4
+ },
+ {
+  "t": 49.68,
+  "sfx": "glass_clink",
+  "note": "it fits",
+  "gain_db": -9
+ },
+ {
+  "t": 52.8,
+  "sfx": "thud",
+  "note": "which side?",
+  "gain_db": -13
+ },
+ {
+  "t": 53.05,
+  "sfx": "thud",
+  "note": "which side?",
+  "gain_db": -14
+ },
+ {
+  "t": 54.72,
+  "sfx": "paper_slide",
+  "note": "the map",
+  "gain_db": -10
+ },
+ {
+  "t": 58.25,
+  "sfx": "ui_click_soft",
+  "note": "Lisbon",
+  "gain_db": -12
+ },
+ {
+  "t": 58.98,
+  "sfx": "paper_slide",
+  "note": "the crew's sum",
+  "gain_db": -12
+ },
+ {
+  "t": 59.53,
+  "sfx": "ui_click_soft",
+  "note": "west",
+  "gain_db": -10
+ },
+ {
+  "t": 59.77,
+  "sfx": "ui_click_soft",
+  "note": "a day",
+  "gain_db": -10
+ },
+ {
+  "t": 61.01,
+  "sfx": "ui_click_soft",
+  "note": "five miles an hour",
+  "gain_db": -10
+ },
+ {
+  "t": 63.07,
+  "sfx": "stamp",
+  "note": "120 miles",
+  "gain_db": -8
+ },
+ {
+  "t": 65.65,
+  "sfx": "quill",
+  "note": "the line",
+  "gain_db": -7,
+  "dur": 2.4
+ },
+ {
+  "t": 66.8,
+  "sfx": "ui_click_soft",
+  "note": "120 miles",
+  "gain_db": -13
+ },
+ {
+  "t": 68.89,
+  "sfx": "quill",
+  "note": "the mark",
+  "gain_db": -8,
+  "dur": 0.6
+ },
+ {
+  "t": 70.32,
+  "sfx": "waves",
+  "note": "the ship is there",
+  "gain_db": -12,
+  "dur": 1.8
+ },
+ {
+  "t": 72.29,
+  "sfx": "ui_whoosh",
+  "note": "the whole ocean",
+  "gain_db": -13
+ },
+ {
+  "t": 73.55,
+  "sfx": "quill",
+  "note": "the line to the port",
+  "gain_db": -10,
+  "dur": 1.6
+ },
+ {
+  "t": 74.27,
+  "sfx": "ui_click_soft",
+  "note": "Barbados",
+  "gain_db": -12
+ },
+ {
+  "t": 76.13,
+  "sfx": "ui_whoosh_short",
+  "note": "the compass",
+  "gain_db": -13
+ },
+ {
+  "t": 77.24,
+  "sfx": "ui_whoosh",
+  "note": "back to the ship",
+  "gain_db": -13
+ },
+ {
+  "t": 78.89,
+  "sfx": "ui_click_soft",
+  "note": "the sum again",
+  "gain_db": -11
+ },
+ {
+  "t": 79.17,
+  "sfx": "ui_click_soft",
+  "note": "the sum again",
+  "gain_db": -12
+ },
+ {
+  "t": 79.45,
+  "sfx": "ui_click_soft",
+  "note": "the sum again",
+  "gain_db": -13
+ },
+ {
+  "t": 79.55,
+  "sfx": "stamp",
+  "note": "120 miles again",
+  "gain_db": -11
+ },
+ {
+  "t": 79.65,
+  "sfx": "quill",
+  "note": "the next line",
+  "gain_db": -9,
+  "dur": 1.1
+ },
+ {
+  "t": 80.77,
+  "sfx": "quill",
+  "note": "the next mark",
+  "gain_db": -9,
+  "dur": 0.6
+ },
+ {
+  "t": 81.42,
+  "sfx": "waves",
+  "note": "the sea moves",
+  "gain_db": -5,
+  "dur": 19.5
+ },
+ {
+  "t": 84.82,
+  "sfx": "ui_whoosh_short",
+  "note": "it pushes",
+  "gain_db": -13
+ },
+ {
+  "t": 88.9,
+  "sfx": "quill",
+  "note": "a mark",
+  "gain_db": -10,
+  "dur": 0.6
+ },
+ {
+  "t": 90.34,
+  "sfx": "thud",
+  "note": "a little wrong",
+  "gain_db": -12
+ },
+ {
+  "t": 92.03,
+  "sfx": "quill",
+  "note": "and the next",
+  "gain_db": -10,
+  "dur": 1.1
+ },
+ {
+  "t": 94.31,
+  "sfx": "clock_tick",
+  "note": "day after day",
+  "gain_db": -6,
+  "dur": 3.0
+ },
+ {
+  "t": 98.04,
+  "sfx": "ui_click_soft",
+  "note": "the ship is here",
+  "gain_db": -11
+ },
+ {
+  "t": 98.53,
+  "sfx": "ui_whoosh",
+  "note": "the gap",
+  "gain_db": -12
+ },
+ {
+  "t": 99.89,
+  "sfx": "ui_click_soft",
+  "note": "the map says here",
+  "gain_db": -11
+ },
+ {
+  "t": 101.34,
+  "sfx": "ui_whoosh",
+  "note": "to 1707",
+  "gain_db": -12
+ },
+ {
+  "t": 101.59,
+  "sfx": "waves",
+  "note": "the open sea",
+  "gain_db": -10,
+  "dur": 20.0
+ },
+ {
+  "t": 104.33,
+  "sfx": "ship_creak",
+  "note": "the fleet",
+  "gain_db": -10,
+  "dur": 2.1
+ },
+ {
+  "t": 106.63,
+  "sfx": "ui_click_soft",
+  "note": "from the Mediterranean",
+  "gain_db": -13
+ },
+ {
+  "t": 108.53,
+  "sfx": "storm",
+  "note": "bad weather",
+  "gain_db": -6.5,
+  "dur": 4.2
+ },
+ {
+  "t": 110.23,
+  "sfx": "ui_whoosh_short",
+  "note": "the sun goes",
+  "gain_db": -15
+ },
+ {
+  "t": 111.13,
+  "sfx": "ui_whoosh_short",
+  "note": "the stars go",
+  "gain_db": -15
+ },
+ {
+  "t": 113.98,
+  "sfx": "ui_click_soft",
+  "note": "where they thought they were",
+  "gain_db": -11
+ },
+ {
+  "t": 116.03,
+  "sfx": "thud",
+  "note": "wrong",
+  "gain_db": -8
+ },
+ {
+  "t": 118.14,
+  "sfx": "stamp",
+  "note": "100 miles",
+  "gain_db": -8
+ },
+ {
+  "t": 120.16,
+  "sfx": "ui_pop",
+  "note": "where they were",
+  "gain_db": -8
+ },
+ {
+  "t": 120.26,
+  "sfx": "ui_click_soft",
+  "note": "the Isles of Scilly",
+  "gain_db": -11
+ },
+ {
+  "t": 122.5,
+  "sfx": "ui_click_soft",
+  "note": "England",
+  "gain_db": -15
+ },
+ {
+  "t": 123.72,
+  "sfx": "storm",
+  "note": "the storm at night",
+  "gain_db": 0.5,
+  "dur": 6.4
+ },
+ {
+  "t": 127.43,
+  "sfx": "rumble",
+  "note": "the rocks",
+  "gain_db": -5,
+  "dur": 2.6
+ },
+ {
+  "t": 127.48,
+  "sfx": "thud",
+  "note": "she strikes",
+  "gain_db": -3
+ },
+ {
+  "t": 127.94,
+  "sfx": "splash",
+  "note": "the sea comes in",
+  "gain_db": -8
+ },
+ {
+  "t": 128.24,
+  "sfx": "ui_impact_bass_1",
+  "note": "more than 1,300 men",
+  "gain_db": -11
+ },
+ {
+  "t": 128.34,
+  "sfx": "ship_creak",
+  "note": "the hull",
+  "gain_db": -5,
+  "dur": 2.0
+ },
+ {
+  "t": 132.48,
+  "sfx": "paper_slide",
+  "note": "the harbor wall",
+  "gain_db": -12
+ },
+ {
+  "t": 134.14,
+  "sfx": "paper_slide",
+  "note": "the notice",
+  "gain_db": -8
+ },
+ {
+  "t": 134.89,
+  "sfx": "coins",
+  "note": "a fortune",
+  "gain_db": -11
+ },
+ {
+  "t": 135.51,
+  "sfx": "crowd_cheer",
+  "note": "people read it",
+  "gain_db": -24,
+  "dur": 3.2
+ },
+ {
+  "t": 137.45,
+  "sfx": "ui_click_soft",
+  "note": "east",
+  "gain_db": -12
+ },
+ {
+  "t": 137.91,
+  "sfx": "ui_click_soft",
+  "note": "west",
+  "gain_db": -12
+ },
+ {
+  "t": 140.29,
+  "sfx": "stamp",
+  "note": "20,000 pounds",
+  "gain_db": -7
+ },
+ {
+  "t": 141.35,
+  "sfx": "paper_slide",
+  "note": "the workshop",
+  "gain_db": -9
+ },
+ {
+  "t": 143.75,
+  "sfx": "thud",
+  "note": "the bench",
+  "gain_db": -13
+ }
+]

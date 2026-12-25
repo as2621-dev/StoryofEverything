@@ -1,0 +1,4078 @@
+{
+ "library": "0.1-draft",
+ "total": 740.77,
+ "changes": 46,
+ "changes_in_a_pause": 46,
+ "max_tempo_change_pct": 1.0,
+ "music_under_voice_db": 23.2,
+ "pieces_used": [
+  "curious",
+  "everyday",
+  "excited",
+  "outro",
+  "tense",
+  "theme",
+  "wonder"
+ ],
+ "effects": 581,
+ "cues": [
+  {
+   "mood": "theme",
+   "p0": 0,
+   "t0": 0.0,
+   "into": "film",
+   "out": "turn",
+   "t1": 15.09,
+   "next": "wonder",
+   "next_t0": 15.09,
+   "bars": 5,
+   "last_bar_beats": 4.0,
+   "bpm": 95.4,
+   "tempo_change_pct": -0.6,
+   "title": "Page One"
+  },
+  {
+   "mood": "wonder",
+   "p0": 1,
+   "t0": 15.09,
+   "into": "turn",
+   "out": "turn",
+   "t1": 28.32,
+   "next": "curious",
+   "next_t0": 28.32,
+   "bars": 4,
+   "last_bar_beats": 5.0,
+   "bpm": 95.2,
+   "tempo_change_pct": -0.8,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "curious",
+   "p0": 2,
+   "t0": 28.32,
+   "into": "turn",
+   "out": "turn",
+   "t1": 37.79,
+   "next": "theme",
+   "next_t0": 37.79,
+   "bars": 3,
+   "last_bar_beats": 4.5,
+   "bpm": 104.5,
+   "tempo_change_pct": 0.5,
+   "title": "How Come?"
+  },
+  {
+   "mood": "theme",
+   "p0": 3,
+   "t0": 37.79,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 57.949999999999996,
+   "next": "everyday",
+   "next_t0": 59.800000000000004,
+   "bars": 7,
+   "last_bar_beats": 4.5,
+   "bpm": 96.7,
+   "tempo_change_pct": 0.8,
+   "title": "Page One"
+  },
+  {
+   "mood": "everyday",
+   "p0": 5,
+   "t0": 59.800000000000004,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 89.08,
+   "next": "curious",
+   "next_t0": 89.08,
+   "bars": 11,
+   "last_bar_beats": 3.0,
+   "bpm": 96.3,
+   "tempo_change_pct": 0.3,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 7,
+   "t0": 89.08,
+   "into": "turn",
+   "out": "turn",
+   "t1": 121.55,
+   "next": "tense",
+   "next_t0": 121.55,
+   "bars": 13,
+   "last_bar_beats": 4.5,
+   "bpm": 104.4,
+   "tempo_change_pct": 0.4,
+   "title": "How Come?"
+  },
+  {
+   "mood": "tense",
+   "p0": 9,
+   "t0": 121.55,
+   "into": "turn",
+   "out": "rest",
+   "t1": 142.11,
+   "next": "curious",
+   "next_t0": 148.61,
+   "bars": 7,
+   "last_bar_beats": 5.0,
+   "bpm": 96.3,
+   "tempo_change_pct": 0.3,
+   "title": "Trouble"
+  },
+  {
+   "mood": "curious",
+   "p0": 11,
+   "t0": 148.61,
+   "into": "chapter",
+   "out": "chapter",
+   "t1": 157.05,
+   "next": "everyday",
+   "next_t0": 158.68,
+   "bars": 3,
+   "last_bar_beats": 2.5,
+   "bpm": 103.1,
+   "tempo_change_pct": -0.9,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 12,
+   "t0": 158.68,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 191.94,
+   "next": "curious",
+   "next_t0": 191.94,
+   "bars": 12,
+   "last_bar_beats": 5.0,
+   "bpm": 95.6,
+   "tempo_change_pct": -0.4,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 14,
+   "t0": 191.94,
+   "into": "turn",
+   "out": "turn",
+   "t1": 222.05,
+   "next": "tense",
+   "next_t0": 222.05,
+   "bars": 12,
+   "last_bar_beats": 4.0,
+   "bpm": 103.6,
+   "tempo_change_pct": -0.4,
+   "title": "How Come?"
+  },
+  {
+   "mood": "tense",
+   "p0": 16,
+   "t0": 222.05,
+   "into": "turn",
+   "out": "turn",
+   "t1": 237.2,
+   "next": "excited",
+   "next_t0": 237.2,
+   "bars": 5,
+   "last_bar_beats": 4.0,
+   "bpm": 95.0,
+   "tempo_change_pct": -1.0,
+   "title": "Trouble"
+  },
+  {
+   "mood": "excited",
+   "p0": 17,
+   "t0": 237.2,
+   "into": "turn",
+   "out": "turn",
+   "t1": 257.31,
+   "next": "curious",
+   "next_t0": 257.31,
+   "bars": 10,
+   "last_bar_beats": 3.0,
+   "bpm": 128.3,
+   "tempo_change_pct": 0.2,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "curious",
+   "p0": 18,
+   "t0": 257.31,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 264.28999999999996,
+   "next": "everyday",
+   "next_t0": 266.07000000000005,
+   "bars": 2,
+   "last_bar_beats": 4.0,
+   "bpm": 103.2,
+   "tempo_change_pct": -0.8,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 19,
+   "t0": 266.07000000000005,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 289.03,
+   "next": "curious",
+   "next_t0": 289.03,
+   "bars": 8,
+   "last_bar_beats": 4.5,
+   "bpm": 95.4,
+   "tempo_change_pct": -0.6,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 21,
+   "t0": 289.03,
+   "into": "turn",
+   "out": "turn",
+   "t1": 313.73,
+   "next": "excited",
+   "next_t0": 313.73,
+   "bars": 10,
+   "last_bar_beats": 3.0,
+   "bpm": 104.5,
+   "tempo_change_pct": 0.4,
+   "title": "How Come?"
+  },
+  {
+   "mood": "excited",
+   "p0": 23,
+   "t0": 313.73,
+   "into": "turn",
+   "out": "turn",
+   "t1": 350.40666666666664,
+   "next": "curious",
+   "next_t0": 350.40666666666664,
+   "bars": 18,
+   "last_bar_beats": 6.0,
+   "bpm": 127.6,
+   "tempo_change_pct": -0.3,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "curious",
+   "p0": 25,
+   "t0": 350.40666666666664,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 358.83,
+   "next": "excited",
+   "next_t0": 360.05,
+   "bars": 3,
+   "last_bar_beats": 2.5,
+   "bpm": 103.3,
+   "tempo_change_pct": -0.7,
+   "title": "How Come?"
+  },
+  {
+   "mood": "excited",
+   "p0": 26,
+   "t0": 360.05,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 373.59000000000003,
+   "next": "curious",
+   "next_t0": 373.59000000000003,
+   "bars": 6,
+   "last_bar_beats": 5.0,
+   "bpm": 128.5,
+   "tempo_change_pct": 0.4,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "curious",
+   "p0": 27,
+   "t0": 373.59000000000003,
+   "into": "turn",
+   "out": "rest",
+   "t1": 389.16999999999996,
+   "next": "curious",
+   "next_t0": 400.2266666666667,
+   "bars": 6,
+   "last_bar_beats": 3.0,
+   "bpm": 104.0,
+   "tempo_change_pct": -0.0,
+   "title": "How Come?"
+  },
+  {
+   "mood": "curious",
+   "p0": 29,
+   "t0": 400.2266666666667,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 409.16,
+   "next": "tense",
+   "next_t0": 409.16,
+   "bars": 3,
+   "last_bar_beats": 3.5,
+   "bpm": 104.1,
+   "tempo_change_pct": 0.1,
+   "title": "How Come?"
+  },
+  {
+   "mood": "tense",
+   "p0": 30,
+   "t0": 409.16,
+   "into": "turn",
+   "out": "turn",
+   "t1": 417.57,
+   "next": "wonder",
+   "next_t0": 417.57,
+   "bars": 2,
+   "last_bar_beats": 5.5,
+   "bpm": 96.3,
+   "tempo_change_pct": 0.3,
+   "title": "Trouble"
+  },
+  {
+   "mood": "wonder",
+   "p0": 30,
+   "t0": 417.57,
+   "into": "turn",
+   "out": "turn",
+   "t1": 432.1466666666667,
+   "next": "excited",
+   "next_t0": 432.1466666666667,
+   "bars": 5,
+   "last_bar_beats": 3.5,
+   "bpm": 96.7,
+   "tempo_change_pct": 0.8,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "excited",
+   "p0": 31,
+   "t0": 432.1466666666667,
+   "into": "turn",
+   "out": "turn",
+   "t1": 442.905,
+   "next": "curious",
+   "next_t0": 442.905,
+   "bars": 5,
+   "last_bar_beats": 3.0,
+   "bpm": 128.3,
+   "tempo_change_pct": 0.2,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "curious",
+   "p0": 32,
+   "t0": 442.905,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 456.40999999999997,
+   "next": "everyday",
+   "next_t0": 457.40000000000003,
+   "bars": 5,
+   "last_bar_beats": 3.5,
+   "bpm": 104.4,
+   "tempo_change_pct": 0.4,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 33,
+   "t0": 457.40000000000003,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 477.56,
+   "next": "curious",
+   "next_t0": 477.56,
+   "bars": 7,
+   "last_bar_beats": 4.5,
+   "bpm": 96.7,
+   "tempo_change_pct": 0.8,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 35,
+   "t0": 477.56,
+   "into": "turn",
+   "out": "turn",
+   "t1": 494.22,
+   "next": "everyday",
+   "next_t0": 494.22,
+   "bars": 6,
+   "last_bar_beats": 5.0,
+   "bpm": 104.4,
+   "tempo_change_pct": 0.4,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 36,
+   "t0": 494.22,
+   "into": "turn",
+   "out": "turn",
+   "t1": 520.12,
+   "next": "tense",
+   "next_t0": 520.12,
+   "bars": 9,
+   "last_bar_beats": 5.5,
+   "bpm": 96.1,
+   "tempo_change_pct": 0.1,
+   "title": "Everyday"
+  },
+  {
+   "mood": "tense",
+   "p0": 38,
+   "t0": 520.12,
+   "into": "turn",
+   "out": "turn",
+   "t1": 533.77,
+   "next": "excited",
+   "next_t0": 533.77,
+   "bars": 4,
+   "last_bar_beats": 6.0,
+   "bpm": 96.7,
+   "tempo_change_pct": 0.7,
+   "title": "Trouble"
+  },
+  {
+   "mood": "excited",
+   "p0": 39,
+   "t0": 533.77,
+   "into": "turn",
+   "out": "turn",
+   "t1": 544.86,
+   "next": "everyday",
+   "next_t0": 544.86,
+   "bars": 5,
+   "last_bar_beats": 3.5,
+   "bpm": 127.1,
+   "tempo_change_pct": -0.7,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "everyday",
+   "p0": 40,
+   "t0": 544.86,
+   "into": "turn",
+   "out": "rest",
+   "t1": 559.31,
+   "next": "curious",
+   "next_t0": 566.38,
+   "bars": 5,
+   "last_bar_beats": 3.0,
+   "bpm": 95.5,
+   "tempo_change_pct": -0.5,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 42,
+   "t0": 566.38,
+   "into": "chapter",
+   "out": "chapter",
+   "t1": 591.39,
+   "next": "everyday",
+   "next_t0": 593.19,
+   "bars": 10,
+   "last_bar_beats": 3.5,
+   "bpm": 104.4,
+   "tempo_change_pct": 0.3,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 44,
+   "t0": 593.19,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 623.17,
+   "next": "curious",
+   "next_t0": 623.17,
+   "bars": 11,
+   "last_bar_beats": 4.0,
+   "bpm": 96.1,
+   "tempo_change_pct": 0.1,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 46,
+   "t0": 623.17,
+   "into": "turn",
+   "out": "turn",
+   "t1": 638.82,
+   "next": "excited",
+   "next_t0": 638.82,
+   "bars": 6,
+   "last_bar_beats": 3.0,
+   "bpm": 103.5,
+   "tempo_change_pct": -0.5,
+   "title": "How Come?"
+  },
+  {
+   "mood": "excited",
+   "p0": 47,
+   "t0": 638.82,
+   "into": "turn",
+   "out": "turn",
+   "t1": 659.38,
+   "next": "tense",
+   "next_t0": 659.38,
+   "bars": 10,
+   "last_bar_beats": 4.0,
+   "bpm": 128.4,
+   "tempo_change_pct": 0.3,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "tense",
+   "p0": 48,
+   "t0": 659.38,
+   "into": "turn",
+   "out": "turn",
+   "t1": 676.14,
+   "next": "excited",
+   "next_t0": 676.14,
+   "bars": 6,
+   "last_bar_beats": 3.0,
+   "bpm": 96.7,
+   "tempo_change_pct": 0.7,
+   "title": "Trouble"
+  },
+  {
+   "mood": "excited",
+   "p0": 49,
+   "t0": 676.14,
+   "into": "turn",
+   "out": "turn",
+   "t1": 701.93,
+   "next": "wonder",
+   "next_t0": 701.93,
+   "bars": 13,
+   "last_bar_beats": 3.0,
+   "bpm": 128.0,
+   "tempo_change_pct": -0.0,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "wonder",
+   "p0": 50,
+   "t0": 701.93,
+   "into": "turn",
+   "out": "turn",
+   "t1": 716.17,
+   "next": "outro",
+   "next_t0": 716.17,
+   "bars": 5,
+   "last_bar_beats": 3.0,
+   "bpm": 96.9,
+   "tempo_change_pct": 0.9,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "outro",
+   "p0": 51,
+   "t0": 716.17,
+   "into": "turn",
+   "out": "film",
+   "t1": 734.3199999999999,
+   "next": null,
+   "next_t0": 741.7666666666667,
+   "bars": 5,
+   "last_bar_beats": 4.0,
+   "bpm": 79.3,
+   "tempo_change_pct": -0.8,
+   "title": "Last Page"
+  }
+ ],
+ "sfx": [
+  {
+   "ch": "c0",
+   "t": 0.05,
+   "sfx": "rumble",
+   "note": "the train rolls in"
+  },
+  {
+   "ch": "c0",
+   "t": 1.75,
+   "sfx": "hiss",
+   "note": "the doors"
+  },
+  {
+   "ch": "c0",
+   "t": 2.15,
+   "sfx": "ui_click_soft",
+   "note": "she steps out"
+  },
+  {
+   "ch": "c0",
+   "t": 4.15,
+   "sfx": "ui_whoosh_short",
+   "note": "the phone comes up"
+  },
+  {
+   "ch": "c0",
+   "t": 6.01,
+   "sfx": "ui_pop",
+   "note": "the blue dot lands"
+  },
+  {
+   "ch": "c0",
+   "t": 8.24,
+   "sfx": "ui_whoosh",
+   "note": "the map comes closer"
+  },
+  {
+   "ch": "c0",
+   "t": 11.39,
+   "sfx": "ui_click_soft",
+   "note": "the measuring line"
+  },
+  {
+   "ch": "c0",
+   "t": 11.64,
+   "sfx": "stamp",
+   "note": "16 feet"
+  },
+  {
+   "ch": "c0",
+   "t": 13.31,
+   "sfx": "thud",
+   "note": "one car long"
+  },
+  {
+   "ch": "c0",
+   "t": 14.71,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "out to the satellites"
+  },
+  {
+   "ch": "c0",
+   "t": 16.37,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c0",
+   "t": 16.46,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c0",
+   "t": 16.55,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c0",
+   "t": 16.64,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c0",
+   "t": 16.73,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c0",
+   "t": 16.82,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c0",
+   "t": 16.91,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c0",
+   "t": 17.83,
+   "sfx": "ui_whoosh_short",
+   "note": "the ruler goes up"
+  },
+  {
+   "ch": "c0",
+   "t": 18.663,
+   "sfx": "stamp",
+   "note": "12,500 miles"
+  },
+  {
+   "ch": "c0",
+   "t": 22.51,
+   "sfx": "ui_click_soft",
+   "note": "the other side of the world"
+  },
+  {
+   "ch": "c0",
+   "t": 26.51,
+   "sfx": "ui_click_soft",
+   "note": "the eyes open"
+  },
+  {
+   "ch": "c0",
+   "t": 26.63,
+   "sfx": "ui_click_soft",
+   "note": "the eyes open"
+  },
+  {
+   "ch": "c0",
+   "t": 28.2,
+   "sfx": "thud",
+   "note": "the eyes shut"
+  },
+  {
+   "ch": "c0",
+   "t": 31.02,
+   "sfx": "ui_whoosh_short",
+   "note": "the phone"
+  },
+  {
+   "ch": "c0",
+   "t": 31.37,
+   "sfx": "ui_pop",
+   "note": "its dot"
+  },
+  {
+   "ch": "c0",
+   "t": 33.16,
+   "sfx": "radio_ping",
+   "note": "they send"
+  },
+  {
+   "ch": "c0",
+   "t": 33.36,
+   "sfx": "ui_click_soft",
+   "note": "only send"
+  },
+  {
+   "ch": "c0",
+   "t": 34.21,
+   "sfx": "radio_ping",
+   "note": "they send"
+  },
+  {
+   "ch": "c0",
+   "t": 35.49,
+   "sfx": "ui_click_soft",
+   "note": "only listens"
+  },
+  {
+   "ch": "c0",
+   "t": 35.94,
+   "sfx": "radio_ping",
+   "note": "it listens"
+  },
+  {
+   "ch": "c0",
+   "t": 37.45,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c0",
+   "t": 38.29,
+   "sfx": "ui_pop",
+   "note": "the dot"
+  },
+  {
+   "ch": "c0",
+   "t": 41.6,
+   "sfx": "ui_whoosh",
+   "note": "back three hundred years"
+  },
+  {
+   "ch": "c0",
+   "t": 42.62,
+   "sfx": "stamp",
+   "note": "300 years"
+  },
+  {
+   "ch": "c0",
+   "t": 44.2,
+   "sfx": "ui_pop",
+   "note": "that dot"
+  },
+  {
+   "ch": "c0",
+   "t": 45.66,
+   "sfx": "ui_pop",
+   "note": "the hourglass"
+  },
+  {
+   "ch": "c0",
+   "t": 46.34,
+   "sfx": "clock_tick",
+   "note": "they tick"
+  },
+  {
+   "ch": "c0",
+   "t": 46.4,
+   "sfx": "ui_pop",
+   "note": "the tall clock"
+  },
+  {
+   "ch": "c0",
+   "t": 47.14,
+   "sfx": "ui_pop",
+   "note": "the watch"
+  },
+  {
+   "ch": "c0",
+   "t": 47.88,
+   "sfx": "ui_pop",
+   "note": "the clock in space"
+  },
+  {
+   "ch": "c0",
+   "t": 49.16,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 49.25,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 49.34,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 49.43,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 49.52,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 50.52,
+   "sfx": "ui_click_soft",
+   "note": "Five chapters"
+  },
+  {
+   "ch": "c0",
+   "t": 52.1,
+   "sfx": "glass_clink",
+   "note": "chapter one, the star"
+  },
+  {
+   "ch": "c0",
+   "t": 52.73,
+   "sfx": "clock_tick",
+   "note": "chapter two, the clock"
+  },
+  {
+   "ch": "c0",
+   "t": 54.01,
+   "sfx": "radio_ping",
+   "note": "chapter three, the radio"
+  },
+  {
+   "ch": "c0",
+   "t": 55.19,
+   "sfx": "sputnik_beep",
+   "note": "chapter four, the satellite"
+  },
+  {
+   "ch": "c0",
+   "t": 57.47,
+   "sfx": "ui_pop",
+   "note": "chapter five, the dot"
+  },
+  {
+   "ch": "c1",
+   "t": 60.22,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c1",
+   "t": 60.47,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c1",
+   "t": 61.71,
+   "sfx": "stamp",
+   "note": "the star"
+  },
+  {
+   "ch": "c1",
+   "t": 63.42,
+   "sfx": "waves",
+   "note": "the sea at night"
+  },
+  {
+   "ch": "c1",
+   "t": 65.57,
+   "sfx": "ship_creak",
+   "note": "the ship"
+  },
+  {
+   "ch": "c1",
+   "t": 69.77,
+   "sfx": "ship_creak",
+   "note": "the ship"
+  },
+  {
+   "ch": "c1",
+   "t": 71.33,
+   "sfx": "glass_clink",
+   "note": "one star stays"
+  },
+  {
+   "ch": "c1",
+   "t": 73.55,
+   "sfx": "ui_click_soft",
+   "note": "the Pole Star"
+  },
+  {
+   "ch": "c1",
+   "t": 74.13,
+   "sfx": "ui_whoosh",
+   "note": "up to the north pole"
+  },
+  {
+   "ch": "c1",
+   "t": 75.65,
+   "sfx": "ui_whoosh_short",
+   "note": "straight up"
+  },
+  {
+   "ch": "c1",
+   "t": 76.79,
+   "sfx": "ui_click_soft",
+   "note": "North Pole"
+  },
+  {
+   "ch": "c1",
+   "t": 77.81,
+   "sfx": "ui_click_soft",
+   "note": "a sailor at the pole"
+  },
+  {
+   "ch": "c1",
+   "t": 80.95,
+   "sfx": "ui_click_soft",
+   "note": "a sailor at the equator"
+  },
+  {
+   "ch": "c1",
+   "t": 82.01,
+   "sfx": "glass_clink",
+   "note": "the star on the horizon"
+  },
+  {
+   "ch": "c1",
+   "t": 84.35,
+   "sfx": "ui_whoosh_short",
+   "note": "in between"
+  },
+  {
+   "ch": "c1",
+   "t": 85.24,
+   "sfx": "ui_click_soft",
+   "note": "higher"
+  },
+  {
+   "ch": "c1",
+   "t": 86.66,
+   "sfx": "ui_click_soft",
+   "note": "further north"
+  },
+  {
+   "ch": "c1",
+   "t": 88.49,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c1",
+   "t": 90.46,
+   "sfx": "ui_click_soft",
+   "note": "east"
+  },
+  {
+   "ch": "c1",
+   "t": 91.22,
+   "sfx": "ui_click_soft",
+   "note": "west"
+  },
+  {
+   "ch": "c1",
+   "t": 92.84,
+   "sfx": "ui_whoosh",
+   "note": "the earth turns"
+  },
+  {
+   "ch": "c1",
+   "t": 95.75,
+   "sfx": "glass_clink",
+   "note": "the star over Europe"
+  },
+  {
+   "ch": "c1",
+   "t": 97.37,
+   "sfx": "glass_clink",
+   "note": "the same star over America"
+  },
+  {
+   "ch": "c1",
+   "t": 100.91,
+   "sfx": "clock_tick",
+   "note": "a few hours"
+  },
+  {
+   "ch": "c1",
+   "t": 101.31,
+   "sfx": "stamp",
+   "note": "a few hours apart"
+  },
+  {
+   "ch": "c1",
+   "t": 102.62,
+   "sfx": "paper_slide",
+   "note": "the chart"
+  },
+  {
+   "ch": "c1",
+   "t": 105.29,
+   "sfx": "ui_click_soft",
+   "note": "how fast"
+  },
+  {
+   "ch": "c1",
+   "t": 106.97,
+   "sfx": "ui_click_soft",
+   "note": "which direction"
+  },
+  {
+   "ch": "c1",
+   "t": 109.11,
+   "sfx": "ui_click_soft",
+   "note": "how many hours"
+  },
+  {
+   "ch": "c1",
+   "t": 110.89,
+   "sfx": "quill",
+   "note": "a mark on the map"
+  },
+  {
+   "ch": "c1",
+   "t": 112.97,
+   "sfx": "quill",
+   "note": "the next line"
+  },
+  {
+   "ch": "c1",
+   "t": 115.54,
+   "sfx": "quill",
+   "note": "and the next"
+  },
+  {
+   "ch": "c1",
+   "t": 116.4,
+   "sfx": "thud",
+   "note": "a mistake"
+  },
+  {
+   "ch": "c1",
+   "t": 118.375,
+   "sfx": "quill",
+   "note": "and the next"
+  },
+  {
+   "ch": "c1",
+   "t": 119.43,
+   "sfx": "ui_whoosh",
+   "note": "the mistake grows"
+  },
+  {
+   "ch": "c1",
+   "t": 120.83,
+   "sfx": "ui_whoosh",
+   "note": "to 1707"
+  },
+  {
+   "ch": "c1",
+   "t": 121.08,
+   "sfx": "waves",
+   "note": "the open sea"
+  },
+  {
+   "ch": "c1",
+   "t": 123.64,
+   "sfx": "ship_creak",
+   "note": "the fleet"
+  },
+  {
+   "ch": "c1",
+   "t": 126.04,
+   "sfx": "ui_click_soft",
+   "note": "from the Mediterranean"
+  },
+  {
+   "ch": "c1",
+   "t": 128.02,
+   "sfx": "storm",
+   "note": "bad weather"
+  },
+  {
+   "ch": "c1",
+   "t": 129.7,
+   "sfx": "ui_whoosh_short",
+   "note": "the sun goes"
+  },
+  {
+   "ch": "c1",
+   "t": 130.5,
+   "sfx": "ui_whoosh_short",
+   "note": "the stars go"
+  },
+  {
+   "ch": "c1",
+   "t": 133.24,
+   "sfx": "ui_click_soft",
+   "note": "where they thought they were"
+  },
+  {
+   "ch": "c1",
+   "t": 135.51,
+   "sfx": "thud",
+   "note": "wrong"
+  },
+  {
+   "ch": "c1",
+   "t": 137.45,
+   "sfx": "stamp",
+   "note": "the Isles of Scilly"
+  },
+  {
+   "ch": "c1",
+   "t": 140.01,
+   "sfx": "ui_click_soft",
+   "note": "England"
+  },
+  {
+   "ch": "c1",
+   "t": 141.73,
+   "sfx": "storm",
+   "note": "the storm at night"
+  },
+  {
+   "ch": "c1",
+   "t": 143.26,
+   "sfx": "rumble",
+   "note": "the rocks"
+  },
+  {
+   "ch": "c1",
+   "t": 143.31,
+   "sfx": "thud",
+   "note": "she strikes"
+  },
+  {
+   "ch": "c1",
+   "t": 143.83,
+   "sfx": "splash",
+   "note": "the sea comes in"
+  },
+  {
+   "ch": "c1",
+   "t": 144.23,
+   "sfx": "ship_creak",
+   "note": "the hull"
+  },
+  {
+   "ch": "c1",
+   "t": 144.47,
+   "sfx": "ui_impact_bass_1",
+   "note": "more than 1,300 men"
+  },
+  {
+   "ch": "c1",
+   "t": 148.05,
+   "sfx": "paper_slide",
+   "note": "the map again"
+  },
+  {
+   "ch": "c1",
+   "t": 150.27,
+   "sfx": "glass_clink",
+   "note": "the Pole Star"
+  },
+  {
+   "ch": "c1",
+   "t": 152.33,
+   "sfx": "ui_click_soft",
+   "note": "how far north"
+  },
+  {
+   "ch": "c1",
+   "t": 155.03,
+   "sfx": "ui_whoosh_short",
+   "note": "along the line"
+  },
+  {
+   "ch": "c1",
+   "t": 155.13,
+   "sfx": "ui_click_soft",
+   "note": "east?"
+  },
+  {
+   "ch": "c1",
+   "t": 155.97,
+   "sfx": "ui_click_soft",
+   "note": "west?"
+  },
+  {
+   "ch": "c2",
+   "t": 159.087,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c2",
+   "t": 159.49,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c2",
+   "t": 160.49,
+   "sfx": "stamp",
+   "note": "the clock"
+  },
+  {
+   "ch": "c2",
+   "t": 163.08,
+   "sfx": "waves",
+   "note": "the crossing from Lisbon"
+  },
+  {
+   "ch": "c2",
+   "t": 165.21,
+   "sfx": "ship_creak",
+   "note": "the Orford"
+  },
+  {
+   "ch": "c2",
+   "t": 166.55,
+   "sfx": "ui_click_soft",
+   "note": "the Orford"
+  },
+  {
+   "ch": "c2",
+   "t": 168.37,
+   "sfx": "ui_click_soft",
+   "note": "Lisbon"
+  },
+  {
+   "ch": "c2",
+   "t": 169.09,
+   "sfx": "paper_slide",
+   "note": "on board"
+  },
+  {
+   "ch": "c2",
+   "t": 170.59,
+   "sfx": "stamp",
+   "note": "John Harrison"
+  },
+  {
+   "ch": "c2",
+   "t": 174.535,
+   "sfx": "paper_slide",
+   "note": "his sea clock"
+  },
+  {
+   "ch": "c2",
+   "t": 174.935,
+   "sfx": "clock_tick",
+   "note": "the first sea clock"
+  },
+  {
+   "ch": "c2",
+   "t": 177.68,
+   "sfx": "gulls",
+   "note": "land"
+  },
+  {
+   "ch": "c2",
+   "t": 179.54,
+   "sfx": "paper_slide",
+   "note": "the chart"
+  },
+  {
+   "ch": "c2",
+   "t": 180.69,
+   "sfx": "ui_click_soft",
+   "note": "Start Point"
+  },
+  {
+   "ch": "c2",
+   "t": 183.45,
+   "sfx": "ui_click_soft",
+   "note": "Harrison"
+  },
+  {
+   "ch": "c2",
+   "t": 184.43,
+   "sfx": "ui_pop",
+   "note": "the Lizard"
+  },
+  {
+   "ch": "c2",
+   "t": 185.11,
+   "sfx": "ui_whoosh_short",
+   "note": "further west"
+  },
+  {
+   "ch": "c2",
+   "t": 186.23,
+   "sfx": "stamp",
+   "note": "he was right"
+  },
+  {
+   "ch": "c2",
+   "t": 188.57,
+   "sfx": "stamp",
+   "note": "60 miles"
+  },
+  {
+   "ch": "c2",
+   "t": 190.29,
+   "sfx": "ui_impact_bass_1",
+   "note": "in danger"
+  },
+  {
+   "ch": "c2",
+   "t": 191.96,
+   "sfx": "ui_whoosh",
+   "note": "the turning earth"
+  },
+  {
+   "ch": "c2",
+   "t": 193.47,
+   "sfx": "clock_tick",
+   "note": "a clock"
+  },
+  {
+   "ch": "c2",
+   "t": 195.73,
+   "sfx": "glass_clink",
+   "note": "the sun"
+  },
+  {
+   "ch": "c2",
+   "t": 196.75,
+   "sfx": "ui_click_soft",
+   "note": "the east first"
+  },
+  {
+   "ch": "c2",
+   "t": 198.47,
+   "sfx": "ui_whoosh_short",
+   "note": "further west"
+  },
+  {
+   "ch": "c2",
+   "t": 200.11,
+   "sfx": "ui_click_soft",
+   "note": "later noon"
+  },
+  {
+   "ch": "c2",
+   "t": 201.67,
+   "sfx": "paper_slide",
+   "note": "take a clock along"
+  },
+  {
+   "ch": "c2",
+   "t": 202.71,
+   "sfx": "clock_tick",
+   "note": "home time"
+  },
+  {
+   "ch": "c2",
+   "t": 204.19,
+   "sfx": "waves",
+   "note": "out at sea"
+  },
+  {
+   "ch": "c2",
+   "t": 206.65,
+   "sfx": "glass_clink",
+   "note": "the sun at its highest"
+  },
+  {
+   "ch": "c2",
+   "t": 208.01,
+   "sfx": "stamp",
+   "note": "noon where you are"
+  },
+  {
+   "ch": "c2",
+   "t": 209.37,
+   "sfx": "paper_slide",
+   "note": "the clock's face"
+  },
+  {
+   "ch": "c2",
+   "t": 211.69,
+   "sfx": "clock_tick",
+   "note": "three at home"
+  },
+  {
+   "ch": "c2",
+   "t": 211.89,
+   "sfx": "ui_click_soft",
+   "note": "3 o'clock at home"
+  },
+  {
+   "ch": "c2",
+   "t": 213.51,
+   "sfx": "stamp",
+   "note": "3 hours"
+  },
+  {
+   "ch": "c2",
+   "t": 216.45,
+   "sfx": "ui_click_soft",
+   "note": "24 hours"
+  },
+  {
+   "ch": "c2",
+   "t": 217.45,
+   "sfx": "stamp",
+   "note": "an eighth of a day"
+  },
+  {
+   "ch": "c2",
+   "t": 218.69,
+   "sfx": "ui_whoosh",
+   "note": "round the world"
+  },
+  {
+   "ch": "c2",
+   "t": 220.41,
+   "sfx": "ui_pop",
+   "note": "where you are"
+  },
+  {
+   "ch": "c2",
+   "t": 222.1,
+   "sfx": "clock_tick",
+   "note": "the seconds"
+  },
+  {
+   "ch": "c2",
+   "t": 224.3,
+   "sfx": "ui_click_soft",
+   "note": "1 minute"
+  },
+  {
+   "ch": "c2",
+   "t": 225.7,
+   "sfx": "thud",
+   "note": "wrong"
+  },
+  {
+   "ch": "c2",
+   "t": 226.14,
+   "sfx": "ui_whoosh_short",
+   "note": "off you go"
+  },
+  {
+   "ch": "c2",
+   "t": 226.54,
+   "sfx": "stamp",
+   "note": "17 miles"
+  },
+  {
+   "ch": "c2",
+   "t": 227.57,
+   "sfx": "waves",
+   "note": "the sea rolls"
+  },
+  {
+   "ch": "c2",
+   "t": 228.02,
+   "sfx": "ship_creak",
+   "note": "the ship rolls"
+  },
+  {
+   "ch": "c2",
+   "t": 230.18,
+   "sfx": "ui_click_soft",
+   "note": "a pendulum"
+  },
+  {
+   "ch": "c2",
+   "t": 230.18,
+   "sfx": "clock_tick",
+   "note": "it loses the beat"
+  },
+  {
+   "ch": "c2",
+   "t": 232.58,
+   "sfx": "ship_creak",
+   "note": "the ship rolls"
+  },
+  {
+   "ch": "c2",
+   "t": 233.1,
+   "sfx": "paper_slide",
+   "note": "Harrison's clock"
+  },
+  {
+   "ch": "c2",
+   "t": 234.71,
+   "sfx": "ui_pop",
+   "note": "springs"
+  },
+  {
+   "ch": "c2",
+   "t": 234.91,
+   "sfx": "clock_tick",
+   "note": "it keeps the beat"
+  },
+  {
+   "ch": "c2",
+   "t": 237.1,
+   "sfx": "paper_slide",
+   "note": "the workshop"
+  },
+  {
+   "ch": "c2",
+   "t": 239.43,
+   "sfx": "ui_click_soft",
+   "note": "the fourth"
+  },
+  {
+   "ch": "c2",
+   "t": 241.23,
+   "sfx": "stamp",
+   "note": "1759"
+  },
+  {
+   "ch": "c2",
+   "t": 241.53,
+   "sfx": "clock_tick",
+   "note": "the watch, five beats a second"
+  },
+  {
+   "ch": "c2",
+   "t": 243.05,
+   "sfx": "glass_clink",
+   "note": "the glass"
+  },
+  {
+   "ch": "c2",
+   "t": 244.33,
+   "sfx": "ui_whoosh",
+   "note": "across the Atlantic"
+  },
+  {
+   "ch": "c2",
+   "t": 244.68,
+   "sfx": "waves",
+   "note": "the voyage"
+  },
+  {
+   "ch": "c2",
+   "t": 247.09,
+   "sfx": "ui_click_soft",
+   "note": "Barbados"
+  },
+  {
+   "ch": "c2",
+   "t": 248.49,
+   "sfx": "ui_click_soft",
+   "note": "47 days"
+  },
+  {
+   "ch": "c2",
+   "t": 250.61,
+   "sfx": "stamp",
+   "note": "39 seconds"
+  },
+  {
+   "ch": "c2",
+   "t": 253.01,
+   "sfx": "stamp",
+   "note": "10 miles"
+  },
+  {
+   "ch": "c2",
+   "t": 254.33,
+   "sfx": "ui_click_soft",
+   "note": "60 miles"
+  },
+  {
+   "ch": "c2",
+   "t": 255.11,
+   "sfx": "ui_whoosh_short",
+   "note": "the circle shrinks"
+  },
+  {
+   "ch": "c2",
+   "t": 255.97,
+   "sfx": "ui_pop",
+   "note": "ten"
+  },
+  {
+   "ch": "c2",
+   "t": 257.09,
+   "sfx": "ui_whoosh",
+   "note": "back on deck"
+  },
+  {
+   "ch": "c2",
+   "t": 257.34,
+   "sfx": "waves",
+   "note": "a grey sea"
+  },
+  {
+   "ch": "c2",
+   "t": 260.14,
+   "sfx": "ui_click_soft",
+   "note": "the sun"
+  },
+  {
+   "ch": "c2",
+   "t": 260.54,
+   "sfx": "ui_click_soft",
+   "note": "or a star"
+  },
+  {
+   "ch": "c2",
+   "t": 261.22,
+   "sfx": "storm",
+   "note": "cloud"
+  },
+  {
+   "ch": "c3",
+   "t": 266.487,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c3",
+   "t": 266.65,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c3",
+   "t": 267.81,
+   "sfx": "stamp",
+   "note": "the radio"
+  },
+  {
+   "ch": "c3",
+   "t": 270.32,
+   "sfx": "ui_whoosh",
+   "note": "Paris"
+  },
+  {
+   "ch": "c3",
+   "t": 272.03,
+   "sfx": "ui_click_soft",
+   "note": "the Eiffel Tower"
+  },
+  {
+   "ch": "c3",
+   "t": 273.51,
+   "sfx": "telegraph_run",
+   "note": "the time, by radio"
+  },
+  {
+   "ch": "c3",
+   "t": 273.91,
+   "sfx": "radio_ping",
+   "note": "the waves go out"
+  },
+  {
+   "ch": "c3",
+   "t": 275.57,
+   "sfx": "clock_tick",
+   "note": "a clock slips"
+  },
+  {
+   "ch": "c3",
+   "t": 278.53,
+   "sfx": "paper_slide",
+   "note": "the ship"
+  },
+  {
+   "ch": "c3",
+   "t": 278.63,
+   "sfx": "waves",
+   "note": "far out at sea"
+  },
+  {
+   "ch": "c3",
+   "t": 279.59,
+   "sfx": "telegraph_run",
+   "note": "she hears it"
+  },
+  {
+   "ch": "c3",
+   "t": 283.17,
+   "sfx": "key_down",
+   "note": "the clock is set"
+  },
+  {
+   "ch": "c3",
+   "t": 283.57,
+   "sfx": "clock_tick",
+   "note": "right again"
+  },
+  {
+   "ch": "c3",
+   "t": 285.11,
+   "sfx": "ui_whoosh_short",
+   "note": "but where?"
+  },
+  {
+   "ch": "c3",
+   "t": 287.29,
+   "sfx": "ui_click_soft",
+   "note": "the sun"
+  },
+  {
+   "ch": "c3",
+   "t": 287.93,
+   "sfx": "glass_clink",
+   "note": "a star"
+  },
+  {
+   "ch": "c3",
+   "t": 288.58,
+   "sfx": "paper_slide",
+   "note": "the sea from above"
+  },
+  {
+   "ch": "c3",
+   "t": 288.93,
+   "sfx": "radio_ping",
+   "note": "a signal"
+  },
+  {
+   "ch": "c3",
+   "t": 291.01,
+   "sfx": "ui_click_soft",
+   "note": "how far?"
+  },
+  {
+   "ch": "c3",
+   "t": 292.18,
+   "sfx": "storm",
+   "note": "rain"
+  },
+  {
+   "ch": "c3",
+   "t": 294.79,
+   "sfx": "spark",
+   "note": "the lightning"
+  },
+  {
+   "ch": "c3",
+   "t": 295.91,
+   "sfx": "ui_click_soft",
+   "note": "one second"
+  },
+  {
+   "ch": "c3",
+   "t": 296.33,
+   "sfx": "ui_click_soft",
+   "note": "one second"
+  },
+  {
+   "ch": "c3",
+   "t": 296.75,
+   "sfx": "ui_click_soft",
+   "note": "one second"
+  },
+  {
+   "ch": "c3",
+   "t": 297.17,
+   "sfx": "ui_click_soft",
+   "note": "one second"
+  },
+  {
+   "ch": "c3",
+   "t": 297.59,
+   "sfx": "ui_click_soft",
+   "note": "one second"
+  },
+  {
+   "ch": "c3",
+   "t": 297.75,
+   "sfx": "rumble",
+   "note": "the thunder"
+  },
+  {
+   "ch": "c3",
+   "t": 298.69,
+   "sfx": "stamp",
+   "note": "5 seconds"
+  },
+  {
+   "ch": "c3",
+   "t": 300.25,
+   "sfx": "stamp",
+   "note": "1 mile"
+  },
+  {
+   "ch": "c3",
+   "t": 300.68,
+   "sfx": "ui_whoosh_short",
+   "note": "to the radio"
+  },
+  {
+   "ch": "c3",
+   "t": 303.79,
+   "sfx": "ui_whoosh",
+   "note": "much faster"
+  },
+  {
+   "ch": "c3",
+   "t": 306.03,
+   "sfx": "stamp",
+   "note": "1,000 feet"
+  },
+  {
+   "ch": "c3",
+   "t": 307.29,
+   "sfx": "ui_click_soft",
+   "note": "a millionth of a second"
+  },
+  {
+   "ch": "c3",
+   "t": 309.7,
+   "sfx": "ui_click_soft",
+   "note": "measure"
+  },
+  {
+   "ch": "c3",
+   "t": 310.3,
+   "sfx": "ui_click_soft",
+   "note": "how late"
+  },
+  {
+   "ch": "c3",
+   "t": 311.54,
+   "sfx": "ui_whoosh_short",
+   "note": "how far"
+  },
+  {
+   "ch": "c3",
+   "t": 312.2,
+   "sfx": "stamp",
+   "note": "the distance"
+  },
+  {
+   "ch": "c3",
+   "t": 313.35,
+   "sfx": "paper_slide",
+   "note": "the coast"
+  },
+  {
+   "ch": "c3",
+   "t": 316.3,
+   "sfx": "ui_click_soft",
+   "note": "MIT"
+  },
+  {
+   "ch": "c3",
+   "t": 317.08,
+   "sfx": "ui_click_soft",
+   "note": "Boston"
+  },
+  {
+   "ch": "c3",
+   "t": 320.1,
+   "sfx": "stamp",
+   "note": "LORAN"
+  },
+  {
+   "ch": "c3",
+   "t": 321.38,
+   "sfx": "thud",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 321.6,
+   "sfx": "thud",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 322.91,
+   "sfx": "radio_ping",
+   "note": "both send"
+  },
+  {
+   "ch": "c3",
+   "t": 323.11,
+   "sfx": "radio_ping",
+   "note": "both send"
+  },
+  {
+   "ch": "c3",
+   "t": 325.35,
+   "sfx": "ui_click_soft",
+   "note": "the first signal"
+  },
+  {
+   "ch": "c3",
+   "t": 327.07,
+   "sfx": "ui_click_soft",
+   "note": "the second signal"
+  },
+  {
+   "ch": "c3",
+   "t": 328.45,
+   "sfx": "quill",
+   "note": "a line on the map"
+  },
+  {
+   "ch": "c3",
+   "t": 330.55,
+   "sfx": "ui_whoosh_short",
+   "note": "the gap"
+  },
+  {
+   "ch": "c3",
+   "t": 332.33,
+   "sfx": "ui_click_soft",
+   "note": "the ship, somewhere on it"
+  },
+  {
+   "ch": "c3",
+   "t": 333.89,
+   "sfx": "thud",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 334.09,
+   "sfx": "thud",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 335.23,
+   "sfx": "radio_ping",
+   "note": "the second pair"
+  },
+  {
+   "ch": "c3",
+   "t": 335.53,
+   "sfx": "quill",
+   "note": "the second line"
+  },
+  {
+   "ch": "c3",
+   "t": 338.31,
+   "sfx": "ui_pop",
+   "note": "where the lines cross"
+  },
+  {
+   "ch": "c3",
+   "t": 339.0,
+   "sfx": "storm",
+   "note": "any weather"
+  },
+  {
+   "ch": "c3",
+   "t": 341.01,
+   "sfx": "ui_click_soft",
+   "note": "by day"
+  },
+  {
+   "ch": "c3",
+   "t": 341.79,
+   "sfx": "ui_whoosh_short",
+   "note": "by night"
+  },
+  {
+   "ch": "c3",
+   "t": 343.75,
+   "sfx": "stamp",
+   "note": "a few miles"
+  },
+  {
+   "ch": "c3",
+   "t": 344.61,
+   "sfx": "ui_whoosh",
+   "note": "the world"
+  },
+  {
+   "ch": "c3",
+   "t": 346.07,
+   "sfx": "ui_pop",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 346.18,
+   "sfx": "ui_pop",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 346.22,
+   "sfx": "ui_click_soft",
+   "note": "70 stations"
+  },
+  {
+   "ch": "c3",
+   "t": 346.29,
+   "sfx": "ui_pop",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 346.4,
+   "sfx": "ui_pop",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 346.51,
+   "sfx": "ui_pop",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 346.62,
+   "sfx": "ui_pop",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 346.73,
+   "sfx": "ui_pop",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 346.84,
+   "sfx": "ui_pop",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 346.95,
+   "sfx": "ui_pop",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 347.06,
+   "sfx": "ui_pop",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 347.44,
+   "sfx": "radio_ping",
+   "note": "covered"
+  },
+  {
+   "ch": "c3",
+   "t": 348.12,
+   "sfx": "stamp",
+   "note": "a third of the earth"
+  },
+  {
+   "ch": "c3",
+   "t": 349.18,
+   "sfx": "ui_click_soft",
+   "note": "at night"
+  },
+  {
+   "ch": "c3",
+   "t": 351.75,
+   "sfx": "thud",
+   "note": "a station stands on land"
+  },
+  {
+   "ch": "c3",
+   "t": 352.95,
+   "sfx": "waves",
+   "note": "most of it is water"
+  },
+  {
+   "ch": "c3",
+   "t": 354.83,
+   "sfx": "ui_whoosh_short",
+   "note": "where, then?"
+  },
+  {
+   "ch": "c3",
+   "t": 355.71,
+   "sfx": "thud",
+   "note": "a station"
+  },
+  {
+   "ch": "c3",
+   "t": 356.47,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "up"
+  },
+  {
+   "ch": "c3",
+   "t": 358.17,
+   "sfx": "radio_ping",
+   "note": "the whole world"
+  },
+  {
+   "ch": "c4",
+   "t": 360.453,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c4",
+   "t": 361.15,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c4",
+   "t": 362.31,
+   "sfx": "stamp",
+   "note": "the satellite"
+  },
+  {
+   "ch": "c4",
+   "t": 363.97,
+   "sfx": "rumble",
+   "note": "the rocket"
+  },
+  {
+   "ch": "c4",
+   "t": 367.71,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "into space"
+  },
+  {
+   "ch": "c4",
+   "t": 370.99,
+   "sfx": "stamp",
+   "note": "Sputnik"
+  },
+  {
+   "ch": "c4",
+   "t": 372.49,
+   "sfx": "sputnik_beep",
+   "note": "it beeped"
+  },
+  {
+   "ch": "c4",
+   "t": 372.94,
+   "sfx": "paper_slide",
+   "note": "the lunch table"
+  },
+  {
+   "ch": "c4",
+   "t": 374.63,
+   "sfx": "mug",
+   "note": "a cup goes down"
+  },
+  {
+   "ch": "c4",
+   "t": 375.41,
+   "sfx": "ui_click_soft",
+   "note": "Maryland"
+  },
+  {
+   "ch": "c4",
+   "t": 377.29,
+   "sfx": "glass_clink",
+   "note": "over lunch"
+  },
+  {
+   "ch": "c4",
+   "t": 378.69,
+   "sfx": "ui_click_soft",
+   "note": "nobody had tried"
+  },
+  {
+   "ch": "c4",
+   "t": 380.48,
+   "sfx": "paper_slide",
+   "note": "the radio room"
+  },
+  {
+   "ch": "c4",
+   "t": 383.26,
+   "sfx": "ui_click_soft",
+   "note": "William Guier"
+  },
+  {
+   "ch": "c4",
+   "t": 384.32,
+   "sfx": "ui_click_soft",
+   "note": "George Weiffenbach"
+  },
+  {
+   "ch": "c4",
+   "t": 385.56,
+   "sfx": "thud",
+   "note": "the radio"
+  },
+  {
+   "ch": "c4",
+   "t": 386.62,
+   "sfx": "ui_whoosh_short",
+   "note": "two feet of wire"
+  },
+  {
+   "ch": "c4",
+   "t": 387.32,
+   "sfx": "spark",
+   "note": "the wire goes in"
+  },
+  {
+   "ch": "c4",
+   "t": 388.66,
+   "sfx": "sputnik_beep",
+   "note": "they catch it"
+  },
+  {
+   "ch": "c4",
+   "t": 389.18,
+   "sfx": "paper_slide",
+   "note": "it comes over"
+  },
+  {
+   "ch": "c4",
+   "t": 390.48,
+   "sfx": "sputnik_pass",
+   "note": "the beep falls as it passes"
+  },
+  {
+   "ch": "c4",
+   "t": 392.73,
+   "sfx": "ui_click_soft",
+   "note": "higher"
+  },
+  {
+   "ch": "c4",
+   "t": 395.75,
+   "sfx": "ui_click_soft",
+   "note": "lower"
+  },
+  {
+   "ch": "c4",
+   "t": 396.86,
+   "sfx": "engine_pass",
+   "note": "a fire engine passes"
+  },
+  {
+   "ch": "c4",
+   "t": 399.55,
+   "sfx": "paper_slide",
+   "note": "near and far"
+  },
+  {
+   "ch": "c4",
+   "t": 399.8,
+   "sfx": "ui_whoosh_short",
+   "note": "far away"
+  },
+  {
+   "ch": "c4",
+   "t": 401.68,
+   "sfx": "ui_whoosh",
+   "note": "close by"
+  },
+  {
+   "ch": "c4",
+   "t": 402.58,
+   "sfx": "ui_click_soft",
+   "note": "it drops at once"
+  },
+  {
+   "ch": "c4",
+   "t": 403.47,
+   "sfx": "quill",
+   "note": "the curve"
+  },
+  {
+   "ch": "c4",
+   "t": 404.27,
+   "sfx": "ui_click_soft",
+   "note": "that drop"
+  },
+  {
+   "ch": "c4",
+   "t": 406.47,
+   "sfx": "ui_whoosh",
+   "note": "the whole path"
+  },
+  {
+   "ch": "c4",
+   "t": 407.43,
+   "sfx": "glass_clink",
+   "note": "round the earth"
+  },
+  {
+   "ch": "c4",
+   "t": 408.54,
+   "sfx": "paper_slide",
+   "note": "the corridor"
+  },
+  {
+   "ch": "c4",
+   "t": 410.49,
+   "sfx": "march",
+   "note": "they come in"
+  },
+  {
+   "ch": "c4",
+   "t": 412.86,
+   "sfx": "thud",
+   "note": "the door shuts"
+  },
+  {
+   "ch": "c4",
+   "t": 413.25,
+   "sfx": "paper_slide",
+   "note": "the drawing"
+  },
+  {
+   "ch": "c4",
+   "t": 414.26,
+   "sfx": "ui_pop",
+   "note": "where they were"
+  },
+  {
+   "ch": "c4",
+   "t": 416.32,
+   "sfx": "glass_clink",
+   "note": "the satellite"
+  },
+  {
+   "ch": "c4",
+   "t": 418.34,
+   "sfx": "ui_whoosh",
+   "note": "the drawing turns round"
+  },
+  {
+   "ch": "c4",
+   "t": 420.49,
+   "sfx": "glass_clink",
+   "note": "the satellite is known"
+  },
+  {
+   "ch": "c4",
+   "t": 422.53,
+   "sfx": "ui_pop",
+   "note": "where you are"
+  },
+  {
+   "ch": "c4",
+   "t": 423.57,
+   "sfx": "deep_sea",
+   "note": "under the sea"
+  },
+  {
+   "ch": "c4",
+   "t": 427.9,
+   "sfx": "ui_click_soft",
+   "note": "a missile submarine"
+  },
+  {
+   "ch": "c4",
+   "t": 429.62,
+   "sfx": "ui_click_soft",
+   "note": "where am I?"
+  },
+  {
+   "ch": "c4",
+   "t": 430.22,
+   "sfx": "radio_ping",
+   "note": "without a sound"
+  },
+  {
+   "ch": "c4",
+   "t": 431.23,
+   "sfx": "ui_whoosh",
+   "note": "up to orbit"
+  },
+  {
+   "ch": "c4",
+   "t": 434.5,
+   "sfx": "glass_clink",
+   "note": "a navy satellite"
+  },
+  {
+   "ch": "c4",
+   "t": 434.64,
+   "sfx": "glass_clink",
+   "note": "a navy satellite"
+  },
+  {
+   "ch": "c4",
+   "t": 434.78,
+   "sfx": "glass_clink",
+   "note": "a navy satellite"
+  },
+  {
+   "ch": "c4",
+   "t": 434.92,
+   "sfx": "glass_clink",
+   "note": "a navy satellite"
+  },
+  {
+   "ch": "c4",
+   "t": 436.52,
+   "sfx": "stamp",
+   "note": "Transit"
+  },
+  {
+   "ch": "c4",
+   "t": 439.06,
+   "sfx": "radio_ping",
+   "note": "she listens"
+  },
+  {
+   "ch": "c4",
+   "t": 440.38,
+   "sfx": "ui_pop",
+   "note": "her place"
+  },
+  {
+   "ch": "c4",
+   "t": 441.7,
+   "sfx": "stamp",
+   "note": "600 feet"
+  },
+  {
+   "ch": "c4",
+   "t": 442.88,
+   "sfx": "paper_slide",
+   "note": "waiting"
+  },
+  {
+   "ch": "c4",
+   "t": 444.45,
+   "sfx": "clock_tick",
+   "note": "an hour or more"
+  },
+  {
+   "ch": "c4",
+   "t": 446.69,
+   "sfx": "radio_ping",
+   "note": "it comes over"
+  },
+  {
+   "ch": "c4",
+   "t": 446.97,
+   "sfx": "waves",
+   "note": "a ship can wait"
+  },
+  {
+   "ch": "c4",
+   "t": 449.19,
+   "sfx": "ui_whoosh",
+   "note": "a plane"
+  },
+  {
+   "ch": "c4",
+   "t": 450.37,
+   "sfx": "thud",
+   "note": "cannot"
+  },
+  {
+   "ch": "c4",
+   "t": 450.49,
+   "sfx": "ui_whoosh",
+   "note": "the whole earth"
+  },
+  {
+   "ch": "c4",
+   "t": 453.4,
+   "sfx": "ui_pop",
+   "note": "a dot"
+  },
+  {
+   "ch": "c4",
+   "t": 454.42,
+   "sfx": "ui_pop",
+   "note": "a dot"
+  },
+  {
+   "ch": "c4",
+   "t": 454.51,
+   "sfx": "ui_pop",
+   "note": "a dot"
+  },
+  {
+   "ch": "c4",
+   "t": 454.6,
+   "sfx": "ui_pop",
+   "note": "a dot"
+  },
+  {
+   "ch": "c4",
+   "t": 454.69,
+   "sfx": "ui_pop",
+   "note": "a dot"
+  },
+  {
+   "ch": "c4",
+   "t": 454.78,
+   "sfx": "ui_pop",
+   "note": "a dot"
+  },
+  {
+   "ch": "c4",
+   "t": 454.96,
+   "sfx": "ui_pop",
+   "note": "a dot"
+  },
+  {
+   "ch": "c4",
+   "t": 455.04,
+   "sfx": "ui_pop",
+   "note": "a dot"
+  },
+  {
+   "ch": "c4",
+   "t": 455.12,
+   "sfx": "ui_pop",
+   "note": "a dot"
+  },
+  {
+   "ch": "c4",
+   "t": 455.2,
+   "sfx": "ui_pop",
+   "note": "a dot"
+  },
+  {
+   "ch": "c4",
+   "t": 455.28,
+   "sfx": "ui_pop",
+   "note": "a dot"
+  },
+  {
+   "ch": "c4",
+   "t": 455.36,
+   "sfx": "ui_pop",
+   "note": "a dot"
+  },
+  {
+   "ch": "c4",
+   "t": 455.44,
+   "sfx": "ui_pop",
+   "note": "a dot"
+  },
+  {
+   "ch": "c5",
+   "t": 457.82,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c5",
+   "t": 458.76,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c5",
+   "t": 459.58,
+   "sfx": "stamp",
+   "note": "the dot"
+  },
+  {
+   "ch": "c5",
+   "t": 461.98,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "back to space"
+  },
+  {
+   "ch": "c5",
+   "t": 469.03,
+   "sfx": "stamp",
+   "note": "GPS"
+  },
+  {
+   "ch": "c5",
+   "t": 469.13,
+   "sfx": "ui_pop",
+   "note": "a question becomes a dot"
+  },
+  {
+   "ch": "c5",
+   "t": 469.21,
+   "sfx": "ui_pop",
+   "note": "a question becomes a dot"
+  },
+  {
+   "ch": "c5",
+   "t": 469.29,
+   "sfx": "ui_pop",
+   "note": "a question becomes a dot"
+  },
+  {
+   "ch": "c5",
+   "t": 469.37,
+   "sfx": "ui_pop",
+   "note": "a question becomes a dot"
+  },
+  {
+   "ch": "c5",
+   "t": 469.45,
+   "sfx": "ui_pop",
+   "note": "a question becomes a dot"
+  },
+  {
+   "ch": "c5",
+   "t": 470.41,
+   "sfx": "ui_whoosh_short",
+   "note": "today"
+  },
+  {
+   "ch": "c5",
+   "t": 471.11,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c5",
+   "t": 471.195,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c5",
+   "t": 471.28,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c5",
+   "t": 471.365,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c5",
+   "t": 471.45,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c5",
+   "t": 471.45,
+   "sfx": "stamp",
+   "note": "about 30"
+  },
+  {
+   "ch": "c5",
+   "t": 471.535,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c5",
+   "t": 471.62,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c5",
+   "t": 471.705,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c5",
+   "t": 471.79,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c5",
+   "t": 471.875,
+   "sfx": "glass_clink",
+   "note": "a satellite"
+  },
+  {
+   "ch": "c5",
+   "t": 474.35,
+   "sfx": "radio_ping",
+   "note": "four of them"
+  },
+  {
+   "ch": "c5",
+   "t": 474.4,
+   "sfx": "ui_click_soft",
+   "note": "4"
+  },
+  {
+   "ch": "c5",
+   "t": 474.45,
+   "sfx": "radio_ping",
+   "note": "four of them"
+  },
+  {
+   "ch": "c5",
+   "t": 474.55,
+   "sfx": "radio_ping",
+   "note": "four of them"
+  },
+  {
+   "ch": "c5",
+   "t": 474.65,
+   "sfx": "radio_ping",
+   "note": "four of them"
+  },
+  {
+   "ch": "c5",
+   "t": 475.33,
+   "sfx": "ui_pop",
+   "note": "above you"
+  },
+  {
+   "ch": "c5",
+   "t": 475.89,
+   "sfx": "ui_pop",
+   "note": "anywhere"
+  },
+  {
+   "ch": "c5",
+   "t": 475.99,
+   "sfx": "ui_pop",
+   "note": "anywhere"
+  },
+  {
+   "ch": "c5",
+   "t": 476.09,
+   "sfx": "ui_pop",
+   "note": "anywhere"
+  },
+  {
+   "ch": "c5",
+   "t": 476.19,
+   "sfx": "ui_pop",
+   "note": "anywhere"
+  },
+  {
+   "ch": "c5",
+   "t": 477.46,
+   "sfx": "paper_slide",
+   "note": "the clock inside"
+  },
+  {
+   "ch": "c5",
+   "t": 479.37,
+   "sfx": "clock_tick",
+   "note": "a very good clock"
+  },
+  {
+   "ch": "c5",
+   "t": 481.65,
+   "sfx": "ui_click_soft",
+   "note": "faster up there"
+  },
+  {
+   "ch": "c5",
+   "t": 484.07,
+   "sfx": "key_down",
+   "note": "set back"
+  },
+  {
+   "ch": "c5",
+   "t": 484.57,
+   "sfx": "ui_click_soft",
+   "note": "slow, before launch"
+  },
+  {
+   "ch": "c5",
+   "t": 485.31,
+   "sfx": "ui_whoosh",
+   "note": "launch"
+  },
+  {
+   "ch": "c5",
+   "t": 486.36,
+   "sfx": "ui_whoosh_short",
+   "note": "the satellite"
+  },
+  {
+   "ch": "c5",
+   "t": 487.47,
+   "sfx": "radio_ping",
+   "note": "it sends"
+  },
+  {
+   "ch": "c5",
+   "t": 488.09,
+   "sfx": "paper_rustle",
+   "note": "a slip"
+  },
+  {
+   "ch": "c5",
+   "t": 488.51,
+   "sfx": "paper_rustle",
+   "note": "a slip"
+  },
+  {
+   "ch": "c5",
+   "t": 488.93,
+   "sfx": "paper_rustle",
+   "note": "a slip"
+  },
+  {
+   "ch": "c5",
+   "t": 489.35,
+   "sfx": "paper_rustle",
+   "note": "a slip"
+  },
+  {
+   "ch": "c5",
+   "t": 489.77,
+   "sfx": "paper_rustle",
+   "note": "a slip"
+  },
+  {
+   "ch": "c5",
+   "t": 490.19,
+   "sfx": "paper_rustle",
+   "note": "a slip"
+  },
+  {
+   "ch": "c5",
+   "t": 491.29,
+   "sfx": "ui_click_soft",
+   "note": "where it is"
+  },
+  {
+   "ch": "c5",
+   "t": 492.27,
+   "sfx": "ui_click_soft",
+   "note": "what time it is"
+  },
+  {
+   "ch": "c5",
+   "t": 492.37,
+   "sfx": "clock_tick",
+   "note": "what time it is"
+  },
+  {
+   "ch": "c5",
+   "t": 493.65,
+   "sfx": "ui_whoosh",
+   "note": "the slip falls"
+  },
+  {
+   "ch": "c5",
+   "t": 495.37,
+   "sfx": "stamp",
+   "note": "1/15 of a second"
+  },
+  {
+   "ch": "c5",
+   "t": 499.25,
+   "sfx": "ui_click_soft",
+   "note": "a blink"
+  },
+  {
+   "ch": "c5",
+   "t": 499.39,
+   "sfx": "ui_click_soft",
+   "note": "a blink"
+  },
+  {
+   "ch": "c5",
+   "t": 501.31,
+   "sfx": "paper_slide",
+   "note": "the slip is read"
+  },
+  {
+   "ch": "c5",
+   "t": 502.65,
+   "sfx": "clock_tick",
+   "note": "a little late"
+  },
+  {
+   "ch": "c5",
+   "t": 504.67,
+   "sfx": "rumble",
+   "note": "like the thunder"
+  },
+  {
+   "ch": "c5",
+   "t": 505.81,
+   "sfx": "ui_click_soft",
+   "note": "how late"
+  },
+  {
+   "ch": "c5",
+   "t": 507.99,
+   "sfx": "ui_whoosh_short",
+   "note": "how far"
+  },
+  {
+   "ch": "c5",
+   "t": 508.79,
+   "sfx": "stamp",
+   "note": "how far away"
+  },
+  {
+   "ch": "c5",
+   "t": 510.46,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c5",
+   "t": 511.81,
+   "sfx": "radio_ping",
+   "note": "one satellite"
+  },
+  {
+   "ch": "c5",
+   "t": 513.84,
+   "sfx": "ui_whoosh_short",
+   "note": "a circle"
+  },
+  {
+   "ch": "c5",
+   "t": 514.89,
+   "sfx": "radio_ping",
+   "note": "a second one"
+  },
+  {
+   "ch": "c5",
+   "t": 515.19,
+   "sfx": "ui_whoosh_short",
+   "note": "a circle"
+  },
+  {
+   "ch": "c5",
+   "t": 516.11,
+   "sfx": "ui_click_soft",
+   "note": "a crossing"
+  },
+  {
+   "ch": "c5",
+   "t": 516.27,
+   "sfx": "ui_click_soft",
+   "note": "a crossing"
+  },
+  {
+   "ch": "c5",
+   "t": 517.33,
+   "sfx": "radio_ping",
+   "note": "a third one"
+  },
+  {
+   "ch": "c5",
+   "t": 517.63,
+   "sfx": "ui_whoosh_short",
+   "note": "a circle"
+  },
+  {
+   "ch": "c5",
+   "t": 518.37,
+   "sfx": "ui_pop",
+   "note": "one place"
+  },
+  {
+   "ch": "c5",
+   "t": 521.25,
+   "sfx": "paper_slide",
+   "note": "the phone's clock"
+  },
+  {
+   "ch": "c5",
+   "t": 523.75,
+   "sfx": "clock_tick",
+   "note": "a cheap clock"
+  },
+  {
+   "ch": "c5",
+   "t": 524.89,
+   "sfx": "ui_click_soft",
+   "note": "cheap"
+  },
+  {
+   "ch": "c5",
+   "t": 526.57,
+   "sfx": "ui_click_soft",
+   "note": "1/1000 of a second"
+  },
+  {
+   "ch": "c5",
+   "t": 527.95,
+   "sfx": "ui_whoosh",
+   "note": "every circle grows"
+  },
+  {
+   "ch": "c5",
+   "t": 529.45,
+   "sfx": "stamp",
+   "note": "186 miles"
+  },
+  {
+   "ch": "c5",
+   "t": 532.41,
+   "sfx": "thud",
+   "note": "they miss"
+  },
+  {
+   "ch": "c5",
+   "t": 535.89,
+   "sfx": "ui_click_soft",
+   "note": "forward"
+  },
+  {
+   "ch": "c5",
+   "t": 536.83,
+   "sfx": "ui_click_soft",
+   "note": "back"
+  },
+  {
+   "ch": "c5",
+   "t": 538.25,
+   "sfx": "ui_whoosh_short",
+   "note": "grow"
+  },
+  {
+   "ch": "c5",
+   "t": 538.93,
+   "sfx": "ui_whoosh_short",
+   "note": "shrink"
+  },
+  {
+   "ch": "c5",
+   "t": 540.59,
+   "sfx": "ui_whoosh_short",
+   "note": "together"
+  },
+  {
+   "ch": "c5",
+   "t": 541.17,
+   "sfx": "ui_pop",
+   "note": "one point"
+  },
+  {
+   "ch": "c5",
+   "t": 543.03,
+   "sfx": "ui_click_soft",
+   "note": "you"
+  },
+  {
+   "ch": "c5",
+   "t": 544.27,
+   "sfx": "paper_slide",
+   "note": "the flat map"
+  },
+  {
+   "ch": "c5",
+   "t": 546.85,
+   "sfx": "ui_whoosh",
+   "note": "the ground rises"
+  },
+  {
+   "ch": "c5",
+   "t": 550.43,
+   "sfx": "ui_click_soft",
+   "note": "north"
+  },
+  {
+   "ch": "c5",
+   "t": 551.61,
+   "sfx": "ui_click_soft",
+   "note": "east"
+  },
+  {
+   "ch": "c5",
+   "t": 553.39,
+   "sfx": "ui_click_soft",
+   "note": "high"
+  },
+  {
+   "ch": "c5",
+   "t": 554.99,
+   "sfx": "ui_click_soft",
+   "note": "time"
+  },
+  {
+   "ch": "c5",
+   "t": 554.99,
+   "sfx": "clock_tick",
+   "note": "time"
+  },
+  {
+   "ch": "c5",
+   "t": 558.1,
+   "sfx": "radio_ping",
+   "note": "four satellites"
+  },
+  {
+   "ch": "c5",
+   "t": 558.2,
+   "sfx": "stamp",
+   "note": "4 satellites"
+  },
+  {
+   "ch": "c5",
+   "t": 558.21,
+   "sfx": "radio_ping",
+   "note": "four satellites"
+  },
+  {
+   "ch": "c5",
+   "t": 558.32,
+   "sfx": "radio_ping",
+   "note": "four satellites"
+  },
+  {
+   "ch": "c5",
+   "t": 558.43,
+   "sfx": "radio_ping",
+   "note": "four satellites"
+  },
+  {
+   "ch": "c5",
+   "t": 559.28,
+   "sfx": "paper_slide",
+   "note": "the phone"
+  },
+  {
+   "ch": "c5",
+   "t": 561.53,
+   "sfx": "ui_click_soft",
+   "note": "your phone"
+  },
+  {
+   "ch": "c5",
+   "t": 562.61,
+   "sfx": "ui_pop",
+   "note": "the dot"
+  },
+  {
+   "ch": "c5",
+   "t": 564.41,
+   "sfx": "radio_ping",
+   "note": "by listening"
+  },
+  {
+   "ch": "c5",
+   "t": 566.18,
+   "sfx": "ui_whoosh",
+   "note": "the year 2000"
+  },
+  {
+   "ch": "c5",
+   "t": 570.1,
+   "sfx": "ui_whoosh",
+   "note": "made worse on purpose"
+  },
+  {
+   "ch": "c5",
+   "t": 572.5,
+   "sfx": "clock_tick",
+   "note": "to midnight"
+  },
+  {
+   "ch": "c5",
+   "t": 573.95,
+   "sfx": "stamp",
+   "note": "midnight"
+  },
+  {
+   "ch": "c5",
+   "t": 575.35,
+   "sfx": "key_up",
+   "note": "switched off"
+  },
+  {
+   "ch": "c5",
+   "t": 579.89,
+   "sfx": "ui_click_soft",
+   "note": "a football field"
+  },
+  {
+   "ch": "c5",
+   "t": 580.68,
+   "sfx": "ui_whoosh_short",
+   "note": "the dot shrinks"
+  },
+  {
+   "ch": "c5",
+   "t": 581.65,
+   "sfx": "stamp",
+   "note": "60 feet"
+  },
+  {
+   "ch": "c5",
+   "t": 582.31,
+   "sfx": "ui_click_soft",
+   "note": "today"
+  },
+  {
+   "ch": "c5",
+   "t": 584.6,
+   "sfx": "ui_whoosh_short",
+   "note": "smaller again"
+  },
+  {
+   "ch": "c5",
+   "t": 585.98,
+   "sfx": "stamp",
+   "note": "16 feet"
+  },
+  {
+   "ch": "c5",
+   "t": 586.92,
+   "sfx": "ui_whoosh",
+   "note": "the city"
+  },
+  {
+   "ch": "c5",
+   "t": 588.45,
+   "sfx": "ui_pop",
+   "note": "something that needs it"
+  },
+  {
+   "ch": "c5",
+   "t": 588.67,
+   "sfx": "ui_pop",
+   "note": "something that needs it"
+  },
+  {
+   "ch": "c5",
+   "t": 588.89,
+   "sfx": "ui_pop",
+   "note": "something that needs it"
+  },
+  {
+   "ch": "c5",
+   "t": 589.11,
+   "sfx": "ui_pop",
+   "note": "something that needs it"
+  },
+  {
+   "ch": "c5",
+   "t": 589.33,
+   "sfx": "ui_pop",
+   "note": "something that needs it"
+  },
+  {
+   "ch": "c5",
+   "t": 589.55,
+   "sfx": "ui_pop",
+   "note": "something that needs it"
+  },
+  {
+   "ch": "c5",
+   "t": 589.77,
+   "sfx": "ui_pop",
+   "note": "something that needs it"
+  },
+  {
+   "ch": "c5",
+   "t": 590.22,
+   "sfx": "ui_pop",
+   "note": "where you are"
+  },
+  {
+   "ch": "c6",
+   "t": 593.4,
+   "sfx": "paper_slide",
+   "note": "the phone"
+  },
+  {
+   "ch": "c6",
+   "t": 594.55,
+   "sfx": "key_down",
+   "note": "a key"
+  },
+  {
+   "ch": "c6",
+   "t": 594.79,
+   "sfx": "key_down",
+   "note": "a key"
+  },
+  {
+   "ch": "c6",
+   "t": 595.03,
+   "sfx": "key_down",
+   "note": "a key"
+  },
+  {
+   "ch": "c6",
+   "t": 596.11,
+   "sfx": "ui_whoosh",
+   "note": "the dot goes over"
+  },
+  {
+   "ch": "c6",
+   "t": 597.05,
+   "sfx": "engine_pass",
+   "note": "the ambulance sets off"
+  },
+  {
+   "ch": "c6",
+   "t": 599.03,
+   "sfx": "ui_pop",
+   "note": "found"
+  },
+  {
+   "ch": "c6",
+   "t": 599.68,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "in the clouds"
+  },
+  {
+   "ch": "c6",
+   "t": 599.93,
+   "sfx": "rumble",
+   "note": "the engines"
+  },
+  {
+   "ch": "c6",
+   "t": 601.71,
+   "sfx": "radio_ping",
+   "note": "a little help"
+  },
+  {
+   "ch": "c6",
+   "t": 602.99,
+   "sfx": "ui_click_soft",
+   "note": "a plane"
+  },
+  {
+   "ch": "c6",
+   "t": 604.19,
+   "sfx": "ui_whoosh_short",
+   "note": "down the line"
+  },
+  {
+   "ch": "c6",
+   "t": 606.37,
+   "sfx": "stamp",
+   "note": "200 feet"
+  },
+  {
+   "ch": "c6",
+   "t": 608.08,
+   "sfx": "paper_slide",
+   "note": "the same time"
+  },
+  {
+   "ch": "c6",
+   "t": 610.53,
+   "sfx": "clock_tick",
+   "note": "the time"
+  },
+  {
+   "ch": "c6",
+   "t": 611.55,
+   "sfx": "ui_click_soft",
+   "note": "phone networks"
+  },
+  {
+   "ch": "c6",
+   "t": 612.79,
+   "sfx": "coins",
+   "note": "banks"
+  },
+  {
+   "ch": "c6",
+   "t": 613.75,
+   "sfx": "spark",
+   "note": "power grids"
+  },
+  {
+   "ch": "c6",
+   "t": 615.43,
+   "sfx": "clock_tick",
+   "note": "all on one time"
+  },
+  {
+   "ch": "c6",
+   "t": 618.21,
+   "sfx": "thud",
+   "note": "it stops"
+  },
+  {
+   "ch": "c6",
+   "t": 619.39,
+   "sfx": "stamp",
+   "note": "a billion dollars"
+  },
+  {
+   "ch": "c6",
+   "t": 622.6,
+   "sfx": "ui_whoosh",
+   "note": "the street"
+  },
+  {
+   "ch": "c6",
+   "t": 624.23,
+   "sfx": "ui_pop",
+   "note": "the dot"
+  },
+  {
+   "ch": "c6",
+   "t": 624.83,
+   "sfx": "ui_whoosh_short",
+   "note": "smaller"
+  },
+  {
+   "ch": "c6",
+   "t": 626.53,
+   "sfx": "stamp",
+   "note": "16 feet"
+  },
+  {
+   "ch": "c6",
+   "t": 628.57,
+   "sfx": "ui_click_soft",
+   "note": "this one, or that one"
+  },
+  {
+   "ch": "c6",
+   "t": 628.87,
+   "sfx": "ui_click_soft",
+   "note": "this one, or that one"
+  },
+  {
+   "ch": "c6",
+   "t": 629.94,
+   "sfx": "paper_slide",
+   "note": "the path"
+  },
+  {
+   "ch": "c6",
+   "t": 630.77,
+   "sfx": "stamp",
+   "note": "3 feet"
+  },
+  {
+   "ch": "c6",
+   "t": 632.47,
+   "sfx": "march",
+   "note": "steps"
+  },
+  {
+   "ch": "c6",
+   "t": 633.49,
+   "sfx": "ui_pop",
+   "note": "the door"
+  },
+  {
+   "ch": "c6",
+   "t": 634.02,
+   "sfx": "ui_whoosh",
+   "note": "a car on the road"
+  },
+  {
+   "ch": "c6",
+   "t": 634.85,
+   "sfx": "stamp",
+   "note": "4 inches"
+  },
+  {
+   "ch": "c6",
+   "t": 636.89,
+   "sfx": "ui_pop",
+   "note": "the car's own dot"
+  },
+  {
+   "ch": "c6",
+   "t": 637.47,
+   "sfx": "ui_click_soft",
+   "note": "in its lane"
+  },
+  {
+   "ch": "c6",
+   "t": 638.37,
+   "sfx": "paper_slide",
+   "note": "the field"
+  },
+  {
+   "ch": "c6",
+   "t": 640.74,
+   "sfx": "ui_pop",
+   "note": "a smaller dot"
+  },
+  {
+   "ch": "c6",
+   "t": 642.12,
+   "sfx": "thud",
+   "note": "the station"
+  },
+  {
+   "ch": "c6",
+   "t": 643.61,
+   "sfx": "radio_ping",
+   "note": "it tells them"
+  },
+  {
+   "ch": "c6",
+   "t": 644.75,
+   "sfx": "ui_click_soft",
+   "note": "how far off"
+  },
+  {
+   "ch": "c6",
+   "t": 647.5,
+   "sfx": "rumble",
+   "note": "the tractor"
+  },
+  {
+   "ch": "c6",
+   "t": 649.7,
+   "sfx": "stamp",
+   "note": "an inch or two"
+  },
+  {
+   "ch": "c6",
+   "t": 650.71,
+   "sfx": "storm",
+   "note": "snow"
+  },
+  {
+   "ch": "c6",
+   "t": 651.6,
+   "sfx": "ui_click_soft",
+   "note": "Alaska"
+  },
+  {
+   "ch": "c6",
+   "t": 653.86,
+   "sfx": "rumble",
+   "note": "the snowplow"
+  },
+  {
+   "ch": "c6",
+   "t": 656.12,
+   "sfx": "ui_whoosh_short",
+   "note": "the screen"
+  },
+  {
+   "ch": "c6",
+   "t": 656.42,
+   "sfx": "ui_pop",
+   "note": "on the screen"
+  },
+  {
+   "ch": "c6",
+   "t": 657.92,
+   "sfx": "ui_click_soft",
+   "note": "the lane"
+  },
+  {
+   "ch": "c6",
+   "t": 658.8,
+   "sfx": "paper_slide",
+   "note": "the ground"
+  },
+  {
+   "ch": "c6",
+   "t": 662.33,
+   "sfx": "rumble",
+   "note": "the ground moves"
+  },
+  {
+   "ch": "c6",
+   "t": 662.43,
+   "sfx": "ice_crack",
+   "note": "the crack"
+  },
+  {
+   "ch": "c6",
+   "t": 663.39,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "California from above"
+  },
+  {
+   "ch": "c6",
+   "t": 664.24,
+   "sfx": "ui_click_soft",
+   "note": "California"
+  },
+  {
+   "ch": "c6",
+   "t": 666.31,
+   "sfx": "rumble",
+   "note": "they slide"
+  },
+  {
+   "ch": "c6",
+   "t": 668.25,
+   "sfx": "stamp",
+   "note": "2 inches a year"
+  },
+  {
+   "ch": "c6",
+   "t": 669.83,
+   "sfx": "ui_pop",
+   "note": "a station's dot"
+  },
+  {
+   "ch": "c6",
+   "t": 669.93,
+   "sfx": "ui_pop",
+   "note": "a station's dot"
+  },
+  {
+   "ch": "c6",
+   "t": 670.03,
+   "sfx": "ui_pop",
+   "note": "a station's dot"
+  },
+  {
+   "ch": "c6",
+   "t": 670.13,
+   "sfx": "ui_pop",
+   "note": "a station's dot"
+  },
+  {
+   "ch": "c6",
+   "t": 670.23,
+   "sfx": "ui_pop",
+   "note": "a station's dot"
+  },
+  {
+   "ch": "c6",
+   "t": 670.33,
+   "sfx": "ui_pop",
+   "note": "a station's dot"
+  },
+  {
+   "ch": "c6",
+   "t": 670.43,
+   "sfx": "ui_pop",
+   "note": "a station's dot"
+  },
+  {
+   "ch": "c6",
+   "t": 670.53,
+   "sfx": "ui_pop",
+   "note": "a station's dot"
+  },
+  {
+   "ch": "c6",
+   "t": 672.61,
+   "sfx": "rumble",
+   "note": "an earthquake"
+  },
+  {
+   "ch": "c6",
+   "t": 672.62,
+   "sfx": "ui_whoosh_short",
+   "note": "a phone"
+  },
+  {
+   "ch": "c6",
+   "t": 672.74,
+   "sfx": "ui_whoosh_short",
+   "note": "a phone"
+  },
+  {
+   "ch": "c6",
+   "t": 673.16,
+   "sfx": "key_down",
+   "note": "the warning"
+  },
+  {
+   "ch": "c6",
+   "t": 673.4,
+   "sfx": "key_down",
+   "note": "the warning"
+  },
+  {
+   "ch": "c6",
+   "t": 673.64,
+   "sfx": "key_down",
+   "note": "the warning"
+  },
+  {
+   "ch": "c6",
+   "t": 673.88,
+   "sfx": "key_down",
+   "note": "the warning"
+  },
+  {
+   "ch": "c6",
+   "t": 675.58,
+   "sfx": "ui_whoosh_short",
+   "note": "the phone"
+  },
+  {
+   "ch": "c6",
+   "t": 676.28,
+   "sfx": "ui_click_soft",
+   "note": "16 feet"
+  },
+  {
+   "ch": "c6",
+   "t": 678.4,
+   "sfx": "ui_whoosh",
+   "note": "out to space"
+  },
+  {
+   "ch": "c6",
+   "t": 681.04,
+   "sfx": "glass_clink",
+   "note": "a new satellite"
+  },
+  {
+   "ch": "c6",
+   "t": 681.16,
+   "sfx": "glass_clink",
+   "note": "a new satellite"
+  },
+  {
+   "ch": "c6",
+   "t": 681.28,
+   "sfx": "glass_clink",
+   "note": "a new satellite"
+  },
+  {
+   "ch": "c6",
+   "t": 681.4,
+   "sfx": "glass_clink",
+   "note": "a new satellite"
+  },
+  {
+   "ch": "c6",
+   "t": 681.52,
+   "sfx": "glass_clink",
+   "note": "a new satellite"
+  },
+  {
+   "ch": "c6",
+   "t": 681.64,
+   "sfx": "glass_clink",
+   "note": "a new satellite"
+  },
+  {
+   "ch": "c6",
+   "t": 681.71,
+   "sfx": "ui_click_soft",
+   "note": "6 new satellites"
+  },
+  {
+   "ch": "c6",
+   "t": 682.7,
+   "sfx": "ui_whoosh",
+   "note": "they go up"
+  },
+  {
+   "ch": "c6",
+   "t": 683.42,
+   "sfx": "ui_whoosh_short",
+   "note": "much lower"
+  },
+  {
+   "ch": "c6",
+   "t": 684.74,
+   "sfx": "ui_click_soft",
+   "note": "GPS"
+  },
+  {
+   "ch": "c6",
+   "t": 685.53,
+   "sfx": "paper_slide",
+   "note": "the room"
+  },
+  {
+   "ch": "c6",
+   "t": 687.83,
+   "sfx": "radio_ping",
+   "note": "the old signal"
+  },
+  {
+   "ch": "c6",
+   "t": 688.65,
+   "sfx": "radio_ping",
+   "note": "the new signal"
+  },
+  {
+   "ch": "c6",
+   "t": 689.05,
+   "sfx": "stamp",
+   "note": "100 times stronger"
+  },
+  {
+   "ch": "c6",
+   "t": 690.24,
+   "sfx": "ui_whoosh_short",
+   "note": "through the roof"
+  },
+  {
+   "ch": "c6",
+   "t": 691.13,
+   "sfx": "ui_click_soft",
+   "note": "the lamp"
+  },
+  {
+   "ch": "c6",
+   "t": 692.33,
+   "sfx": "ui_whoosh_short",
+   "note": "the dot shrinks"
+  },
+  {
+   "ch": "c6",
+   "t": 693.43,
+   "sfx": "stamp",
+   "note": "an inch or two"
+  },
+  {
+   "ch": "c6",
+   "t": 694.27,
+   "sfx": "ui_whoosh_short",
+   "note": "the airport"
+  },
+  {
+   "ch": "c6",
+   "t": 695.76,
+   "sfx": "ui_click_soft",
+   "note": "the way there"
+  },
+  {
+   "ch": "c6",
+   "t": 696.66,
+   "sfx": "march",
+   "note": "steps"
+  },
+  {
+   "ch": "c6",
+   "t": 697.36,
+   "sfx": "ui_pop",
+   "note": "the gate"
+  },
+  {
+   "ch": "c6",
+   "t": 698.55,
+   "sfx": "ui_whoosh_short",
+   "note": "the corridor"
+  },
+  {
+   "ch": "c6",
+   "t": 699.36,
+   "sfx": "march",
+   "note": "the crew"
+  },
+  {
+   "ch": "c6",
+   "t": 700.84,
+   "sfx": "ui_pop",
+   "note": "the right door"
+  },
+  {
+   "ch": "c6",
+   "t": 701.7,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "the dot leaves the earth"
+  },
+  {
+   "ch": "c6",
+   "t": 703.9,
+   "sfx": "rumble",
+   "note": "the moon"
+  },
+  {
+   "ch": "c6",
+   "t": 706.06,
+   "sfx": "ui_click_soft",
+   "note": "the lander"
+  },
+  {
+   "ch": "c6",
+   "t": 707.2,
+   "sfx": "radio_ping",
+   "note": "it listens"
+  },
+  {
+   "ch": "c6",
+   "t": 707.62,
+   "sfx": "ui_whoosh_short",
+   "note": "the same satellites"
+  },
+  {
+   "ch": "c6",
+   "t": 710.21,
+   "sfx": "stamp",
+   "note": "225,000 miles"
+  },
+  {
+   "ch": "c6",
+   "t": 713.2,
+   "sfx": "radio_ping",
+   "note": "one, two, three, four"
+  },
+  {
+   "ch": "c6",
+   "t": 713.47,
+   "sfx": "radio_ping",
+   "note": "one, two, three, four"
+  },
+  {
+   "ch": "c6",
+   "t": 713.74,
+   "sfx": "radio_ping",
+   "note": "one, two, three, four"
+  },
+  {
+   "ch": "c6",
+   "t": 714.01,
+   "sfx": "radio_ping",
+   "note": "one, two, three, four"
+  },
+  {
+   "ch": "c6",
+   "t": 718.83,
+   "sfx": "ui_whoosh_short",
+   "note": "the circle"
+  },
+  {
+   "ch": "c6",
+   "t": 719.79,
+   "sfx": "ui_pop",
+   "note": "the dot on the moon"
+  },
+  {
+   "ch": "c6",
+   "t": 721.58,
+   "sfx": "ui_whoosh",
+   "note": "round the moon"
+  },
+  {
+   "ch": "c6",
+   "t": 723.25,
+   "sfx": "ui_click_soft",
+   "note": "Europe"
+  },
+  {
+   "ch": "c6",
+   "t": 724.51,
+   "sfx": "glass_clink",
+   "note": "a satellite of the moon"
+  },
+  {
+   "ch": "c6",
+   "t": 724.67,
+   "sfx": "glass_clink",
+   "note": "a satellite of the moon"
+  },
+  {
+   "ch": "c6",
+   "t": 724.83,
+   "sfx": "glass_clink",
+   "note": "a satellite of the moon"
+  },
+  {
+   "ch": "c6",
+   "t": 724.99,
+   "sfx": "glass_clink",
+   "note": "a satellite of the moon"
+  },
+  {
+   "ch": "c6",
+   "t": 725.43,
+   "sfx": "radio_ping",
+   "note": "round the moon"
+  },
+  {
+   "ch": "c6",
+   "t": 727.26,
+   "sfx": "waves",
+   "note": "a sailor at sea"
+  },
+  {
+   "ch": "c6",
+   "t": 728.11,
+   "sfx": "ship_creak",
+   "note": "the ship"
+  },
+  {
+   "ch": "c6",
+   "t": 730.75,
+   "sfx": "glass_clink",
+   "note": "one star"
+  },
+  {
+   "ch": "c6",
+   "t": 731.55,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "up from the sea"
+  },
+  {
+   "ch": "c6",
+   "t": 733.06,
+   "sfx": "ui_pop",
+   "note": "the dot on the moon"
+  },
+  {
+   "ch": "turn",
+   "t": 59.9,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 158.78,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 266.17,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 360.15,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 457.5,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 593.29,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  }
+ ]
+}

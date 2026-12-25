@@ -1,0 +1,446 @@
+[
+ {
+  "t": 0.32,
+  "sfx": "paper_slide",
+  "note": "chapter card",
+  "gain_db": -8
+ },
+ {
+  "t": 0.723,
+  "sfx": "ui_click_soft",
+  "note": "chapter",
+  "gain_db": -12
+ },
+ {
+  "t": 1.723,
+  "sfx": "stamp",
+  "note": "the clock",
+  "gain_db": -10
+ },
+ {
+  "t": 4.313,
+  "sfx": "waves",
+  "note": "the crossing from Lisbon",
+  "gain_db": -9,
+  "dur": 16.4
+ },
+ {
+  "t": 6.443,
+  "sfx": "ship_creak",
+  "note": "the Orford",
+  "gain_db": -10,
+  "dur": 2.1
+ },
+ {
+  "t": 7.783,
+  "sfx": "ui_click_soft",
+  "note": "the Orford",
+  "gain_db": -12
+ },
+ {
+  "t": 9.603,
+  "sfx": "ui_click_soft",
+  "note": "Lisbon",
+  "gain_db": -13
+ },
+ {
+  "t": 10.323,
+  "sfx": "paper_slide",
+  "note": "on board",
+  "gain_db": -10
+ },
+ {
+  "t": 11.823,
+  "sfx": "stamp",
+  "note": "John Harrison",
+  "gain_db": -10
+ },
+ {
+  "t": 15.768,
+  "sfx": "paper_slide",
+  "note": "his sea clock",
+  "gain_db": -12
+ },
+ {
+  "t": 16.168,
+  "sfx": "clock_tick",
+  "note": "the first sea clock",
+  "gain_db": -4,
+  "dur": 2.6
+ },
+ {
+  "t": 18.913,
+  "sfx": "gulls",
+  "note": "land",
+  "gain_db": -14,
+  "dur": 2.4
+ },
+ {
+  "t": 20.773,
+  "sfx": "paper_slide",
+  "note": "the chart",
+  "gain_db": -10
+ },
+ {
+  "t": 21.923,
+  "sfx": "ui_click_soft",
+  "note": "Start Point",
+  "gain_db": -11
+ },
+ {
+  "t": 24.683,
+  "sfx": "ui_click_soft",
+  "note": "Harrison",
+  "gain_db": -14
+ },
+ {
+  "t": 25.663,
+  "sfx": "ui_pop",
+  "note": "the Lizard",
+  "gain_db": -12
+ },
+ {
+  "t": 26.343,
+  "sfx": "ui_whoosh_short",
+  "note": "further west",
+  "gain_db": -14
+ },
+ {
+  "t": 27.463,
+  "sfx": "stamp",
+  "note": "he was right",
+  "gain_db": -11
+ },
+ {
+  "t": 29.803,
+  "sfx": "stamp",
+  "note": "60 miles",
+  "gain_db": -8
+ },
+ {
+  "t": 31.523,
+  "sfx": "ui_impact_bass_1",
+  "note": "in danger",
+  "gain_db": -13
+ },
+ {
+  "t": 33.193,
+  "sfx": "ui_whoosh",
+  "note": "the turning earth",
+  "gain_db": -12
+ },
+ {
+  "t": 34.703,
+  "sfx": "clock_tick",
+  "note": "a clock",
+  "gain_db": -6,
+  "dur": 1.6
+ },
+ {
+  "t": 36.963,
+  "sfx": "glass_clink",
+  "note": "the sun",
+  "gain_db": -13
+ },
+ {
+  "t": 37.983,
+  "sfx": "ui_click_soft",
+  "note": "the east first",
+  "gain_db": -13
+ },
+ {
+  "t": 39.703,
+  "sfx": "ui_whoosh_short",
+  "note": "further west",
+  "gain_db": -14
+ },
+ {
+  "t": 41.343,
+  "sfx": "ui_click_soft",
+  "note": "later noon",
+  "gain_db": -12
+ },
+ {
+  "t": 42.903,
+  "sfx": "paper_slide",
+  "note": "take a clock along",
+  "gain_db": -11
+ },
+ {
+  "t": 43.943,
+  "sfx": "clock_tick",
+  "note": "home time",
+  "gain_db": -6,
+  "dur": 1.8
+ },
+ {
+  "t": 45.423,
+  "sfx": "waves",
+  "note": "out at sea",
+  "gain_db": -10,
+  "dur": 3.6
+ },
+ {
+  "t": 47.883,
+  "sfx": "glass_clink",
+  "note": "the sun at its highest",
+  "gain_db": -10
+ },
+ {
+  "t": 49.243,
+  "sfx": "stamp",
+  "note": "noon where you are",
+  "gain_db": -11
+ },
+ {
+  "t": 50.603,
+  "sfx": "paper_slide",
+  "note": "the clock's face",
+  "gain_db": -10
+ },
+ {
+  "t": 52.923,
+  "sfx": "clock_tick",
+  "note": "three at home",
+  "gain_db": -6,
+  "dur": 1.9
+ },
+ {
+  "t": 53.123,
+  "sfx": "ui_click_soft",
+  "note": "3 o'clock at home",
+  "gain_db": -12
+ },
+ {
+  "t": 54.743,
+  "sfx": "stamp",
+  "note": "3 hours",
+  "gain_db": -11
+ },
+ {
+  "t": 57.683,
+  "sfx": "ui_click_soft",
+  "note": "24 hours",
+  "gain_db": -12
+ },
+ {
+  "t": 58.683,
+  "sfx": "stamp",
+  "note": "an eighth of a day",
+  "gain_db": -10
+ },
+ {
+  "t": 59.923,
+  "sfx": "ui_whoosh",
+  "note": "round the world",
+  "gain_db": -13
+ },
+ {
+  "t": 61.643,
+  "sfx": "ui_pop",
+  "note": "where you are",
+  "gain_db": -8
+ },
+ {
+  "t": 63.333,
+  "sfx": "clock_tick",
+  "note": "the seconds",
+  "gain_db": -3,
+  "dur": 3.4
+ },
+ {
+  "t": 65.533,
+  "sfx": "ui_click_soft",
+  "note": "1 minute",
+  "gain_db": -11
+ },
+ {
+  "t": 66.933,
+  "sfx": "thud",
+  "note": "wrong",
+  "gain_db": -13
+ },
+ {
+  "t": 67.373,
+  "sfx": "ui_whoosh_short",
+  "note": "off you go",
+  "gain_db": -13
+ },
+ {
+  "t": 67.773,
+  "sfx": "stamp",
+  "note": "17 miles",
+  "gain_db": -8
+ },
+ {
+  "t": 68.803,
+  "sfx": "waves",
+  "note": "the sea rolls",
+  "gain_db": -7,
+  "dur": 9.2
+ },
+ {
+  "t": 69.253,
+  "sfx": "ship_creak",
+  "note": "the ship rolls",
+  "gain_db": -6,
+  "dur": 2.1
+ },
+ {
+  "t": 71.413,
+  "sfx": "ui_click_soft",
+  "note": "a pendulum",
+  "gain_db": -12
+ },
+ {
+  "t": 71.413,
+  "sfx": "clock_tick",
+  "note": "it loses the beat",
+  "gain_db": -6,
+  "dur": 1.4
+ },
+ {
+  "t": 73.813,
+  "sfx": "ship_creak",
+  "note": "the ship rolls",
+  "gain_db": -6,
+  "dur": 1.4
+ },
+ {
+  "t": 74.333,
+  "sfx": "paper_slide",
+  "note": "Harrison's clock",
+  "gain_db": -11
+ },
+ {
+  "t": 75.943,
+  "sfx": "ui_pop",
+  "note": "springs",
+  "gain_db": -13
+ },
+ {
+  "t": 76.143,
+  "sfx": "clock_tick",
+  "note": "it keeps the beat",
+  "gain_db": -4,
+  "dur": 2.0
+ },
+ {
+  "t": 78.333,
+  "sfx": "paper_slide",
+  "note": "the workshop",
+  "gain_db": -10
+ },
+ {
+  "t": 80.663,
+  "sfx": "ui_click_soft",
+  "note": "the fourth",
+  "gain_db": -13
+ },
+ {
+  "t": 82.463,
+  "sfx": "stamp",
+  "note": "1759",
+  "gain_db": -10
+ },
+ {
+  "t": 82.763,
+  "sfx": "clock_tick",
+  "note": "the watch, five beats a second",
+  "gain_db": -1,
+  "dur": 2.7
+ },
+ {
+  "t": 84.283,
+  "sfx": "glass_clink",
+  "note": "the glass",
+  "gain_db": -11
+ },
+ {
+  "t": 85.563,
+  "sfx": "ui_whoosh",
+  "note": "across the Atlantic",
+  "gain_db": -12
+ },
+ {
+  "t": 85.913,
+  "sfx": "waves",
+  "note": "the voyage",
+  "gain_db": -10,
+  "dur": 5.4
+ },
+ {
+  "t": 88.323,
+  "sfx": "ui_click_soft",
+  "note": "Barbados",
+  "gain_db": -12
+ },
+ {
+  "t": 89.723,
+  "sfx": "ui_click_soft",
+  "note": "47 days",
+  "gain_db": -12
+ },
+ {
+  "t": 91.843,
+  "sfx": "stamp",
+  "note": "39 seconds",
+  "gain_db": -9
+ },
+ {
+  "t": 94.243,
+  "sfx": "stamp",
+  "note": "10 miles",
+  "gain_db": -8
+ },
+ {
+  "t": 95.563,
+  "sfx": "ui_click_soft",
+  "note": "60 miles",
+  "gain_db": -12
+ },
+ {
+  "t": 96.343,
+  "sfx": "ui_whoosh_short",
+  "note": "the circle shrinks",
+  "gain_db": -11
+ },
+ {
+  "t": 97.203,
+  "sfx": "ui_pop",
+  "note": "ten",
+  "gain_db": -8
+ },
+ {
+  "t": 98.323,
+  "sfx": "ui_whoosh",
+  "note": "back on deck",
+  "gain_db": -13
+ },
+ {
+  "t": 98.573,
+  "sfx": "waves",
+  "note": "a grey sea",
+  "gain_db": -10,
+  "dur": 8.0
+ },
+ {
+  "t": 101.373,
+  "sfx": "ui_click_soft",
+  "note": "the sun",
+  "gain_db": -14
+ },
+ {
+  "t": 101.773,
+  "sfx": "ui_click_soft",
+  "note": "or a star",
+  "gain_db": -14
+ },
+ {
+  "t": 102.453,
+  "sfx": "storm",
+  "note": "cloud",
+  "gain_db": -8.5,
+  "dur": 3.6
+ }
+]

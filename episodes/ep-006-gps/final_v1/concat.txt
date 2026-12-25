@@ -1,0 +1,7 @@
+file 'E:/Youtube/Story of Everything/episodes/ep-006-gps/build_r1/c0/proj/chapter.mp4'
+file 'E:/Youtube/Story of Everything/episodes/ep-006-gps/build_r1/c1/proj/chapter.mp4'
+file 'E:/Youtube/Story of Everything/episodes/ep-006-gps/build_r1/c2/proj/chapter.mp4'
+file 'E:/Youtube/Story of Everything/episodes/ep-006-gps/build_r1/c3/proj/chapter.mp4'
+file 'E:/Youtube/Story of Everything/episodes/ep-006-gps/build_r1/c4/proj/chapter.mp4'
+file 'E:/Youtube/Story of Everything/episodes/ep-006-gps/build_r1/c5/proj/chapter.mp4'
+file 'E:/Youtube/Story of Everything/episodes/ep-006-gps/build_r1/c6/proj/chapter.mp4'

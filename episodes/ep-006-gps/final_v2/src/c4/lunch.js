@@ -1,0 +1,11 @@
+// p27: everybody talks about it at lunch; the radio stands on its shelf
+const sc = GPS.open(PART, { date: "October 1957" }), G0 = sc.world(-1, B + 1), pap = (c) => Kit.paperFill(sc.st.svg, c), lift = Kit.filter(sc.st.svg, "lift"), M = S("g", null, G0), tT = W(28, "talking about"), tL = W(28, "over lunch"), tN = W(28, "nobody"), tLi = W(28, "to listen");
+S("rect", { x: -400, y: -100, width: 3800, height: 1100, fill: pap("#D9D3BC") }, M); S("rect", { x: -400, y: 610, width: 3800, height: 400, fill: pap("#A9B9AE") }, M); S("rect", { x: -400, y: 600, width: 3800, height: 16, fill: "#8A9C92" }, M); S("rect", { x: -400, y: 930, width: 3800, height: 400, fill: pap("#B59A74") }, M); { let d = ""; for (let x = -400; x < 3400; x += 170) d += `M${x},930 L${x - 90},1200 `; S("path", { d: d + "M-400,1010 H3400", stroke: "#97805F", "stroke-width": 4, fill: "none" }, M); }
+[330, 1100].forEach((x) => { S("rect", { x: x - 190, y: 170, width: 380, height: 300, fill: pap("#C8DEDF") }, M); V4.pic(M, "cloud3", { w: 230 }).at(x + 40, 330); S("path", { d: `M${x - 190},170 h380 v300 h-380 Z M${x},170 v300`, fill: "none", stroke: pap("#F4EFE2"), "stroke-width": 20, filter: lift }, M); });
+const ca = V4.pic(M, "canteen", { w: 1560, ax: 0.5, ay: 1 }), BU = [[250, 372, -0.4, 250], [735, 330, 0.3, 290], [1190, 372, 0.4, 250]].map((q) => { const b = GPS.bubble(M, q[3], q[3] * 0.72, q[2]), s = GPS.sputnik(b.g, 21); s.at(-34, -q[3] * 0.43, { r: 62 }); return [b, q]; });
+S("rect", { x: 1880, y: 640, width: 700, height: 34, fill: pap("#8E6540"), filter: lift }, M); [1960, 2480].forEach((x) => S("path", { d: `M${x},674 v92 l-46,-92 Z`, fill: pap("#6F4C2F") }, M)); const re = GPS.receiver(M, 470), sh = S("rect", { x: 1700, y: -100, width: 1300, height: 1300, fill: "#33424E" }, M), cam = V4.cam([[M, 1]]), z_ = S("g", null, M); M.insertBefore(sh, re.g);
+sc.on((t) => {
+  ca.at(740, 1010); BU.forEach(([b, q], i) => { const l = land(t, tT + 0.02 + i * 0.3); b.at(q[0], q[1] + 60 + 4 * Math.sin(t * 2 + i), { s: l.s, o: l.o }); }); re.at(2230, 640).dial(-20); V4.op(sh, 0);
+  const z = seg(t, tN - 0.55, tN + 0.75, E.io2); cam({ x: mix(740 + 12 * (t - A), 2010, z), y: mix(570, 520, z), s: mix(1.06, 1.16, z) }); V4.op(z_, 0);
+}, -1, B + 1);
+sc.done();

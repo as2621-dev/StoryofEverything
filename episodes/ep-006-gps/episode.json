@@ -1,0 +1,114 @@
+{
+ "chapters": [
+  {
+   "id": "c0",
+   "title": "The dot",
+   "sections": [
+    "0a",
+    "0b"
+   ]
+  },
+  {
+   "id": "c1",
+   "title": "The star",
+   "sections": [
+    "1a",
+    "1b"
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "The clock",
+   "sections": [
+    "2a",
+    "2b"
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "The radio",
+   "sections": [
+    "3a",
+    "3b"
+   ]
+  },
+  {
+   "id": "c4",
+   "title": "The satellite",
+   "sections": [
+    "4a",
+    "4b"
+   ]
+  },
+  {
+   "id": "c5",
+   "title": "The dot",
+   "sections": [
+    "5a",
+    "5b",
+    "5c"
+   ]
+  },
+  {
+   "id": "c6",
+   "title": "What it is good for",
+   "sections": [
+    "6a",
+    "6b",
+    "6c",
+    "6d"
+   ]
+  }
+ ],
+ "tabs": {
+  "0a": -1,
+  "0b": -1,
+  "1a": 0,
+  "1b": 0,
+  "2a": 1,
+  "2b": 1,
+  "3a": 2,
+  "3b": 2,
+  "4a": 3,
+  "4b": 3,
+  "5a": 4,
+  "5b": 4,
+  "5c": 4,
+  "6a": -1,
+  "6b": -1,
+  "6c": -1,
+  "6d": -1
+ },
+ "moods": {
+  "0a": "curious",
+  "0b": "curious",
+  "1a": "curious",
+  "1b": "curious",
+  "2a": "curious",
+  "2b": "curious",
+  "3a": "curious",
+  "3b": "curious",
+  "4a": "curious",
+  "4b": "curious",
+  "5a": "curious",
+  "5b": "curious",
+  "5c": "curious",
+  "6a": "curious",
+  "6b": "curious",
+  "6c": "curious",
+  "6d": "curious"
+ },
+ "opening_mood": "curious",
+ "music_db": [
+  -12.0,
+  -7.0
+ ],
+ "turn_db": -25,
+ "pause_keep": [],
+ "pause_targets": {
+  "chapter": 2.8,
+  "section": 1.4,
+  "paragraph": 1.0,
+  "sentence": 0.9
+ }
+}

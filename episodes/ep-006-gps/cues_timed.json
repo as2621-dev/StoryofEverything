@@ -1,0 +1,672 @@
+[
+ {
+  "section": "0a",
+  "para": 0,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Today. A train stands in a station in a big city; the doors open and a traveler with a backpack steps out. At \"phone\", the traveler lifts the phone and the camera goes to the hand. At \"blue dot\", the dot lands on the map on the screen with its pale circle. At \"sixteen feet\", the map fills the frame: a street from above, a parked car next to the circle, tag 16 FEET.",
+  "t": 0.0,
+  "para_start": 0.0,
+  "para_end": 15.27
+ },
+ {
+  "section": "0a",
+  "para": 1,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The camera pulls up from the street until the whole Earth is in the picture, with the satellites far out around it. A ruler runs from the ground up to one of them: 12,500 MILES. At \"other side\", the ruler bends and lies down around the globe: it reaches to the other side. At \"looking down\", every satellite opens an eye and looks at one spot.",
+  "t": 16.27,
+  "para_start": 16.27,
+  "para_end": 29.42
+ },
+ {
+  "section": "0a",
+  "para": 2,
+  "kind": "visual",
+  "anchor": "They are not",
+  "text": "All the eyes close. The satellites send wave fronts down. At \"only listens\", the waves run over a small phone and past it. Nothing goes back up.",
+  "t": 30.5,
+  "para_start": 30.42,
+  "para_end": 39.14
+ },
+ {
+  "section": "0b",
+  "para": 3,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The dot on the phone with a question mark. At \"three hundred years\", the date runs back from 2026 to 1707 and the circle around the dot swells until it covers a sea. At \"telling the time\", an hourglass, a pendulum clock, a watch and a satellite clock pass, one after another.",
+  "t": 40.74,
+  "para_start": 40.74,
+  "para_end": 50.82
+ },
+ {
+  "section": "0b",
+  "para": 4,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The road map. \"5 Chapters\". Each card lands on its own word, then all five shrink into the bar at the top right.",
+  "t": 51.82,
+  "para_start": 51.82,
+  "para_end": 61.43
+ },
+ {
+  "section": "1a",
+  "para": 5,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the star.",
+  "t": 64.63,
+  "para_start": 64.63,
+  "para_end": 66.7
+ },
+ {
+  "section": "1a",
+  "para": 6,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 93.46,
+  "para_start": 68.5,
+  "para_end": 93.46
+ },
+ {
+  "section": "1a",
+  "para": 6,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Night at sea. A sailor on deck looks up; a three-master in the distance. The whole sky turns slowly round one star that stands still: at \"Pole Star\" it lights up. At \"North Pole\", the globe: its axis points at the star. At \"At the Pole\", \"At the equator\" and \"In between\", a split screen: the globe with a small ship on it on the left, the view from the deck on the right. The star stands overhead, then sits on the horizon, then climbs as the ship sails north.",
+  "t": 68.5,
+  "para_start": 68.5,
+  "para_end": 93.46
+ },
+ {
+  "section": "1a",
+  "para": 7,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The round Earth from the side of the Atlantic, America on the left, Europe on the right, one bright star fixed at the top. At \"right above it\", a line drops from the star to the mast of the ship near Europe. At \"keeps turning\", the whole Earth turns under the star, a clock runs four hours, and the ship near America comes up to the same place under the same star. At \"three thousand miles\", split screen: a sailor on each ship looks up. At \"the same sky\", the left sky is lifted like tracing paper and laid on the right one: every star fits. At \"which side\", both labels turn into question marks.",
+  "t": 94.45,
+  "para_start": 94.45,
+  "para_end": 119.82
+ },
+ {
+  "section": "1a",
+  "para": 8,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A sea map on a table, the port on the right. At \"west\", \"a day\" and \"five miles an hour\", a compass, an hourglass and a log line land with their answers. At \"a hundred and twenty miles\", they become one length. A quill draws that length from the port to the west; at \"a mark\", a cross: DAY 1. At \"draw a line from there\", a second line runs on from the cross to the port they want to reach; at \"which way to steer\", the compass needle lies along it and the ship turns onto it. At \"the next day\", the second length starts from the first cross: DAY 2.",
+  "t": 120.82,
+  "para_start": 120.82,
+  "para_end": 147.93
+ },
+ {
+  "section": "1a",
+  "para": 9,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The same map; the water moves. At \"pushes\", the real ship (blue) slides off the drawn line. At \"a little wrong\", a short gap opens between the cross and the ship. At \"add up\", the days run on to DAY 28 and the gap grows with every cross. At \"a long way\", the camera stops: THE MAP SAYS HERE, THE SHIP IS HERE.",
+  "t": 148.56,
+  "para_start": 148.56,
+  "para_end": 167.68
+ },
+ {
+  "section": "1b",
+  "para": 10,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The map: Spain, France, England. The fleet sails north from Gibraltar. Clouds close over the sun, then over the stars. At \"Brittany\", a cross lands off Brittany: WHERE THEY THOUGHT THEY WERE.",
+  "t": 169.28,
+  "para_start": 169.28,
+  "para_end": 183.15
+ },
+ {
+  "section": "1b",
+  "para": 11,
+  "kind": "visual",
+  "anchor": "They were wrong",
+  "text": "The cross stays off Brittany. At \"a hundred miles\", a line runs from it to the north-west: 100 MILES. At \"Isles of Scilly\", the blue dot lights up at its end. Then night: four ships and black rocks in the swell. At \"four ships\", one after another they stop and heel over, and their lights go out. Hold on the empty sea.",
+  "t": 183.96,
+  "para_start": 183.9,
+  "para_end": 199.15
+ },
+ {
+  "section": "1b",
+  "para": 12,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.4s",
+  "t": 212.37,
+  "para_start": 200.55,
+  "para_end": 212.37
+ },
+ {
+  "section": "1b",
+  "para": 12,
+  "kind": "visual",
+  "anchor": null,
+  "text": "1714. A notice on a harbor wall and people of the time in front of it, seen from behind. At \"twenty thousand pounds\", the number stands on the notice; at \"east or west\", an arrow each way. At \"a carpenter\", a carpenter's bench: plane, saw, shavings, and between them a half-built clock made of wood.",
+  "t": 200.55,
+  "para_start": 200.55,
+  "para_end": 212.37
+ },
+ {
+  "section": "2a",
+  "para": 13,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the clock.",
+  "t": 215.57,
+  "para_start": 215.57,
+  "para_end": 217.42
+ },
+ {
+  "section": "2a",
+  "para": 14,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 227.76,
+  "para_start": 219.22,
+  "para_end": 227.76
+ },
+ {
+  "section": "2a",
+  "para": 14,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The carpenter's workshop. At \"John Harrison\", his portrait. At \"his first sea clock\", the big brass clock with its two swinging weights, running.",
+  "t": 219.22,
+  "para_start": 219.22,
+  "para_end": 227.76
+ },
+ {
+  "section": "2a",
+  "para": 15,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Split screen. Right: home, a house and the home clock. Left: a ship at sea. The sun crosses home first, at twelve by the home clock, and then goes on west to the ship. At \"highest\", the sun stands over the ship. NOON.",
+  "t": 228.64,
+  "para_start": 228.64,
+  "para_end": 246.43
+ },
+ {
+  "section": "2a",
+  "para": 16,
+  "kind": "visual",
+  "anchor": "Now look",
+  "text": "The clock on board, big: three o'clock. At \"twenty-four\", the Earth from above the North Pole, cut into 24 slices; three of them fill in. At \"an eighth\", the slice becomes the way from home to the ship.",
+  "t": 247.24,
+  "para_start": 247.11,
+  "para_end": 259.71
+ },
+ {
+  "section": "2a",
+  "para": 17,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The minute hand slips by one minute, and the ship on the map slips 17 MILES. At \"pendulum\", a tall clock in a rolling cabin: the pendulum swings to all sides. At \"springs\", Harrison's sea clock in the same cabin: the two weights swing against each other and the hands go on evenly.",
+  "t": 260.63,
+  "para_start": 260.63,
+  "para_end": 275.59
+ },
+ {
+  "section": "2b",
+  "para": 18,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The sea clock shrinks to a watch in a hand: 1759. The map: Portsmouth to Barbados, a day counter runs to 47 DAYS, the watch shows 39 SECONDS. At \"ten miles\", the blue circle around the ship: 10 MILES. At \"the prize\", a wider ring around it: what the prize asked for. At \"a hundred miles\", the widest ring, which then shrinks to ten.",
+  "t": 277.19,
+  "para_start": 277.19,
+  "para_end": 300.62
+ },
+ {
+  "section": "2b",
+  "para": 19,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.2s",
+  "t": 309.2,
+  "para_start": 301.82,
+  "para_end": 309.2
+ },
+ {
+  "section": "2b",
+  "para": 19,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The ship and the watch under the sun. Clouds slide in from both sides until the sky is shut.",
+  "t": 301.82,
+  "para_start": 301.82,
+  "para_end": 309.2
+ },
+ {
+  "section": "3a",
+  "para": 20,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the radio.",
+  "t": 312.4,
+  "para_start": 312.4,
+  "para_end": 314.28
+ },
+ {
+  "section": "3a",
+  "para": 21,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 336.86,
+  "para_start": 316.08,
+  "para_end": 336.86
+ },
+ {
+  "section": "3a",
+  "para": 21,
+  "kind": "visual",
+  "anchor": null,
+  "text": "1910. The Eiffel Tower sends out wave fronts, on every beat of a clock. They run over the sea, under the cloud, to a steamer. At \"set its clock\", the hands of the ship's clock jump to the right time. At \"still\", the cloud is as thick as before; no sun.",
+  "t": 316.08,
+  "para_start": 316.08,
+  "para_end": 336.86
+ },
+ {
+  "section": "3a",
+  "para": 22,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A field at dusk, a storm on the horizon. Lightning. The numbers one to five count, a ring of sound creeps over the field, and at \"thunder\" it reaches the house. Under it, a ruler: 1 MILE.",
+  "t": 337.44,
+  "para_start": 337.44,
+  "para_end": 351.77
+ },
+ {
+  "section": "3a",
+  "para": 23,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The same picture with a radio tower and a ship: the ring is teal and flies. 1,000 FEET, A MILLIONTH OF A SECOND. At \"how late\", the gap on a clock becomes a line on the map from the tower to the ship.",
+  "t": 352.22,
+  "para_start": 352.22,
+  "para_end": 363.02
+ },
+ {
+  "section": "3b",
+  "para": 24,
+  "kind": "visual",
+  "anchor": null,
+  "text": "1940s. The map of a coast from above: two stations, a ship. Rings leave both. At \"a little later\", two blips on a small round screen with a gap between them. At \"curved line\", the curve draws itself through the ship. At \"second pair\", two more stations and a second curve. At \"crossed\", the blue dot lands on the crossing.",
+  "t": 364.62,
+  "para_start": 364.62,
+  "para_end": 390.32
+ },
+ {
+  "section": "3b",
+  "para": 25,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The ship in rain, by day, then by night; the two lines still cross on it. The pale circle: A FEW MILES. At \"seventy stations\", the globe: points along the coasts light up, and about a third of it turns light.",
+  "t": 391.28,
+  "para_start": 391.28,
+  "para_end": 403.0
+ },
+ {
+  "section": "3b",
+  "para": 26,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The globe turns to the Pacific: nothing but water, no stations. At \"Where\", the camera looks for a place on the water, then slowly tilts up from the horizon to the sky.",
+  "t": 403.95,
+  "para_start": 403.95,
+  "para_end": 413.31
+ },
+ {
+  "section": "4a",
+  "para": 27,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the satellite.",
+  "t": 416.51,
+  "para_start": 416.51,
+  "para_end": 418.79
+ },
+ {
+  "section": "4a",
+  "para": 28,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 436.93,
+  "para_start": 420.59,
+  "para_end": 436.93
+ },
+ {
+  "section": "4a",
+  "para": 28,
+  "kind": "visual",
+  "anchor": null,
+  "text": "October 1957. Sputnik over the curve of the Earth, beeping. Then a canteen in Maryland: people at lunch tables, small Sputniks in their speech bubbles. At \"nobody\", an unused radio on a shelf.",
+  "t": 420.59,
+  "para_start": 420.59,
+  "para_end": 436.93
+ },
+ {
+  "section": "4a",
+  "para": 29,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Two men at a table with a big radio. A piece of wire hangs from it: 2 FEET. At \"catch\", the wave reaches the wire.",
+  "t": 437.58,
+  "para_start": 437.58,
+  "para_end": 446.74
+ },
+ {
+  "section": "4a",
+  "para": 30,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Sputnik crosses the sky from left to right over the two men. Its waves are squeezed in front and stretched behind. Below, the tone draws itself as a line: high, then down, then low. At \"fire engine\", the same line with a fire engine passing a person. At \"closer\", a steep line and a flat one. At \"whole path\", the line bends into a ring around the globe with Sputnik on it.",
+  "t": 447.19,
+  "para_start": 447.19,
+  "para_end": 466.85
+ },
+ {
+  "section": "4b",
+  "para": 31,
+  "kind": "visual",
+  "anchor": null,
+  "text": "March 1958. An office; the door closes. A drawing on the board: the two men at a known place (blue), a line up to the satellite (found). At \"other way round\", the drawing flips: now the satellite is blue and the place on the ground is the question mark.",
+  "t": 468.45,
+  "para_start": 468.45,
+  "para_end": 485.77
+ },
+ {
+  "section": "4b",
+  "para": 32,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The sea from the side. A submarine in the deep; a thin mast comes up to the surface. At \"Transit\", a satellite passes and its waves reach the mast. Nothing goes back. The pale circle: 600 FEET.",
+  "t": 486.77,
+  "para_start": 486.77,
+  "para_end": 508.34
+ },
+ {
+  "section": "4b",
+  "para": 33,
+  "kind": "visual",
+  "anchor": null,
+  "text": "An empty sky, a clock running through an hour, a ship that waits. At \"A plane\", a plane shoots through the picture and is gone. At \"any moment\", the globe with one satellite, then two, then many.",
+  "t": 509.32,
+  "para_start": 509.32,
+  "para_end": 522.22
+ },
+ {
+  "section": "5a",
+  "para": 34,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the dot.",
+  "t": 525.42,
+  "para_start": 525.42,
+  "para_end": 528.55
+ },
+ {
+  "section": "5a",
+  "para": 35,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 545.22,
+  "para_start": 530.35,
+  "para_end": 545.22
+ },
+ {
+  "section": "5a",
+  "para": 35,
+  "kind": "visual",
+  "anchor": null,
+  "text": "1973. Satellites rise one after another onto six rings around the globe, until about thirty are there. At \"at least four\", a person on the globe and lines to the ones above the horizon; the globe turns, the lines change, there are never fewer than four.",
+  "t": 530.35,
+  "para_start": 530.35,
+  "para_end": 545.22
+ },
+ {
+  "section": "5a",
+  "para": 36,
+  "kind": "visual",
+  "anchor": null,
+  "text": "One satellite close up, a clock inside it. At \"faster\", two clocks, one on the ground and one up there: the upper one runs ahead. At \"slightly slow\", a hand turns it back before launch, and up there the two agree. At \"where it is\" and \"what time it is\", two paper slips leave the satellite again and again.",
+  "t": 546.0,
+  "para_start": 546.0,
+  "para_end": 561.92
+ },
+ {
+  "section": "5a",
+  "para": 37,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The slip falls from the satellite to the phone, 1/15 OF A SECOND, next to an eye that has only begun to blink. At \"late\", the time on the slip and the time on the phone side by side, with a gap. At \"how far away\", the gap becomes the distance to the satellite.",
+  "t": 562.92,
+  "para_start": 562.92,
+  "para_end": 578.62
+ },
+ {
+  "section": "5a",
+  "para": 38,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The map from above. One circle. A second one: two points where they cross. A third one: only one point is left.",
+  "t": 579.39,
+  "para_start": 579.39,
+  "para_end": 587.02
+ },
+ {
+  "section": "5b",
+  "para": 39,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The phone's own clock, a cheap one, slightly wrong. The three circles are all too big and miss each other: 186 MILES.",
+  "t": 588.62,
+  "para_start": 588.62,
+  "para_end": 601.61
+ },
+ {
+  "section": "5b",
+  "para": 40,
+  "kind": "visual",
+  "anchor": "moves its own clock",
+  "text": "The hand slides back and forth; the circles grow and shrink with it, and then all of them run through one point. The blue dot lands there.",
+  "t": 603.12,
+  "para_start": 602.61,
+  "para_end": 613.33
+ },
+ {
+  "section": "5b",
+  "para": 41,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.4s",
+  "t": 631.91,
+  "para_start": 614.73,
+  "para_end": 631.91
+ },
+ {
+  "section": "5b",
+  "para": 41,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The map tips over and becomes a landscape with a hill; the dot climbs the hill. At \"how far north\", \"how far east\", \"how high up\" and \"the exact time\", four lines land one by one, and at \"four satellites\" each gets its satellite.",
+  "t": 614.73,
+  "para_start": 614.73,
+  "para_end": 631.91
+ },
+ {
+  "section": "5b",
+  "para": 42,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The Earth from the opening again, four satellites with their eyes shut. Down on the ground, the traveler with the phone. The dot is on the screen.",
+  "t": 632.79,
+  "para_start": 632.79,
+  "para_end": 638.81
+ },
+ {
+  "section": "5c",
+  "para": 43,
+  "kind": "visual",
+  "anchor": null,
+  "text": "1 May 2000, late evening. A football field from above with the dot and a pale circle as big as the field. The clock passes midnight: the circle falls to 60 FEET. At \"Today\", to 16 FEET, a car's length, as in the opening.",
+  "t": 640.41,
+  "para_start": 640.41,
+  "para_end": 661.59
+ },
+ {
+  "section": "5c",
+  "para": 44,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The dot alone, breathing. The town around it lights up.",
+  "t": 662.32,
+  "para_start": 662.32,
+  "para_end": 665.43
+ },
+ {
+  "section": "6a",
+  "para": 45,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A town map: at \"nine one one\", the dot leaves the phone and an ambulance drives to it. At \"plane\", a plane sinks through thick cloud on a dotted line; under the cloud the runway is there: 200 FEET.",
+  "t": 668.63,
+  "para_start": 668.63,
+  "para_end": 683.08
+ },
+ {
+  "section": "6a",
+  "para": 46,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A satellite sends the time down. At \"Phone networks\", \"banks\" and \"power grids\", a phone tower, a bank and a power line each get a clock, and all of them tick together.",
+  "t": 683.9,
+  "para_start": 683.9,
+  "para_end": 690.99
+ },
+ {
+  "section": "6b",
+  "para": 47,
+  "kind": "visual",
+  "anchor": null,
+  "text": "One long zoom onto one street. 16 FEET: the circle lies on a house. 3 FEET: a blind man with a white cane at a door.",
+  "t": 692.59,
+  "para_start": 692.59,
+  "para_end": 702.17
+ },
+ {
+  "section": "6b",
+  "para": 48,
+  "kind": "visual",
+  "anchor": null,
+  "text": "October 2026. The Earth, the GPS satellites far out; six new ones low over the ground. At \"hundred times stronger\", their waves are thick, the others thin. At \"indoors\", they go through a roof. At \"an inch or two\", the dot on the floor shrinks. At \"No phone\", the phone with its dot as it is today: 16 FEET.",
+  "t": 703.17,
+  "para_start": 703.17,
+  "para_end": 724.51
+ },
+ {
+  "section": "6b",
+  "para": 49,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A car in its lane, from above; the dot sits between the two lines.",
+  "t": 725.39,
+  "para_start": 725.39,
+  "para_end": 729.42
+ },
+ {
+  "section": "6b",
+  "para": 50,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A field: a small station at the edge sends its own waves to a tractor; the rows are dead straight: AN INCH OR TWO. At \"Alaska\", white-out on a mountain road: only the lights of the snowplow; then the screen in the cab with the lane on it.",
+  "t": 730.0,
+  "para_start": 730.0,
+  "para_end": 747.69
+ },
+ {
+  "section": "6b",
+  "para": 51,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The map of California. The land west of the fault slides north past the land east of it, with small stations on both sides: 2 INCHES A YEAR. At \"earthquake\", rings run out from the fault, and phones light up ahead of them.",
+  "t": 748.65,
+  "para_start": 748.65,
+  "para_end": 761.81
+ },
+ {
+  "section": "6b",
+  "para": 52,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The roof of an airport comes off: the dot runs along the halls to a gate. At \"ambulance\", a crew at the right door.",
+  "t": 762.26,
+  "para_start": 762.26,
+  "para_end": 772.31
+ },
+ {
+  "section": "6c",
+  "para": 53,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The camera leaves the Earth and flies to the Moon. A lander on gray ground, the small Earth in the black sky. Thin lines come in from four satellites: one, two, three, four. At \"found its place\", the blue dot lights up under the lander.",
+  "t": 773.91,
+  "para_start": 773.91,
+  "para_end": 790.06
+ },
+ {
+  "section": "6c",
+  "para": 54,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.0s",
+  "t": 796.35,
+  "para_start": 791.06,
+  "para_end": 796.35
+ },
+ {
+  "section": "6c",
+  "para": 55,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The sailor from chapter one, looking up at the Pole Star. The camera follows the look up into the night, past the star, to the Moon. At \"a dot\", the blue dot lights up on it. Hold.",
+  "t": 797.35,
+  "para_start": 797.35,
+  "para_end": 803.9
+ },
+ {
+  "section": "6c",
+  "para": 55,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 3s",
+  "t": 803.9,
+  "para_start": 797.35,
+  "para_end": 803.9
+ },
+ {
+  "section": "6d",
+  "para": 56,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The night sky of the last picture stays. The camera sinks from the Moon to the sea; the blue dot drifts down, lands in the middle and opens into the channel's logo, the compass. At \"Story of Everything Interesting\", the name lands under it. At \"twice a week\", a line under the name; at \"subscribe\", the button. Calm hold with free sky on both sides for YouTube's own end cards.",
+  "t": 806.9,
+  "para_start": 806.9,
+  "para_end": 814.96
+ },
+ {
+  "section": "6d",
+  "para": 56,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 9s",
+  "t": 814.96,
+  "para_start": 806.9,
+  "para_end": 814.96
+ }
+]

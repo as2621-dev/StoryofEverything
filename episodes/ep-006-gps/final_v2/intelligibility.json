@@ -1,0 +1,420 @@
+[
+ {
+  "i": 0,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.977,
+  "diff": [],
+  "mix": "You get off a train in a city you have never seen, and you take out your phone. A blue dot shows you where you are. Under open sky, it is usually right to within 16 feet, about the length of a car."
+ },
+ {
+  "i": 1,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.974,
+  "diff": [],
+  "mix": "That dot comes from GPS satellites, 12 and a half thousand miles up. That is about as far as the other side of the world, so it is easy to think that they are looking down at you."
+ },
+ {
+  "i": 2,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "They are not. Not one of them knows that your phone is there. The satellites only send, and your phone only listens."
+ },
+ {
+  "i": 3,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.949,
+  "diff": [],
+  "mix": "So how does your phone know where it is? It took about 300 years to get to that dot. And almost every step came from telling the time better."
+ },
+ {
+  "i": 4,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "The story has five chapters, the star, the clock, the radio, the satellite, and the dot."
+ },
+ {
+  "i": 5,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 1. The Star"
+ },
+ {
+  "i": 6,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.977,
+  "diff": [],
+  "mix": "300 years ago, a sailor in the middle of the ocean had the sky to go by. North of the equator, there is one star that helps. The pole star. It stands almost directly above the North Pole. At the pole, it is straight over your head. At the equator, it sits on the horizon. In between, the higher the star, the further north you are."
+ },
+ {
+  "i": 7,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.98,
+  "diff": [],
+  "mix": "How far east or west you are is much harder to tell. Say a ship near Europe has a bright star right above it. The Earth keeps turning, and four hours later, a ship near America has the same star right above it. The two ships are 3,000 miles apart, but they have both seen exactly the same sky. So the stars cannot tell you which side of the ocean you are on."
+ },
+ {
+  "i": 8,
+  "mix_vs_clean": 0.988,
+  "mix_vs_script": 0.931,
+  "diff": [
+   [
+    "five",
+    "5"
+   ]
+  ],
+  "mix": "So sailors kept track on a map. Say you leave port and sail west for a day at 5 miles an hour. That makes 120 miles. So you draw a line on your map, 120 miles to the west, and put a mark at the end. That mark is where you are. Now draw a line from there to the port you want to reach, and you know which way to steer. The next day, you do it all again, starting from the mark."
+ },
+ {
+  "i": 9,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "But the sea itself is moving, it pushes the ship sideways, and nobody on board notices. So each mark is a little wrong. The next one starts from there, and the mistakes add up. After weeks at sea, the ship could be a long way from where the map said it was."
+ },
+ {
+  "i": 10,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "In October 1707, a British fleet was coming home from the Mediterranean. For days, bad weather had hidden the sun and the stars. The officers believed they were off Brittany in France."
+ },
+ {
+  "i": 11,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.962,
+  "diff": [],
+  "mix": "They were wrong by about a hundred miles. They were at the Isles of Scilly off the southwest tip of England, and it was night. Because of that mistake, four ships hit the rocks. More than 1,300 men died."
+ },
+ {
+  "i": 12,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.954,
+  "diff": [],
+  "mix": "Seven years later, Britain promised a fortune to anyone who could tell how far east or west a ship was, up to 20,000 pounds. The man who did it was a carpenter."
+ },
+ {
+  "i": 13,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 2. The Clock"
+ },
+ {
+  "i": 14,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "His name was John Harrison, and he had taught himself to make clocks. In 1735, he finished his first sea clock."
+ },
+ {
+  "i": 15,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "So, how can a clock tell you where you are? The sun reaches the east first, so the further west you go, the later noon comes. Take a clock that keeps the time at home. At sea, wait until the sun is at its highest. That is noon where you are."
+ },
+ {
+  "i": 16,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.964,
+  "diff": [],
+  "mix": "Now look at the clock. If it says three in the afternoon, you are three hours behind home. Three hours out of 24 is an eighth of a full turn. So you are an eighth of the way around the world."
+ },
+ {
+  "i": 17,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.976,
+  "diff": [],
+  "mix": "But it has to be a very good clock. One minute wrong can put you 17 miles off. And the best clocks of the day had a pendulum, which cannot keep good time on a ship that rolls. Harrison's had springs instead."
+ },
+ {
+  "i": 18,
+  "mix_vs_clean": 0.956,
+  "mix_vs_script": 0.887,
+  "diff": [
+   [
+    "a hundred",
+    "100"
+   ],
+   [
+    "ten",
+    "10"
+   ]
+  ],
+  "mix": "Harrison kept building. His fourth sea clock, finished in 1759, looked like a big pocket watch. In 1764, it was tested on a voyage to Barbados. After 47 days at sea, it was only 39 seconds off. That is about 10 miles. Three times better than the prize had asked for. 100 miles had become 10."
+ },
+ {
+  "i": 19,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "But the watch only helps if you can also see the sun or a star. What do you do when there is nothing in the sky but cloud?"
+ },
+ {
+  "i": 20,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 3. The Radio."
+ },
+ {
+  "i": 21,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "In 1910, the Eiffel Tower started to send out the time by radio. Any clock slips a little on a long trip. Now a ship could hear the right time far out at sea, under any cloud, and set its clock again. But to find its place, the crew still had to see the sun or a star."
+ },
+ {
+  "i": 22,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "A radio signal can also tell you how far it has come. It works like a thunderstorm. You see the lightning, you count the seconds, and then you hear the thunder. Five seconds is about a mile."
+ },
+ {
+  "i": 23,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "A radio signal is the same, only much faster. It travels about a thousand feet in a millionth of a second. If you can measure how late it is, you know how far it has come."
+ },
+ {
+  "i": 24,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "In the Second World War, engineers at MIT, near Boston, built a system on that idea, called Loran. Two stations on the coast sent out signals. On the ship, one arrived a little later than the other. Only one curved line on the map fits that gap, so the ship was somewhere on it. A second pair of stations gave a second line. The ship was where the two lines crossed."
+ },
+ {
+  "i": 25,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.946,
+  "diff": [],
+  "mix": "It worked in any weather, by day and by night, and it put a ship within a few miles. By the end of the war, about 70 stations covered almost a third of the earth that night."
+ },
+ {
+  "i": 26,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "But a station has to stand on land, and most of the earth is water. Where do you put a station so that the whole world can hear it?"
+ },
+ {
+  "i": 27,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 4. The Satellite"
+ },
+ {
+  "i": 28,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "In October 1957, the Soviet Union put the first satellite into space. It was called Sputnik, and it beeped. The next Monday, at a laboratory in Maryland, people were talking about it over lunch. But nobody there had tried to listen to it."
+ },
+ {
+  "i": 29,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.917,
+  "diff": [],
+  "mix": "So, two physicists did. William Geyer and George Weivenbach had a good radio, and two feet of wire was enough to catch the beep."
+ },
+ {
+  "i": 30,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "While Sputnik came towards them, the beep sounded a little higher. When it flew away, it sounded a little lower. You hear the same thing when a fire engine goes past you. The closer it passes, the more suddenly the sound drops. From that drop alone, they worked out Sputnik's whole path around the Earth."
+ },
+ {
+  "i": 31,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.979,
+  "diff": [],
+  "mix": "The next March, their boss called them in and asked them to close the door. They knew where they were, and they had found the satellite. Could they do it the other way around? If you know where the satellite is, can you find out where you are?"
+ },
+ {
+  "i": 32,
+  "mix_vs_clean": 0.99,
+  "mix_vs_script": 0.962,
+  "diff": [
+   [
+    "",
+    "but"
+   ]
+  ],
+  "mix": "they could. And the Navy needed exactly that for its missile submarines, which had to know where they were without giving themselves away. By 1964, the Navy had its own satellites for it called Transit. A submarine only had to listen, and it knew its place to within about 600 feet. But"
+ },
+ {
+  "i": 33,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "But you could wait an hour or more for a satellite to come over. A ship can wait that long. A plane cannot. What would it take to know where you are at any moment? Anywhere."
+ },
+ {
+  "i": 34,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 5. The Dot"
+ },
+ {
+  "i": 35,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.975,
+  "diff": [],
+  "mix": "In 1973, the American military got the go-ahead for a system where you do not have to wait. GPS. Today, it has about 30 satellites, so high up that at least four are above you almost anywhere on Earth."
+ },
+ {
+  "i": 36,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Each satellite carries a very good clock. Time runs slightly faster up there, so the clocks are set slightly slow before launch. And each satellite sends the same two things, over and over, where it is and what time it is."
+ },
+ {
+  "i": 37,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.98,
+  "diff": [],
+  "mix": "The signal takes about a 15th of a second to come down. That is less than the blink of an eye. But it means that the time in the signal is always a little late, like thunder. How late it is tells your phone how far away that satellite is."
+ },
+ {
+  "i": 38,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "On the map, one satellite puts you somewhere on a circle. A second one leaves two places. A third one leaves one."
+ },
+ {
+  "i": 39,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.93,
+  "diff": [],
+  "mix": "But that only works if your phone knows the exact time and the clock in your phone is a cheap one. If it is a thousandth of a second wrong, every distance is 186 miles wrong. The circles miss each other."
+ },
+ {
+  "i": 40,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "So the phone moves its own clock, forward or back. The circles grow or shrink with it, until they all meet in one point. That point is you."
+ },
+ {
+  "i": 41,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "The map is flat, but the world is not. So your phone has four things to find. How far north, how far east, how high up, and the exact time. Four things, so it takes four satellites."
+ },
+ {
+  "i": 42,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Nobody up there has seen you. Your phone found the dot by itself just by listening."
+ },
+ {
+  "i": 43,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.941,
+  "diff": [],
+  "mix": "Until the year 2000, the American government made the public signal worse on purpose, for security reasons. Just after midnight on the 2nd of May, it stopped. The dot shrank from about the size of a football field to about 60 feet. Today, on a phone, it is usually about 16."
+ },
+ {
+  "i": 44,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "So why does it matter to know exactly where you are?"
+ },
+ {
+  "i": 45,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.916,
+  "diff": [],
+  "mix": "When you call 911, your phone passes the dot on, and the ambulance can find you. In bad weather, with some help from the ground, a plane can follow GPS down through the clouds to 200 feet above the runway."
+ },
+ {
+  "i": 46,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "The satellites also give out the time. Phone networks, banks, and power grids set their clocks by it."
+ },
+ {
+  "i": 47,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.939,
+  "diff": [],
+  "mix": "What do you gain when the dot gets smaller? At 16 feet, your phone knows which house you are at. At 3 feet, it could lead a blind person right to the door."
+ },
+ {
+  "i": 48,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.955,
+  "diff": [],
+  "mix": "And now, it may shrink to inches. In October 2026, a California company called Zona sent up six navigation satellites that fly much lower than GPS. The company says that their signal is up to 100 times stronger, works indoors, and can shrink the dot to an inch or two. No phone uses them yet."
+ },
+ {
+  "i": 49,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "With a dot that small, a car could tell where it is in its lane."
+ },
+ {
+  "i": 50,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.981,
+  "diff": [],
+  "mix": "Some machines already have one. The station on the ground nearby tells them how far off the signal is. In America, tractors steer by it to within an inch or two. In Alaska, when the snow blows so hard that a snowplow driver cannot see the road, a screen shows where the lane is."
+ },
+ {
+  "i": 51,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "You can even watch the ground move. In California, two huge pieces of ground slide past each other by up to two inches a year. GPS stations see it happen, and they now help to warn people when an earthquake starts."
+ },
+ {
+  "i": 52,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "The new satellites could bring a dot like that to your phone. It could lead you to your gate inside an airport, or an ambulance crew to the right door."
+ },
+ {
+  "i": 53,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.907,
+  "diff": [],
+  "mix": "And the dot has already left the Earth. In March 2025, a lander on the moon listened for the same satellites as your phone, from 225,000 miles away. It picked up four. Four was enough."
+ },
+ {
+  "i": 54,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "For the first time, something on the moon found its place the way your phone does."
+ },
+ {
+  "i": 55,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.865,
+  "diff": [],
+  "mix": "300 years ago, a sailor looked up at one star. Now, there was a dot on the moon."
+ },
+ {
+  "i": 56,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more."
+ }
+]
