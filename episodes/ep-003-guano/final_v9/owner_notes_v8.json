@@ -1,0 +1,109 @@
+[
+ {
+  "shot": "1a-1",
+  "n": 1,
+  "tc": "0:00.0",
+  "status": "done",
+  "text": "I think when we are saying \"England in 1798,\" I would appreciate it if there is a zoom-in on England and then we arrive at a particular city. Then we show the scene.\n\nIn this scene I need this crowd to be more violent in a way and maybe they should have some posts or maybe they should be burning things. It should look like a mob.\n\nThen we should maybe have an animation where we are showing that the bread prices are going up. This building shouldn't say \"baker.\" It should look like a bakery. I don't know why Thomas published that book without his name on it. Remove this fact. We do not need this fact. Update the script and the audio accordingly.",
+  "reply": "Zoom from England into Birmingham; a mob with torches and placards attacks a bakery with no \"Baker\" sign; bread prices climb. \"Without his name on it\" is gone from the script and the voice.",
+  "next": [
+   "1a-1",
+   "1a-2"
+  ]
+ },
+ {
+  "shot": "1a-2",
+  "n": 2,
+  "tc": "0:14.6",
+  "status": "done",
+  "text": "When we are showing the people multiplication animation, first of all, this quote that I see on the top, I don't think that showing it is necessary. Rather we should show the animation of the people multiplying in a pyramid format. It should be on the left-hand side and the bread that is adding up (the food that is adding up) should be on the right-hand side, where it is just stacking 1, 2, 3, and 4 in the same vertical format.",
+  "reply": "Quote removed. People double in a pyramid on the left; food stacks 1, 2, 3, 4 on the right.",
+  "next": [
+   "1a-3"
+  ]
+ },
+ {
+  "shot": "1a-3",
+  "n": 3,
+  "tc": "0:31.3",
+  "status": "done",
+  "text": "Instead of saying that he was wrong about the bread, I think we should say that clearly he was wrong because today Earth feeds about 8 billion people. Eight times as many as his day so then we can explain: where did he go wrong? And then we can say the part of the answer can be found halfway across the world. Piled high on the three pale rocks of the coast of Peru.",
+  "reply": "New lines: \"Clearly, he was wrong\", eight billion people, eight times his day, \"So where did he go wrong?\", then the three rocks off Peru.",
+  "next": [
+   "1a-4"
+  ]
+ },
+ {
+  "shot": "2b-1",
+  "n": 7,
+  "tc": "1:35.2",
+  "status": "done",
+  "text": "Again here, show this, like the number of people doubling, in a different style of animation. You can split the screen in two halves, left and right, and then show that animation.",
+  "reply": "Split screen: 1801 on the left, 1851 on the right, with the people doubling on the map.",
+  "next": [
+   "2b-1"
+  ]
+ },
+ {
+  "shot": "3a-2",
+  "n": 11,
+  "tc": "2:26.8",
+  "status": "done",
+  "text": "I think it is saying that it keeps its nitrogen. Actually rather, we should say that this poop is actually nitrogen. It's full of nitrogen so I think we need to reword it a little bit.",
+  "reply": "Now says the mountain of droppings \"was full of nitrogen\", and the white peak fills with N.",
+  "next": [
+   "3a-3"
+  ]
+ },
+ {
+  "shot": "4a-2",
+  "n": 23,
+  "tc": "5:44.0",
+  "status": "done",
+  "text": "Never say \"hold on to that thought.\" It looks very AI.",
+  "reply": "Line removed.",
+  "next": [
+   "4a-2"
+  ]
+ },
+ {
+  "shot": "chat-1",
+  "n": 18,
+  "tc": "",
+  "status": "done",
+  "source": "chat",
+  "text": "In short, 18, we were talking about these Chinese contracted laborers. I think we can remove that part of the story. I don't think it is super important so let's remove that.",
+  "reply": "Removed, and the later mention of the diggers too. The story goes from the country house straight to the money reaching Lima.",
+  "next": [
+   "3b-4",
+   "3b-5"
+  ]
+ },
+ {
+  "shot": "chat-2",
+  "n": 22,
+  "tc": "",
+  "status": "done",
+  "source": "chat",
+  "text": "Can you explain in one line what this Indian head tax was?",
+  "reply": "Now in plain words in the script: \"a tax that only Indigenous people had to pay\".",
+  "next": [
+   "4a-1"
+  ]
+ },
+ {
+  "shot": "chat-3",
+  "n": 26,
+  "tc": "",
+  "status": "done",
+  "source": "chat",
+  "text": "Also what is happening in Peru? I want to simplify this. I understand that they recognize that this is not eternal and they want to diversify but all that train thing and all that, I think it is a little bit overblown. We don't need that much so try to simplify that part.",
+  "reply": "Railways are down to two short lines: the borrowed money went into them, and the one over the Andes stopped partway up. Then interest, and default.",
+  "next": [
+   "4a-3",
+   "4b-1",
+   "4b-2",
+   "4c-1"
+  ]
+ }
+]

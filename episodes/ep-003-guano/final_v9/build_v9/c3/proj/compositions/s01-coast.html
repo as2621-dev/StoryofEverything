@@ -1,0 +1,141 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s01-coast" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c3/c3.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="s01-coast"]');
+      const tl = gsap.timeline({ paused: true });
+      const S0 = 0, SCENE_DUR = 9.9;
+      const w = (t) => Math.max(0, +(t - S0).toFixed(3));
+      const st = Kit.stage(root, { theme: "navy", date: "PERU", reasons: WG.reasons, active: 0, channel: "STORY OF EVERYTHING" });
+      const bd = null;
+      const P = WG.P, C = C3, dark = true;
+      Kit.setReason(tl, 0.15, 1, st);
+      // 3a. Navy ocean, paper map of Peru's coast. Cloud stays dry ("almost never rains"); Humboldt Current packed with fish.
+      const map = Kit.flatMap(st.svg, { fitBounds: [[-92, -22], [-62, 2]], landColor: P.sand, graticule: false });
+      const pr = (ll) => map.project(ll);
+      const pe = pr([-73.2, -12.2]);
+      C.lbl(st, pe[0], pe[1], "PERU", w(0.5), tl, { size: 46, tracking: "0.2em", color: P.ink2, halo: false });
+      WG.push(tl, WG.world(st), w(0.3), 9.4, { scale: 1.05, svgOrigin: "900 560", origin: "47% 52%" });
+      
+      // v8 (owner note 3a-1): "it almost never rains" 1.8–2.7: drops start to fall and dry up in the air, a red no-rain
+      // sign lands on "never rains", the sun comes out over cracked ground.
+      const WX = 1520;
+      const rainG = WG.group(st);
+      const sun = C.cut(st, () => {
+        let rays = "";
+        for (let k = 0; k < 12; k++) { const a = k * Math.PI / 6, b = a + 0.13, c = a - 0.13;
+          rays += `M${(Math.cos(c) * 84).toFixed(1)},${(Math.sin(c) * 84).toFixed(1)} L${(Math.cos(a) * 128).toFixed(1)},${(Math.sin(a) * 128).toFixed(1)} L${(Math.cos(b) * 84).toFixed(1)},${(Math.sin(b) * 84).toFixed(1)}Z `; }
+        return [{ d: rays, fill: "#D9992E" }, { circle: [0, 0, 74], fill: "#E8B04A" }];
+      }, { parent: rainG, x: WX + 70, y: 330 });
+      sun.place(tl, w(2.45), { from: "bottom", dist: 20 });
+      sun.moveTo(tl, w(2.5), { x: WX + 175, y: 265 }, 0.8, "power2.out");
+      const ground = C.cut(st, () => [
+        { d: "M-270,-34 C-160,-48 -60,-30 40,-40 C130,-48 200,-34 270,-40 L276,58 C140,70 -120,66 -274,60Z", fill: "#B98F56" },
+        { d: "M-200,-38 L-176,-8 L-206,22 L-186,60 M-176,-8 L-110,2 L-84,-36 M-110,2 L-92,34 L-112,62 M-92,34 L-20,24 L4,-36 M-20,24 L-2,64 M-20,24 L58,14 L84,-40 M58,14 L88,40 L74,64 M88,40 L160,22 L176,-38 M160,22 L190,62 M160,22 L232,8 L270,14", stroke: "#6E4B2F", sw: 5, flat: true }
+      ], { parent: rainG, x: WX, y: 760 });
+      ground.place(tl, w(1.3), { from: "bottom", dist: 30 });
+      const dropsG = WG.group(st, { parent: rainG });
+      for (let k = 0; k < 14; k++) {
+        const x = WX - 150 + (k % 7) * 50 + (k > 6 ? 24 : 0), g = C.S("g", { transform: `translate(${x},400)` }, dropsG);
+        const d = C.S("path", { d: "M0,-20 C8,-6 12,2 12,9 A12,12 0 1 1 -12,9 C-12,2 -8,-6 0,-20Z", fill: "#4F8FB5" }, g);
+        const at = w(1.75 + (k % 7) * 0.05 + (k > 6 ? 0.32 : 0));
+        tl.fromTo(d, { y: 0, scale: 1, opacity: 0, svgOrigin: "0 0" }, { y: 130 + (k * 37) % 50, scale: 0.75, opacity: 1, duration: 0.42, ease: "power1.in", svgOrigin: "0 0" }, at);
+        tl.to(d, { y: "+=26", scale: 0.1, opacity: 0, duration: 0.2, ease: "none" }, at + 0.42);   // dries up in the air
+      }
+      const cl = C.cut(st, C.cloud, { parent: rainG, x: WX + 230, y: 330, scale: 1.5 });
+      cl.place(tl, w(0.95), { from: "right" });
+      cl.moveTo(tl, w(1.15), { x: WX - 20, y: 330 }, 0.75, "sine.out");
+      const no = C.cut(st, () => [
+        { d: "M0,-52 C22,-14 34,6 34,26 A34,34 0 1 1 -34,26 C-34,6 -22,-14 0,-52Z", fill: "#4F8FB5" },
+        { circle: [0, 0, 92], stroke: "#C0392B", sw: 17 },
+        { d: "M-62,-62 L62,62", stroke: "#C0392B", sw: 17 }
+      ], { parent: rainG, x: WX - 20, y: 560 });
+      no.place(tl, w(2.5), { from: "top", dist: 24 });
+      const dry = C.lbl(st, WX, 905, "ALMOST NO RAIN", w(2.65), tl, { size: 46, color: P.ink2, halo: false });
+      C.gone(tl, w(3.75), [rainG, dry]);
+
+      // Humboldt Current: a tapering paper ribbon flowing NORTH along the coast (its real direction), with moving streamlines
+      const pts = [[-73.2, -23.6], [-74.9, -20.6], [-77.4, -18.0], [-79.6, -15.4], [-81.0, -12.4], [-82.5, -9.4], [-84.1, -6.4], [-85.2, -3.6], [-87.4, -1.6]].map(pr);
+      const smooth = (a) => { let d = `M${a[0][0].toFixed(1)},${a[0][1].toFixed(1)}`;
+        for (let k = 0; k < a.length - 1; k++) { const p0 = a[Math.max(0, k - 1)], p1 = a[k], p2 = a[k + 1], p3 = a[Math.min(a.length - 1, k + 2)];
+          d += ` C${(p1[0] + (p2[0] - p0[0]) / 6).toFixed(1)},${(p1[1] + (p2[1] - p0[1]) / 6).toFixed(1)} ${(p2[0] - (p3[0] - p1[0]) / 6).toFixed(1)},${(p2[1] - (p3[1] - p1[1]) / 6).toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`; }
+        return d; };
+      const defs = C.S("defs", {}, st.svg), mask = C.S("mask", { id: "humboldt-wipe", maskUnits: "userSpaceOnUse", x: -200, y: -200, width: 2400, height: 1700 }, defs);
+      const spine = C.S("path", { d: smooth(pts), fill: "none", stroke: "#fff", "stroke-width": 300 }, mask);
+      const L = spine.getTotalLength();
+      const at = (s) => { const a = spine.getPointAtLength(Math.max(0, s - 2)), b = spine.getPointAtLength(Math.min(L, s + 2)), p = spine.getPointAtLength(s), n = Math.hypot(b.x - a.x, b.y - a.y) || 1;
+        return { x: p.x, y: p.y, tx: (b.x - a.x) / n, ty: (b.y - a.y) / n }; };
+      const half = (u) => u < 0.72 ? 92 - 12 * u : 83.4 * Math.sqrt(Math.max(0, 1 - Math.pow((u - 0.72) / 0.28, 2)));   // rounded taper at the north end
+      const side = (k, m) => { const o = []; for (let q = 0; q <= 40; q++) { const u = q / 40, p = at(u * L), hw = half(u) * k * m; o.push([p.x - p.ty * hw, p.y + p.tx * hw]); } return o; };
+      const cur = C.S("g", { mask: "url(#humboldt-wipe)" }, st.svg);
+      [[1, "#2E6385"], [0.7, "#3F7FA3"], [0.38, "#5B9DBD"]].forEach(([m, fill], k) =>
+        C.S("path", { d: smooth(side(1, m).concat(side(-1, m).reverse())) + "Z", fill, filter: k === 0 ? Kit.filter(st.svg, "piece") : null }, cur));
+      const streams = [-0.84, -0.55, -0.2, 0.2, 0.55, 0.84].map((k, i) =>
+        C.S("path", { d: smooth(side(k, 1).slice(0, 34)), fill: "none", stroke: "#CFE8F0", "stroke-width": i % 2 ? 3 : 4, "stroke-linecap": "round", opacity: 0.55, "stroke-dasharray": `${70 + (i * 29) % 50} ${120 + (i * 41) % 60}` }, cur));
+      spine.setAttribute("stroke-dasharray", L + " " + (L + 100));
+      tl.fromTo(spine, { attr: { "stroke-dashoffset": L } }, { attr: { "stroke-dashoffset": 0 }, duration: 1.2, ease: "power2.inOut" }, w(4.15));
+
+      // anchoveta: slim, silver, blue-green back, forked tail; facing +x, back at -y
+      const anchoveta = () => [
+        { d: "M-40,0 L-66,-17 L-57,0 L-66,17Z", fill: "#9FB4BE" },
+        { d: "M8,-10 L-8,-24 L-16,-8Z", fill: "#7F99A5" },
+        { d: "M58,2 C40,-14 4,-17 -42,-3 L-42,3 C4,18 40,15 58,2Z", fill: "#E6EEF1" },
+        { d: "M58,1 C40,-14 4,-17 -42,-3 C0,-6 36,-5 58,1Z", fill: "#3C6E7E", flat: true },
+        { d: "M34,-7 C28,0 29,6 35,11", stroke: "#8FA6B1", sw: 2, flat: true },
+        { circle: [44, -1, 3.8], fill: "#14222B", flat: true }
+      ];
+      const fishG = C.S("g", { filter: Kit.filter(st.svg, "pinlift") }, st.svg), fishes = [];
+      const lanes = [-0.56, 0, 0.56], N = 27;
+      for (let i = 0; i < N; i++) {
+        const lane = i % 3, row = Math.floor(i / 3);
+        const f = C.cut(st, anchoveta, { parent: fishG, x: 0, y: 0, scale: 0.6, paper: false });
+        f.s0 = L * (0.09 + 0.083 * row) + lane * 31 + (Kit.hash2(31, i) - 0.5) * 24;
+        f.k = lanes[lane] + (Kit.hash2(7, i) - 0.5) * 0.16; f.ph = Kit.hash2(3, i) * 6.28;
+        fishes.push(f);
+        tl.fromTo(f.body, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "none", immediateRender: true }, w(5.35 + Kit.hash2(11, i) * 0.9));
+      }
+      // one clock drives the water and the school: everything moves north together, tails beating
+      const clock = { t: 0 }, FLOW = SCENE_DUR - 4.15;
+      const flow = () => {
+        streams.forEach((e, i) => e.setAttribute("stroke-dashoffset", (-(120 + i * 9) * clock.t).toFixed(1)));
+        fishes.forEach((f) => {
+          const s = f.s0 + 26 * (clock.t - 1.2), u = Math.min(1, Math.max(0, s / L)), p = at(Math.min(L - 3, Math.max(3, s)));
+          const off = f.k * half(u) + Math.sin(clock.t * 2.4 + f.ph) * 4, ang = Math.atan2(p.ty, p.tx) * 180 / Math.PI + Math.sin(clock.t * 7 + f.ph) * 5;
+          f.el.setAttribute("transform", `translate(${(p.x - p.ty * off).toFixed(2)},${(p.y + p.tx * off).toFixed(2)}) rotate(${ang.toFixed(2)}) scale(0.6,-0.6)`);
+        });
+      };
+      flow();
+      tl.fromTo(clock, { t: 0 }, { t: FLOW, duration: FLOW, ease: "none", immediateRender: false, onUpdate: flow }, w(4.15));
+
+      // labels in the open sea: the current on "cold current", then the fish itself, large and named
+      const flake = C.S("g", { transform: "translate(112,452)" }, st.top), fl = C.S("g", {}, flake);
+      for (let k = 0; k < 6; k++) C.S("path", { d: "M0,0 L0,-34 M0,-20 L-9,-29 M0,-20 L9,-29", stroke: "#CFE8F0", "stroke-width": 5, "stroke-linecap": "round", fill: "none", transform: `rotate(${k * 60})` }, fl);
+      tl.fromTo(fl, { opacity: 0, rotation: -40, svgOrigin: "0 0" }, { opacity: 1, rotation: 0, duration: 0.5, ease: "power2.out", svgOrigin: "0 0", immediateRender: true }, w(4.3));
+      C.lbl(st, 168, 442, "HUMBOLDT", w(4.4), tl, { size: 46, anchor: "start" });
+      C.lbl(st, 168, 494, "CURRENT", w(4.5), tl, { size: 46, anchor: "start" });
+      C.lbl(st, 168, 540, "COLD, FLOWING NORTH", w(4.7), tl, { size: 30, anchor: "start", color: "#CFE8F0" });
+      const big = C.cut(st, anchoveta, { x: 350, y: 720, scale: 3.3 });
+      big.place(tl, w(6.45), { from: "left", dist: 60 });
+      big.wobble(tl, w(7.1), 2.4, { px: 2, deg: 1.2 });
+      C.lbl(st, 350, 850, "ANCHOVETA", w(7.85), tl, { size: 50, anchor: "middle" });
+
+      tl.to({}, { duration: 0.01 }, SCENE_DUR - 0.01);
+      window.__timelines["s01-coast"] = tl;
+    })();
+  </script>
+</template>

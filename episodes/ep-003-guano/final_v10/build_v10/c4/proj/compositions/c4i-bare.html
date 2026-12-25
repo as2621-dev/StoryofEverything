@@ -1,0 +1,42 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4i-bare" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="c4i-bare"]');
+      const tl = gsap.timeline({ paused: true });
+      const T0 = 91.4, LEN = 7.1, P = WG.P;
+      const A = (t) => Math.max(0, +(t - T0).toFixed(3));
+      // 4c, paragraph 25 (v9): centuries to pile up, about thirty years to dig out. The hourglass fills with centuries, flips, and empties fast.
+      const st = Kit.stage(root, { theme: "navy", date: "THE CHINCHA ISLANDS", reasons: WG.reasons, active: 2, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 0, 0.5);
+      const isl = WG.islands(st, { x: 960, y: 930, size: 1420, state: "revealed", flyColor: "flyer" });
+      isl.gleam(tl, A(91.9), 2.4);
+      const hc = C4.hourglassCard(st, { x: 960, y: 330, w: 250, h: 330, hgSize: 236, level: 0 }); hc.place(tl, A(92.2), { from: "top" });
+      const a = C4.lab(st, [790, 344], "CENTURIES TO PILE UP", { size: 42, color: P.inkLight, halo: false, anchor: "end", weight: 700 }); Kit.enter(tl, a.el, A(92.85), "fadeUp");
+      tl.fromTo(hc.wob, { rotation: 0 }, { rotation: 180, svgOrigin: "0 0", duration: 0.5, ease: "power2.inOut", immediateRender: false }, A(94.35));
+      tl.fromTo(hc.wob, { rotation: 180 }, { rotation: 0, svgOrigin: "0 0", duration: 0.01, ease: "none", immediateRender: false }, A(94.87));
+      hc.hg.run(tl, A(94.86), 0.01, { to: 1 }); hc.hg.run(tl, A(94.95), 1.9, { to: 0 });
+      isl.fly(tl, A(94.6), 3.0); tl.fromTo(isl.parts.flyers, { y: 0, opacity: 1 }, { y: -330, opacity: 0, duration: 1.3, ease: "power1.in", immediateRender: false }, A(95.1));   // the birds leave for good
+      isl.strip(tl, A(94.95), 1.9, { to: 0 });
+      const b = C4.lab(st, [1130, 344], "≈30 YEARS TO DIG OUT", { size: 42, color: P.goldBright, halo: false, anchor: "start", weight: 700 }); Kit.enter(tl, b.el, A(96.25), "fadeUp");
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4i-bare"] = WARP("c4i-bare", tl);
+    })();
+  </script>
+</template>

@@ -1,0 +1,211 @@
+[
+ {
+  "t": 0.488,
+  "sfx": "paper_rustle",
+  "gain_db": -10,
+  "note": "map of England settles, then pushes in on Birmingham"
+ },
+ {
+  "t": 5.568,
+  "sfx": "crowd_angry",
+  "gain_db": -2,
+  "note": "the riot: angry crowd, under the voice",
+  "dur": 7.8
+ },
+ {
+  "t": 5.568,
+  "sfx": "crowd_angry",
+  "gain_db": 1,
+  "note": "the riot swells as it starts",
+  "dur": 3.25
+ },
+ {
+  "t": 6.034,
+  "sfx": "fire",
+  "gain_db": -6,
+  "note": "torches",
+  "dur": 2.97
+ },
+ {
+  "t": 7.258,
+  "sfx": "glass_smash",
+  "gain_db": -9,
+  "note": "first stone through the bakery window"
+ },
+ {
+  "t": 8.025,
+  "sfx": "glass_smash",
+  "gain_db": -11,
+  "note": "second stone"
+ },
+ {
+  "t": 8.367,
+  "sfx": "fire",
+  "gain_db": -5,
+  "note": "the roof burns",
+  "dur": 4.92
+ },
+ {
+  "t": 8.421,
+  "sfx": "thud",
+  "gain_db": -9,
+  "note": "a thrown torch lands on the roof"
+ },
+ {
+  "t": 9.056,
+  "sfx": "paper_slide",
+  "gain_db": -8,
+  "note": "bread price card"
+ },
+ {
+  "t": 9.957,
+  "sfx": "coins",
+  "gain_db": -9,
+  "note": "the price goes up: three coins, then six"
+ },
+ {
+  "t": 10.52,
+  "sfx": "coins",
+  "gain_db": -9,
+  "note": "the price goes up: six coins"
+ },
+ {
+  "t": 15.549,
+  "sfx": "paper_slide",
+  "gain_db": -7,
+  "note": "the book comes off the desk"
+ },
+ {
+  "t": 17.784,
+  "sfx": "paper_rustle",
+  "gain_db": -7,
+  "note": "the book opens"
+ },
+ {
+  "t": 20.592,
+  "sfx": "thud",
+  "gain_db": -17,
+  "note": "people row 1"
+ },
+ {
+  "t": 22.14,
+  "sfx": "thud",
+  "gain_db": -17,
+  "note": "people row 2"
+ },
+ {
+  "t": 22.798,
+  "sfx": "thud",
+  "gain_db": -17,
+  "note": "people row 3"
+ },
+ {
+  "t": 23.73,
+  "sfx": "thud",
+  "gain_db": -17,
+  "note": "people row 4"
+ },
+ {
+  "t": 24.844,
+  "sfx": "thud",
+  "gain_db": -17,
+  "note": "people row 5"
+ },
+ {
+  "t": 26.562,
+  "sfx": "thud",
+  "gain_db": -17,
+  "note": "food row 1"
+ },
+ {
+  "t": 28.269,
+  "sfx": "thud",
+  "gain_db": -17,
+  "note": "food row 2"
+ },
+ {
+  "t": 29.159,
+  "sfx": "thud",
+  "gain_db": -17,
+  "note": "food row 3"
+ },
+ {
+  "t": 30.236,
+  "sfx": "thud",
+  "gain_db": -17,
+  "note": "food row 4"
+ },
+ {
+  "t": 31.313,
+  "sfx": "thud",
+  "gain_db": -17,
+  "note": "food row 5"
+ },
+ {
+  "t": 33.303,
+  "sfx": "paper_rustle",
+  "gain_db": -12,
+  "note": "sixteen people, five loaves"
+ },
+ {
+  "t": 38.29,
+  "sfx": "stamp",
+  "gain_db": -9,
+  "note": "red cross over the book: he was wrong"
+ },
+ {
+  "t": 38.874,
+  "sfx": "paper_slide",
+  "gain_db": -10,
+  "note": "globe placed"
+ },
+ {
+  "t": 40.165,
+  "sfx": "paper_slide",
+  "gain_db": -9,
+  "note": "over 8 billion card"
+ },
+ {
+  "t": 47.77,
+  "sfx": "paper_rustle",
+  "gain_db": -13,
+  "note": "the question mark travels to Peru"
+ },
+ {
+  "t": 52.772,
+  "sfx": "waves",
+  "gain_db": -13,
+  "note": "sea under the three islands",
+  "dur": 10.85
+ },
+ {
+  "t": 57.064,
+  "sfx": "coins",
+  "gain_db": -9,
+  "note": "gold line runs ashore: made Peru rich"
+ },
+ {
+  "t": 61.357,
+  "sfx": "stamp",
+  "gain_db": -4,
+  "note": "DEFAULT · 1876 stamp on the mainland"
+ },
+ {
+  "t": 69.441,
+  "sfx": "paper_slide",
+  "note": "IOU pinned on Peru's seal (bankrupt)",
+  "gain_db": -8
+ },
+ {
+  "t": 72.55,
+  "sfx": "paper_rustle",
+  "note": "caps lift off: the rocks run bare",
+  "gain_db": -8
+ },
+ {
+  "t": 78.947,
+  "sfx": "paper_slide",
+  "note": "five chapter tiles placed",
+  "gain_db": -7
+ }
+]

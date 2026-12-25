@@ -1,0 +1,103 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s05-height" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c3/c3.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="s05-height"]');
+      const tl = gsap.timeline({ paused: true });
+      const S0 = 36.7, SCENE_DUR = 14.3;
+      const w = (t) => Math.max(0, +(t - S0).toFixed(3));
+      const st = Kit.stage(root, { theme: "cream", date: "PERU", reasons: WG.reasons, active: 1, channel: "STORY OF EVERYTHING" });
+      const bd = null;
+      const P = WG.P, C = C3, dark = false;
+      st.fadeIn(tl, 0, 0.5);
+      // 3a. Cream. (1) The heap grows beside a 15-floor block, ≈45–50 m, held ~5 s. (2) Andean farmers carry baskets
+      // from the heap to a terraced field, held ~5 s. (3) Manure heap with one N vs a guano heap packed with N: ≈20–30×.
+      const chip = C.schematic(st, tl, w(37.0));
+      const H = 493;
+      const hA = WG.heap(st, { x: 640, y: 900, size: 880, shown: 0, seed: 5 });
+      hA.grow(tl, w(36.9), 2.0, { to: 8 });
+      const base = C.cut(st, C.soil(300), { x: 1230, y: 900 });
+      base.place(tl, w(38.8), { from: "bottom" });
+      const tw = C.cut(st, C.tower(H, 190), { x: 1230, y: 900 });
+      tw.parts.floor.forEach((fl, i) => tl.fromTo(fl, { opacity: 0, y: -24 }, { opacity: 1, y: 0, duration: 0.22, ease: "back.out(1.4)" }, w(39.15 + i * 0.1)));
+      tl.fromTo(tw.parts.roof, { opacity: 0 }, { opacity: 1, duration: 0.2 }, w(40.7));
+      const line = C.S("path", { d: `M660,${900 - H} L1120,${900 - H}`, stroke: P.ink2, "stroke-width": 4, "stroke-dasharray": "14 12", fill: "none" }, st.top);
+      tl.fromTo(line, { opacity: 0 }, { opacity: 1, duration: 0.3 }, w(40.8));
+      const lf = C.lbl(st, 1350, 680, "15 FLOORS", w(40.1), tl, { size: 38, anchor: "start" });
+      const lm = C.lbl(st, 900, 360, "≈ 45–50 M, IN PLACES", w(39.7), tl, { size: 42 });
+      WG.push(tl, WG.world(st), w(39.0), 3.0, { scale: 1.03, origin: "50% 60%", svgOrigin: "960 650" });
+      WG.push(tl, WG.world(st), w(42.0), 0.6, { scale: 1.0, origin: "50% 60%", svgOrigin: "960 650" });
+      C.gone(tl, w(41.5), [tw, base, lf, lm, line]);
+      C.fadeOut(tl, w(41.5), chip.el, 0.4);
+      
+      // (2) Andean farmers
+      hA.moveTo(tl, w(42.0), { x: 380, scale: hA.scale * 0.78 }, 0.8);
+      // v8 (owner note 3a-3): the farmers stop BESIDE the field, never in front of it. "Andean farmers" 42.2: they come from the
+      // heap in single file; "had used guano" 43.1–43.6: they throw guano on the terraces; "long before Europe" 43.9: maize grows.
+      const FX = 1545, FY = 900, FS = 1.05;
+      const field = C.cut(st, C.terraces, { x: FX, y: FY, scale: FS });
+      field.place(tl, w(42.15), { from: "right" });
+      const plants = [];
+      [[-190, 180, 8], [-130, 226, 9], [-64, 262, 10]].forEach(([y, half, n], r) => { for (let k = 0; k < n; k++) {
+        const c = C.cut(st, C.maize, { x: FX + (-half + 2 * half * k / (n - 1)) * FS, y: FY + y * FS, scale: 0.22 });
+        c.place(tl, w(42.3) + k * 0.01, { from: "bottom", dist: 10 });
+        c.moveTo(tl, w(43.95) + r * 0.12 + k * 0.03, { scale: 0.66 }, 0.6, "back.out(1.5)");
+        plants.push(c);
+      } });
+      const lfm = C.lbl(st, 960, 300, "ANDEAN FARMERS", w(42.35), tl, { size: 50 });
+      const lbe = C.lbl(st, 960, 362, "LONG BEFORE EUROPE", w(43.95), tl, { size: 38 });
+      const carriers = [0, 1, 2].map((i) => {
+        const c = C.cut(st, null, { x: 560 + i * 135, y: 785, scale: 1.12 });
+        WG.person(st, { parent: c.art, x: 0, y: 0, size: 200, tone: "dark", paper: false });
+        WG.draw(c.art, C.poncho());
+        WG.draw(c.art, C.basket().map((p) => Object.assign({}, p, { transform: "translate(0,-116)" })));
+        c.place(tl, w(42.2 + i * 0.1), { from: "left" });
+        c.moveTo(tl, w(42.55), { x: 860 + i * 140 }, 0.95, "sine.inOut");
+        c.wobble(tl, w(42.55), 0.95, { fps: 8, px: 4, deg: 2.5, seed: 40 + i });
+        return c;
+      });
+      const clumps = [];
+      carriers.forEach((c, i) => { for (let k = 0; k < 6; k++) {
+        const x0 = 860 + i * 140, y0 = 640, n = i * 6 + k, x1 = FX - 270 + n * 31, y1 = FY - 80 - (n % 3) * 66;
+        const g = C.S("g", {}, st.top), e = C.S("circle", { r: 11, fill: "#F4F0E4", stroke: P.gold, "stroke-width": 3 }, g), at = w(43.4) + k * 0.07 + i * 0.04, o = { u: 0 };
+        g.setAttribute("opacity", 0);
+        tl.fromTo(o, { u: 0 }, { u: 1, duration: 0.55, ease: "none", immediateRender: false, onUpdate: () => {
+          const u = o.u; g.setAttribute("opacity", u <= 0 || u >= 1 ? 0 : Math.min(1, u * 8, (1 - u) * 6));
+          g.setAttribute("transform", `translate(${(x0 + (x1 - x0) * u).toFixed(1)},${(y0 + (y1 - y0) * u - 190 * 4 * u * (1 - u) * 0.5).toFixed(1)})`); } }, at);
+      } });
+      C.gone(tl, w(45.35), [lfm, lbe, ...carriers, field, hA], { stagger: 0.02, dur: 0.4 });
+      C.gone(tl, w(45.35), plants, { stagger: 0.004, dur: 0.4 });
+
+      // (3) "Weight for weight" 45.8: the two heaps arrive on their words; "twenty to thirty times" 47.4
+      const hB = WG.heap(st, { x: 1340, y: 880, size: 820, tokens: 9, tokenSize: 78, seed: 8 });
+      hB.place(tl, w(45.8), { from: "right" });
+      const man = C.cut(st, C.manure, { x: 560, y: 880, scale: 0.9 });
+      man.place(tl, w(46.0), { from: "left" });
+      const nMan = WG.nToken(st, { x: 560, y: 790, size: 72 });
+      nMan.place(tl, w(46.4), { from: "top" });
+      C.lbl(st, 1340, 975, "GUANO", w(46.2), tl, { size: 36 });
+      C.lbl(st, 560, 975, "FARM MANURE", w(46.4), tl, { size: 36 });
+      C.lbl(st, 960, 250, "≈ 20–30× THE NITROGEN, WEIGHT FOR WEIGHT", w(47.35), tl, { size: 42 });
+      hB.gleam(tl, w(48.6), 1.8);
+
+      tl.to({}, { duration: 0.01 }, SCENE_DUR - 0.01);
+      window.__timelines["s05-height"] = WARP("s05-height", tl);
+    })();
+  </script>
+</template>

@@ -1,0 +1,14 @@
+[
+ {"shot": "1a-1", "n": 1, "tc": "0:00.0", "status": "done",
+  "text": "The name of the channel is Story of Everything Interesting.",
+  "reply": "The full name is now in the corner of every shot.", "next": ["1a-1"]},
+ {"shot": "1b-1", "n": 5, "tc": "1:03.4", "status": "done",
+  "text": "In these starting sequences we do not need to show those five squares on the top, right? They will only come once we have introduced them",
+  "reply": "No squares in the opening. Each one appears when its chapter is named.", "next": ["1a-1", "1b-1"]},
+ {"shot": "2a-1", "n": 6, "tc": "1:28.8", "status": "done",
+  "text": "and then we should properly call it out whenever we are changing the chapter. We need to call it out: okay there are five chapters.",
+  "reply": "Every chapter now opens with its own card, and the voice says its number and name.", "next": ["1b-1", "2a-0", "3a-0", "4a-0", "5a-0", "6a-0"]},
+ {"shot": "1a-1", "n": 1, "tc": "0:00.0", "status": "done",
+  "text": "And also make sure that we work out the music for the video so go and incorporate that music in our video.",
+  "reply": "The whole film now uses the channel's own music: eight pieces that change with the story.", "next": ["1a-1"]}
+]

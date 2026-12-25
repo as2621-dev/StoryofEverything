@@ -1,0 +1,96 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s3-peru" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script>
+    (function () {
+      // c1 · 1a part 3: Peru's desert coast and the three islands (mystery). Host starts at chapter 51.9, when the globe zoom has settled.
+      const OFF = 51.9, LEN = 62.9 - OFF;
+      const T = (t) => t - OFF;
+      const root = document.querySelector('[data-composition-id="s3-peru"]');
+      const tl = gsap.timeline({ paused: true });
+      const P = WG.P;
+      const st = Kit.stage(root, { theme: "navy", date: "PERU", reasons: WG.reasons, active: -1, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 0, 0.4);
+
+      // flat paper map: sand land on navy sea
+      const map = Kit.flatMap(st.svg, { projection: "equirect", fitBounds: [[-84, -19], [-68, -5]], land: "50m",
+        graticule: false, landColor: P.sand, seaColor: "#192733" });
+
+      // the three islands, just off the coast (schematic size), mystery state: unlabelled, no birds
+      const CH = map.project([-76.25, -13.64]);
+      const IX = CH[0] - 430, IY = CH[1] + 60;
+      // Peru's riches: stacks of gold coins on the land; the gold line feeds them, the red line empties them
+      const PX = 1420, PY = 770, stacks = [4, 6, 8, 7, 5, 3], coins = [];
+      const land = WG.group(st, { layer: "map" });
+      const peru = WG.label(st.top, [PX, 360], "PERU", { anchor: "middle", size: 84, weight: 700, color: "#242018", haloColor: P.sand, haloWidth: 8, tracking: "0.3em" });
+      const LINE = [[IX + 250, IY - 60], [CH[0] + 40, CH[1] - 20], [1070, 712]];
+      const rich = Kit.route(st.svg, null, LINE, { greatCircle: false, smooth: true, color: P.gold, width: 11, dash: "dotted", glow: true });
+      const ruin = Kit.route(st.svg, null, LINE, { greatCircle: false, smooth: true, color: P.red, width: 11, dash: false });
+      stacks.forEach((n, c) => {
+        for (let k = 0; k < n; k++) {
+          const g = WG.group(st, { parent: land }), x = PX + (c - 2.5) * 82 + (Kit.hash2(c, k) - 0.5) * 8, y = PY - k * 25;
+          WG.draw(g, [
+            { rect: [x - 37, y - 12, 74, 24, 9], fill: k % 2 ? P.gold : P.goldBright },
+            { d: `M${x - 22},${y - 5} L${x - 22},${y + 6} M${x},${y - 5} L${x},${y + 6} M${x + 22},${y - 5} L${x + 22},${y + 6}`, stroke: P.goldDeep, sw: 3, flat: true }
+          ]);
+          coins.push({ g: g, k: k, c: c });
+        }
+      });
+      // a shade over everything but the treasure, for "that same white treasure"
+      const shade = WG.group(st, { layer: "map" });
+      WG.draw(shade, [{ rect: [-200, -200, 2320, 1480, 0], fill: "#0B141B", solid: true, flat: true }]);
+      const isl = WG.islands(st, { parent: WG.group(st, { layer: "map" }), x: IX, y: IY, size: 580, state: "mystery", view: "close" });
+      const tre = WG.label(st.top, [IX, IY + 84], "THE WHITE TREASURE", { anchor: "middle", size: 40, weight: 700, color: "#F4C45C", haloColor: "#192733", haloWidth: 8 });
+      const stamp = Kit.stamp(st, "DEFAULT · 1876", { x: 1440, y: 672, size: 62, color: "#C03F27", rotate: -6 });
+
+      // ================================================================= timeline
+      // "three pale rocks" (52.25–52.83): the islands rise as the map settles
+      isl.place(tl, T(52.2), { from: "bottom", dist: 40 });
+      WG.push(tl, WG.world(st), T(52.9), 7.6, { scale: 1.05, svgOrigin: "900 640", origin: "900px 640px" });
+      isl.gleam(tl, T(52.75), 2.0);
+      // "coast of Peru" (53.93)
+      tl.fromTo(peru.el, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T(53.9));
+      // "made Peru rich" (55.31–55.75): gold runs ashore and the stacks climb, bottom coins first
+      rich.drawOn(tl, T(55.2), 0.6);
+      coins.forEach((o) => {
+        const t = T(55.6) + o.k * 0.13 + o.c * 0.035;
+        tl.fromTo(o.g, { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, t);
+        tl.fromTo(o.g, { y: -46 }, { y: 0, duration: 0.24, ease: "power2.in" }, t);
+      });
+      // "that same white treasure" (57.23–57.83): all else darkens; the treasure glows and is named
+      tl.fromTo(shade, { opacity: 0 }, { opacity: 0.62, duration: 0.3, ease: "power2.out" }, T(57.2));
+      tl.to(peru.el, { opacity: 0.3, duration: 0.3, ease: "power2.out" }, T(57.2));
+      isl.gleam(tl, T(57.2), 2.0, 1);
+      tl.fromTo(tre.el, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T(57.5));
+      // "drove Peru" (58.17–58.95): the shade lifts, the line runs red and the riches drain, top coins first
+      tl.to(shade, { opacity: 0, duration: 0.4, ease: "power1.inOut" }, T(58.05));
+      tl.to(peru.el, { opacity: 1, duration: 0.3, ease: "power1.inOut" }, T(58.15));
+      tl.to(rich.g, { opacity: 0, duration: 0.3, ease: "none" }, T(58.15));
+      ruin.drawOn(tl, T(58.17), 0.55);
+      coins.forEach((o) => {
+        const t = T(58.45) + (7 - o.k) * 0.075 + o.c * 0.015;
+        tl.fromTo(o.g, { y: 0 }, { y: 50, duration: 0.25, ease: "power2.in", immediateRender: false }, t);
+        tl.fromTo(o.g, { opacity: 1 }, { opacity: 0, duration: 0.25, ease: "power1.in", immediateRender: false }, t);
+      });
+      // "bankruptcy" (59.45): the stamp lands where the riches stood, then a calm hold
+      stamp.in(tl, T(59.42));
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["s3-peru"] = WARP("s3-peru", tl);
+    })();
+  </script>
+</template>

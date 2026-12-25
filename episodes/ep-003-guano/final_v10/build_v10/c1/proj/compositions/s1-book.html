@@ -1,0 +1,185 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s1-book" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/shared/c1.js"></script>
+  <script>
+    (function () {
+      // c1 · 1a-1 part 3 and 1a-2 (host at 11.0, 26.9 s): the curate and his book, which opens into two pages.
+      // Left page: people double, 1 → 2 → 4 → 8, a pyramid. Right page: food adds up, 1 → 2 → 3 → 4, on the same four lines.
+      // Then a fifth line runs across both pages: 16 people, 5 loaves. No quote card and no "anonymous" (owner's notes on v8).
+      const OFF = 11.0, LEN = 26.9, T = (t) => t - OFF;
+      const root = document.querySelector('[data-composition-id="s1-book"]');
+      const tl = gsap.timeline({ paused: true });
+      const P = WG.P, S = C1.S;
+      const st = Kit.stage(root, { theme: "cream", date: "ENGLAND, 1798", reasons: WG.reasons, active: -1, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 0, 0.35);
+      const vignette = (bg) => { const d = document.createElement("div"); Object.assign(d.style, { position: "absolute", left: "0", top: "0", width: "1920px", height: "1080px", pointerEvents: "none", background: bg }); st.el.insertBefore(d, st.svg); return d; };
+      const candle = vignette("radial-gradient(ellipse 60% 62% at 50% 52%, rgba(255,190,100,0.22), rgba(255,170,80,0.06) 55%, rgba(70,40,12,0.34) 100%)");
+      const grim = vignette("radial-gradient(ellipse 72% 74% at 50% 54%, rgba(60,34,14,0.08), rgba(56,32,14,0.34) 62%, rgba(44,25,12,0.6) 100%)");
+
+      // ---------------------------------------------------------------- Surrey: a church, a curate at his desk
+      const cam = WG.group(st), pan = WG.group(st, { parent: cam }); pan.setAttribute("transform", "translate(-1956,0)");
+      const ground = WG.group(st, { parent: pan });
+      WG.draw(ground, [
+        { d: "M1860,812 C2600,800 3300,816 3900,806 L3900,1160 L1860,1160Z", fill: "#D6C9A9" },
+        { d: "M1860,812 C2600,800 3300,816 3900,806", stroke: "#B8A57E", sw: 3, flat: true }
+      ]);
+      const church = WG.group(st, { parent: pan });
+      church.setAttribute("transform", "translate(3455,1.5) scale(1.04)");
+      const churchIn = WG.group(st, { parent: church });
+      WG.draw(churchIn, [
+        // nave
+        { d: "M-300,812 L-300,520 L180,520 L180,812Z", fill: "#BDB29B" },
+        { d: "M-330,526 L-60,380 L210,526Z", fill: "#6E675D" },
+        // tower + spire
+        { d: "M180,812 L180,430 L330,430 L330,812Z", fill: "#AFA48C" },
+        { d: "M166,436 L255,168 L344,436Z", fill: "#5C564E" },
+        { d: "M255,168 L255,120 M240,138 L270,138", stroke: P.ink2, sw: 5, flat: true },
+        // door and windows
+        { d: "M210,812 L210,700 C210,650 300,650 300,700 L300,812Z", fill: P.woodDark },
+        { d: "M-240,700 L-240,610 C-240,580 -190,580 -190,610 L-190,700Z", fill: "#E9C98E" },
+        { d: "M-100,700 L-100,610 C-100,580 -50,580 -50,610 L-50,700Z", fill: "#E9C98E" },
+        { d: "M40,700 L40,610 C40,580 90,580 90,610 L90,700Z", fill: "#E9C98E" },
+        { d: "M228,560 C228,520 282,520 282,560 L282,600 L228,600Z", fill: "#3A3226" }
+      ]);
+      const surrey = WG.label(pan, [3400, 925], "SURREY", { anchor: "middle", size: 40, color: "ink2" });
+      const curateG = WG.group(st, { parent: pan });
+      curateG.setAttribute("transform", "translate(2325,845) scale(1.7) translate(-2440,-815)");
+      const curate = WG.person(st, { parent: curateG, x: 2440, y: 700, size: 240, pose: "seated" });
+      const curateLab = WG.label(pan, [2380, 925], "THOMAS MALTHUS", { anchor: "middle", size: 48, weight: 700 });
+      WG.push(tl, cam, 0, 4.4, { scale: 1.045, svgOrigin: "800 640", ease: "sine.out" });
+      curate.wobble(tl, T(11.4), 3.4);
+      tl.fromTo(surrey.el, { opacity: 0 }, { opacity: 1, duration: 0.35 }, T(12.12));                                              // "country curate"
+      tl.fromTo(curateLab.el, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, T(13.08));          // "Thomas Malthus"
+
+      // ---------------------------------------------------------------- the book: closed, then a spread. Spine at x = 960.
+      const X0 = 960, Y0 = 122, PW = 826, PH = 850, YC = Y0 + PH / 2, BS = PH / 624;
+      const spread = WG.group(st), rightPg = WG.group(st, { parent: spread }), leftPg = WG.group(st, { parent: spread });
+      const page = (g, side) => {
+        const a = side < 0 ? X0 - PW : X0;
+        WG.draw(g, [{ rect: [a - (side < 0 ? 16 : 0), Y0 - 14, PW + 16, PH + 28, 8], fill: "#6E3B2A", filter: "cut" }, { rect: [a, Y0, PW, PH, 4], fill: P.ivory },
+          { rect: [side < 0 ? X0 - 46 : X0, Y0, 46, PH], fill: "#D9CDB0", flat: true, opacity: 0.55 }, { rect: [side < 0 ? X0 - 16 : X0, Y0, 16, PH], fill: "#B9AA88", flat: true, opacity: 0.55 },
+          { d: `M${a + 40 + (side > 0 ? 30 : 0)},${Y0 + 122} L${a + PW - 40 - (side < 0 ? 30 : 0)},${Y0 + 122}`, stroke: "#B8A985", sw: 3, flat: true }]);
+      };
+      page(rightPg, 1); page(leftPg, -1);
+      const book = WG.group(st), bookSc = WG.group(st, { parent: book }), bookIn = WG.group(st, { parent: bookSc });   // move, size and cover on separate groups
+      WG.draw(bookIn, [
+        { rect: [-232, -312, 464, 624, 10], fill: "#6E3B2A", filter: "cut" },
+        { rect: [-232, -312, 34, 624, 6], fill: "#552B1F" },
+        { rect: [-170, -250, 370, 500, 4], fill: P.ivory },
+        { rect: [-152, -232, 334, 464, 3], stroke: P.ink2, sw: 2.5, flat: true },
+        { text: "AN ESSAY", x: 15, y: -110, size: 36, weight: 700, fill: P.ink },
+        { text: "ON THE PRINCIPLE", x: 15, y: -58, size: 28, weight: 700, fill: P.ink },
+        { text: "OF POPULATION", x: 15, y: -4, size: 34, weight: 700, fill: P.ink },
+        { d: "M-60,48 L90,48", stroke: P.ink2, sw: 3, flat: true },
+        { text: "1798", x: 15, y: 132, size: 66, weight: 700, fill: P.ink }
+      ]);
+      // "publishes a book": off the desk and up to us
+      tl.fromTo(book, { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, T(13.92));
+      tl.fromTo(book, { x: 520, y: 690 }, { x: 985, y: 470, duration: 0.7, ease: "back.out(1.15)" }, T(13.92));
+      tl.fromTo(bookSc, { scale: 0.16, rotation: -16, svgOrigin: "0 0" }, { scale: 0.9, rotation: 0, svgOrigin: "0 0", duration: 0.7, ease: "back.out(1.15)" }, T(13.92));
+      // "its argument": the church lifts away and the book comes to the middle; "simple": it opens
+      Kit.exit(tl, T(15.15), [curate, curateLab.el, churchIn, surrey.el], { style: "lift", stagger: 0.03 });
+      tl.fromTo(ground, { opacity: 1 }, { opacity: 0, duration: 0.4, ease: "power1.inOut", immediateRender: false }, T(15.25));
+      tl.fromTo(book, { x: 985, y: 470 }, { x: X0 + 232 * BS, y: YC, immediateRender: false, duration: 0.62, ease: "power2.inOut" }, T(15.3));
+      tl.fromTo(bookSc, { scale: 0.9, svgOrigin: "0 0" }, { scale: BS, svgOrigin: "0 0", immediateRender: false, duration: 0.62, ease: "power2.inOut" }, T(15.3));
+      tl.fromTo(rightPg, { opacity: 0 }, { opacity: 1, duration: 0.01, ease: "none" }, T(15.93));
+      tl.fromTo(rightPg, { scaleX: 464 * BS / PW, svgOrigin: `${X0} ${YC}` }, { scaleX: 1, svgOrigin: `${X0} ${YC}`, duration: 0.55, ease: "power2.out" }, T(15.93));
+      tl.fromTo(bookIn, { scaleX: 1, svgOrigin: "-232 0" }, { scaleX: 0, svgOrigin: "-232 0", duration: 0.3, ease: "power2.in" }, T(15.95));
+      tl.to(book, { opacity: 0, duration: 0.01, ease: "none" }, T(16.25));
+      tl.fromTo(leftPg, { opacity: 0 }, { opacity: 1, duration: 0.01, ease: "none" }, T(16.25));
+      tl.fromTo(leftPg, { scaleX: 0.02, svgOrigin: `${X0} ${YC}` }, { scaleX: 1, svgOrigin: `${X0} ${YC}`, duration: 0.4, ease: "power2.out" }, T(16.25));
+
+      // headings; "grim": the candle sinks
+      const LX = X0 - PW / 2 - 6, RX = X0 + PW / 2 + 6, ink = WG.group(st, { parent: spread });
+      const words = (x, text, t) => { const g = WG.group(st, { parent: ink }); WG.draw(g, [{ text: text, x: x, y: Y0 + 88, size: 64, weight: 700, fill: P.ink }]); tl.fromTo(g, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, t); return g; };
+      words(LX - 50, "PEOPLE", T(16.55)); words(RX - 40, "FOOD", T(16.75));
+      const badge = (x, text, t) => { const g = WG.group(st, { parent: ink }), y = Y0 + 66; WG.draw(g, [{ circle: [x, y, 47], fill: P.red }, { text: text, x: x, y: y + 17, size: 50, weight: 700, fill: P.ivory }]);
+        tl.fromTo(g, { opacity: 0, scale: 0.3, svgOrigin: `${x} ${y}` }, { opacity: 1, scale: 1, svgOrigin: `${x} ${y}`, duration: 0.35, ease: "back.out(2)" }, t); };
+      badge(LX + 146, "×2", T(19.86)); badge(RX + 116, "+1", T(26.3));
+      tl.fromTo(grim, { opacity: 0 }, { opacity: 1, duration: 0.7, ease: "power1.inOut" }, T(17.7));
+      tl.fromTo(candle, { opacity: 1 }, { opacity: 0.5, duration: 0.18, ease: "none", yoyo: true, repeat: 3, immediateRender: false }, T(17.85));
+
+      // ---------------------------------------------------------------- the lines. FY = the feet of each row
+      const FY = [372, 504, 636, 768, 938], FS = 1.0, crowd = WG.group(st, { parent: spread }); crowd.setAttribute("filter", Kit.filter(crowd, "piece"));
+      const numeral = (x, y, text, t) => { const g = WG.group(st, { parent: ink }); WG.draw(g, [{ text: text, x: x, y: y - 28, size: 70, weight: 700, fill: P.red }]);
+        tl.fromTo(g, { opacity: 0, scale: 0.5, svgOrigin: `${x} ${y - 50}` }, { opacity: 1, scale: 1, svgOrigin: `${x} ${y - 50}`, duration: 0.28, ease: "back.out(1.8)" }, t); };
+      const NL = X0 - PW + 66, NR = X0 + PW - 66, rows = [], SAYP = [21.22, 21.88, 22.70, 23.68], SAYF = [27.44, 28.20, 29.12, 30.04], PIT = 76;
+      // people: each one splits into two, who slide down from under them
+      SAYP.forEach((w, r) => {
+        const n = 1 << r, row = [];
+        for (let i = 0; i < n; i++) {
+          const x = LX + 34 + (i - (n - 1) / 2) * PIT, q = C1.fig(crowd, x, FY[r], FS, {}), pa = r ? rows[r - 1][i >> 1] : null, t = r ? T(w) + 0.02 * i : T(19.24);
+          tl.fromTo(q.wrap, { opacity: 0 }, { opacity: 1, duration: 0.05, ease: "none" }, t);
+          tl.fromTo(q.g, pa ? { x: (pa.x - x) / FS, y: (pa.y - FY[r]) / FS } : { x: 0, y: -50 }, { x: 0, y: 0, duration: 0.42, ease: "back.out(1.25)" }, t);
+          row.push(q);
+        }
+        rows.push(row); numeral(NL, FY[r], String(n), T(w) + 0.04);
+      });
+      // food: one more loaf a line
+      const bread = WG.group(st, { parent: spread }); bread.setAttribute("filter", Kit.filter(bread, "piece"));
+      SAYF.forEach((w, r) => {
+        const n = r + 1;
+        for (let i = 0; i < n; i++) {
+          const x = RX - 30 + (i - (n - 1) / 2) * 104, q = C1.loaf(bread, x, FY[r], 1.12), last = i === n - 1, t = r ? T(w) + (last ? 0.12 : 0) : T(25.26);
+          tl.fromTo(q.wrap, { opacity: 0 }, { opacity: 1, duration: 0.05, ease: "none" }, t);
+          tl.fromTo(q.g, last ? { x: 0, y: -80, rotation: -14 } : { x: 46, y: -123, rotation: 0 }, { x: 0, y: 0, rotation: 0, duration: last ? 0.38 : 0.34, ease: last ? "back.out(1.4)" : "power2.out" }, t);
+        }
+        numeral(NR, FY[r], String(n), T(w) + 0.04);
+      });
+
+      // "sooner or later" (31.78): the next line runs off the people's page and across the bread's
+      const X16 = (i) => X0 + (i - 7.5) * 88 + (i < 8 ? -12 : 12), last16 = [], redG = WG.group(st, { parent: spread }); redG.setAttribute("filter", Kit.filter(redG, "piece"));
+      for (let i = 0; i < 16; i++) {
+        const x = X16(i), pa = rows[3][i >> 1], t = T(31.85) + i * 0.045, q = C1.fig(crowd, x, FY[4], FS, {}); last16.push(q);
+        tl.fromTo(q.wrap, { opacity: 0 }, { opacity: 1, duration: 0.05, ease: "none" }, t);
+        tl.fromTo(q.g, { x: (pa.x - x) / FS, y: (pa.y - FY[4]) / FS }, { x: 0, y: 0, duration: 0.55, ease: "power3.out" }, t);
+      }
+      numeral(NL, FY[4], "16", T(32.3));
+      // five loaves come down to the first five
+      for (let i = 0; i < 5; i++) {
+        const q = C1.loaf(bread, X16(i), FY[4] - 104, 0.72), t = T(32.62) + i * 0.1, sx = RX - 30 - X16(i);
+        tl.fromTo(q.wrap, { opacity: 0 }, { opacity: 1, duration: 0.05, ease: "none" }, t);
+        tl.fromTo(q.g, { x: sx / 0.72, y: -40 / 0.72, rotation: 20 }, { x: 0, y: 0, rotation: 0, duration: 0.42, ease: "power2.out" }, t);
+      }
+      numeral(NR, FY[4], "5", T(32.7));
+      // "more mouths than bread" (33.42 – 34.48): the eleven without a loaf
+      for (let i = 5; i < 16; i++) {
+        const t = T(33.4) + (i - 5) * 0.075, q = C1.fig(redG, X16(i), FY[4], FS, { pose: "arms", tone: "red" });
+        tl.fromTo(q.wrap, { opacity: 0 }, { opacity: 1, duration: 0.04, ease: "none" }, t);
+        tl.to(last16[i].wrap, { opacity: 0, duration: 0.04, ease: "none" }, t);
+        tl.fromTo(q.g, { y: 0 }, { y: -16, duration: 0.13, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, t);
+        tl.fromTo(q.g, { y: 0 }, { y: -13, duration: 0.15, ease: "power2.out", yoyo: true, repeat: 7, immediateRender: false }, T(34.5) + 0.05 * (i % 3));
+      }
+      WG.push(tl, spread, T(30.9), 4.6, { scale: 1.025, svgOrigin: `${X0} ${Y0 + PH}`, ease: "sine.inOut" });
+
+      // "clearly, he was wrong" (35.81 – 36.79)
+      const cross = WG.group(st);
+      [[`M352,262 C700,420 1210,700 1570,858`, 36.62], [`M1566,254 C1200,440 720,680 356,866`, 36.8]].forEach((q) => {
+        const e = S("path", { d: q[0], fill: "none", stroke: P.red, "stroke-width": 34, "stroke-linecap": "round", filter: Kit.filter(cross, "rough") }, cross), L = e.getTotalLength();
+        tl.fromTo(e, { opacity: 0 }, { opacity: 1, duration: 0.01, ease: "none" }, T(q[1]));
+        tl.fromTo(e, { strokeDasharray: L + 40, strokeDashoffset: L + 40 }, { strokeDashoffset: 0, duration: 0.17, ease: "power2.out" }, T(q[1]));
+      });
+      tl.fromTo(grim, { opacity: 1 }, { opacity: 0, duration: 0.5, ease: "power1.out", immediateRender: false }, T(36.7));
+      Kit.exit(tl, T(37.3), [cross, spread], { style: "lift", dur: 0.45 });
+      tl.to(candle, { opacity: 0, duration: 0.4, ease: "none" }, T(37.35));
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["s1-book"] = WARP("s1-book", tl);
+    })();
+  </script>
+</template>

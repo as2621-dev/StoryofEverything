@@ -1,0 +1,118 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s4-questions" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script>
+    (function () {
+      // c1 · 1b: the three questions (each with a picture) and the five chapters. Host starts at chapter 52.8.
+      const OFF = 52.8, LEN = 23.01;   // v9: the host starts at 62.24, so every time below is 9.44 s earlier than the chapter's own clock
+      const T = (t) => t - OFF;
+      const root = document.querySelector('[data-composition-id="s4-questions"]');
+      const tl = gsap.timeline({ paused: true });
+      const P = WG.P;
+      const st = Kit.stage(root, { theme: "cream", date: "THE QUESTION", reasons: WG.reasons, active: -1, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 0, 0.45);
+
+      // ---------------------------------------------------------------- picture tiles (paper sheets) beside each question
+      function tile(cx, cy, w, h, fill) {
+        const g = WG.group(st);
+        g.setAttribute("transform", "translate(" + cx + "," + cy + ")");
+        const inner = WG.group(st, { parent: g });
+        WG.draw(inner, [{ rect: [-w / 2, -h / 2, w, h, 8], fill: fill, filter: "cut" }]);
+        return { g: g, inner: inner };
+      }
+      const ROWS = [300, 560, 820], TX = 330, TW = 380, TH = 230;
+      // Q1: the three pale rocks, on a navy sea sheet
+      const t1 = tile(TX, ROWS[0], TW, TH, "#192733");
+      const i1 = WG.islands(st, { parent: t1.inner, x: 0, y: 70, size: 330, state: "mystery" });
+      // Q2: a farm's wheat → Peru's seal, then an IOU pinned on it ("bankrupt")
+      const t2 = tile(TX, ROWS[1], TW, TH, P.ledger);
+      const wheat = WG.icon(st, "wheat", { parent: t2.inner, x: -110, y: 0, size: 170 });
+      const arrow = WG.group(st, { parent: t2.inner });
+      WG.draw(arrow, [{ d: "M-50,0 L10,0", stroke: P.ink2, sw: 6, flat: true }, { d: "M8,-14 L30,0 L8,14Z", fill: P.ink2 }]);
+      const seal = WG.seal(st, { parent: t2.inner, x: 90, y: -8, size: 150 });
+      const iou = WG.iou(st, { parent: t2.inner, x: 118, y: 66, size: 96, rotate: 8 });
+      // Q3: the same rocks run bare
+      const t3 = tile(TX, ROWS[2], TW, TH, "#192733");
+      const i3 = WG.islands(st, { parent: t3.inner, x: 0, y: 70, size: 330, state: "mystery", seed: 12 });
+
+      // ---------------------------------------------------------------- the three questions
+      const QX = 580, QW = 1240, QS = 52;
+      const q1 = Kit.title(st, "What was piled on those *three rocks*?", { x: QX, y: ROWS[0] - 34, w: QW, size: QS });
+      const q2 = Kit.title(st, "How could a substance that helped the world's farms *bankrupt* the country that owned it?", { x: QX, y: ROWS[1] - 64, w: QW, size: QS });
+      const q3 = Kit.title(st, "And when the rocks ran bare, how did the world escape *Malthus's trap*?", { x: QX, y: ROWS[2] - 64, w: QW, size: QS });
+
+      // "five chapters": the words alone, centred, before the tiles
+      const head = Kit.title(st, "5 CHAPTERS", { align: "center", y: 462, size: 136 });
+
+      // ---------------------------------------------------------------- five chapters: big tiles that fill as each is named
+      const XS = [300, 630, 960, 1290, 1620], CY = 530;
+      const NAMES = ["wheat", "rock", "hourglass", "rings", "oil"];
+      const LABELS = ["THE HUNGRY SOIL", "THE MOUNTAIN", "THE WARNING", "THE AIR", "THE OTHER TREASURE"];
+      const tiles = XS.map((x) => tile(x, CY, 250, 250, P.ivory));
+      const nums = XS.map((x, i) => WG.label(st.top, [x, CY - 160], String(i + 1), { anchor: "middle", size: 44, weight: 700, color: "ink2" }));
+      const bigIcons = XS.map((x, i) => WG.icon(st, NAMES[i], { x: x, y: CY, size: 190 }));
+      const labs = XS.map((x, i) => WG.label(st.top, [x, CY + 200], LABELS[i], { anchor: "middle", size: 30, weight: 700 }));
+      tiles.forEach((tt) => gsap.set(tt.g, { opacity: 0 }));
+
+      // ================================================================= timeline
+      function placeTile(tt, t, from) {
+        tl.fromTo(tt.g, { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, t);
+        tl.fromTo(tt.inner, { x: from === "left" ? -40 : 0, y: from === "bottom" ? 40 : 0, rotation: -3, svgOrigin: "0 0" },
+          { x: 0, y: 0, rotation: 0, svgOrigin: "0 0", duration: 0.55, ease: "back.out(1.2)" }, t);
+      }
+      // Q1 "What was piled on those three rocks?" (53.08–54.3)
+      placeTile(t1, T(53.05), "left");
+      q1.in(tl, T(53.15));
+      i1.gleam(tl, T(54.0), 2.4);
+      // Q2 (55.3): seal at "How could", wheat at "helped the world's farms", IOU pinned at "bankrupt"
+      placeTile(t2, T(55.3), "left");
+      q2.in(tl, T(55.35));
+      wheat.place(tl, T(56.8), { from: "bottom", dist: 30 });
+      tl.fromTo(arrow, { opacity: 0 }, { opacity: 1, duration: 0.3 }, T(57.3));
+      seal.place(tl, T(57.5), { from: "right", dist: 30 });
+      iou.pin(tl, T(58.4));                                                            // "bankrupt"
+      // Q3 (60.5): "when the rocks ran bare" — the caps strip to bare grey rock
+      placeTile(t3, T(60.45), "left");
+      q3.in(tl, T(60.55));
+      i3.strip(tl, T(61.2), 1.6, { to: 0 });                                           // "ran bare"
+      // all three questions hold together, then lift ("This story has five chapters", 65.3)
+      Kit.exit(tl, T(64.8), [t1.g, q1.el, t2.g, q2.el, t3.g, q3.el], { style: "lift", stagger: 0.04 });
+
+      // "five chapters" (65.7–66.5): the title alone on clean paper, gone before the tiles land
+      Kit.setDate(tl, T(65.0), "OVERVIEW");
+      head.in(tl, T(65.6));
+      tl.to(head.el, { opacity: 0, duration: 0.3, ease: "power1.inOut" }, T(66.45));
+
+      // 66.75: five numbered paper tiles; each icon lands as its chapter is named, and lights in the bar
+      tiles.forEach((tt, i) => placeTile(tt, T(66.75) + i * 0.05, "bottom"));
+      nums.forEach((n, i) => tl.fromTo(n.el, { opacity: 0 }, { opacity: 1, duration: 0.3 }, T(66.8) + i * 0.05));
+      const SAY = [67.3, 68.7, 70.0, 71.3, 72.8];   // soil, mountain, warning, air, (other) treasure
+      SAY.forEach((w, i) => {
+        bigIcons[i].place(tl, T(w), { from: "top", dist: 40 });
+        tl.fromTo(labs[i].el, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T(w) + 0.15);
+        Kit.setReason(tl, T(w), i, st);
+        if (i > 0) Kit.dim(tl, [bigIcons[i - 1].el, labs[i - 1].el], T(w), 0.45, 0.3);
+      });
+      // slow push across the roll call; settles before the last word's hold
+      WG.push(tl, [st.svg, st.top], T(66.2), 6.6, { scale: 1.02, svgOrigin: "960 560" });
+      // final: every chapter back at full strength for the calm hold
+      tl.to([0, 1, 2, 3].map((i) => bigIcons[i].el).concat([0, 1, 2, 3].map((i) => labs[i].el)), { opacity: 1, duration: 0.5, ease: "power1.inOut" }, T(73.6));
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["s4-questions"] = tl;
+    })();
+  </script>
+</template>

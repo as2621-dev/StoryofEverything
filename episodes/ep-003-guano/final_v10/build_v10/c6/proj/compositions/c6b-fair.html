@@ -1,0 +1,114 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c6b-fair" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c6/c6.js"></script>
+  <script>
+    (function () {
+      const ID = "c6b-fair", S0 = 59.3, DUR = 22.8;
+      // 6b ¶48 (59.81–79.12) + 3 s pause: the fairness caveat (two cards, each with a picture), then the choice: Norway's fund
+      // full and padlocked, trickling; Peru's budget drains on "spent the treasure" and IOUs pin on "mortgaged the rest".
+      const sc = C6.scene(ID, S0, { theme: "cream", date: "1840s · 1969", active: 4 });
+      const { tl, st, T } = sc; const P = WG.P;
+      const ledger = WG.backdrop(st, "ledger", { visible: false });
+      st.fadeIn(tl, 0, 0.5);
+
+      // v8 (owner note 6b-3): every beat on its own words; the closing frame (both gauges, three IOUs) is unchanged
+      const L = (x, y, t, o) => WG.label(st.top, [x, y], t, Object.assign({ anchor: "middle", weight: 700, size: 44 }, o || {}));
+      const swap = (els, t, a, b, d) => els.forEach((e) => tl.fromTo(e, { opacity: a }, { opacity: b, duration: d || 0.35, ease: "power1.inOut", immediateRender: false }, t));
+
+      // "The match is not quite fair": a balance that tips
+      const bal = C6.cut(st, { x: 960, y: 0 }, [
+        { rect: [-9, 300, 18, 520, 4], fill: P.woodDark }, { rect: [-150, 815, 300, 30, 6], fill: P.wood }, { circle: [0, 300, 20], fill: P.goldDeep }]);
+      bal.place(tl, T(59.55), { from: "bottom", dist: 40, dur: 0.35 });
+      const beamG = C6.S("g", null, bal.art), arms = [];
+      WG.draw(beamG, [{ rect: [-440, 291, 880, 18, 6], fill: P.wood }]);
+      [["NORWAY", -430, P.ink], ["PERU", 430, P.goldDeep]].forEach(([n, x, f]) => {
+        const g = C6.S("g", null, bal.art);
+        C6.S("path", { d: `M${x},300 L${x - 120},540 M${x},300 L${x + 120},540`, stroke: P.ink2, "stroke-width": 4, fill: "none" }, g);
+        WG.draw(g, [{ d: `M${x - 150},540 L${x + 150},540 C${x + 120},600 ${x - 120},600 ${x - 150},540Z`, fill: P.steel }]);
+        const t = C6.S("text", { x: x, y: 660, "text-anchor": "middle", "font-family": "Newsreader", "font-size": 60, "font-weight": 700, fill: f }, g); t.textContent = n;
+        arms.push([g, x]);
+      });
+      const tip = { v: 0 };
+      tl.fromTo(tip, { v: 0 }, { v: -9, duration: 0.7, ease: "back.out(1.8)", immediateRender: false, onUpdate: () => {
+        const r = tip.v * Math.PI / 180; beamG.setAttribute("transform", `rotate(${tip.v.toFixed(2)} 0 300)`);
+        arms.forEach(([g, x]) => g.setAttribute("transform", `translate(${(x * Math.cos(r) - x).toFixed(1)},${(x * Math.sin(r)).toFixed(1)})`)); } }, T(60.35));
+      const nf = L(960, 920, "NOT QUITE FAIR", { size: 54, color: "red" }); nf.in(tl, T(60.5), "pop");
+      Kit.exit(tl, T(61.3), [bal, nf.el], { style: "lift", stagger: 0.02 });
+
+      WG.push(tl, WG.world(st), T(63.0), 7.5, { scale: 1.035 });   // as in v7: the closing frame depends on it
+      // Norway, on the left
+      const hp = C6.hallPieces(); hp[2] = Object.assign({}, hp[2], { fill: "#BFB595" }); hp[9 + 1] = { rect: [-2, -186, 5, 58], fill: P.ink2, flat: true };
+      const hall = C6.cut(st, { x: 400, y: 440, scale: 1.45 }, hp);
+      hall.place(tl, T(61.75), { from: "bottom", dist: 40 });
+      const oil = WG.derrick(st, { x: 780, y: 425, size: 260, state: "solid" });
+      oil.place(tl, T(62.1), { from: "bottom", dist: 30 });
+      const drop = WG.icon(st, "oil", { x: 780, y: 225, size: 80 }); drop.place(tl, T(62.4), { from: "bottom", dist: 30 });
+      const cN = WG.card(st, { x: 180, y: 620, w: 700, eyebrow: "NORWAY, 1969", big: "Old, stable *democracy*", bigSize: 62 });
+      cN.in(tl, T(63.0), "place");
+      hall.wobble(tl, T(64.0), 0.4);
+
+      // Peru, on the right
+      const seal = WG.seal(st, { x: 1230, y: 380, size: 270, text: "PERU" }); seal.place(tl, T(65.0), { from: "top", dist: 40 });
+      const boom = WG.heap(st, { x: 1600, y: 530, size: 360 }); boom.place(tl, T(65.55), { from: "bottom", dist: 40 }); boom.gleam(tl, T(65.9), 2.0);
+      const cP = WG.card(st, { x: 1040, y: 620, w: 700, eyebrow: "PERU, 1840s", big: "Young *republic*", bigSize: 62 });
+      cP.in(tl, T(66.15), "place");
+      // "fresh out of years of civil war": two sabres cross over the seal and the seal is shaken
+      const sabre = (dir) => C6.cut(st, { x: 1230, y: 390, scale: 1.25 }, [{ group: [
+        { d: "M-6,-150 C14,-90 14,0 6,80 L-8,80 C-2,0 -2,-90 -6,-150Z", fill: P.steelDark }, { rect: [-26, 78, 52, 12, 4], fill: P.goldDeep }, { rect: [-7, 88, 14, 44, 4], fill: P.woodDark }], transform: `scale(${dir},1) rotate(42)` }]);
+      const s1 = sabre(1), s2 = sabre(-1);
+      s1.place(tl, T(67.95), { from: "left", dist: 160, dur: 0.25 }); s2.place(tl, T(68.2), { from: "right", dist: 160, dur: 0.25 });
+      seal.wobble(tl, T(68.4), 0.5);
+      const war = L(1390, 850, "AFTER YEARS OF CIVIL WAR", { size: 40, color: "red" }); war.in(tl, T(67.85), "pop");
+      Kit.exit(tl, T(69.0), [cN.el, cP.el, hall, oil, drop, seal, boom, s1, s2, war.el], { style: "lift", stagger: 0.02 });
+
+      // "the difference that matters here was a choice": one road splits in two
+      const road = WG.group(st), rd = (d, t, dur) => [[78, "#A8977A"], [6, P.ivory]].forEach(([w, c]) => { const e = C6.S("path", { d: d, stroke: c, "stroke-width": w, fill: "none", "stroke-linecap": "round" }, road);
+        const n = e.getTotalLength(); e.setAttribute("stroke-dasharray", n); tl.fromTo(e, { attr: { "stroke-dashoffset": n } }, { attr: { "stroke-dashoffset": 0 }, duration: dur, ease: "none", immediateRender: true }, T(t));
+        tl.fromTo(e, { opacity: 0 }, { opacity: 1, duration: 0.05, immediateRender: true }, T(t)); });
+      rd("M960,900 C958,870 962,810 960,770", 69.55, 0.6);
+      rd("M960,770 C940,650 400,740 340,440", 70.15, 0.9); rd("M960,770 C980,650 1520,740 1580,440", 70.15, 0.9);
+      const df = L(960, 260, "THE DIFFERENCE THAT MATTERS", { size: 44 }); df.in(tl, T(69.75));
+      const nW = L(340, 370, "NORWAY", { size: 52 }), nP = L(1580, 370, "PERU", { size: 52 }); nW.in(tl, T(70.7)); nP.in(tl, T(70.85));
+      const ch = L(960, 510, "A CHOICE", { font: "serif", size: 130, upper: false, color: "red" }); ch.in(tl, T(71.7), "pop");
+      Kit.exit(tl, T(72.3), [road, df.el, nW.el, nP.el, ch.el], { style: "lift", stagger: 0.01 });
+
+      // the two gauges; whichever country is being spoken of is lit
+      ledger.show(tl, T(72.4), 0.3);
+      Kit.setDate(tl, T(72.4), "1876 · TODAY");
+      const nor = WG.gauge(st, { x: 600, y: 600, kind: "norway", value: 1, text: "FULL", trickleLabel: "≈3%" });
+      nor.place(tl, T(72.6), { from: "left", dist: 40, dur: 0.35 });
+      nor.lock(tl, T(72.95));
+      nor.trickle(tl, T(73.3), 6.9);
+      const mid = (lines, t, out, c) => { const ls = lines.map((s, i) => L(1004, 540 + i * 52, s, { size: 36, color: c })); ls.forEach((l, i) => l.in(tl, T(t + i * 0.12))); if (out) Kit.exit(tl, T(out), ls.map((l) => l.el), { style: "lift", stagger: 0.02 }); };
+      mid(["SPENDS", "WHAT IT", "EARNS"], 73.3, 75.0);
+      const per = WG.gauge(st, { x: 1340, y: 600, value: 0.8, text: "≈80%" });
+      per.place(tl, T(75.1), { from: "right", dist: 40, dur: 0.35 });
+      swap([nor.el], T(75.2), 1, 0.4); swap([nor.el], T(78.7), 0.4, 1, 0.5);
+      per.drain(tl, T(75.75), 0.9, { text: "0%" });
+      mid(["SPENT", "THE", "TREASURE"], 75.75, 77.05, "red");
+      const ious = [[1190, 790, -8], [1495, 770, 7], [1340, 420, -4]].map((p, i) => {
+        const s = WG.iou(st, { x: p[0], y: p[1], size: 140, rotate: p[2], seed: 31 + i });
+        s.pin(tl, T(77.6 + i * 0.3)); return s;
+      });
+      mid(["MORTGAGED", "THE REST"], 77.65, 79.0, "red");
+      // hold through the pause, then clear the page before the chapter turn
+      Kit.exit(tl, T(80.5), [nor, per].concat(ious), { style: "lift", stagger: 0.05 });
+      C6.finish(sc, ID, DUR);
+    })();
+  </script>
+</template>

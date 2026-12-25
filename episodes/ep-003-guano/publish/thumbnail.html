@@ -1,0 +1,49 @@
+<!doctype html><meta charset="utf-8"><base href="../build_v11/c3/proj/assets/"><title>ep-003 thumbnails: open with #a, #b or #c</title>
+<link rel="stylesheet" href="kit/kit.css">
+<style>body{margin:0}#root{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;font-family:Newsreader,serif}
+.t{position:absolute;font:800 250px/0.9 Newsreader,serif;letter-spacing:-.02em;color:#F4ECD8;text-shadow:0 8px 0 rgba(0,0,0,.28)}
+.t b{color:#F2B63C;font-weight:800}.ink{color:#242018;text-shadow:none}.ink b{color:#C03F27}
+.l{position:absolute;font:800 150px/1 Newsreader,serif;padding:34px 50px 28px;background:#F1E8D2;color:#242018;transform:rotate(-2deg);box-shadow:0 8px 14px rgba(0,0,0,.35)}
+.r{background:#C03F27;color:#fff}</style>
+<div id="root" data-composition-id="t"></div>
+<script src="vendor/gsap.min.js"></script><script src="vendor/d3-array.min.js"></script><script src="vendor/d3-geo.min.js"></script>
+<script src="vendor/d3-geo-projection.min.js"></script><script src="vendor/topojson-client.min.js"></script><script src="vendor/land-50m.js"></script>
+<script src="vendor/land-110m.js"></script><script src="kit/kit.js"></script><script src="shared/art.js"></script><script src="c3/c3.js"></script>
+<script>
+const v=location.hash.slice(1)||"a", root=document.getElementById("root"), P=WG.P, C=Kit.C;
+const st=Kit.stage(root,{theme:v==="c"?"cream":"navy",chrome:false,tabs:false});
+const PIECE=Kit.filter(st.top,"piece"), PF=c=>Kit.paperFill(st.top,c);
+const T=(h,css,c)=>{const e=document.createElement("div");e.className=c||"t";e.style.cssText=css;e.innerHTML=h;root.appendChild(e)};
+const coins=(x,y,n,s)=>{for(let i=0;i<n;i++)WG.draw(C3.S("g",{transform:`translate(${x+(i%2?5:-4)*s},${y-i*25*s}) scale(${s})`},st.top),[{rect:[-74,-13,148,27,10],fill:i%2?P.gold:P.goldBright},{d:"M-44,-5 V6 M0,-5 V6 M44,-5 V6",stroke:P.goldDeep,sw:4,flat:true}])};
+const wave=(y,c,s)=>{let d=`M-20,1100 L-20,${y}`;for(let x=-20;x<=1940;x+=20)d+=` L${x},${y+9*Math.sin(x/70+s)+5*Math.sin(x/31+s*2)}`;C3.S("path",{d:d+" L1940,1100Z",fill:PF(c),filter:PIECE},st.top)};
+if(v==="a"){
+ const X=1310,Y=1112,S=1.29,H=640; WG.heap(st,{x:X,y:Y,size:S*1000,height:H,seed:5,ground:false});
+ wave(960,P.seaLight,1);WG.ship(st,{x:590,y:985,size:330});wave(1010,"#22384A",4);
+ // 30 small birds at random places on the mountain; split_sheet.py cuts the eight poses, POSE holds their sizes; top() is the outline that WG.heap draws
+ const POSE=[[154,204],[169,192],[156,212],[134,187],[234,185],[232,163],[137,188],[175,164]],KIND=[0,1,2,3,7,0,6,1,5,2,7,0,1,4,2,3,0,7,6,1,2,0,5,7,1,3,0,2,4,7];
+ const R=Kit.rng(17),birds=[],top=x=>{const u=(x-X)/(S*500);return Y-S*H*Math.pow(Math.max(0,1-Math.pow(Math.abs(u),1.7)),1.15)*(1+.045*Math.sin(u*7+5)+.025*Math.sin(u*19+10))};
+ for(let t=0;t<40000&&birds.length<KIND.length;t++){
+  const n=KIND[birds.length],k=84/204*(.92+R()*.16),w=POSE[n][0]*k,h=POSE[n][1]*k,ridge=birds.length<4,x=790+R()*1040,y=ridge?top(x)+7:330+R()*612; // x,y: where it stands
+  if(ridge?Math.abs(x-1335)>300:Math.min(y-top(x),y-top(x-w*.42),y-top(x+w*.42))<6)continue;
+  if(birds.every(b=>Math.abs(b.x-x)>(b.w+w)*.53||(b.y>y?b.y-y>b.h*1.04:y-b.y>h*1.04)))birds.push({x,y,w,h,n:n+1,f:R()<.5?-1:1})}
+ birds.forEach(b=>{const i=new Image();i.src=`../../../../publish/thumb_art/pose-${b.n}-cut.png`;root.appendChild(i);
+  i.style.cssText=`position:absolute;width:${b.w}px;left:${b.x-b.w/2}px;top:${b.y+3-b.h}px;transform:scaleX(${b.f});filter:drop-shadow(${2*b.f}px 3px 2px rgba(40,30,10,.45))`});
+ T("This<br>isn’t<br><b>snow.</b>","left:80px;top:64px");
+}
+if(v==="b"){
+ const half=(x,c,state)=>{const id="k"+x,d=C3.S("defs",null,st.top);C3.S("circle",{cx:x,cy:450,r:404},C3.S("clipPath",{id},d));
+  C3.S("circle",{cx:x,cy:450,r:410,fill:PF(c),filter:PIECE},st.top);const g=C3.S("g",{"clip-path":`url(#${id})`},st.top);
+  const i=WG.islands(st,{x:x+540,y:650,size:1800,state,seed:11});g.appendChild(i.el);C3.S("rect",{x:x-420,y:650,width:840,height:260,fill:PF("#2A4256")},g)};
+ half(480,"#B4C7D0","mystery");half(1440,"#A9A49A","stripped");
+ WG.iou(st,{x:1440,y:330,scale:2.7,rotate:-5});
+ T("Rich","left:250px;top:806px","l");T("Broke","left:1157px;top:806px","l r");
+}
+if(v==="c"){
+ [[1130,4],[1355,8],[1580,6],[1800,3]].forEach(([x,n])=>coins(x,1030,n,1.45));
+ C3.S("path",{d:"M-108,-10 C-90,-36 86,-38 108,-12 C118,16 96,50 82,14 C72,-6 60,66 38,58 C22,50 28,8 12,10 C-6,12 -8,92 -32,84 C-52,74 -40,6 -58,12 C-76,18 -80,48 -98,32 C-114,16 -118,4 -108,-10Z",transform:"translate(1358,768)",fill:PF(P.chalk),filter:PIECE},st.top);
+ const i=new Image();i.src="../../../../publish/thumb_art/booby-cut.png";root.appendChild(i); // looks right; its feet stand on the white cap
+ i.style.cssText="position:absolute;height:610px;left:1040px;top:161px;transform:scaleX(-1);filter:drop-shadow(-7px 9px 7px rgba(40,30,10,.38))";
+ T("This bird<br>made a<br><b>fortune.</b>","left:80px;top:170px;font-size:222px","t ink");
+}
+Promise.all([document.fonts.ready,...[...root.querySelectorAll("img")].map(i=>i.decode())]).then(()=>window.ready=true);
+</script>

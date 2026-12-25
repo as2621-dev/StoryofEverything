@@ -1,0 +1,88 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4b-pardo" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="c4b-pardo"]');
+      const tl = gsap.timeline({ paused: true });
+      const T0 = 34.3, LEN = 17.9, P = WG.P;
+      const A = (t) => Math.max(0, +(t - T0).toFixed(3));
+      // 4a, paragraph 21 (v9): Pardo does the sums, "ten or twelve years", "This cannot be eternal", his advice: something lasting.
+      // The sum in pictures: guano left ÷ shipped a year = 10–12 years. The advice in pictures: the heap becomes a stone viaduct.
+      const st = Kit.stage(root, { theme: "cream", date: "PERU, 1860", reasons: WG.reasons, active: 2, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 0, 0.5);
+      const pg = WG.group(st), pz = { v: 0 }, setP = () => pg.setAttribute("transform", `translate(${(399 * (1 - pz.v)).toFixed(1)},${(-120 * (1 - pz.v)).toFixed(1)}) scale(${(1.7 - 0.7 * pz.v).toFixed(4)})`); setP();
+      const pardo = WG.person(st, { parent: pg, x: 330, y: 400, size: 260, pose: "seated", label: "MANUEL PARDO", labelDy: 178 });
+      pardo.place(tl, A(35.15), { from: "left" });
+      pardo.wobble(tl, A(35.7), 1.3, { px: 1.2, deg: 0.6 });
+      tl.fromTo(pz, { v: 0 }, { v: 1, duration: 0.55, ease: "power2.inOut", immediateRender: false, onUpdate: setP }, A(37.05));   // he moves aside for the sums
+      pardo.wobble(tl, A(37.8), 4.4, { px: 1.2, deg: 0.6 });                                           // writing
+
+      // "did the sums" (37.8 – 38.7), "the best guano would last" (39.2 – 40.5), "ten or twelve years" (40.9 – 42.4)
+      const sign = (x, d, t) => { const g = C4.shell(st.top, x, 420, 1); WG.draw(g.art, [{ d: d, stroke: P.ink, sw: 12 }]); g.place(tl, A(t), { from: "top", dist: 24, dur: 0.25 }); return g; };
+      const heap = WG.heap(st, { x: 735, y: 500, size: 330 }); heap.place(tl, A(37.6), { from: "bottom" });
+      const hl = C4.lab(st, [735, 578], "GUANO LEFT"); Kit.enter(tl, hl.el, A(37.85), "fadeUp");
+      const div = sign(940, "M-30,0 L30,0 M0,-29 L0,-28 M0,29 L0,28", 38.1);
+      const ship = WG.ship(st, { x: 1130, y: 500, size: 270, load: true, seed: 4 }); ship.place(tl, A(38.3), { from: "right" }); ship.bob(tl, A(38.6), 7);
+      const sl = C4.lab(st, [1130, 578], "SHIPPED A YEAR"); Kit.enter(tl, sl.el, A(38.55), "fadeUp");
+      heap.gleam(tl, A(39.15), 1.4);
+      const eq = sign(1325, "M-28,-13 L28,-13 M-28,13 L28,13", 40.1);
+      const hc = C4.hourglassCard(st, { x: 1560, y: 400, w: 330, h: 420, text: "10–12 YEARS", hgSize: 230, level: 1 });
+      hc.place(tl, A(40.25), { from: "right" });
+      const yrs = [...hc.el.querySelectorAll("text")].find((t) => t.textContent.includes("YEARS"));
+      yrs.setAttribute("font-size", 44); yrs.style.fontSize = "44px";
+      tl.fromTo(yrs, { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "power2.out", immediateRender: true }, A(40.88));
+      hc.hg.run(tl, A(40.6), 6.6, { to: 0.5 });
+
+      // "This cannot be eternal," he wrote (43.07 – 45.6)
+      const q = WG.quote(st, { x: 420, y: 680, w: 1100, text: "This cannot be eternal.", source: "— Manuel Pardo, 1860 (English: P. Gootenberg)", size: 76 });
+      q.in(tl, A(43.0), "place");
+      Kit.exit(tl, A(45.95), [heap, hl.el, div, ship, sl.el, eq, hc], { style: "lift", stagger: 0.02 });
+      Kit.exit(tl, A(46.0), q.el, { style: "lift" });
+
+      // "His advice: turn it into something lasting, before it ran out" (45.95 – 50.6): layer by layer the heap goes, arch by arch the viaduct stands
+      const h2 = WG.heap(st, { x: 420, y: 905, size: 520 }); h2.place(tl, A(46.45), { from: "left" });
+      const BY = 905, VX = 860, VW = 146, stone = ["#BDB29B", "#B0A58D"], arches = [];
+      const ground = C4.shell(st.top, 1230, BY, 1); WG.draw(ground.art, [{ rect: [-470, 0, 940, 26, 4], fill: P.sandDark }]); ground.place(tl, A(46.9), { from: "bottom", dur: 0.35 });
+      for (let i = 0; i < 6; i++) {
+        const a = C4.shell(st.top, VX + i * VW, BY, 1), t = 47.45 + i * 0.22;
+        WG.draw(a.art, [{ d: "M-74,2 L-74,-270 L74,-270 L74,2 L50,2 L50,-130 C50,-200 -50,-200 -50,-130 L-50,2Z", fill: stone[i % 2] },
+          { d: "M-50,-128 L-72,-128 M50,-128 L72,-128 M-34,-172 L-52,-190 M34,-172 L52,-190 M0,-184 L0,-208", stroke: "#8F846D", sw: 4, flat: true }, { rect: [-76, -292, 152, 24, 2], fill: "#8D826B" }, { d: "M-76,-298 L76,-298", stroke: P.ink, sw: 6, flat: true }]);
+        const b = C4.shell(st.top, 0, 0, 1), px = { v: 0 }; WG.draw(b.art, [{ rect: [-46, -20, 92, 40, 5], fill: P.chalk }, { d: "M-42,-17 L42,-17", stroke: P.gold, sw: 3, flat: true }]); gsap.set(b.wob, { opacity: 0 });
+        tl.set(b.wob, { opacity: 1 }, A(t - 0.3)); tl.set(b.wob, { opacity: 0 }, A(t + 0.1));
+        tl.fromTo(px, { v: 0 }, { v: 1, duration: 0.4, ease: "power1.inOut", immediateRender: false, onUpdate: () => b.el.setAttribute("transform", `translate(${(480 + (VX + i * VW - 480) * px.v).toFixed(1)},${(700 + 80 * px.v - Math.sin(px.v * Math.PI) * 150).toFixed(1)}) rotate(${(px.v * 180).toFixed(1)})`) }, A(t - 0.3));
+        tl.fromTo(a.wob, { opacity: 0 }, { opacity: 1, duration: 0.05, ease: "none" }, A(t));
+        tl.fromTo(a.wob, { scaleY: 0.05, svgOrigin: "0 0" }, { scaleY: 1, svgOrigin: "0 0", duration: 0.32, ease: "back.out(1.3)" }, A(t)); arches.push(a);
+      }
+      h2.shrink(tl, A(47.2), 1.5, { to: 4 });
+      h2.shrink(tl, A(49.0), 1.1, { to: 1 });                                                           // "before it ran out"
+      const train = C4.shell(st.top, 0, 0, 1), tx = { v: 0 };
+      [0, 118, 214].forEach((dx, k) => { const c = C4.S("g", { transform: `translate(${-dx},0) scale(${k ? 1.5 : -1.7},${k ? 1.5 : 1.7})` }, train.art);
+        WG.draw(c, k ? [{ rect: [-28, -34, 56, 24, 3], fill: "#5B6B72" }, { rect: [-20, -29, 12, 10, 1], fill: P.ivory, flat: true }, { rect: [6, -29, 12, 10, 1], fill: P.ivory, flat: true }, { circle: [-17, -7, 7], fill: P.ink }, { circle: [17, -7, 7], fill: P.ink }] : [
+        { rect: [-34, -34, 44, 22, 3], fill: P.red }, { rect: [8, -50, 28, 38, 2], fill: "#8E2F22" }, { rect: [14, -44, 14, 13, 1], fill: P.ivory, flat: true },
+        { rect: [-28, -52, 11, 20, 1], fill: P.ink }, { d: "M-34,-12 L-50,-4 L-34,-4Z", fill: P.ink },
+        { circle: [-22, -7, 8], fill: P.ink }, { circle: [-2, -7, 8], fill: P.ink }, { circle: [22, -8, 9], fill: P.ink }]); });
+      train.el.setAttribute("opacity", 0); tl.set(train.el, { attr: { opacity: 1 } }, A(48.6));
+      const cp = C4.S("clipPath", { id: "c4bdeck" }, st.top); C4.S("rect", { x: VX - 76, y: 400, width: 6 * VW + 6, height: 300 }, cp);
+      const cw = C4.S("g", { "clip-path": "url(#c4bdeck)" }, st.top); cw.appendChild(train.el);
+      tl.fromTo(tx, { v: 0 }, { v: 1, duration: 3.3, ease: "power1.out", immediateRender: false, onUpdate: () => train.el.setAttribute("transform", `translate(${(VX - 90 + 780 * tx.v).toFixed(1)},${BY - 300})`) }, A(48.6));
+      const adv = C4.lab(st, [1222, 974], "SOMETHING LASTING", { size: 40, weight: 700 }); Kit.enter(tl, adv.el, A(48.05), "fadeUp");
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4b-pardo"] = tl;
+    })();
+  </script>
+</template>

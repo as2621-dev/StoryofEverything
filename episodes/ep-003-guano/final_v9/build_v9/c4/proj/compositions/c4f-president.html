@@ -1,0 +1,87 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4f-president" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="c4f-president"]');
+      const tl = gsap.timeline({ paused: true });
+      const T0 = 75.2667, LEN = 16.7, P = WG.P;
+      const A = (t) => Math.max(0, +(t - T0).toFixed(3));
+      // 4c, paragraph 24 (v9): 1872, the income goes on interest; Pardo becomes president; he cuts and taxes; too late; default.
+      const st = Kit.stage(root, { theme: "navy", date: "PERU, 1872", reasons: WG.reasons, active: 2, channel: "STORY OF EVERYTHING" });
+      WG.backdrop(st, "slate");
+      st.fadeIn(tl, 0, 0.5);
+      const D = { color: P.inkLight, halo: false };
+      const g = WG.gauge(st, { x: 420, y: 600, value: 0.8, text: "≈80%", sub: "1872", onDark: true });
+      g.place(tl, 0.1, { from: "left" });
+      g.parts.interest.textContent = "";
+      // "nearly all the guano income went on interest" (77.4 – 80.1)
+      const ghost = WG.heap(st, { x: 1000, y: 850, size: 500 }); ghost.el.setAttribute("opacity", 0.2);
+      const heap = WG.heap(st, { x: 1000, y: 850, size: 500 });
+      [ghost, heap].forEach((o) => o.place(tl, A(75.8), { from: "bottom" }));
+      const hLab = C4.lab(st, [1000, 920], "GUANO INCOME", D); Kit.enter(tl, hLab.el, A(76.2), "fadeUp");
+      const con = C4.shell(st.top, 1570, 480, 1.1);
+      WG.draw(con.art, [
+        { rect: [-180, -215, 360, 430, 4], fill: P.ivory, filter: "cut" },
+        { text: "LONDON LOANS", y: -150, size: 36, font: "mono", weight: 700, fill: P.ink, tracking: "0.06em" }, { text: "1870 · 1872", y: -98, size: 34, weight: 700, fill: P.ink },
+        { d: "M-140,-62 L140,-62 M-140,-26 L140,-26 M-140,10 L70,10", stroke: P.ink2, sw: 5, flat: true, opacity: 0.45 },
+        { d: "M-140,160 L10,160", stroke: P.ink, sw: 3, flat: true }, { circle: [105, 145, 40], fill: P.red }, { circle: [105, 145, 27], stroke: P.ivory, sw: 3, flat: true }]);
+      con.place(tl, A(76.7), { from: "right", seed: 3 });
+      const due = C4.shell(con.art, -10, 70, 1, -5);
+      WG.draw(due.art, [{ rect: [-150, -32, 300, 64, 4], stroke: P.red, sw: 6, flat: true }, { text: "INTEREST DUE", y: 12, size: 34, font: "mono", weight: 700, fill: P.red, flat: true }]);
+      Kit.place(tl, due, A(79.55), { from: "top", dist: 20, dur: 0.2 });
+      heap.shrink(tl, A(77.5), 2.4, { to: 1 });
+      C4.coinRun(tl, st.top, A(77.6), [1060, 640], [1490, 520], 15, { gap: 0.14, dur: 0.7, lift: 90 });
+      g.fill(tl, A(79.0), 0.8, 0.05); g.toInterest(tl, A(79.0), 1.3);   // fill first: it pins the level at 80 %, so the gold turns grey instead of vanishing
+      g.setText(tl, A(79.55), "→ INTEREST");
+      tl.set(g.parts.value, { attr: { "font-size": 54, fill: P.coral } }, A(79.55));
+      con.wobble(tl, A(79.8), 0.6, { px: 1.5, deg: 0.5 });
+      Kit.exit(tl, A(80.6), [ghost, heap, hLab.el, con], { style: "lift", stagger: 0.02, dur: 0.4 });
+
+      // "Pardo himself became president" (81.4 – 83.0)
+      const pardo = WG.person(st, { x: 890, y: 420, size: 320, tone: "light" }), sash = C4.S("g", { opacity: 0 }, pardo.inner);
+      WG.draw(sash, [{ d: "M-22,-84 L-10,-88 L26,-34 L22,-24Z", fill: P.red }, { circle: [20, -32, 6], fill: P.gold }]);
+      pardo.place(tl, A(81.2), { from: "bottom" });
+      tl.fromTo(sash, { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, A(82.05));
+      const pc = WG.card(st, { x: 640, y: 620, w: 500, eyebrow: "PRESIDENT, 1872–1876", big: "Manuel Pardo", bigSize: 58, bigColor: "ink" });
+      pc.in(tl, A(82.45), "place");
+      // "He cut spending and raised taxes" (83.2 – 85.5)
+      const kard = (x) => C4.sheet(st, { parent: st.svg, x: x, y: 235, w: 310, h: 400, rules: false }), k1 = kard(1215), k2 = kard(1555);
+      const cap = (k, a, b, fill) => WG.draw(k.art, [{ text: a, y: 126, size: 34, font: "mono", weight: 700, fill: P.ink, tracking: "0.05em" }, { text: b, y: 168, size: 34, font: "mono", weight: 700, fill: fill, tracking: "0.05em" }]);
+      cap(k1, "SPENDING", "CUT", P.red); cap(k2, "TAXES", "RAISED", P.red);
+      const m = C4.ministry(st, { parent: k1.art, x: 0, y: 70, scale: 0.56, floors: 8, shown: 8 });
+      k1.place(tl, A(83.45), { from: "top", seed: 2 }); m.trim(tl, A(83.8), 3, 0.7);
+      const pile = [2, 3, 4, 5].map((n, i) => { const o = C4.shell(k2.art, -99 + i * 66, 70, 1); for (let j = 0; j < n; j++) WG.draw(o.art, [{ rect: [-28, -22 - j * 24, 56, 22, 7], fill: j % 2 ? P.goldBright : P.gold }]); return o; });
+      k2.place(tl, A(84.4), { from: "top", seed: 3 }); pile.forEach((o, i) => Kit.place(tl, o, A(84.62 + i * 0.13), { from: "top", dist: 40, dur: 0.22, seed: 5 + i }));
+      // "It was too late" (85.9 – 87.1): the hourglass of 1860 drops its last grains
+      Kit.exit(tl, A(85.75), [k1, k2], { style: "lift", stagger: 0.04, dur: 0.35 });
+      const hc = C4.hourglassCard(st, { x: 1470, y: 440, w: 330, h: 420, text: "TOO LATE", hgSize: 240, level: 0.22 }); hc.place(tl, A(85.85), { from: "right", dur: 0.35 });
+      const tx = [...hc.el.querySelectorAll("text")].find((t) => t.textContent.includes("LATE")); tl.fromTo(tx, { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, A(86.5));
+      hc.hg.run(tl, A(85.9), 0.85, { to: 0 });
+      // "In 1876, Peru defaulted" (87.3 – 90.0)
+      Kit.exit(tl, A(87.15), [pardo, pc.el, hc], { style: "lift", stagger: 0.03, dur: 0.4 });
+      Kit.setDate(tl, A(87.6), "PERU, 1876", st);
+      g.moveTo(tl, A(87.2), { x: 960 }, 0.8, "power2.inOut");
+      g.drain(tl, A(88.05), 1.0, { text: "0%", sub: "1876" });
+      tl.set(g.parts.value, { attr: { "font-size": 76, fill: P.inkLight } }, A(88.8));
+      g.stamp(tl, A(89.15));
+      g.moveTo(tl, A(89.5), { scale: 1.04 }, 1.8, "sine.inOut");
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4f-president"] = tl;
+    })();
+  </script>
+</template>

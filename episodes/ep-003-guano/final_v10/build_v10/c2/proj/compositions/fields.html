@@ -1,0 +1,83 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="fields" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c2/c2.js"></script>
+  <script>
+    (function () {
+      const SID = "fields", START = 7.4, LEN = 11.2;
+      const T = (g) => g - START;            // global chapter seconds -> scene seconds
+      const root = document.querySelector('[data-composition-id="fields"]');
+      const tl = gsap.timeline({ paused: true });
+      // 2a ¶6 (7.63–17.25): three small fields light on their words: FALLOW, MANURE (+1 N), CLOVER (N back into soil).
+      const st = Kit.stage(root, { theme: "cream", date: "ENGLAND, 1700s", reasons: WG.reasons, active: 0, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 0, 0.5);
+
+      const TOP = 560, XS = [370, 960, 1550], FW = 500;
+      const fields = XS.map((x, i) => {
+        const g = WG.group(st);
+        const f = C2.cut(st, { x, y: TOP, parent: g }, C2.soil(FW, 220, 11 + i));
+        return { g, f, x };
+      });
+      // the three fields are placed together (dim), then each lights on its word
+      fields.forEach((F, i) => {
+        F.f.place(tl, T(7.72) + i * 0.08, { from: "bottom", dist: 36 });
+        tl.fromTo(F.g, { opacity: 0.38 }, { opacity: 0.38, duration: 0.01 }, 0);
+      });
+      const LIGHT = [8.0, 10.3, 11.7];
+      fields.forEach((F, i) => tl.fromTo(F.g, { opacity: 0.38 }, { opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, T(LIGHT[i])));
+
+      // short wheat sprouts in every field (base on the soil top); they grow "only a little" on "slowly"
+      const sprouts = [];
+      fields.forEach((F, i) => [-150, 140].forEach((dx, k) => {
+        const s0 = 0.62, sp = C2.cut(st, { x: F.x + dx, y: TOP - 44 * s0, scale: s0, parent: F.g }, WG.icons.wheat());
+        sp.place(tl, T(7.8) + i * 0.08 + k * 0.04, { from: "bottom", dist: 20 });
+        sprouts.push(sp);
+      }));
+
+      // labels under each field (≥ 30 px), shown when the field lights
+      const lab = (x, y, t, size, w) => WG.label(st.top, [x, y], t, { anchor: "middle", size, weight: w || 600 });
+      const L1a = lab(XS[0], TOP + 300, "FALLOW", 40, 700), L1b = lab(XS[0], TOP + 346, "RESTED A YEAR", 32);
+      const L2 = lab(XS[1], TOP + 300, "MANURE", 40, 700), L3 = lab(XS[2], TOP + 300, "CLOVER", 40, 700);
+      L1a.in(tl, T(8.05)); L1b.in(tl, T(8.4)); L2.in(tl, T(10.35)); L3.in(tl, T(11.75));
+
+      // field 2: a manure heap and a single N token
+      const heap = C2.cut(st, { x: XS[1] + 10, y: TOP + 2, scale: 1.1 }, C2.manure());
+      heap.place(tl, T(10.3), { from: "top", dist: 40 });
+      const n1 = WG.nToken(st, { x: XS[1] + 10, y: TOP + 120, size: 64 });
+      n1.place(tl, T(10.55), { from: "top", dist: 30 });
+
+      // field 3: clover whose roots put N tokens back into the soil ("puts nitrogen back into the dirt" 12.9–14.2)
+      const clov = C2.cut(st, { x: XS[2] - 10, y: TOP, scale: 1.05 }, C2.clover());
+      clov.place(tl, T(11.7), { from: "bottom", dist: 30 });
+      const back = [[XS[2] - 90, TOP + 150], [XS[2] + 10, TOP + 170], [XS[2] + 110, TOP + 150]].map(([x, y], i) => {
+        const n = WG.nToken(st, { x, y: TOP - 40, size: 60, seed: 30 + i });
+        n.place(tl, T(13.1) + i * 0.15, { from: "top", dist: 20, dur: 0.3 });
+        n.moveTo(tl, T(13.35) + i * 0.15, { x, y }, 0.6, "power2.out");
+        return n;
+      });
+
+      // life while it holds: clover stirs
+      clov.wobble(tl, T(14.3), 1.5, { px: 0.8, deg: 0.6 });
+      // "but slowly" 15.9–16.7: every sprout grows only a little (base stays on the soil)
+      sprouts.forEach((sp, i) => sp.moveTo(tl, T(16.0) + (i % 2) * 0.05, { scale: 0.86, y: TOP - 44 * 0.86 }, 1.0, "sine.inOut"));
+      // one slow push, finished before the section break (17.25)
+      WG.push(tl, WG.world(st), T(8.6), 8.4, { scale: 1.035 });
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines[SID] = WARP(SID, tl);
+    })();
+  </script>
+</template>

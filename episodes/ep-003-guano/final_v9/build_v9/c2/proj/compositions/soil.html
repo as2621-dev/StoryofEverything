@@ -1,0 +1,114 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="soil" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c2/c2.js"></script>
+  <script>
+    (function () {
+      const SID = "soil", START = 0, LEN = 8.4, SHIFT = 0.5;   // v8: 0.5 s of silence added after "the soil" (owner note 2a-1)
+      const T = (g) => g - START;            // global chapter seconds -> scene seconds
+      const root = document.querySelector('[data-composition-id="soil"]');
+      const outer = gsap.timeline({ paused: true });   // chapter time: the opening card
+      const tl = gsap.timeline();                      // the v7 scene, untouched, played SHIFT later
+      // 2a ¶5 (0.80–7.05): soil cutaway, wheat plant, N tokens rise into the stalk, a cart carries the harvest away.
+      const st = Kit.stage(root, { theme: "cream", date: "ENGLAND, 1700s", reasons: WG.reasons, active: -1, channel: "STORY OF EVERYTHING" });
+      Kit.setReason(outer, 0.15, 0);
+
+      const GROUND = 600, PX = 700;
+      const soil = C2.cut(st, { x: 960, y: GROUND }, C2.soil(1560, 440, 4));
+      soil.place(tl, 0.05, { from: "bottom", dist: 40 });
+      const roots = C2.cut(st, { x: PX, y: GROUND + 4 }, C2.roots(250, 170, 5));
+      roots.place(tl, 0.25, { from: "bottom", dist: 30 });
+      // wheat plant: the shared wheat icon, big (stalk base at y + 44*scale)
+      const PS = 4.0;
+      const plant = C2.cut(st, { x: PX, y: GROUND - 44 * PS, scale: PS }, WG.icons.wheat());
+      plant.place(tl, 0.35, { from: "bottom", dist: 40 });
+
+      // N tokens in the soil (gold, 64 px)
+      const spots = [[520, 760], [640, 860], [780, 800], [900, 900], [1060, 780], [1200, 880], [1340, 790], [450, 900]];
+      const toks = spots.map(([x, y], i) => { const n = WG.nToken(st, { x, y, size: 64, seed: i }); n.place(tl, 0.3 + i * 0.04, { from: "bottom", dist: 30 }); return n; });
+
+      // "Crops" 2.0: plant stirs. "nitrogen" 2.8: three tokens rise through the roots into the stalk.
+      plant.wobble(tl, 2.0, 0.7, { px: 1.2, deg: 0.8 });
+      const NL = WG.label(st.top, [1000, 990], "N · NITROGEN", { anchor: "middle", size: 36, color: "#EFE9D9", halo: false, weight: 700 });
+      NL.in(tl, 2.8);
+      const risers = [toks[2], toks[1], toks[0]], stalkY = [GROUND - 70, GROUND - 150, GROUND - 230];
+      risers.forEach((n, i) => {
+        const at = 2.8 + i * 0.3;
+        n.moveTo(tl, at, { x: PX, y: GROUND + 60 }, 0.35, "power1.in");
+        n.moveTo(tl, at + 0.35, { x: PX, y: stalkY[i] }, 0.55, "power2.out");
+      });
+
+      // "every harvest" 4.4–4.6: a wooden cart rolls in beside the plant; the plant and its tokens go onto the cart.
+      const CX = 1180;
+      const cart = C2.cut(st, { x: CX, y: GROUND }, C2.cart());
+      cart.place(tl, 4.3, { from: "right", dist: 60, rot: 0 });
+      // the plant and its three tokens travel as one (tokens ride the stalk, staying upright)
+      const p0 = { x: plant.x, y: plant.y, r: 0, s: PS }, p1 = { x: CX - 10, y: GROUND - 196, r: 84, s: 2.9 };
+      const offs = risers.map((n, i) => [0, (stalkY[i] - plant.y) / PS]);
+      const load = offs.map(([ox, oy]) => { const a = p1.r * Math.PI / 180; return [p1.x + (ox * Math.cos(a) - oy * Math.sin(a)) * p1.s, p1.y + (ox * Math.sin(a) + oy * Math.cos(a)) * p1.s]; });
+      const cp = Object.assign({}, p0);
+      tl.fromTo(cp, p0, Object.assign({}, p1, { duration: 0.55, ease: "power2.inOut", immediateRender: false, onUpdate: () => {
+        plant.el.setAttribute("transform", `translate(${cp.x},${cp.y}) rotate(${cp.r}) scale(${cp.s})`);
+        const a = cp.r * Math.PI / 180;
+        risers.forEach((n, i) => { const [ox, oy] = offs[i];
+          n.el.setAttribute("transform", `translate(${cp.x + (ox * Math.cos(a) - oy * Math.sin(a)) * cp.s},${cp.y + (ox * Math.sin(a) + oy * Math.cos(a)) * cp.s}) rotate(0) scale(${n.scale})`); });
+      } }), 4.65);
+      plant.x = p1.x; plant.y = p1.y; plant.rotate = p1.r; plant.scale = p1.s;
+      risers.forEach((n, i) => { n.x = load[i][0]; n.y = load[i][1]; });
+      roots.out(tl, 4.75);
+      // "carries some of it out of the field" 5.0–6.1: the cart leaves to the right
+      const DX = 1150, go = 5.15, dur = 1.25;
+      cart.moveTo(tl, go, { x: CX + DX }, dur, "power2.in");
+      plant.moveTo(tl, go, { x: CX - 10 + DX }, dur, "power2.in");
+      risers.forEach((n) => n.moveTo(tl, go, { x: n.x + DX }, dur, "power2.in"));
+      // the soil's stock thins: two more tokens lift away ("out of the field")
+      Kit.exit(tl, 5.8, [toks[4], toks[6]], { style: "lift", stagger: 0.12 });
+      Kit.exit(tl, 6.6, NL.el, { style: "fade" });
+      // calm hold on the thinner soil
+
+      // ---------- opening card (owner note 2a-1, round 2: icon and heading only, no "Chapter 1"): it covers the scene while
+      // that settles, icon and heading arrive as one tight, centred unit on "Start" (0.84) and are settled by "soil" (1.2); the card fades through the pause, clear before "Crops" (2.8)
+      const S = (n, a, parent) => { const e = document.createElementNS("http://www.w3.org/2000/svg", n); for (const k in a) e.setAttribute(k, a[k]); parent.appendChild(e); return e; };
+      const cover = st.el.querySelector(".kit-bg").cloneNode(true);
+      st.el.insertBefore(cover, st.el.querySelector(".kit-vignette"));
+      const cs = S("svg", { class: "kit-svg", viewBox: "0 0 1920 1080", width: 1920, height: 1080 }, cover);
+      const SX = 960, SY = 509, O = SX + " 540";
+      const glow = S("circle", { cx: SX, cy: SY, r: 210, fill: "#E8B04A", opacity: 0 }, cs);
+      glow.style.filter = "blur(26px)";
+      const clodG = S("g", {}, cs), clod = S("g", { transform: `translate(${SX},${SY + 10}) scale(1.6)` }, clodG);
+      WG.draw(clod, [
+        // a cut block of earth: dark body, lighter topsoil, stones, one green shoot
+        { d: "M-112,-28 C-70,-40 -30,-34 4,-38 C44,-42 78,-32 112,-28 C120,10 104,48 74,74 C40,96 -36,98 -72,76 C-106,50 -120,12 -112,-28Z", fill: "#6E4B2F" },
+        { d: "M-112,-28 C-70,-40 -30,-34 4,-38 C44,-42 78,-32 112,-28 C114,-16 113,-6 111,4 C70,-6 40,8 0,0 C-40,-8 -74,8 -111,2 C-114,-8 -114,-18 -112,-28Z", fill: "#94693F", flat: true },
+        { ellipse: [-58, 34, 13, 8], fill: "#4A311E", flat: true }, { ellipse: [22, 26, 9, 6], fill: "#B79A72", flat: true },
+        { ellipse: [60, 44, 12, 8], fill: "#4A311E", flat: true }, { ellipse: [-16, 62, 11, 7], fill: "#B79A72", flat: true },
+        { ellipse: [34, 72, 8, 5], fill: "#4A311E", flat: true },
+        { d: "M0,-34 C2,-54 -2,-70 0,-88", stroke: "#5F7A3C", sw: 7, flat: true },
+        { d: "M0,-80 C-14,-106 -40,-108 -52,-100 C-44,-82 -20,-72 0,-80Z", fill: "#7C9A4C" },
+        { d: "M0,-86 C12,-114 38,-118 52,-110 C46,-90 22,-78 0,-86Z", fill: "#6B8941" }
+      ]);
+      const sLab = Kit.label(clodG, [SX, SY + 232], "The Soil", { font: "serif", weight: 700, size: 96, anchor: "middle", color: "red", halo: false });
+      outer.fromTo(clodG, { opacity: 0, scale: 0.55, svgOrigin: O }, { opacity: 1, scale: 1, duration: 0.42, ease: "back.out(1.7)", svgOrigin: O, immediateRender: true }, 0.8);
+      outer.to(clodG, { scale: 1.06, duration: 0.8, ease: "sine.inOut", svgOrigin: O }, 1.6);
+      outer.fromTo(glow, { opacity: 0, attr: { r: 180 } }, { opacity: 0.4, attr: { r: 240 }, duration: 0.35, ease: "sine.inOut", immediateRender: true }, 1.2);
+      outer.to(cover, { opacity: 0, duration: 0.42, ease: "power1.inOut" }, 2.05);
+      outer.set(cover, { display: "none" }, 2.5);
+
+      outer.add(tl, SHIFT);
+      outer.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines[SID] = outer;
+    })();
+  </script>
+</template>

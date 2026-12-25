@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #192733; }
+      #root { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- White Gold v10, chapter c6: 4248 frames. The v9 scenes on the final one-take narration (final_v10/retime.py). -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="141.5833" data-width="1920" data-height="1080">
+      <div id="c6a-rig" data-composition-id="c6a-rig" data-composition-src="compositions/c6a-rig.html" data-start="0.0000" data-duration="10.7333" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="c6a-split" data-composition-id="c6a-split" data-composition-src="compositions/c6a-split.html" data-start="10.3333" data-duration="8.6333" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 2"></div>
+      <div id="c6a-spend" data-composition-id="c6a-spend" data-composition-src="compositions/c6a-spend.html" data-start="18.5000" data-duration="18.3000" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 3"></div>
+      <div id="c6b-fund" data-composition-id="c6b-fund" data-composition-src="compositions/c6b-fund.html" data-start="36.2667" data-duration="26.9000" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 4"></div>
+      <div id="c6b-fair" data-composition-id="c6b-fair" data-composition-src="compositions/c6b-fair.html" data-start="62.6667" data-duration="23.8667" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5"></div>
+      <div id="c6c-cost" data-composition-id="c6c-cost" data-composition-src="compositions/c6c-cost.html" data-start="86.0333" data-duration="8.8333" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 6"></div>
+      <div id="c6c-guards" data-composition-id="c6c-guards" data-composition-src="compositions/c6c-guards.html" data-start="94.3000" data-duration="18.4000" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 7"></div>
+      <div id="c6c-dusk" data-composition-id="c6c-dusk" data-composition-src="compositions/c6c-dusk.html" data-start="111.7667" data-duration="29.8167" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 8"></div>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

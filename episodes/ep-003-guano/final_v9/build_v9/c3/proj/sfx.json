@@ -1,0 +1,178 @@
+[
+ {
+  "t": 0.8,
+  "sfx": "waves",
+  "dur": 8.0,
+  "gain_db": -13,
+  "note": "dry Peruvian coast, ocean wash under the map"
+ },
+ {
+  "t": 22.0,
+  "sfx": "storm",
+  "dur": 3.6,
+  "gain_db": -14,
+  "note": "rain on the left split panel, N tokens wash away"
+ },
+ {
+  "t": 33.75,
+  "sfx": "paper_rustle",
+  "gain_db": -11,
+  "note": "nitrogen tokens fill the white mountain"
+ },
+ {
+  "t": 34.5,
+  "sfx": "paper_rustle",
+  "gain_db": -13,
+  "note": "more nitrogen"
+ },
+ {
+  "t": 36.16,
+  "sfx": "stamp",
+  "gain_db": -2,
+  "note": "GUANO lands big on the white peak (the reveal)"
+ },
+ {
+  "t": 36.16,
+  "sfx": "ui_impact_bass_1",
+  "gain_db": -6,
+  "note": "weight under the reveal stamp"
+ },
+ {
+  "t": 36.9,
+  "sfx": "gulls",
+  "gain_db": -13,
+  "note": "birds over the peak, through the pause",
+  "dur": 2.6
+ },
+ {
+  "t": 41.933,
+  "sfx": "paper_rustle",
+  "gain_db": -9,
+  "note": "15-floor block builds up beside the heap"
+ },
+ {
+  "t": 44.933,
+  "sfx": "paper_slide",
+  "gain_db": -11,
+  "note": "terraced field and farmers placed"
+ },
+ {
+  "t": 48.533,
+  "sfx": "paper_slide",
+  "gain_db": -8,
+  "note": "manure heap vs guano heap placed"
+ },
+ {
+  "t": 58.983,
+  "sfx": "paper_rustle",
+  "gain_db": -12,
+  "note": "locked pairs crossed out over the crops"
+ },
+ {
+  "t": 61.333,
+  "sfx": "ship_creak",
+  "dur": 3.5,
+  "gain_db": -12,
+  "note": "sample ship rounds Cape Horn to Europe"
+ },
+ {
+  "t": 75.833,
+  "sfx": "waves",
+  "dur": 2.4,
+  "gain_db": -13,
+  "note": "cargo ship sails toward England"
+ },
+ {
+  "t": 77.383,
+  "sfx": "thud",
+  "gain_db": -13,
+  "note": "first cargo lands in England"
+ },
+ {
+  "t": 87.933,
+  "sfx": "thud",
+  "gain_db": -9,
+  "note": "first sack pile lands on the English dock"
+ },
+ {
+  "t": 93.733,
+  "sfx": "waves",
+  "dur": 5.5,
+  "gain_db": -12,
+  "note": "fleet at anchor off the Chinchas"
+ },
+ {
+  "t": 95.133,
+  "sfx": "gulls",
+  "dur": 4.0,
+  "gain_db": -14,
+  "note": "birds lift over the white rocks"
+ },
+ {
+  "t": 104.983,
+  "sfx": "coins",
+  "gain_db": -10,
+  "note": "bag of cash slides to Peru's seal (before the dark beats)"
+ },
+ {
+  "t": 109.283,
+  "sfx": "paper_slide",
+  "gain_db": -11,
+  "note": "three bags of profit: two go to Peru"
+ },
+ {
+  "t": 119.133,
+  "sfx": "paper_slide",
+  "gain_db": -9,
+  "note": "budget gauge fills to about 80%"
+ },
+ {
+  "t": 120.933,
+  "sfx": "gulls",
+  "gain_db": -16,
+  "note": "seabirds gather over Lima",
+  "dur": 4.0
+ },
+ {
+  "t": 123.133,
+  "sfx": "coins",
+  "gain_db": -13,
+  "note": "droppings turn to coins"
+ },
+ {
+  "t": 125.683,
+  "sfx": "coins",
+  "gain_db": -13,
+  "note": "coins stack up beside each agent"
+ },
+ {
+  "t": 127.333,
+  "sfx": "paper_rustle",
+  "gain_db": -9,
+  "note": "Tyntesfield tower rises"
+ },
+ {
+  "t": 135.5,
+  "sfx": "paper_slide",
+  "gain_db": -10,
+  "note": "Lima skyline placed"
+ },
+ {
+  "t": 136.55,
+  "sfx": "coins",
+  "gain_db": -11,
+  "note": "the money pours into Lima"
+ },
+ {
+  "t": 137.2,
+  "sfx": "coins",
+  "gain_db": -13,
+  "note": "and piles up"
+ },
+ {
+  "t": 137.95,
+  "sfx": "thud",
+  "gain_db": -14,
+  "note": "the question lands on the hoard"
+ }
+]

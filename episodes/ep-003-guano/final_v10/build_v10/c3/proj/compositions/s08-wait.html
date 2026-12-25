@@ -1,0 +1,57 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s08-wait" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c3/c3.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="s08-wait"]');
+      const tl = gsap.timeline({ paused: true });
+      const S0 = 62.7, SCENE_DUR = 7.3;
+      const w = (t) => Math.max(0, +(t - S0).toFixed(3));
+      const st = Kit.stage(root, { theme: "cream", date: "1802", reasons: WG.reasons, active: 1, channel: "STORY OF EVERYTHING" });
+      const bd = null;
+      const P = WG.P, C = C3, dark = false;
+      st.fadeIn(tl, 0, 0.5);
+      // 3a. Cream. The sample sits on a shelf; a calendar strip runs 1802 → 1832; dust settles on the sack. No buyer.
+      const shelf = C.cut(st, C.shelf(560), { x: 520, y: 762 });
+      shelf.place(tl, w(62.8), { from: "left" });
+      const sack = WG.sack(st, { x: 520, y: 662, size: 200, text: "GUANO" });
+      sack.place(tl, w(63.0), { from: "top" });
+      
+      const yt = C.cut(st, C.yearTile(1802), { x: 1340, y: 470, scale: 1.5 });
+      yt.place(tl, w(62.9), { from: "right" });
+      const ytText = yt.art.querySelector("text");
+      Kit.counter(ytText, 1802, 1832, { format: (v) => String(Math.round(v)), tl, at: w(63.4), dur: 2.8, ease: "power1.inOut" });
+      [1802, 1812, 1822, 1832].forEach((y, i) => {
+        const t = C.cut(st, C.yearTile(y), { x: 1010 + i * 225, y: 700, scale: 0.85 });
+        t.place(tl, w(63.4 + i * 0.9), { from: "bottom", dist: 30 });
+      });
+      Kit.setDate(tl, w(63.4), "1802–1832");              // v10: the corner date follows the counter
+      // dust settles on the sack
+      const dust = C.S("g", null, st.top);
+      for (let i = 0; i < 46; i++) {
+        const x = 440 + Kit.hash2(11, i) * 160, y = 585 + Kit.hash2(12, i) * 120;
+        const d = C.S("circle", { cx: x.toFixed(1), cy: y.toFixed(1), r: (2.5 + Kit.hash2(13, i) * 2.5).toFixed(1), fill: "#9A958A" }, dust);
+        tl.fromTo(d, { opacity: 0, y: -160 }, { opacity: 0.85, y: 0, duration: 1.3, ease: "power1.in" }, w(64.2 + Kit.hash2(14, i) * 2.6));
+      }
+      C.lbl(st, 1340, 330, "30+ YEARS · NO BUYER", w(66.9), tl, { size: 42 });
+      
+      tl.to({}, { duration: 0.01 }, SCENE_DUR - 0.01);
+      window.__timelines["s08-wait"] = WARP("s08-wait", tl);
+    })();
+  </script>
+</template>

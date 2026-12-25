@@ -1,0 +1,408 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="air" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c5/c5art.js"></script>
+  <script src="assets/c3/c3.js"></script>
+  <script>
+    (function () {
+      // From "one way out" (28.0) to the end of c5. Times are LOCAL chapter seconds (this host starts at 0 and
+      // stays transparent until its crossfade at 27.8).
+      const root = document.querySelector('[data-composition-id="air"]');
+      const tl = gsap.timeline({ paused: true });
+      const P = WG.P, S = C5.S;
+      const st = Kit.stage(root, { theme: "cream", date: "BRISTOL, 1898", reasons: WG.reasons, active: 3, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 27.8, 0.5);
+      const W = WG.world(st);
+
+      // ---------------------------------------------------------------- the air IS the sky (28.0 – 68)
+      const sky = WG.sky(st, { kind: "day", horizon: 760 });
+      const ground = C5.art(st.svg, { x: 0, y: 0 }, [{ rect: [-20, 852, 1960, 70], fill: P.sandDark }]);
+      // v8 (owner note 5b-1): the pairs sit in three clear rows above every object, never scattered over them.
+      // Coordinates are relative to (960,420). Row 3 has a pair right above the machine's mouth (x 860).
+      const airEl = S("g", { transform: "translate(960,420)" }, st.svg);
+      const air = { el: airEl, pairs: [] };
+      [[160, 0, -3, 2], [230, 107, -4, 3], [300, 0, -3, 4]].forEach(([y, off, k0, k1], r) => {
+        for (let k = k0; k <= k1; k++) {
+          const q = WG.n2(airEl, { x: 860 + off + k * 215 - 960, y: y - 420, scale: 0.8, rotate: (Kit.hash2(r + 7, k + 5) - 0.5) * 12, paper: false });
+          q.ph = Kit.hash2(k + 9, r) * 6.28; air.pairs.push(q);
+        }
+      });
+      air.drift = (tl, t, dur, amp) => { const px = { v: 0 };
+        tl.fromTo(px, { v: 0 }, { v: dur, duration: dur, ease: "none", immediateRender: false, onUpdate: () => { const s = Math.floor(px.v * 10) / 10;
+          air.pairs.forEach(q => q.wob.setAttribute("transform", `translate(${(Math.sin(s * 0.7 + q.ph) * amp).toFixed(2)},${(Math.cos(s * 0.5 + q.ph) * amp * 0.6).toFixed(2)}) rotate(${(Math.sin(s * 0.4 + q.ph) * 4).toFixed(2)})`)); } }, t); };
+      air.pairs.forEach((p, i) => p.place(tl, 28.0 + (i % 12) * 0.07 + Math.floor(i / 12) * 0.03, { from: "top", dist: 50 }));
+      air.drift(tl, 28.6, 42.07, 6);
+      // the sky sits behind the quote card and the year strip on purpose
+      air.el.setAttribute("data-layout-allow-occlusion", ""); air.el.setAttribute("data-layout-allow-overlap", "");
+      const airLab = WG.label(st.svg, [960, 735], "AIR · ≈78% NITROGEN", { anchor: "middle", size: 44, weight: 700, halo: false });
+
+      // thin wheat under it (Crookes's starving fields)
+      const thin = [];
+      for (let i = 0; i < 11; i++) {
+        const w = WG.icon(st, "wheat", { x: 170 + i * 128, y: 812, size: 120, rotate: (Kit.hash2(4, i) - 0.5) * 26 });
+        w.body.setAttribute("opacity", 0.9);
+        thin.push(w); w.place(tl, 28.25 + i * 0.05, { from: "bottom", dist: 30 });
+      }
+
+      // quote 2 on "It is the chemist": 31.3 – 40.1 (8.8 s, read twice)
+      const q2 = WG.quote(st, { x: 500, y: 350, w: 920, size: 50,
+        text: "It is the chemist who must come to the rescue of the threatened communities.", source: "— Sir William Crookes, 1898" });
+      q2.in(tl, 31.3, "place");
+      q2.out(tl, 35.9);
+
+      // ---------------------------------------------------------------- 5b: Haber's bench under the same sky
+      const later = WG.label(st.top, [960, 520], "11 YEARS LATER", { font: "serif", size: 110, weight: 700, anchor: "middle", upper: false });
+      later.in(tl, 36.5);
+      const did = WG.label(st.top, [960, 610], "A CHEMIST CAME TO THE RESCUE", { size: 44, weight: 700, anchor: "middle" });
+      did.in(tl, 37.3);
+      Kit.exit(tl, 38.6, [later.el, did.el], { style: "lift", stagger: 0.03 });
+      Kit.setDate(tl, 39.3, "2 JULY 1909");
+
+      // the factory (built first so the bench sits in front of it; hidden until 65.3)
+      const fact = WG.group(st);
+      fact.setAttribute("opacity", 0);
+      const teeth = []; for (let k = 0; k < 8; k++) teeth.push("L" + (380 + k * 95) + ",580 L" + (475 + k * 95) + ",640");
+      C5.art(fact, { x: 0, y: 0 }, [
+        { rect: [520, 330, 46, 320], fill: P.ink2 }, { rect: [700, 360, 46, 290], fill: P.ink2 },
+        { rect: [510, 322, 66, 16, 3], fill: P.figDark }, { rect: [690, 352, 66, 16, 3], fill: P.figDark },
+        { rect: [380, 636, 760, 224], fill: P.woodLight },
+        { d: "M380,640 " + teeth.join(" ") + " Z", fill: P.wood },
+        { rect: [430, 700, 70, 90, 3], fill: P.ink2, opacity: 0.55 }, { rect: [570, 700, 70, 90, 3], fill: P.ink2, opacity: 0.55 },
+        { rect: [710, 700, 70, 90, 3], fill: P.ink2, opacity: 0.55 }, { rect: [850, 700, 70, 90, 3], fill: P.ink2, opacity: 0.55 },
+        { rect: [990, 700, 70, 90, 3], fill: P.ink2, opacity: 0.55 },
+        { d: "M1140,560 L1180,560 M1140,600 L1320,600", stroke: P.steelDark, sw: 14 },
+        { rect: [1180, 400, 110, 460, 10], fill: P.steel }, { rect: [1320, 440, 110, 420, 10], fill: P.steel },
+        { ellipse: [1235, 400, 55, 14], fill: P.steelLight }, { ellipse: [1375, 440, 55, 14], fill: P.steelLight },
+        { rect: [1174, 480, 122, 12], fill: P.steelDark }, { rect: [1174, 640, 122, 12], fill: P.steelDark },
+        { rect: [1314, 540, 122, 12], fill: P.steelDark }, { rect: [1314, 700, 122, 12], fill: P.steelDark },
+        { rect: [300, 852, 1300, 24, 3], fill: P.rockDark }
+      ]);
+      const puffs = [];
+      [[543, 322], [723, 352]].forEach(function (c, j) {
+        for (let k = 0; k < 5; k++) {
+          const pf = S("circle", { cx: c[0], cy: c[1] - 10, r: 26, fill: Kit.paperFill(st.top, "#B9B5AC"), filter: Kit.filter(st.top, "piece"), opacity: 0 }, fact);
+          puffs.push({ el: pf, t: 65.9 + j * 0.2 + k * 0.42 });
+        }
+      });
+
+      const mach = WG.group(st);
+      const bench = C5.art(mach, { x: 0, y: 0 }, [
+        { rect: [640, 730, 26, 130], fill: P.woodDark }, { rect: [1354, 730, 26, 130], fill: P.woodDark },
+        { rect: [620, 728, 780, 40, 3], fill: P.woodDark },
+        { rect: [600, 700, 820, 32, 4], fill: P.wood }
+      ]);
+      bench.place(tl, 39.3, { from: "bottom", dist: 40 });
+
+      const tube = C5.art(mach, { x: 860, y: 700 }, [
+        { rect: [-62, -16, 124, 16, 3], fill: P.steelDark },
+        { rect: [-42, -300, 84, 290, 8], fill: P.steel },
+        { rect: [-17, -282, 34, 252, 10], fill: P.glass },
+        { rect: [-47, -246, 94, 12, 3], fill: P.steelDark }, { rect: [-47, -110, 94, 12, 3], fill: P.steelDark },
+        { d: "M-64,-342 L64,-342 L34,-300 L-34,-300Z", fill: P.steelLight },
+        { ellipse: [0, -342, 64, 9], fill: P.steelDark, solid: true, flat: true, name: "mouth" }
+      ]);
+      tube.place(tl, 44.0, { from: "bottom", dist: 50 });
+      // the tube's mouth glows when it starts to pull
+      const mouthGlow = S("ellipse", { cx: 860, cy: 352, rx: 90, ry: 40, fill: P.goldCore, filter: Kit.filter(st.top, "glow"), opacity: 0 }, mach);
+
+      const gauges = [[770, 500], [770, 600]].map(function (g, j) {
+        const o = C5.art(mach, { x: g[0], y: g[1] }, [
+          { rect: [30, -6, 46, 12], fill: P.steelDark },
+          { circle: [0, 0, 40], fill: P.ivory },
+          { circle: [0, 0, 40], stroke: P.ink, sw: 4, flat: true },
+          { d: "M-26,14 A30,30 0 1,1 26,14", stroke: P.ink2, sw: 2.5, flat: true },
+          { d: "M0,0 L0,-30", stroke: P.red, sw: 5, flat: true, name: "needle" },
+          { circle: [0, 0, 6], fill: P.ink, solid: true, flat: true }
+        ]);
+        o.place(tl, 44.3 + j * 0.15, { from: "left" });
+        return o;
+      });
+      // needles: idle twitch, then swing hard on "pulled"
+      gauges.forEach(function (g, j) {
+        const nd = g.parts.needle, px = { v: 0 };
+        tl.fromTo(px, { v: 0 }, { v: 17, duration: 17, ease: "none", immediateRender: false, onUpdate: function () {
+          const s = Math.floor(px.v * 8) / 8, k = Kit.hash2(50 + j, Math.floor(s * 8));
+          let a = -60 + k * 10;
+          if (px.v > 5.8) a = Math.min(100, -60 + (px.v - 5.8) * 260) + (px.v > 6.4 ? (k - 0.5) * 12 : 0);
+          if (px.v > 15.5) a = 95 - (px.v - 15.5) * 60 + (k - 0.5) * 8;
+          nd.setAttribute("transform", "rotate(" + a.toFixed(1) + ")");
+        } }, 41.2);
+      });
+
+      const flask = C5.art(mach, { x: 1210, y: 700 }, [
+        { d: "M-40,-262 L-40,-200 L-200,-8 C-204,0 -200,2 -192,2 L192,2 C200,2 204,0 200,-8 L40,-200 L40,-262Z", fill: P.glass, opacity: 0.8 },
+        { d: "M-40,-262 L-40,-200 L-200,-8 C-204,0 -200,2 -192,2 L192,2 C200,2 204,0 200,-8 L40,-200 L40,-262Z", stroke: P.ink2, sw: 4, flat: true },
+        { rect: [-52, -274, 104, 14, 4], fill: P.ink2 }
+      ]);
+      flask.place(tl, 44.7, { from: "right" });
+      const flaskGlow = S("ellipse", { cx: 1210, cy: 640, rx: 190, ry: 70, fill: P.goldCore, filter: Kit.filter(st.top, "glow"), opacity: 0 }, mach);
+      const pipe = C5.art(mach, { x: 0, y: 0 }, [
+        { rect: [890, 586, 186, 68, 4], fill: P.steelDark },
+        { rect: [890, 594, 190, 52], fill: P.glass, flat: true }
+      ]);
+      pipe.place(tl, 45.2, { from: "top", dist: 30 });
+
+      const ammLab = WG.label(mach, [1210, 818], "AMMONIA", { anchor: "middle", size: 48, weight: 700, halo: false });
+
+      // Haber and the BASF visitors
+      const haber = WG.person(st, { x: 420, y: 720, pose: "lecture", size: 280 });
+      haber.place(tl, 40.4, { from: "left" });
+      const hLab = WG.label(st.top, [470, 925], "FRITZ HABER", { anchor: "middle", size: 44, weight: 700 });
+      hLab.in(tl, 41.0);
+      const visitors = [1560, 1660, 1760].map((x, i) => Kit.cutout(st, "silhouettePerson", { x: x, y: 757 - (i % 2) * 6, size: 230, color: i === 1 ? P.ink2 : P.figDark }));
+      visitors.forEach((v, i) => v.place(tl, 41.9 + i * 0.2, { from: "right" }));
+      const vLab = WG.label(st.top, [1660, 590], "BASF VISITORS", { anchor: "middle", size: 38, weight: 700 });
+      vLab.in(tl, 43.2);
+      // the hand at the lectern points to the machine on "machine"
+      if (haber.parts.armR) tl.fromTo(haber.parts.armR, { rotation: 0, svgOrigin: "17 -78" }, { rotation: 18, svgOrigin: "17 -78", duration: 0.4, ease: "power2.out", immediateRender: false }, 44.2);
+
+      // ---------------- the climax: nitrogen pulled out of thin air (47.0 – 52)
+      WG.push(tl, W, 46.4, 6.2, { scale: 1.04, origin: "52% 50%" });
+      tl.fromTo(mouthGlow, { opacity: 0 }, { opacity: 0.9, duration: 0.5, ease: "power2.out", immediateRender: false }, 46.9);
+      tl.to(mouthGlow, { opacity: 0, duration: 0.8 }, 51.6);
+      const abs = p => [960 + p.x, 420 + p.y];
+      const pullIdx = air.pairs.map((p, i) => i).sort((a, b) => {
+        const A = abs(air.pairs[a]), B = abs(air.pairs[b]);
+        return Math.hypot(A[0] - 860, A[1] - 320) - Math.hypot(B[0] - 860, B[1] - 320);
+      }).slice(0, 6);
+      const slots = [[1150, 668], [1210, 668], [1270, 668], [1090, 668], [1330, 668], [1180, 614],
+                     [1240, 614], [1120, 614], [1300, 614], [1210, 560], [1150, 560], [1270, 560]];
+      let si = 0;
+      pullIdx.forEach(function (pi, i) {
+        const p = air.pairs[pi], s = 46.75 + i * 0.33;
+        p.moveTo(tl, s, { x: -100, y: -100, scale: 1.14, rotate: 0 }, 0.7, "power2.in");
+        p.split(tl, s + 0.7, { dx: 30, dur: 0.3 });
+        tl.fromTo(p.body, { opacity: 1 }, { opacity: 0, duration: 0.08, ease: "none", immediateRender: false }, s + 1.0);
+        [-72, 72].forEach(function (dx, j) {
+          const c = S("g", { opacity: 0 }, mach);
+          WG.nToken(c, { x: 0, y: 0, size: 64 });
+          const slot = slots[si++], t0 = s + 0.98 + j * 0.12;
+          C5.travel(tl, c, t0, [[860 + dx, 320], [860, 380], [860, 620], [1074, 620], slot], [0.28, 0.42, 0.32, 0.36], [1, 0.82, 0.82, 0.82, 0.88]);
+          tl.fromTo(c, { opacity: 0 }, { opacity: 1, duration: 0.04, ease: "none", immediateRender: false }, t0);
+        });
+      });
+      tl.fromTo(flaskGlow, { opacity: 0 }, { opacity: 0.7, duration: 0.5, ease: "sine.inOut", immediateRender: false }, 50.0);
+      tl.to(flaskGlow, { opacity: 0.25, duration: 1.4, ease: "sine.inOut" }, 50.8);
+      ammLab.in(tl, 50.4);
+      // "a form crops can use": thick wheat grows up in front of the bench
+      hLab.out(tl, 51.2);
+      const thick = [];
+      for (let i = 0; i < 11; i++) {
+        const w = WG.icon(st, "wheat", { x: 150 + i * 118, y: 968, size: 165, rotate: (Kit.hash2(8, i) - 0.5) * 8 });
+        thick.push(w);
+        tl.fromTo(w.body, { scaleY: 0.05, opacity: 0, svgOrigin: "0 44" }, { scaleY: 1, opacity: 1, svgOrigin: "0 44", duration: 0.55, ease: "back.out(1.3)" }, 51.8 + i * 0.07);
+      }
+      thick[2].wobble(tl, 52.6, 11.5); thick[7].wobble(tl, 52.6, 11.5);
+      WG.push(tl, W, 55.5, 1.2, { scale: 1, origin: "52% 50%" });
+
+      // ---------------- 22 years to spare (55.9 – 64.4)
+      tl.to(air.el, { opacity: 0, duration: 0.4 }, 55.5);   // clear of the year strip
+      const strip = WG.group(st);
+      const stripObj = { el: strip, body: S("g", null, strip), x: 960, y: 260, scale: 1 };
+      const sb = stripObj.body, X2 = yr => 340 + (yr - 1898) * (1240 / 33);
+      S("rect", { x: 260, y: 150, width: 1420, height: 225, fill: Kit.paperFill(sb, P.ivory), filter: Kit.filter(sb, "cut") }, sb);
+      S("path", { d: "M300,240 L1630,240", stroke: P.ink2, "stroke-width": 5 }, sb);
+      S("path", { d: "M340,228 L340,252", stroke: P.ink2, "stroke-width": 5 }, sb);
+      const t98 = S("text", { x: 340, y: 292, "text-anchor": "middle", "font-family": "IBM Plex Mono", "font-size": 38, "font-weight": 600, fill: P.ink2 }, sb); t98.textContent = "1898";
+      Kit.place(tl, stripObj, 56.0, { from: "top", dist: 40 });
+      const p31 = Kit.pin(st.top, [X2(1931), 240], "", { r: 16 }); p31.in(tl, 57.8);
+      const l31 = WG.label(st.top, [X2(1931), 212], "1931", { font: "serif", size: 64, weight: 700, color: "red", anchor: "middle", haloColor: P.ivory });
+      l31.in(tl, 57.85);
+      const p09 = Kit.pin(st.top, [X2(1909), 240], "", { r: 16, color: "gold" }); p09.in(tl, 59.8);
+      const l09 = WG.label(st.top, [X2(1909), 212], "1909", { font: "serif", size: 64, weight: 700, anchor: "middle", haloColor: P.ivory });
+      l09.in(tl, 59.85);
+      const br = S("path", { d: "M" + X2(1909) + ",268 L" + X2(1909) + ",286 L" + X2(1931) + ",286 L" + X2(1931) + ",268", stroke: P.ink, "stroke-width": 5, fill: "none" }, st.top);
+      C5.drawOn(tl, br, 60.8, 0.5);
+      const spare = WG.label(st.top, [(X2(1909) + X2(1931)) / 2, 350], "22 YEARS TO SPARE", { font: "serif", size: 56, weight: 700, anchor: "middle", upper: false, haloColor: P.ivory });
+      spare.in(tl, 61.1);
+      Kit.setDate(tl, 63.2, "1913");
+      Kit.exit(tl, 64.4, [stripObj, p31, l31.el, p09, l09.el, br, spare.el], { style: "lift", stagger: 0.03 });
+
+      // ---------------- Bosch: the bench scales up into the Oppau factory (65.3)
+      Kit.exit(tl, 64.6, [haber, ...visitors, vLab.el, ...thick], { style: "lift", stagger: 0.02 });
+      tl.fromTo(mach, { scale: 1, opacity: 1, svgOrigin: "1010 700" }, { scale: 1.9, opacity: 0, svgOrigin: "1010 700", duration: 0.75, ease: "power2.in", immediateRender: false }, 65.3);
+      tl.fromTo(fact, { opacity: 0, scale: 0.45, svgOrigin: "960 860" }, { opacity: 1, scale: 1, svgOrigin: "960 860", duration: 0.9, ease: "back.out(1.1)", immediateRender: false }, 65.45);
+      tl.to(air.el, { opacity: 1, duration: 0.5 }, 65.2);
+      const bLab = WG.label(st.top, [960, 1002], "CARL BOSCH · BASF", { anchor: "middle", size: 38, weight: 700 });
+      bLab.in(tl, 65.5);
+      const oLab = WG.label(st.top, [960, 945], "OPPAU · 1913", { anchor: "middle", size: 56, weight: 700 });
+      oLab.in(tl, 66.0);
+      puffs.forEach(function (pf) {
+        tl.fromTo(pf.el, { opacity: 0.85, y: 0, scale: 0.6, svgOrigin: pf.el.getAttribute("cx") + " " + pf.el.getAttribute("cy") },
+          { opacity: 0, y: -170, scale: 1.7, duration: 2.0, ease: "power1.out", immediateRender: false }, pf.t);
+      });
+      // the factory pulls the air in, at scale
+      const used = new Set(pullIdx);
+      const towers = [[1235, 392], [1375, 432]];
+      air.pairs.map((p, i) => i).filter(i => !used.has(i)).sort((a, b) => abs(air.pairs[a])[0] - abs(air.pairs[b])[0]).reverse().slice(0, 8)
+        .forEach(function (pi, k) {
+          const p = air.pairs[pi], tw = towers[k % 2], t = 66.6 + k * 0.18;
+          p.moveTo(tl, t, { x: tw[0] - 960, y: tw[1] - 420, scale: 0.7, rotate: 0 }, 0.6, "power2.in");
+          tl.fromTo(p.body, { opacity: 1 }, { opacity: 0, duration: 0.15, ease: "none", immediateRender: false }, t + 0.58);
+        });
+
+      // ---------------- Today: half of humanity (68.1 – 72.8)
+      tl.to(fact, { opacity: 0, y: -26, duration: 0.45, ease: "power2.in" }, 67.9);
+      Kit.exit(tl, 67.9, [bLab.el, oLab.el], { style: "lift", stagger: 0.04 });
+      sky.hide(tl, 68.0, 0.5);
+      tl.to(air.el, { opacity: 0, duration: 0.5 }, 68.0);
+      Kit.exit(tl, 68.0, ground, { style: "fade" });
+      Kit.setDate(tl, 68.1, "TODAY");
+      const globe = Kit.globe(st.svg, { rotate: [-10, -20, 0], radius: 250, center: [560, 590], land: "110m" });
+      tl.fromTo(globe.g, { opacity: 0, scale: 0.9, svgOrigin: "560 590" }, { opacity: 1, scale: 1, svgOrigin: "560 590", duration: 0.5, ease: "power2.out" }, 68.3);
+      globe.rotateTo(tl, 68.6, [-100, -15, 0], 4.0, "sine.inOut");
+      const ring = [], gold = [];
+      for (let k = 0; k < 24; k++) {
+        const a = k / 24 * Math.PI * 2, x = 560 + 330 * Math.sin(a), y = 590 - 330 * Math.cos(a);
+        const f = Kit.cutout(st, "silhouettePerson", { x: x, y: y, size: 62, color: P.figDark });
+        f.place(tl, 68.8 + k * 0.03, { from: "bottom", dist: 14, dur: 0.35 });
+        ring.push(f);
+        if (k % 2 === 0) {
+          const g = Kit.cutout(st, "silhouettePerson", { x: x, y: y, size: 62, color: P.goldBright });
+          g.place(tl, 70.4 + (k / 2) * 0.06, { from: "top", dist: 6, rot: 0, dur: 0.3 });
+          gold.push(g);
+        }
+      }
+      const hLab1 = WG.label(st.top, [1000, 480], "≈ HALF OF HUMANITY", { font: "serif", size: 72, weight: 700, upper: false });
+      hLab1.in(tl, 69.0);
+      const hLab2 = WG.label(st.top, [1004, 570], "FED BY NITROGEN", { size: 46, weight: 700 });
+      const hLab3 = WG.label(st.top, [1004, 632], "FROM THE AIR", { size: 46, weight: 700, color: P.goldDeep });
+      hLab2.in(tl, 70.5); hLab3.in(tl, 70.9);
+      tl.to(globe.g, { opacity: 0, duration: 0.4 }, 72.7);
+      Kit.exit(tl, 72.6, [...ring, ...gold, hLab1.el, hLab2.el, hLab3.el], { style: "lift", stagger: 0.008 });
+
+      // ---------------- no longer dug from islands or deserts (73.0 – 80.4)
+      // v8 (owner note 5b-3): rings spread from the N, and faint outlined N≡N pairs float around it; each group clears before the next objects land
+      const halo = S("g", null, st.svg);
+      for (let k = 0; k < 4; k++) {
+        const c = S("circle", { cx: 960, cy: 320, r: 80, fill: "none", stroke: P.goldDeep, "stroke-width": 4, opacity: 0 }, halo), px = { v: 0 };
+        tl.fromTo(px, { v: 0 }, { v: 1, duration: 2.6, ease: "power1.out", immediateRender: false, onUpdate: () => {
+          c.setAttribute("r", (75 + px.v * 520).toFixed(1)); c.setAttribute("opacity", (px.v <= 0 || px.v >= 1 ? 0 : 0.6 * (1 - px.v)).toFixed(3)); } }, 73.1 + k * 0.6);
+      }
+      // [x, y, tilt, clears at]: the sides clear for the rock and the crystals, the lower half for Malthus's rows
+      [[300, 235, -8, 74.6], [520, 370, 10, 74.6], [250, 500, 6, 74.6], [1400, 235, 8, 74.9], [1640, 340, -10, 74.9], [1400, 500, -6, 74.9],
+       [230, 720, 8, 76.5], [500, 640, -10, 76.5], [760, 790, 6, 76.5], [1010, 640, -6, 76.5], [1240, 800, 10, 76.5], [1480, 660, -8, 76.5], [1700, 800, 6, 76.5], [430, 880, 4, 76.5]
+      ].forEach(([x, y, rot, out], i) => {
+        const g = S("g", { opacity: 0 }, halo), m = S("g", null, g), px = { v: 0 }, ph = i * 1.7;
+        [-37, 37].forEach(dx => {
+          S("circle", { cx: dx, cy: 0, r: 31, fill: "none", stroke: P.goldDeep, "stroke-width": 3.5 }, m);
+          S("text", { x: dx, y: 13, "text-anchor": "middle", "font-family": "Newsreader", "font-size": 36, "font-weight": 700, fill: P.goldDeep }, m).textContent = "N";
+        });
+        S("path", { d: "M-5,-8 L5,-8 M-5,0 L5,0 M-5,8 L5,8", stroke: P.goldDeep, "stroke-width": 3 }, m);
+        tl.fromTo(px, { v: 0 }, { v: 4, duration: 4, ease: "none", immediateRender: false, onUpdate: () => { const s = Math.floor(px.v * 12) / 12;
+          m.setAttribute("transform", `translate(${(x + Math.sin(s * 1.3 + ph) * 14).toFixed(1)},${(y + Math.cos(s * 1.1 + ph) * 10).toFixed(1)}) rotate(${(rot + Math.sin(s + ph) * 6).toFixed(1)})`); } }, 72.9);
+        tl.fromTo(g, { opacity: 0 }, { opacity: 0.6, duration: 0.4, immediateRender: false }, 73.0 + (i % 7) * 0.06);
+        tl.to(g, { opacity: 0, duration: 0.35 }, out);
+      });
+      const nBig = WG.nToken(st, { x: 960, y: 320, size: 130 });
+      nBig.place(tl, 73.0, { from: "top" });
+      const nLab = WG.label(st.top, [960, 440], "NITROGEN", { anchor: "middle", size: 44, weight: 700 });
+      nLab.in(tl, 73.1);
+      const rock = WG.icon(st, "rock", { x: 470, y: 330, size: 230 });
+      rock.place(tl, 75.0, { from: "left" });
+      const iLab = WG.label(st.top, [470, 470], "ISLANDS", { anchor: "middle", size: 60, weight: 700 });
+      iLab.in(tl, 75.05);
+      const des = C5.art(st.top, { x: 1450, y: 390, scale: 2.4 }, C5.crystal(5).concat(C5.crystal(9).map(q => Object.assign({}, q, { transform: "translate(30,4) scale(0.8)" }))));
+      des.place(tl, 75.3, { from: "right" });
+      const dLab = WG.label(st.top, [1450, 470], "DESERTS", { anchor: "middle", size: 60, weight: 700 });
+      dLab.in(tl, 75.35);
+      Kit.dim(tl, [rock.el, des.el, iLab.el, dLab.el], 76.4, 0.42, 0.5);
+      // Malthus's two rows: the loaves keep pace
+      const m = WG.malthus(st, { x: 660, y: 690, peopleStep: 3, loafCount: 4 });
+      m.place(tl, 77.0, { from: "bottom" });
+      m.loafTo(tl, 78.4, 8, 0.11);
+      Kit.exit(tl, 80.75, [nBig, nLab.el, rock, iLab.el, des, dLab.el, m], { style: "lift", stagger: 0.02 });
+
+      // ---------------- the heap and the derrick (81.35 – end)
+      const heap = WG.heap(st, { x: 610, y: 850, size: 820 });
+      heap.place(tl, 81.4, { from: "left" });
+      const der = WG.derrick(st, { x: 1340, y: 640, size: 440, state: "faint" });
+      der.place(tl, 82.6, { from: "right" });
+      const peru = WG.label(st.top, [610, 950], "PERU", { anchor: "middle", size: 52, weight: 700 });
+      peru.in(tl, 83.5);
+      // v8 (owner note 5b-4): "Sixty years after Haber's machine, another country" gets its own beat between two views of the heap
+      const go = (els, t, on) => els.forEach(e => tl.fromTo(e, { opacity: on ? 0 : 1 }, { opacity: on ? 1 : 0, duration: 0.35, ease: "power1.inOut", immediateRender: false }, t));
+      go([heap.el, peru.el], 84.1, false);
+      const span = WG.group(st);
+      const yl = S("path", { d: "M430,235 L1340,235", stroke: P.ink2, "stroke-width": 6, fill: "none" }, span);
+      C5.drawOn(tl, yl, 84.45, 0.75);
+      for (let k = 0; k <= 6; k++) {
+        const x = 430 + k * (910 / 6), d = S("circle", { cx: x, cy: 235, r: k % 6 ? 9 : 17, fill: k === 0 ? P.goldDeep : k === 6 ? P.red : P.ink2, opacity: 0 }, span);
+        tl.fromTo(d, { opacity: 0 }, { opacity: 1, duration: 0.1, immediateRender: false }, 84.45 + k * 0.125);
+      }
+      const y09 = WG.label(span, [430, 195], "1909", { font: "serif", size: 60, weight: 700, anchor: "middle" }); y09.in(tl, 84.4);
+      const y69 = WG.label(span, [1340, 195], "1969", { font: "serif", size: 60, weight: 700, anchor: "middle", color: "red" }); y69.in(tl, 85.15);
+      const cnt = S("text", { x: 915, y: 580, "text-anchor": "middle", "font-family": "Newsreader", "font-size": 210, "font-weight": 700, fill: P.ink, opacity: 0 }, span); cnt.textContent = "0";
+      const cp = { v: 0 };
+      tl.fromTo(cnt, { opacity: 0 }, { opacity: 1, duration: 0.12, immediateRender: false }, 84.42);
+      tl.fromTo(cp, { v: 0 }, { v: 60, duration: 0.7, ease: "power1.out", immediateRender: false, onUpdate: () => { cnt.textContent = String(Math.round(cp.v)); } }, 84.45);
+      const yrs = WG.label(span, [915, 660], "YEARS LATER", { size: 52, weight: 700, anchor: "middle" }); yrs.in(tl, 85.1);
+      // Haber's machine again, small, under 1909
+      const mini = C5.art(span, { x: 430, y: 860, scale: 0.9 }, [
+        { rect: [-250, -120, 22, 120], fill: P.woodDark }, { rect: [228, -120, 22, 120], fill: P.woodDark },
+        { rect: [-275, -146, 550, 30, 4], fill: P.wood },
+        { rect: [-190, -162, 124, 16, 3], fill: P.steelDark }, { rect: [-170, -440, 84, 280, 8], fill: P.steel }, { rect: [-145, -420, 34, 240, 10], fill: P.glass },
+        { rect: [-175, -384, 94, 12, 3], fill: P.steelDark }, { rect: [-175, -250, 94, 12, 3], fill: P.steelDark },
+        { d: "M-192,-482 L-64,-482 L-94,-440 L-162,-440Z", fill: P.steelLight },
+        { rect: [-88, -236, 130, 44, 3], fill: P.steelDark }, { rect: [-88, -230, 134, 32], fill: P.glass, flat: true },
+        { d: "M88,-350 L88,-300 L-30,-152 L236,-152 L118,-300 L118,-350Z", fill: P.glass },
+        { d: "M88,-350 L88,-300 L-30,-152 L236,-152 L118,-300 L118,-350Z", stroke: P.ink2, sw: 4, flat: true },
+        ...[[40, -176], [102, -176], [164, -176], [71, -224], [133, -224]].map(q => ({ group: [{ circle: [0, 0, 24], fill: P.gold }, { text: "N", y: 11, size: 32, weight: 700, fill: P.ink }], transform: `translate(${q[0]},${q[1]})` }))
+      ]);
+      mini.place(tl, 85.65, { from: "left" });
+      const mLab = WG.label(span, [430, 950], "HABER'S MACHINE", { size: 52, weight: 700, anchor: "middle" }); mLab.in(tl, 85.95);
+      Kit.setDate(tl, 86.7, "1969");
+      const oth = WG.label(st.top, [1340, 950], "ANOTHER COUNTRY", { size: 52, weight: 700, anchor: "middle" }); oth.in(tl, 86.75);
+      // "a treasure of its own": the two treasures side by side again, held to the end
+      go([span], 88.05, false);
+      go([heap.el, peru.el], 88.35, true);
+      heap.gleam(tl, 88.9, 2.4);
+      der.solidify(tl, 87.8, 0.6);
+      const drop = WG.icon(st, "oil", { x: 1340, y: 330, size: 110 });
+      drop.place(tl, 88.4, { from: "top" });
+      WG.push(tl, W, 81.6, 8.4, { scale: 1.05, origin: "50% 58%" });
+
+      tl.to({}, { duration: 0.01 }, 91.64);
+
+      // ---------------- v10 (owner note 3a-4): the two facts about the air, saved from chapter 3, land here before the chemist's quote
+      const ADD = 5.07;
+      tl.shiftChildren(ADD, false, 31.0);                        // the quote and all that follows wait for them
+      airLab.in(tl, 31.14);                                    // "four fifths of it is nitrogen"
+      // "locked in tight chemical pairs": the lowest row tightens, pair by pair
+      air.pairs.slice(-8).forEach((q, k) => tl.fromTo(q.art, { scale: 1, transformOrigin: "50% 50%" }, { scale: 1.28, duration: 0.2, ease: "power2.out", yoyo: true, repeat: 1, transformOrigin: "50% 50%", immediateRender: false }, 33.12 + k * 0.15));
+      // "that most crops cannot use": the bed of four crops from chapter 3; a locked pair comes down to each and is crossed out on "cannot"
+      tl.to(airLab.el, { opacity: 0, duration: 0.3 }, 34.15);
+      Kit.exit(tl, 34.15, thin, { style: "lift", stagger: 0.015, dur: 0.3 });
+      const bed = C3.cut(st, [{ d: "M-590,-4 C-400,-14 -200,2 0,-8 C200,-16 400,2 590,-6 L590,140 L-590,140Z", fill: "#7A5A3A" }, { d: "M-590,-4 C-400,-14 -200,2 0,-8 C200,-16 400,2 590,-6 L590,16 L-590,16Z", fill: "#94693F", flat: true }], { x: 830, y: 915 });
+      bed.place(tl, 34.40, { from: "bottom" });
+      const beds = [bed], locked = [];
+      [["WHEAT", () => WG.icons.wheat().map((q) => Object.assign({}, q)), 2.3, -101], ["MAIZE", C3.maize, 1.6, 0], ["POTATO", C3.potato, 1.45, 0], ["TURNIP", C3.turnip, 1.3, 0]].forEach(([name, art, sc, dy], i) => {
+        const x = 410 + i * 280, y = 915 + dy, c = C3.cut(st, art, { x, y, scale: sc });
+        c.place(tl, 34.55 + i * 0.09, { from: "bottom" });
+        const lab = WG.label(st.top, [x, 1043], name, { anchor: "middle", size: 32, color: "#F1EBDC", halo: false });
+        lab.in(tl, 34.70 + i * 0.09); beds.push(c, lab.el);
+        const pair = WG.n2(st, { x, y: 515, size: 74 });
+        tl.fromTo(pair.el, { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: true }, 34.90 + i * 0.05);
+        pair.moveTo(tl, 34.90 + i * 0.05, { y: 644 }, 0.42, "power2.in");
+        const cross = C3.cut(st, [{ d: "M-46,-40 L46,40 M46,-40 L-46,40", stroke: "#C0392B", sw: 15 }], { x, y: 644 });
+        cross.place(tl, 35.42 + i * 0.08, { from: "top", dist: 16, dur: 0.35 }); locked.push(pair, cross);
+      });
+      Kit.exit(tl, 35.9 + ADD, locked, { style: "lift", stagger: 0.02, dur: 0.35 });      // with the quote card
+      Kit.exit(tl, 38.6 + ADD, beds, { style: "lift", stagger: 0.03 });
+      window.__timelines["air"] = WARP("air", tl);
+    })();
+  </script>
+</template>

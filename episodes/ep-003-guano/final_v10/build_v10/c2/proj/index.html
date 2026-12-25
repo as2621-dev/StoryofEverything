@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #192733; }
+      #root { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- White Gold v10, chapter c2: 1878 frames. The v9 scenes on the final one-take narration (final_v10/retime.py). -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="62.5833" data-width="1920" data-height="1080">
+      <div id="soil" class="clip" data-composition-id="soil" data-composition-src="compositions/soil.html" data-start="0.0000" data-duration="8.8667" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="fields" class="clip" data-composition-id="fields" data-composition-src="compositions/fields.html" data-start="7.9667" data-duration="10.6667" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 2"></div>
+      <div id="census" class="clip" data-composition-id="census" data-composition-src="compositions/census.html" data-start="18.0667" data-duration="13.0333" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 3"></div>
+      <div id="waterloo" class="clip" data-composition-id="waterloo" data-composition-src="compositions/waterloo.html" data-start="30.5000" data-duration="14.9667" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 4"></div>
+      <div id="atlantic" class="clip" data-composition-id="atlantic" data-composition-src="compositions/atlantic.html" data-start="44.8667" data-duration="3.4000" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5"></div>
+      <div id="islands" class="clip" data-composition-id="islands" data-composition-src="compositions/islands.html" data-start="47.7333" data-duration="14.8500" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 6"></div>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

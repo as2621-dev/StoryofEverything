@@ -1,0 +1,136 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="waterloo" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c2/c2.js"></script>
+  <script>
+    (function () {
+      const SID = "waterloo", START = 29.4, LEN = 15.3;
+      const T = (g) => g - START;            // global chapter seconds -> scene seconds
+      const root = document.querySelector('[data-composition-id="waterloo"]');
+      const tl = gsap.timeline({ paused: true });
+      // 2b ¶8 (29.95–41.03): the tired field; newspapers; the Waterloo battlefield map; bones lift into a FERTILISER sack.
+      const st = Kit.stage(root, { theme: "cream", date: "ENGLAND, 1801–1851", reasons: WG.reasons, active: 0, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 0, 0.5);
+      Kit.setDate(tl, T(30.0), "EUROPE, 1820s");
+
+      // the tired field: thin wheat that yellows and droops on "wearing out"
+      const FX = 700, TOP = 620;
+      const fieldG = WG.group(st);
+      const field = C2.cut(st, { x: FX, y: TOP, parent: fieldG }, C2.soil(880, 300, 21));
+      field.place(tl, T(29.95), { from: "bottom", dist: 40 });
+      const stalks = [];
+      for (let i = 0; i < 9; i++) {
+        const x = FX - 360 + i * 90 + ((i * 37) % 23) - 11, h = 150 + ((i * 53) % 40);
+        const g = WG.group(st, { parent: fieldG });
+        const pale = C2.cut(st, { x, y: TOP + 6, parent: g }, C2.thinStalk(h, "#CDBB7A", "#E3D49A"));
+        const green = C2.cut(st, { x, y: TOP + 6, parent: g }, C2.thinStalk(h, "#7E8F4A", "#A9B266"));
+        green.place(tl, T(30.1) + i * 0.03, { from: "bottom", dist: 20, rot: 0 });
+        pale.place(tl, T(30.1) + i * 0.03, { from: "bottom", dist: 20, rot: 0 });
+        tl.fromTo(green.art, { opacity: 1 }, { opacity: 0, duration: 0.9, ease: "power1.inOut", immediateRender: false }, T(30.6) + i * 0.04);
+        pale.moveTo(tl, T(30.6) + i * 0.04, { rotate: 12 + (i % 3) * 6 }, 1.1, "sine.inOut");
+        green.moveTo(tl, T(30.6) + i * 0.04, { rotate: 12 + (i % 3) * 6 }, 1.1, "sine.inOut");
+        stalks.push(green, pale);
+      }
+      // "European newspapers reported" 33.0–34.1: a front page; its two stories land one by one, then hold to be read
+      const paper = C2.cut(st, { x: 1490, y: 590, rotate: 2, scale: 1.4 }, C2.frontPage());
+      paper.place(tl, T(33.35), { from: "right", dist: 60 });
+      const story = (at, y, head, size, lines, pic) => {
+        const g = WG.group(st, { parent: paper.art });
+        WG.draw(g, C2.story(y, head, size, lines));
+        const p = WG.group(st, { parent: g });
+        p.setAttribute("transform", pic.tf); WG.draw(p, pic.art);
+        tl.fromTo(g, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out", immediateRender: true }, T(at));
+        return g;
+      };
+      story(34.0, -156, "WATERLOO BONES", 37, ["Men dig up the", "battlefield and", "sell the bones."], { tf: "translate(118,-38) rotate(-14) scale(0.8)", art: C2.femur() });
+      const rule = WG.group(st, { parent: paper.art });
+      WG.draw(rule, [{ d: "M-190,38 L190,38", stroke: WG.P.ink, sw: 2, flat: true }]);
+      story(34.85, 42, "SOIL SHORTAGE", 37, ["Worn-out fields", "grow less wheat", "every harvest."], { tf: "translate(114,155) rotate(8) scale(0.98)", art: WG.icons.wheat() });
+      Kit.exit(tl, T(36.15), fieldG, { style: "lift" });
+      Kit.exit(tl, T(36.8), paper, { style: "lift" });
+
+      // "Waterloo" 36.5: a paper battlefield map, with real bones lying in it
+      const MX = 700, MY = 600;
+      const map = C2.cut(st, { x: MX, y: MY, scale: 1.2 }, C2.battleMap("WATERLOO"));
+      map.place(tl, T(36.45), { from: "bottom", dist: 50 });
+      const boneSpec = [
+        [C2.femur, MX - 220, MY - 30, -14, 1.6], [C2.rib, MX - 20, MY + 80, 8, 1.3], [C2.jaw, MX + 190, MY - 70, -6, 1.35],
+        [C2.vertebra, MX - 60, MY - 120, 10, 1.3], [C2.femur, MX + 170, MY + 70, 22, 1.45], [C2.rib, MX - 220, MY + 100, -18, 1.2]
+      ];
+      const bones = boneSpec.map(([fn, x, y, r, s], i) => {
+        const b = C2.cut(st, { x, y, rotate: r, scale: s }, fn());
+        b.place(tl, T(36.7) + i * 0.06, { from: "top", dist: 20, dur: 0.4 });
+        return b;
+      });
+      // "selling" 37.1: the coarse sack stands ready
+      const SX = 1450, SY = 640, SS = 1.8;
+      const sack = WG.sack(st, { x: SX, y: SY, scale: SS });
+      sack.place(tl, T(37.1), { from: "right", dist: 50 });
+      // "bones" 38.2: one by one the bones lift out of the map and drop into the sack's mouth (no whoosh: a dull thud)
+      bones.forEach((b, i) => {
+        const at = T(38.2) + i * 0.24;
+        b.moveTo(tl, at, { x: b.x + (SX - b.x) * 0.55, y: 300 - (i % 2) * 30, rotate: b.rotate + 25 }, 0.45, "power2.out");
+        b.moveTo(tl, at + 0.45, { x: SX + ((i % 3) - 1) * 18, y: SY - 120, rotate: b.rotate + 60, scale: b.scale * 0.6 }, 0.4, "power2.in");
+        tl.fromTo(b.art, { opacity: 1 }, { opacity: 0, duration: 0.14, ease: "none", immediateRender: false }, at + 0.78);
+      });
+      sack.wobble(tl, T(38.9), 1.8, { px: 1.2, deg: 0.6 });
+      // "fertiliser" 40.0: the label stencilled on the sack
+      const FL = WG.label(st.top, [SX, SY + 56], "FERTILISER", { anchor: "middle", size: 36, weight: 700, color: "#4A3820", halo: false });
+      FL.in(tl, T(40.0));
+      // slow push while it holds
+      WG.push(tl, WG.world(st), T(36.6), 4.4, { scale: 1.03 });
+      // "Farmers needed" 41.49: the bones sack lifts off (the map goes with it)
+      Kit.exit(tl, T(41.05), [sack, FL.el, map], { style: "lift", stagger: 0.05 });
+
+      // v8 (owner note 2b-3): "Farmers needed something far richer in nitrogen" gets its own beat before the map.
+      // "Farmers" 41.5: a farmer on a tired field; "needed" 42.1: its one N token stirs
+      const NX = 520, NT = 660;
+      const need = WG.group(st);
+      const nf = C2.cut(st, { x: NX, y: NT, parent: need }, C2.soil(720, 230, 31));
+      nf.place(tl, T(41.5), { from: "bottom", dist: 40 });
+      [-20, 70, 160, 250, 320].forEach((dx, i) => {
+        const s = C2.cut(st, { x: NX + dx, y: NT + 6, parent: need }, C2.thinStalk(130 + (i * 37) % 40, "#CDBB7A", "#E3D49A"));
+        s.place(tl, T(41.55) + i * 0.03, { from: "bottom", dist: 20, rot: 0 });
+        s.moveTo(tl, T(42.0) + i * 0.04, { rotate: 14 + (i % 3) * 6 }, 0.9, "sine.inOut");
+      });
+      const farmer = WG.person(st, { x: NX - 200, y: NT - 150, scale: 1.5, parent: need });
+      farmer.place(tl, T(41.6), { from: "bottom", dist: 30 });
+      const lone = WG.nToken(st, { x: NX + 60, y: NT + 125, size: 84, parent: need });
+      lone.place(tl, T(41.75), { from: "top", dist: 20 });
+      lone.wobble(tl, T(42.15), 0.8, { px: 1.6, deg: 3 });
+      // "something" 42.4: an unnamed sack; "far richer" 42.7–43.5: N tokens burst out of it; "nitrogen" 43.8: the word lands
+      const RX = 1400, RY = 675, MOUTH = 520;
+      const what = WG.sack(st, { x: RX, y: RY, scale: 1.7, parent: need });
+      what.place(tl, T(42.35), { from: "bottom", dist: 40 });
+      const qm = WG.label(st.top, [RX, RY + 84], "?", { anchor: "middle", size: 130, weight: 700, color: "#4A3820", halo: false });
+      qm.in(tl, T(42.5));
+      const burst = [];
+      [[108, [-48, 0, 48]], [190, [-62, -31, 0, 31, 62]], [272, [-66, -44, -22, 0, 22, 44, 66]]].forEach(([r, as]) => as.forEach((a) => burst.push([r, a])));
+      const toks = burst.map(([r, a], i) => {
+        const q = a * Math.PI / 180, n = WG.nToken(st, { x: RX, y: MOUTH, size: 70, seed: 60 + i, parent: need });
+        const at = T(42.72) + i * 0.055;
+        tl.fromTo(n.el, { opacity: 0 }, { opacity: 1, duration: 0.08, immediateRender: true }, at);
+        n.moveTo(tl, at, { x: RX + r * Math.sin(q), y: MOUTH - 20 - r * Math.cos(q) }, 0.45, "back.out(1.4)");
+        return n;
+      });
+      const NW = WG.label(st.top, [RX, 945], "NITROGEN", { anchor: "middle", size: 88, weight: 700, color: "red", halo: false });
+      NW.in(tl, T(43.72));
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines[SID] = WARP(SID, tl);
+    })();
+  </script>
+</template>

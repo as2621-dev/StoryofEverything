@@ -1,0 +1,93 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s1-map" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/shared/uk.js"></script>
+  <script src="assets/shared/c1.js"></script>
+  <script>
+    (function () {
+      // c1 · 1a-1, part 1 (local 0 – 6.2): the camera pushes in on England, the year turns back from 1798 to 1795, and it
+      // arrives over Birmingham and goes through the pin into the town. Words: England 0.50, 1798 0.92, Three years ago 2.94,
+      // Birmingham 5.04, hungry crowds 5.76.
+      const LEN = 6.2;
+      const root = document.querySelector('[data-composition-id="s1-map"]');
+      const tl = gsap.timeline({ paused: true });
+      const P = WG.P, f2 = C1.f2;
+      const st = Kit.stage(root, { theme: "cream", date: "ENGLAND, 1798", reasons: WG.reasons, active: -1, channel: "STORY OF EVERYTHING" });
+
+      // the map is redrawn on every frame, so edges stay sharp at any zoom. Keys: time, lon, lat, pixels per degree of latitude
+      const proj = d3.geoMercator().clipExtent([[-80, -80], [2000, 1160]]), path = d3.geoPath(proj);
+      const KEYS = [[0, -2.6, 54.35, 70], [2.75, -1.75, 52.95, 142], [5.0, -1.9, 52.48, 420], [5.45, -1.9, 52.48, 450], [6.2, -1.9, 52.48, 5200]];
+      const EASE = [gsap.parseEase("sine.inOut"), gsap.parseEase("power2.inOut"), gsap.parseEase("none"), gsap.parseEase("power2.in")];
+      const CX = 960, CY = 575;
+      function view(t) {
+        let i = 0; while (i < KEYS.length - 2 && t > KEYS[i + 1][0]) i++;
+        const a = KEYS[i], b = KEYS[i + 1], k = EASE[i](Math.max(0, Math.min(1, (t - a[0]) / (b[0] - a[0]))));
+        return { lon: a[1] + (b[1] - a[1]) * k, lat: a[2] + (b[2] - a[2]) * k, ppd: a[3] * Math.pow(b[3] / a[3], k) };
+      }
+      const g = WG.group(st, { layer: "map" });
+      C1.S("rect", { x: -40, y: -40, width: 2000, height: 1160, fill: Kit.paperFill(g, "#9AB3BE") }, g);
+      const near = C1.S("path", { fill: Kit.paperFill(g, "#D3C8AC"), filter: Kit.filter(g, "piece") }, g);
+      const rest = C1.S("path", { fill: Kit.paperFill(g, "#D8CEB3"), filter: Kit.filter(g, "piece") }, g);
+      const england = C1.S("path", { fill: Kit.paperFill(g, "#F6F1E3"), filter: Kit.filter(g, "cut") }, g);
+      const name = WG.group(st);
+      WG.draw(name, [{ text: "ENGLAND", x: 0, y: 0, size: 60, weight: 700, fill: P.ink, tracking: "0.16em" }]);
+
+      // the year, on the North Sea: 1798, then back three years
+      const yr = WG.group(st); yr.setAttribute("transform", "translate(1540,420)");
+      const years = ["1798", "1797", "1796", "1795"].map((y, i) => {
+        const q = WG.group(st, { parent: yr });
+        const s = Kit.label(q, [0, 0], y, { font: "serif", size: 168, weight: 700, anchor: "middle", halo: false, color: i === 3 ? "red" : "ink" });
+        gsap.set(q, { opacity: 0 }); return q;
+      });
+
+      // Birmingham
+      const ring = WG.group(st); WG.draw(ring, [{ circle: [CX, CY, 40], stroke: P.red, sw: 6, flat: true }]); gsap.set(ring, { opacity: 0 });
+      const pin = Kit.pin(st.top, [CX, CY], "BIRMINGHAM", { r: 17, pos: "ur", dx: 14, dy: -8, size: 54, label: { weight: 700, haloColor: "#F6F1E3", haloWidth: 7 } });
+
+      // ================================================================= timeline
+      const drv = { t: 0 };
+      function render() {
+        const v = view(drv.t), k = v.ppd * 180 / Math.PI * Math.cos(v.lat * Math.PI / 180);
+        proj.scale(k).center([v.lon, v.lat]).translate([CX, CY]);
+        near.setAttribute("d", path(UK.near) || ""); rest.setAttribute("d", (path(UK.rest) || "") + (path(UK.wales) || "")); england.setAttribute("d", path(UK.england) || "");
+        const q = proj([-0.72, 52.72]);
+        name.setAttribute("transform", "translate(" + f2(q[0]) + "," + f2(q[1]) + ") scale(" + f2(Math.min(1.4, v.ppd / 154)) + ")");
+      }
+      tl.fromTo(drv, { t: 0 }, { t: LEN, duration: LEN, ease: "none", onUpdate: render }, 0);
+      render();
+      tl.to(name, { opacity: 0, duration: 0.45, ease: "power1.inOut" }, 3.3);
+      // "1798" (0.92), then "Three years ago" (2.94 – 3.9): one year back at a time
+      tl.fromTo(years[0], { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 0.85);
+      [2.95, 3.35, 3.75].forEach((t, i) => {
+        tl.fromTo(years[i], { opacity: 1, y: 0 }, { opacity: 0, y: -46, duration: 0.22, ease: "power2.in", immediateRender: false }, t);
+        tl.fromTo(years[i + 1], { opacity: 0, y: 46 }, { opacity: 1, y: 0, duration: 0.26, ease: "power2.out", immediateRender: false }, t + 0.12);
+      });
+      Kit.setDate(tl, 3.75, "ENGLAND, 1795");
+      tl.to(yr, { opacity: 0, duration: 0.35, ease: "power1.inOut" }, 5.2);
+      // "Birmingham" (5.04)
+      pin.in(tl, 4.92);
+      tl.fromTo(ring, { opacity: 1, scale: 0.4, svgOrigin: CX + " " + CY }, { opacity: 0, scale: 2.6, svgOrigin: CX + " " + CY, duration: 0.8, ease: "power2.out", immediateRender: false }, 4.98);
+      // through the pin
+      tl.to(pin.label.el, { opacity: 0, duration: 0.25, ease: "power1.in" }, 5.6);
+      pin.dot.setAttribute("vector-effect", "non-scaling-stroke");
+      tl.to(pin.dot, { scale: 60, svgOrigin: CX + " " + CY, duration: 0.65, ease: "power3.in" }, 5.5);
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["s1-map"] = WARP("s1-map", tl);
+    })();
+  </script>
+</template>

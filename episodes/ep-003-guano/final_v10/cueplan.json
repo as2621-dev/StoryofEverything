@@ -1,0 +1,363 @@
+{
+ "_doc": "Score v7 for ep-003, re-timed for the v10 cut by final_v10/sound_plan.py. Each chapter cue is a list of phrases. A phrase starts from a clip's first bar at 'in' and is fully silent by 'out'; between phrases the music is silent (verdict lines, [PAUSE] marks, chapter turns). 'phases' = [variant, from_time]: the clip variant used for slots whose midpoint falls after from_time. 'end': resolve = last chord rings and decays over 'decay' s; dry = short stop. Phase gains (dB) shape the energy curve.",
+ "phase_gain_db": {
+  "sparse": -2,
+  "warm": 0,
+  "end": -1,
+  "rustic": 0,
+  "tension": 1,
+  "hollow": -3,
+  "airy": -1,
+  "build": 0,
+  "buoyant": 1,
+  "elegy": -3,
+  "pulse": -4,
+  "clockwork": 0,
+  "tight": 1,
+  "grave": 0,
+  "lift": 0,
+  "bleak": 1,
+  "tense": 0,
+  "discovery": 1,
+  "question": -2,
+  "nordic": 0,
+  "solemn": -2,
+  "warm_end": -1,
+  "clockwork2": 2,
+  "tight2": 3,
+  "lift2": 4,
+  "weight": 3,
+  "pulse2": -3
+ },
+ "chapters": [
+  {
+   "cue": "c1",
+   "phrases": [
+    {
+     "in": 0.0,
+     "out": 62.801,
+     "phases": [
+      [
+       "sparse",
+       0.0
+      ],
+      [
+       "warm",
+       38.913
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "England, the riot, the book, he was wrong; chord under 'bankruptcy'"
+    },
+    {
+     "in": 63.659,
+     "out": 87.407,
+     "phases": [
+      [
+       "end",
+       63.659
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "three questions and the five chapters"
+    }
+   ]
+  },
+  {
+   "cue": "c2",
+   "phrases": [
+    {
+     "in": 88.971,
+     "out": 147.179,
+     "phases": [
+      [
+       "rustic",
+       88.971
+      ],
+      [
+       "tension",
+       106.924
+      ],
+      [
+       "hollow",
+       130.653
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "silent on 'They weren't snow' and through the turn"
+    }
+   ]
+  },
+  {
+   "cue": "c3A",
+   "phrases": [
+    {
+     "in": 151.541,
+     "out": 182.099,
+     "phases": [
+      [
+       "airy",
+       151.541
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "coast and birds; silent from 'What looked like snow' through 'Guano.' and its pause"
+    },
+    {
+     "in": 192.824,
+     "out": 220.358,
+     "phases": [
+      [
+       "airy",
+       192.824
+      ],
+      [
+       "build",
+       210.012
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "fifteen storeys, the 1802 sample; silent pause"
+    },
+    {
+     "in": 221.235,
+     "out": 293.474,
+     "phases": [
+      [
+       "build",
+       221.235
+      ],
+      [
+       "buoyant",
+       250.213
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.5,
+     "note": "the boom, up to the money pouring into Lima; silent on 'The question was what Peru would do with it.'",
+     "seq": [
+      [
+       "c3A_build_s23",
+       221.235,
+       false
+      ],
+      [
+       "c3A_buoyant_s53",
+       245.419,
+       false
+      ],
+      [
+       "c3A_buoyant_s41",
+       269.604,
+       false
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "c4",
+   "phrases": [
+    {
+     "in": 297.803,
+     "out": 370.753,
+     "phases": [
+      [
+       "clockwork2",
+       297.803
+      ],
+      [
+       "tight2",
+       331.992
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "spending, Pardo's warning, the loans, the vanishing mountain"
+    },
+    {
+     "in": 371.478,
+     "out": 380.889,
+     "phases": [
+      [
+       "grave",
+       371.478
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.3,
+     "note": "interest and Pardo's cuts; silent on 'It was too late. In 1876, Peru defaulted.'"
+    },
+    {
+     "in": 385.003,
+     "out": 391.739,
+     "phases": [
+      [
+       "weight",
+       385.003
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.4,
+     "note": "low strings after DEFAULT 1876, centuries against thirty years; silent pause",
+     "seq": [
+      [
+       "c4_weight_s67",
+       385.003,
+       false
+      ]
+     ]
+    },
+    {
+     "in": 392.778,
+     "out": 400.651,
+     "phases": [
+      [
+       "bleak",
+       392.778
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.4,
+     "note": "Europe's farms turn to nitrate"
+    },
+    {
+     "in": 397.615,
+     "out": 410.963,
+     "phases": [
+      [
+       "weight",
+       397.615
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "low strings land on the 1879 war arrows",
+     "seq": [
+      [
+       "c4_weight_s61",
+       399.705,
+       true,
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "c5",
+   "phrases": [
+    {
+     "in": 412.528,
+     "out": 468.739,
+     "phases": [
+      [
+       "tense",
+       412.528
+      ],
+      [
+       "discovery",
+       450.962
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "as v7"
+    },
+    {
+     "in": 469.42,
+     "out": 492.226,
+     "phases": [
+      [
+       "discovery",
+       469.42
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "as v7"
+    },
+    {
+     "in": 495.508,
+     "out": 505.208,
+     "phases": [
+      [
+       "question",
+       495.508
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "as v7"
+    }
+   ]
+  },
+  {
+   "cue": "c6",
+   "phrases": [
+    {
+     "in": 506.763,
+     "out": 590.858,
+     "phases": [
+      [
+       "nordic",
+       506.763
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.6,
+     "note": "as v7",
+     "seq": [
+      [
+       "c6_nordic_s11",
+       506.763,
+       false
+      ],
+      [
+       "c6_nordic_s23",
+       533.205,
+       false
+      ],
+      [
+       "c6_nordic_s37",
+       559.648,
+       false
+      ]
+     ]
+    },
+    {
+     "in": 592.508,
+     "out": 600.814,
+     "phases": [
+      [
+       "solemn",
+       592.508
+      ]
+     ],
+     "end": "resolve",
+     "decay": 1.4,
+     "note": "the cost: empty treasury, bare stone"
+    },
+    {
+     "in": 600.859,
+     "out": 643.85,
+     "phases": [
+      [
+       "warm_end",
+       600.859
+      ]
+     ],
+     "end": "resolve",
+     "decay": 2.0,
+     "note": "the rocks today; last chord under 'a year'",
+     "floor_db": 60
+    }
+   ]
+  }
+ ]
+}

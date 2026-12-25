@@ -1,0 +1,123 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c6b-fund" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c6/c6.js"></script>
+  <script>
+    (function () {
+      const ID = "c6b-fund", S0 = 34.8, DUR = 25.0;
+      // 6b ¶46–47 (35.50–59.22): the Petroleum Fund Act (1990), the fund invested only abroad, the 2001 lock with the ≈3%
+      // trickle off the top, then TODAY: ≈ $2.3 TRILLION and ≈ $400,000 for every Norwegian.
+      const sc = C6.scene(ID, S0, { theme: "cream", date: "OSLO, 1990", active: 4 });
+      const { tl, st, T } = sc; const P = WG.P;
+      WG.backdrop(st, "ledger");
+      st.fadeIn(tl, 0, 0.5);
+
+      // the statute book and its law card
+      const book = C6.cut(st, { x: 560, y: 590 }, C6.bookPieces());
+      book.place(tl, T(35.25), { from: "left", dist: 50 });
+      const law = WG.card(st, { x: 900, y: 430, w: 820, eyebrow: "22 JUNE 1990", big: "The Petroleum *Fund* Act", bigSize: 66 });
+      law.in(tl, T(36.9), "place");
+      Kit.exit(tl, T(37.7), [law.el, book], { style: "lift", stagger: 0.06 });
+
+      // rig → pipe → Norway's fund gauge (same design as Peru's)
+      const GX = 760, GY = 590;
+      const der = WG.derrick(st, { x: 330, y: 560, size: 240, state: "solid" });
+      der.place(tl, T(38.3), { from: "left", dist: 40 });
+      const fund = WG.gauge(st, { x: GX, y: GY, kind: "norway", value: 0 });
+      fund.place(tl, T(38.6), { from: "bottom", dist: 40 });
+      const pipeG = C6.S("g", null, Kit.svg(st, "top"));
+      const pipeD = "M392,700 L470,700 C500,700 520,680 560,680 L582,680";
+      const pipe = [C6.S("path", { d: pipeD, fill: "none", stroke: P.steelDark, "stroke-width": 18, "stroke-linecap": "round" }, pipeG),
+        C6.S("path", { d: pipeD, fill: "none", stroke: P.gold, "stroke-width": 7, "stroke-linecap": "round" }, pipeG)];
+      pipe.forEach((p) => { p.setAttribute("stroke-dasharray", "260 260"); p.setAttribute("stroke-dashoffset", "260"); });
+      tl.fromTo(pipe, { attr: { "stroke-dashoffset": 260 } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.5, ease: "power2.out", immediateRender: false }, T(38.7));
+      fund.fill(tl, T(39.0), 0.12, 1.2);
+
+      // "invested only abroad": coins carried by arrows across a paper world map
+      const wm = C6.mapCard(st, sc, { box: [1170, 330, 640, 380], bounds: [[-170, -56], [180, 78]], projection: "naturalEarth", land: "110m", seaColor: "#C9D6DC", landColor: P.sand, frame: P.ivory });
+      wm.place(tl, T(38.75), { from: "right", dist: 50 });
+      const dests = [[-74, 40.7], [-0.1, 51.5], [139.7, 35.7], [151, -33.9]];
+      const routes = dests.map((d, i) => {
+        const e = wm.at(d), sx = GX + 60, sy = 360;
+        const r = Kit.route(Kit.svg(st, "top"), null, [[sx, sy], [(sx + e[0]) / 2, Math.min(sy, e[1]) - 90 - i * 10], e],
+          { color: P.goldDeep, width: 5, dash: [12, 8], greatCircle: false, smooth: true, arrow: true });
+        r.drawOn(tl, T(39.55 + i * 0.16), 0.7);
+        const c = C6.cut(st, { x: e[0], y: e[1] - 4, scale: 0.8 }, C6.coinPieces(20));
+        c.place(tl, T(40.2 + i * 0.16), { from: "top", dist: 30, dur: 0.35 });
+        return [r, c];
+      });
+      const lAb = WG.label(st.top, [1490, 785], "INVESTED ONLY ABROAD", { anchor: "middle", size: 40, weight: 700 });
+      lAb.in(tl, T(40.2));
+      // v8 (owner note 6b-1): the money's path, one small marker per spoken word
+      const steps = [];
+      [["OIL MONEY", 1130, 37.95], ["SAVED", 1430, 39.0], ["INVESTED", 1640, 39.5]].forEach(([tx, x, t], i) => {
+        const ic = i === 0 ? WG.icon(st, "oil", { x: x, y: 880, size: 56 }) : C6.cut(st, { x: x, y: 880, scale: 0.95 }, C6.coinPieces(22));
+        ic.place(tl, T(Math.max(t, 38.3)), { from: "bottom", dist: 16, dur: 0.3 });
+        const lb = WG.label(st.top, [x + 36, 892], tx, { size: 32, weight: 700 }); lb.in(tl, T(Math.max(t, 38.3) + 0.05));
+        steps.push(ic, lb);
+      });
+      Kit.exit(tl, T(41.65), [wm, lAb].concat(steps).concat(routes.map((r) => r[0]), routes.map((r) => r[1])), { style: "lift", stagger: 0.005 });
+
+      // 2001: second lock, the spending rule, the trickle off the top
+      Kit.setDate(tl, T(42.2), "2001");
+      // v8 (owner note 6b-2): rig, pipe and gauge grow together
+      const big = C6.S("g", null, fund.el.parentNode);
+      [der.el, pipeG, fund.el].forEach((e) => big.appendChild(e));
+      tl.fromTo(big, { scale: 1, svgOrigin: "600 590" }, { scale: 1.15, svgOrigin: "600 590", duration: 0.9, ease: "power2.inOut", immediateRender: false }, T(42.0));
+      fund.fill(tl, T(42.2), 0.5, 0.9);
+      fund.lock(tl, T(43.1));
+      const rule = WG.card(st, { x: 1090, y: 215, w: 664, big: "Spend only the expected *return*", small: "2001 RULE · FIRST SET AT ≈4%", bigSize: 46 });
+      rule.in(tl, T(44.6), "place");
+      fund.trickle(tl, T(46.8), 12.0);
+      // the fund as 100 coins: each year about 3 new ones are earned on top, and only those are spent
+      const GRX = 1468, GRY = 590, grid = C6.S("g", null, st.top), earn = C6.S("g", null, st.top);
+      const coin = (par, x, y, r, f) => { const g = C6.S("g", null, par); C6.S("circle", { cx: x, cy: y, r: r, fill: f, stroke: P.goldDeep, "stroke-width": 2.5 }, g); return g; };
+      for (let j = 0; j < 10; j++) for (let i = 0; i < 10; i++) {
+        const c = coin(grid, GRX + i * 36, GRY + j * 32, 13, P.gold);
+        tl.fromTo(c, { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: true }, T(45.7 + (9 - j) * 0.07 + i * 0.01));
+      }
+      [0, 1, 2].forEach((i) => { const c = coin(earn, GRX + 186 + i * 48, 525, 20, P.goldBright);
+        tl.fromTo(c, { opacity: 0, y: 40, scale: 0.4, transformOrigin: "50% 50%" }, { opacity: 1, y: 0, scale: 1, transformOrigin: "50% 50%", duration: 0.4, ease: "back.out(2.2)", immediateRender: true }, T(46.9 + i * 0.15)); });
+      const eLab = WG.label(st.top, [GRX + 150, 536], "EARNED", { size: 32, weight: 700, anchor: "end" }); eLab.in(tl, T(47.0));
+      const pct = C6.S("g", { opacity: 0 }, st.top);
+      const pt = C6.S("text", { x: 1240, y: 750, "text-anchor": "middle", "font-family": "Newsreader", "font-size": 160, "font-weight": 700, fill: P.red }, pct); pt.textContent = "≈3%";
+      tl.fromTo(pct, { opacity: 0, scale: 0.3, svgOrigin: "1240 700" }, { opacity: 1, scale: 1, svgOrigin: "1240 700", duration: 0.45, ease: "back.out(2)", immediateRender: false }, T(47.95));
+      tl.to(pct, { scale: 1.08, svgOrigin: "1240 700", duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 1 }, T(48.75));
+      const yLab = WG.label(st.top, [1240, 825], "A YEAR", { size: 48, weight: 700, anchor: "middle" }); yLab.in(tl, T(48.7));
+      const box = C6.S("rect", { x: GRX - 28, y: GRY - 28, width: 380, height: 344, rx: 14, fill: "none", stroke: P.steelDark, "stroke-width": 8, opacity: 0 }, st.top);
+      tl.fromTo(box, { opacity: 0 }, { opacity: 1, duration: 0.25, immediateRender: false }, T(50.2));
+      const nLab = WG.label(st.top, [GRX + 162, 955], "NOT TOUCHED", { size: 40, weight: 700, anchor: "middle" }); nLab.in(tl, T(50.95));
+      Kit.exit(tl, T(51.6), [rule.el, grid, earn, eLab, pct, yLab, box, nLab], { style: "lift", stagger: 0.02 });
+
+      // TODAY: the fund fills to the top; one Norwegian beside a tall stack of bills
+      Kit.setDate(tl, T(52.0), "TODAY");
+      fund.fill(tl, T(52.0), 1.0, 2.0, { text: "≈ $2.3 TRILLION" });
+      // v8 round 2 (owner note 6b-2): the figure appears once; the gauge takes the centre, then makes room for its pair
+      tl.fromTo(big, { x: 0, y: 0 }, { x: 340, y: -45, duration: 0.8, ease: "power2.inOut", immediateRender: false }, T(51.9));
+      tl.fromTo(big, { x: 340 }, { x: 0, duration: 0.7, ease: "power2.inOut", immediateRender: false }, T(55.2));
+      const CX = 1497, FLOOR = 856;
+      const man = WG.person(st, { x: 1350, y: FLOOR - 235, size: 460, pose: "stand", tone: "dark" });
+      man.place(tl, T(55.7), { from: "right", dist: 40 });
+      const bills = C6.cut(st, { x: 1620, y: FLOOR, scale: 1.35 }, C6.billsPieces(16));
+      const notes = bills.parts.bill.map((b, i) => [b, bills.parts.band[i]]);
+      tl.fromTo(bills.el, { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none", immediateRender: true }, T(56.1));
+      notes.forEach((n, i) => tl.fromTo(n, { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.25, ease: "back.out(1.4)", immediateRender: true }, T(56.2 + i * 0.07)));
+      const lEa = WG.label(st.top, [CX, 948], "≈ $400,000", { font: "serif", anchor: "middle", size: 83, weight: 700 }); lEa.in(tl, T(56.8));
+      const lNo = WG.label(st.top, [CX, 190], "FOR EVERY NORWEGIAN", { anchor: "middle", size: 35, weight: 600 }); lNo.in(tl, T(57.6));
+      C6.finish(sc, ID, DUR);
+    })();
+  </script>
+</template>

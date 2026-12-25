@@ -1,0 +1,93 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="census" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/shared/c1.js"></script>
+  <script src="assets/shared/uk.js"></script>
+  <script src="assets/c2/c2.js"></script>
+  <script>
+    (function () {
+      // c2 · 2b-1 (host at 18.6, 11.8 s; times are chapter seconds). One map of England and Wales fills with people, then the screen
+      // splits: 1801 on the left, 1851 on the right, the same nine figures, and each one becomes two (owner's note on v8).
+      // One figure = one million. Census: 8.9 million (1801), 17.9 million (1851), F113.
+      const OFF = 18.6, LEN = 11.8, T = (t) => t - OFF;
+      const root = document.querySelector('[data-composition-id="census"]');
+      const tl = gsap.timeline({ paused: true });
+      const P = WG.P, S = C1.S;
+      const st = Kit.stage(root, { theme: "cream", date: "ENGLAND AND WALES, 1801", reasons: WG.reasons, active: 0, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 0, 0.45);
+
+      const LAND = { type: "MultiPolygon", coordinates: UK.england.coordinates.concat(UK.wales.coordinates) };
+      const proj = d3.geoMercator().fitExtent([[318, 150], [930, 968]], LAND), outline = d3.geoPath(proj)(LAND);
+      const SPOTS = [[-2.05, 54.72], [-1.6, 53.92], [-2.62, 53.05], [-0.72, 53.05], [-3.72, 52.18], [-2.0, 52.18], [-0.15, 52.18], [-2.35, 51.24], [-0.45, 51.24]].map(proj), FS = 0.86, DX = 25;
+
+      // one half of the screen: sea, country, people
+      function half(x, sea) {
+        const slide = WG.group(st), g = WG.group(st, { parent: slide }); g.setAttribute("transform", `translate(${x},0)`);
+        WG.draw(g, [{ rect: [x ? 0 : -640, -60, 2640, 1200], fill: sea, flat: !x, filter: x ? "cut" : null }]);
+        if (x) WG.draw(g, [{ rect: [-9, -60, 18, 1200], fill: P.ivory }]);
+        const land = WG.group(st, { parent: g }); WG.draw(land, [{ d: outline, fill: "#EFE8D3", filter: "cut" }]);
+        const people = WG.group(st, { parent: g }); people.setAttribute("filter", Kit.filter(people, "piece"));
+        return { slide, g, land, people };
+      }
+      const L = half(0, "#A9C0C6"), R = half(960, "#86A6B2");
+      const big = (g, x, y, text, size, fill) => { const q = WG.group(st, { parent: g }); WG.draw(q, [{ text: text, x: x, y: y, size: size, weight: 700, fill: fill || P.ink }]); return q; };
+      const rise = (g, t) => tl.fromTo(g, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, t);
+      const pop = (q, t) => { tl.fromTo(q.wrap, { opacity: 0 }, { opacity: 1, duration: 0.05, ease: "none" }, t); tl.fromTo(q.g, { y: -46 }, { y: 0, duration: 0.3, ease: "back.out(1.6)" }, t); };
+
+      // 1801: the country alone in the middle of the frame
+      tl.fromTo(L.g.children[1], { y: 30, rotation: -1.5, svgOrigin: "620 560" }, { y: 0, rotation: 0, svgOrigin: "620 560", duration: 0.6, ease: "back.out(1.2)" }, T(18.75));
+      // "the mouths multiplied" (20.06 – 20.9): the first three; "counted almost nine million" (23.56 – 24.66): all nine
+      const left = SPOTS.map((p) => C1.fig(L.people, p[0], p[1], FS, {})), IN = [20.06, 20.44, 20.72, 23.5, 23.64, 23.78, 23.92, 24.06, 24.2], ORDER = [5, 3, 7, 0, 1, 2, 4, 6, 8];
+      ORDER.forEach((k, i) => pop(left[k], T(IN[i])));
+      rise(big(L.g, 190, 372, "1801", 132), T(22.12));                                                                            // "1801"
+      const edge = S("path", { d: outline, fill: "none", stroke: P.gold, "stroke-width": 9, "stroke-linejoin": "round" }, L.g);   // "England and Wales"
+      tl.fromTo(edge, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "none" }, T(22.6)); tl.to(edge, { opacity: 0, duration: 0.5, ease: "none" }, T(23.35));
+      L.g.insertBefore(edge, L.people);
+      rise(big(L.g, 190, 452, "8.9 million", 58), T(24.0));                                                                       // "nine million"
+      const key = WG.group(st, { parent: L.g }), kf = WG.group(st, { parent: key }); kf.setAttribute("filter", Kit.filter(kf, "piece")); C1.fig(kf, 92, 940, 0.62, {});
+      WG.draw(key, [{ text: "= 1 MILLION", x: 124, y: 916, size: 32, font: "mono", weight: 700, anchor: "start", fill: P.ink }]); rise(key, T(21.1));
+
+      // "fifty years later" (25.64 – 26.38): the screen splits and the year runs on, census by census
+      tl.fromTo(L.slide, { x: 400 }, { x: 0, duration: 0.65, ease: "power2.inOut" }, T(25.3));
+      tl.fromTo(R.slide, { x: 1010 }, { x: 0, duration: 0.65, ease: "power2.inOut" }, T(25.3));
+      const right = SPOTS.map((p) => C1.fig(R.people, p[0], p[1], FS, {}));
+      ["1801", "1811", "1821", "1831", "1841", "1851"].forEach((y, i, all) => {
+        const q = big(R.g, 190, 372, y, 132, i === 5 ? "#A5301C" : P.ink), t = T(25.72 + (i - 1) * 0.14);
+        tl.fromTo(q, { opacity: i ? 0 : 1 }, { opacity: 1, duration: 0.01, ease: "none" }, i ? t : 0);
+        if (i < 5) tl.to(q, { opacity: 0, duration: 0.01, ease: "none" }, T(25.72 + i * 0.14));
+        else tl.fromTo(q, { scale: 1.18, svgOrigin: "190 330" }, { scale: 1, svgOrigin: "190 330", duration: 0.3, ease: "power2.out", immediateRender: false }, t);
+      });
+      Kit.setDate(tl, T(26.3), "ENGLAND AND WALES, 1801–1851");
+      // "nearly eighteen million" (26.74 – 27.82): every figure becomes two
+      ORDER.forEach((k, i) => {
+        const t = T(26.72) + i * 0.1, p = SPOTS[k], q = C1.fig(R.people, p[0] + DX, p[1], FS, { tone: "red" });
+        tl.fromTo(right[k].g, { x: 0 }, { x: -DX / FS, duration: 0.26, ease: "back.out(1.6)", immediateRender: false }, t);
+        tl.fromTo(q.wrap, { opacity: 0 }, { opacity: 1, duration: 0.04, ease: "none" }, t);
+        tl.fromTo(q.g, { x: -DX / FS, y: 0 }, { x: 0, y: 0, duration: 0.26, ease: "back.out(1.6)" }, t);
+        tl.fromTo(q.g, { y: 0 }, { y: -20, duration: 0.12, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, T(28.74) + (i % 3) * 0.03);
+      });
+      rise(big(R.g, 190, 452, "17.9 million", 58, "#A5301C"), T(27.45));
+
+      // "Double." (28.72): the same ×2 as on Malthus's page
+      const x2 = WG.group(st); WG.draw(x2, [{ circle: [960, 700, 104], fill: P.red }, { circle: [960, 700, 90], stroke: P.ivory, sw: 4, flat: true }, { text: "×2", x: 960, y: 738, size: 112, weight: 700, fill: P.ivory }]);
+      tl.fromTo(x2, { opacity: 0 }, { opacity: 1, duration: 0.06, ease: "none" }, T(28.7));
+      tl.fromTo(x2, { scale: 1.7, rotation: -14, svgOrigin: "960 700" }, { scale: 1, rotation: -5, svgOrigin: "960 700", duration: 0.32, ease: "back.out(1.5)" }, T(28.7));
+      WG.push(tl, [L.g.children[1], L.people, edge], T(19.5), 5.6, { scale: 1.03, svgOrigin: "620 560", ease: "sine.inOut" });
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["census"] = tl;
+    })();
+  </script>
+</template>

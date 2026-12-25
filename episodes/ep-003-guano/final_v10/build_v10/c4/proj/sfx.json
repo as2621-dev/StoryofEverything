@@ -1,0 +1,245 @@
+[
+ {
+  "t": 3.022,
+  "sfx": "paper_slide",
+  "gain_db": -7,
+  "note": "the enslaved, decree 1854"
+ },
+ {
+  "t": 4.59,
+  "sfx": "chain",
+  "gain_db": -10,
+  "note": "the chain breaks on 'ended'"
+ },
+ {
+  "t": 5.621,
+  "sfx": "paper_slide",
+  "gain_db": -10,
+  "note": "the tax paper"
+ },
+ {
+  "t": 8.41,
+  "sfx": "paper_rustle",
+  "gain_db": -9,
+  "note": "the tax is crossed out"
+ },
+ {
+  "t": 10.279,
+  "sfx": "coins",
+  "gain_db": -7,
+  "note": "coins run from the guano seal to the slave owners"
+ },
+ {
+  "t": 18.487,
+  "sfx": "paper_rustle",
+  "note": "ministry building grows floor by floor",
+  "gain_db": -8
+ },
+ {
+  "t": 22.843,
+  "sfx": "thud",
+  "note": "IMPORTED crates land on the Lima dock",
+  "gain_db": -7
+ },
+ {
+  "t": 28.138,
+  "sfx": "stamp",
+  "note": "claim papers turn red: fraudulent",
+  "gain_db": -8
+ },
+ {
+  "t": 35.022,
+  "sfx": "paper_slide",
+  "gain_db": -10,
+  "note": "Pardo at his desk"
+ },
+ {
+  "t": 37.476,
+  "sfx": "quill",
+  "gain_db": -10,
+  "note": "he does the sums"
+ },
+ {
+  "t": 40.02,
+  "sfx": "clock_tick",
+  "gain_db": -13,
+  "note": "hourglass, 10–12 years (bed)",
+  "dur": 5.04
+ },
+ {
+  "t": 42.267,
+  "sfx": "paper_slide",
+  "gain_db": -9,
+  "note": "quote card: This cannot be eternal"
+ },
+ {
+  "t": 46.637,
+  "sfx": "thud",
+  "gain_db": -14,
+  "note": "the viaduct goes up, arch by arch"
+ },
+ {
+  "t": 46.981,
+  "sfx": "thud",
+  "gain_db": -14,
+  "note": "third arch"
+ },
+ {
+  "t": 47.331,
+  "sfx": "thud",
+  "gain_db": -14,
+  "note": "fifth arch"
+ },
+ {
+  "t": 51.32,
+  "sfx": "paper_rustle",
+  "gain_db": -11,
+  "note": "guano heap placed"
+ },
+ {
+  "t": 52.112,
+  "sfx": "paper_slide",
+  "gain_db": -9,
+  "note": "London bank placed"
+ },
+ {
+  "t": 53.002,
+  "sfx": "coins",
+  "gain_db": -9,
+  "note": "borrowed money"
+ },
+ {
+  "t": 55.743,
+  "sfx": "stamp",
+  "gain_db": -9,
+  "note": "first London loan"
+ },
+ {
+  "t": 56.007,
+  "sfx": "stamp",
+  "gain_db": -9,
+  "note": "second London loan"
+ },
+ {
+  "t": 57.322,
+  "sfx": "paper_slide",
+  "gain_db": -9,
+  "note": "over £30 million"
+ },
+ {
+  "t": 58.599,
+  "sfx": "chain",
+  "gain_db": -10,
+  "note": "the guano heap is chained up as security"
+ },
+ {
+  "t": 61.33,
+  "sfx": "coins",
+  "gain_db": -11,
+  "note": "the money goes into railways"
+ },
+ {
+  "t": 64.383,
+  "sfx": "thud",
+  "gain_db": -7,
+  "note": "the barrier drops: stopped"
+ },
+ {
+  "t": 64.703,
+  "sfx": "stamp",
+  "gain_db": -9,
+  "note": "STOPPED PARTWAY"
+ },
+ {
+  "t": 67.556,
+  "sfx": "gulls",
+  "gain_db": -14,
+  "note": "birds lift off as the islands are stripped (bed)",
+  "dur": 5.6
+ },
+ {
+  "t": 70.773,
+  "sfx": "paper_rustle",
+  "gain_db": -11,
+  "note": "the export bar falls"
+ },
+ {
+  "t": 75.555,
+  "sfx": "coins",
+  "gain_db": -13,
+  "note": "income streams into the loan contract"
+ },
+ {
+  "t": 77.419,
+  "sfx": "stamp",
+  "gain_db": -9,
+  "note": "INTEREST DUE"
+ },
+ {
+  "t": 80.085,
+  "sfx": "paper_slide",
+  "gain_db": -7,
+  "note": "Pardo, president 1872–1876"
+ },
+ {
+  "t": 81.097,
+  "sfx": "paper_slide",
+  "gain_db": -11,
+  "note": "spending cut"
+ },
+ {
+  "t": 82.313,
+  "sfx": "coins",
+  "gain_db": -12,
+  "note": "taxes raised"
+ },
+ {
+  "t": 86.565,
+  "sfx": "stamp",
+  "gain_db": -3,
+  "note": "DEFAULT · 1876 lands on the drained gauge"
+ },
+ {
+  "t": 89.82,
+  "sfx": "paper_slide",
+  "gain_db": -10,
+  "note": "hourglass card"
+ },
+ {
+  "t": 91.573,
+  "sfx": "gulls",
+  "gain_db": -14,
+  "note": "the birds leave",
+  "dur": 1.67
+ },
+ {
+  "t": 91.667,
+  "sfx": "paper_rustle",
+  "gain_db": -11,
+  "note": "the white mountain is dug away"
+ },
+ {
+  "t": 98.446,
+  "sfx": "thud",
+  "gain_db": -12,
+  "note": "nitrate sack lands"
+ },
+ {
+  "t": 101.997,
+  "sfx": "thud",
+  "note": "1879 war arrows land on the Atacama",
+  "gain_db": -5
+ },
+ {
+  "t": 107.465,
+  "sfx": "flag",
+  "note": "Chilean flag settles on the desert",
+  "gain_db": -8
+ },
+ {
+  "t": 111.565,
+  "sfx": "paper_slide",
+  "note": "hourglass card lands: but for how long?",
+  "gain_db": -9
+ }
+]

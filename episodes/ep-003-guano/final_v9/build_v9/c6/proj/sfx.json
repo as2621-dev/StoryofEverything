@@ -1,0 +1,205 @@
+[
+ {
+  "t": 0.6,
+  "sfx": "waves",
+  "note": "cold North Sea bed under the rig",
+  "gain_db": -13,
+  "dur": 8.6
+ },
+ {
+  "t": 0.7,
+  "sfx": "paper_slide",
+  "note": "map of Norway slides in",
+  "gain_db": -8
+ },
+ {
+  "t": 7.0,
+  "sfx": "pump",
+  "note": "black oil column rises up the drill string",
+  "gain_db": -8
+ },
+ {
+  "t": 12.4,
+  "sfx": "stamp",
+  "note": "OFFSHORE",
+  "gain_db": -6
+ },
+ {
+  "t": 13.7,
+  "sfx": "stamp",
+  "note": "STATE-CONTROLLED",
+  "gain_db": -6
+ },
+ {
+  "t": 16.6,
+  "sfx": "stamp",
+  "note": "RUNS OUT",
+  "gain_db": -6
+ },
+ {
+  "t": 18.4,
+  "sfx": "coins",
+  "note": "coins flow from the rig into the spending column",
+  "gain_db": -9
+ },
+ {
+  "t": 23.4,
+  "sfx": "ui_whoosh_short",
+  "note": "oil price drops off the 1986 cliff",
+  "gain_db": -8
+ },
+ {
+  "t": 28.3,
+  "sfx": "paper_slide",
+  "note": "Noreng quote card placed",
+  "gain_db": -8
+ },
+ {
+  "t": 35.25,
+  "sfx": "paper_slide",
+  "note": "Petroleum Fund Act book placed",
+  "gain_db": -7
+ },
+ {
+  "t": 36.9,
+  "sfx": "paper_rustle",
+  "note": "law card 22 JUNE 1990",
+  "gain_db": -8
+ },
+ {
+  "t": 43.4,
+  "sfx": "chain",
+  "note": "steel padlock clacks shut on the fund gauge",
+  "gain_db": -5
+ },
+ {
+  "t": 47.1,
+  "sfx": "coins",
+  "gain_db": -14,
+  "note": "each year three new coins are earned"
+ },
+ {
+  "t": 52.0,
+  "sfx": "coins",
+  "note": "fund fills to the top, 2.3 trillion",
+  "gain_db": -10
+ },
+ {
+  "t": 56.3,
+  "sfx": "paper_rustle",
+  "gain_db": -11,
+  "note": "the stack of bills builds up"
+ },
+ {
+  "t": 60.55,
+  "sfx": "thud",
+  "gain_db": -13,
+  "note": "the balance tips: not quite fair"
+ },
+ {
+  "t": 68.3,
+  "sfx": "sword",
+  "gain_db": -14,
+  "note": "two sabres cross: years of civil war"
+ },
+ {
+  "t": 72.6,
+  "sfx": "paper_slide",
+  "note": "the two gauges placed side by side",
+  "gain_db": -8
+ },
+ {
+  "t": 77.7,
+  "sfx": "paper_rustle",
+  "note": "IOU slips pinned on Peru's empty gauge",
+  "gain_db": -8
+ },
+ {
+  "t": 82.0,
+  "sfx": "paper_slide",
+  "gain_db": -9,
+  "note": "treasure chest and white heap on the ledger"
+ },
+ {
+  "t": 84.95,
+  "sfx": "coins",
+  "gain_db": -9,
+  "note": "the treasury empties"
+ },
+ {
+  "t": 85.45,
+  "sfx": "coins",
+  "gain_db": -11,
+  "note": "the last coins"
+ },
+ {
+  "t": 87.65,
+  "sfx": "paper_rustle",
+  "gain_db": -10,
+  "note": "the mountain is scraped to bare stone"
+ },
+ {
+  "t": 90.067,
+  "sfx": "waves",
+  "note": "bare rocks at sea",
+  "gain_db": -13,
+  "dur": 19.0
+ },
+ {
+  "t": 99.067,
+  "sfx": "gulls",
+  "note": "seabirds return and settle",
+  "gain_db": -12,
+  "dur": 4.5
+ },
+ {
+  "t": 101.317,
+  "sfx": "paper_slide",
+  "gain_db": -11,
+  "note": "island cutaway placed"
+ },
+ {
+  "t": 104.617,
+  "sfx": "paper_slide",
+  "gain_db": -13,
+  "note": "ruler laid against the layer"
+ },
+ {
+  "t": 109.967,
+  "sfx": "waves",
+  "note": "dusk coda bed, rocks building back",
+  "gain_db": -14,
+  "dur": 27.0
+ },
+ {
+  "t": 111.167,
+  "sfx": "gulls",
+  "gain_db": -17,
+  "note": "the flock lifts off",
+  "dur": 5.0
+ },
+ {
+  "t": 116.667,
+  "sfx": "paper_rustle",
+  "gain_db": -12,
+  "note": "the old mountain goes, layer by layer"
+ },
+ {
+  "t": 128.617,
+  "sfx": "thud",
+  "gain_db": -15,
+  "note": "one layer"
+ },
+ {
+  "t": 130.217,
+  "sfx": "thud",
+  "gain_db": -15,
+  "note": "two"
+ },
+ {
+  "t": 131.617,
+  "sfx": "thud",
+  "gain_db": -15,
+  "note": "three"
+ }
+]

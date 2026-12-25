@@ -1,0 +1,142 @@
+[
+ {
+  "t": 0.586,
+  "sfx": "paper_slide",
+  "note": "lecture hall and gaslights placed",
+  "gain_db": -8
+ },
+ {
+  "t": 1.702,
+  "sfx": "paper_slide",
+  "gain_db": -11,
+  "note": "1898 year card placed"
+ },
+ {
+  "t": 8.91,
+  "sfx": "paper_rustle",
+  "note": "Crookes quote card lands",
+  "gain_db": -6
+ },
+ {
+  "t": 15.041,
+  "sfx": "paper_slide",
+  "note": "Atacama map sheet placed",
+  "gain_db": -6
+ },
+ {
+  "t": 18.224,
+  "sfx": "clock_tick",
+  "note": "hourglass runs: 20-30 years",
+  "gain_db": -12,
+  "dur": 2.29
+ },
+ {
+  "t": 23.552,
+  "sfx": "ui_pop",
+  "note": "1931 pin where the lines cross",
+  "gain_db": -6
+ },
+ {
+  "t": 25.886,
+  "sfx": "ui_whoosh",
+  "note": "the sky of locked N2 pairs drops in",
+  "gain_db": -8
+ },
+ {
+  "t": 32.252,
+  "sfx": "paper_slide",
+  "gain_db": -13,
+  "note": "the bed of four crops placed"
+ },
+ {
+  "t": 33.252,
+  "sfx": "paper_rustle",
+  "gain_db": -12,
+  "note": "locked pairs crossed out over the crops"
+ },
+ {
+  "t": 34.225,
+  "sfx": "paper_rustle",
+  "note": "chemist quote card",
+  "gain_db": -7
+ },
+ {
+  "t": 41.328,
+  "sfx": "glass_clink",
+  "note": "glass flask set on the bench",
+  "gain_db": -8
+ },
+ {
+  "t": 49.273,
+  "sfx": "ui_riser",
+  "note": "the machine starts to pull (climax)",
+  "gain_db": -6
+ },
+ {
+  "t": 49.564,
+  "sfx": "hiss",
+  "note": "pressure tube pulls nitrogen down",
+  "gain_db": -9,
+  "dur": 3.5
+ },
+ {
+  "t": 52.668,
+  "sfx": "glass_clink",
+  "note": "tokens fill the AMMONIA flask",
+  "gain_db": -6
+ },
+ {
+  "t": 59.26,
+  "sfx": "ui_pop",
+  "note": "1931 pin returns",
+  "gain_db": -7
+ },
+ {
+  "t": 61.473,
+  "sfx": "ui_pop",
+  "note": "1909 pin",
+  "gain_db": -7
+ },
+ {
+  "t": 67.425,
+  "sfx": "ui_whoosh",
+  "note": "bench scales up into the Oppau factory",
+  "gain_db": -6
+ },
+ {
+  "t": 68.615,
+  "sfx": "pump",
+  "note": "factory draws the air in",
+  "gain_db": -10
+ },
+ {
+  "t": 73.205,
+  "sfx": "ui_pop",
+  "note": "half the figures light up gold",
+  "gain_db": -8
+ },
+ {
+  "t": 80.105,
+  "sfx": "paper_slide",
+  "note": "Malthus's two rows return",
+  "gain_db": -8
+ },
+ {
+  "t": 84.343,
+  "sfx": "paper_slide",
+  "note": "guano heap placed",
+  "gain_db": -8
+ },
+ {
+  "t": 88.108,
+  "sfx": "paper_slide",
+  "gain_db": -11,
+  "note": "Haber's machine returns under 1909"
+ },
+ {
+  "t": 90.09,
+  "sfx": "thud",
+  "note": "derrick turns solid black",
+  "gain_db": -6
+ }
+]

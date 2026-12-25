@@ -1,0 +1,42 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="card" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script>
+    (function () {
+      // v11 (owner, 2026-12-24): every chapter is called out, on a clean cream card as in ep-001. "CHAPTER N" (capitals, like "5 CHAPTERS") lands on "Chapter" and lights
+      // its square at the top right; the chapter's picture and name land on the name; the card fades just before the next line.
+      // Times are chapter seconds from build_v11/cards.json, written in by final_v11/make_v11.py.
+      const K = /*CARD*/{};
+      const root = document.querySelector('[data-composition-id="card"]'), tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", date: K.date, reasons: WG.reasons, active: K.n - 2, channel: "STORY OF EVERYTHING INTERESTING" });
+      Kit.title(st, "CHAPTER " + K.n, { align: "center", y: 246, size: 128 }).in(tl, K.chapter - 0.06);
+      Kit.setReason(tl, K.chapter - 0.04, K.n - 1, st);
+      const X = 960, Y = 582, at = K.name - 0.05;
+      const g = WG.group(st), tile = WG.group(st, { parent: g });
+      g.setAttribute("transform", "translate(" + X + "," + Y + ")");
+      WG.draw(tile, [{ rect: [-125, -125, 250, 250, 8], fill: WG.P.ivory, filter: "cut" }]);
+      tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, at);
+      tl.fromTo(tile, { y: 40, rotation: -3, svgOrigin: "0 0" }, { y: 0, rotation: 0, svgOrigin: "0 0", duration: 0.5, ease: "back.out(1.2)" }, at);
+      WG.icon(st, K.icon, { x: X, y: Y, size: 190 }).place(tl, at + 0.04, { from: "bottom", dist: 40 });
+      const name = Kit.label(st.top, [X, Y + 212], K.title, { font: "serif", weight: 700, size: 60, anchor: "middle", color: "red", halo: false });
+      name.el.setAttribute("data-layout-allow-overlap", "");   // only meets the scene below during the 0.4 s dissolve
+      tl.fromTo(name.el, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, at + 0.06);
+      tl.to(st.el, { opacity: 0, duration: 0.42, ease: "power1.inOut" }, K.out);
+      tl.to({}, { duration: 0.01 }, K.len - 0.01);
+      window.__timelines["card"] = tl;
+    })();
+  </script>
+</template>

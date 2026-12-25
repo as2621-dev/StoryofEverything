@@ -1,0 +1,129 @@
+[
+ {
+  "t": 0.859,
+  "sfx": "paper_slide",
+  "note": "soil cutout lands on the opening card",
+  "gain_db": -9
+ },
+ {
+  "t": 2.263,
+  "sfx": "paper_slide",
+  "note": "soil cutaway and wheat plant settle (establishing frame)",
+  "gain_db": -8
+ },
+ {
+  "t": 3.409,
+  "sfx": "paper_rustle",
+  "note": "N tokens rise through the roots into the stalk",
+  "gain_db": -8
+ },
+ {
+  "t": 4.986,
+  "sfx": "paper_slide",
+  "note": "wooden cart rolls in beside the plant",
+  "gain_db": -6
+ },
+ {
+  "t": 6.02,
+  "sfx": "paper_slide",
+  "note": "cart carries the harvest and its N tokens out of the field",
+  "gain_db": -6
+ },
+ {
+  "t": 8.959,
+  "sfx": "paper_slide",
+  "note": "field 1 lights: FALLOW · RESTED A YEAR",
+  "gain_db": -8
+ },
+ {
+  "t": 11.014,
+  "sfx": "paper_slide",
+  "note": "field 2 lights: manure heap placed, one N token",
+  "gain_db": -8
+ },
+ {
+  "t": 12.017,
+  "sfx": "paper_slide",
+  "note": "field 3 lights: clover placed",
+  "gain_db": -8
+ },
+ {
+  "t": 13.555,
+  "sfx": "paper_rustle",
+  "note": "clover roots put N tokens back into the soil",
+  "gain_db": -10
+ },
+ {
+  "t": 18.26,
+  "sfx": "paper_slide",
+  "gain_db": -6,
+  "note": "map of England and Wales placed"
+ },
+ {
+  "t": 19.444,
+  "sfx": "thud",
+  "gain_db": -17,
+  "note": "first figures land on the map"
+ },
+ {
+  "t": 25.588,
+  "sfx": "paper_rustle",
+  "gain_db": -7,
+  "note": "the screen splits: 1801 and 1851"
+ },
+ {
+  "t": 26.983,
+  "sfx": "thud",
+  "gain_db": -15,
+  "note": "the second nine arrive"
+ },
+ {
+  "t": 29.212,
+  "sfx": "stamp",
+  "note": "×2 stamp on 'Double'",
+  "gain_db": -4
+ },
+ {
+  "t": 34.599,
+  "sfx": "paper_rustle",
+  "note": "newspaper sheet slides in",
+  "gain_db": -6
+ },
+ {
+  "t": 37.711,
+  "sfx": "paper_slide",
+  "note": "Waterloo battlefield map placed",
+  "gain_db": -6
+ },
+ {
+  "t": 39.723,
+  "sfx": "thud",
+  "note": "bones drop into the coarse sack (dull, low; no whoosh)",
+  "gain_db": -12
+ },
+ {
+  "t": 43.199,
+  "sfx": "paper_rustle",
+  "note": "N tokens burst out of the unnamed sack",
+  "gain_db": -8
+ },
+ {
+  "t": 44.87,
+  "sfx": "waves",
+  "note": "soft ocean bed as the map pulls out over the Atlantic to Peru",
+  "gain_db": -14,
+  "dur": 17.09
+ },
+ {
+  "t": 50.75,
+  "sfx": "paper_slide",
+  "note": "1609 quote card placed",
+  "gain_db": -8
+ },
+ {
+  "t": 59.02,
+  "sfx": "paper_rustle",
+  "note": "quote card lifts off",
+  "gain_db": -10
+ }
+]

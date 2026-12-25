@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #192733; }
+      #root { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- White Gold v10, chapter c1: 2663 frames. The v9 scenes on the final one-take narration (final_v10/retime.py). -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="88.7500" data-width="1920" data-height="1080">
+      <div id="s1-map" class="clip" data-composition-id="s1-map" data-composition-src="compositions/s1-map.html"
+        data-start="0.0000" data-duration="6.4333" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="s1-mob" class="clip" data-composition-id="s1-mob" data-composition-src="compositions/s1-mob.html"
+        data-start="5.8333" data-duration="7.1333" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 2"></div>
+      <div id="s1-book" class="clip" data-composition-id="s1-book" data-composition-src="compositions/s1-book.html"
+        data-start="12.3000" data-duration="26.9333" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 3"></div>
+      <div id="s2-globe" class="clip" data-composition-id="s2-globe" data-composition-src="compositions/s2-globe.html"
+        data-start="38.7667" data-duration="14.5333" data-track-index="4" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 4"></div>
+      <div id="s3-peru" class="clip" data-composition-id="s3-peru" data-composition-src="compositions/s3-peru.html"
+        data-start="52.7667" data-duration="11.8333" data-track-index="5" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5"></div>
+      <div id="s4-questions" class="clip" data-composition-id="s4-questions" data-composition-src="compositions/s4-questions.html"
+        data-start="63.9333" data-duration="24.8167" data-track-index="6" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 6"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

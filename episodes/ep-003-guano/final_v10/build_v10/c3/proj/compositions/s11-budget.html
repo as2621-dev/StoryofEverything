@@ -1,0 +1,156 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s11-budget" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c3/c3.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="s11-budget"]');
+      const tl = gsap.timeline({ paused: true });
+      const S0 = 96.2, SCENE_DUR = 37.05;
+      const w = (t) => Math.max(0, +(t - S0).toFixed(3));
+      const st = Kit.stage(root, { theme: "cream", date: "PERU", reasons: WG.reasons, active: 1, channel: "STORY OF EVERYTHING" });
+      const bd = null;   // v8 (owner note 3b-3): plain cream, no ruled ledger; every beat rebuilt on its own words
+      const P = WG.P, C = C3, dark = false;
+      st.fadeIn(tl, 0, 0.5);
+      const arrow = (x, y, at) => C.cut(st, [{ d: "M-60,0 L52,0 M24,-24 L54,0 L24,24", stroke: P.ink2, sw: 9 }], { x, y }).place(tl, w(at), { from: "left", dist: 30, dur: 0.3 });
+
+      // (1) "Peru's plan looked effortless": guano -> ship -> cash, three easy steps
+      const lPlan = C.lbl(st, 960, 300, "PERU'S PLAN", w(96.45), tl, { size: 46 });
+      const heap = WG.heap(st, { x: 440, y: 690, size: 380, seed: 6 });
+      heap.place(tl, w(96.95), { from: "bottom" });
+      const a1 = arrow(730, 600, 97.2);
+      const ship1 = WG.ship(st, { x: 980, y: 625, size: 300, load: true, seed: 4 });
+      ship1.place(tl, w(97.35), { from: "left" });
+      const a2 = arrow(1230, 600, 97.6);
+      const bag1 = C.cut(st, C.moneyBag, { x: 1470, y: 600, scale: 1.25 });
+      bag1.place(tl, w(97.75), { from: "left" });
+      C.gone(tl, w(98.65), [lPlan, a1, ship1, a2, bag1], { stagger: 0.03, dur: 0.35 });
+
+      // (2) "The state owned the guano": the state's seal lands on the heap
+      heap.moveTo(tl, w(98.85), { x: 400, y: 860, scale: heap.scale * 1.5 }, 0.7);
+      const seal = WG.seal(st, { x: 400, y: 735, size: 200, text: "PERU" });
+      seal.place(tl, w(99.6), { from: "top" });
+      const lOwn = C.lbl(st, 400, 950, "STATE-OWNED", w(99.85), tl, { size: 40 });
+      heap.gleam(tl, w(100.3), 0.9);
+
+      // (3) "Foreign merchant houses lent it cash up front, then shipped and sold the guano as its agents"
+      const men = [1400, 1550, 1700].map((x, k) => { const m = WG.person(st, { x, y: 620, size: 270, pose: "stand", tone: "dark" }); m.place(tl, w(101.3 + k * 0.22), { from: "right" }); return m; });
+      const lMen = C.lbl(st, 1550, 815, "FOREIGN MERCHANT HOUSES", w(101.9), tl, { size: 36 });
+      const bag = C.cut(st, C.moneyBag, { x: 1240, y: 590, scale: 0.95 });
+      bag.place(tl, w(102.25), { from: "right", dist: 40, dur: 0.3 });
+      bag.moveTo(tl, w(102.6), { x: 790, y: 590 }, 0.75, "power2.inOut");
+      const lCash = C.lbl(st, 790, 465, "CASH UP FRONT", w(102.95), tl, { size: 36 });
+      const sea = C.cut(st, [{ rect: [-245, 0, 490, 62, 6], fill: P.sea }], { x: 960, y: 885 });
+      sea.place(tl, w(103.8), { from: "bottom" });
+      const ship = WG.ship(st, { x: 800, y: 875, size: 210, load: true, seed: 4 });
+      ship.place(tl, w(104.0), { from: "left", dist: 40, dur: 0.3 });
+      ship.moveTo(tl, w(104.3), { x: 1105 }, 1.3, "sine.inOut");
+      const sold = [1400, 1550, 1700].map((x, k) => C.cut(st, C.coin(34), { x, y: 425 }).place(tl, w(104.7 + k * 0.15), { from: "bottom", dist: 40, dur: 0.3 }));
+      const lAg = C.lbl(st, 1550, 865, "PERU'S AGENTS", w(105.6), tl, { size: 36 });
+      C.gone(tl, w(106.15), [bag, lCash, sea, ship, ...sold, lMen, lAg, heap, lOwn], { stagger: 0.01, dur: 0.35 });
+
+      // (4) "Peru kept about two-thirds of the profits": three bags, two go to Peru
+      seal.moveTo(tl, w(106.2), { x: 480, y: 470, scale: seal.scale * 1.35 }, 0.6);
+      const share = [810, 960, 1110].map((x, k) => { const b = C.cut(st, C.moneyBag, { x, y: 590, scale: 0.9 }); b.place(tl, w(106.5 + k * 0.12), { from: "top", dist: 40 }); return b; });
+      share[0].moveTo(tl, w(107.45), { x: 395, y: 730 }, 0.55); share[1].moveTo(tl, w(107.6), { x: 565, y: 730 }, 0.55);
+      share[2].moveTo(tl, w(108.2), { x: 1260, y: 660 }, 0.5);
+      const l23 = C.lbl(st, 480, 870, "PERU KEPT ≈ 2/3", w(107.85), tl, { size: 42 });
+      C.gone(tl, w(109.0), [seal, ...share, l23, ...men], { stagger: 0.01, dur: 0.35 });
+
+      // (5) the budget: Lima stands on guano, one layer per tenth of the budget; the gauge gives the figure
+      const CX = 540, GY = 920, LH = 34;
+      const drops = WG.group(st);
+      const ground = C.cut(st, [{ rect: [-430, 0, 860, 26, 5], fill: P.rockDark }], { x: CX, y: GY });
+      ground.place(tl, w(109.4), { from: "bottom" });
+      const city = C.cut(st, C.skyline, { x: CX, y: GY, scale: 0.68 });
+      city.place(tl, w(109.5), { from: "bottom" });
+      const lGov = C.lbl(st, CX, 1000, "PERU'S GOVERNMENT", w(109.9), tl, { size: 38 });
+      Kit.setDate(tl, w(109.9), "PERU, 1846", st);
+      const g = WG.gauge(st, { x: 1340, y: 600, value: 0, text: "", sub: "1846" });
+      g.place(tl, w(110.7), { from: "right" });
+      const layer = (k, at) => {
+        const b = 390 - k * 13, t = b - 13, y = GY - k * LH;
+        const o = C.cut(st, [{ d: `M${-b},0 C${-b * 0.4},-5 ${b * 0.4},5 ${b},0 L${t},${-LH} C${t * 0.4},${-LH + 5} ${-t * 0.4},${-LH - 5} ${-t},${-LH}Z`, fill: k % 2 ? "#DCD6C6" : P.chalk }], { x: CX, y });
+        tl.fromTo(o.body, { opacity: 0, scaleX: 0.7, svgOrigin: "0 0" }, { opacity: 1, scaleX: 1, svgOrigin: "0 0", duration: 0.22, ease: "power2.out", immediateRender: true }, w(at)); return o;
+      };
+      const l0 = layer(0, 111.95), mound = [l0];
+      tl.fromTo(l0.art, { scaleY: 0.75, svgOrigin: "0 0" }, { scaleY: 1, svgOrigin: "0 0", duration: 0.2, immediateRender: true }, w(116.35));   // under a tenth, then a full tenth
+      city.moveTo(tl, w(111.95), { y: GY - LH * 0.75 }, 0.25, "power2.out");
+      g.fill(tl, w(112.0), 0.08, 0.6, { text: "UNDER 10%" });
+      Kit.setDate(tl, w(115.2), "PERU, c. 1861", st);
+      for (let k = 1; k < 8; k++) mound.push(layer(k, 116.35 + k * 0.1));
+      city.moveTo(tl, w(116.35), { y: GY - LH * 8 }, 0.85, "power1.inOut");
+      g.fill(tl, w(116.35), 0.8, 0.9, { text: "≈80%", sub: "c. 1861" });
+
+      // (6) "A government was living on bird droppings": seabirds gather over Lima, their droppings turn to coins and feed it
+      const birds = [[350, 250], [465, 165], [560, 275], [665, 175], [760, 255]];
+      const flock = (list, start, end) => list.map(([x, y], k) => {
+        const c = k % 2 ? "#7A5E44" : "#2F2E33", o = C.cut(st, null, { x, y, scale: 0.95 }), wings = [];
+        [-1, 1].forEach((s) => { const e = C.S("g", {}, o.art); WG.draw(e, [{ d: `M0,-4 C${s * 24},-34 ${s * 52},-34 ${s * 84},-12 C${s * 56},-14 ${s * 30},-4 0,12Z`, fill: c }]); wings.push(e); });
+        WG.draw(o.art, [{ ellipse: [0, 4, 13, 24], fill: "#F4F1E8" }, { circle: [0, -22, 10], fill: "#F4F1E8" }, { d: "M-4,-30 L0,-46 L4,-30Z", fill: "#7C93A6" }]);
+        const t0 = start + k * 0.12, px = { v: 0 };
+        tl.fromTo(o.body, { opacity: 0, x: -420, y: -60 }, { opacity: 1, x: 0, y: 0, duration: 0.9, ease: "power2.out", immediateRender: true }, w(t0));
+        tl.fromTo(px, { v: 0 }, { v: 1, duration: end - t0, ease: "none", immediateRender: false, onUpdate: () => {
+          const f = 0.72 + 0.28 * Math.cos(px.v * (end - t0) * 11 + k * 1.7);
+          wings.forEach((e) => e.setAttribute("transform", `scale(1,${f.toFixed(3)})`));
+          o.wob.setAttribute("transform", `translate(0,${(6 * Math.sin(px.v * 9 + k)).toFixed(2)})`); } }, w(t0));
+        return o;
+      });
+      const droppings = (list, parent, start, count, floor) => { for (let n = 0; n < count; n++) {
+        const [x, y] = list[(n * 2) % list.length], at = start + n * 0.14, o = C.cut(st, null, { x, y: y + 34, parent }), D = floor - y;
+        const poo = C.S("g", {}, o.art), coin = C.S("g", { opacity: 0 }, o.art);
+        WG.draw(poo, [{ d: "M0,-20 C5,-8 12,-2 12,7 A12,12 0 1,1 -12,7 C-12,-2 -5,-8 0,-20Z", fill: "#FBF9F2" }]); WG.draw(coin, C.coin(18));
+        tl.fromTo(o.body, { opacity: 0 }, { opacity: 1, duration: 0.08, immediateRender: true }, w(at));
+        tl.fromTo(o.body, { y: 0 }, { y: D, duration: 0.95, ease: "power1.in", immediateRender: false }, w(at));
+        tl.to(poo, { opacity: 0, duration: 0.12 }, w(at + 0.46)); tl.to(coin, { opacity: 1, duration: 0.12 }, w(at + 0.46));
+        tl.to(o.body, { opacity: 0, duration: 0.05 }, w(at + 0.95));
+      } };
+      const flockA = flock(birds, 118.0, 122.4);
+      droppings(birds, drops, 119.35, 15, 600);
+
+      // ---- shot 3b-4 carries straight on from that frame (v8, owner note): the Lima picture lifts off, no cut and no ledger
+      C.gone(tl, w(122.28), [...flockA, g, city, lGov, ...mound, ground], { stagger: 0.008, dur: 0.32 });
+      Kit.setDate(tl, w(122.45), "ENGLAND", st);
+      // "The British agents grew rich too": coins stack up beside each agent
+      const lAgents = C.lbl(st, 960, 850, "THE BRITISH AGENTS", w(122.65), tl, { size: 42 }), stacks = [];
+      const agents = [560, 960, 1360].map((x, i) => { const m = WG.person(st, { x, y: 610, size: 320, pose: "stand", tone: "dark" }); m.place(tl, w(122.6 + i * 0.05), { from: "bottom", dist: 40, dur: 0.3 });
+        for (let k = 0; k < 7; k++) { const c = C.cut(st, [{ ellipse: [0, 0, 42, 15], fill: P.gold }, { ellipse: [0, 0, 34, 10], stroke: P.goldDeep, sw: 2.5, flat: true }], { x: x + 135, y: 755 - k * 22 });
+          tl.fromTo(c.body, { opacity: 0, y: -40 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.in", immediateRender: true }, w(122.75 + k * 0.08 + i * 0.03)); stacks.push(c); }
+        return m; });
+      // "One partner rebuilt a great country house"
+      C.gone(tl, w(123.5), [agents[0], agents[2], lAgents, ...stacks], { stagger: 0.004, dur: 0.3 });
+      const drops2 = WG.group(st);
+      const lawn = C.cut(st, C.lawn(1160), { x: 700, y: 820 });
+      lawn.place(tl, w(123.75), { from: "bottom" });
+      agents[1].moveTo(tl, w(123.7), { x: 1180, y: 722, scale: agents[1].scale * 0.62 }, 0.6);
+      const house = C.cut(st, C.house, { x: 650, y: 822, scale: 0.86 });
+      [["wingL", 124.35], ["wingR", 124.55], ["main", 124.75], ["tower", 125.1], ["spire", 125.4]].forEach(([k, t]) => {
+        tl.fromTo(house.parts[k], { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.3)", immediateRender: true }, w(t));
+      });
+      const name = C.lbl(st, 650, 1000, "TYNTESFIELD", w(125.65), tl, { size: 42 });
+      // the rhyme: the card lands on "selling"; the birds pay for the house on "turds of foreign birds"
+      const q = WG.quote(st, { x: 1200, y: 250, w: 560, text: "selling the turds of foreign birds", source: "— A RHYME OF THE DAY", size: 56 });
+      q.in(tl, w(129.0), "place");
+      const birds2 = [[330, 250], [480, 165], [650, 215], [820, 165], [970, 250]], flockB = flock(birds2, 127.9, 132.6);
+      droppings(birds2, drops2, 130.1, 11, 640);
+      C.gone(tl, w(132.4), [...flockB, house, lawn, agents[1], name, q], { stagger: 0.01, dur: 0.35 });
+
+      tl.to({}, { duration: 0.01 }, SCENE_DUR - 0.01);
+      window.__timelines["s11-budget"] = WARP("s11-budget", tl);
+    })();
+  </script>
+</template>

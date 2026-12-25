@@ -1,0 +1,245 @@
+[
+ {
+  "t": 2.9,
+  "sfx": "paper_slide",
+  "gain_db": -7,
+  "note": "the enslaved, decree 1854"
+ },
+ {
+  "t": 4.32,
+  "sfx": "chain",
+  "gain_db": -10,
+  "note": "the chain breaks on 'ended'"
+ },
+ {
+  "t": 5.2,
+  "sfx": "paper_slide",
+  "gain_db": -10,
+  "note": "the tax paper"
+ },
+ {
+  "t": 7.75,
+  "sfx": "paper_rustle",
+  "gain_db": -9,
+  "note": "the tax is crossed out"
+ },
+ {
+  "t": 9.5,
+  "sfx": "coins",
+  "gain_db": -7,
+  "note": "coins run from the guano seal to the slave owners"
+ },
+ {
+  "t": 17.45,
+  "sfx": "paper_rustle",
+  "note": "ministry building grows floor by floor",
+  "gain_db": -8
+ },
+ {
+  "t": 22.1,
+  "sfx": "thud",
+  "note": "IMPORTED crates land on the Lima dock",
+  "gain_db": -7
+ },
+ {
+  "t": 28.1,
+  "sfx": "stamp",
+  "note": "claim papers turn red: fraudulent",
+  "gain_db": -8
+ },
+ {
+  "t": 35.25,
+  "sfx": "paper_slide",
+  "gain_db": -10,
+  "note": "Pardo at his desk"
+ },
+ {
+  "t": 37.85,
+  "sfx": "quill",
+  "gain_db": -10,
+  "note": "he does the sums"
+ },
+ {
+  "t": 40.6,
+  "sfx": "clock_tick",
+  "gain_db": -13,
+  "note": "hourglass, 10–12 years (bed)",
+  "dur": 5.2
+ },
+ {
+  "t": 43.05,
+  "sfx": "paper_slide",
+  "gain_db": -9,
+  "note": "quote card: This cannot be eternal"
+ },
+ {
+  "t": 47.45,
+  "sfx": "thud",
+  "gain_db": -14,
+  "note": "the viaduct goes up, arch by arch"
+ },
+ {
+  "t": 47.89,
+  "sfx": "thud",
+  "gain_db": -14,
+  "note": "third arch"
+ },
+ {
+  "t": 48.33,
+  "sfx": "thud",
+  "gain_db": -14,
+  "note": "fifth arch"
+ },
+ {
+  "t": 52.05,
+  "sfx": "paper_rustle",
+  "gain_db": -11,
+  "note": "guano heap placed"
+ },
+ {
+  "t": 52.75,
+  "sfx": "paper_slide",
+  "gain_db": -9,
+  "note": "London bank placed"
+ },
+ {
+  "t": 53.7,
+  "sfx": "coins",
+  "gain_db": -9,
+  "note": "borrowed money"
+ },
+ {
+  "t": 56.62,
+  "sfx": "stamp",
+  "gain_db": -9,
+  "note": "first London loan"
+ },
+ {
+  "t": 57.0,
+  "sfx": "stamp",
+  "gain_db": -9,
+  "note": "second London loan"
+ },
+ {
+  "t": 58.55,
+  "sfx": "paper_slide",
+  "gain_db": -9,
+  "note": "over £30 million"
+ },
+ {
+  "t": 60.2,
+  "sfx": "chain",
+  "gain_db": -10,
+  "note": "the guano heap is chained up as security"
+ },
+ {
+  "t": 63.0,
+  "sfx": "coins",
+  "gain_db": -11,
+  "note": "the money goes into railways"
+ },
+ {
+  "t": 66.02,
+  "sfx": "thud",
+  "gain_db": -7,
+  "note": "the barrier drops: stopped"
+ },
+ {
+  "t": 66.32,
+  "sfx": "stamp",
+  "gain_db": -9,
+  "note": "STOPPED PARTWAY"
+ },
+ {
+  "t": 69.1,
+  "sfx": "gulls",
+  "gain_db": -14,
+  "note": "birds lift off as the islands are stripped (bed)",
+  "dur": 6.0
+ },
+ {
+  "t": 72.95,
+  "sfx": "paper_rustle",
+  "gain_db": -11,
+  "note": "the export bar falls"
+ },
+ {
+  "t": 77.7,
+  "sfx": "coins",
+  "gain_db": -13,
+  "note": "income streams into the loan contract"
+ },
+ {
+  "t": 79.57,
+  "sfx": "stamp",
+  "gain_db": -9,
+  "note": "INTEREST DUE"
+ },
+ {
+  "t": 82.5,
+  "sfx": "paper_slide",
+  "gain_db": -7,
+  "note": "Pardo, president 1872–1876"
+ },
+ {
+  "t": 83.5,
+  "sfx": "paper_slide",
+  "gain_db": -11,
+  "note": "spending cut"
+ },
+ {
+  "t": 84.7,
+  "sfx": "coins",
+  "gain_db": -12,
+  "note": "taxes raised"
+ },
+ {
+  "t": 89.17,
+  "sfx": "stamp",
+  "gain_db": -3,
+  "note": "DEFAULT · 1876 lands on the drained gauge"
+ },
+ {
+  "t": 92.25,
+  "sfx": "paper_slide",
+  "gain_db": -10,
+  "note": "hourglass card"
+ },
+ {
+  "t": 94.7,
+  "sfx": "gulls",
+  "gain_db": -14,
+  "note": "the birds leave",
+  "dur": 2.4
+ },
+ {
+  "t": 95.0,
+  "sfx": "paper_rustle",
+  "gain_db": -11,
+  "note": "the white mountain is dug away"
+ },
+ {
+  "t": 102.45,
+  "sfx": "thud",
+  "gain_db": -12,
+  "note": "nitrate sack lands"
+ },
+ {
+  "t": 106.0,
+  "sfx": "thud",
+  "note": "1879 war arrows land on the Atacama",
+  "gain_db": -5
+ },
+ {
+  "t": 111.65,
+  "sfx": "flag",
+  "note": "Chilean flag settles on the desert",
+  "gain_db": -8
+ },
+ {
+  "t": 115.65,
+  "sfx": "paper_slide",
+  "note": "hourglass card lands: but for how long?",
+  "gain_db": -9
+ }
+]

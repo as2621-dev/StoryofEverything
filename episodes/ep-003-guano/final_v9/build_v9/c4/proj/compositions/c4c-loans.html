@@ -1,0 +1,96 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4c-loans" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="c4c-loans"]');
+      const tl = gsap.timeline({ paused: true });
+      const T0 = 51.7, LEN = 16.9, P = WG.P;
+      const A = (t) => Math.max(0, +(t - T0).toFixed(3));
+      // 4b, paragraph 22 (v9, simplified on the owner's note): borrowed money, two London loans, pledged against the guano, into railways,
+      // and the one over the Andes stops partway up. No Meiggs, no Mont Blanc, no fifth of the profits.
+      const st = Kit.stage(root, { theme: "cream", date: "PERU, 1870", reasons: WG.reasons, active: 2, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 0, 0.5);
+      const stone = "#A9B0B3", dark = "#5F6B72", BXX = 410, HX = 1370;
+
+      // "Peru tried, on borrowed money" (52.2 – 54.5): London's bank pays in
+      const heap = WG.heap(st, { x: HX, y: 905, size: 600 }); heap.place(tl, A(51.95), { from: "bottom" });
+      const bank = C4.shell(st.top, BXX, 905, 1);
+      WG.draw(bank.art, [
+        { rect: [-235, -24, 470, 24, 2], fill: dark }, { rect: [-210, -48, 420, 24, 2], fill: stone },
+        { rect: [-190, -230, 380, 184, 2], fill: dark }].concat([-160, -80, 0, 80, 160].map((x) => ({ rect: [x - 20, -230, 40, 182, 2], fill: P.ivory })), [
+        { rect: [-215, -296, 430, 68, 2], fill: stone }, { d: "M-230,-296 L0,-395 L230,-296Z", fill: dark },
+        { text: "BANK", y: -248, size: 44, font: "mono", weight: 700, fill: P.ink, tracking: "0.06em", flat: true }]));
+      bank.place(tl, A(52.7), { from: "left" });
+      const bankLab = C4.lab(st, [BXX, 972], "LONDON LENDERS"); Kit.enter(tl, bankLab.el, A(53.0), "fadeUp");
+      C4.coinRun(tl, st.top, A(53.45), [630, 715], [1240, 735], 10, { gap: 0.13, dur: 0.75, lift: 190 });
+
+      // "two loans in London worth more than thirty million pounds" (56.5 – 60.0)
+      const frame = (c) => { const d = document.createElement("div"); Object.assign(d.style, { position: "absolute", inset: "10px", border: "3px double #625949", borderRadius: "4px", pointerEvents: "none" }); c.el.appendChild(d); return c; };
+      const c1 = frame(WG.card(st, { x: 130, y: 150, w: 560, eyebrow: "LONDON, 1870", big: "£11.9 million", bigSize: 62, seed: 2 }));
+      const c2 = frame(WG.card(st, { x: 130, y: 330, w: 560, eyebrow: "LONDON, 1872", big: "£21.5 million", bigSize: 62, seed: 5 }));
+      c1.in(tl, A(56.6), "place"); c2.in(tl, A(56.98), "place");
+      const tot = WG.card(st, { x: HX - 330, y: 210, w: 660, eyebrow: "TWO LOANS", big: "Over £30 million", bigSize: 78, bigColor: "red", seed: 9 });
+      tot.in(tl, A(58.5), "place");
+      C4.coinRun(tl, st.top, A(57.6), [630, 715], [1240, 735], 9, { gap: 0.15, dur: 0.75, lift: 190 });
+
+      // "pledged against guano still on the rocks" (60.2 – 62.4): the heap is chained up as security
+      const lock = C4.shell(st.top, HX, 790, 1.08), links = [];
+      for (let k = 0; k < 13; k++) { const u = (k - 6) / 6; links.push({ ellipse: [u * 200, 32 * (1 - u * u), k % 2 ? 10 : 20, k % 2 ? 6 : 11], stroke: dark, sw: 7 }); }
+      WG.draw(lock.art, links);
+      const pad = C4.shell(lock.art, 0, 36, 1);
+      WG.draw(pad.art, [{ d: "M-24,0 L-24,-24 C-24,-56 24,-56 24,-24 L24,0", stroke: dark, sw: 11 }, { rect: [-42, -4, 84, 66, 6], fill: P.gold }, { circle: [0, 22, 9], fill: P.ink }, { d: "M0,24 L0,44", stroke: P.ink, sw: 7, flat: true }]);
+      Kit.place(tl, lock, A(60.15), { from: "top", dist: 60, seed: 4, dur: 0.35 });
+      Kit.place(tl, pad, A(60.95), { from: "top", dist: 40, seed: 6, dur: 0.25 });
+      lock.wobble(tl, A(61.3), 0.7, { px: 2.5, deg: 0.8, fps: 10 });
+      const lockLab = C4.lab(st, [HX, 972], "PLEDGED: THE GUANO"); Kit.enter(tl, lockLab.el, A(60.95), "fadeUp");
+      Kit.exit(tl, A(62.4), [c1.el, c2.el, tot.el, bank, bankLab.el, heap, lock, lockLab.el], { style: "lift", stagger: 0.015, dur: 0.4 });
+
+      // "The money went into railways" (62.8 – 64.4): coins fall in at the coast and become track
+      const RX = 280, RY = 215, RW = 1000, RH = 760, an = WG.group(st);
+      const route = [[0.04, 0.95], [0.3, 0.86], [0.16, 0.74], [0.4, 0.62], [0.26, 0.5], [0.5, 0.38]];
+      const rw = WG.railway(st, { x: RX, y: RY, w: RW, h: RH, parent: an, route: route, extension: [[0.5, 0.38], [0.6, 0.08]] });
+      const fold = [...rw.el.querySelectorAll("path")].find((e) => e.getAttribute("stroke") === "#8C836F"); if (fold) fold.remove();
+      const capAt = (p) => (RX + p[0] * RW).toFixed(1) + "," + (RY + p[1] * RH).toFixed(1);
+      WG.draw(an, [{ d: "M" + [[0.6, 0.06], [0.65, 0.135], [0.625, 0.12], [0.6, 0.165], [0.575, 0.125], [0.55, 0.16], [0.522, 0.151]].map(capAt).join(" L") + "Z", fill: P.ivory }]);
+      tl.fromTo(an, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, A(62.65));
+      tl.fromTo(an, { y: 36 }, { y: 0, duration: 0.45, ease: "back.out(1.2)" }, A(62.65));
+      Kit.setDate(tl, A(62.8), "THE ANDES", st);
+      C4.coinRun(tl, st.top, A(62.95), [110, 430], [RX + 0.05 * RW, RY + 0.93 * RH], 9, { gap: 0.1, dur: 0.6, lift: 120 });
+      rw.draw(tl, A(63.55), 2.5, { to: 1 });                                                            // ends on "stopped" (66.06)
+      const eng = C4.shell(an, 0, 0, 1); WG.draw(eng.art, [
+        { rect: [-34, -34, 44, 22, 3], fill: P.red }, { rect: [8, -50, 28, 38, 2], fill: "#8E2F22" }, { rect: [14, -44, 14, 13, 1], fill: P.ivory, flat: true },
+        { rect: [-28, -52, 11, 20, 1], fill: P.ink }, { d: "M-34,-12 L-50,-4 L-34,-4Z", fill: P.ink },
+        { circle: [-22, -7, 8], fill: P.ink }, { circle: [-2, -7, 8], fill: P.ink }, { circle: [22, -8, 9], fill: P.ink }]);
+      const tr = rw.parts.track, px = { v: 0.02 }, at = (v) => { const L = Math.max(1, tr.L * v), q = tr.paths[1].getPointAtLength(L), b = tr.paths[1].getPointAtLength(Math.max(0, L - 14)), r = q.x >= b.x, g = Math.atan2(q.y - b.y, Math.abs(q.x - b.x)) * 180 / Math.PI;
+        eng.el.setAttribute("transform", `translate(${(RX + q.x).toFixed(1)},${(RY + q.y - 6).toFixed(1)}) scale(${r ? -1.25 : 1.25},1.25) rotate(${(-g).toFixed(1)})`); };
+      at(0.02); gsap.set(eng.el, { opacity: 0 }); tl.fromTo(eng.el, { opacity: 0 }, { opacity: 1, duration: 0.15, immediateRender: false }, A(63.75));
+      tl.fromTo(px, { v: 0.02 }, { v: 0.93, duration: 2.35, ease: "power1.inOut", immediateRender: false, onUpdate: () => at(px.v) }, A(63.75));
+      // "the one over the Andes stopped partway up" (65.3 – 67.3)
+      const S0 = [RX + 0.5 * RW, RY + 0.38 * RH], stopper = C4.S("g", { opacity: 0 }, an);
+      WG.draw(stopper, [{ rect: [S0[0] - 34, S0[1] - 34, 68, 20, 3], fill: P.red }, { d: `M${S0[0] - 24},${S0[1] - 14} L${S0[0] - 24},${S0[1] + 12} M${S0[0] + 24},${S0[1] - 14} L${S0[0] + 24},${S0[1] + 12}`, stroke: P.red, sw: 7 }]);
+      tl.fromTo(stopper, { opacity: 0, y: -34 }, { opacity: 1, y: 0, duration: 0.3, ease: "bounce.out", immediateRender: false }, A(65.95));
+      eng.wobble(tl, A(66.1), 0.6, { px: 3, deg: 2, fps: 12 });
+      const over = C4.S("path", { d: `M${S0[0] + 14},${S0[1] - 50} L${RX + 0.6 * RW},${RY + 0.06 * RH} L${RX + 0.82 * RW},${RY + 0.4 * RH}`, fill: "none", stroke: P.ink2, "stroke-width": 6, "stroke-dasharray": "4 17", "stroke-linecap": "round", opacity: 0 }, an);
+      tl.fromTo(over, { opacity: 0 }, { opacity: 0.8, duration: 0.3, ease: "none" }, A(65.35));          // the way over that was never finished
+      const stop = Kit.stamp(st, "STOPPED PARTWAY", { x: 1590, y: 470, size: 50, rotate: -5, color: "#C03F27" }); stop.in(tl, A(66.3));
+      WG.push(tl, an, A(63.2), 5.0, { scale: 1.035, svgOrigin: `${S0[0]} ${S0[1]}`, ease: "sine.inOut" });
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4c-loans"] = tl;
+    })();
+  </script>
+</template>

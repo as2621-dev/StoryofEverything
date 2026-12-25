@@ -1,0 +1,73 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c6a-split" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c6/c6.js"></script>
+  <script>
+    (function () {
+      const ID = "c6a-split", S0 = 9.4, DUR = 8.5;
+      // 6a ¶43 (9.78–17.19): split frame. Left: Peru's white guano heap on its rock. Right: Norway's black oil pool under its sea.
+      // Three matching stamps on their words: OFFSHORE · STATE-CONTROLLED · RUNS OUT.
+      const sc = C6.scene(ID, S0, { theme: "navy", date: "NORTH SEA, 23 DECEMBER 1969", active: 4 });
+      const { tl, st, T } = sc; const P = WG.P;
+      st.fadeIn(tl, 0, 0.5);
+
+      // right half: a cold sea in section (sky strip, surface, seabed, oil pool)
+      const bg = WG.group(st, { layer: "map" });
+      WG.draw(bg, [
+        { rect: [980, 150, 900, 170, 4], fill: "#8C99A4" },
+        { d: "M980,312 C1180,302 1400,322 1620,312 C1740,306 1820,316 1880,312 L1880,340 L980,340Z", fill: "#2E4659" },
+        { d: "M980,560 C1200,548 1420,570 1660,558 C1760,552 1840,560 1880,558 L1880,760 L980,760Z", fill: "#5E564A" }
+      ]);
+      const pool = C6.S("g", null, bg);
+      WG.draw(pool, [{ ellipse: [1430, 668, 290, 58], fill: P.oil }, { d: "M1250,654 C1360,640 1500,638 1620,652", stroke: P.oilSheen, sw: 4, flat: true }]);
+      tl.fromTo(bg, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out", immediateRender: true }, T(9.75));
+      const der = WG.derrick(st, { x: 1430, y: 200, size: 200, state: "solid" });
+      der.place(tl, T(9.9), { from: "right", dist: 40 });
+
+      // divider: a torn paper strip down the middle
+      const div = C6.cut(st, { x: 960, y: 0 }, [{ d: "M-5,140 L5,140 L7,420 L3,700 L6,840 L-6,840 L-3,700 L-7,420Z", fill: P.ivory }]);
+      div.place(tl, T(9.6), { from: "top", dist: 30, rot: 0 });
+
+      // left half: the heap on its rock
+      const heap = WG.heap(st, { x: 480, y: 700, size: 700, ground: "rock" });
+      heap.place(tl, T(9.75), { from: "left", dist: 50 });
+      heap.gleam(tl, T(11.1), 2.4);
+
+      const lPe = WG.label(st.top, [480, 800], "PERU", { anchor: "middle", size: 44, haloColor: "sea" });
+      lPe.in(tl, T(11.1));
+      const lNo = WG.label(st.top, [1430, 800], "NORWAY", { anchor: "middle", size: 44, haloColor: "sea" });
+      lNo.in(tl, T(9.9));
+
+      // the three matching labels
+      function stampAt(x, text, t) {
+        const s = Kit.stamp(st, text, { x, y: 905, size: 44, rotate: -3, color: P.goldBright });
+        const ink = s.el.querySelector(".kit-stamp-ink");
+        if (ink) { ink.style.letterSpacing = "0.16em"; ink.style.padding = "14px 26px 12px 32px"; ink.style.borderWidth = "4px"; }
+        s.in(tl, t); return s;
+      }
+      stampAt(420, "OFFSHORE", T(12.4));
+      stampAt(960, "STATE-CONTROLLED", T(13.7));
+      stampAt(1500, "RUNS OUT", T(16.6));
+      // "run out": the heap loses layers and the pool shrinks
+      heap.shrink(tl, T(16.6), 0.7, { to: 5 });
+      tl.fromTo(pool, { scale: 1 }, { scale: 0.55, svgOrigin: "1430 668", duration: 0.7, ease: "power2.inOut", immediateRender: false }, T(16.6));
+      // life between beats
+      WG.push(tl, WG.world(st), T(13.9), 2.6, { scale: 1.02 });
+      C6.finish(sc, ID, DUR);
+    })();
+  </script>
+</template>

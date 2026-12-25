@@ -1,0 +1,63 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s04-reveal" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c3/c3.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="s04-reveal"]');
+      const tl = gsap.timeline({ paused: true });
+      const S0 = 29.6, SCENE_DUR = 10.35;
+      const w = (t) => Math.max(0, +(t - S0).toFixed(3));
+      const st = Kit.stage(root, { theme: "navy", date: "PERU", reasons: WG.reasons, active: 1, channel: "STORY OF EVERYTHING" });
+      const bd = null;
+      const P = WG.P, C = C3, dark = true;
+      st.fadeIn(tl, 0, 0.5);
+      // 3a THE REVEAL (v9, owner note 3a-2). "What looked like snow" 30.2–30.9: the islands gleam. "a mountain of bird droppings"
+      // 31.6–33.2: the white peak fills the frame and birds rise off it. "And it was full of nitrogen" 33.7–35.5: N tokens burst out
+      // of every layer. "Guano." 36.18: the word lands on the peak and holds through the pause.
+      const heap = WG.heap(st, { x: 960, y: 1150, size: 1900, parent: st.svg, seed: 5 });
+      heap.el.setAttribute("opacity", "0");
+      const isl = WG.islands(st, { x: 960, y: 880, size: 1400, state: "mystery", seed: 11 });
+      isl.gleam(tl, w(30.0), 2.0, 0.9);
+      isl.moveTo(tl, w(29.8), { scale: isl.scale * 1.05, y: 900 }, 2.6, "sine.inOut");
+      tl.fromTo(heap.el, { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power1.inOut", immediateRender: false }, w(31.6));
+      C.fadeOut(tl, w(31.65), isl.el, 0.4);
+      const f = WG.flock(st, { x: 960, y: 640, size: 1500, flyers: 44, flyColor: "bird", seed: 17 });
+      f.fly(tl, w(32.45), 7.2);
+
+      // full of nitrogen: N tokens in the layers, lowest first; the ones under the word leave as it lands
+      const edge = [[250, 640, 1290], [370, 520, 1400], [490, 440, 1490], [610, 365, 1560], [730, 290, 1630], [850, 215, 1700]];
+      let n = 0; const toks = [];
+      edge.forEach(([y, a, b], r) => { const c = Math.max(3, Math.round((b - a) / 215)); for (let i = 0; i < c; i++) toks.push([a + 85 + (b - a - 170) * (i + 0.5 * (r % 2 ? 0.7 : 0.3)) / (c - 0.5) + (Kit.hash2(r, i) - 0.5) * 34, y + (Kit.hash2(i, r + 9) - 0.5) * 34]); });
+      const order = toks.map((p, i) => [p, i]).sort((p, q) => (q[0][1] + 160 * Kit.hash2(q[1], 3)) - (p[0][1] + 160 * Kit.hash2(p[1], 3)));
+      order.forEach(([p], i) => {
+        const o = WG.nToken(st, { x: p[0], y: p[1], size: 96 }), t = 33.72 + i * (1.42 / order.length);
+        tl.fromTo(o.body, { opacity: 0, scale: 0.2, svgOrigin: "0 0" }, { opacity: 1, scale: 1, svgOrigin: "0 0", duration: 0.26, ease: "back.out(2.2)" }, w(t));
+        if (p[1] > 400 && p[1] < 790 && p[0] > 420 && p[0] < 1500) tl.fromTo(o.wob, { opacity: 1, scale: 1, svgOrigin: "0 0" }, { opacity: 0, scale: 0.3, svgOrigin: "0 0", duration: 0.16, ease: "power2.in", immediateRender: false }, w(36.02));
+      });
+      C.lbl(st, 960, 990, "N = NITROGEN", w(35.1), tl, { size: 46, weight: 700, color: P.ink, haloColor: P.chalk, haloWidth: 12 });
+
+      const stamp = Kit.stamp(st, "GUANO", { x: 960, y: 600, size: 250, color: "#C03F27", rotate: -4 });
+      stamp.in(tl, w(36.16));
+      heap.gleam(tl, w(36.8), 2.4);
+      WG.push(tl, WG.world(st), w(36.4), 3.3, { scale: 1.04, origin: "50% 52%", svgOrigin: "960 560" });
+
+      tl.to({}, { duration: 0.01 }, SCENE_DUR - 0.01);
+      window.__timelines["s04-reveal"] = WARP("s04-reveal", tl);
+    })();
+  </script>
+</template>

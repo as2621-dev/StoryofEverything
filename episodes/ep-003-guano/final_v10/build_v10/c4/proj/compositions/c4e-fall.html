@@ -1,0 +1,58 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4e-fall" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="c4e-fall"]');
+      const tl = gsap.timeline({ paused: true });
+      const T0 = 68.1, LEN = 7.6, P = WG.P;
+      const A = (t) => Math.max(0, +(t - T0).toFixed(3));
+      // 4b, paragraph 23 (v9): the white mountain shrinks; exports fall from about 575,000 to under 350,000 tons in four years (1869–1873).
+      const st = Kit.stage(root, { theme: "navy", date: "PERU, 1869", reasons: WG.reasons, active: 2, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 0, 0.5);
+      const N = { color: P.inkLight, halo: false, anchor: "middle", weight: 700 };
+      const isl = WG.islands(st, { x: 600, y: 850, size: 1060, state: "revealed", flyColor: "flyer" });
+      Kit.enter(tl, C4.lab(st, [600, 960], "THE CHINCHA ISLANDS", N).el, A(68.6), "fadeUp");
+      isl.fly(tl, A(69.0), 6.6);
+      isl.strip(tl, A(69.3), 0.7, { to: 4 }); isl.strip(tl, A(70.0), 0.7, { to: 3 }); isl.strip(tl, A(72.95), 0.9, { to: 2 });
+      // two bars on one scale: 575 and 350 thousand tons
+      const BY = 850, H = (k) => k * 0.92, xs = [1345, 1645];
+      const base = C4.shell(st.top, 1495, BY, 1); WG.draw(base.art, [{ rect: [-310, 0, 620, 12, 2], fill: P.ivory }]); base.place(tl, A(70.6), { from: "right", dur: 0.35 });
+      Kit.enter(tl, C4.lab(st, [1495, 215], "GUANO EXPORTS, TONS", Object.assign({}, N, { size: 38 })).el, A(70.7), "fadeUp");
+      const col = (x, h, t) => { const b = C4.shell(st.top, x, BY, 1); WG.draw(b.art, [{ rect: [-115, -h, 230, h, 3], fill: P.chalk }, { d: [0.2, 0.4, 0.6, 0.8].map((q, i) => `M-110,${-h * q} C-40,${-h * q - 8} 40,${-h * q + 8} 110,${-h * q}`).join(" "), stroke: P.gold, sw: 2.5, flat: true, opacity: 0.6 }]);
+        tl.fromTo(b.wob, { scaleY: 0, svgOrigin: "0 0" }, { scaleY: 1, svgOrigin: "0 0", duration: 0.45, ease: "power2.out", immediateRender: true }, t); return b; };
+      col(xs[0], H(575), A(70.95)); Kit.enter(tl, C4.lab(st, [xs[0], 930], "1869", Object.assign({}, N, { size: 44 })).el, A(70.95), "fadeUp");
+      Kit.enter(tl, C4.lab(st, [xs[0], BY - H(575) - 26], "≈575,000", Object.assign({}, N, { size: 40 })).el, A(71.3), "fadeUp");
+      Kit.enter(tl, C4.lab(st, [xs[1], 930], "1873", Object.assign({}, N, { size: 44 })).el, A(71.45), "fadeUp");
+      Kit.setDate(tl, A(71.45), "PERU, 1869–1873", st);
+      // the second bar starts as tall as the first and falls on "fell" (72.95); what is gone stays as a red outline
+      const cid = "c4efall", cp = C4.S("clipPath", { id: cid }, st.top), cr = C4.S("rect", { x: xs[1] - 130, y: BY - H(575) - 10, width: 260, height: H(575) + 14 }, cp);
+      const wrap = C4.S("g", { "clip-path": `url(#${cid})` }, st.top), b2 = C4.shell(wrap, xs[1], BY, 1), px = { h: H(575) };
+      WG.draw(b2.art, [{ rect: [-115, -H(575), 230, H(575), 3], fill: P.chalk }]);
+      tl.fromTo(b2.wob, { scaleY: 0, svgOrigin: "0 0" }, { scaleY: 1, svgOrigin: "0 0", duration: 0.45, ease: "power2.out", immediateRender: true }, A(71.6));
+      tl.fromTo(px, { h: H(575) }, { h: H(350), duration: 0.8, ease: "power2.inOut", immediateRender: false, onUpdate: () => { cr.setAttribute("y", (BY - px.h).toFixed(1)); cr.setAttribute("height", (px.h + 4).toFixed(1)); } }, A(72.85));
+      const lost = C4.S("rect", { x: xs[1] - 113, y: BY - H(575), width: 226, height: H(225) - 6, rx: 3, fill: "none", stroke: P.coral, "stroke-width": 5, "stroke-dasharray": "14 10", opacity: 0 }, st.top);
+      tl.fromTo(lost, { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "none" }, A(73.0));
+      Kit.enter(tl, C4.lab(st, [xs[1], BY - H(350) + 60], "<350,000", { color: P.ink, halo: false, anchor: "middle", weight: 700, size: 36 }).el, A(73.5), "fadeUp");
+      const third = Kit.label(st.top, [xs[1], BY - H(462) + 14], "over ⅓", { font: "serif", size: 50, weight: 700, color: P.coral, halo: false, anchor: "middle" });
+      Kit.enter(tl, third.el, A(73.95), "pop");
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4e-fall"] = WARP("c4e-fall", tl);
+    })();
+  </script>
+</template>

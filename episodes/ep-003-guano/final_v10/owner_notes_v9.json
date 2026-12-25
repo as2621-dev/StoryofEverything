@@ -1,0 +1,14 @@
+[
+ {
+  "shot": "3a-4",
+  "n": 14,
+  "tc": "3:06.2",
+  "status": "done",
+  "text": "I think from here we should remove the Earth air section. There's no need to mention the nitrogen and the air at this point, right? We will save it for later. ",
+  "reply": "The air part is gone from here. It now comes in chapter 5, when Crookes names the air as the way out.",
+  "next": [
+   "3a-4",
+   "5a-2"
+  ]
+ }
+]

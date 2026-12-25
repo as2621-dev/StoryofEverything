@@ -1,0 +1,177 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s1-mob" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/shared/c1.js"></script>
+  <script>
+    (function () {
+      // c1 · 1a-1, part 2 (host at 5.5, 6.0 s): Birmingham, 1795. Seen through the pin: a bread riot at a bakery, then the camera
+      // tilts up and the price of a loaf doubles above it. Words (chapter time): hungry crowds rioted 5.76–7.4, after bad
+      // harvests 7.60–8.9, nearly doubled 8.90–9.5, the price of bread 9.72–10.6. Fire, torches and placards are illustration (F122).
+      const OFF = 5.5, LEN = 6.0, T = (t) => t - OFF;
+      const root = document.querySelector('[data-composition-id="s1-mob"]');
+      const tl = gsap.timeline({ paused: true });
+      const P = WG.P, S = C1.S, f2 = C1.f2, hash = Kit.hash2;
+      const st = Kit.stage(root, { theme: "navy", date: "BIRMINGHAM, 1795", reasons: WG.reasons, active: -1, channel: "STORY OF EVERYTHING" });
+      // through the pin: the scene opens inside the growing red dot of s1-map (same centre, same ease)
+      tl.fromTo(st.el, { clipPath: "circle(0px at 960px 575px)" }, { clipPath: "circle(950px at 960px 575px)", duration: 0.62, ease: "power3.in" }, 0);
+      tl.to(st.el, { clipPath: "circle(1400px at 960px 575px)", duration: 0.12, ease: "none" }, 0.62);
+      tl.set(st.el, { clipPath: "none" }, 0.76);
+
+      WG.sky(st, { kind: "dusk", horizon: 1010, seed: 3 });
+      const street = WG.group(st, { layer: "map" }), INK = "#231D22";
+
+      // ---------------------------------------------------------------- the town behind
+      const far = WG.group(st, { parent: street }), wins = WG.group(st, { parent: street });
+      const H1 = [[-40, 190, 300], [140, 150, 360], [285, 210, 290], [490, 160, 390], [645, 190, 310], [830, 150, 350], [975, 220, 300]];
+      WG.draw(far, H1.map((h, i) => ({ d: `M${h[0]},860 L${h[0]},${860 - h[2]} L${h[0] + h[1] / 2},${860 - h[2] - 95 - (i % 3) * 18} L${h[0] + h[1]},${860 - h[2]} L${h[0] + h[1]},860Z`, fill: i % 2 ? "#3A3247" : "#453A4E" })));
+      WG.draw(wins, H1.flatMap((h, i) => [0, 1].map((k) => ({ rect: [h[0] + h[1] * (0.24 + 0.38 * k), 860 - h[2] + 34 + 62 * ((i + k) % 2), 24, 34, 2], fill: (i + k) % 3 ? "#6B5560" : "#E3A25A", flat: true }))));
+      WG.draw(street, [
+        { d: "M-60,846 C500,838 1300,852 1990,842 L1990,1700 L-60,1700Z", fill: "#54463F" },
+        { d: "M-60,884 C500,876 1300,890 1990,880", stroke: "#3E332F", sw: 4, flat: true }
+      ]);
+
+      // ---------------------------------------------------------------- the bakery (no lettering: shelves of loaves, an oven, a loaf sign, flour)
+      const bk = WG.group(st, { parent: street }); bk.setAttribute("transform", "translate(1500,852)");
+      const chimney = C1.smoke(bk, 188, -738, 6, 210, 5, { color: "#8D8390", alpha: 0.5, r0: 12, r1: 34, drift: 70 });
+      WG.draw(bk, [
+        { rect: [150, -722, 76, 150], fill: "#8A4B38" }, { rect: [141, -736, 94, 18, 3], fill: "#6E3B2C" },
+        { d: "M-330,-432 L-222,-612 L222,-612 L330,-432Z", fill: "#5B4339" },
+        { d: "M-250,-566 L250,-566 M-280,-520 L280,-520 M-306,-474 L306,-474", stroke: "#45322B", sw: 5, flat: true },
+        { rect: [-285, -440, 570, 440], fill: "#CBB08A" },
+        { d: "M-285,-434 L285,-434 M-278,-434 L-278,-280 M278,-434 L278,-280 M0,-434 L0,-280 M-278,-290 L-200,-434 M278,-290 L200,-434", stroke: "#5A3F28", sw: 13, flat: true },
+        { rect: [-176, -412, 96, 104, 3], fill: INK }, { rect: [-168, -404, 80, 88, 2], fill: "#EBC07A", flat: true }, { d: "M-128,-404 L-128,-316 M-168,-360 L-88,-360", stroke: INK, sw: 5, flat: true },
+        { rect: [80, -412, 96, 104, 3], fill: INK }, { rect: [88, -404, 80, 88, 2], fill: "#5D5561", flat: true }, { d: "M128,-404 L128,-316 M88,-360 L168,-360", stroke: INK, sw: 5, flat: true },
+        { rect: [-285, -262, 570, 262], fill: "#3F564F" }, { rect: [-270, -50, 322, 42, 3], fill: "#324740", flat: true },
+        // the window: three shelves
+        { rect: [-268, -230, 318, 176, 4], fill: INK }, { rect: [-258, -220, 298, 156, 2], fill: "#F3CB80", flat: true },
+        // the open door and the oven behind it
+        { rect: [92, -214, 132, 214, 3], fill: INK }, { rect: [102, -204, 112, 204], fill: "#33231A", flat: true },
+        { d: "M104,0 L104,-104 C104,-168 212,-168 212,-104 L212,0Z", fill: "#9A5238" },
+        { d: "M106,-60 L132,-60 M184,-60 L210,-60 M108,-100 L130,-104 M186,-104 L208,-100 M128,-140 L140,-122 M188,-140 L176,-122 M158,-152 L158,-130", stroke: "#74382A", sw: 3.5, flat: true },
+        { d: "M130,-44 L130,-86 C130,-126 186,-126 186,-86 L186,-44Z", fill: "#E8893A", name: "mouth" }, { d: "M142,-44 L142,-70 C142,-98 174,-98 174,-70 L174,-44Z", fill: "#FBD98A", flat: true, name: "core" },
+        { d: "M224,-212 L256,-196 L256,2 L224,0Z", fill: "#6A4528" }
+      ]);
+      const shelves = WG.group(st, { parent: bk }); shelves.setAttribute("filter", Kit.filter(shelves, "piece"));
+      const loafAt = (parent, x, y, s) => { const q = C1.slot(parent, x, y, s); WG.draw(q.g, C1.flat([
+        { d: "M-40,14 C-46,-18 -22,-36 0,-36 C22,-36 46,-18 40,14 C26,19 -26,19 -40,14Z", fill: P.loaf }, { d: "M-30,-12 C-22,-28 22,-28 30,-12 C16,-21 -16,-21 -30,-12Z", fill: P.loafLight },
+        { d: "M-20,-4 L-10,-20 M-2,-2 L8,-20 M16,-2 L24,-16", stroke: P.loafDark, sw: 4 }])); return q; };
+      const loaves = [];
+      [-172, -120, -68].forEach((y, r) => { WG.draw(shelves, [{ rect: [-258, y, 298, 7], fill: "#7A5233", flat: true }]); for (let i = 0; i < 5; i++) loaves.push(loafAt(shelves, -230 + i * 60.5, y - 9, 0.56)); });
+      WG.draw(bk, [{ d: "M-184,-222 L-184,-62 M-109,-222 L-109,-62 M-34,-222 L-34,-62", stroke: INK, sw: 6, flat: true },
+        { d: "M-306,-238 L-288,-286 L288,-286 L306,-238Z", fill: "#6B4A35" }, { d: "M-297,-262 L297,-262", stroke: "#4F3527", sw: 4, flat: true }]);
+      // the sign: a big loaf on a board, hanging from an iron arm
+      WG.draw(bk, [{ d: "M-285,-338 L-436,-338 M-285,-300 L-372,-338", stroke: "#1E1A1D", sw: 9 }]);
+      const sign = C1.slot(bk, -372, -338, 1);
+      WG.draw(sign.g, [{ d: "M-44,0 L-44,34 M44,0 L44,34", stroke: "#1E1A1D", sw: 5, flat: true }, { rect: [-78, 30, 156, 112, 16], fill: "#EBDDB8" }, { rect: [-68, 40, 136, 92, 12], stroke: "#7A5233", sw: 4, flat: true }]);
+      loafAt(sign.g, 0, 96, 1.32);
+      [[272, -44, 92], [322, -40, 84], [296, -106, 80]].forEach((q) => WG.sack(st, { parent: bk, x: q[0], y: q[1], size: q[2] }));
+
+      // broken glass
+      const crack = WG.group(st, { parent: bk });
+      WG.draw(crack, [{ d: "M-176,-168 L-150,-182 L-128,-160 L-104,-176 L-92,-146 L-66,-140 L-88,-122 L-78,-96 L-112,-106 L-134,-84 L-142,-112 L-178,-116 L-156,-138Z", fill: "#2A1C16" },
+        { d: "M-176,-168 L-214,-204 M-104,-176 L-84,-214 M-66,-140 L-14,-150 M-78,-96 L-40,-70 M-134,-84 L-150,-66 M-178,-116 L-236,-104", stroke: "#F4F0E6", sw: 3.5, flat: true }]);
+      const crack2 = WG.group(st, { parent: bk }); WG.draw(crack2, [{ d: "M112,-384 L132,-372 L150,-386 L148,-352 L160,-336 L132,-338 L114,-326 L118,-352 L100,-362Z", fill: "#1B1619" }]);
+      const shards = []; for (let i = 0; i < 12; i++) { const q = C1.slot(bk, -120, -136, 1); WG.draw(q.g, C1.flat([{ d: `M0,-${9 + 9 * hash(4, i)} L${8 + 8 * hash(5, i)},6 L-7,8Z`, fill: "#E6EEEA" }])); shards.push(q); }
+      const roofFire = C1.fire(bk, 70, -276, 250, 230, 77), roofSmoke = C1.smoke(bk, 70, -470, 8, 420, 9, { color: "#221E2B", alpha: 0.55, r0: 26, r1: 92, drift: 150 });
+
+      // ---------------------------------------------------------------- the mob: three ranks, a bonfire between them
+      const D = ["#332D29", "#403731", "#2B2622", "#4A3E38"], A = ["#8A4638", "#5F6B70", "#7E6A48", "#6A604F"];
+      const rank = (list, y, s, seed) => { const g = WG.group(st, { parent: street }); g.setAttribute("filter", Kit.filter(g, "piece"));
+        return list.map((r, i) => { const q = C1.rioter(g, r[0], y + 10 * hash(seed, i), s * (0.95 + 0.1 * hash(seed + 1, i)), Object.assign({ prop: r[1], seed: seed * 20 + i, color: D[(i + seed) % 4], accent: A[(i * 3 + seed) % 4], hat: ["cap", "tri", null][(i + seed) % 3] }, r[2] || {})); q.i = i; return q; }); };
+      const fsmoke = C1.smoke(street, 318, 640, 9, 560, 3, { color: "#262230", alpha: 0.5, r0: 30, r1: 100, drift: 170 });
+      const back = rank([[60, "torch"], [178, "fist"], [300, "board", { text: "BREAD" }], [432, "fork"], [548, "torch"], [668, "fist"], [786, "fork"], [902, "torch"], [1012, "fist"]], 862, 1.72, 1);
+      const mid = rank([[-14, "club"], [128, "torch"], [505, "fist", { woman: true }], [648, "board", { text: "BREAD!" }], [806, "fork"], [952, "torch"], [1108, "club"]], 912, 2.24, 2);
+      const fireG = WG.group(st, { parent: street });
+      const bon = C1.fire(fireG, 318, 946, 270, 340, 12, [[-0.36, 0.46, 0.5], [0.36, 0.46, 0.56], [-0.18, 0.56, 0.8], [0.2, 0.54, 0.86], [0, 0.6, 1]]);
+      WG.draw(fireG, [{ d: "M190,952 L436,914 M204,912 L444,956 M236,966 L402,962", stroke: "#3B271B", sw: 22 }, { d: "M192,950 L434,912 M206,914 L440,954", stroke: "#6A4528", sw: 7, flat: true }]);
+      const sparks = C1.embers(fireG, 318, 760, 26, 190, 470, 6);
+      const front = rank([[70, "fist"], [590, "torch"], [800, "loaf", { woman: true }], [1010, "fist"]], 1040, 2.95, 3);
+
+      // things thrown at the shop: [from, to, start, end, arc height]
+      const stone = (i) => { const q = C1.slot(street, 0, 0, 1); WG.draw(q.g, [{ d: "M-13,4 L-9,-10 L5,-13 L14,-2 L8,11 L-6,12Z", fill: "#8E877C" }]); q.wrap.setAttribute("opacity", 0); return q; };
+      const st1 = stone(0), st2 = stone(1), brand = C1.slot(street, 0, 0, 1); WG.draw(brand.g, [{ d: "M-34,0 L30,0", stroke: "#7E5836", sw: 9 }]); const bf = C1.flame(brand.g, 34, 4, 34, 62, 91); brand.wrap.setAttribute("opacity", 0);
+      const THROWS = [[st1, [880, 610], [1384, 716], 6.5, 6.98, 120, 500], [st2, [760, 640], [1628, 500], 6.95, 7.5, 150, 700], [brand, [1010, 600], [1570, 566], 7.15, 7.78, 190, 620]];
+
+      // firelight over the street (moves with it)
+      const glow = document.createElement("div");
+      Object.assign(glow.style, { position: "absolute", left: "0", top: "0", width: "1920px", height: "1500px", pointerEvents: "none", background: "radial-gradient(ellipse 640px 470px at 318px 800px, rgba(255,150,60,0.42), rgba(255,130,50,0.14) 55%, rgba(255,120,40,0) 100%)" });
+      const glow2 = glow.cloneNode(); glow2.style.background = "radial-gradient(ellipse 520px 400px at 1560px 520px, rgba(255,150,60,0.46), rgba(255,130,50,0.14) 55%, rgba(255,120,40,0) 100%)";
+      st.el.insertBefore(glow, st.layer); st.el.insertBefore(glow2, st.layer);
+
+      const drv = { t: 0 }, cl = (v) => Math.max(0, Math.min(1, v));
+      function render() {
+        const t = drv.t + OFF, on9 = Math.floor(t * 9) / 9;
+        back.forEach((q, i) => q.set(t, 34 * cl((t - 5.5) / 3))); mid.forEach((q, i) => q.set(t, 60 * cl((t - 5.5) / 2.6) * (0.7 + 0.3 * hash(8, i)))); front.forEach((q, i) => q.set(t, 46 * cl((t - 5.5) / 3)));
+        bon.set(t, 1); sparks.set(t, 1); fsmoke.set(t, 1); chimney.set(t, 1);
+        const rf = cl((t - 7.8) / 1.5); roofFire.set(t + 3, rf); roofSmoke.set(t, cl((t - 7.9) / 1.2));
+        glow.style.opacity = f2(0.8 + 0.2 * hash(30, Math.floor(t * 10))); glow2.style.opacity = f2(rf * (0.8 + 0.2 * hash(31, Math.floor(t * 10))));
+        sign.g.setAttribute("transform", "rotate(" + f2(Math.sin(t * 3.1) * 5) + ")");
+        THROWS.forEach((q) => { const k = (t - q[3]) / (q[4] - q[3]); q[0].wrap.setAttribute("opacity", k > 0 && k < 1 ? 1 : 0); if (k <= 0 || k >= 1) return;
+          q[0].wrap.setAttribute("transform", "translate(" + f2(q[1][0] + (q[2][0] - q[1][0]) * k) + "," + f2(q[1][1] + (q[2][1] - q[1][1]) * k - 4 * q[5] * k * (1 - k)) + ") rotate(" + f2(q[6] * k) + ")"); });
+        bf.set(t, 1);
+        crack.setAttribute("opacity", t >= 6.98 ? 1 : 0); crack2.setAttribute("opacity", t >= 7.5 ? 1 : 0);
+        shards.forEach((q, i) => { const k = t - 6.98; q.wrap.setAttribute("opacity", k > 0 && k < 0.95 ? 1 : 0); if (k <= 0) return; const a = -2.9 + 2.6 * hash(9, i), v = 190 + 260 * hash(10, i);
+          q.g.setAttribute("transform", "translate(" + f2(Math.cos(a) * v * k) + "," + f2(Math.min(132, Math.sin(a) * v * k + 520 * k * k)) + ") rotate(" + f2(500 * k * (hash(11, i) - 0.5)) + ")"); });
+        [5, 6, 7].forEach((n, i) => { const k = t - 7.0 - i * 0.05, L = loaves[n + 1]; if (k <= 0) { L.g.setAttribute("transform", ""); return; } L.g.setAttribute("transform", "translate(" + f2((i - 1) * 70 * Math.min(k, 0.6)) + "," + f2(Math.min(190, 640 * k * k)) + ") rotate(" + f2(Math.min(k, 0.6) * 220 * (i - 1)) + ")"); });
+      }
+      tl.fromTo(drv, { t: 0 }, { t: LEN, duration: LEN, ease: "none", onUpdate: render }, 0);
+      render();
+
+      // the camera: a slow push at the bakery, then a tilt up to clear sky for the price
+      const lens = [street, glow, glow2];
+      WG.push(tl, street, 0, 2.7, { scale: 1.06, svgOrigin: "1150 760", ease: "sine.out" });
+      tl.fromTo(lens, { y: 0 }, { y: 352, duration: 0.85, ease: "power2.inOut", immediateRender: false }, T(8.05));
+
+      // ---------------------------------------------------------------- the price of a loaf
+      const X0 = 350, Y0 = 122, BASE = Y0 + 470, card = WG.group(st), ci = WG.group(st, { parent: card });
+      WG.draw(ci, [{ rect: [X0, Y0, 1220, 592, 6], fill: P.ivory, filter: "cut" }, { d: `M${X0 + 366},${Y0 + 44} L${X0 + 366},${Y0 + 548}`, stroke: "#CFC4A8", sw: 4, flat: true }]);
+      const stalk = (dead) => { const g = WG.group(st, { parent: ci }); return [-70, 0, 70].map((dx, i) => { const q = C1.slot(g, X0 + 186 + dx, BASE, i === 1 ? 2.5 : 2.1); q.wrap.setAttribute("filter", Kit.filter(g, "piece"));
+        WG.draw(q.g, C1.flat(WG.icons.wheat().map((p) => { const o = Object.assign({}, p); if (dead) { if (o.fill) o.fill = o.fill === P.leaf ? "#7B7360" : "#9C8C6C"; if (o.stroke) o.stroke = "#7C6B4E"; } o.transform = "translate(0,-44) " + (o.transform || ""); return o; }))); return q; }); };
+      const wheat = stalk(false), dead = stalk(true);
+      WG.draw(ci, [{ text: "BAD HARVESTS", x: X0 + 188, y: Y0 + 540, size: 34, font: "mono", weight: 700, fill: P.ink, tracking: "0.05em" }, { text: "PRICE OF A LOAF", x: X0 + 838, y: Y0 + 78, size: 42, font: "mono", weight: 700, fill: P.ink, tracking: "0.06em" }]);
+      const tl0 = loafAt(ci, X0 + 520, Y0 + 72, 0.95);
+      const XA = X0 + 590, XB = X0 + 960, coin = (x, k) => { const g = WG.group(st, { parent: ci }), y = BASE - 13 - k * 26 , xx = x + (hash(41, k) - 0.5) * 9;
+        WG.draw(g, [{ rect: [xx - 62, y - 13, 124, 26, 10], fill: k % 2 ? "#B4683B" : "#C67D4D" }, { d: `M${xx - 38},${y - 6} L${xx - 38},${y + 7} M${xx},${y - 6} L${xx},${y + 7} M${xx + 38},${y - 6} L${xx + 38},${y + 7}`, stroke: "#85481F", sw: 3, flat: true }]); return g; };
+      for (let k = 0; k < 6; k++) { coin(XA, k); coin(XB, k); }
+      const more = []; for (let k = 6; k < 12; k++) more.push(coin(XB, k));
+      WG.draw(ci, [{ d: `M${X0 + 440},${BASE + 4} L${X0 + 1160},${BASE + 4}`, stroke: P.ink2, sw: 4, flat: true }, { text: "1794", x: XA, y: Y0 + 544, size: 54, fill: P.ink }, { text: "1795", x: XB, y: Y0 + 544, size: 54, fill: P.ink }]);
+      const rise = S("path", { d: `M${XA + 86},${BASE - 150} C${XA + 170},${BASE - 170} ${XA + 200},${BASE - 290} ${XB - 104},${BASE - 306}`, fill: "none", stroke: P.red, "stroke-width": 13, "stroke-linecap": "round" }, ci), RL = rise.getTotalLength();
+      const tip = WG.group(st, { parent: ci }); WG.draw(tip, [{ d: `M${XB - 112},${BASE - 330} L${XB - 72},${BASE - 309} L${XB - 108},${BASE - 280}Z`, fill: P.red }]);
+      const x2 = WG.group(st, { parent: ci }); WG.draw(x2, [{ text: "nearly ×2", x: XA + 92, y: BASE - 296, size: 58, fill: P.red }]);
+
+      tl.fromTo(ci, { opacity: 0 }, { opacity: 1, duration: 0.12, ease: "none" }, T(8.12));
+      tl.fromTo(ci, { y: -70, rotation: -2, svgOrigin: "960 400" }, { y: 0, rotation: 0, svgOrigin: "960 400", duration: 0.55, ease: "back.out(1.2)" }, T(8.12));
+      // "harvests" (8.42): the wheat fails
+      wheat.forEach((q, i) => tl.fromTo(q.g, { rotation: 0, svgOrigin: "0 0" }, { rotation: [-26, 24, 30][i], svgOrigin: "0 0", duration: 0.6, ease: "power2.in", immediateRender: false }, T(8.44) + i * 0.05));
+      dead.forEach((q, i) => tl.fromTo(q.g, { rotation: 0, svgOrigin: "0 0" }, { rotation: [-26, 24, 30][i], svgOrigin: "0 0", duration: 0.6, ease: "power2.in" }, T(8.44) + i * 0.05));
+      tl.fromTo(dead.map((q) => q.wrap), { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "none" }, T(8.55));
+      tl.fromTo(wheat.map((q) => q.wrap), { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "none", immediateRender: false }, T(8.95));
+      // "nearly doubled the price of bread" (8.90 – 10.04): six more coins, one by one, and the line climbs with them
+      more.forEach((g, i) => { const t = T(8.9) + i * 0.17; tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: 0.06, ease: "none" }, t); tl.fromTo(g, { y: -54 }, { y: 0, duration: 0.2, ease: "power2.in" }, t); });
+      tl.fromTo(rise, { opacity: 0 }, { opacity: 1, duration: 0.05, ease: "none" }, T(8.97));
+      tl.fromTo(rise, { strokeDasharray: RL, strokeDashoffset: RL }, { strokeDashoffset: 0, duration: 1.0, ease: "power1.inOut" }, T(8.95));
+      tl.fromTo(tip, { opacity: 0, scale: 0.4, svgOrigin: `${XB - 100} ${BASE - 308}` }, { opacity: 1, scale: 1, svgOrigin: `${XB - 100} ${BASE - 308}`, duration: 0.2, ease: "back.out(2)" }, T(9.85));
+      tl.fromTo(x2, { opacity: 0, scale: 0.6, svgOrigin: `${XA + 92} ${BASE - 310}` }, { opacity: 1, scale: 1, svgOrigin: `${XA + 92} ${BASE - 310}`, duration: 0.3, ease: "back.out(1.8)" }, T(9.75));
+      // "bread" (10.04)
+      tl.fromTo(tl0.g, { scale: 1, svgOrigin: "0 0" }, { scale: 1.3, svgOrigin: "0 0", duration: 0.18, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, T(10.04));
+      Kit.exit(tl, T(10.95), ci, { style: "lift", dur: 0.4 });
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["s1-mob"] = WARP("s1-mob", tl);
+    })();
+  </script>
+</template>

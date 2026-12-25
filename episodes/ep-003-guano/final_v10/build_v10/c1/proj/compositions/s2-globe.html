@@ -1,0 +1,102 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="s2-globe" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/warp.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/shared/art.js"></script>
+  <script src="assets/shared/c1.js"></script>
+  <script>
+    (function () {
+      // c1 · 1a-3 (host at 37.3, 15.1 s): today's eight billion against Malthus's one; "where did he go wrong?"; and the answer lies halfway
+      // across the world: a question mark leaves England and rides the globe to three white specks off Peru (owner's note on v8).
+      const OFF = 37.3, LEN = 52.4 - OFF, T = (t) => t - OFF;
+      const root = document.querySelector('[data-composition-id="s2-globe"]');
+      const tl = gsap.timeline({ paused: true });
+      const P = WG.P, S = C1.S;
+      const st = Kit.stage(root, { theme: "cream", date: "TODAY", reasons: WG.reasons, active: -1, channel: "STORY OF EVERYTHING" });
+      st.fadeIn(tl, 0, 0.4);
+      const cl = (v) => Math.max(0, Math.min(1, v)), E = (n) => gsap.parseEase(n), eI = E("power2.inOut"), eS = E("sine.inOut");
+
+      // the paper globe. It stands left beside the counting, comes to the middle for the question, then turns to Peru and fills the frame.
+      const ENG = [-1.9, 52.6], ROCKS = [-82.0, -14.3];
+      const globe = Kit.globe(st.svg, { rotate: [-20, -30, 0], radius: 372, center: [560, 580], land: "50m" });
+      globe.proj.clipExtent([[-60, -60], [1980, 1140]]);
+      // the zoom ends exactly on the framing of s3's flat map (14 degrees of latitude over 1000 px, centred 76 W 12 S)
+      const REND = 1000 / (14 * Math.PI / 180), Z0 = 49.75, Z1 = 51.95, M0 = 43.55, M1 = 44.75, F0 = 46.65, F1 = 49.15;
+      const lerp = (a, b, k) => a + (b - a) * k, path = d3.geoInterpolate(ENG, ROCKS);
+      const C0 = [-20, -30], C1r = [4, -40], fly = d3.geoInterpolate([-C1r[0], -C1r[1]], [-76, -12]);
+      function rotAt(t) {
+        if (t < M0) { const k = (t - 37.3) / (M0 - 37.3); return [C0[0] + 62 * eS(cl(k)), C0[1] + 6 * k, 0]; }                    // the whole earth turns while it feeds eight billion
+        if (t < F0) { const k = eI(cl((t - M0) / (M1 - M0))), a = [C0[0] + 62, C0[1] + 6]; return [lerp(a[0], C1r[0], k), lerp(a[1], C1r[1], k), 0]; }
+        const c = fly(eI(cl((t - F0 - 0.1) / (F1 - F0)))); return [-c[0], -c[1], 0];
+      }
+
+      // the route and the question mark that rides it
+      const over = WG.group(st, { layer: "map" });
+      const trail = S("path", { fill: "none", stroke: P.red, "stroke-width": 8, "stroke-linecap": "round", "stroke-dasharray": "2 19" }, over);
+      const rocks = WG.group(st, { parent: over }), ring = WG.group(st, { parent: rocks }), specks = WG.group(st, { parent: rocks });
+      WG.draw(ring, [{ circle: [0, 0, 34], stroke: P.goldDeep, sw: 5, flat: true }]);
+      WG.draw(specks, [[-17, 4, 10], [4, 1, 8], [20, 5, 6]].map((c) => ({ circle: c, fill: P.chalk, stroke: P.goldDeep, sw: 2 })));
+      const token = C1.slot(over, 0, 0, 1), tk = WG.group(st, { parent: token.g });
+      WG.draw(tk, [{ d: "M-20,-40 L0,0 L20,-40Z", fill: P.red }, { circle: [0, -106, 78], fill: P.red }, { circle: [0, -106, 65], stroke: P.ivory, sw: 4, flat: true }, { text: "?", x: 0, y: -64, size: 124, weight: 700, fill: P.ivory }]);
+
+      const drv = { t: 0 }, line = d3.geoPath(globe.proj);
+      tl.fromTo(drv, { t: 0 }, { t: LEN, duration: LEN, ease: "none", onUpdate: draw }, 0);
+      function draw() {
+        const t = drv.t + OFF, m = eI(cl((t - M0) / (M1 - M0))), z = eI(cl((t - Z0) / (Z1 - Z0)));
+        const R = lerp(372, 430, m) * Math.pow(REND / 430, z);
+        globe.proj.scale(R).translate([lerp(560, 960, m), lerp(580, 560, m) + (540 - 560) * z]);
+        globe.setRotate(rotAt(t));
+        const k = eI(cl((t - F0) / (F1 - F0))), at = path(k), q = globe.project(at), a = globe.project(ENG);
+        trail.setAttribute("d", k > 0.002 ? line({ type: "LineString", coordinates: d3.range(0, 1.0001, 0.04).map((v) => path(v * k)) }) || "" : "");
+        const hop = Math.sin(Math.PI * k) * 46 + (t > 45.4 && t < F0 ? Math.abs(Math.sin((t - 45.4) * 5.2)) * 9 : 0);
+        token.wrap.setAttribute("transform", `translate(${q[0].toFixed(2)},${(q[1] - hop).toFixed(2)})`);
+        const r = globe.project(ROCKS), s = 0.9 + 1.4 * z;
+        rocks.setAttribute("transform", `translate(${r[0].toFixed(2)},${r[1].toFixed(2)}) scale(${s.toFixed(3)})`);
+      }
+      draw();
+      tl.fromTo(globe.g, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: "back.out(1.2)" }, T(37.45));
+
+      // ---------------------------------------------------------------- today against his day: one figure = one billion people
+      const cToday = WG.card(st, { x: 1120, y: 176, w: 660, eyebrow: "Today", big: "over *8 billion*" });
+      const c1800 = WG.card(st, { x: 1120, y: 632, w: 660, eyebrow: "In his day", big: "about 1 billion", bigColor: "ink" });
+      const now = WG.group(st), then = WG.group(st), f8 = [];
+      now.setAttribute("filter", Kit.filter(now, "piece")); then.setAttribute("filter", Kit.filter(then, "piece"));
+      for (let i = 0; i < 8; i++) f8.push(C1.fig(now, 1174 + i * 79, 548, 1.12, {}));
+      const f1 = C1.fig(then, 1174, 1004, 1.12, {});
+      cToday.in(tl, T(38.72), "place");                                                                                          // "more than eight billion"
+      f8.forEach((q, i) => { const t = T(i ? 40.27 + i * 0.1 : 39.45);                                                           // "about eight times": eight, one by one
+        tl.fromTo(q.wrap, { opacity: 0 }, { opacity: 1, duration: 0.05, ease: "none" }, t); tl.fromTo(q.g, { y: -44 }, { y: 0, duration: 0.3, ease: "back.out(1.6)" }, t); });
+      c1800.in(tl, T(41.75), "place");                                                                                           // "as many as in his day"
+      tl.fromTo(f1.wrap, { opacity: 0 }, { opacity: 1, duration: 0.05, ease: "none" }, T(42.33)); tl.fromTo(f1.g, { y: -44 }, { y: 0, duration: 0.3, ease: "back.out(1.6)" }, T(42.33));
+      Kit.exit(tl, T(43.45), [cToday.el, now, c1800.el, then], { style: "lift", stagger: 0.03, dur: 0.4 });
+
+      // "so where did he go wrong?" (43.89 – 45.21): the question stands on England
+      tl.fromTo(tk, { opacity: 0 }, { opacity: 1, duration: 0.08, ease: "none" }, T(44.82));
+      tl.fromTo(tk, { scale: 0.2, svgOrigin: "0 0" }, { scale: 1, svgOrigin: "0 0", duration: 0.45, ease: "back.out(1.7)" }, T(44.82));
+      Kit.setDate(tl, T(48.5), "THE PACIFIC");
+      // "a chalky white substance" (49.35 – 50.35): the question gives way to three white specks
+      tl.to(tk, { opacity: 0, scale: 0.3, svgOrigin: "0 0", duration: 0.25, ease: "power2.in" }, T(49.3));
+      tl.to(trail, { opacity: 0, duration: 0.5, ease: "power1.in" }, T(50.0));
+      tl.fromTo(specks, { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, T(49.45));
+      tl.fromTo(ring, { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, T(49.45));
+      [49.45, 50.2].forEach((t, i) => tl.fromTo(ring, { scale: 0.5, svgOrigin: "0 0" }, { scale: 1.15, svgOrigin: "0 0", duration: 0.7, ease: "power2.out", immediateRender: !i }, T(t)));
+      tl.to(ring, { opacity: 0, duration: 0.4, ease: "power1.in" }, T(51.1));
+      // "piled high" (51.33): one unbroken zoom to the coast; s3 fades in on the same framing
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["s2-globe"] = WARP("s2-globe", tl);
+    })();
+  </script>
+</template>

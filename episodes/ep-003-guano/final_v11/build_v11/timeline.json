@@ -1,0 +1,434 @@
+[
+ {
+  "section": "1a",
+  "text": "England, 1798. Three years ago, in towns like Birmingham, hungry crowds rioted, after bad harvests nearly doubled the price of bread. Now a country curate named Thomas Malthus publishes a book. Its argument is simple, and grim.",
+  "start": 0.5,
+  "end": 19.809,
+  "take": "v10-2",
+  "index": 0,
+  "wpm": 115
+ },
+ {
+  "section": "1a",
+  "text": "People multiply: one, two, four, eight. Food only adds up: one, two, three, four. Sooner or later, there would be more mouths than bread.",
+  "start": 20.769,
+  "end": 36.613,
+  "take": "v10-2",
+  "index": 1,
+  "wpm": 91
+ },
+ {
+  "section": "1a",
+  "text": "Clearly, he was wrong. Today the earth feeds more than eight billion people, about eight times as many as in his day. So where did he go wrong? Part of the answer can be found halfway across the world: a chalky white substance, piled high on three pale rocks off the coast of Peru. It made Peru rich. And that same white treasure drove Peru to bankruptcy.",
+  "start": 37.483,
+  "end": 62.116,
+  "take": "v10-2",
+  "index": 2,
+  "wpm": 163
+ },
+ {
+  "section": "1b",
+  "text": "What was piled on those three rocks? How could a substance that helped the world's farms bankrupt the country that owned it? And when the rocks ran bare, how did the world escape Malthus's trap?",
+  "start": 64.116,
+  "end": 76.146,
+  "take": "v10-2",
+  "index": 3,
+  "wpm": 175
+ },
+ {
+  "section": "1b",
+  "text": "This story has five chapters. The hungry soil. The mountain. The warning. The air. And the other treasure.",
+  "start": 77.016,
+  "end": 86.326,
+  "take": "v10-2",
+  "index": 4,
+  "wpm": 116
+ },
+ {
+  "section": "2a",
+  "text": "Chapter one, the hungry soil.",
+  "start": 89.567,
+  "end": 92.333,
+  "take": "v11-1",
+  "index": 5,
+  "wpm": 108
+ },
+ {
+  "section": "2a",
+  "text": "Crops need nitrogen to grow, and every harvest carries some of it out of the field.",
+  "start": 93.264,
+  "end": 97.958,
+  "take": "v10-2",
+  "index": 6,
+  "wpm": 205
+ },
+ {
+  "section": "2a",
+  "text": "So farmers rested their fields, spread farm manure, and planted clover, which puts nitrogen back into the dirt. It helped. But slowly.",
+  "start": 98.538,
+  "end": 107.615,
+  "take": "v10-2",
+  "index": 7,
+  "wpm": 145
+ },
+ {
+  "section": "2b",
+  "text": "Then the mouths multiplied. In 1801, England and Wales counted almost nine million people. Fifty years later, nearly eighteen million. Double.",
+  "start": 109.215,
+  "end": 120.513,
+  "take": "v10-2",
+  "index": 8,
+  "wpm": 112
+ },
+ {
+  "section": "2b",
+  "text": "And the land was wearing out. By the 1820s, European newspapers reported men digging up the battlefield of Waterloo, selling the bones of soldiers and horses as fertiliser.",
+  "start": 121.473,
+  "end": 132.009,
+  "take": "v10-2",
+  "index": 9,
+  "wpm": 159
+ },
+ {
+  "section": "2b",
+  "text": "Farmers needed something far richer in nitrogen. They found it half a world away, on three desert rocks off Peru. In 1609, a writer said that from far off, the white heaps on islands like these looked \"like the peaks of snowy mountains.\" They weren't snow.",
+  "start": 132.699,
+  "end": 150.625,
+  "take": "v10-2",
+  "index": 10,
+  "wpm": 154
+ },
+ {
+  "section": "3a",
+  "text": "Chapter two, the mountain.",
+  "start": 153.833,
+  "end": 155.825,
+  "take": "v11-1",
+  "index": 11,
+  "wpm": 120
+ },
+ {
+  "section": "3a",
+  "text": "Off the coast of Peru, it almost never rains. Yet the cold current beside it swarms with small silver fish called anchoveta.",
+  "start": 156.707,
+  "end": 165.233,
+  "take": "v10-2",
+  "index": 12,
+  "wpm": 155
+ },
+ {
+  "section": "3a",
+  "text": "Millions of seabirds eat those fish: cormorants, boobies, pelicans. Century after century, they return to the same small islands. Almost anywhere else, rain would wash away what they leave behind. Here, it dries in place and piles up. What looked like snow was a mountain of bird droppings, and it was full of nitrogen. Guano.",
+  "start": 166.173,
+  "end": 195.515,
+  "take": "v10-2",
+  "index": 13,
+  "wpm": 112
+ },
+ {
+  "section": "3a",
+  "text": "On the Chincha Islands, in places, the heaps grew as tall as a fifteen-storey building. Andean farmers had used guano long before Europe knew of it. Weight for weight, it carried twenty to thirty times the nitrogen of farm manure.",
+  "start": 197.515,
+  "end": 213.624,
+  "take": "v10-2",
+  "index": 14,
+  "wpm": 149
+ },
+ {
+  "section": "3a",
+  "text": "In 1802, a European visitor collected a sample and took it home. Yet for more than thirty years, the mountain sat there, waiting for a buyer.",
+  "start": 214.464,
+  "end": 224.32,
+  "take": "v10-2",
+  "index": 15,
+  "wpm": 158
+ },
+ {
+  "section": "3b",
+  "text": "In 1840, a Peruvian leased the Chincha Islands and shipped a cargo to England. It worked. In one farm trial, a few sacks of guano grew more turnips than a cartload of farm manure more than a hundred times heavier. By 1851, more than two hundred thousand tons arrived in England in a single year.",
+  "start": 226.32,
+  "end": 248.21,
+  "take": "v10-3",
+  "index": 16,
+  "wpm": 151
+ },
+ {
+  "section": "3b",
+  "text": "By 1853, more than a hundred sailing ships waited at anchor off the Chinchas at once.",
+  "start": 249.13,
+  "end": 254.385,
+  "take": "v10-2",
+  "index": 17,
+  "wpm": 183
+ },
+ {
+  "section": "3b",
+  "text": "Peru's plan looked effortless. The state owned the guano. Foreign merchant houses lent it cash up front, then shipped and sold the guano as its agents. Peru kept about two thirds of the profits. In 1846, guano paid for less than one tenth of Peru's national budget. Fifteen years later, it paid for almost eighty percent. A government was living on bird droppings.",
+  "start": 255.325,
+  "end": 281.445,
+  "take": "v10-2",
+  "index": 18,
+  "wpm": 145
+ },
+ {
+  "section": "3b",
+  "text": "The British agents grew rich too. One partner rebuilt a great country house. As a rhyme of the day put it, they made their money \"selling the turds of foreign birds.\"",
+  "start": 282.375,
+  "end": 293.36,
+  "take": "v10-2",
+  "index": 19,
+  "wpm": 169
+ },
+ {
+  "section": "3b",
+  "text": "The money poured into Lima. The question was what Peru would do with it.",
+  "start": 294.36,
+  "end": 299.717,
+  "take": "v10-2",
+  "index": 20,
+  "wpm": 157
+ },
+ {
+  "section": "4a",
+  "text": "Chapter three, the warning.",
+  "start": 302.933,
+  "end": 304.821,
+  "take": "v11-1",
+  "index": 21,
+  "wpm": 127
+ },
+ {
+  "section": "4a",
+  "text": "Some of the money did real good. In 1854, Peru ended slavery and dropped a tax that only Indigenous people had to pay. Guano money paid off the slave owners.",
+  "start": 305.733,
+  "end": 316.852,
+  "take": "v10-2",
+  "index": 22,
+  "wpm": 162
+ },
+ {
+  "section": "4a",
+  "text": "But much of it went into the state itself. Between 1850 and 1870, it grew roughly eight- to tenfold. Lima's rich families filled their houses with imported luxuries, while millions went to pay off old claims against the treasury—some of them fraudulent. One historian compared guano-age Peru to an oil emirate.",
+  "start": 317.762,
+  "end": 338.717,
+  "take": "v10-2",
+  "index": 23,
+  "wpm": 146
+ },
+ {
+  "section": "4a",
+  "text": "In 1860, a Peruvian named Manuel Pardo did the sums. The best guano would last perhaps ten or twelve years. \"This cannot be eternal,\" he wrote. His advice: turn it into something lasting, before it ran out.",
+  "start": 339.717,
+  "end": 354.981,
+  "take": "v10-2",
+  "index": 24,
+  "wpm": 145
+ },
+ {
+  "section": "4b",
+  "text": "Peru tried, on borrowed money. Around 1870, it raised two loans in London worth more than thirty million pounds, pledged against guano still on the rocks. The money went into railways. The one over the Andes stopped partway up.",
+  "start": 356.581,
+  "end": 371.269,
+  "take": "v10-2",
+  "index": 25,
+  "wpm": 159
+ },
+ {
+  "section": "4b",
+  "text": "And the white mountain was vanishing. In four years, guano exports fell by more than a third.",
+  "start": 372.169,
+  "end": 378.18,
+  "take": "v10-2",
+  "index": 26,
+  "wpm": 170
+ },
+ {
+  "section": "4c",
+  "text": "By 1872, nearly all the guano income went on interest. That year, Pardo himself became president. He cut spending and raised taxes. It was too late. In 1876, Peru defaulted.",
+  "start": 379.78,
+  "end": 392.848,
+  "take": "v10-2",
+  "index": 27,
+  "wpm": 138
+ },
+ {
+  "section": "4c",
+  "text": "What had taken centuries to pile up was dug out in about thirty years.",
+  "start": 394.848,
+  "end": 399.009,
+  "take": "v10-2",
+  "index": 28,
+  "wpm": 202
+ },
+ {
+  "section": "4c",
+  "text": "Europe's farms still needed nitrogen, so buyers turned to nitrate from the Atacama Desert. In 1879, Chile went to war with Peru and Bolivia, largely over those desert fields. Chile won, and became the world's new nitrogen supplier. But for how long?",
+  "start": 401.009,
+  "end": 417.399,
+  "take": "v10-2",
+  "index": 29,
+  "wpm": 154
+ },
+ {
+  "section": "5a",
+  "text": "Chapter four, the air.",
+  "start": 420.633,
+  "end": 422.599,
+  "take": "v11-1",
+  "index": 30,
+  "wpm": 122
+ },
+ {
+  "section": "5a",
+  "text": "Bristol, England, 1898. A century after Malthus's book, Sir William Crookes gives the British Association a warning. \"England and all civilised nations,\" he says, \"stand in deadly peril of not having enough to eat.\"",
+  "start": 423.497,
+  "end": 437.002,
+  "take": "v10-2",
+  "index": 31,
+  "wpm": 151
+ },
+ {
+  "section": "5a",
+  "text": "Chile's desert nitrate, he calculates, will run out in twenty to thirty years. By his sums, the world's wheat fields can keep up with bread-eaters only until 1931. He sees one way out: the air. Almost four fifths of it is nitrogen, but locked in tight chemical pairs that most crops cannot use. \"It is the chemist,\" he says, \"who must come to the rescue.\"",
+  "start": 438.002,
+  "end": 460.335,
+  "take": "v10-2",
+  "index": 32,
+  "wpm": 175
+ },
+ {
+  "section": "5b",
+  "text": "Eleven years later, one did. In July 1909, the chemist Fritz Haber showed visitors from the chemical firm BASF a machine on a laboratory bench. It pulled nitrogen out of thin air and turned it into ammonia, a form crops can use.",
+  "start": 461.935,
+  "end": 478.721,
+  "take": "v10-2",
+  "index": 33,
+  "wpm": 150
+ },
+ {
+  "section": "5b",
+  "text": "Crookes had given the world until 1931. The answer arrived with twenty-two years to spare. By 1913, BASF's Carl Bosch had turned it into a factory.",
+  "start": 480.721,
+  "end": 492.67,
+  "take": "v10-2",
+  "index": 34,
+  "wpm": 131
+ },
+ {
+  "section": "5b",
+  "text": "Today, about half of everyone alive is fed by nitrogen pulled from the air. Nitrogen no longer had to be dug from islands or deserts. Malthus's trap has not closed.",
+  "start": 493.36,
+  "end": 504.822,
+  "take": "v10-2",
+  "index": 35,
+  "wpm": 157
+ },
+ {
+  "section": "5b",
+  "text": "Could it have gone another way for Peru? Sixty years after Haber's machine, another country struck a treasure of its own.",
+  "start": 506.822,
+  "end": 514.488,
+  "take": "v10-2",
+  "index": 36,
+  "wpm": 164
+ },
+ {
+  "section": "6a",
+  "text": "Chapter five, the other treasure.",
+  "start": 517.7,
+  "end": 520.041,
+  "take": "v11-1",
+  "index": 37,
+  "wpm": 128
+ },
+ {
+  "section": "6a",
+  "text": "Two days before Christmas, 1969. The oil company Phillips sends word to the government of Norway: it has struck oil beneath the North Sea.",
+  "start": 520.843,
+  "end": 530.075,
+  "take": "v10-2",
+  "index": 38,
+  "wpm": 156
+ },
+ {
+  "section": "6a",
+  "text": "Norway's treasure mirrored Peru's. It lay offshore. The state controlled it. And one day, it would run out.",
+  "start": 530.615,
+  "end": 538.327,
+  "take": "v10-2",
+  "index": 39,
+  "wpm": 140
+ },
+ {
+  "section": "6a",
+  "text": "At first, Norway took Peru's road, spending the oil money as it came in. Then, in 1986, oil prices collapsed. As one Norwegian economist put it, \"we were caught with our pants down.\"",
+  "start": 539.027,
+  "end": 552.059,
+  "take": "v10-2",
+  "index": 40,
+  "wpm": 152
+ },
+ {
+  "section": "6a",
+  "text": "The difference was what Norway did next.",
+  "start": 552.779,
+  "end": 555.367,
+  "take": "v10-2",
+  "index": 41,
+  "wpm": 162
+ },
+ {
+  "section": "6b",
+  "text": "In 1990, Norway passed a law: oil money would go into a fund, invested only abroad.",
+  "start": 556.967,
+  "end": 563.339,
+  "take": "v10-2",
+  "index": 42,
+  "wpm": 151
+ },
+ {
+  "section": "6b",
+  "text": "In 2001 came a second lock. The government may spend only what the fund is expected to earn, about three percent a year today. The treasure itself is not touched. Today that fund holds roughly two point three trillion dollars: about four hundred thousand dollars for every Norwegian.",
+  "start": 564.099,
+  "end": 582.519,
+  "take": "v10-2",
+  "index": 43,
+  "wpm": 156
+ },
+ {
+  "section": "6b",
+  "text": "The match is not quite fair. Norway struck oil as an old, stable democracy, while Peru's boom hit a young republic fresh out of years of civil war. Yet the difference that matters here was a choice. Norway spends what the treasure earns. Peru spent the treasure. Then it mortgaged the rest.",
+  "start": 583.109,
+  "end": 603.635,
+  "take": "v10-2",
+  "index": 44,
+  "wpm": 152
+ },
+ {
+  "section": "6c",
+  "text": "Count what Peru's white gold cost. It left Peru an empty treasury, and a mountain scraped to bare stone.",
+  "start": 606.635,
+  "end": 613.732,
+  "take": "v10-2",
+  "index": 45,
+  "wpm": 161
+ },
+ {
+  "section": "6c",
+  "text": "And the three rocks? In 1909, the year of Haber's machine, Peru posted permanent guards on its guano islands and left the birds alone to breed. Under a busy colony, guano builds back about eight centimetres a year. That is roughly the width of a hand.",
+  "start": 614.422,
+  "end": 631.6,
+  "take": "v10-2",
+  "index": 46,
+  "wpm": 161
+ },
+ {
+  "section": "6c",
+  "text": "\"This cannot be eternal,\" Manuel Pardo warned. Peru spent a centuries-old mountain in thirty years. Yet today, out on Peru's pale rocks, where the colonies hold on, the birds are building it back the way Malthus said food grows: one layer, then two, then three. A hand's width a year.",
+  "start": 632.6,
+  "end": 657.601,
+  "take": "v10-2",
+  "index": 47,
+  "wpm": 120
+ }
+]

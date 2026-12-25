@@ -1,0 +1,1220 @@
+[
+ {
+  "ch": "c1",
+  "t_global": 0.45,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "map of England settles, then pushes in on Birmingham"
+ },
+ {
+  "ch": "c1",
+  "t_global": 5.3,
+  "sfx": "crowd_angry",
+  "file": "crowd_angry_1.mp3",
+  "note": "the riot: angry crowd, under the voice"
+ },
+ {
+  "ch": "c1",
+  "t_global": 5.3,
+  "sfx": "crowd_angry",
+  "file": "crowd_angry_1.mp3",
+  "note": "the riot swells as it starts"
+ },
+ {
+  "ch": "c1",
+  "t_global": 5.7,
+  "sfx": "fire",
+  "file": "fire_1.mp3",
+  "note": "torches"
+ },
+ {
+  "ch": "c1",
+  "t_global": 6.98,
+  "sfx": "glass_smash",
+  "file": "glass_smash_1.mp3",
+  "note": "first stone through the bakery window"
+ },
+ {
+  "ch": "c1",
+  "t_global": 7.5,
+  "sfx": "glass_smash",
+  "file": "glass_smash_1.mp3",
+  "note": "second stone"
+ },
+ {
+  "ch": "c1",
+  "t_global": 7.75,
+  "sfx": "fire",
+  "file": "fire_1.mp3",
+  "note": "the roof burns"
+ },
+ {
+  "ch": "c1",
+  "t_global": 7.78,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "a thrown torch lands on the roof"
+ },
+ {
+  "ch": "c1",
+  "t_global": 8.15,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "bread price card"
+ },
+ {
+  "ch": "c1",
+  "t_global": 8.95,
+  "sfx": "coins",
+  "file": "coins_1.mp3",
+  "note": "the price goes up: three coins, then six"
+ },
+ {
+  "ch": "c1",
+  "t_global": 9.45,
+  "sfx": "coins",
+  "file": "coins_2.mp3",
+  "note": "the price goes up: six coins"
+ },
+ {
+  "ch": "c1",
+  "t_global": 13.95,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "the book comes off the desk"
+ },
+ {
+  "ch": "c1",
+  "t_global": 16.1,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "the book opens"
+ },
+ {
+  "ch": "c1",
+  "t_global": 19.3,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "people row 1"
+ },
+ {
+  "ch": "c1",
+  "t_global": 21.25,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "people row 2"
+ },
+ {
+  "ch": "c1",
+  "t_global": 21.92,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "people row 3"
+ },
+ {
+  "ch": "c1",
+  "t_global": 22.74,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "people row 4"
+ },
+ {
+  "ch": "c1",
+  "t_global": 23.72,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "people row 5"
+ },
+ {
+  "ch": "c1",
+  "t_global": 25.32,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "food row 1"
+ },
+ {
+  "ch": "c1",
+  "t_global": 27.48,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "food row 2"
+ },
+ {
+  "ch": "c1",
+  "t_global": 28.24,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "food row 3"
+ },
+ {
+  "ch": "c1",
+  "t_global": 29.16,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "food row 4"
+ },
+ {
+  "ch": "c1",
+  "t_global": 30.08,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "food row 5"
+ },
+ {
+  "ch": "c1",
+  "t_global": 31.9,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "sixteen people, five loaves"
+ },
+ {
+  "ch": "c1",
+  "t_global": 36.7,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "red cross over the book: he was wrong"
+ },
+ {
+  "ch": "c1",
+  "t_global": 37.45,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "globe placed"
+ },
+ {
+  "ch": "c1",
+  "t_global": 38.75,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "over 8 billion card"
+ },
+ {
+  "ch": "c1",
+  "t_global": 46.65,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "the question mark travels to Peru"
+ },
+ {
+  "ch": "c1",
+  "t_global": 51.9,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "sea under the three islands"
+ },
+ {
+  "ch": "c1",
+  "t_global": 55.7,
+  "sfx": "coins",
+  "file": "coins_3.mp3",
+  "note": "gold line runs ashore: made Peru rich"
+ },
+ {
+  "ch": "c1",
+  "t_global": 59.44,
+  "sfx": "ui_impact_bass_1",
+  "file": "impact-bass-1.mp3",
+  "note": "DEFAULT · 1876 stamp on the mainland"
+ },
+ {
+  "ch": "c1",
+  "t_global": 67.84,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "IOU pinned on Peru's seal (bankrupt)"
+ },
+ {
+  "ch": "c1",
+  "t_global": 70.64,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "caps lift off: the rocks run bare"
+ },
+ {
+  "ch": "c1",
+  "t_global": 76.19,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "five chapter tiles placed"
+ },
+ {
+  "ch": "c2",
+  "t_global": 86.107,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "soil cutout lands on the opening card"
+ },
+ {
+  "ch": "c2",
+  "t_global": 87.367,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "soil cutaway and wheat plant settle (establishing frame)"
+ },
+ {
+  "ch": "c2",
+  "t_global": 88.567,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "N tokens rise through the roots into the stalk"
+ },
+ {
+  "ch": "c2",
+  "t_global": 90.067,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "wooden cart rolls in beside the plant"
+ },
+ {
+  "ch": "c2",
+  "t_global": 90.917,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "cart carries the harvest and its N tokens out of the field"
+ },
+ {
+  "ch": "c2",
+  "t_global": 93.767,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "field 1 lights: FALLOW · RESTED A YEAR"
+ },
+ {
+  "ch": "c2",
+  "t_global": 96.067,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "field 2 lights: manure heap placed, one N token"
+ },
+ {
+  "ch": "c2",
+  "t_global": 97.467,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "field 3 lights: clover placed"
+ },
+ {
+  "ch": "c2",
+  "t_global": 99.117,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "clover roots put N tokens back into the soil"
+ },
+ {
+  "ch": "c2",
+  "t_global": 104.067,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "map of England and Wales placed"
+ },
+ {
+  "ch": "c2",
+  "t_global": 105.367,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "first figures land on the map"
+ },
+ {
+  "ch": "c2",
+  "t_global": 110.617,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "the screen splits: 1801 and 1851"
+ },
+ {
+  "ch": "c2",
+  "t_global": 112.017,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "the second nine arrive"
+ },
+ {
+  "ch": "c2",
+  "t_global": 113.967,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "×2 stamp on 'Double'"
+ },
+ {
+  "ch": "c2",
+  "t_global": 119.117,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "newspaper sheet slides in"
+ },
+ {
+  "ch": "c2",
+  "t_global": 122.217,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "Waterloo battlefield map placed"
+ },
+ {
+  "ch": "c2",
+  "t_global": 124.667,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "bones drop into the coarse sack (dull, low; no whoosh)"
+ },
+ {
+  "ch": "c2",
+  "t_global": 128.467,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "N tokens burst out of the unnamed sack"
+ },
+ {
+  "ch": "c2",
+  "t_global": 129.967,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "soft ocean bed as the map pulls out over the Atlantic to Peru"
+ },
+ {
+  "ch": "c2",
+  "t_global": 135.417,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "1609 quote card placed"
+ },
+ {
+  "ch": "c2",
+  "t_global": 143.267,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "quote card lifts off"
+ },
+ {
+  "ch": "c3",
+  "t_global": 147.6,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "dry Peruvian coast, ocean wash under the map"
+ },
+ {
+  "ch": "c3",
+  "t_global": 168.8,
+  "sfx": "storm",
+  "file": "storm_1.mp3",
+  "note": "rain on the left split panel, N tokens wash away"
+ },
+ {
+  "ch": "c3",
+  "t_global": 180.55,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "nitrogen tokens fill the white mountain"
+ },
+ {
+  "ch": "c3",
+  "t_global": 181.3,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "more nitrogen"
+ },
+ {
+  "ch": "c3",
+  "t_global": 182.96,
+  "sfx": "ui_impact_bass_1",
+  "file": "impact-bass-1.mp3",
+  "note": "GUANO lands big on the white peak (the reveal)"
+ },
+ {
+  "ch": "c3",
+  "t_global": 182.96,
+  "sfx": "ui_impact_bass_1",
+  "file": "impact-bass-1.mp3",
+  "note": "weight under the reveal stamp"
+ },
+ {
+  "ch": "c3",
+  "t_global": 183.7,
+  "sfx": "gulls",
+  "file": "gulls_1.mp3",
+  "note": "birds over the peak, through the pause"
+ },
+ {
+  "ch": "c3",
+  "t_global": 188.733,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "15-floor block builds up beside the heap"
+ },
+ {
+  "ch": "c3",
+  "t_global": 191.733,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "terraced field and farmers placed"
+ },
+ {
+  "ch": "c3",
+  "t_global": 195.333,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "manure heap vs guano heap placed"
+ },
+ {
+  "ch": "c3",
+  "t_global": 205.783,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "locked pairs crossed out over the crops"
+ },
+ {
+  "ch": "c3",
+  "t_global": 208.133,
+  "sfx": "ship_creak",
+  "file": "ship_creak_2.mp3",
+  "note": "sample ship rounds Cape Horn to Europe"
+ },
+ {
+  "ch": "c3",
+  "t_global": 222.633,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "cargo ship sails toward England"
+ },
+ {
+  "ch": "c3",
+  "t_global": 224.183,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "first cargo lands in England"
+ },
+ {
+  "ch": "c3",
+  "t_global": 234.733,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "first sack pile lands on the English dock"
+ },
+ {
+  "ch": "c3",
+  "t_global": 240.533,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "fleet at anchor off the Chinchas"
+ },
+ {
+  "ch": "c3",
+  "t_global": 241.933,
+  "sfx": "gulls",
+  "file": "gulls_1.mp3",
+  "note": "birds lift over the white rocks"
+ },
+ {
+  "ch": "c3",
+  "t_global": 251.783,
+  "sfx": "coins",
+  "file": "coins_1.mp3",
+  "note": "bag of cash slides to Peru's seal (before the dark beats)"
+ },
+ {
+  "ch": "c3",
+  "t_global": 256.083,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "three bags of profit: two go to Peru"
+ },
+ {
+  "ch": "c3",
+  "t_global": 265.933,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "budget gauge fills to about 80%"
+ },
+ {
+  "ch": "c3",
+  "t_global": 267.733,
+  "sfx": "gulls",
+  "file": "gulls_1.mp3",
+  "note": "seabirds gather over Lima"
+ },
+ {
+  "ch": "c3",
+  "t_global": 269.933,
+  "sfx": "coins",
+  "file": "coins_2.mp3",
+  "note": "droppings turn to coins"
+ },
+ {
+  "ch": "c3",
+  "t_global": 272.483,
+  "sfx": "coins",
+  "file": "coins_3.mp3",
+  "note": "coins stack up beside each agent"
+ },
+ {
+  "ch": "c3",
+  "t_global": 274.133,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "Tyntesfield tower rises"
+ },
+ {
+  "ch": "c3",
+  "t_global": 282.3,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "Lima skyline placed"
+ },
+ {
+  "ch": "c3",
+  "t_global": 283.35,
+  "sfx": "coins",
+  "file": "coins_1.mp3",
+  "note": "the money pours into Lima"
+ },
+ {
+  "ch": "c3",
+  "t_global": 284.0,
+  "sfx": "coins",
+  "file": "coins_2.mp3",
+  "note": "and piles up"
+ },
+ {
+  "ch": "c3",
+  "t_global": 284.75,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "the question lands on the hoard"
+ },
+ {
+  "ch": "c4",
+  "t_global": 292.267,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "the enslaved, decree 1854"
+ },
+ {
+  "ch": "c4",
+  "t_global": 293.687,
+  "sfx": "chain",
+  "file": "chain_1.mp3",
+  "note": "the chain breaks on 'ended'"
+ },
+ {
+  "ch": "c4",
+  "t_global": 294.567,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "the tax paper"
+ },
+ {
+  "ch": "c4",
+  "t_global": 297.117,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "the tax is crossed out"
+ },
+ {
+  "ch": "c4",
+  "t_global": 298.867,
+  "sfx": "coins",
+  "file": "coins_3.mp3",
+  "note": "coins run from the guano seal to the slave owners"
+ },
+ {
+  "ch": "c4",
+  "t_global": 306.817,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "ministry building grows floor by floor"
+ },
+ {
+  "ch": "c4",
+  "t_global": 311.467,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "IMPORTED crates land on the Lima dock"
+ },
+ {
+  "ch": "c4",
+  "t_global": 317.467,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "claim papers turn red: fraudulent"
+ },
+ {
+  "ch": "c4",
+  "t_global": 324.617,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "Pardo at his desk"
+ },
+ {
+  "ch": "c4",
+  "t_global": 327.217,
+  "sfx": "quill",
+  "file": "quill_1x.mp3",
+  "note": "he does the sums"
+ },
+ {
+  "ch": "c4",
+  "t_global": 329.967,
+  "sfx": "clock_tick",
+  "file": "clock_tick_1.mp3",
+  "note": "hourglass, 10–12 years (bed)"
+ },
+ {
+  "ch": "c4",
+  "t_global": 332.417,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "quote card: This cannot be eternal"
+ },
+ {
+  "ch": "c4",
+  "t_global": 336.817,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "the viaduct goes up, arch by arch"
+ },
+ {
+  "ch": "c4",
+  "t_global": 337.257,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "third arch"
+ },
+ {
+  "ch": "c4",
+  "t_global": 337.697,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "fifth arch"
+ },
+ {
+  "ch": "c4",
+  "t_global": 341.417,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "guano heap placed"
+ },
+ {
+  "ch": "c4",
+  "t_global": 342.117,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "London bank placed"
+ },
+ {
+  "ch": "c4",
+  "t_global": 343.067,
+  "sfx": "coins",
+  "file": "coins_1.mp3",
+  "note": "borrowed money"
+ },
+ {
+  "ch": "c4",
+  "t_global": 345.987,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "first London loan"
+ },
+ {
+  "ch": "c4",
+  "t_global": 346.367,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "second London loan"
+ },
+ {
+  "ch": "c4",
+  "t_global": 347.917,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "over £30 million"
+ },
+ {
+  "ch": "c4",
+  "t_global": 349.567,
+  "sfx": "chain",
+  "file": "chain_2.mp3",
+  "note": "the guano heap is chained up as security"
+ },
+ {
+  "ch": "c4",
+  "t_global": 352.367,
+  "sfx": "coins",
+  "file": "coins_2.mp3",
+  "note": "the money goes into railways"
+ },
+ {
+  "ch": "c4",
+  "t_global": 355.387,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "the barrier drops: stopped"
+ },
+ {
+  "ch": "c4",
+  "t_global": 355.687,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "STOPPED PARTWAY"
+ },
+ {
+  "ch": "c4",
+  "t_global": 358.467,
+  "sfx": "gulls",
+  "file": "gulls_1.mp3",
+  "note": "birds lift off as the islands are stripped (bed)"
+ },
+ {
+  "ch": "c4",
+  "t_global": 362.317,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "the export bar falls"
+ },
+ {
+  "ch": "c4",
+  "t_global": 367.067,
+  "sfx": "coins",
+  "file": "coins_3.mp3",
+  "note": "income streams into the loan contract"
+ },
+ {
+  "ch": "c4",
+  "t_global": 368.937,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "INTEREST DUE"
+ },
+ {
+  "ch": "c4",
+  "t_global": 371.867,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "Pardo, president 1872–1876"
+ },
+ {
+  "ch": "c4",
+  "t_global": 372.867,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "spending cut"
+ },
+ {
+  "ch": "c4",
+  "t_global": 374.067,
+  "sfx": "coins",
+  "file": "coins_1.mp3",
+  "note": "taxes raised"
+ },
+ {
+  "ch": "c4",
+  "t_global": 378.537,
+  "sfx": "ui_impact_bass_1",
+  "file": "impact-bass-1.mp3",
+  "note": "DEFAULT · 1876 lands on the drained gauge"
+ },
+ {
+  "ch": "c4",
+  "t_global": 381.617,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "hourglass card"
+ },
+ {
+  "ch": "c4",
+  "t_global": 384.067,
+  "sfx": "gulls",
+  "file": "gulls_1.mp3",
+  "note": "the birds leave"
+ },
+ {
+  "ch": "c4",
+  "t_global": 384.367,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "the white mountain is dug away"
+ },
+ {
+  "ch": "c4",
+  "t_global": 391.817,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "nitrate sack lands"
+ },
+ {
+  "ch": "c4",
+  "t_global": 395.367,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "1879 war arrows land on the Atacama"
+ },
+ {
+  "ch": "c4",
+  "t_global": 401.017,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "Chilean flag settles on the desert"
+ },
+ {
+  "ch": "c4",
+  "t_global": 405.017,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "hourglass card lands: but for how long?"
+ },
+ {
+  "ch": "c5",
+  "t_global": 408.633,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "lecture hall and gaslights placed"
+ },
+ {
+  "ch": "c5",
+  "t_global": 409.483,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "1898 year card placed"
+ },
+ {
+  "ch": "c5",
+  "t_global": 417.033,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "Crookes quote card lands"
+ },
+ {
+  "ch": "c5",
+  "t_global": 424.233,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "Atacama map sheet placed"
+ },
+ {
+  "ch": "c5",
+  "t_global": 427.833,
+  "sfx": "clock_tick",
+  "file": "clock_tick_1.mp3",
+  "note": "hourglass runs: 20-30 years"
+ },
+ {
+  "ch": "c5",
+  "t_global": 439.333,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "chemist quote card"
+ },
+ {
+  "ch": "c5",
+  "t_global": 446.833,
+  "sfx": "glass_clink",
+  "file": "glass_clink_1.mp3",
+  "note": "glass flask set on the bench"
+ },
+ {
+  "ch": "c5",
+  "t_global": 455.333,
+  "sfx": "hiss",
+  "file": "hiss_1.mp3",
+  "note": "pressure tube pulls nitrogen down"
+ },
+ {
+  "ch": "c5",
+  "t_global": 458.433,
+  "sfx": "glass_clink",
+  "file": "glass_clink_2.mp3",
+  "note": "tokens fill the AMMONIA flask"
+ },
+ {
+  "ch": "c5",
+  "t_global": 474.633,
+  "sfx": "pump",
+  "file": "pump_1.mp3",
+  "note": "factory draws the air in"
+ },
+ {
+  "ch": "c5",
+  "t_global": 485.033,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "Malthus's two rows return"
+ },
+ {
+  "ch": "c5",
+  "t_global": 489.433,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "guano heap placed"
+ },
+ {
+  "ch": "c5",
+  "t_global": 493.733,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "Haber's machine returns under 1909"
+ },
+ {
+  "ch": "c5",
+  "t_global": 495.833,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "derrick turns solid black"
+ },
+ {
+  "ch": "c6",
+  "t_global": 500.3,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "cold North Sea bed under the rig"
+ },
+ {
+  "ch": "c6",
+  "t_global": 500.4,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "map of Norway slides in"
+ },
+ {
+  "ch": "c6",
+  "t_global": 506.7,
+  "sfx": "pump",
+  "file": "pump_1.mp3",
+  "note": "black oil column rises up the drill string"
+ },
+ {
+  "ch": "c6",
+  "t_global": 512.1,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "OFFSHORE"
+ },
+ {
+  "ch": "c6",
+  "t_global": 513.4,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "STATE-CONTROLLED"
+ },
+ {
+  "ch": "c6",
+  "t_global": 516.3,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "RUNS OUT"
+ },
+ {
+  "ch": "c6",
+  "t_global": 518.1,
+  "sfx": "coins",
+  "file": "coins_2.mp3",
+  "note": "coins flow from the rig into the spending column"
+ },
+ {
+  "ch": "c6",
+  "t_global": 528.0,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "Noreng quote card placed"
+ },
+ {
+  "ch": "c6",
+  "t_global": 534.95,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "Petroleum Fund Act book placed"
+ },
+ {
+  "ch": "c6",
+  "t_global": 536.6,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "law card 22 JUNE 1990"
+ },
+ {
+  "ch": "c6",
+  "t_global": 543.1,
+  "sfx": "chain",
+  "file": "chain_1.mp3",
+  "note": "steel padlock clacks shut on the fund gauge"
+ },
+ {
+  "ch": "c6",
+  "t_global": 546.8,
+  "sfx": "coins",
+  "file": "coins_3.mp3",
+  "note": "each year three new coins are earned"
+ },
+ {
+  "ch": "c6",
+  "t_global": 551.7,
+  "sfx": "coins",
+  "file": "coins_1.mp3",
+  "note": "fund fills to the top, 2.3 trillion"
+ },
+ {
+  "ch": "c6",
+  "t_global": 556.0,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "the stack of bills builds up"
+ },
+ {
+  "ch": "c6",
+  "t_global": 560.25,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "the balance tips: not quite fair"
+ },
+ {
+  "ch": "c6",
+  "t_global": 568.0,
+  "sfx": "sword",
+  "file": "sword_1.mp3",
+  "note": "two sabres cross: years of civil war"
+ },
+ {
+  "ch": "c6",
+  "t_global": 572.3,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "the two gauges placed side by side"
+ },
+ {
+  "ch": "c6",
+  "t_global": 577.4,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "IOU slips pinned on Peru's empty gauge"
+ },
+ {
+  "ch": "c6",
+  "t_global": 581.7,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "treasure chest and white heap on the ledger"
+ },
+ {
+  "ch": "c6",
+  "t_global": 584.65,
+  "sfx": "coins",
+  "file": "coins_2.mp3",
+  "note": "the treasury empties"
+ },
+ {
+  "ch": "c6",
+  "t_global": 585.15,
+  "sfx": "coins",
+  "file": "coins_3.mp3",
+  "note": "the last coins"
+ },
+ {
+  "ch": "c6",
+  "t_global": 587.35,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "the mountain is scraped to bare stone"
+ },
+ {
+  "ch": "c6",
+  "t_global": 589.767,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "bare rocks at sea"
+ },
+ {
+  "ch": "c6",
+  "t_global": 598.767,
+  "sfx": "gulls",
+  "file": "gulls_1.mp3",
+  "note": "seabirds return and settle"
+ },
+ {
+  "ch": "c6",
+  "t_global": 601.017,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "island cutaway placed"
+ },
+ {
+  "ch": "c6",
+  "t_global": 604.317,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "ruler laid against the layer"
+ },
+ {
+  "ch": "c6",
+  "t_global": 609.667,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "dusk coda bed, rocks building back"
+ },
+ {
+  "ch": "c6",
+  "t_global": 610.867,
+  "sfx": "gulls",
+  "file": "gulls_1.mp3",
+  "note": "the flock lifts off"
+ },
+ {
+  "ch": "c6",
+  "t_global": 616.367,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "the old mountain goes, layer by layer"
+ },
+ {
+  "ch": "c6",
+  "t_global": 628.317,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "one layer"
+ },
+ {
+  "ch": "c6",
+  "t_global": 629.917,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "two"
+ },
+ {
+  "ch": "c6",
+  "t_global": 631.317,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "three"
+ },
+ {
+  "ch": "turn",
+  "t_global": 85.277,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 146.807,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 289.36,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 408.03,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 499.71,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ }
+]

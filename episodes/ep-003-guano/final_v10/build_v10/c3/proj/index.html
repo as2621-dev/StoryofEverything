@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #192733; }
+      #root { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- White Gold v10, chapter c3: 4387 frames. The v9 scenes on the final one-take narration (final_v10/retime.py). -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="146.2167" data-width="1920" data-height="1080">
+      <div id="s01-coast" data-composition-id="s01-coast" data-composition-src="compositions/s01-coast.html"
+        data-start="0.0000" data-duration="10.6333" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="s02-birds" data-composition-id="s02-birds" data-composition-src="compositions/s02-birds.html"
+        data-start="10.0667" data-duration="13.1000" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 2"></div>
+      <div id="s03-split" data-composition-id="s03-split" data-composition-src="compositions/s03-split.html"
+        data-start="22.6333" data-duration="9.6333" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 3"></div>
+      <div id="s04-reveal" data-composition-id="s04-reveal" data-composition-src="compositions/s04-reveal.html"
+        data-start="31.5333" data-duration="10.6000" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 4"></div>
+      <div id="s05-height" data-composition-id="s05-height" data-composition-src="compositions/s05-height.html"
+        data-start="41.6000" data-duration="17.3000" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5"></div>
+      <div id="s07-voyage" data-composition-id="s07-voyage" data-composition-src="compositions/s07-voyage.html"
+        data-start="58.3000" data-duration="6.0333" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 7"></div>
+      <div id="s08-wait" data-composition-id="s08-wait" data-composition-src="compositions/s08-wait.html"
+        data-start="63.8333" data-duration="7.0667" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 8"></div>
+      <div id="s09-cargo" data-composition-id="s09-cargo" data-composition-src="compositions/s09-cargo.html"
+        data-start="70.3000" data-duration="23.2333" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 9"></div>
+      <div id="s10-fleet" data-composition-id="s10-fleet" data-composition-src="compositions/s10-fleet.html"
+        data-start="93.0000" data-duration="6.5667" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 10"></div>
+      <div id="s11-budget" data-composition-id="s11-budget" data-composition-src="compositions/s11-budget.html"
+        data-start="98.8667" data-duration="40.4000" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 11"></div>
+      <div id="s17-lima" data-composition-id="s17-lima" data-composition-src="compositions/s17-lima.html"
+        data-start="138.1333" data-duration="8.0833" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 17"></div>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
