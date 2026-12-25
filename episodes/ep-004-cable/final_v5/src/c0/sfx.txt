@@ -1,0 +1,69 @@
+# c0: times under '@id' are those of the v4 narration (they go through that scene's clock), under '@new' those of this part
+
+@flight
+flaps 0.12 3.9 4.4 -13
+flaps 3.9 6.2 4.4 -18
+3.98 ui_click_soft -11 the name Brussels lands
+5.5 thud -15 the signpost to Aachen comes up
+6.2 train -6 a steam train runs under the bird dur=7.2
+9.98 stamp -10 8 hours by train
+12.68 stamp -9 2 hours by pigeon
+flaps 12.0 13.9 4.4 -15
+14.1 ui_whoosh_cinematic -9 day turns to night and time slows down
+14.6 wing_slow -3 one single wing beat, very slow dur=6.5
+19.6 glass_clink -13 it arrives in Auckland
+
+@flight2
+22.95 paper_slide -9 a new sheet: over the fields
+flaps 22.95 27.4 4.4 -15
+23.45 thud -16 a pole goes up
+23.87 thud -14 the next pole
+24.3 thud -13 the next pole
+24.35 telegraph_run -11 the wire runs from pole to pole
+25.0 thud -15 the next pole
+25.55 thud -16 the next pole
+26.3 waves -8 the land ends at the sea dur=4.0
+27.35 splash -12 the cable goes over the stern
+27.6 gulls -14 gulls at the ship dur=2.6
+29.75 ui_whoosh_cinematic -8 up out of the sky
+31.05 ui_whoosh_short -8 the wings turn into solar panels
+31.45 radio_ping -13 satellites everywhere
+34.2 ui_riser -13 beams of light climb to the satellites
+36.3 radio_ping -16 more beams
+39.0 thud -9 "It does not": the beams go out
+39.45 ui_whoosh_cinematic -5 the camera falls through the clouds
+40.35 splash -8 into the sea
+40.6 deep_sea -7 deep water dur=7.4
+41.12 ui_impact_bass_1 -10 more than 99%
+42.95 ui_whoosh -13 out to the whole ocean
+45.75 ui_whoosh -13 back down to the cable
+47.95 paper_slide -12 the cut cable
+48.3 ui_click_soft -14 names of the layers
+49.75 paper_slide -8 a garden hose slides in next to it
+50.95 ui_click_soft -11 same thickness
+52.78 paper_slide -11 next page
+54.7 ui_click_soft -11 1850
+flaps 54.8 56.4 4.4 -19
+55.5 paper_slide -8 the picture of today lands
+56.62 ui_whoosh -10 up to the Earth
+57.25 ui_riser -15 the satellites are counted
+58.95 stamp -9 11,000 and more
+60.75 waves -7 the sea rises over everything dur=3.0
+61.0 ui_whoosh -11 down to the sea floor
+
+@roadmap
+65.3 paper_slide -8 five covered cards come up
+65.55 paper_slide -13 the last card
+66.86 ui_pop -10 the numbers one to five
+68.6 paper_slide -11 cover 1 goes up
+flaps 68.75 69.8 4.4 -10
+69.7 paper_slide -11 cover 2 goes up
+69.85 telegraph_tap -7 telegraph
+71.1 paper_slide -11 cover 3 goes up
+71.2 waves -6 the sea dur=1.6
+72.4 paper_slide -11 cover 4 goes up
+72.55 glass_clink -15 glass
+74.0 paper_slide -11 cover 5 goes up
+74.15 radio_ping -11 satellite
+
+@new

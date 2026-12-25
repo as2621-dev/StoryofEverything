@@ -1,0 +1,6 @@
+file 'E:/Youtube/Story of Everything/episodes/ep-004-cable/build_r3/c1/chapter_v4.mp4'
+file 'E:/Youtube/Story of Everything/episodes/ep-004-cable/build_r3/c2/chapter_v3.mp4'
+file 'E:/Youtube/Story of Everything/episodes/ep-004-cable/build_r3/c3/chapter_v3.mp4'
+file 'E:/Youtube/Story of Everything/episodes/ep-004-cable/build_r3/c4/chapter_v3.mp4'
+file 'E:/Youtube/Story of Everything/episodes/ep-004-cable/build_r3/c5/chapter_v3.mp4'
+file 'E:/Youtube/Story of Everything/episodes/ep-004-cable/build_r3/c6/chapter_v3.mp4'

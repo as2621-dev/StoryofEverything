@@ -1,0 +1,595 @@
+[
+ {
+  "t": 0.32,
+  "sfx": "paper_slide",
+  "note": "card 2 opens to the full picture",
+  "gain_db": -8.0
+ },
+ {
+  "t": 0.55,
+  "sfx": "telegraph_run",
+  "note": "pulses on the wire",
+  "gain_db": -10.0
+ },
+ {
+  "t": 0.82,
+  "sfx": "ui_click_soft",
+  "note": "Chapter 2",
+  "gain_db": -12.0
+ },
+ {
+  "t": 1.0,
+  "sfx": "train",
+  "note": "a train passes under the line",
+  "gain_db": -11.0,
+  "dur": 2.86
+ },
+ {
+  "t": 1.62,
+  "sfx": "stamp",
+  "note": "The Telegraph",
+  "gain_db": -10.0
+ },
+ {
+  "t": 3.618,
+  "sfx": "paper_slide",
+  "note": "the room wipes in",
+  "gain_db": -10.0
+ },
+ {
+  "t": 4.96,
+  "sfx": "paper_rustle",
+  "note": "the word Hello",
+  "gain_db": -11.0
+ },
+ {
+  "t": 6.29,
+  "sfx": "ui_pop",
+  "note": "how?",
+  "gain_db": -10.0
+ },
+ {
+  "t": 7.306,
+  "sfx": "ui_whoosh_short",
+  "note": "the table is cleared",
+  "gain_db": -14.0
+ },
+ {
+  "t": 7.9,
+  "sfx": "glass_clink",
+  "note": "the battery lands",
+  "gain_db": -13.0
+ },
+ {
+  "t": 7.93,
+  "sfx": "thud",
+  "note": "on the table",
+  "gain_db": -13.0
+ },
+ {
+  "t": 8.9,
+  "sfx": "thud",
+  "note": "the switch lands",
+  "gain_db": -12.0
+ },
+ {
+  "t": 9.83,
+  "sfx": "ui_whoosh",
+  "note": "out to the whole wire",
+  "gain_db": -10.0
+ },
+ {
+  "t": 11.41,
+  "sfx": "ui_whoosh",
+  "note": "back to the switch",
+  "gain_db": -11.0
+ },
+ {
+  "t": 12.24,
+  "sfx": "key_down",
+  "note": "the switch is pressed",
+  "gain_db": -3.0
+ },
+ {
+  "t": 12.32,
+  "sfx": "spark",
+  "note": "the current starts",
+  "gain_db": -9.0
+ },
+ {
+  "t": 12.42,
+  "sfx": "fridge_hum",
+  "note": "current in the wire",
+  "gain_db": -8.0,
+  "dur": 3.5
+ },
+ {
+  "t": 15.79,
+  "sfx": "key_up",
+  "note": "the switch is let go",
+  "gain_db": -4.0
+ },
+ {
+  "t": 18.261,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "along the wire to the far end",
+  "gain_db": -10.0
+ },
+ {
+  "t": 21.13,
+  "sfx": "ui_click_soft",
+  "note": "iron",
+  "gain_db": -12.0
+ },
+ {
+  "t": 22.93,
+  "sfx": "spark",
+  "note": "the current arrives",
+  "gain_db": -10.0
+ },
+ {
+  "t": 23.03,
+  "sfx": "fridge_hum",
+  "note": "current in the coil",
+  "gain_db": -11.0,
+  "dur": 10.707
+ },
+ {
+  "t": 25.45,
+  "sfx": "ui_click_soft",
+  "note": "magnet",
+  "gain_db": -10.0
+ },
+ {
+  "t": 26.68,
+  "sfx": "key_down",
+  "note": "the arm is pulled down",
+  "gain_db": -2.0
+ },
+ {
+  "t": 27.13,
+  "sfx": "ui_click_soft",
+  "note": "metal arm",
+  "gain_db": -14.0
+ },
+ {
+  "t": 27.63,
+  "sfx": "quill",
+  "note": "the mark on the paper",
+  "gain_db": -13.0,
+  "dur": 4.712
+ },
+ {
+  "t": 28.13,
+  "sfx": "ui_whoosh_short",
+  "note": "closer",
+  "gain_db": -14.0
+ },
+ {
+  "t": 33.587,
+  "sfx": "ui_click_soft",
+  "note": "the current stops",
+  "gain_db": -13.0
+ },
+ {
+  "t": 34.957,
+  "sfx": "ui_click_soft",
+  "note": "spring",
+  "gain_db": -13.0
+ },
+ {
+  "t": 35.137,
+  "sfx": "key_up",
+  "note": "the arm jumps back up",
+  "gain_db": -2.0
+ },
+ {
+  "t": 37.058,
+  "sfx": "paper_slide",
+  "note": "a closer look at the switch",
+  "gain_db": -10.0
+ },
+ {
+  "t": 37.907,
+  "sfx": "key_down",
+  "note": "short press",
+  "gain_db": -3.0
+ },
+ {
+  "t": 38.237,
+  "sfx": "key_up",
+  "note": "let go",
+  "gain_db": -5.0
+ },
+ {
+  "t": 38.487,
+  "sfx": "ui_click_soft",
+  "note": "dot",
+  "gain_db": -14.0
+ },
+ {
+  "t": 39.887,
+  "sfx": "key_down",
+  "note": "long press",
+  "gain_db": -3.0
+ },
+ {
+  "t": 40.637,
+  "sfx": "key_up",
+  "note": "let go",
+  "gain_db": -5.0
+ },
+ {
+  "t": 40.887,
+  "sfx": "ui_click_soft",
+  "note": "dash",
+  "gain_db": -14.0
+ },
+ {
+  "t": 41.587,
+  "sfx": "paper_slide",
+  "note": "the table is cleared",
+  "gain_db": -12.0
+ },
+ {
+  "t": 41.937,
+  "sfx": "ui_click_soft",
+  "note": "a letter",
+  "gain_db": -11.0
+ },
+ {
+  "t": 42.087,
+  "sfx": "ui_click_soft",
+  "note": "a letter",
+  "gain_db": -13.0
+ },
+ {
+  "t": 42.237,
+  "sfx": "ui_click_soft",
+  "note": "a letter",
+  "gain_db": -12.0
+ },
+ {
+  "t": 42.387,
+  "sfx": "ui_click_soft",
+  "note": "a letter",
+  "gain_db": -13.0
+ },
+ {
+  "t": 42.537,
+  "sfx": "ui_click_soft",
+  "note": "a letter",
+  "gain_db": -11.0
+ },
+ {
+  "t": 42.687,
+  "sfx": "ui_click_soft",
+  "note": "a letter",
+  "gain_db": -13.0
+ },
+ {
+  "t": 42.807,
+  "sfx": "ui_click_soft",
+  "note": "a letter",
+  "gain_db": -12.0
+ },
+ {
+  "t": 42.947,
+  "sfx": "ui_click_soft",
+  "note": "a letter",
+  "gain_db": -13.0
+ },
+ {
+  "t": 43.087,
+  "sfx": "ui_click_soft",
+  "note": "a letter",
+  "gain_db": -11.0
+ },
+ {
+  "t": 43.237,
+  "sfx": "ui_click_soft",
+  "note": "a letter",
+  "gain_db": -13.0
+ },
+ {
+  "t": 43.387,
+  "sfx": "ui_click_soft",
+  "note": "a letter",
+  "gain_db": -12.0
+ },
+ {
+  "t": 43.537,
+  "sfx": "ui_click_soft",
+  "note": "the last letter",
+  "gain_db": -13.0
+ },
+ {
+  "t": 44.645,
+  "sfx": "paper_slide",
+  "note": "the map wipes in",
+  "gain_db": -10.0
+ },
+ {
+  "t": 46.053,
+  "sfx": "paper_slide",
+  "note": "portrait of Samuel Morse",
+  "gain_db": -10.0
+ },
+ {
+  "t": 47.853,
+  "sfx": "telegraph_run",
+  "note": "the poles go up from city to city",
+  "gain_db": -15.0
+ },
+ {
+  "t": 48.973,
+  "sfx": "ui_click_soft",
+  "note": "Washington",
+  "gain_db": -13.0
+ },
+ {
+  "t": 49.873,
+  "sfx": "ui_click_soft",
+  "note": "Baltimore",
+  "gain_db": -13.0
+ },
+ {
+  "t": 51.173,
+  "sfx": "stamp",
+  "note": "40 miles",
+  "gain_db": -9.0
+ },
+ {
+  "t": 52.203,
+  "sfx": "paper_slide",
+  "note": "the strip of paper",
+  "gain_db": -9.0
+ },
+ {
+  "t": 52.691,
+  "sfx": "telegraph_run",
+  "note": "the four words are tapped out",
+  "gain_db": -5.0
+ },
+ {
+  "t": 55.406,
+  "sfx": "wing_takeoff",
+  "note": "a pigeon leaves at the same moment",
+  "gain_db": -9.0
+ },
+ {
+  "t": 56.728,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -17.0
+ },
+ {
+  "t": 56.748,
+  "sfx": "ui_click_soft",
+  "note": "about 1 hour",
+  "gain_db": -12.0
+ },
+ {
+  "t": 56.966,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -18.5
+ },
+ {
+  "t": 57.204,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -17.0
+ },
+ {
+  "t": 57.442,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -18.5
+ },
+ {
+  "t": 57.655,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -17.0
+ },
+ {
+  "t": 57.78,
+  "sfx": "telegraph_run",
+  "note": "the words arrive one after the other",
+  "gain_db": -7.0
+ },
+ {
+  "t": 61.493,
+  "sfx": "paper_slide",
+  "note": "the long line of poles",
+  "gain_db": -11.0
+ },
+ {
+  "t": 67.858,
+  "sfx": "ui_whoosh",
+  "note": "closer, to the hut",
+  "gain_db": -12.0
+ },
+ {
+  "t": 68.178,
+  "sfx": "stamp",
+  "note": "relay",
+  "gain_db": -9.0
+ },
+ {
+  "t": 69.158,
+  "sfx": "ui_whoosh_short",
+  "note": "the wall opens",
+  "gain_db": -10.0
+ },
+ {
+  "t": 70.158,
+  "sfx": "ui_click_soft",
+  "note": "magnet",
+  "gain_db": -11.0
+ },
+ {
+  "t": 71.358,
+  "sfx": "ui_click_soft",
+  "note": "switch",
+  "gain_db": -11.0
+ },
+ {
+  "t": 72.478,
+  "sfx": "glass_clink",
+  "note": "fresh battery",
+  "gain_db": -14.0
+ },
+ {
+  "t": 75.668,
+  "sfx": "fridge_hum",
+  "note": "the weak current works the magnet",
+  "gain_db": -14.0,
+  "dur": 3.6
+ },
+ {
+  "t": 77.518,
+  "sfx": "key_down",
+  "note": "the magnet closes the switch",
+  "gain_db": -2.0
+ },
+ {
+  "t": 77.588,
+  "sfx": "spark",
+  "note": "contact",
+  "gain_db": -9.0
+ },
+ {
+  "t": 78.868,
+  "sfx": "spark",
+  "note": "a strong new current",
+  "gain_db": -7.0
+ },
+ {
+  "t": 79.068,
+  "sfx": "fridge_hum",
+  "note": "and it runs on",
+  "gain_db": -7.0,
+  "dur": 2.9
+ },
+ {
+  "t": 81.818,
+  "sfx": "paper_slide",
+  "note": "the whole line",
+  "gain_db": -10.0
+ },
+ {
+  "t": 82.936,
+  "sfx": "telegraph_tap",
+  "note": "relay",
+  "gain_db": -8.0
+ },
+ {
+  "t": 83.636,
+  "sfx": "telegraph_tap",
+  "note": "after relay",
+  "gain_db": -8.0
+ },
+ {
+  "t": 84.336,
+  "sfx": "telegraph_tap",
+  "note": "after relay",
+  "gain_db": -8.0
+ },
+ {
+  "t": 84.986,
+  "sfx": "telegraph_tap",
+  "note": "across the country",
+  "gain_db": -9.0
+ },
+ {
+  "t": 86.46,
+  "sfx": "ui_whoosh",
+  "note": "down to the end of the line",
+  "gain_db": -12.0
+ },
+ {
+  "t": 87.023,
+  "sfx": "waves",
+  "note": "the beach",
+  "gain_db": -7.0,
+  "dur": 7.332
+ },
+ {
+  "t": 87.766,
+  "sfx": "gulls",
+  "note": "gulls",
+  "gain_db": -14.0,
+  "dur": 2.35
+ },
+ {
+  "t": 89.616,
+  "sfx": "splash",
+  "note": "the wire goes under",
+  "gain_db": -12.0
+ },
+ {
+  "t": 91.216,
+  "sfx": "hiss",
+  "note": "the current leaks into the water",
+  "gain_db": -13.0,
+  "dur": 2.891
+ },
+ {
+  "t": 92.116,
+  "sfx": "spark",
+  "note": "a leak",
+  "gain_db": -12.0
+ },
+ {
+  "t": 93.216,
+  "sfx": "spark",
+  "note": "another",
+  "gain_db": -12.0
+ },
+ {
+  "t": 94.206,
+  "sfx": "paper_slide",
+  "note": "the Atlantic",
+  "gain_db": -10.0
+ },
+ {
+  "t": 94.684,
+  "sfx": "waves",
+  "note": "a steamer crosses",
+  "gain_db": -9.0,
+  "dur": 4.46
+ },
+ {
+  "t": 94.946,
+  "sfx": "clock_tick",
+  "note": "the days go by",
+  "gain_db": -9.0,
+  "dur": 3.0
+ },
+ {
+  "t": 97.996,
+  "sfx": "stamp",
+  "note": "10 days",
+  "gain_db": -8.0
+ },
+ {
+  "t": 99.221,
+  "sfx": "paper_slide",
+  "note": "the ship goes",
+  "gain_db": -14.0
+ },
+ {
+  "t": 99.529,
+  "sfx": "spark",
+  "note": "two loose ends",
+  "gain_db": -13.0
+ },
+ {
+  "t": 101.226,
+  "sfx": "ui_pop",
+  "note": "how?",
+  "gain_db": -7.0
+ }
+]

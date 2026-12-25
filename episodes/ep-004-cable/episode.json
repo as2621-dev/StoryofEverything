@@ -1,81 +1,19 @@
 {
  "chapters": [
-  {
-   "id": "c1",
-   "title": "Cold open",
-   "sections": [
-    "1a",
-    "1b"
-   ]
-  },
-  {
-   "id": "c2",
-   "title": "The fault",
-   "sections": [
-    "2a",
-    "2b"
-   ]
-  },
-  {
-   "id": "c3",
-   "title": "The gum",
-   "sections": [
-    "3a",
-    "3b"
-   ]
-  },
-  {
-   "id": "c4",
-   "title": "The ocean",
-   "sections": [
-    "4a",
-    "4b"
-   ]
-  },
-  {
-   "id": "c5",
-   "title": "The ship",
-   "sections": [
-    "5a",
-    "5b"
-   ]
-  },
-  {
-   "id": "c6",
-   "title": "The floor",
-   "sections": [
-    "6a",
-    "6b"
-   ]
-  }
+  {"id": "c0", "title": "The flight", "sections": ["0a", "0b"]},
+  {"id": "c1", "title": "The pigeon", "sections": ["1a"]},
+  {"id": "c2", "title": "The telegraph", "sections": ["2a", "2b"]},
+  {"id": "c3", "title": "The cable", "sections": ["3a", "3b"]},
+  {"id": "c4", "title": "Inside the wire", "sections": ["3c", "3d"]},
+  {"id": "c5", "title": "The glass", "sections": ["4a", "4b"]},
+  {"id": "c6", "title": "The satellite", "sections": ["5a"]},
+  {"id": "c7", "title": "Why the wire", "sections": ["6a", "6b"]}
  ],
- "tabs": {
-  "1a": -1,
-  "1b": -1,
-  "2a": 0,
-  "2b": 0,
-  "3a": 1,
-  "3b": 1,
-  "4a": 2,
-  "4b": 2,
-  "5a": 3,
-  "5b": 3,
-  "6a": 4,
-  "6b": -1
- },
- "moods": {
-  "1a": "curious",
-  "1b": "curious",
-  "2a": "curious",
-  "2b": "dark",
-  "3a": "voyage",
-  "3b": "curious",
-  "4a": "curious",
-  "4b": "voyage",
-  "5a": "voyage",
-  "5b": "dark",
-  "6a": "curious",
-  "6b": "voyage"
- },
- "opening_mood": "curious"
+ "tabs": {"0a": -1, "0b": -1, "1a": 0, "2a": 1, "2b": 1, "3a": 2, "3b": 2, "3c": 2, "3d": 2, "4a": 3, "4b": 3, "5a": 4, "6a": -1, "6b": -1},
+ "moods": {"0a": "curious", "0b": "curious", "1a": "curious", "2a": "curious", "2b": "curious", "3a": "curious", "3b": "voyage", "3c": "curious", "3d": "voyage", "4a": "curious", "4b": "dark", "5a": "curious", "6a": "curious", "6b": "voyage"},
+ "opening_mood": "curious",
+ "music_db": [-12.0, -7.0],
+ "turn_db": -25,
+ "pause_keep": [],
+ "pause_targets": {"chapter": 2.8, "section": 1.4, "paragraph": 1.0, "sentence": 0.9}
 }

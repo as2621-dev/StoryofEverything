@@ -1,0 +1,777 @@
+[
+ {
+  "t": 0.12,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.0
+ },
+ {
+  "t": 0.347,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.5
+ },
+ {
+  "t": 0.575,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.0
+ },
+ {
+  "t": 0.802,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.5
+ },
+ {
+  "t": 1.029,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.0
+ },
+ {
+  "t": 1.256,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.5
+ },
+ {
+  "t": 1.484,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.0
+ },
+ {
+  "t": 1.711,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.5
+ },
+ {
+  "t": 1.938,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.0
+ },
+ {
+  "t": 2.165,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.5
+ },
+ {
+  "t": 2.393,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.0
+ },
+ {
+  "t": 2.62,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.5
+ },
+ {
+  "t": 2.847,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.0
+ },
+ {
+  "t": 3.075,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.5
+ },
+ {
+  "t": 3.302,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.0
+ },
+ {
+  "t": 3.529,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.5
+ },
+ {
+  "t": 3.756,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.0
+ },
+ {
+  "t": 3.9,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -18.0
+ },
+ {
+  "t": 3.98,
+  "sfx": "ui_click_soft",
+  "note": "the name Brussels lands",
+  "gain_db": -11.0
+ },
+ {
+  "t": 4.127,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -19.5
+ },
+ {
+  "t": 4.355,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -18.0
+ },
+ {
+  "t": 4.582,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -19.5
+ },
+ {
+  "t": 4.809,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -18.0
+ },
+ {
+  "t": 5.036,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -19.5
+ },
+ {
+  "t": 5.264,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -18.0
+ },
+ {
+  "t": 5.491,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -19.5
+ },
+ {
+  "t": 5.5,
+  "sfx": "thud",
+  "note": "the signpost to Aachen comes up",
+  "gain_db": -15.0
+ },
+ {
+  "t": 5.718,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -18.0
+ },
+ {
+  "t": 5.945,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -19.5
+ },
+ {
+  "t": 6.173,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -18.0
+ },
+ {
+  "t": 6.2,
+  "sfx": "train",
+  "note": "a steam train runs under the bird",
+  "gain_db": -6.0,
+  "dur": 6.827
+ },
+ {
+  "t": 9.71,
+  "sfx": "stamp",
+  "note": "8 hours by train",
+  "gain_db": -10.0
+ },
+ {
+  "t": 11.63,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 11.857,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 12.085,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 12.31,
+  "sfx": "stamp",
+  "note": "2 hours by pigeon",
+  "gain_db": -9.0
+ },
+ {
+  "t": 12.312,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 12.539,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 12.766,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 12.994,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 13.189,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 13.382,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 13.621,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "day turns to night and time slows down",
+  "gain_db": -9.0
+ },
+ {
+  "t": 14.07,
+  "sfx": "wing_slow",
+  "note": "one single wing beat, very slow",
+  "gain_db": -3.0,
+  "dur": 6.5
+ },
+ {
+  "t": 14.67,
+  "sfx": "light_run",
+  "note": "a line of light leaves London",
+  "gain_db": -18.0
+ },
+ {
+  "t": 19.07,
+  "sfx": "glass_clink",
+  "note": "it arrives in Auckland",
+  "gain_db": -13.0
+ },
+ {
+  "t": 21.465,
+  "sfx": "ui_whoosh",
+  "note": "back to full speed over the fields",
+  "gain_db": -9.0
+ },
+ {
+  "t": 22.055,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 22.246,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 22.438,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 22.629,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 22.686,
+  "sfx": "thud",
+  "note": "a pole goes up",
+  "gain_db": -16.0
+ },
+ {
+  "t": 22.82,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 23.011,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 23.04,
+  "sfx": "thud",
+  "note": "the next pole",
+  "gain_db": -14.0
+ },
+ {
+  "t": 23.234,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 23.461,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 23.47,
+  "sfx": "thud",
+  "note": "the next pole",
+  "gain_db": -13.0
+ },
+ {
+  "t": 23.52,
+  "sfx": "telegraph_run",
+  "note": "the wire runs from pole to pole",
+  "gain_db": -11.0
+ },
+ {
+  "t": 23.688,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 23.915,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 24.143,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 24.17,
+  "sfx": "thud",
+  "note": "the next pole",
+  "gain_db": -15.0
+ },
+ {
+  "t": 24.37,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 24.597,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 24.72,
+  "sfx": "thud",
+  "note": "the next pole",
+  "gain_db": -16.0
+ },
+ {
+  "t": 24.825,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 25.052,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 25.279,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 25.47,
+  "sfx": "waves",
+  "note": "the land ends at the sea",
+  "gain_db": -8.0,
+  "dur": 4.0
+ },
+ {
+  "t": 25.506,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 25.734,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 25.961,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 26.188,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -16.5
+ },
+ {
+  "t": 26.415,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.0
+ },
+ {
+  "t": 26.52,
+  "sfx": "splash",
+  "note": "the cable goes over the stern",
+  "gain_db": -12.0
+ },
+ {
+  "t": 26.77,
+  "sfx": "gulls",
+  "note": "gulls at the ship",
+  "gain_db": -14.0,
+  "dur": 2.6
+ },
+ {
+  "t": 28.92,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "up out of the sky",
+  "gain_db": -8.0
+ },
+ {
+  "t": 30.22,
+  "sfx": "ui_whoosh_short",
+  "note": "the wings turn into solar panels",
+  "gain_db": -8.0
+ },
+ {
+  "t": 30.62,
+  "sfx": "radio_ping",
+  "note": "satellites everywhere",
+  "gain_db": -14.5
+ },
+ {
+  "t": 33.11,
+  "sfx": "ui_riser",
+  "note": "beams of light climb to the satellites",
+  "gain_db": -13.0
+ },
+ {
+  "t": 35.21,
+  "sfx": "radio_ping",
+  "note": "more beams",
+  "gain_db": -17.5
+ },
+ {
+  "t": 37.884,
+  "sfx": "thud",
+  "note": "\"It does not\": the beams go out",
+  "gain_db": -9.0
+ },
+ {
+  "t": 38.293,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "the camera falls through the clouds",
+  "gain_db": -5.0
+ },
+ {
+  "t": 39.18,
+  "sfx": "splash",
+  "note": "into the sea",
+  "gain_db": -8.0
+ },
+ {
+  "t": 39.43,
+  "sfx": "deep_sea",
+  "note": "deep water",
+  "gain_db": -7.0,
+  "dur": 7.364
+ },
+ {
+  "t": 39.95,
+  "sfx": "ui_impact_bass_1",
+  "note": "more than 99%",
+  "gain_db": -10.0
+ },
+ {
+  "t": 41.78,
+  "sfx": "ui_whoosh",
+  "note": "out to the whole ocean",
+  "gain_db": -13.0
+ },
+ {
+  "t": 44.58,
+  "sfx": "ui_whoosh",
+  "note": "back down to the cable",
+  "gain_db": -13.0
+ },
+ {
+  "t": 46.749,
+  "sfx": "paper_slide",
+  "note": "the cut cable",
+  "gain_db": -12.0
+ },
+ {
+  "t": 47.063,
+  "sfx": "ui_click_soft",
+  "note": "names of the layers",
+  "gain_db": -14.0
+ },
+ {
+  "t": 48.49,
+  "sfx": "paper_slide",
+  "note": "a garden hose slides in next to it",
+  "gain_db": -8.0
+ },
+ {
+  "t": 49.636,
+  "sfx": "ui_click_soft",
+  "note": "same thickness",
+  "gain_db": -11.0
+ },
+ {
+  "t": 50.991,
+  "sfx": "paper_slide",
+  "note": "next page",
+  "gain_db": -11.0
+ },
+ {
+  "t": 52.875,
+  "sfx": "ui_click_soft",
+  "note": "1850",
+  "gain_db": -11.0
+ },
+ {
+  "t": 52.975,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -19.0
+ },
+ {
+  "t": 53.202,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -20.5
+ },
+ {
+  "t": 53.43,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -19.0
+ },
+ {
+  "t": 53.657,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -20.5
+ },
+ {
+  "t": 53.675,
+  "sfx": "paper_slide",
+  "note": "the picture of today lands",
+  "gain_db": -8.0
+ },
+ {
+  "t": 53.884,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -19.0
+ },
+ {
+  "t": 53.925,
+  "sfx": "light_run",
+  "note": "light in the cable",
+  "gain_db": -20.0
+ },
+ {
+  "t": 54.111,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -20.5
+ },
+ {
+  "t": 54.339,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -19.0
+ },
+ {
+  "t": 54.566,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -20.5
+ },
+ {
+  "t": 54.777,
+  "sfx": "ui_whoosh",
+  "note": "up to the Earth",
+  "gain_db": -10.0
+ },
+ {
+  "t": 55.243,
+  "sfx": "ui_riser",
+  "note": "the satellites are counted",
+  "gain_db": -15.0
+ },
+ {
+  "t": 56.845,
+  "sfx": "stamp",
+  "note": "11,000 and more",
+  "gain_db": -9.0
+ },
+ {
+  "t": 58.645,
+  "sfx": "waves",
+  "note": "the sea rises over everything",
+  "gain_db": -7.0,
+  "dur": 3.0
+ },
+ {
+  "t": 58.895,
+  "sfx": "ui_whoosh",
+  "note": "down to the sea floor",
+  "gain_db": -11.0
+ },
+ {
+  "t": 60.645,
+  "sfx": "light_run",
+  "note": "the wire under the sea",
+  "gain_db": -18.0
+ },
+ {
+  "t": 62.993,
+  "sfx": "paper_slide",
+  "note": "five covered cards come up",
+  "gain_db": -8.0
+ },
+ {
+  "t": 63.178,
+  "sfx": "paper_slide",
+  "note": "the last card",
+  "gain_db": -13.0
+ },
+ {
+  "t": 64.415,
+  "sfx": "ui_pop",
+  "note": "the numbers one to five",
+  "gain_db": -10.0
+ },
+ {
+  "t": 66.155,
+  "sfx": "paper_slide",
+  "note": "cover 1 goes up",
+  "gain_db": -11.0
+ },
+ {
+  "t": 66.305,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -10.0
+ },
+ {
+  "t": 66.532,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -11.5
+ },
+ {
+  "t": 66.76,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -10.0
+ },
+ {
+  "t": 66.987,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -11.5
+ },
+ {
+  "t": 67.214,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -10.0
+ },
+ {
+  "t": 67.255,
+  "sfx": "paper_slide",
+  "note": "cover 2 goes up",
+  "gain_db": -11.0
+ },
+ {
+  "t": 67.405,
+  "sfx": "telegraph_tap",
+  "note": "telegraph",
+  "gain_db": -7.0
+ },
+ {
+  "t": 68.655,
+  "sfx": "paper_slide",
+  "note": "cover 3 goes up",
+  "gain_db": -11.0
+ },
+ {
+  "t": 68.755,
+  "sfx": "waves",
+  "note": "the sea",
+  "gain_db": -6.0,
+  "dur": 1.6
+ },
+ {
+  "t": 69.955,
+  "sfx": "paper_slide",
+  "note": "cover 4 goes up",
+  "gain_db": -11.0
+ },
+ {
+  "t": 70.055,
+  "sfx": "light_run",
+  "note": "light in the glass",
+  "gain_db": -14.0
+ },
+ {
+  "t": 71.455,
+  "sfx": "paper_slide",
+  "note": "cover 5 goes up",
+  "gain_db": -11.0
+ },
+ {
+  "t": 71.605,
+  "sfx": "radio_ping",
+  "note": "satellite",
+  "gain_db": -12.5
+ }
+]

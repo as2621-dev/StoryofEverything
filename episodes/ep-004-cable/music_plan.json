@@ -1,0 +1,10 @@
+{"cues": [
+ [0, "theme"], [1, "wonder"], [2, "theme"], [2, "rest", 30.9], [2, "curious", 32.35], [4, "theme"],
+ [5, "everyday"], [8, "curious"],
+ [10, "excited"], [12, "curious"], [15, "everyday"], [16, "tense"],
+ [17, "everyday"], [20, "wonder"], [21, "tense"], [21, "wonder", 302.8], [23, "excited"], [24, "sad", 344.9],
+ [25, "rest"], [25, "curious", 356.4], [28, "tense"], [29, "sad"], [30, "excited"], [30, "rest", 443.4], [31, "excited"], [31, "tense", 454.2], [32, "wonder"], [33, "curious"], [34, "wonder"],
+ [35, "everyday"], [37, "curious"], [38, "wonder"], [39, "excited"], [40, "everyday"], [41, "wonder"], [42, "curious"], [44, "tense"], [45, "everyday"], [46, "rest"],
+ [47, "wonder"], [49, "excited"], [50, "everyday"],
+ [51, "curious"], [52, "wonder"], [53, "theme"], [54, "outro"]
+], "end_up": 5}

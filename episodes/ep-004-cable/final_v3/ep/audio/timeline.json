@@ -1,0 +1,346 @@
+[
+ {
+  "index": 0,
+  "section": "1a",
+  "text": "Call someone on the other side of an ocean, and picture where your voice goes. Most of us see it going up: from the phone to a tower, from the tower to a satellite, and back down on the far side.",
+  "start": 0.0,
+  "end": 14.92,
+  "wpm": 165
+ },
+ {
+  "index": 1,
+  "section": "1a",
+  "text": "That is not what happens. The tower is there for your phone. It catches your voice by radio, usually from a few miles away at most. Soon after that, your call is in a cable in the ground.",
+  "start": 15.92,
+  "end": 29.88,
+  "wpm": 161
+ },
+ {
+  "index": 2,
+  "section": "1a",
+  "text": "Your voice is now a stream of ones and zeros. Under the street, they become flashes of light in a thread of glass, about as thin as a hair. The light runs to the coast, and at the coast, it goes into the sea.",
+  "start": 30.88,
+  "end": 46.18,
+  "wpm": 170
+ },
+ {
+  "index": 3,
+  "section": "1a",
+  "text": "The cable on the sea floor is about as thick as a garden hose. More than ninety-nine percent of the data that crosses between continents travels this way.",
+  "start": 47.18,
+  "end": 56.73,
+  "wpm": 171
+ },
+ {
+  "index": 4,
+  "section": "1b",
+  "text": "The first cable across an ocean was laid in 1858, from Ireland to Newfoundland. It did not carry light. It carried pulses of electricity, along a copper wire.",
+  "start": 59.53,
+  "end": 71.61,
+  "wpm": 139
+ },
+ {
+  "index": 5,
+  "section": "1b",
+  "text": "On the sixteenth of August, Queen Victoria sent a message to the American president. It was ninety-eight words long. It crossed one word at a time, and it took sixteen hours to get through.",
+  "start": 72.227,
+  "end": 85.307,
+  "wpm": 156
+ },
+ {
+  "index": 6,
+  "section": "1b",
+  "text": "Sixteen hours sounds slow. But until that week, news crossed the Atlantic by ship, and it took about ten days. Now it took less than a day.",
+  "start": 86.173,
+  "end": 96.867,
+  "wpm": 148
+ },
+ {
+  "index": 7,
+  "section": "1b",
+  "text": "People went wild. In New York, the celebrations were so big that the fireworks over City Hall set the building on fire. Its roof burned, and the wooden statue of Justice on top fell through into the hall below.",
+  "start": 97.733,
+  "end": 111.913,
+  "wpm": 165
+ },
+ {
+  "index": 8,
+  "section": "1b",
+  "text": "On the first of September, the city held a parade for the cable. Those same days, its signals were fading. Within weeks, the line was dead.",
+  "start": 112.863,
+  "end": 123.413,
+  "wpm": 148
+ },
+ {
+  "index": 9,
+  "section": "1b",
+  "text": "How does a wire that died within weeks become the thing that now carries almost everything we say to each other?",
+  "start": 124.373,
+  "end": 131.153,
+  "wpm": 186
+ },
+ {
+  "index": 10,
+  "section": "2a",
+  "text": "To see what went wrong, cut the cable open. At its heart was copper wire, to carry the current. Around it was a coat of brown gum, to keep the current in. Outside that came tarred hemp and iron wire, to keep the cable from snapping.",
+  "start": 133.853,
+  "end": 151.17,
+  "wpm": 153
+ },
+ {
+  "index": 11,
+  "section": "2a",
+  "text": "The gum was the weak point. The cable had been made in a hurry, and much of it sat waiting for months, some of it out in the summer sun. The sun softened the gum.",
+  "start": 152.037,
+  "end": 165.447,
+  "wpm": 157
+ },
+ {
+  "index": 12,
+  "section": "2a",
+  "text": "And the distance made it worse. Over two thousand miles of wire, a sharp pulse of current came out of the far end faint and blurred, like a shout heard across a valley. The operators could barely read it.",
+  "start": 165.897,
+  "end": 182.607,
+  "wpm": 137
+ },
+ {
+  "index": 13,
+  "section": "2b",
+  "text": "Two men had two answers. Wildman Whitehouse, the company's electrician, was a surgeon who had taken up electricity. His answer was to push harder. He sent the signal with big induction coils, at up to about two thousand volts.",
+  "start": 184.073,
+  "end": 200.263,
+  "wpm": 145
+ },
+ {
+  "index": 14,
+  "section": "2b",
+  "text": "William Thomson, the man later known as Lord Kelvin, had the opposite answer: listen better. He built a tiny mirror on a thread. The faintest current turned it, and a spot of light reflected from it swung across a scale.",
+  "start": 201.097,
+  "end": 216.467,
+  "wpm": 156
+ },
+ {
+  "index": 15,
+  "section": "2b",
+  "text": "Thomson's mirror could read what was left of the signal. But Whitehouse's voltage was pressing on a coat of gum that was already weak. Somewhere along the cable, it gave way, and the current leaked out into the sea.",
+  "start": 217.017,
+  "end": 231.207,
+  "wpm": 164
+ },
+ {
+  "index": 16,
+  "section": "2b",
+  "text": "Historians still argue over how much of the blame was his. The cable was already sick. The voltage finished it.",
+  "start": 231.937,
+  "end": 240.867,
+  "wpm": 131
+ },
+ {
+  "index": 17,
+  "section": "2b",
+  "text": "So everything had hung on that thin coat of gum. Where did it come from?",
+  "start": 241.227,
+  "end": 247.867,
+  "wpm": 135
+ },
+ {
+  "index": 18,
+  "section": "3a",
+  "text": "Go back fifteen years, to Singapore. In the early 1840s, no coating then known could keep the current in for long under the sea.",
+  "start": 249.973,
+  "end": 259.113,
+  "wpm": 158
+ },
+ {
+  "index": 19,
+  "section": "3a",
+  "text": "William Montgomerie was a surgeon there. Someone showed him a machete with a handle made of a hard gum. Dip it in hot water, and it went soft as clay. Let it cool, and it set hard again. It came from the sap of a forest tree.",
+  "start": 259.947,
+  "end": 274.997,
+  "wpm": 187
+ },
+ {
+  "index": 20,
+  "section": "3a",
+  "text": "In 1843, he sent samples to London. He had splints and surgical tools in mind. He had no idea what he had found.",
+  "start": 275.497,
+  "end": 284.697,
+  "wpm": 150
+ },
+ {
+  "index": 21,
+  "section": "3b",
+  "text": "In Berlin, a young Prussian army officer named Werner Siemens saw what else the gum could do. Warm, it could be pressed around a wire in one seamless coat. Siemens built a press to do it. That same year, 1847, he started a small telegraph workshop. It grew into Siemens, the company that still carries his name.",
+  "start": 285.863,
+  "end": 308.233,
+  "wpm": 153
+ },
+ {
+  "index": 22,
+  "section": "3b",
+  "text": "In seawater, the gum did not rot, and the current stayed in. Within a few years, a cable coated in it lay under the English Channel, and it worked.",
+  "start": 308.683,
+  "end": 320.243,
+  "wpm": 149
+ },
+ {
+  "index": 23,
+  "section": "3b",
+  "text": "But the gum had a price. To collect it, the trees were cut down and drained. One estimate from 1847 put two years of exports at about sixty-nine thousand trees. Within a few years, the big trees on Singapore island were gone.",
+  "start": 321.073,
+  "end": 338.833,
+  "wpm": 142
+ },
+ {
+  "index": 24,
+  "section": "3b",
+  "text": "The Channel is about twenty miles wide. The Atlantic is about two thousand. Could the gum cross that?",
+  "start": 339.613,
+  "end": 347.803,
+  "wpm": 132
+ },
+ {
+  "index": 25,
+  "section": "4a",
+  "text": "In 1854, a New York paper merchant took it on: Cyrus Field. He had made his fortune, and retired at thirty-three.",
+  "start": 350.337,
+  "end": 359.747,
+  "wpm": 134
+ },
+ {
+  "index": 26,
+  "section": "4a",
+  "text": "The cable was too big for any one ship, so it was split between two warships, one British and one American. The plan was to meet in the middle of the ocean, join the two halves, and sail apart, one ship to Ireland and one to Newfoundland, paying out cable behind them.",
+  "start": 360.573,
+  "end": 378.953,
+  "wpm": 170
+ },
+ {
+  "index": 27,
+  "section": "4b",
+  "text": "In June 1858, on the way out, the fleet ran into a storm that lasted about ten days. On the British ship, forty-five men were hurt, and part of the cable was damaged.",
+  "start": 380.387,
+  "end": 393.267,
+  "wpm": 154
+ },
+ {
+  "index": 28,
+  "section": "4b",
+  "text": "On the twenty-ninth of July, in mid-ocean, the two ships joined the ends. Then they turned away from each other, one east to Ireland and one west to Newfoundland, with the cable running out over their sterns day and night. If it snapped now, it was gone, two miles down.",
+  "start": 393.717,
+  "end": 412.883,
+  "wpm": 155
+ },
+ {
+  "index": 29,
+  "section": "4b",
+  "text": "A week later, both ends were ashore. That is the cable you met at the start: ninety-eight words in sixteen hours, and within weeks, silence.",
+  "start": 413.133,
+  "end": 423.753,
+  "wpm": 140
+ },
+ {
+  "index": 30,
+  "section": "4b",
+  "text": "Then America went to war with itself. The cable waited seven years.",
+  "start": 424.457,
+  "end": 429.837,
+  "wpm": 134
+ },
+ {
+  "index": 31,
+  "section": "5a",
+  "text": "The ship was the Great Eastern, by far the biggest ship in the world. She was built to carry passengers, and as a liner she was a failure. But her hold could take the whole cable, and the coal to carry it across.",
+  "start": 432.403,
+  "end": 445.913,
+  "wpm": 191
+ },
+ {
+  "index": 32,
+  "section": "5a",
+  "text": "And this time, Thomson was on board, with his mirror. The signal would be read, not forced.",
+  "start": 446.513,
+  "end": 452.983,
+  "wpm": 158
+ },
+ {
+  "index": 33,
+  "section": "5b",
+  "text": "In the summer of 1865, two days short of Newfoundland, the cable snapped and slid over the side. It sank in water two miles deep. They lowered hooks on ropes to fish it up, and failed.",
+  "start": 454.15,
+  "end": 469.863,
+  "wpm": 136
+ },
+ {
+  "index": 34,
+  "section": "5b",
+  "text": "A year later they came back with a new cable. On the twenty-seventh of July 1866, it reached Heart's Content in Newfoundland, and Field sent word: the cable \"is laid, and is in perfect working order.\"",
+  "start": 470.597,
+  "end": 485.267,
+  "wpm": 145
+ },
+ {
+  "index": 35,
+  "section": "5b",
+  "text": "Then the Great Eastern did something even harder. She sailed back to where the 1865 cable had gone down, lowered a hook on a rope two miles long, and fished it up off the floor of the ocean. The crew joined it to new cable and carried it the rest of the way. Before the summer was out, there were two cables across the Atlantic, and both of them worked.",
+  "start": 485.74,
+  "end": 509.557,
+  "wpm": 175
+ },
+ {
+  "index": 36,
+  "section": "5b",
+  "text": "At about eight words a minute, the Queen's message would now have taken about twelve minutes.",
+  "start": 510.177,
+  "end": 515.457,
+  "wpm": 182
+ },
+ {
+  "index": 37,
+  "section": "6a",
+  "text": "Since then, the sea floor has filled with cables, about six hundred of them today. Now light, in glass, carries the signal.",
+  "start": 518.023,
+  "end": 527.083,
+  "wpm": 144
+ },
+ {
+  "index": 38,
+  "section": "6a",
+  "text": "But a modern cable is the same idea: a thread to carry the signal, a coat to keep the sea out, and armour. The gum lasted for most of a century, until plastic took its place.",
+  "start": 527.923,
+  "end": 540.67,
+  "wpm": 168
+ },
+ {
+  "index": 39,
+  "section": "6a",
+  "text": "Ships still lay the cables. And when one breaks, a ship still goes out, lowers a hook, and fishes it up off the sea floor.",
+  "start": 541.437,
+  "end": 550.057,
+  "wpm": 174
+ },
+ {
+  "index": 40,
+  "section": "6b",
+  "text": "So when you call someone across an ocean, your voice does not go up. It goes down: to the tower, into the ground, and out along the bottom of the sea.",
+  "start": 551.39,
+  "end": 561.37,
+  "wpm": 186
+ },
+ {
+  "index": 41,
+  "section": "6b",
+  "text": "Queen Victoria's ninety-eight words took sixteen hours. Today, the same words cross the Atlantic in about a thirtieth of a second. Getting there took twelve years, one cable that died, and the big trees of Singapore.",
+  "start": 562.2,
+  "end": 576.27,
+  "wpm": 152
+ },
+ {
+  "index": 42,
+  "section": "6b",
+  "text": "The first cable lasted a few weeks. Its descendants carry almost everything. They lie where it lay, in the dark, on the floor of the sea.",
+  "start": 577.06,
+  "end": 586.69,
+  "wpm": 162
+ }
+]

@@ -1,0 +1,161 @@
+[
+ {
+  "t": 1.0,
+  "sfx": "ui_whoosh",
+  "note": "modern cables start drawing across the world map",
+  "gain_db": -12
+ },
+ {
+  "t": 4.4,
+  "sfx": "ui_pop",
+  "note": "label lands: ≈ 600 CABLES",
+  "gain_db": -7
+ },
+ {
+  "t": 6.433,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "camera dives into one Atlantic cable",
+  "gain_db": -9
+ },
+ {
+  "t": 7.1,
+  "sfx": "paper_slide",
+  "note": "cross-section opens full-centre (light, in glass)",
+  "gain_db": -6
+ },
+ {
+  "t": 10.79,
+  "sfx": "paper_slide",
+  "note": "1858 and today cut-aways placed side by side",
+  "gain_db": -6
+ },
+ {
+  "t": 13.6,
+  "sfx": "ui_click_soft",
+  "note": "link: CARRIES THE SIGNAL; push-in; copper pulse dot sets off",
+  "gain_db": -6
+ },
+ {
+  "t": 15.7,
+  "sfx": "ui_click_soft",
+  "note": "link: KEEPS THE SEA OUT",
+  "gain_db": -6
+ },
+ {
+  "t": 17.9,
+  "sfx": "ui_click_soft",
+  "note": "link: KEEPS IT IN ONE PIECE",
+  "gain_db": -6
+ },
+ {
+  "t": 21.867,
+  "sfx": "paper_rustle",
+  "note": "amber gum layer fades into pale plastic",
+  "gain_db": -7
+ },
+ {
+  "t": 24.133,
+  "sfx": "waves",
+  "note": "sea bed under the cable ship scene",
+  "gain_db": -13,
+  "dur": 8.6
+ },
+ {
+  "t": 27.033,
+  "sfx": "thud",
+  "note": "the cable breaks on the floor, light goes out (push-in)",
+  "gain_db": -8
+ },
+ {
+  "t": 29.733,
+  "sfx": "chain",
+  "note": "grapnel lowered on its rope, camera cranes down",
+  "gain_db": -9
+ },
+ {
+  "t": 32.633,
+  "sfx": "splash",
+  "note": "hook lifts the cable end to the surface",
+  "gain_db": -9
+ },
+ {
+  "t": 33.087,
+  "sfx": "ui_click_soft",
+  "note": "the phone from the opening rings",
+  "gain_db": -9
+ },
+ {
+  "t": 34.217,
+  "sfx": "ui_whoosh",
+  "note": "pull back: the ocean and the second phone",
+  "gain_db": -9
+ },
+ {
+  "t": 34.917,
+  "sfx": "ui_click_soft",
+  "note": "the far phone rings",
+  "gain_db": -10
+ },
+ {
+  "t": 37.117,
+  "sfx": "stamp",
+  "note": "red cross lands on 'not'",
+  "gain_db": -7
+ },
+ {
+  "t": 37.767,
+  "sfx": "ui_whoosh",
+  "note": "the satellite is torn away",
+  "gain_db": -9
+ },
+ {
+  "t": 38.367,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "down through the clouds to the town",
+  "gain_db": -10
+ },
+ {
+  "t": 39.917,
+  "sfx": "ui_pop",
+  "note": "radio reaches the mast",
+  "gain_db": -9
+ },
+ {
+  "t": 40.667,
+  "sfx": "spark",
+  "note": "the call starts down the mast",
+  "gain_db": -10
+ },
+ {
+  "t": 41.417,
+  "sfx": "ui_whoosh",
+  "note": "under the ground, along the cable",
+  "gain_db": -9
+ },
+ {
+  "t": 42.867,
+  "sfx": "waves",
+  "note": "the cable runs out under the sea",
+  "gain_db": -14,
+  "dur": 3.0
+ },
+ {
+  "t": 44.967,
+  "sfx": "paper_slide",
+  "note": "rising-number chip grows to fill the frame",
+  "gain_db": -6
+ },
+ {
+  "t": 51.767,
+  "sfx": "ui_pop",
+  "note": "last chip line lights teal (1/30 second), push-in",
+  "gain_db": -6
+ },
+ {
+  "t": 59.917,
+  "sfx": "waves",
+  "note": "deep, quiet sea under the final floor push-in and hold",
+  "gain_db": -14,
+  "dur": 12.5
+ }
+]

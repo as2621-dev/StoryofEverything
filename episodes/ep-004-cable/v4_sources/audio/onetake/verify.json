@@ -1,0 +1,488 @@
+[
+ {
+  "index": 0,
+  "score": 1.0,
+  "wps": 2.23,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "In 1850, the fastest way to get news from Brussels to the German city of Aachen was a pigeon. The train took about eight hours. The bird took about two.",
+  "take": 1
+ },
+ {
+  "index": 1,
+  "score": 1.0,
+  "wps": 2.82,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "Today, a message can reach the other side of the planet in the time it takes that bird to beat its wings once.",
+  "take": 1
+ },
+ {
+  "index": 2,
+  "score": 0.959,
+  "wps": 2.2,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "In between, we strung wires across the land, laid cables under the sea, and filled the sky with satellites. So it is easy to think that everything we send now goes up. It does not. More than 99% of the data that crosses between continents runs along the bottom of the sea, cables about as thick as a garden hose.",
+  "take": 1
+ },
+ {
+  "index": 3,
+  "score": 0.935,
+  "wps": 2.6,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "So how did we get from a bird to that? And with more than 11,000 Starlink satellites over our heads, why do we still need a wire under the sea?",
+  "take": 1
+ },
+ {
+  "index": 4,
+  "score": 1.0,
+  "wps": 1.78,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "The story has five chapters. The pigeon, the telegraph, the cable, the glass, and the satellite.",
+  "take": 1
+ },
+ {
+  "index": 5,
+  "score": 0.75,
+  "wps": 2.28,
+  "doubled": [],
+  "flag": "CHECK",
+  "heard": "Chapter 1 The Pigeon",
+  "take": 1
+ },
+ {
+  "index": 6,
+  "score": 0.952,
+  "wps": 2.2,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "In 1850, a telegraph wire ran from Paris to Brussels, and another one ran from Aachen to Berlin. Between Brussels and Aachen, there was nothing. The gap was about 75 miles.",
+  "take": 1
+ },
+ {
+  "index": 7,
+  "score": 0.933,
+  "wps": 2.67,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "julius reuter sold news and he wanted to be first with it so he hired 45 pigeons to fly across the gap",
+  "take": 1
+ },
+ {
+  "index": 8,
+  "score": 0.989,
+  "wps": 2.73,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "homing pigeon flies only one way home so the birds lived in aachen each day they rode the train to brussels in a basket there someone tied a note with the stock prices to a bird and let it go And the bird flew home.",
+  "take": 1
+ },
+ {
+  "index": 9,
+  "score": 1.0,
+  "wps": 2.56,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "It worked. But a pigeon could carry only a small note. It flew only by day and only in one direction. And no pigeon could cross an ocean.",
+  "take": 1
+ },
+ {
+  "index": 10,
+  "score": 1.0,
+  "wps": 2.8,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "By the spring of 1851, the wire had closed the gap, and the pigeons were out of work. How does a wire beat a bird?",
+  "take": 1
+ },
+ {
+  "index": 11,
+  "score": 0.75,
+  "wps": 2.09,
+  "doubled": [],
+  "flag": "CHECK",
+  "heard": "Chapter 2. The Telegraph.",
+  "take": 1
+ },
+ {
+  "index": 12,
+  "score": 0.971,
+  "wps": 2.49,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "How do you send a word down a wire? You need a battery, a switch, and a very long wire. Press the switch, and electricity runs down the wire. Let go, then it stops.",
+  "take": 1
+ },
+ {
+  "index": 13,
+  "score": 1.0,
+  "wps": 2.81,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "At the far end, the wire is wound around a piece of iron. When the electricity arrives, the iron turns into a magnet. It pulls down a metal arm, and the arm presses a mark into a moving strip of paper. When the electricity stops, a spring pulls the arm back up.",
+  "take": 1
+ },
+ {
+  "index": 14,
+  "score": 1.0,
+  "wps": 2.63,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "A short press makes a dot. A long press makes a dash. Every letter has its own pattern.",
+  "take": 1
+ },
+ {
+  "index": 15,
+  "score": 0.974,
+  "wps": 2.34,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "in may 1844 samuel morse sent four words from washington to baltimore about 40 miles away what hath god wrought a pigeon would have needed about an hour the words arrived as fast as he could tap them",
+  "take": 1
+ },
+ {
+  "index": 16,
+  "score": 1.0,
+  "wps": 2.55,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "But the longer the wire, the weaker the electricity gets. So every so often, along the line, there was a relay, another magnet, another switch, and a fresh battery. The weak current only had to work the magnet. The magnet closed the switch, and a strong new current ran on down the next wire. Relay after relay, a message could cross a whole country.",
+  "take": 1
+ },
+ {
+  "index": 17,
+  "score": 0.976,
+  "wps": 2.67,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "until it came to the sea salt water carries electricity so a bare wire in the sea leaks news still crossed the atlantic by ship and that took about 10 days so how do you take a wire across an ocean",
+  "take": 1
+ },
+ {
+  "index": 18,
+  "score": 0.75,
+  "wps": 1.87,
+  "doubled": [],
+  "flag": "CHECK",
+  "heard": "Chapter 3. The Cable",
+  "take": 1
+ },
+ {
+  "index": 19,
+  "score": 0.973,
+  "wps": 2.69,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "The wire needed a coat. The answer came from a tree in Southeast Asia. Its sap dries into a gum called gutta percha. In hot water, it goes as soft as clay. When it cools, it sets hard again, and seawater does not rot it. Tens of thousands of trees were cut down for it.",
+  "take": 1
+ },
+ {
+  "index": 20,
+  "score": 1.0,
+  "wps": 2.64,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "In 1847, in Berlin, a machine pressed the warm gum around a copper wire in one smooth coat. Four years later, a cable made that way, wrapped in iron, was laid under the English Channel. And it worked. Reuter moved to London, and his stock prices went under the sea.",
+  "take": 1
+ },
+ {
+  "index": 21,
+  "score": 0.769,
+  "wps": 2.53,
+  "doubled": [],
+  "flag": "CHECK",
+  "heard": "The channel is about 20 miles wide. The Atlantic is about 2,000.",
+  "take": 1
+ },
+ {
+  "index": 22,
+  "score": 0.993,
+  "wps": 2.68,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "1858 two warships sailed out each one carrying half of a cable the plan was to meet in the middle of the ocean join the two halves and sail apart letting the cable down behind them first they ran into a storm then the cable broke three times at the end of july they joined it once more and this time it held all the way from ireland to newfoundland",
+  "take": 1
+ },
+ {
+  "index": 23,
+  "score": 0.874,
+  "wps": 2.61,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "On the 16th of August, Queen Victoria sent a message to the American president. It was 98 words long, and it took 16 hours to get across. That is about 10 minutes a word. But by ship, it would have taken 10 days.",
+  "take": 1
+ },
+ {
+  "index": 24,
+  "score": 1.0,
+  "wps": 2.87,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "In New York, people set off fireworks over City Hall, and the fireworks set City Hall on fire. The roof burned, and the wooden Statue of Justice fell through into the hall below.",
+  "take": 1
+ },
+ {
+  "index": 25,
+  "score": 0.963,
+  "wps": 2.53,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "On the 1st of September, the city held a big parade for the cable. Those same days, its signals were fading. Within weeks, the line was dead.",
+  "take": 1
+ },
+ {
+  "index": 26,
+  "score": 1.0,
+  "wps": 2.7,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "To see what went wrong, cut the cable open. In the middle is copper to carry the current. Around the copper is the gum to keep the current in. Around the gum is tarred hemp, and around that, iron wire to keep the cable from snapping.",
+  "take": 1
+ },
+ {
+  "index": 27,
+  "score": 1.0,
+  "wps": 3.13,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "The first problem was the gum. The cable had waited for months before it was laid, some of it out in the summer sun. In places, the gum had gone soft.",
+  "take": 1
+ },
+ {
+  "index": 28,
+  "score": 1.0,
+  "wps": 2.62,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "The second problem was the distance. On land, a relay makes the signal strong again. Under the sea, there was no relay. And a very long cable fills up with electricity slowly, like a long hose fills with water. So a sharp tap in Ireland came out in Newfoundland as a slow, weak swell.",
+  "take": 1
+ },
+ {
+  "index": 29,
+  "score": 0.944,
+  "wps": 2.51,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "Two men had two answers. Wildman Whitehouse, the company's electrician, pushed harder with up to about 2,000 volts. William Thompson listened better. He hung a tiny mirror on a thread with a magnet on its back. Even a very weak current could turn it and a spot of light swung across a scale.",
+  "take": 1
+ },
+ {
+  "index": 30,
+  "score": 0.945,
+  "wps": 2.97,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "but White House's high voltage was pushing on gum that was already weak. Somewhere on the sea floor, it gave way, and the current leaked into the sea.",
+  "take": 1
+ },
+ {
+  "index": 31,
+  "score": 0.963,
+  "wps": 2.68,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "It was seven years before anyone tried the Atlantic again. When Abraham Lincoln was shot in April 1865, the news still took 12 days to reach London.",
+  "take": 1
+ },
+ {
+  "index": 32,
+  "score": 1.0,
+  "wps": 2.55,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "That summer, the biggest ship in the world set out, the Great Eastern. She could carry the whole cable by herself. Two days short of Newfoundland, the cable snapped, and the end sank in water two miles deep.",
+  "take": 1
+ },
+ {
+  "index": 33,
+  "score": 0.968,
+  "wps": 2.86,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "In 1866, she came back and laid another one, and this one worked. But the crew was not done. They went back for the cable they had lost. They let down a hook on a rope two miles long, dragged it across the seafloor, and caught it.",
+  "take": 1
+ },
+ {
+  "index": 34,
+  "score": 0.98,
+  "wps": 3.11,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "They joined it to new cable and took it the rest of the way. Now there were two cables across the Atlantic, and the Queen's message would have taken about 12 minutes. But it was still one message at a time. How do you send a million at once?",
+  "take": 1
+ },
+ {
+  "index": 35,
+  "score": 0.75,
+  "wps": 1.63,
+  "doubled": [],
+  "flag": "CHECK",
+  "heard": "Chapter 4. The Glass",
+  "take": 1
+ },
+ {
+  "index": 36,
+  "score": 0.93,
+  "wps": 2.43,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "For more than a hundred years, the cables carried electricity. First dots and dashes, then voices. In 1966, an engineer named Charles Cow worked out that a thread of glass could carry light instead. The trouble was the glass. It was so impure that light faded out after about 65 feet. If the glass was pure enough, Cow said, light could go 60 miles.",
+  "take": 1
+ },
+ {
+  "index": 37,
+  "score": 1.0,
+  "wps": 3.05,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "To make the thread a rod of very pure glass is heated until it goes soft and pulled out as thin as a hair One rod makes many miles of it",
+  "take": 1
+ },
+ {
+  "index": 38,
+  "score": 1.0,
+  "wps": 3.06,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "Light goes in at one end. It hits the side at such a low angle that it bounces back in, again and again, all the way to the far end. The message is still on and off, like Morse's dots and dashes, but now it flashes billions of times a second.",
+  "take": 1
+ },
+ {
+  "index": 39,
+  "score": 0.864,
+  "wps": 2.94,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "In 1988, the first glass cable crossed the Atlantic. It could carry about 40,000 phone calls at once. And the relays are on the seafloor now. About every 40 or 50 miles, an amplifier makes the light bright again.",
+  "take": 1
+ },
+ {
+  "index": 40,
+  "score": 0.932,
+  "wps": 3.03,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "Cut a modern cable open, and it is the same idea as in 1858, a thread to carry the signal, a coat to keep the sea out, and steel to keep it from snapping. There are about 600 cables on the seafloor today.",
+  "take": 1
+ },
+ {
+  "index": 41,
+  "score": 0.938,
+  "wps": 2.39,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "Cables still break. The islands of Tonga in the Pacific had one cable to the rest of the world. In January 2022, a volcano blew up under the sea and tore it apart. About 100,000 people were cut off.",
+  "take": 1
+ },
+ {
+  "index": 42,
+  "score": 0.914,
+  "wps": 2.64,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "A ship had to sail out, let down a hook, and pull up the broken ends, just like in 1866. The crew put in about 57 miles of new cable. It took 38 days.",
+  "take": 1
+ },
+ {
+  "index": 43,
+  "score": 1.0,
+  "wps": 3.0,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "Until then, there was only one way to get a message out. Up.",
+  "take": 1
+ },
+ {
+  "index": 44,
+  "score": 0.75,
+  "wps": 1.96,
+  "doubled": [],
+  "flag": "CHECK",
+  "heard": "Chapter 5 The Satellite",
+  "take": 1
+ },
+ {
+  "index": 45,
+  "score": 0.983,
+  "wps": 2.95,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "A satellite is a relay in the sky. It catches a radio signal from the ground and sends it down again somewhere else. In 1962, a satellite called Telstar carried live television across the Atlantic for the first time. But it was moving, and each time it came around, it could link the two sides for only about 20 minutes.",
+  "take": 1
+ },
+ {
+  "index": 46,
+  "score": 0.953,
+  "wps": 3.24,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "so the next ones went much higher. 22,000 miles up, a satellite takes one day to go around the earth, so it seems to stand still in the sky. But that is a long way for a message to go. Ask a question, and you wait half a second for the answer.",
+  "take": 1
+ },
+ {
+  "index": 47,
+  "score": 0.929,
+  "wps": 3.04,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "SpaceX went the other way. Its satellites fly low, about 300 miles up, so the weight almost disappears. But down there, each one crosses your sky in a few minutes. So you need another one right behind it, and another one behind that. The first ones went up in 2019. Now there are more than 11,000, and the network is called Starlink.",
+  "take": 1
+ },
+ {
+  "index": 48,
+  "score": 1.0,
+  "wps": 3.23,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "how does a dish on a roof keep up with them it does not turn inside it are hundreds of tiny antennas and together they aim a radio beam at one satellite follow it and jump to the next the satellite sends your message back down to a station on the ground if there is no station nearby the satellites pass it along to each other with lasers and the station on the ground is plugged into a glass cable",
+  "take": 1
+ },
+ {
+  "index": 49,
+  "score": 1.0,
+  "wps": 3.13,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "5G is the same story. It is radio, but only from your phone to the nearest tower, usually a few miles at most. Soon after that, your message is in a cable in the ground.",
+  "take": 1
+ },
+ {
+  "index": 50,
+  "score": 0.876,
+  "wps": 2.47,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "So why do we still need a wire under the sea? In 2025, SpaceX said all its satellites together could carry about 450 trillion bits a second. One new cable, from America to Spain, is built to carry 480. SpaceX keeps adding more, but there are about 600 cables.",
+  "take": 1
+ },
+ {
+  "index": 51,
+  "score": 1.0,
+  "wps": 2.31,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "Satellites reach the places a cable cannot, a ship, a plane, an island whose cable has just snapped. Between continents, almost everything else goes through the glass.",
+  "take": 1
+ },
+ {
+  "index": 52,
+  "score": 1.0,
+  "wps": 2.65,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "By ship, the Queen's message would have taken ten days. The first cable took sixteen hours. The next one took twelve minutes. Now it takes a thirtieth of a second.",
+  "take": 1
+ },
+ {
+  "index": 53,
+  "score": 1.0,
+  "wps": 2.79,
+  "doubled": [],
+  "flag": "ok",
+  "heard": "In 1850, the fastest thing we had was a bird. The birds are still up there, and now the satellites are up there with them. But the message goes the other way. It goes down to the beach, into the water, and along the bottom of the sea, in the dark, through a thread of glass.",
+  "take": 1
+ }
+]

@@ -1,0 +1,434 @@
+[
+ {
+  "t": 1.7,
+  "sfx": "ui_whoosh",
+  "note": "down from the satellites to the sea floor",
+  "gain_db": -10.0
+ },
+ {
+  "t": 1.9,
+  "sfx": "deep_sea",
+  "note": "deep water",
+  "gain_db": -8.0,
+  "dur": 2.897
+ },
+ {
+  "t": 4.578,
+  "sfx": "paper_slide",
+  "note": "the two numbers, side by side",
+  "gain_db": -10.0
+ },
+ {
+  "t": 5.447,
+  "sfx": "radio_ping",
+  "note": "SpaceX: all the satellites",
+  "gain_db": -12.5
+ },
+ {
+  "t": 7.197,
+  "sfx": "ui_riser",
+  "note": "the number grows",
+  "gain_db": -15.0
+ },
+ {
+  "t": 9.647,
+  "sfx": "stamp",
+  "note": "450 trillion",
+  "gain_db": -9.0
+ },
+ {
+  "t": 12.351,
+  "sfx": "paper_slide",
+  "note": "one new cable",
+  "gain_db": -10.0
+ },
+ {
+  "t": 12.87,
+  "sfx": "thud",
+  "note": "its end, cut open",
+  "gain_db": -10.0
+ },
+ {
+  "t": 14.134,
+  "sfx": "light_run",
+  "note": "from America to Spain",
+  "gain_db": -15.0
+ },
+ {
+  "t": 14.364,
+  "sfx": "ui_click_soft",
+  "note": "America",
+  "gain_db": -14.0
+ },
+ {
+  "t": 14.894,
+  "sfx": "ui_click_soft",
+  "note": "Spain",
+  "gain_db": -14.0
+ },
+ {
+  "t": 15.194,
+  "sfx": "ui_whoosh_short",
+  "note": "the line leaves the map",
+  "gain_db": -13.0
+ },
+ {
+  "t": 15.434,
+  "sfx": "paper_slide",
+  "note": "back to the two numbers",
+  "gain_db": -11.0
+ },
+ {
+  "t": 16.274,
+  "sfx": "stamp",
+  "note": "480 trillion",
+  "gain_db": -7.0
+ },
+ {
+  "t": 17.61,
+  "sfx": "paper_slide",
+  "note": "more of each",
+  "gain_db": -11.0
+ },
+ {
+  "t": 18.018,
+  "sfx": "ui_whoosh_short",
+  "note": "a launch",
+  "gain_db": -12.0
+ },
+ {
+  "t": 18.287,
+  "sfx": "ui_whoosh_short",
+  "note": "a launch",
+  "gain_db": -13.0
+ },
+ {
+  "t": 18.624,
+  "sfx": "ui_whoosh_short",
+  "note": "a launch",
+  "gain_db": -13.0
+ },
+ {
+  "t": 18.974,
+  "sfx": "ui_whoosh_short",
+  "note": "a launch",
+  "gain_db": -14.0
+ },
+ {
+  "t": 19.324,
+  "sfx": "ui_whoosh_short",
+  "note": "a launch",
+  "gain_db": -14.0
+ },
+ {
+  "t": 19.624,
+  "sfx": "ui_whoosh_short",
+  "note": "a launch",
+  "gain_db": -15.0
+ },
+ {
+  "t": 20.324,
+  "sfx": "light_run",
+  "note": "about 600 cables",
+  "gain_db": -12.0
+ },
+ {
+  "t": 20.724,
+  "sfx": "stamp",
+  "note": "600",
+  "gain_db": -9.0
+ },
+ {
+  "t": 22.95,
+  "sfx": "ui_whoosh_short",
+  "note": "out at sea",
+  "gain_db": -14.0
+ },
+ {
+  "t": 23.172,
+  "sfx": "waves",
+  "note": "open sea",
+  "gain_db": -9.0,
+  "dur": 7.48
+ },
+ {
+  "t": 25.542,
+  "sfx": "radio_ping",
+  "note": "a beam to a ship",
+  "gain_db": -12.5
+ },
+ {
+  "t": 26.842,
+  "sfx": "ui_whoosh",
+  "note": "an airliner passes",
+  "gain_db": -14.0
+ },
+ {
+  "t": 27.192,
+  "sfx": "radio_ping",
+  "note": "a beam to the plane",
+  "gain_db": -14.5
+ },
+ {
+  "t": 29.342,
+  "sfx": "thud",
+  "note": "the cable snaps",
+  "gain_db": -8.0
+ },
+ {
+  "t": 29.362,
+  "sfx": "spark",
+  "note": "the light goes out",
+  "gain_db": -10.0
+ },
+ {
+  "t": 29.842,
+  "sfx": "radio_ping",
+  "note": "a beam to the island",
+  "gain_db": -12.5
+ },
+ {
+  "t": 30.44,
+  "sfx": "ui_whoosh",
+  "note": "up over the ocean",
+  "gain_db": -11.0
+ },
+ {
+  "t": 31.452,
+  "sfx": "light_run",
+  "note": "light through every cable",
+  "gain_db": -12.0
+ },
+ {
+  "t": 33.102,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "down into the water",
+  "gain_db": -8.0
+ },
+ {
+  "t": 33.602,
+  "sfx": "deep_sea",
+  "note": "deep water",
+  "gain_db": -8.0,
+  "dur": 1.792
+ },
+ {
+  "t": 35.246,
+  "sfx": "paper_slide",
+  "note": "the four journeys",
+  "gain_db": -11.0
+ },
+ {
+  "t": 35.617,
+  "sfx": "waves",
+  "note": "by ship",
+  "gain_db": -11.0,
+  "dur": 3.685
+ },
+ {
+  "t": 38.092,
+  "sfx": "ui_click_soft",
+  "note": "ten days",
+  "gain_db": -9.0
+ },
+ {
+  "t": 39.257,
+  "sfx": "paper_slide",
+  "note": "the first cable",
+  "gain_db": -10.0
+ },
+ {
+  "t": 39.657,
+  "sfx": "telegraph_tap",
+  "note": "one slow tap",
+  "gain_db": -9.0
+ },
+ {
+  "t": 40.592,
+  "sfx": "stamp",
+  "note": "sixteen hours",
+  "gain_db": -11.0
+ },
+ {
+  "t": 41.892,
+  "sfx": "paper_slide",
+  "note": "the next cable",
+  "gain_db": -10.0
+ },
+ {
+  "t": 42.242,
+  "sfx": "telegraph_run",
+  "note": "the taps run on",
+  "gain_db": -12.0
+ },
+ {
+  "t": 43.092,
+  "sfx": "stamp",
+  "note": "twelve minutes",
+  "gain_db": -10.0
+ },
+ {
+  "t": 44.282,
+  "sfx": "paper_slide",
+  "note": "the glass cable",
+  "gain_db": -10.0
+ },
+ {
+  "t": 44.49,
+  "sfx": "light_run",
+  "note": "light",
+  "gain_db": -12.0
+ },
+ {
+  "t": 45.382,
+  "sfx": "stamp",
+  "note": "a thirtieth of a second",
+  "gain_db": -7.0
+ },
+ {
+  "t": 50.508,
+  "sfx": "wing_takeoff",
+  "note": "the pigeon takes off",
+  "gain_db": -4.0
+ },
+ {
+  "t": 51.748,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.0
+ },
+ {
+  "t": 51.981,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.5
+ },
+ {
+  "t": 52.213,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.0
+ },
+ {
+  "t": 52.446,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.5
+ },
+ {
+  "t": 52.678,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.0
+ },
+ {
+  "t": 52.911,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.5
+ },
+ {
+  "t": 53.143,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.0
+ },
+ {
+  "t": 53.376,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.5
+ },
+ {
+  "t": 53.548,
+  "sfx": "radio_ping",
+  "note": "satellites far above",
+  "gain_db": -14.5
+ },
+ {
+  "t": 53.608,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.0
+ },
+ {
+  "t": 53.841,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.5
+ },
+ {
+  "t": 54.074,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.0
+ },
+ {
+  "t": 54.306,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.5
+ },
+ {
+  "t": 54.539,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.0
+ },
+ {
+  "t": 54.771,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.5
+ },
+ {
+  "t": 55.004,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.0
+ },
+ {
+  "t": 55.212,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -15.5
+ },
+ {
+  "t": 55.731,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "the message goes the other way: down",
+  "gain_db": -7.0
+ },
+ {
+  "t": 57.178,
+  "sfx": "ui_click_soft",
+  "note": "Hello?",
+  "gain_db": -11.0
+ },
+ {
+  "t": 58.728,
+  "sfx": "waves",
+  "note": "the beach",
+  "gain_db": -7.0,
+  "dur": 2.6
+ },
+ {
+  "t": 60.328,
+  "sfx": "splash",
+  "note": "into the water",
+  "gain_db": -9.0
+ },
+ {
+  "t": 60.628,
+  "sfx": "deep_sea",
+  "note": "along the bottom of the sea",
+  "gain_db": -11.0,
+  "dur": 10.2
+ },
+ {
+  "t": 65.378,
+  "sfx": "light_run",
+  "note": "a thread of glass",
+  "gain_db": -16.0
+ }
+]

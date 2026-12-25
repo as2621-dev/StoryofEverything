@@ -1,0 +1,68 @@
+# c6: times under '@id' are those of the v4 narration (they go through that scene's clock), under '@new' those of this part
+
+@relay
+0.32 paper_slide -8 card 5 opens to the full picture
+0.6 radio_ping -13 a signal from the satellite
+0.82 ui_click_soft -12 Chapter 5
+2.17 stamp -10 The Satellite
+3.87 paper_slide -10 the telegraph line wipes in
+4.25 telegraph_run -12 taps on the wire
+5.42 ui_click_soft -11 relay
+5.65 ui_whoosh_cinematic -7 the hut goes up into the sky
+6.65 ui_whoosh_short -10 it turns into a satellite
+7.25 radio_ping -8 a signal goes up
+8.45 ui_whoosh_short -15 the message goes up
+9.65 radio_ping -9 and comes down somewhere else
+10.62 ui_pop -10 it arrives
+
+@low
+52.8 radio_ping -11 the dish finds a satellite
+54.52 ui_click_soft -10 a few minutes
+56.0 radio_ping -12 the next one
+57.97 paper_slide -10 the launch pad
+58.52 rumble -1 the engines start
+58.55 fire -3 the engines burn dur=1.95
+60.52 paper_slide -9 the Earth
+60.95 ui_riser -9 the satellites count up
+61.12 ui_click_soft -13 the number
+62.17 stamp -7 11,000 satellites
+
+@new
+12.45 paper_slide -10 the whole Earth
+12.6 ui_whoosh -14 a satellite comes round
+13.44 ui_click_soft -10 Starlink
+14.2 ui_whoosh_cinematic -9 closer to it
+15.47 ui_whoosh_short -13 down to the ground
+15.78 stamp -8 300 miles
+17.46 paper_slide -10 the house in the evening
+28.33 paper_slide -10 the roof
+29.47 ui_click_soft -12 a message
+29.77 radio_ping -9 up by radio
+30.3 ui_whoosh_short -15 the message goes up
+31.47 ui_click_soft -10 Radio
+32.32 paper_slide -10 the house and the station
+33.17 ui_click_soft -10 Ground station
+34.97 radio_ping -10 straight back down
+35.4 ui_whoosh_short -14 the message goes down
+36.42 ui_pop -9 it arrives
+37.27 paper_slide -10 the same house, far away
+37.4 waves -11 the sea dur=3.4
+37.82 ui_click_soft -11 No station
+38.0 radio_ping -11 up from the island
+39.32 spark -8 the first laser
+39.5 ui_whoosh_short -14 over to the next one
+40.32 ui_pop -12 it is there
+41.14 stamp -9 Laser
+42.47 spark -9 the second laser
+42.7 ui_whoosh_short -14 along with it
+43.62 ui_pop -13 it is there
+44.02 spark -10 the third laser
+44.7 ui_pop -13 it is there
+45.22 radio_ping -10 down to the station
+46.3 ui_pop -10 it arrives
+46.78 paper_slide -10 the station
+47.35 ui_whoosh_short -14 the message goes to the lead
+47.8 ui_whoosh -13 down with it
+48.8 key_down -1 the plug goes in
+48.82 thud -6 it is in
+49.48 ui_click_soft -11 Glass cable

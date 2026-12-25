@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><title>ep-004 thumbnails, second set: open with #whale, #pigeon, #ship or #globe</title>
+<style>
+@font-face{font-family:Newsreader;src:url(../../../kit/assets/fonts/Newsreader.woff2) format("woff2");font-weight:400 800}
+body{margin:0;background:#0d1b28}#r{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden}
+.bg{position:absolute;left:0;top:0;width:1920px;height:1080px}.sh{position:absolute;inset:0}
+.t{position:absolute;font:800 220px/.92 Newsreader,serif;letter-spacing:-.022em;color:#F8F0DD;white-space:nowrap;text-shadow:0 4px 0 rgba(6,18,28,.35),0 10px 14px rgba(4,14,22,.5),0 24px 60px rgba(4,14,22,.55)}
+.t b{font-weight:800;color:#FFC247}.t i{font-style:normal;font-size:.5em;letter-spacing:-.01em;margin-right:-.12em}svg{position:absolute;left:0;top:0;width:1920px;height:1080px;filter:drop-shadow(0 5px 3px rgba(4,14,22,.5)) drop-shadow(0 16px 24px rgba(4,14,22,.45))}
+</style><div id="r"></div><script>
+const r=document.getElementById("r"),v=location.hash.slice(1)||"whale",A="thumb_art/";
+const D={
+whale:`<img class="bg" src="${A}whale-1920.png"><div class="sh" style="background:linear-gradient(180deg,rgba(6,34,52,.62),rgba(6,34,52,.28) 24%,transparent 40%)"></div>
+ <div class="t" style="left:84px;top:52px;font-size:234px">The internet</div>
+ <svg viewBox="0 0 1920 1080" fill="none" stroke="#FFC247" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"><path d="M190,312 C92,470 74,706 210,916"/><path d="M112,846 L218,930 L248,804"/></svg>`,
+pigeon:`<div class="sh" style="left:-1790px;width:1920px;background:url(${A}starlinks-1920.png);transform:scaleX(-1)"></div><img class="bg" src="${A}starlinks-1920.png" style="left:130px"><div class="t" style="left:80px;top:532px;font-size:206px;line-height:1.05"><i>From</i> Pigeon<br><i>to</i> <b>Starlink</b></div>`,
+ship:`<img class="bg" src="${A}deep-1920.png"><div class="t" style="left:84px;top:322px;font-size:250px">Two<br>miles<br><b>down.</b></div>`,
+globe:`<div class="sh" style="left:-1570px;width:1920px;background:url(${A}globe-1920.png);transform:scaleX(-1)"></div><img class="bg" src="${A}globe-1920.png" style="left:350px">
+ <div class="t" style="left:62px;top:236px;font-size:392px;letter-spacing:-.045em"><b>99%</b></div><div class="t" style="left:80px;top:622px;font-size:158px">goes under<br>the sea.</div>`};
+r.innerHTML=D[v];document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))).then(()=>window.ready=true);
+</script>

@@ -1,0 +1,884 @@
+[
+ {
+  "t": 0.319,
+  "sfx": "paper_slide",
+  "note": "card 3 opens to the full picture",
+  "gain_db": -8.0
+ },
+ {
+  "t": 0.596,
+  "sfx": "waves",
+  "note": "the sea",
+  "gain_db": -7.0,
+  "dur": 3.068
+ },
+ {
+  "t": 0.812,
+  "sfx": "ui_click_soft",
+  "note": "Chapter 3",
+  "gain_db": -12.0
+ },
+ {
+  "t": 0.985,
+  "sfx": "gulls",
+  "note": "gulls",
+  "gain_db": -14.0,
+  "dur": 2.161
+ },
+ {
+  "t": 2.036,
+  "sfx": "stamp",
+  "note": "The Cable",
+  "gain_db": -10.0
+ },
+ {
+  "t": 3.621,
+  "sfx": "splash",
+  "note": "down under the water",
+  "gain_db": -11.0
+ },
+ {
+  "t": 3.664,
+  "sfx": "deep_sea",
+  "note": "deep water",
+  "gain_db": -10.0,
+  "dur": 2.211
+ },
+ {
+  "t": 3.836,
+  "sfx": "hiss",
+  "note": "the current leaks out",
+  "gain_db": -13.0,
+  "dur": 1.853
+ },
+ {
+  "t": 5.12,
+  "sfx": "ui_click_soft",
+  "note": "the outline of a coat",
+  "gain_db": -11.0
+ },
+ {
+  "t": 5.8,
+  "sfx": "paper_slide",
+  "note": "the map",
+  "gain_db": -10.0
+ },
+ {
+  "t": 6.155,
+  "sfx": "ui_whoosh",
+  "note": "across the world",
+  "gain_db": -11.0
+ },
+ {
+  "t": 7.538,
+  "sfx": "ui_pop",
+  "note": "trees in Southeast Asia",
+  "gain_db": -13.0
+ },
+ {
+  "t": 8.058,
+  "sfx": "ui_click_soft",
+  "note": "Southeast Asia",
+  "gain_db": -12.0
+ },
+ {
+  "t": 8.827,
+  "sfx": "ui_whoosh_short",
+  "note": "into the forest",
+  "gain_db": -11.0
+ },
+ {
+  "t": 9.569,
+  "sfx": "ui_pop",
+  "note": "a drop of sap",
+  "gain_db": -17.0
+ },
+ {
+  "t": 10.098,
+  "sfx": "ui_pop",
+  "note": "a drop of sap",
+  "gain_db": -18.0
+ },
+ {
+  "t": 10.594,
+  "sfx": "ui_pop",
+  "note": "a drop of sap",
+  "gain_db": -18.0
+ },
+ {
+  "t": 11.172,
+  "sfx": "thud",
+  "note": "a lump of gum",
+  "gain_db": -12.0
+ },
+ {
+  "t": 11.388,
+  "sfx": "stamp",
+  "note": "gutta-percha",
+  "gain_db": -11.0
+ },
+ {
+  "t": 13.009,
+  "sfx": "paper_slide",
+  "note": "the bowl of hot water",
+  "gain_db": -10.0
+ },
+ {
+  "t": 13.195,
+  "sfx": "boil",
+  "note": "hot water",
+  "gain_db": -11.0,
+  "dur": 3.111
+ },
+ {
+  "t": 14.519,
+  "sfx": "paper_rustle",
+  "note": "the gum bends",
+  "gain_db": -14.0
+ },
+ {
+  "t": 14.88,
+  "sfx": "ui_click_soft",
+  "note": "soft as clay",
+  "gain_db": -12.0
+ },
+ {
+  "t": 16.414,
+  "sfx": "paper_slide",
+  "note": "it cools",
+  "gain_db": -11.0
+ },
+ {
+  "t": 16.738,
+  "sfx": "ice_crack",
+  "note": "it sets hard",
+  "gain_db": -15.0
+ },
+ {
+  "t": 17.573,
+  "sfx": "thud",
+  "note": "the hammer bounces off",
+  "gain_db": -4.0
+ },
+ {
+  "t": 17.784,
+  "sfx": "ui_click_soft",
+  "note": "hard again",
+  "gain_db": -13.0
+ },
+ {
+  "t": 18.028,
+  "sfx": "thud",
+  "note": "and again",
+  "gain_db": -7.0
+ },
+ {
+  "t": 18.447,
+  "sfx": "splash",
+  "note": "into the sea",
+  "gain_db": -9.0
+ },
+ {
+  "t": 18.52,
+  "sfx": "deep_sea",
+  "note": "deep water",
+  "gain_db": -8.0,
+  "dur": 2.645
+ },
+ {
+  "t": 19.09,
+  "sfx": "ui_click_soft",
+  "note": "rope",
+  "gain_db": -13.0
+ },
+ {
+  "t": 19.607,
+  "sfx": "ui_click_soft",
+  "note": "gum",
+  "gain_db": -13.0
+ },
+ {
+  "t": 19.657,
+  "sfx": "thud",
+  "note": "the gum lands on the sand",
+  "gain_db": -13.0
+ },
+ {
+  "t": 20.222,
+  "sfx": "ui_pop",
+  "note": "sea water does not rot it",
+  "gain_db": -9.0
+ },
+ {
+  "t": 21.077,
+  "sfx": "paper_slide",
+  "note": "the forest",
+  "gain_db": -11.0
+ },
+ {
+  "t": 21.462,
+  "sfx": "thud",
+  "note": "the axe",
+  "gain_db": -9.0
+ },
+ {
+  "t": 21.954,
+  "sfx": "thud",
+  "note": "the axe",
+  "gain_db": -9.0
+ },
+ {
+  "t": 22.447,
+  "sfx": "thud",
+  "note": "the axe",
+  "gain_db": -8.0
+ },
+ {
+  "t": 22.784,
+  "sfx": "tree_fall",
+  "note": "the tree falls",
+  "gain_db": -8.0
+ },
+ {
+  "t": 23.376,
+  "sfx": "tree_fall",
+  "note": "more trees",
+  "gain_db": -11.0
+ },
+ {
+  "t": 23.7,
+  "sfx": "tree_fall",
+  "note": "and more",
+  "gain_db": -13.0
+ },
+ {
+  "t": 24.364,
+  "sfx": "paper_slide",
+  "note": "the map of Germany",
+  "gain_db": -12.0
+ },
+ {
+  "t": 24.745,
+  "sfx": "ui_whoosh",
+  "note": "closer, to Berlin",
+  "gain_db": -13.0
+ },
+ {
+  "t": 25.937,
+  "sfx": "ui_click_soft",
+  "note": "Berlin",
+  "gain_db": -12.0
+ },
+ {
+  "t": 27.025,
+  "sfx": "ui_whoosh_short",
+  "note": "into the workshop",
+  "gain_db": -11.0
+ },
+ {
+  "t": 27.391,
+  "sfx": "pump",
+  "note": "the press turns",
+  "gain_db": -9.0,
+  "dur": 4.134
+ },
+ {
+  "t": 28.343,
+  "sfx": "ui_click_soft",
+  "note": "warm gum",
+  "gain_db": -14.0
+ },
+ {
+  "t": 29.349,
+  "sfx": "ui_click_soft",
+  "note": "copper wire",
+  "gain_db": -14.0
+ },
+ {
+  "t": 29.663,
+  "sfx": "ui_pop",
+  "note": "the end of the wire",
+  "gain_db": -12.0
+ },
+ {
+  "t": 30.243,
+  "sfx": "stamp",
+  "note": "one smooth coat",
+  "gain_db": -12.0
+ },
+ {
+  "t": 31.609,
+  "sfx": "paper_slide",
+  "note": "the finished wire",
+  "gain_db": -10.0
+ },
+ {
+  "t": 33.322,
+  "sfx": "ui_click_soft",
+  "note": "gum",
+  "gain_db": -13.0
+ },
+ {
+  "t": 33.695,
+  "sfx": "ui_click_soft",
+  "note": "copper",
+  "gain_db": -13.0
+ },
+ {
+  "t": 34.249,
+  "sfx": "chain",
+  "note": "iron wire goes on",
+  "gain_db": -12.0
+ },
+ {
+  "t": 34.532,
+  "sfx": "ui_click_soft",
+  "note": "hemp",
+  "gain_db": -14.0
+ },
+ {
+  "t": 34.869,
+  "sfx": "ui_click_soft",
+  "note": "iron",
+  "gain_db": -13.0
+ },
+ {
+  "t": 35.626,
+  "sfx": "paper_slide",
+  "note": "the English Channel",
+  "gain_db": -11.0
+ },
+ {
+  "t": 35.703,
+  "sfx": "waves",
+  "note": "the sea",
+  "gain_db": -8.0,
+  "dur": 2.825
+ },
+ {
+  "t": 36.398,
+  "sfx": "ui_click_soft",
+  "note": "England",
+  "gain_db": -14.0
+ },
+ {
+  "t": 36.565,
+  "sfx": "ui_click_soft",
+  "note": "France",
+  "gain_db": -15.0
+ },
+ {
+  "t": 37.149,
+  "sfx": "spark",
+  "note": "the first current goes across",
+  "gain_db": -9.0
+ },
+ {
+  "t": 37.373,
+  "sfx": "telegraph_run",
+  "note": "it worked",
+  "gain_db": -11.0
+ },
+ {
+  "t": 38.248,
+  "sfx": "ui_whoosh_short",
+  "note": "over the land to London",
+  "gain_db": -13.0
+ },
+ {
+  "t": 38.806,
+  "sfx": "paper_slide",
+  "note": "Reuter's portrait",
+  "gain_db": -11.0
+ },
+ {
+  "t": 39.664,
+  "sfx": "ui_click_soft",
+  "note": "London",
+  "gain_db": -13.0
+ },
+ {
+  "t": 40.48,
+  "sfx": "paper_rustle",
+  "note": "his stock prices",
+  "gain_db": -11.0
+ },
+ {
+  "t": 41.269,
+  "sfx": "telegraph_run",
+  "note": "go under the sea",
+  "gain_db": -10.0
+ },
+ {
+  "t": 41.363,
+  "sfx": "waves",
+  "note": "the Channel",
+  "gain_db": -11.0,
+  "dur": 1.636
+ },
+ {
+  "t": 42.803,
+  "sfx": "paper_slide",
+  "note": "the map of the Channel",
+  "gain_db": -10.0
+ },
+ {
+  "t": 43.718,
+  "sfx": "ui_pop",
+  "note": "it worked here",
+  "gain_db": -9.0
+ },
+ {
+  "t": 45.373,
+  "sfx": "stamp",
+  "note": "20 miles",
+  "gain_db": -9.0
+ },
+ {
+  "t": 46.132,
+  "sfx": "ui_whoosh",
+  "note": "out to the whole Atlantic",
+  "gain_db": -10.0
+ },
+ {
+  "t": 48.464,
+  "sfx": "stamp",
+  "note": "2,000 miles",
+  "gain_db": -7.0
+ },
+ {
+  "t": 49.64,
+  "sfx": "paper_slide",
+  "note": "the quay",
+  "gain_db": -10.0
+ },
+ {
+  "t": 49.75,
+  "sfx": "rumble",
+  "note": "the drum rolls in",
+  "gain_db": -13.0,
+  "dur": 1.1
+ },
+ {
+  "t": 50.74,
+  "sfx": "thud",
+  "note": "the drum stops at the edge",
+  "gain_db": -5.0
+ },
+ {
+  "t": 50.8,
+  "sfx": "stamp",
+  "note": "2,000 miles",
+  "gain_db": -11.0
+ },
+ {
+  "t": 51.2,
+  "sfx": "ui_pop",
+  "note": "how?",
+  "gain_db": -7.0
+ },
+ {
+  "t": 52.55,
+  "sfx": "paper_slide",
+  "note": "the map of the ocean",
+  "gain_db": -11.0
+ },
+ {
+  "t": 52.611,
+  "sfx": "waves",
+  "note": "the ocean",
+  "gain_db": -9.0,
+  "dur": 14.904
+ },
+ {
+  "t": 55.252,
+  "sfx": "gulls",
+  "note": "gulls",
+  "gain_db": -15.0,
+  "dur": 2.622
+ },
+ {
+  "t": 57.006,
+  "sfx": "chain",
+  "note": "half of a cable each",
+  "gain_db": -13.0
+ },
+ {
+  "t": 57.196,
+  "sfx": "ui_click_soft",
+  "note": "half",
+  "gain_db": -13.0
+ },
+ {
+  "t": 57.428,
+  "sfx": "ui_click_soft",
+  "note": "half",
+  "gain_db": -13.0
+ },
+ {
+  "t": 62.394,
+  "sfx": "ui_pop",
+  "note": "the halves are joined",
+  "gain_db": -10.0
+ },
+ {
+  "t": 62.46,
+  "sfx": "spark",
+  "note": "joined",
+  "gain_db": -11.0
+ },
+ {
+  "t": 64.313,
+  "sfx": "quill",
+  "note": "the ships sail apart",
+  "gain_db": -14.0,
+  "dur": 2.391
+ },
+ {
+  "t": 67.558,
+  "sfx": "paper_slide",
+  "note": "the storm",
+  "gain_db": -9.0
+ },
+ {
+  "t": 67.601,
+  "sfx": "storm",
+  "note": "wind and rain",
+  "gain_db": -2.0,
+  "dur": 2.74
+ },
+ {
+  "t": 67.959,
+  "sfx": "ship_creak",
+  "note": "the ship rolls",
+  "gain_db": -7.0,
+  "dur": 2.186
+ },
+ {
+  "t": 69.971,
+  "sfx": "paper_slide",
+  "note": "calm sea",
+  "gain_db": -11.0
+ },
+ {
+  "t": 70.888,
+  "sfx": "cable_snap",
+  "note": "it breaks",
+  "gain_db": -4.0
+ },
+ {
+  "t": 71.295,
+  "sfx": "paper_slide",
+  "note": "try again",
+  "gain_db": -13.0
+ },
+ {
+  "t": 71.817,
+  "sfx": "cable_snap",
+  "note": "it breaks again",
+  "gain_db": -5.0
+ },
+ {
+  "t": 71.918,
+  "sfx": "paper_slide",
+  "note": "try again",
+  "gain_db": -14.0
+ },
+ {
+  "t": 72.406,
+  "sfx": "cable_snap",
+  "note": "and a third time",
+  "gain_db": -5.0
+ },
+ {
+  "t": 73.359,
+  "sfx": "paper_slide",
+  "note": "the end of July",
+  "gain_db": -10.0
+ },
+ {
+  "t": 73.416,
+  "sfx": "waves",
+  "note": "calm sea",
+  "gain_db": -9.0,
+  "dur": 7.706
+ },
+ {
+  "t": 74.692,
+  "sfx": "chain",
+  "note": "joined once more",
+  "gain_db": -10.0
+ },
+ {
+  "t": 74.774,
+  "sfx": "ui_pop",
+  "note": "joined",
+  "gain_db": -11.0
+ },
+ {
+  "t": 77.492,
+  "sfx": "stamp",
+  "note": "it held",
+  "gain_db": -8.0
+ },
+ {
+  "t": 78.982,
+  "sfx": "splash",
+  "note": "the rowing boats take the ends ashore",
+  "gain_db": -15.0
+ },
+ {
+  "t": 79.395,
+  "sfx": "ui_click_soft",
+  "note": "Ireland",
+  "gain_db": -14.0
+ },
+ {
+  "t": 80.308,
+  "sfx": "ui_click_soft",
+  "note": "Newfoundland",
+  "gain_db": -14.0
+ },
+ {
+  "t": 80.466,
+  "sfx": "spark",
+  "note": "the first current",
+  "gain_db": -9.0
+ },
+ {
+  "t": 80.591,
+  "sfx": "telegraph_run",
+  "note": "all the way across",
+  "gain_db": -11.0
+ },
+ {
+  "t": 82.899,
+  "sfx": "paper_slide",
+  "note": "Queen Victoria",
+  "gain_db": -11.0
+ },
+ {
+  "t": 83.708,
+  "sfx": "paper_rustle",
+  "note": "her message",
+  "gain_db": -13.0
+ },
+ {
+  "t": 84.407,
+  "sfx": "spark",
+  "note": "it goes into the cable",
+  "gain_db": -11.0
+ },
+ {
+  "t": 85.397,
+  "sfx": "paper_slide",
+  "note": "the president",
+  "gain_db": -11.0
+ },
+ {
+  "t": 86.69,
+  "sfx": "ui_typing",
+  "note": "98 words are laid out",
+  "gain_db": -9.0,
+  "dur": 0.95
+ },
+ {
+  "t": 87.488,
+  "sfx": "ui_click_soft",
+  "note": "98 words",
+  "gain_db": -12.0
+ },
+ {
+  "t": 88.168,
+  "sfx": "ui_pop",
+  "note": "the clock",
+  "gain_db": -14.0
+ },
+ {
+  "t": 88.45,
+  "sfx": "clock_tick",
+  "note": "the hours go by",
+  "gain_db": -5.0,
+  "dur": 3.525
+ },
+ {
+  "t": 89.934,
+  "sfx": "stamp",
+  "note": "16 hours",
+  "gain_db": -9.0
+ },
+ {
+  "t": 92.556,
+  "sfx": "telegraph_tap",
+  "note": "one word",
+  "gain_db": -10.0
+ },
+ {
+  "t": 93.197,
+  "sfx": "stamp",
+  "note": "10 minutes a word",
+  "gain_db": -10.0
+ },
+ {
+  "t": 94.095,
+  "sfx": "paper_rustle",
+  "note": "the words are cleared away",
+  "gain_db": -11.0
+ },
+ {
+  "t": 94.346,
+  "sfx": "waves",
+  "note": "a steamer",
+  "gain_db": -8.0,
+  "dur": 3.966
+ },
+ {
+  "t": 97.228,
+  "sfx": "stamp",
+  "note": "10 days",
+  "gain_db": -8.0
+ },
+ {
+  "t": 98.4,
+  "sfx": "paper_slide",
+  "note": "New York, the next night",
+  "gain_db": -11.0
+ },
+ {
+  "t": 98.706,
+  "sfx": "crowd_cheer",
+  "note": "the crowd",
+  "gain_db": -10.0,
+  "dur": 3.372
+ },
+ {
+  "t": 99.452,
+  "sfx": "fireworks",
+  "note": "fireworks",
+  "gain_db": -8.0
+ },
+ {
+  "t": 100.222,
+  "sfx": "fireworks",
+  "note": "fireworks",
+  "gain_db": -10.0
+ },
+ {
+  "t": 101.639,
+  "sfx": "fireworks",
+  "note": "fireworks",
+  "gain_db": -11.0
+ },
+ {
+  "t": 102.237,
+  "sfx": "fireworks",
+  "note": "fireworks",
+  "gain_db": -11.0
+ },
+ {
+  "t": 102.67,
+  "sfx": "ui_click_soft",
+  "note": "City Hall",
+  "gain_db": -13.0
+ },
+ {
+  "t": 102.783,
+  "sfx": "spark",
+  "note": "a spark lands on the tower",
+  "gain_db": -7.0
+ },
+ {
+  "t": 102.919,
+  "sfx": "fire",
+  "note": "City Hall burns",
+  "gain_db": -4.0,
+  "dur": 7.526
+ },
+ {
+  "t": 105.024,
+  "sfx": "spark",
+  "note": "a rocket comes down on the roof",
+  "gain_db": -5.0
+ },
+ {
+  "t": 108.082,
+  "sfx": "tree_fall",
+  "note": "the roof gives way",
+  "gain_db": -9.0
+ },
+ {
+  "t": 109.346,
+  "sfx": "thud",
+  "note": "the statue lands in the hall",
+  "gain_db": -2.0
+ },
+ {
+  "t": 109.401,
+  "sfx": "rumble",
+  "note": "dust",
+  "gain_db": -9.0
+ },
+ {
+  "t": 110.4,
+  "sfx": "paper_slide",
+  "note": "Broadway",
+  "gain_db": -12.0
+ },
+ {
+  "t": 110.603,
+  "sfx": "crowd_cheer",
+  "note": "the crowd",
+  "gain_db": -8.0,
+  "dur": 4.831
+ },
+ {
+  "t": 110.87,
+  "sfx": "march",
+  "note": "the parade",
+  "gain_db": -7.0,
+  "dur": 4.564
+ },
+ {
+  "t": 112.604,
+  "sfx": "ui_click_soft",
+  "note": "New York",
+  "gain_db": -14.0
+ },
+ {
+  "t": 115.154,
+  "sfx": "paper_slide",
+  "note": "the paper strip slides in",
+  "gain_db": -10.0
+ },
+ {
+  "t": 115.354,
+  "sfx": "quill",
+  "note": "the pen draws the signal",
+  "gain_db": -9.0,
+  "dur": 4.747
+ },
+ {
+  "t": 115.513,
+  "sfx": "telegraph_run",
+  "note": "the signal",
+  "gain_db": -10.0
+ },
+ {
+  "t": 116.284,
+  "sfx": "ui_click_soft",
+  "note": "the signal",
+  "gain_db": -14.0
+ },
+ {
+  "t": 117.954,
+  "sfx": "telegraph_run",
+  "note": "it gets weaker",
+  "gain_db": -15.0
+ },
+ {
+  "t": 119.562,
+  "sfx": "telegraph_tap",
+  "note": "the last tap",
+  "gain_db": -18.0
+ }
+]

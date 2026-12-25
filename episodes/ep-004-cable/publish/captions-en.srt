@@ -1,0 +1,951 @@
+1
+00:00:00,000 --> 00:00:03,720
+In 1850, the fastest way
+to get news from Brussels
+
+2
+00:00:03,760 --> 00:00:06,930
+to the German city of Aachen was a pigeon.
+
+3
+00:00:07,080 --> 00:00:09,470
+The train took about 8 hours.
+
+4
+00:00:09,520 --> 00:00:11,810
+The bird took about 2.
+
+5
+00:00:12,420 --> 00:00:15,280
+Today, a message can reach
+the other side of the planet
+
+6
+00:00:15,320 --> 00:00:18,390
+in the time it takes that
+bird to beat its wings once.
+
+7
+00:00:20,090 --> 00:00:22,950
+In between, we strung
+wires across the land,
+
+8
+00:00:22,990 --> 00:00:26,800
+laid cables under the sea, and
+filled the sky with satellites.
+
+9
+00:00:27,130 --> 00:00:32,160
+So it is easy to think that everything
+we send now goes up. It does not.
+
+10
+00:00:32,430 --> 00:00:34,470
+More than 99 percent of the data
+
+11
+00:00:34,510 --> 00:00:37,690
+that crosses between continents
+runs along the bottom
+
+12
+00:00:37,730 --> 00:00:41,180
+of the sea, in cables about
+as thick as a garden hose.
+
+13
+00:00:42,290 --> 00:00:45,820
+So how did we get from a bird to that?
+
+14
+00:00:45,950 --> 00:00:49,450
+And with more than 11,000 Starlink
+satellites over our heads,
+
+15
+00:00:49,490 --> 00:00:52,460
+why do we still need a wire under the sea?
+
+16
+00:00:53,400 --> 00:00:59,660
+The story has five chapters. The pigeon.
+The telegraph. The cable. The glass.
+
+17
+00:00:59,700 --> 00:01:01,130
+And the satellite.
+
+18
+00:01:03,760 --> 00:01:05,910
+Chapter 1: the pigeon.
+
+19
+00:01:07,210 --> 00:01:13,230
+In 1850, Julius Reuter sold news in Aachen,
+and he wanted to be first with it.
+
+20
+00:01:13,270 --> 00:01:17,190
+The stock prices he needed were
+in Brussels, about 75 miles away.
+
+21
+00:01:17,230 --> 00:01:19,660
+So he hired 45 pigeons.
+
+22
+00:01:20,190 --> 00:01:23,520
+A homing pigeon flies only one way: home.
+
+23
+00:01:23,790 --> 00:01:25,780
+So the birds lived in Aachen.
+
+24
+00:01:26,030 --> 00:01:29,700
+Each day, they rode the train
+to Brussels in a basket.
+
+25
+00:01:30,050 --> 00:01:32,370
+There, someone tied a note
+with the stock prices
+
+26
+00:01:32,410 --> 00:01:35,680
+to a bird and let it go,
+and the bird flew home.
+
+27
+00:01:36,040 --> 00:01:39,670
+It worked. But a pigeon could
+carry only a small note.
+
+28
+00:01:39,820 --> 00:01:42,960
+It flew only by day,
+and only in one direction.
+
+29
+00:01:42,000 --> 00:01:45,330
+And no pigeon could cross an ocean.
+
+30
+00:01:45,770 --> 00:01:48,340
+Meanwhile, the telegraph
+was getting closer.
+
+31
+00:01:48,510 --> 00:01:51,010
+One wire already ran
+from Paris to Brussels,
+
+32
+00:01:51,050 --> 00:01:53,600
+and another one ran from Aachen to Berlin.
+
+33
+00:01:53,870 --> 00:01:56,940
+Only the stretch between
+Brussels and Aachen was missing.
+
+34
+00:01:57,010 --> 00:02:00,470
+By the spring of 1851,
+the wire had closed the gap,
+
+35
+00:02:00,510 --> 00:02:02,620
+and the pigeons were out of work.
+
+36
+00:02:02,770 --> 00:02:04,760
+How does a wire beat a bird?
+
+37
+00:02:07,340 --> 00:02:09,490
+Chapter 2: the telegraph.
+
+38
+00:02:10,900 --> 00:02:16,720
+Six years before Reuter's pigeons,
+in May 1844, Samuel Morse sent four words
+
+39
+00:02:16,760 --> 00:02:21,580
+from Washington to Baltimore, about
+40 miles away: What hath God wrought.
+
+40
+00:02:21,620 --> 00:02:24,190
+A pigeon would have needed about an hour.
+
+41
+00:02:24,330 --> 00:02:27,030
+The words arrived as fast
+as he could tap them.
+
+42
+00:02:27,470 --> 00:02:30,330
+So how do you send a word down a wire?
+
+43
+00:02:30,370 --> 00:02:35,260
+You need a battery,
+a switch and a very long wire.
+
+44
+00:02:35,690 --> 00:02:39,240
+Press the switch, and
+electricity runs down the wire.
+
+45
+00:02:39,470 --> 00:02:41,420
+Let go, and it stops.
+
+46
+00:02:41,960 --> 00:02:45,910
+At the far end, the wire is
+wound around a piece of iron.
+
+47
+00:02:46,100 --> 00:02:50,020
+When the electricity arrives,
+the iron turns into a magnet.
+
+48
+00:02:50,060 --> 00:02:51,980
+It pulls down a metal arm,
+
+49
+00:02:52,020 --> 00:02:55,630
+and the arm presses a mark
+into a moving strip of paper.
+
+50
+00:02:55,820 --> 00:03:00,030
+When the electricity stops,
+a spring pulls the arm back up.
+
+51
+00:03:00,440 --> 00:03:02,630
+A short press makes a dot.
+
+52
+00:03:02,740 --> 00:03:04,890
+A long press makes a dash.
+
+53
+00:03:05,220 --> 00:03:07,490
+Every letter has its own pattern.
+
+54
+00:03:08,610 --> 00:03:12,440
+But the longer the wire, the
+weaker the electricity gets.
+
+55
+00:03:12,510 --> 00:03:16,100
+So every so often along the
+line, there was a relay:
+
+56
+00:03:16,550 --> 00:03:19,940
+another magnet, another
+switch and a fresh battery.
+
+57
+00:03:20,070 --> 00:03:23,000
+The weak current only
+had to work the magnet.
+
+58
+00:03:23,050 --> 00:03:24,910
+The magnet closed the switch,
+
+59
+00:03:24,950 --> 00:03:28,320
+and a strong new current
+ran on down the next wire.
+
+60
+00:03:28,770 --> 00:03:32,720
+Relay after relay, a message
+could cross a whole country.
+
+61
+00:03:33,300 --> 00:03:35,350
+Until it came to the sea.
+
+62
+00:03:35,660 --> 00:03:40,170
+Salt water carries electricity,
+so a bare wire in the sea leaks.
+
+63
+00:03:40,560 --> 00:03:44,770
+News still crossed the Atlantic by
+ship, and that took about 10 days.
+
+64
+00:03:45,000 --> 00:03:47,790
+So how do you take a wire across an ocean?
+
+65
+00:03:50,220 --> 00:03:52,410
+Chapter 3: the cable.
+
+66
+00:03:53,520 --> 00:03:55,490
+The wire needed a coat.
+
+67
+00:03:55,720 --> 00:03:58,730
+The answer came from a
+tree in Southeast Asia.
+
+68
+00:03:58,920 --> 00:04:02,330
+Its sap dries into a gum
+called gutta-percha.
+
+69
+00:04:02,500 --> 00:04:05,590
+In hot water, it goes as soft as clay.
+
+70
+00:04:05,760 --> 00:04:10,490
+When it cools, it sets hard again,
+and sea water does not rot it.
+
+71
+00:04:10,960 --> 00:04:13,790
+Tens of thousands of trees
+were cut down for it.
+
+72
+00:04:14,260 --> 00:04:16,420
+In 1847, in Berlin,
+
+73
+00:04:16,460 --> 00:04:21,030
+a machine pressed the warm gum around
+a copper wire in one smooth coat.
+
+74
+00:04:21,300 --> 00:04:24,900
+Four years later, a cable made
+that way, wrapped in iron,
+
+75
+00:04:24,940 --> 00:04:28,170
+was laid under the English
+Channel, and it worked.
+
+76
+00:04:28,520 --> 00:04:32,110
+Reuter moved to London, and his
+stock prices went under the sea.
+
+77
+00:04:32,610 --> 00:04:36,260
+That worked for the Channel,
+which is only about 20 miles wide.
+
+78
+00:04:36,470 --> 00:04:39,120
+But the Atlantic is about 2,000.
+
+79
+00:04:39,390 --> 00:04:41,460
+How do you lay a cable that long?
+
+80
+00:04:42,640 --> 00:04:48,150
+In 1858, two warships sailed out,
+each one carrying half of a cable.
+
+81
+00:04:48,280 --> 00:04:53,360
+The plan was to meet in the middle
+of the ocean, join the two halves,
+
+82
+00:04:53,400 --> 00:04:57,070
+and sail apart, letting the
+cable down behind them.
+
+83
+00:04:57,380 --> 00:04:59,510
+First they ran into a storm.
+
+84
+00:04:59,620 --> 00:05:02,630
+Then the cable broke, three times.
+
+85
+00:05:02,840 --> 00:05:05,670
+At the end of July,
+they joined it once more,
+
+86
+00:05:05,820 --> 00:05:10,710
+and this time it held, all the
+way from Ireland to Newfoundland.
+
+87
+00:05:11,280 --> 00:05:16,250
+On the 16th of August, Queen Victoria
+sent a message to the American president.
+
+88
+00:05:16,420 --> 00:05:21,770
+It was 98 words long, and it
+took 16 hours to get across.
+
+89
+00:05:21,940 --> 00:05:24,510
+That is about 10 minutes a word.
+
+90
+00:05:24,660 --> 00:05:27,950
+But by ship, it would have taken 10 days.
+
+91
+00:05:28,520 --> 00:05:33,230
+In New York, people were so excited
+that they almost burned down City Hall.
+
+92
+00:05:33,460 --> 00:05:35,800
+Their fireworks set the roof on fire,
+
+93
+00:05:35,840 --> 00:05:39,950
+and the wooden statue of Justice
+fell through into the hall below.
+
+94
+00:05:40,520 --> 00:05:44,810
+On the 1st of September, the city
+held a big parade for the cable.
+
+95
+00:05:44,900 --> 00:05:48,130
+Those same days, its signals were fading.
+
+96
+00:05:48,340 --> 00:05:51,090
+Within weeks, the line was dead.
+
+97
+00:05:53,270 --> 00:05:55,850
+To see what went wrong,
+cut the cable open.
+
+98
+00:05:55,890 --> 00:05:59,540
+In the middle is copper,
+to carry the current.
+
+99
+00:05:59,830 --> 00:06:03,090
+Around the copper is the gum,
+to keep the current in.
+
+100
+00:06:03,130 --> 00:06:07,210
+Around the gum is tarred
+hemp, and around that,
+
+101
+00:06:07,250 --> 00:06:10,340
+iron wire, to keep the
+cable from snapping.
+
+102
+00:06:10,970 --> 00:06:12,530
+The first problem was the gum.
+
+103
+00:06:12,570 --> 00:06:15,850
+The cable had waited for
+months before it was laid,
+
+104
+00:06:15,890 --> 00:06:17,970
+some of it out in the summer sun.
+
+105
+00:06:18,010 --> 00:06:21,100
+In places, the gum had gone soft.
+
+106
+00:06:21,680 --> 00:06:23,770
+The second problem was the distance.
+
+107
+00:06:23,880 --> 00:06:27,590
+On land, a relay makes
+the signal strong again.
+
+108
+00:06:27,680 --> 00:06:30,330
+Under the sea, there was no relay.
+
+109
+00:06:30,480 --> 00:06:34,040
+And a very long cable fills
+up with electricity slowly,
+
+110
+00:06:34,080 --> 00:06:36,710
+like a long hose fills with water.
+
+111
+00:06:36,760 --> 00:06:42,190
+So a sharp tap in Ireland came out in
+Newfoundland as a slow, weak swell.
+
+112
+00:06:42,840 --> 00:06:45,800
+Wildman Whitehouse, the
+cable company's electrician,
+
+113
+00:06:45,840 --> 00:06:51,230
+had an answer: push harder,
+with up to about 2,000 volts.
+
+114
+00:06:51,360 --> 00:06:54,450
+But he was pushing on gum
+that was already weak.
+
+115
+00:06:54,760 --> 00:06:59,830
+Somewhere on the sea floor, it gave way,
+and the current leaked into the sea.
+
+116
+00:07:00,930 --> 00:07:04,460
+It was seven years before anyone
+tried the Atlantic again.
+
+117
+00:07:04,550 --> 00:07:08,070
+When Abraham Lincoln was
+shot, in April 1865,
+
+118
+00:07:08,110 --> 00:07:11,600
+the news still took 12
+days to reach London.
+
+119
+00:07:12,010 --> 00:07:17,340
+That summer, the biggest ship in the
+world set out, the Great Eastern.
+
+120
+00:07:17,490 --> 00:07:20,080
+She could carry the
+whole cable by herself.
+
+121
+00:07:20,530 --> 00:07:23,620
+Two days short of Newfoundland,
+the cable snapped,
+
+122
+00:07:24,110 --> 00:07:26,720
+and the end sank in water two miles deep.
+
+123
+00:07:28,610 --> 00:07:34,020
+In 1866, she came back and laid
+another one, and this one worked.
+
+124
+00:07:34,290 --> 00:07:38,320
+But the crew was not done. They went
+back for the cable they had lost.
+
+125
+00:07:38,730 --> 00:07:41,780
+They let down a hook on
+a rope two miles long,
+
+126
+00:07:42,130 --> 00:07:45,380
+dragged it across the sea
+floor, and caught it.
+
+127
+00:07:46,280 --> 00:07:49,590
+They joined it to new cable and
+took it the rest of the way.
+
+128
+00:07:49,880 --> 00:07:52,610
+Now there were two cables
+across the Atlantic.
+
+129
+00:07:53,870 --> 00:07:56,960
+And this time, nobody pushed harder.
+
+130
+00:07:57,170 --> 00:08:01,200
+A scientist named William Thomson
+had a way to listen better.
+
+131
+00:08:01,390 --> 00:08:05,460
+He hung a tiny mirror on a thread,
+with a magnet on its back.
+
+132
+00:08:05,690 --> 00:08:08,300
+Even a very weak current could turn it,
+
+133
+00:08:08,370 --> 00:08:11,500
+and a spot of light swung across a scale.
+
+134
+00:08:12,050 --> 00:08:14,900
+Now the Queen's message would
+have taken about 12 minutes.
+
+135
+00:08:15,190 --> 00:08:17,680
+But it was still one message at a time.
+
+136
+00:08:17,890 --> 00:08:20,500
+How do you send a million at once?
+
+137
+00:08:23,690 --> 00:08:26,100
+Chapter 4: the glass.
+
+138
+00:08:27,650 --> 00:08:32,120
+For more than 100 years, the
+cables carried electricity:
+
+139
+00:08:32,250 --> 00:08:35,490
+first dots and dashes, then voices.
+
+140
+00:08:35,530 --> 00:08:38,150
+Then, in the 1960s,
+
+141
+00:08:38,190 --> 00:08:43,240
+an engineer named Charles Kao was
+experimenting with light and glass.
+
+142
+00:08:44,610 --> 00:08:49,450
+In the glass they had then, light
+faded out after about 65 feet.
+
+143
+00:08:49,490 --> 00:08:54,660
+But Kao found that the glass was
+not to blame. The dirt in it was.
+
+144
+00:08:55,030 --> 00:09:00,520
+Shine a light into very clear glass,
+and it just keeps going, for 60 miles.
+
+145
+00:09:01,240 --> 00:09:04,310
+Take a long, thin thread of that glass.
+
+146
+00:09:04,660 --> 00:09:06,490
+Light goes in at one end.
+
+147
+00:09:06,640 --> 00:09:10,180
+It hits the side at such a low
+angle that it bounces back in,
+
+148
+00:09:10,220 --> 00:09:13,890
+again and again, all
+the way to the far end.
+
+149
+00:09:14,060 --> 00:09:18,030
+In the old cable, a sharp
+tap became a slow swell.
+
+150
+00:09:18,360 --> 00:09:23,910
+A flash of light stays a flash, and it
+crosses the ocean at the speed of light.
+
+151
+00:09:24,920 --> 00:09:27,600
+Kao was so excited that he
+went from one glass factory
+
+152
+00:09:27,640 --> 00:09:30,010
+to the next to tell people about it.
+
+153
+00:09:30,060 --> 00:09:33,650
+In 1970, the first thread
+that clear was made.
+
+154
+00:09:34,150 --> 00:09:39,270
+To make the thread, a rod of very pure
+glass is heated until it goes soft,
+
+155
+00:09:39,310 --> 00:09:42,020
+and pulled out as thin as a hair.
+
+156
+00:09:42,310 --> 00:09:44,820
+One rod makes many miles of it.
+
+157
+00:09:45,190 --> 00:09:47,650
+With that, they could build a cable.
+
+158
+00:09:47,690 --> 00:09:52,830
+In 1988, the first glass
+cable crossed the Atlantic.
+
+159
+00:09:52,870 --> 00:09:56,890
+It could carry about 40,000
+phone calls at once.
+
+160
+00:09:56,930 --> 00:10:01,790
+The message is still on and off,
+like Morse's dots and dashes.
+
+161
+00:10:01,830 --> 00:10:05,180
+But now it flashes billions
+of times a second.
+
+162
+00:10:05,750 --> 00:10:07,890
+The relays are on the sea floor now.
+
+163
+00:10:07,930 --> 00:10:12,960
+About every 40 or 50 miles,
+an amplifier makes the light bright again.
+
+164
+00:10:13,540 --> 00:10:18,370
+Cut a modern cable open, and it
+is the same idea as in 1858:
+
+165
+00:10:18,440 --> 00:10:20,600
+a thread to carry the signal,
+
+166
+00:10:20,640 --> 00:10:25,650
+a coat to keep the sea out, and
+steel to keep it from snapping.
+
+167
+00:10:25,780 --> 00:10:29,570
+There are about 600 cables
+on the sea floor today.
+
+168
+00:10:30,820 --> 00:10:32,430
+Cables still break.
+
+169
+00:10:32,820 --> 00:10:37,690
+The islands of Tonga, in the Pacific,
+had one cable to the rest of the world.
+
+170
+00:10:38,040 --> 00:10:43,290
+In January 2022, a volcano blew up
+under the sea and tore it apart.
+
+171
+00:10:43,820 --> 00:10:46,770
+About 100,000 people were cut off.
+
+172
+00:10:47,240 --> 00:10:49,800
+A ship had to sail out, let down a hook
+
+173
+00:10:49,840 --> 00:10:53,630
+and pull up the broken
+ends, just like in 1866.
+
+174
+00:10:54,020 --> 00:10:57,560
+The crew put in about
+57 miles of new cable.
+
+175
+00:10:57,600 --> 00:10:59,430
+It took 38 days.
+
+176
+00:11:00,140 --> 00:11:05,190
+Until then, there was only one
+way to get a message out: up.
+
+177
+00:11:07,810 --> 00:11:10,300
+Chapter 5: the satellite.
+
+178
+00:11:11,590 --> 00:11:14,010
+A satellite is a relay in the sky.
+
+179
+00:11:14,050 --> 00:11:16,490
+It catches a radio signal from the ground
+
+180
+00:11:16,530 --> 00:11:19,220
+and sends it down again somewhere else.
+
+181
+00:11:19,710 --> 00:11:24,640
+SpaceX's Starlink satellites
+fly low, about 300 miles up.
+
+182
+00:11:24,830 --> 00:11:27,390
+Each one crosses your
+sky in a few minutes,
+
+183
+00:11:27,430 --> 00:11:30,080
+so there has to be another
+one right behind it.
+
+184
+00:11:30,150 --> 00:11:32,380
+The first ones went up in 2019.
+
+185
+00:11:32,690 --> 00:11:35,220
+Now there are more than 11,000.
+
+186
+00:11:35,760 --> 00:11:39,440
+A dish on your roof sends
+your message up by radio.
+
+187
+00:11:39,480 --> 00:11:41,840
+If there is a station
+on the ground nearby,
+
+188
+00:11:41,880 --> 00:11:44,330
+the satellite sends it straight back down.
+
+189
+00:11:44,420 --> 00:11:49,110
+If there is not, it passes the message
+to the next satellite with a laser.
+
+190
+00:11:49,300 --> 00:11:54,030
+That one passes it to the next, and the
+next, until there is a station below.
+
+191
+00:11:54,300 --> 00:11:57,730
+And that station is plugged
+into a glass cable.
+
+192
+00:12:00,300 --> 00:12:03,570
+So why do we still need
+a wire under the sea?
+
+193
+00:12:03,860 --> 00:12:07,520
+In 2025, SpaceX said all
+its satellites together
+
+194
+00:12:07,560 --> 00:12:11,350
+could carry about 450
+trillion bits a second.
+
+195
+00:12:11,900 --> 00:12:16,750
+One new cable, from America to
+Spain, is built to carry 480.
+
+196
+00:12:17,300 --> 00:12:19,350
+SpaceX keeps adding more.
+
+197
+00:12:19,760 --> 00:12:22,250
+But there are about 600 cables.
+
+198
+00:12:22,900 --> 00:12:26,220
+Satellites reach the places
+a cable cannot: a ship,
+
+199
+00:12:26,260 --> 00:12:29,910
+a plane, an island whose
+cable has just snapped.
+
+200
+00:12:30,240 --> 00:12:34,510
+Between continents, almost everything
+else goes through the glass.
+
+201
+00:12:35,760 --> 00:12:39,080
+By ship, the Queen's message
+would have taken 10 days.
+
+202
+00:12:39,120 --> 00:12:41,770
+The first cable took 16 hours.
+
+203
+00:12:41,820 --> 00:12:44,210
+The next one took 12 minutes.
+
+204
+00:12:44,340 --> 00:12:47,330
+Now it takes a thirtieth of a second.
+
+205
+00:12:47,930 --> 00:12:51,480
+In 1850, the fastest
+thing we had was a bird.
+
+206
+00:12:52,270 --> 00:12:56,180
+The birds are still up there, and now
+the satellites are up there with them.

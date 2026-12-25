@@ -1,0 +1,6158 @@
+{
+ "library": "0.1-draft",
+ "total": 782.5,
+ "changes": 51,
+ "changes_in_a_pause": 51,
+ "max_tempo_change_pct": 2.5,
+ "music_under_voice_db": 23.5,
+ "pieces_used": [
+  "curious",
+  "everyday",
+  "excited",
+  "outro",
+  "sad",
+  "tense",
+  "theme",
+  "wonder"
+ ],
+ "effects": 915,
+ "cues": [
+  {
+   "mood": "theme",
+   "p0": 0,
+   "t0": 0.0,
+   "into": "film",
+   "out": "turn",
+   "t1": 12.37,
+   "next": "wonder",
+   "next_t0": 12.37,
+   "bars": 4,
+   "last_bar_beats": 4.0,
+   "bpm": 97.0,
+   "tempo_change_pct": 1.1,
+   "title": "Page One"
+  },
+  {
+   "mood": "wonder",
+   "p0": 1,
+   "t0": 12.37,
+   "into": "turn",
+   "out": "turn",
+   "t1": 20.04,
+   "next": "theme",
+   "next_t0": 20.04,
+   "bars": 2,
+   "last_bar_beats": 4.5,
+   "bpm": 97.8,
+   "tempo_change_pct": 1.9,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "theme",
+   "p0": 2,
+   "t0": 20.04,
+   "into": "turn",
+   "out": "rest",
+   "t1": 30.63,
+   "next": "curious",
+   "next_t0": 32.63,
+   "bars": 3,
+   "last_bar_beats": 5.0,
+   "bpm": 96.3,
+   "tempo_change_pct": 0.3,
+   "title": "Page One"
+  },
+  {
+   "mood": "curious",
+   "p0": 2,
+   "t0": 32.63,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 42.24,
+   "next": "curious",
+   "next_t0": 42.24,
+   "bars": 3,
+   "last_bar_beats": 4.5,
+   "bpm": 103.0,
+   "tempo_change_pct": -0.9,
+   "title": "How Come?"
+  },
+  {
+   "mood": "curious",
+   "p0": 3,
+   "t0": 42.24,
+   "into": "turn",
+   "out": "turn",
+   "t1": 53.35,
+   "next": "theme",
+   "next_t0": 53.35,
+   "bars": 4,
+   "last_bar_beats": 3.5,
+   "bpm": 105.3,
+   "tempo_change_pct": 1.3,
+   "title": "How Come?"
+  },
+  {
+   "mood": "theme",
+   "p0": 4,
+   "t0": 53.35,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 61.21,
+   "next": "everyday",
+   "next_t0": 63.06,
+   "bars": 2,
+   "last_bar_beats": 4.5,
+   "bpm": 95.4,
+   "tempo_change_pct": -0.6,
+   "title": "Page One"
+  },
+  {
+   "mood": "everyday",
+   "p0": 5,
+   "t0": 63.06,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 95.99,
+   "next": "curious",
+   "next_t0": 95.99,
+   "bars": 12,
+   "last_bar_beats": 4.5,
+   "bpm": 95.7,
+   "tempo_change_pct": -0.4,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 8,
+   "t0": 95.99,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 124.79,
+   "next": "excited",
+   "next_t0": 126.64,
+   "bars": 11,
+   "last_bar_beats": 6.0,
+   "bpm": 104.2,
+   "tempo_change_pct": 0.2,
+   "title": "How Come?"
+  },
+  {
+   "mood": "excited",
+   "p0": 10,
+   "t0": 126.64,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 147.42,
+   "next": "curious",
+   "next_t0": 147.42,
+   "bars": 10,
+   "last_bar_beats": 4.5,
+   "bpm": 128.5,
+   "tempo_change_pct": 0.4,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "curious",
+   "p0": 12,
+   "t0": 147.42,
+   "into": "turn",
+   "out": "turn",
+   "t1": 188.56,
+   "next": "everyday",
+   "next_t0": 188.56,
+   "bars": 17,
+   "last_bar_beats": 3.5,
+   "bpm": 104.3,
+   "tempo_change_pct": 0.3,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 15,
+   "t0": 188.56,
+   "into": "turn",
+   "out": "turn",
+   "t1": 213.25,
+   "next": "tense",
+   "next_t0": 213.25,
+   "bars": 9,
+   "last_bar_beats": 3.5,
+   "bpm": 96.0,
+   "tempo_change_pct": -0.0,
+   "title": "Everyday"
+  },
+  {
+   "mood": "tense",
+   "p0": 16,
+   "t0": 213.25,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 227.79000000000002,
+   "next": "everyday",
+   "next_t0": 229.51999999999998,
+   "bars": 5,
+   "last_bar_beats": 3.5,
+   "bpm": 97.0,
+   "tempo_change_pct": 1.0,
+   "title": "Trouble"
+  },
+  {
+   "mood": "everyday",
+   "p0": 17,
+   "t0": 229.51999999999998,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 272.56,
+   "next": "wonder",
+   "next_t0": 272.56,
+   "bars": 16,
+   "last_bar_beats": 5.0,
+   "bpm": 96.2,
+   "tempo_change_pct": 0.2,
+   "title": "Everyday"
+  },
+  {
+   "mood": "wonder",
+   "p0": 20,
+   "t0": 272.56,
+   "into": "turn",
+   "out": "turn",
+   "t1": 282.59,
+   "next": "tense",
+   "next_t0": 282.59,
+   "bars": 3,
+   "last_bar_beats": 4.0,
+   "bpm": 95.7,
+   "tempo_change_pct": -0.3,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "tense",
+   "p0": 21,
+   "t0": 282.59,
+   "into": "turn",
+   "out": "turn",
+   "t1": 303.09000000000003,
+   "next": "wonder",
+   "next_t0": 303.09000000000003,
+   "bars": 7,
+   "last_bar_beats": 5.0,
+   "bpm": 96.6,
+   "tempo_change_pct": 0.6,
+   "title": "Trouble"
+  },
+  {
+   "mood": "wonder",
+   "p0": 21,
+   "t0": 303.09000000000003,
+   "into": "turn",
+   "out": "turn",
+   "t1": 328.47,
+   "next": "excited",
+   "next_t0": 328.47,
+   "bars": 9,
+   "last_bar_beats": 4.5,
+   "bpm": 95.7,
+   "tempo_change_pct": -0.3,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "excited",
+   "p0": 23,
+   "t0": 328.47,
+   "into": "turn",
+   "out": "turn",
+   "t1": 345.17,
+   "next": "sad",
+   "next_t0": 345.17,
+   "bars": 8,
+   "last_bar_beats": 3.5,
+   "bpm": 127.5,
+   "tempo_change_pct": -0.4,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "sad",
+   "p0": 24,
+   "t0": 345.17,
+   "into": "turn",
+   "out": "rest",
+   "t1": 351.15,
+   "next": "curious",
+   "next_t0": 356.61,
+   "bars": 1,
+   "last_bar_beats": 3.0,
+   "bpm": 70.2,
+   "tempo_change_pct": -2.5,
+   "title": "What Was Lost"
+  },
+  {
+   "mood": "curious",
+   "p0": 25,
+   "t0": 356.61,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 402.79,
+   "next": "tense",
+   "next_t0": 402.79,
+   "bars": 19,
+   "last_bar_beats": 4.0,
+   "bpm": 103.9,
+   "tempo_change_pct": -0.1,
+   "title": "How Come?"
+  },
+  {
+   "mood": "tense",
+   "p0": 28,
+   "t0": 402.79,
+   "into": "turn",
+   "out": "turn",
+   "t1": 420.88,
+   "next": "sad",
+   "next_t0": 420.88,
+   "bars": 6,
+   "last_bar_beats": 5.0,
+   "bpm": 96.2,
+   "tempo_change_pct": 0.2,
+   "title": "Trouble"
+  },
+  {
+   "mood": "sad",
+   "p0": 29,
+   "t0": 420.88,
+   "into": "turn",
+   "out": "turn",
+   "t1": 431.9733333333333,
+   "next": "excited",
+   "next_t0": 431.9733333333333,
+   "bars": 2,
+   "last_bar_beats": 5.5,
+   "bpm": 73.0,
+   "tempo_change_pct": 1.4,
+   "title": "What Was Lost"
+  },
+  {
+   "mood": "excited",
+   "p0": 30,
+   "t0": 431.9733333333333,
+   "into": "turn",
+   "out": "rest",
+   "t1": 443.71,
+   "next": "excited",
+   "next_t0": 447.08666666666664,
+   "bars": 5,
+   "last_bar_beats": 5.0,
+   "bpm": 127.8,
+   "tempo_change_pct": -0.2,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "excited",
+   "p0": 31,
+   "t0": 447.08666666666664,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 454.43,
+   "next": "tense",
+   "next_t0": 454.43,
+   "bars": 3,
+   "last_bar_beats": 3.5,
+   "bpm": 126.6,
+   "tempo_change_pct": -1.1,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "tense",
+   "p0": 31,
+   "t0": 454.43,
+   "into": "turn",
+   "out": "turn",
+   "t1": 466.23,
+   "next": "wonder",
+   "next_t0": 466.23,
+   "bars": 4,
+   "last_bar_beats": 3.0,
+   "bpm": 96.6,
+   "tempo_change_pct": 0.6,
+   "title": "Trouble"
+  },
+  {
+   "mood": "wonder",
+   "p0": 32,
+   "t0": 466.23,
+   "into": "turn",
+   "out": "turn",
+   "t1": 473.16,
+   "next": "curious",
+   "next_t0": 473.16,
+   "bars": 2,
+   "last_bar_beats": 3.0,
+   "bpm": 95.2,
+   "tempo_change_pct": -0.8,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "curious",
+   "p0": 33,
+   "t0": 473.16,
+   "into": "turn",
+   "out": "turn",
+   "t1": 492.0,
+   "next": "wonder",
+   "next_t0": 492.0,
+   "bars": 7,
+   "last_bar_beats": 4.5,
+   "bpm": 103.5,
+   "tempo_change_pct": -0.5,
+   "title": "How Come?"
+  },
+  {
+   "mood": "wonder",
+   "p0": 34,
+   "t0": 492.0,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 500.59,
+   "next": "everyday",
+   "next_t0": 502.37,
+   "bars": 2,
+   "last_bar_beats": 5.5,
+   "bpm": 94.3,
+   "tempo_change_pct": -1.8,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "everyday",
+   "p0": 35,
+   "t0": 502.37,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 523.88,
+   "next": "curious",
+   "next_t0": 523.88,
+   "bars": 7,
+   "last_bar_beats": 6.5,
+   "bpm": 96.2,
+   "tempo_change_pct": 0.2,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 37,
+   "t0": 523.88,
+   "into": "turn",
+   "out": "turn",
+   "t1": 541.19,
+   "next": "wonder",
+   "next_t0": 541.19,
+   "bars": 6,
+   "last_bar_beats": 6.0,
+   "bpm": 104.0,
+   "tempo_change_pct": -0.0,
+   "title": "How Come?"
+  },
+  {
+   "mood": "wonder",
+   "p0": 38,
+   "t0": 541.19,
+   "into": "turn",
+   "out": "turn",
+   "t1": 564.37,
+   "next": "excited",
+   "next_t0": 564.37,
+   "bars": 8,
+   "last_bar_beats": 5.0,
+   "bpm": 95.8,
+   "tempo_change_pct": -0.2,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "excited",
+   "p0": 39,
+   "t0": 564.37,
+   "into": "turn",
+   "out": "turn",
+   "t1": 574.1,
+   "next": "everyday",
+   "next_t0": 574.1,
+   "bars": 4,
+   "last_bar_beats": 5.0,
+   "bpm": 129.5,
+   "tempo_change_pct": 1.2,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "everyday",
+   "p0": 40,
+   "t0": 574.1,
+   "into": "turn",
+   "out": "turn",
+   "t1": 585.14,
+   "next": "wonder",
+   "next_t0": 585.14,
+   "bars": 3,
+   "last_bar_beats": 5.5,
+   "bpm": 95.1,
+   "tempo_change_pct": -0.9,
+   "title": "Everyday"
+  },
+  {
+   "mood": "wonder",
+   "p0": 41,
+   "t0": 585.14,
+   "into": "turn",
+   "out": "turn",
+   "t1": 605.7,
+   "next": "curious",
+   "next_t0": 605.7,
+   "bars": 7,
+   "last_bar_beats": 5.0,
+   "bpm": 96.3,
+   "tempo_change_pct": 0.3,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "curious",
+   "p0": 42,
+   "t0": 605.7,
+   "into": "turn",
+   "out": "turn",
+   "t1": 630.77,
+   "next": "tense",
+   "next_t0": 630.77,
+   "bars": 10,
+   "last_bar_beats": 3.5,
+   "bpm": 104.1,
+   "tempo_change_pct": 0.1,
+   "title": "How Come?"
+  },
+  {
+   "mood": "tense",
+   "p0": 44,
+   "t0": 630.77,
+   "into": "turn",
+   "out": "turn",
+   "t1": 647.19,
+   "next": "everyday",
+   "next_t0": 647.19,
+   "bars": 5,
+   "last_bar_beats": 6.5,
+   "bpm": 96.8,
+   "tempo_change_pct": 0.9,
+   "title": "Trouble"
+  },
+  {
+   "mood": "everyday",
+   "p0": 45,
+   "t0": 647.19,
+   "into": "turn",
+   "out": "rest",
+   "t1": 659.51,
+   "next": "wonder",
+   "next_t0": 667.11,
+   "bars": 4,
+   "last_bar_beats": 3.5,
+   "bpm": 95.0,
+   "tempo_change_pct": -1.1,
+   "title": "Everyday"
+  },
+  {
+   "mood": "wonder",
+   "p0": 47,
+   "t0": 667.11,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 679.66,
+   "next": "excited",
+   "next_t0": 679.66,
+   "bars": 4,
+   "last_bar_beats": 4.0,
+   "bpm": 95.6,
+   "tempo_change_pct": -0.4,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "excited",
+   "p0": 49,
+   "t0": 679.66,
+   "into": "turn",
+   "out": "turn",
+   "t1": 695.71,
+   "next": "everyday",
+   "next_t0": 695.71,
+   "bars": 7,
+   "last_bar_beats": 6.0,
+   "bpm": 127.1,
+   "tempo_change_pct": -0.7,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "everyday",
+   "p0": 50,
+   "t0": 695.71,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 717.79,
+   "next": "curious",
+   "next_t0": 719.6,
+   "bars": 8,
+   "last_bar_beats": 3.5,
+   "bpm": 96.5,
+   "tempo_change_pct": 0.5,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 51,
+   "t0": 719.6,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 742.85,
+   "next": "wonder",
+   "next_t0": 742.85,
+   "bars": 9,
+   "last_bar_beats": 4.5,
+   "bpm": 104.5,
+   "tempo_change_pct": 0.5,
+   "title": "How Come?"
+  },
+  {
+   "mood": "wonder",
+   "p0": 52,
+   "t0": 742.85,
+   "into": "turn",
+   "out": "turn",
+   "t1": 755.71,
+   "next": "theme",
+   "next_t0": 755.71,
+   "bars": 4,
+   "last_bar_beats": 4.5,
+   "bpm": 95.6,
+   "tempo_change_pct": -0.4,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "theme",
+   "p0": 53,
+   "t0": 755.71,
+   "into": "turn",
+   "out": "turn",
+   "t1": 767.88,
+   "next": "outro",
+   "next_t0": 767.88,
+   "bars": 4,
+   "last_bar_beats": 3.5,
+   "bpm": 96.1,
+   "tempo_change_pct": 0.1,
+   "title": "Page One"
+  },
+  {
+   "mood": "outro",
+   "p0": 54,
+   "t0": 767.88,
+   "into": "turn",
+   "out": "film",
+   "t1": 776.06,
+   "next": null,
+   "next_t0": 783.5,
+   "bars": 2,
+   "last_bar_beats": 3.0,
+   "bpm": 80.7,
+   "tempo_change_pct": 0.9,
+   "title": "Last Page"
+  }
+ ],
+ "sfx": [
+  {
+   "ch": "c0",
+   "t": 0.126,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 0.367,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 0.606,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 0.846,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 1.084,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 1.321,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 1.544,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 1.749,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 1.932,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 2.098,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 2.248,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 2.391,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 2.53,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 2.676,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 2.838,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 3.024,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 3.235,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 3.372,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 3.446,
+   "sfx": "ui_click_soft",
+   "note": "the name Brussels lands"
+  },
+  {
+   "ch": "c0",
+   "t": 3.578,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 3.765,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 3.936,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 4.099,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 4.265,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 4.442,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 4.632,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 4.64,
+   "sfx": "thud",
+   "note": "the signpost to Aachen comes up"
+  },
+  {
+   "ch": "c0",
+   "t": 4.836,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 5.044,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 5.244,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 5.268,
+   "sfx": "train",
+   "note": "a steam train runs under the bird"
+  },
+  {
+   "ch": "c0",
+   "t": 8.446,
+   "sfx": "stamp",
+   "note": "8 hours by train"
+  },
+  {
+   "ch": "c0",
+   "t": 10.267,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 10.515,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 10.775,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 11.029,
+   "sfx": "stamp",
+   "note": "2 hours by pigeon"
+  },
+  {
+   "ch": "c0",
+   "t": 11.031,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 11.269,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 11.486,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 11.688,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 11.884,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 12.074,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 12.293,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "day turns to night and time slows down"
+  },
+  {
+   "ch": "c0",
+   "t": 12.612,
+   "sfx": "wing_slow",
+   "note": "one single wing beat, very slow"
+  },
+  {
+   "ch": "c0",
+   "t": 16.683,
+   "sfx": "glass_clink",
+   "note": "it arrives in Auckland"
+  },
+  {
+   "ch": "c0",
+   "t": 19.764,
+   "sfx": "paper_slide",
+   "note": "a new sheet: over the fields"
+  },
+  {
+   "ch": "c0",
+   "t": 19.764,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 19.908,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 20.048,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 20.075,
+   "sfx": "thud",
+   "note": "a pole goes up"
+  },
+  {
+   "ch": "c0",
+   "t": 20.182,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 20.311,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 20.317,
+   "sfx": "thud",
+   "note": "the next pole"
+  },
+  {
+   "ch": "c0",
+   "t": 20.435,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 20.551,
+   "sfx": "thud",
+   "note": "the next pole"
+  },
+  {
+   "ch": "c0",
+   "t": 20.559,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 20.579,
+   "sfx": "telegraph_run",
+   "note": "the wire runs from pole to pole"
+  },
+  {
+   "ch": "c0",
+   "t": 20.689,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 20.843,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 21.058,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 21.063,
+   "sfx": "thud",
+   "note": "the next pole"
+  },
+  {
+   "ch": "c0",
+   "t": 21.382,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 21.633,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 21.719,
+   "sfx": "thud",
+   "note": "the next pole"
+  },
+  {
+   "ch": "c0",
+   "t": 21.816,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 21.972,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 22.117,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 22.221,
+   "sfx": "waves",
+   "note": "the land ends at the sea"
+  },
+  {
+   "ch": "c0",
+   "t": 22.258,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 22.402,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 22.554,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 22.715,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 22.884,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 22.945,
+   "sfx": "splash",
+   "note": "the cable goes over the stern"
+  },
+  {
+   "ch": "c0",
+   "t": 23.136,
+   "sfx": "gulls",
+   "note": "gulls at the ship"
+  },
+  {
+   "ch": "c0",
+   "t": 24.949,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "up out of the sky"
+  },
+  {
+   "ch": "c0",
+   "t": 25.637,
+   "sfx": "ui_whoosh_short",
+   "note": "the wings turn into solar panels"
+  },
+  {
+   "ch": "c0",
+   "t": 25.834,
+   "sfx": "radio_ping",
+   "note": "satellites everywhere"
+  },
+  {
+   "ch": "c0",
+   "t": 27.668,
+   "sfx": "ui_riser",
+   "note": "beams of light climb to the satellites"
+  },
+  {
+   "ch": "c0",
+   "t": 28.977,
+   "sfx": "radio_ping",
+   "note": "more beams"
+  },
+  {
+   "ch": "c0",
+   "t": 30.753,
+   "sfx": "thud",
+   "note": "\"It does not\": the beams go out"
+  },
+  {
+   "ch": "c0",
+   "t": 31.193,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "the camera falls through the clouds"
+  },
+  {
+   "ch": "c0",
+   "t": 32.175,
+   "sfx": "splash",
+   "note": "into the sea"
+  },
+  {
+   "ch": "c0",
+   "t": 32.445,
+   "sfx": "deep_sea",
+   "note": "deep water"
+  },
+  {
+   "ch": "c0",
+   "t": 32.97,
+   "sfx": "ui_impact_bass_1",
+   "note": "more than 99%"
+  },
+  {
+   "ch": "c0",
+   "t": 34.617,
+   "sfx": "ui_whoosh",
+   "note": "out to the whole ocean"
+  },
+  {
+   "ch": "c0",
+   "t": 36.954,
+   "sfx": "ui_whoosh",
+   "note": "back down to the cable"
+  },
+  {
+   "ch": "c0",
+   "t": 38.533,
+   "sfx": "paper_slide",
+   "note": "the cut cable"
+  },
+  {
+   "ch": "c0",
+   "t": 38.812,
+   "sfx": "ui_click_soft",
+   "note": "names of the layers"
+  },
+  {
+   "ch": "c0",
+   "t": 40.155,
+   "sfx": "paper_slide",
+   "note": "a garden hose slides in next to it"
+  },
+  {
+   "ch": "c0",
+   "t": 41.089,
+   "sfx": "ui_click_soft",
+   "note": "same thickness"
+  },
+  {
+   "ch": "c0",
+   "t": 42.445,
+   "sfx": "paper_slide",
+   "note": "next page"
+  },
+  {
+   "ch": "c0",
+   "t": 44.118,
+   "sfx": "ui_click_soft",
+   "note": "1850"
+  },
+  {
+   "ch": "c0",
+   "t": 44.211,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 44.406,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 44.582,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 44.747,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 44.76,
+   "sfx": "paper_slide",
+   "note": "the picture of today lands"
+  },
+  {
+   "ch": "c0",
+   "t": 44.906,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 45.063,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 45.224,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 45.39,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 45.562,
+   "sfx": "ui_whoosh",
+   "note": "up to the Earth"
+  },
+  {
+   "ch": "c0",
+   "t": 46.045,
+   "sfx": "ui_riser",
+   "note": "the satellites are counted"
+  },
+  {
+   "ch": "c0",
+   "t": 47.482,
+   "sfx": "stamp",
+   "note": "11,000 and more"
+  },
+  {
+   "ch": "c0",
+   "t": 49.025,
+   "sfx": "waves",
+   "note": "the sea rises over everything"
+  },
+  {
+   "ch": "c0",
+   "t": 49.173,
+   "sfx": "ui_whoosh",
+   "note": "down to the sea floor"
+  },
+  {
+   "ch": "c0",
+   "t": 53.146,
+   "sfx": "paper_slide",
+   "note": "five covered cards come up"
+  },
+  {
+   "ch": "c0",
+   "t": 53.382,
+   "sfx": "paper_slide",
+   "note": "the last card"
+  },
+  {
+   "ch": "c0",
+   "t": 54.313,
+   "sfx": "ui_pop",
+   "note": "the numbers one to five"
+  },
+  {
+   "ch": "c0",
+   "t": 55.784,
+   "sfx": "paper_slide",
+   "note": "cover 1 goes up"
+  },
+  {
+   "ch": "c0",
+   "t": 55.916,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 56.114,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 56.313,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 56.512,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 56.711,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c0",
+   "t": 56.747,
+   "sfx": "paper_slide",
+   "note": "cover 2 goes up"
+  },
+  {
+   "ch": "c0",
+   "t": 56.879,
+   "sfx": "telegraph_tap",
+   "note": "telegraph"
+  },
+  {
+   "ch": "c0",
+   "t": 57.969,
+   "sfx": "paper_slide",
+   "note": "cover 3 goes up"
+  },
+  {
+   "ch": "c0",
+   "t": 58.056,
+   "sfx": "waves",
+   "note": "the sea"
+  },
+  {
+   "ch": "c0",
+   "t": 59.095,
+   "sfx": "paper_slide",
+   "note": "cover 4 goes up"
+  },
+  {
+   "ch": "c0",
+   "t": 59.221,
+   "sfx": "glass_clink",
+   "note": "glass"
+  },
+  {
+   "ch": "c0",
+   "t": 60.426,
+   "sfx": "paper_slide",
+   "note": "cover 5 goes up"
+  },
+  {
+   "ch": "c0",
+   "t": 60.56,
+   "sfx": "radio_ping",
+   "note": "satellite"
+  },
+  {
+   "ch": "c1",
+   "t": 63.487,
+   "sfx": "paper_slide",
+   "note": "card 1 opens to the full picture"
+  },
+  {
+   "ch": "c1",
+   "t": 63.917,
+   "sfx": "wing_takeoff",
+   "note": "the pigeon flies over the roofs"
+  },
+  {
+   "ch": "c1",
+   "t": 63.987,
+   "sfx": "ui_click_soft",
+   "note": "Chapter 1"
+  },
+  {
+   "ch": "c1",
+   "t": 65.187,
+   "sfx": "stamp",
+   "note": "The Pigeon"
+  },
+  {
+   "ch": "c1",
+   "t": 66.807,
+   "sfx": "paper_slide",
+   "note": "the town of Aachen"
+  },
+  {
+   "ch": "c1",
+   "t": 68.915,
+   "sfx": "paper_slide",
+   "note": "Reuter's portrait"
+  },
+  {
+   "ch": "c1",
+   "t": 70.293,
+   "sfx": "paper_slide",
+   "note": "the news sheet"
+  },
+  {
+   "ch": "c1",
+   "t": 72.299,
+   "sfx": "stamp",
+   "note": "first"
+  },
+  {
+   "ch": "c1",
+   "t": 72.887,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c1",
+   "t": 73.827,
+   "sfx": "paper_slide",
+   "note": "the stock prices land at Brussels"
+  },
+  {
+   "ch": "c1",
+   "t": 74.787,
+   "sfx": "ui_click_soft",
+   "note": "Brussels"
+  },
+  {
+   "ch": "c1",
+   "t": 75.667,
+   "sfx": "ui_whoosh_short",
+   "note": "the way to Aachen is measured"
+  },
+  {
+   "ch": "c1",
+   "t": 76.047,
+   "sfx": "stamp",
+   "note": "75 miles"
+  },
+  {
+   "ch": "c1",
+   "t": 77.207,
+   "sfx": "ui_whoosh_short",
+   "note": "the pigeon house"
+  },
+  {
+   "ch": "c1",
+   "t": 78.065,
+   "sfx": "wing_takeoff",
+   "note": "the birds come out"
+  },
+  {
+   "ch": "c1",
+   "t": 78.413,
+   "sfx": "ui_click_soft",
+   "note": "the number of birds counts up"
+  },
+  {
+   "ch": "c1",
+   "t": 78.485,
+   "sfx": "wing_takeoff",
+   "note": "more birds"
+  },
+  {
+   "ch": "c1",
+   "t": 78.814,
+   "sfx": "wing_takeoff",
+   "note": "more birds"
+  },
+  {
+   "ch": "c1",
+   "t": 79.148,
+   "sfx": "wing_takeoff",
+   "note": "the last birds"
+  },
+  {
+   "ch": "c1",
+   "t": 80.22,
+   "sfx": "ui_whoosh",
+   "note": "back to see the whole trip"
+  },
+  {
+   "ch": "c1",
+   "t": 80.805,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c1",
+   "t": 81.034,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c1",
+   "t": 81.244,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c1",
+   "t": 81.448,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c1",
+   "t": 81.643,
+   "sfx": "ui_click_soft",
+   "note": "only one way"
+  },
+  {
+   "ch": "c1",
+   "t": 81.664,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c1",
+   "t": 81.911,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c1",
+   "t": 82.194,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c1",
+   "t": 82.402,
+   "sfx": "ui_pop",
+   "note": "home"
+  },
+  {
+   "ch": "c1",
+   "t": 83.512,
+   "sfx": "ui_whoosh",
+   "note": "closer, to the pigeon house"
+  },
+  {
+   "ch": "c1",
+   "t": 85.355,
+   "sfx": "train",
+   "note": "the basket goes to Brussels on the train"
+  },
+  {
+   "ch": "c1",
+   "t": 89.79,
+   "sfx": "paper_slide",
+   "note": "close on the hands"
+  },
+  {
+   "ch": "c1",
+   "t": 90.998,
+   "sfx": "paper_rustle",
+   "note": "the note is tied on"
+  },
+  {
+   "ch": "c1",
+   "t": 91.728,
+   "sfx": "paper_slide",
+   "note": "stock prices"
+  },
+  {
+   "ch": "c1",
+   "t": 93.417,
+   "sfx": "paper_slide",
+   "note": "the sky"
+  },
+  {
+   "ch": "c1",
+   "t": 93.632,
+   "sfx": "wing_takeoff",
+   "note": "\"let it go\""
+  },
+  {
+   "ch": "c1",
+   "t": 94.566,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c1",
+   "t": 94.754,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c1",
+   "t": 94.922,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c1",
+   "t": 95.076,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c1",
+   "t": 95.133,
+   "sfx": "ui_pop",
+   "note": "home again"
+  },
+  {
+   "ch": "c1",
+   "t": 95.505,
+   "sfx": "ui_whoosh_short",
+   "note": "the bird on the roof"
+  },
+  {
+   "ch": "c1",
+   "t": 97.832,
+   "sfx": "paper_slide",
+   "note": "a whole newspaper is too big"
+  },
+  {
+   "ch": "c1",
+   "t": 98.118,
+   "sfx": "ui_whoosh",
+   "note": "closer, to the leg"
+  },
+  {
+   "ch": "c1",
+   "t": 98.634,
+   "sfx": "quill",
+   "note": "the note is circled"
+  },
+  {
+   "ch": "c1",
+   "t": 98.774,
+   "sfx": "ui_click_soft",
+   "note": "a small note"
+  },
+  {
+   "ch": "c1",
+   "t": 99.606,
+   "sfx": "ui_whoosh",
+   "note": "night falls"
+  },
+  {
+   "ch": "c1",
+   "t": 100.44,
+   "sfx": "ui_click_soft",
+   "note": "only by day"
+  },
+  {
+   "ch": "c1",
+   "t": 101.134,
+   "sfx": "ui_whoosh_short",
+   "note": "day again"
+  },
+  {
+   "ch": "c1",
+   "t": 101.431,
+   "sfx": "thud",
+   "note": "the signpost"
+  },
+  {
+   "ch": "c1",
+   "t": 102.404,
+   "sfx": "thud",
+   "note": "\"Away\" drops off"
+  },
+  {
+   "ch": "c1",
+   "t": 103.019,
+   "sfx": "ui_whoosh_short",
+   "note": "down to the sea"
+  },
+  {
+   "ch": "c1",
+   "t": 103.302,
+   "sfx": "splash",
+   "note": "the sea comes in"
+  },
+  {
+   "ch": "c1",
+   "t": 103.464,
+   "sfx": "waves",
+   "note": "open sea"
+  },
+  {
+   "ch": "c1",
+   "t": 104.822,
+   "sfx": "stamp",
+   "note": "no way across"
+  },
+  {
+   "ch": "c1",
+   "t": 105.437,
+   "sfx": "paper_slide",
+   "note": "the map again"
+  },
+  {
+   "ch": "c1",
+   "t": 107.184,
+   "sfx": "telegraph_run",
+   "note": "the line from Paris to Brussels"
+  },
+  {
+   "ch": "c1",
+   "t": 109.901,
+   "sfx": "ui_click_soft",
+   "note": "Paris"
+  },
+  {
+   "ch": "c1",
+   "t": 110.608,
+   "sfx": "ui_click_soft",
+   "note": "Brussels"
+  },
+  {
+   "ch": "c1",
+   "t": 111.777,
+   "sfx": "telegraph_run",
+   "note": "the line from Aachen to Berlin"
+  },
+  {
+   "ch": "c1",
+   "t": 112.337,
+   "sfx": "ui_click_soft",
+   "note": "Aachen"
+  },
+  {
+   "ch": "c1",
+   "t": 113.058,
+   "sfx": "ui_click_soft",
+   "note": "Berlin"
+  },
+  {
+   "ch": "c1",
+   "t": 113.775,
+   "sfx": "ui_whoosh",
+   "note": "closer, to the gap"
+  },
+  {
+   "ch": "c1",
+   "t": 115.092,
+   "sfx": "ui_whoosh_short",
+   "note": "the red gap is measured"
+  },
+  {
+   "ch": "c1",
+   "t": 115.723,
+   "sfx": "thud",
+   "note": "\"nothing\""
+  },
+  {
+   "ch": "c1",
+   "t": 117.167,
+   "sfx": "paper_slide",
+   "note": "the fields of 1851"
+  },
+  {
+   "ch": "c1",
+   "t": 118.379,
+   "sfx": "thud",
+   "note": "the poles march in from both sides"
+  },
+  {
+   "ch": "c1",
+   "t": 118.69,
+   "sfx": "thud",
+   "note": "next poles"
+  },
+  {
+   "ch": "c1",
+   "t": 118.981,
+   "sfx": "thud",
+   "note": "next poles"
+  },
+  {
+   "ch": "c1",
+   "t": 119.289,
+   "sfx": "thud",
+   "note": "the last poles"
+  },
+  {
+   "ch": "c1",
+   "t": 119.681,
+   "sfx": "spark",
+   "note": "the wire closes"
+  },
+  {
+   "ch": "c1",
+   "t": 120.707,
+   "sfx": "wing_flap",
+   "note": "the first pigeon comes down"
+  },
+  {
+   "ch": "c1",
+   "t": 120.892,
+   "sfx": "wing_flap",
+   "note": "and lands"
+  },
+  {
+   "ch": "c1",
+   "t": 121.289,
+   "sfx": "wing_flap",
+   "note": "the second"
+  },
+  {
+   "ch": "c1",
+   "t": 121.477,
+   "sfx": "wing_flap",
+   "note": "and lands"
+  },
+  {
+   "ch": "c1",
+   "t": 121.822,
+   "sfx": "wing_flap",
+   "note": "the third"
+  },
+  {
+   "ch": "c1",
+   "t": 122.01,
+   "sfx": "wing_flap",
+   "note": "and lands"
+  },
+  {
+   "ch": "c1",
+   "t": 123.537,
+   "sfx": "spark",
+   "note": "a spark runs under their feet"
+  },
+  {
+   "ch": "c1",
+   "t": 123.71,
+   "sfx": "telegraph_tap",
+   "note": "a message goes by"
+  },
+  {
+   "ch": "c1",
+   "t": 124.351,
+   "sfx": "wing_flap",
+   "note": "the middle bird turns to look after it"
+  },
+  {
+   "ch": "c2",
+   "t": 127.053,
+   "sfx": "paper_slide",
+   "note": "card 2 opens to the full picture"
+  },
+  {
+   "ch": "c2",
+   "t": 127.283,
+   "sfx": "telegraph_run",
+   "note": "pulses on the wire"
+  },
+  {
+   "ch": "c2",
+   "t": 127.553,
+   "sfx": "ui_click_soft",
+   "note": "Chapter 2"
+  },
+  {
+   "ch": "c2",
+   "t": 127.733,
+   "sfx": "train",
+   "note": "a train passes under the line"
+  },
+  {
+   "ch": "c2",
+   "t": 128.723,
+   "sfx": "stamp",
+   "note": "The Telegraph"
+  },
+  {
+   "ch": "c2",
+   "t": 130.373,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c2",
+   "t": 131.126,
+   "sfx": "ui_click_soft",
+   "note": "1849"
+  },
+  {
+   "ch": "c2",
+   "t": 131.508,
+   "sfx": "ui_click_soft",
+   "note": "1848"
+  },
+  {
+   "ch": "c2",
+   "t": 131.89,
+   "sfx": "ui_click_soft",
+   "note": "1847"
+  },
+  {
+   "ch": "c2",
+   "t": 132.272,
+   "sfx": "ui_click_soft",
+   "note": "1846"
+  },
+  {
+   "ch": "c2",
+   "t": 132.654,
+   "sfx": "ui_click_soft",
+   "note": "1845"
+  },
+  {
+   "ch": "c2",
+   "t": 133.532,
+   "sfx": "stamp",
+   "note": "1844"
+  },
+  {
+   "ch": "c2",
+   "t": 133.986,
+   "sfx": "ui_whoosh_short",
+   "note": "the years drop away"
+  },
+  {
+   "ch": "c2",
+   "t": 134.201,
+   "sfx": "paper_slide",
+   "note": "portrait of Samuel Morse"
+  },
+  {
+   "ch": "c2",
+   "t": 136.01,
+   "sfx": "telegraph_run",
+   "note": "the poles go up from city to city"
+  },
+  {
+   "ch": "c2",
+   "t": 136.969,
+   "sfx": "ui_click_soft",
+   "note": "Washington"
+  },
+  {
+   "ch": "c2",
+   "t": 137.503,
+   "sfx": "ui_click_soft",
+   "note": "Baltimore"
+  },
+  {
+   "ch": "c2",
+   "t": 138.192,
+   "sfx": "stamp",
+   "note": "40 miles"
+  },
+  {
+   "ch": "c2",
+   "t": 139.117,
+   "sfx": "paper_slide",
+   "note": "the strip of paper"
+  },
+  {
+   "ch": "c2",
+   "t": 139.353,
+   "sfx": "telegraph_run",
+   "note": "the four words are tapped out"
+  },
+  {
+   "ch": "c2",
+   "t": 141.377,
+   "sfx": "wing_takeoff",
+   "note": "a pigeon leaves at the same moment"
+  },
+  {
+   "ch": "c2",
+   "t": 143.267,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c2",
+   "t": 143.285,
+   "sfx": "ui_click_soft",
+   "note": "about 1 hour"
+  },
+  {
+   "ch": "c2",
+   "t": 143.473,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c2",
+   "t": 143.666,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c2",
+   "t": 143.849,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c2",
+   "t": 144.029,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c2",
+   "t": 144.139,
+   "sfx": "telegraph_run",
+   "note": "the words arrive one after the other"
+  },
+  {
+   "ch": "c2",
+   "t": 147.303,
+   "sfx": "paper_slide",
+   "note": "the room"
+  },
+  {
+   "ch": "c2",
+   "t": 149.127,
+   "sfx": "paper_rustle",
+   "note": "the word Hello"
+  },
+  {
+   "ch": "c2",
+   "t": 150.039,
+   "sfx": "ui_pop",
+   "note": "how?"
+  },
+  {
+   "ch": "c2",
+   "t": 151.041,
+   "sfx": "ui_whoosh_short",
+   "note": "the table is cleared"
+  },
+  {
+   "ch": "c2",
+   "t": 151.664,
+   "sfx": "glass_clink",
+   "note": "the battery lands"
+  },
+  {
+   "ch": "c2",
+   "t": 151.694,
+   "sfx": "thud",
+   "note": "on the table"
+  },
+  {
+   "ch": "c2",
+   "t": 152.669,
+   "sfx": "thud",
+   "note": "the switch lands"
+  },
+  {
+   "ch": "c2",
+   "t": 153.305,
+   "sfx": "ui_whoosh",
+   "note": "out to the whole wire"
+  },
+  {
+   "ch": "c2",
+   "t": 154.837,
+   "sfx": "ui_whoosh",
+   "note": "back to the switch"
+  },
+  {
+   "ch": "c2",
+   "t": 156.086,
+   "sfx": "key_down",
+   "note": "the switch is pressed"
+  },
+  {
+   "ch": "c2",
+   "t": 156.169,
+   "sfx": "spark",
+   "note": "the current starts"
+  },
+  {
+   "ch": "c2",
+   "t": 156.257,
+   "sfx": "fridge_hum",
+   "note": "current in the wire"
+  },
+  {
+   "ch": "c2",
+   "t": 159.172,
+   "sfx": "key_up",
+   "note": "the switch is let go"
+  },
+  {
+   "ch": "c2",
+   "t": 162.049,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "along the wire to the far end"
+  },
+  {
+   "ch": "c2",
+   "t": 165.017,
+   "sfx": "ui_click_soft",
+   "note": "iron"
+  },
+  {
+   "ch": "c2",
+   "t": 167.046,
+   "sfx": "spark",
+   "note": "the current arrives"
+  },
+  {
+   "ch": "c2",
+   "t": 167.17,
+   "sfx": "fridge_hum",
+   "note": "current in the coil"
+  },
+  {
+   "ch": "c2",
+   "t": 169.442,
+   "sfx": "ui_click_soft",
+   "note": "magnet"
+  },
+  {
+   "ch": "c2",
+   "t": 170.924,
+   "sfx": "key_down",
+   "note": "the arm is pulled down"
+  },
+  {
+   "ch": "c2",
+   "t": 171.466,
+   "sfx": "ui_click_soft",
+   "note": "metal arm"
+  },
+  {
+   "ch": "c2",
+   "t": 171.927,
+   "sfx": "quill",
+   "note": "the mark on the paper"
+  },
+  {
+   "ch": "c2",
+   "t": 172.284,
+   "sfx": "ui_whoosh_short",
+   "note": "closer"
+  },
+  {
+   "ch": "c2",
+   "t": 176.888,
+   "sfx": "ui_click_soft",
+   "note": "the current stops"
+  },
+  {
+   "ch": "c2",
+   "t": 178.054,
+   "sfx": "ui_click_soft",
+   "note": "spring"
+  },
+  {
+   "ch": "c2",
+   "t": 178.235,
+   "sfx": "key_up",
+   "note": "the arm jumps back up"
+  },
+  {
+   "ch": "c2",
+   "t": 180.266,
+   "sfx": "paper_slide",
+   "note": "a closer look at the switch"
+  },
+  {
+   "ch": "c2",
+   "t": 181.168,
+   "sfx": "key_down",
+   "note": "short press"
+  },
+  {
+   "ch": "c2",
+   "t": 181.543,
+   "sfx": "key_up",
+   "note": "let go"
+  },
+  {
+   "ch": "c2",
+   "t": 181.832,
+   "sfx": "ui_click_soft",
+   "note": "dot"
+  },
+  {
+   "ch": "c2",
+   "t": 183.325,
+   "sfx": "key_down",
+   "note": "long press"
+  },
+  {
+   "ch": "c2",
+   "t": 184.015,
+   "sfx": "key_up",
+   "note": "let go"
+  },
+  {
+   "ch": "c2",
+   "t": 184.229,
+   "sfx": "ui_click_soft",
+   "note": "dash"
+  },
+  {
+   "ch": "c2",
+   "t": 184.838,
+   "sfx": "paper_slide",
+   "note": "the table is cleared"
+  },
+  {
+   "ch": "c2",
+   "t": 185.154,
+   "sfx": "ui_click_soft",
+   "note": "a letter"
+  },
+  {
+   "ch": "c2",
+   "t": 185.295,
+   "sfx": "ui_click_soft",
+   "note": "a letter"
+  },
+  {
+   "ch": "c2",
+   "t": 185.44,
+   "sfx": "ui_click_soft",
+   "note": "a letter"
+  },
+  {
+   "ch": "c2",
+   "t": 185.595,
+   "sfx": "ui_click_soft",
+   "note": "a letter"
+  },
+  {
+   "ch": "c2",
+   "t": 185.761,
+   "sfx": "ui_click_soft",
+   "note": "a letter"
+  },
+  {
+   "ch": "c2",
+   "t": 185.932,
+   "sfx": "ui_click_soft",
+   "note": "a letter"
+  },
+  {
+   "ch": "c2",
+   "t": 186.07,
+   "sfx": "ui_click_soft",
+   "note": "a letter"
+  },
+  {
+   "ch": "c2",
+   "t": 186.226,
+   "sfx": "ui_click_soft",
+   "note": "a letter"
+  },
+  {
+   "ch": "c2",
+   "t": 186.376,
+   "sfx": "ui_click_soft",
+   "note": "a letter"
+  },
+  {
+   "ch": "c2",
+   "t": 186.527,
+   "sfx": "ui_click_soft",
+   "note": "a letter"
+  },
+  {
+   "ch": "c2",
+   "t": 186.672,
+   "sfx": "ui_click_soft",
+   "note": "a letter"
+  },
+  {
+   "ch": "c2",
+   "t": 186.817,
+   "sfx": "ui_click_soft",
+   "note": "the last letter"
+  },
+  {
+   "ch": "c2",
+   "t": 188.16,
+   "sfx": "paper_slide",
+   "note": "the map wipes in"
+  },
+  {
+   "ch": "c2",
+   "t": 188.195,
+   "sfx": "paper_slide",
+   "note": "the long line of poles"
+  },
+  {
+   "ch": "c2",
+   "t": 194.5,
+   "sfx": "ui_whoosh",
+   "note": "closer, to the hut"
+  },
+  {
+   "ch": "c2",
+   "t": 194.785,
+   "sfx": "stamp",
+   "note": "relay"
+  },
+  {
+   "ch": "c2",
+   "t": 195.756,
+   "sfx": "ui_whoosh_short",
+   "note": "the wall opens"
+  },
+  {
+   "ch": "c2",
+   "t": 196.743,
+   "sfx": "ui_click_soft",
+   "note": "magnet"
+  },
+  {
+   "ch": "c2",
+   "t": 197.837,
+   "sfx": "ui_click_soft",
+   "note": "switch"
+  },
+  {
+   "ch": "c2",
+   "t": 199.06,
+   "sfx": "glass_clink",
+   "note": "fresh battery"
+  },
+  {
+   "ch": "c2",
+   "t": 201.926,
+   "sfx": "fridge_hum",
+   "note": "the weak current works the magnet"
+  },
+  {
+   "ch": "c2",
+   "t": 203.707,
+   "sfx": "key_down",
+   "note": "the magnet closes the switch"
+  },
+  {
+   "ch": "c2",
+   "t": 203.784,
+   "sfx": "spark",
+   "note": "contact"
+  },
+  {
+   "ch": "c2",
+   "t": 205.176,
+   "sfx": "spark",
+   "note": "a strong new current"
+  },
+  {
+   "ch": "c2",
+   "t": 205.374,
+   "sfx": "fridge_hum",
+   "note": "and it runs on"
+  },
+  {
+   "ch": "c2",
+   "t": 207.94,
+   "sfx": "paper_slide",
+   "note": "the whole line"
+  },
+  {
+   "ch": "c2",
+   "t": 209.112,
+   "sfx": "telegraph_tap",
+   "note": "relay"
+  },
+  {
+   "ch": "c2",
+   "t": 209.829,
+   "sfx": "telegraph_tap",
+   "note": "after relay"
+  },
+  {
+   "ch": "c2",
+   "t": 210.471,
+   "sfx": "telegraph_tap",
+   "note": "after relay"
+  },
+  {
+   "ch": "c2",
+   "t": 211.097,
+   "sfx": "telegraph_tap",
+   "note": "across the country"
+  },
+  {
+   "ch": "c2",
+   "t": 212.595,
+   "sfx": "ui_whoosh",
+   "note": "down to the end of the line"
+  },
+  {
+   "ch": "c2",
+   "t": 213.233,
+   "sfx": "waves",
+   "note": "the beach"
+  },
+  {
+   "ch": "c2",
+   "t": 214.23,
+   "sfx": "gulls",
+   "note": "gulls"
+  },
+  {
+   "ch": "c2",
+   "t": 216.161,
+   "sfx": "splash",
+   "note": "the wire goes under"
+  },
+  {
+   "ch": "c2",
+   "t": 217.601,
+   "sfx": "hiss",
+   "note": "the current leaks into the water"
+  },
+  {
+   "ch": "c2",
+   "t": 218.365,
+   "sfx": "spark",
+   "note": "a leak"
+  },
+  {
+   "ch": "c2",
+   "t": 219.318,
+   "sfx": "spark",
+   "note": "another"
+  },
+  {
+   "ch": "c2",
+   "t": 220.158,
+   "sfx": "paper_slide",
+   "note": "the Atlantic"
+  },
+  {
+   "ch": "c2",
+   "t": 220.647,
+   "sfx": "waves",
+   "note": "a steamer crosses"
+  },
+  {
+   "ch": "c2",
+   "t": 220.924,
+   "sfx": "clock_tick",
+   "note": "the days go by"
+  },
+  {
+   "ch": "c2",
+   "t": 223.914,
+   "sfx": "stamp",
+   "note": "10 days"
+  },
+  {
+   "ch": "c2",
+   "t": 225.034,
+   "sfx": "paper_slide",
+   "note": "the ship goes"
+  },
+  {
+   "ch": "c2",
+   "t": 225.416,
+   "sfx": "spark",
+   "note": "two loose ends"
+  },
+  {
+   "ch": "c2",
+   "t": 227.069,
+   "sfx": "ui_pop",
+   "note": "how?"
+  },
+  {
+   "ch": "c3",
+   "t": 229.952,
+   "sfx": "paper_slide",
+   "note": "card 3 opens to the full picture"
+  },
+  {
+   "ch": "c3",
+   "t": 230.229,
+   "sfx": "waves",
+   "note": "the sea"
+  },
+  {
+   "ch": "c3",
+   "t": 230.445,
+   "sfx": "ui_click_soft",
+   "note": "Chapter 3"
+  },
+  {
+   "ch": "c3",
+   "t": 230.618,
+   "sfx": "gulls",
+   "note": "gulls"
+  },
+  {
+   "ch": "c3",
+   "t": 231.669,
+   "sfx": "stamp",
+   "note": "The Cable"
+  },
+  {
+   "ch": "c3",
+   "t": 233.254,
+   "sfx": "splash",
+   "note": "down under the water"
+  },
+  {
+   "ch": "c3",
+   "t": 233.297,
+   "sfx": "deep_sea",
+   "note": "deep water"
+  },
+  {
+   "ch": "c3",
+   "t": 233.469,
+   "sfx": "hiss",
+   "note": "the current leaks out"
+  },
+  {
+   "ch": "c3",
+   "t": 234.753,
+   "sfx": "ui_click_soft",
+   "note": "the outline of a coat"
+  },
+  {
+   "ch": "c3",
+   "t": 235.433,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c3",
+   "t": 235.788,
+   "sfx": "ui_whoosh",
+   "note": "across the world"
+  },
+  {
+   "ch": "c3",
+   "t": 237.171,
+   "sfx": "ui_pop",
+   "note": "trees in Southeast Asia"
+  },
+  {
+   "ch": "c3",
+   "t": 237.691,
+   "sfx": "ui_click_soft",
+   "note": "Southeast Asia"
+  },
+  {
+   "ch": "c3",
+   "t": 238.46,
+   "sfx": "ui_whoosh_short",
+   "note": "into the forest"
+  },
+  {
+   "ch": "c3",
+   "t": 239.202,
+   "sfx": "ui_pop",
+   "note": "a drop of sap"
+  },
+  {
+   "ch": "c3",
+   "t": 239.731,
+   "sfx": "ui_pop",
+   "note": "a drop of sap"
+  },
+  {
+   "ch": "c3",
+   "t": 240.227,
+   "sfx": "ui_pop",
+   "note": "a drop of sap"
+  },
+  {
+   "ch": "c3",
+   "t": 240.805,
+   "sfx": "thud",
+   "note": "a lump of gum"
+  },
+  {
+   "ch": "c3",
+   "t": 241.021,
+   "sfx": "stamp",
+   "note": "gutta-percha"
+  },
+  {
+   "ch": "c3",
+   "t": 242.642,
+   "sfx": "paper_slide",
+   "note": "the bowl of hot water"
+  },
+  {
+   "ch": "c3",
+   "t": 242.828,
+   "sfx": "boil",
+   "note": "hot water"
+  },
+  {
+   "ch": "c3",
+   "t": 244.152,
+   "sfx": "paper_rustle",
+   "note": "the gum bends"
+  },
+  {
+   "ch": "c3",
+   "t": 244.513,
+   "sfx": "ui_click_soft",
+   "note": "soft as clay"
+  },
+  {
+   "ch": "c3",
+   "t": 246.047,
+   "sfx": "paper_slide",
+   "note": "it cools"
+  },
+  {
+   "ch": "c3",
+   "t": 246.371,
+   "sfx": "ice_crack",
+   "note": "it sets hard"
+  },
+  {
+   "ch": "c3",
+   "t": 247.206,
+   "sfx": "thud",
+   "note": "the hammer bounces off"
+  },
+  {
+   "ch": "c3",
+   "t": 247.417,
+   "sfx": "ui_click_soft",
+   "note": "hard again"
+  },
+  {
+   "ch": "c3",
+   "t": 247.661,
+   "sfx": "thud",
+   "note": "and again"
+  },
+  {
+   "ch": "c3",
+   "t": 248.08,
+   "sfx": "splash",
+   "note": "into the sea"
+  },
+  {
+   "ch": "c3",
+   "t": 248.153,
+   "sfx": "deep_sea",
+   "note": "deep water"
+  },
+  {
+   "ch": "c3",
+   "t": 248.723,
+   "sfx": "ui_click_soft",
+   "note": "rope"
+  },
+  {
+   "ch": "c3",
+   "t": 249.24,
+   "sfx": "ui_click_soft",
+   "note": "gum"
+  },
+  {
+   "ch": "c3",
+   "t": 249.29,
+   "sfx": "thud",
+   "note": "the gum lands on the sand"
+  },
+  {
+   "ch": "c3",
+   "t": 249.855,
+   "sfx": "ui_pop",
+   "note": "sea water does not rot it"
+  },
+  {
+   "ch": "c3",
+   "t": 250.71,
+   "sfx": "paper_slide",
+   "note": "the forest"
+  },
+  {
+   "ch": "c3",
+   "t": 251.095,
+   "sfx": "thud",
+   "note": "the axe"
+  },
+  {
+   "ch": "c3",
+   "t": 251.587,
+   "sfx": "thud",
+   "note": "the axe"
+  },
+  {
+   "ch": "c3",
+   "t": 252.08,
+   "sfx": "thud",
+   "note": "the axe"
+  },
+  {
+   "ch": "c3",
+   "t": 252.417,
+   "sfx": "tree_fall",
+   "note": "the tree falls"
+  },
+  {
+   "ch": "c3",
+   "t": 253.009,
+   "sfx": "tree_fall",
+   "note": "more trees"
+  },
+  {
+   "ch": "c3",
+   "t": 253.333,
+   "sfx": "tree_fall",
+   "note": "and more"
+  },
+  {
+   "ch": "c3",
+   "t": 253.997,
+   "sfx": "paper_slide",
+   "note": "the map of Germany"
+  },
+  {
+   "ch": "c3",
+   "t": 254.378,
+   "sfx": "ui_whoosh",
+   "note": "closer, to Berlin"
+  },
+  {
+   "ch": "c3",
+   "t": 255.57,
+   "sfx": "ui_click_soft",
+   "note": "Berlin"
+  },
+  {
+   "ch": "c3",
+   "t": 256.658,
+   "sfx": "ui_whoosh_short",
+   "note": "into the workshop"
+  },
+  {
+   "ch": "c3",
+   "t": 257.024,
+   "sfx": "pump",
+   "note": "the press turns"
+  },
+  {
+   "ch": "c3",
+   "t": 257.976,
+   "sfx": "ui_click_soft",
+   "note": "warm gum"
+  },
+  {
+   "ch": "c3",
+   "t": 258.982,
+   "sfx": "ui_click_soft",
+   "note": "copper wire"
+  },
+  {
+   "ch": "c3",
+   "t": 259.296,
+   "sfx": "ui_pop",
+   "note": "the end of the wire"
+  },
+  {
+   "ch": "c3",
+   "t": 259.876,
+   "sfx": "stamp",
+   "note": "one smooth coat"
+  },
+  {
+   "ch": "c3",
+   "t": 261.242,
+   "sfx": "paper_slide",
+   "note": "the finished wire"
+  },
+  {
+   "ch": "c3",
+   "t": 262.955,
+   "sfx": "ui_click_soft",
+   "note": "gum"
+  },
+  {
+   "ch": "c3",
+   "t": 263.328,
+   "sfx": "ui_click_soft",
+   "note": "copper"
+  },
+  {
+   "ch": "c3",
+   "t": 263.882,
+   "sfx": "chain",
+   "note": "iron wire goes on"
+  },
+  {
+   "ch": "c3",
+   "t": 264.165,
+   "sfx": "ui_click_soft",
+   "note": "hemp"
+  },
+  {
+   "ch": "c3",
+   "t": 264.502,
+   "sfx": "ui_click_soft",
+   "note": "iron"
+  },
+  {
+   "ch": "c3",
+   "t": 265.259,
+   "sfx": "paper_slide",
+   "note": "the English Channel"
+  },
+  {
+   "ch": "c3",
+   "t": 265.336,
+   "sfx": "waves",
+   "note": "the sea"
+  },
+  {
+   "ch": "c3",
+   "t": 266.031,
+   "sfx": "ui_click_soft",
+   "note": "England"
+  },
+  {
+   "ch": "c3",
+   "t": 266.198,
+   "sfx": "ui_click_soft",
+   "note": "France"
+  },
+  {
+   "ch": "c3",
+   "t": 266.782,
+   "sfx": "spark",
+   "note": "the first current goes across"
+  },
+  {
+   "ch": "c3",
+   "t": 267.006,
+   "sfx": "telegraph_run",
+   "note": "it worked"
+  },
+  {
+   "ch": "c3",
+   "t": 267.881,
+   "sfx": "ui_whoosh_short",
+   "note": "over the land to London"
+  },
+  {
+   "ch": "c3",
+   "t": 268.439,
+   "sfx": "paper_slide",
+   "note": "Reuter's portrait"
+  },
+  {
+   "ch": "c3",
+   "t": 269.297,
+   "sfx": "ui_click_soft",
+   "note": "London"
+  },
+  {
+   "ch": "c3",
+   "t": 270.113,
+   "sfx": "paper_rustle",
+   "note": "his stock prices"
+  },
+  {
+   "ch": "c3",
+   "t": 270.902,
+   "sfx": "telegraph_run",
+   "note": "go under the sea"
+  },
+  {
+   "ch": "c3",
+   "t": 270.996,
+   "sfx": "waves",
+   "note": "the Channel"
+  },
+  {
+   "ch": "c3",
+   "t": 272.436,
+   "sfx": "paper_slide",
+   "note": "the map of the Channel"
+  },
+  {
+   "ch": "c3",
+   "t": 273.351,
+   "sfx": "ui_pop",
+   "note": "it worked here"
+  },
+  {
+   "ch": "c3",
+   "t": 275.006,
+   "sfx": "stamp",
+   "note": "20 miles"
+  },
+  {
+   "ch": "c3",
+   "t": 275.765,
+   "sfx": "ui_whoosh",
+   "note": "out to the whole Atlantic"
+  },
+  {
+   "ch": "c3",
+   "t": 278.097,
+   "sfx": "stamp",
+   "note": "2,000 miles"
+  },
+  {
+   "ch": "c3",
+   "t": 279.273,
+   "sfx": "paper_slide",
+   "note": "the quay"
+  },
+  {
+   "ch": "c3",
+   "t": 279.383,
+   "sfx": "rumble",
+   "note": "the drum rolls in"
+  },
+  {
+   "ch": "c3",
+   "t": 280.373,
+   "sfx": "thud",
+   "note": "the drum stops at the edge"
+  },
+  {
+   "ch": "c3",
+   "t": 280.433,
+   "sfx": "stamp",
+   "note": "2,000 miles"
+  },
+  {
+   "ch": "c3",
+   "t": 280.833,
+   "sfx": "ui_pop",
+   "note": "how?"
+  },
+  {
+   "ch": "c3",
+   "t": 282.183,
+   "sfx": "paper_slide",
+   "note": "the map of the ocean"
+  },
+  {
+   "ch": "c3",
+   "t": 282.244,
+   "sfx": "waves",
+   "note": "the ocean"
+  },
+  {
+   "ch": "c3",
+   "t": 284.885,
+   "sfx": "gulls",
+   "note": "gulls"
+  },
+  {
+   "ch": "c3",
+   "t": 286.639,
+   "sfx": "chain",
+   "note": "half of a cable each"
+  },
+  {
+   "ch": "c3",
+   "t": 286.829,
+   "sfx": "ui_click_soft",
+   "note": "half"
+  },
+  {
+   "ch": "c3",
+   "t": 287.061,
+   "sfx": "ui_click_soft",
+   "note": "half"
+  },
+  {
+   "ch": "c3",
+   "t": 292.027,
+   "sfx": "ui_pop",
+   "note": "the halves are joined"
+  },
+  {
+   "ch": "c3",
+   "t": 292.093,
+   "sfx": "spark",
+   "note": "joined"
+  },
+  {
+   "ch": "c3",
+   "t": 293.946,
+   "sfx": "quill",
+   "note": "the ships sail apart"
+  },
+  {
+   "ch": "c3",
+   "t": 297.191,
+   "sfx": "paper_slide",
+   "note": "the storm"
+  },
+  {
+   "ch": "c3",
+   "t": 297.234,
+   "sfx": "storm",
+   "note": "wind and rain"
+  },
+  {
+   "ch": "c3",
+   "t": 297.592,
+   "sfx": "ship_creak",
+   "note": "the ship rolls"
+  },
+  {
+   "ch": "c3",
+   "t": 299.604,
+   "sfx": "paper_slide",
+   "note": "calm sea"
+  },
+  {
+   "ch": "c3",
+   "t": 300.521,
+   "sfx": "cable_snap",
+   "note": "it breaks"
+  },
+  {
+   "ch": "c3",
+   "t": 300.928,
+   "sfx": "paper_slide",
+   "note": "try again"
+  },
+  {
+   "ch": "c3",
+   "t": 301.45,
+   "sfx": "cable_snap",
+   "note": "it breaks again"
+  },
+  {
+   "ch": "c3",
+   "t": 301.551,
+   "sfx": "paper_slide",
+   "note": "try again"
+  },
+  {
+   "ch": "c3",
+   "t": 302.039,
+   "sfx": "cable_snap",
+   "note": "and a third time"
+  },
+  {
+   "ch": "c3",
+   "t": 302.992,
+   "sfx": "paper_slide",
+   "note": "the end of July"
+  },
+  {
+   "ch": "c3",
+   "t": 303.049,
+   "sfx": "waves",
+   "note": "calm sea"
+  },
+  {
+   "ch": "c3",
+   "t": 304.325,
+   "sfx": "chain",
+   "note": "joined once more"
+  },
+  {
+   "ch": "c3",
+   "t": 304.407,
+   "sfx": "ui_pop",
+   "note": "joined"
+  },
+  {
+   "ch": "c3",
+   "t": 307.125,
+   "sfx": "stamp",
+   "note": "it held"
+  },
+  {
+   "ch": "c3",
+   "t": 308.615,
+   "sfx": "splash",
+   "note": "the rowing boats take the ends ashore"
+  },
+  {
+   "ch": "c3",
+   "t": 309.028,
+   "sfx": "ui_click_soft",
+   "note": "Ireland"
+  },
+  {
+   "ch": "c3",
+   "t": 309.941,
+   "sfx": "ui_click_soft",
+   "note": "Newfoundland"
+  },
+  {
+   "ch": "c3",
+   "t": 310.099,
+   "sfx": "spark",
+   "note": "the first current"
+  },
+  {
+   "ch": "c3",
+   "t": 310.224,
+   "sfx": "telegraph_run",
+   "note": "all the way across"
+  },
+  {
+   "ch": "c3",
+   "t": 312.532,
+   "sfx": "paper_slide",
+   "note": "Queen Victoria"
+  },
+  {
+   "ch": "c3",
+   "t": 313.341,
+   "sfx": "paper_rustle",
+   "note": "her message"
+  },
+  {
+   "ch": "c3",
+   "t": 314.04,
+   "sfx": "spark",
+   "note": "it goes into the cable"
+  },
+  {
+   "ch": "c3",
+   "t": 315.03,
+   "sfx": "paper_slide",
+   "note": "the president"
+  },
+  {
+   "ch": "c3",
+   "t": 316.323,
+   "sfx": "ui_typing",
+   "note": "98 words are laid out"
+  },
+  {
+   "ch": "c3",
+   "t": 317.121,
+   "sfx": "ui_click_soft",
+   "note": "98 words"
+  },
+  {
+   "ch": "c3",
+   "t": 317.801,
+   "sfx": "ui_pop",
+   "note": "the clock"
+  },
+  {
+   "ch": "c3",
+   "t": 318.083,
+   "sfx": "clock_tick",
+   "note": "the hours go by"
+  },
+  {
+   "ch": "c3",
+   "t": 319.567,
+   "sfx": "stamp",
+   "note": "16 hours"
+  },
+  {
+   "ch": "c3",
+   "t": 322.189,
+   "sfx": "telegraph_tap",
+   "note": "one word"
+  },
+  {
+   "ch": "c3",
+   "t": 322.83,
+   "sfx": "stamp",
+   "note": "10 minutes a word"
+  },
+  {
+   "ch": "c3",
+   "t": 323.728,
+   "sfx": "paper_rustle",
+   "note": "the words are cleared away"
+  },
+  {
+   "ch": "c3",
+   "t": 323.979,
+   "sfx": "waves",
+   "note": "a steamer"
+  },
+  {
+   "ch": "c3",
+   "t": 326.861,
+   "sfx": "stamp",
+   "note": "10 days"
+  },
+  {
+   "ch": "c3",
+   "t": 328.033,
+   "sfx": "paper_slide",
+   "note": "New York, the next night"
+  },
+  {
+   "ch": "c3",
+   "t": 328.339,
+   "sfx": "crowd_cheer",
+   "note": "the crowd"
+  },
+  {
+   "ch": "c3",
+   "t": 329.085,
+   "sfx": "fireworks",
+   "note": "fireworks"
+  },
+  {
+   "ch": "c3",
+   "t": 329.855,
+   "sfx": "fireworks",
+   "note": "fireworks"
+  },
+  {
+   "ch": "c3",
+   "t": 331.272,
+   "sfx": "fireworks",
+   "note": "fireworks"
+  },
+  {
+   "ch": "c3",
+   "t": 331.87,
+   "sfx": "fireworks",
+   "note": "fireworks"
+  },
+  {
+   "ch": "c3",
+   "t": 332.303,
+   "sfx": "ui_click_soft",
+   "note": "City Hall"
+  },
+  {
+   "ch": "c3",
+   "t": 332.416,
+   "sfx": "spark",
+   "note": "a spark lands on the tower"
+  },
+  {
+   "ch": "c3",
+   "t": 332.552,
+   "sfx": "fire",
+   "note": "City Hall burns"
+  },
+  {
+   "ch": "c3",
+   "t": 334.657,
+   "sfx": "spark",
+   "note": "a rocket comes down on the roof"
+  },
+  {
+   "ch": "c3",
+   "t": 337.715,
+   "sfx": "tree_fall",
+   "note": "the roof gives way"
+  },
+  {
+   "ch": "c3",
+   "t": 338.979,
+   "sfx": "thud",
+   "note": "the statue lands in the hall"
+  },
+  {
+   "ch": "c3",
+   "t": 339.034,
+   "sfx": "rumble",
+   "note": "dust"
+  },
+  {
+   "ch": "c3",
+   "t": 340.033,
+   "sfx": "paper_slide",
+   "note": "Broadway"
+  },
+  {
+   "ch": "c3",
+   "t": 340.236,
+   "sfx": "crowd_cheer",
+   "note": "the crowd"
+  },
+  {
+   "ch": "c3",
+   "t": 340.503,
+   "sfx": "march",
+   "note": "the parade"
+  },
+  {
+   "ch": "c3",
+   "t": 342.237,
+   "sfx": "ui_click_soft",
+   "note": "New York"
+  },
+  {
+   "ch": "c3",
+   "t": 344.787,
+   "sfx": "paper_slide",
+   "note": "the paper strip slides in"
+  },
+  {
+   "ch": "c3",
+   "t": 344.987,
+   "sfx": "quill",
+   "note": "the pen draws the signal"
+  },
+  {
+   "ch": "c3",
+   "t": 345.146,
+   "sfx": "telegraph_run",
+   "note": "the signal"
+  },
+  {
+   "ch": "c3",
+   "t": 345.917,
+   "sfx": "ui_click_soft",
+   "note": "the signal"
+  },
+  {
+   "ch": "c3",
+   "t": 347.587,
+   "sfx": "telegraph_run",
+   "note": "it gets weaker"
+  },
+  {
+   "ch": "c3",
+   "t": 349.195,
+   "sfx": "telegraph_tap",
+   "note": "the last tap"
+  },
+  {
+   "ch": "c4",
+   "t": 352.718,
+   "sfx": "deep_sea",
+   "note": "the dead cable on the sea floor"
+  },
+  {
+   "ch": "c4",
+   "t": 353.42,
+   "sfx": "ui_whoosh",
+   "note": "down to the cable"
+  },
+  {
+   "ch": "c4",
+   "t": 354.725,
+   "sfx": "sword",
+   "note": "a blade cuts it"
+  },
+  {
+   "ch": "c4",
+   "t": 354.831,
+   "sfx": "thud",
+   "note": "through"
+  },
+  {
+   "ch": "c4",
+   "t": 355.501,
+   "sfx": "paper_slide",
+   "note": "onto the page"
+  },
+  {
+   "ch": "c4",
+   "t": 355.882,
+   "sfx": "ui_pop",
+   "note": "the end, seen from the front"
+  },
+  {
+   "ch": "c4",
+   "t": 356.576,
+   "sfx": "ui_whoosh_short",
+   "note": "the coats slide off"
+  },
+  {
+   "ch": "c4",
+   "t": 357.447,
+   "sfx": "ui_click_soft",
+   "note": "copper"
+  },
+  {
+   "ch": "c4",
+   "t": 357.703,
+   "sfx": "fridge_hum",
+   "note": "the current"
+  },
+  {
+   "ch": "c4",
+   "t": 360.679,
+   "sfx": "ui_whoosh_short",
+   "note": "the gum goes round the copper"
+  },
+  {
+   "ch": "c4",
+   "t": 361.12,
+   "sfx": "ui_click_soft",
+   "note": "gum"
+  },
+  {
+   "ch": "c4",
+   "t": 364.638,
+   "sfx": "ui_whoosh_short",
+   "note": "hemp round the gum"
+  },
+  {
+   "ch": "c4",
+   "t": 365.259,
+   "sfx": "ui_click_soft",
+   "note": "tarred hemp"
+  },
+  {
+   "ch": "c4",
+   "t": 366.95,
+   "sfx": "chain",
+   "note": "iron wire round the hemp"
+  },
+  {
+   "ch": "c4",
+   "t": 367.339,
+   "sfx": "ui_click_soft",
+   "note": "iron wire"
+  },
+  {
+   "ch": "c4",
+   "t": 369.143,
+   "sfx": "ship_creak",
+   "note": "it is pulled and holds"
+  },
+  {
+   "ch": "c4",
+   "t": 370.847,
+   "sfx": "ui_whoosh_short",
+   "note": "back to the gum"
+  },
+  {
+   "ch": "c4",
+   "t": 371.424,
+   "sfx": "stamp",
+   "note": "problem 1"
+  },
+  {
+   "ch": "c4",
+   "t": 373.128,
+   "sfx": "paper_slide",
+   "note": "the factory yard"
+  },
+  {
+   "ch": "c4",
+   "t": 374.369,
+   "sfx": "ui_click_soft",
+   "note": "months in the sun"
+  },
+  {
+   "ch": "c4",
+   "t": 375.743,
+   "sfx": "ui_whoosh_short",
+   "note": "a night passes"
+  },
+  {
+   "ch": "c4",
+   "t": 378.487,
+   "sfx": "ui_whoosh_short",
+   "note": "closer, to the gum"
+  },
+  {
+   "ch": "c4",
+   "t": 378.919,
+   "sfx": "hiss",
+   "note": "it goes soft in the heat"
+  },
+  {
+   "ch": "c4",
+   "t": 380.198,
+   "sfx": "stamp",
+   "note": "soft"
+  },
+  {
+   "ch": "c4",
+   "t": 381.367,
+   "sfx": "paper_slide",
+   "note": "the ocean from the side"
+  },
+  {
+   "ch": "c4",
+   "t": 381.567,
+   "sfx": "waves",
+   "note": "the ocean"
+  },
+  {
+   "ch": "c4",
+   "t": 382.116,
+   "sfx": "stamp",
+   "note": "problem 2"
+  },
+  {
+   "ch": "c4",
+   "t": 383.094,
+   "sfx": "ui_click_soft",
+   "note": "2,000 miles"
+  },
+  {
+   "ch": "c4",
+   "t": 383.961,
+   "sfx": "paper_slide",
+   "note": "on land"
+  },
+  {
+   "ch": "c4",
+   "t": 384.34,
+   "sfx": "telegraph_tap",
+   "note": "a relay"
+  },
+  {
+   "ch": "c4",
+   "t": 385.161,
+   "sfx": "ui_click_soft",
+   "note": "relay"
+  },
+  {
+   "ch": "c4",
+   "t": 385.708,
+   "sfx": "telegraph_tap",
+   "note": "the next relay"
+  },
+  {
+   "ch": "c4",
+   "t": 387.419,
+   "sfx": "ui_whoosh_short",
+   "note": "down under the sea"
+  },
+  {
+   "ch": "c4",
+   "t": 389.44,
+   "sfx": "stamp",
+   "note": "no relay"
+  },
+  {
+   "ch": "c4",
+   "t": 389.762,
+   "sfx": "stamp",
+   "note": "no relay"
+  },
+  {
+   "ch": "c4",
+   "t": 390.249,
+   "sfx": "stamp",
+   "note": "no relay"
+  },
+  {
+   "ch": "c4",
+   "t": 391.211,
+   "sfx": "paper_slide",
+   "note": "a long cable"
+  },
+  {
+   "ch": "c4",
+   "t": 391.563,
+   "sfx": "fridge_hum",
+   "note": "it fills slowly"
+  },
+  {
+   "ch": "c4",
+   "t": 394.341,
+   "sfx": "ui_pop",
+   "note": "the same thing as a hose"
+  },
+  {
+   "ch": "c4",
+   "t": 394.522,
+   "sfx": "hiss",
+   "note": "water runs in"
+  },
+  {
+   "ch": "c4",
+   "t": 397.438,
+   "sfx": "paper_slide",
+   "note": "back to the ocean"
+  },
+  {
+   "ch": "c4",
+   "t": 397.897,
+   "sfx": "telegraph_tap",
+   "note": "a sharp tap in Ireland"
+  },
+  {
+   "ch": "c4",
+   "t": 399.21,
+   "sfx": "ui_click_soft",
+   "note": "Newfoundland"
+  },
+  {
+   "ch": "c4",
+   "t": 400.549,
+   "sfx": "rumble",
+   "note": "a slow swell comes out"
+  },
+  {
+   "ch": "c4",
+   "t": 402.537,
+   "sfx": "paper_slide",
+   "note": "the workshop"
+  },
+  {
+   "ch": "c4",
+   "t": 403.117,
+   "sfx": "ui_click_soft",
+   "note": "Wildman Whitehouse"
+  },
+  {
+   "ch": "c4",
+   "t": 407.487,
+   "sfx": "stamp",
+   "note": "push harder"
+  },
+  {
+   "ch": "c4",
+   "t": 407.567,
+   "sfx": "ui_riser",
+   "note": "the volts go up"
+  },
+  {
+   "ch": "c4",
+   "t": 407.667,
+   "sfx": "spark",
+   "note": "a spark"
+  },
+  {
+   "ch": "c4",
+   "t": 408.417,
+   "sfx": "spark",
+   "note": "a bigger spark"
+  },
+  {
+   "ch": "c4",
+   "t": 409.417,
+   "sfx": "spark",
+   "note": "bigger"
+  },
+  {
+   "ch": "c4",
+   "t": 410.567,
+   "sfx": "spark",
+   "note": "2,000 volts"
+  },
+  {
+   "ch": "c4",
+   "t": 411.387,
+   "sfx": "paper_slide",
+   "note": "inside the cable"
+  },
+  {
+   "ch": "c4",
+   "t": 411.405,
+   "sfx": "deep_sea",
+   "note": "deep water"
+  },
+  {
+   "ch": "c4",
+   "t": 411.806,
+   "sfx": "fridge_hum",
+   "note": "2,000 volts"
+  },
+  {
+   "ch": "c4",
+   "t": 411.825,
+   "sfx": "spark",
+   "note": "the current comes in"
+  },
+  {
+   "ch": "c4",
+   "t": 411.862,
+   "sfx": "stamp",
+   "note": "2,000 volts"
+  },
+  {
+   "ch": "c4",
+   "t": 412.806,
+   "sfx": "ui_click_soft",
+   "note": "weak gum"
+  },
+  {
+   "ch": "c4",
+   "t": 414.555,
+   "sfx": "paper_slide",
+   "note": "the cable on the sea floor"
+  },
+  {
+   "ch": "c4",
+   "t": 416.486,
+   "sfx": "thud",
+   "note": "it gives way"
+  },
+  {
+   "ch": "c4",
+   "t": 416.522,
+   "sfx": "spark",
+   "note": "the current breaks out"
+  },
+  {
+   "ch": "c4",
+   "t": 416.827,
+   "sfx": "hiss",
+   "note": "and leaks into the sea"
+  },
+  {
+   "ch": "c4",
+   "t": 420.667,
+   "sfx": "paper_slide",
+   "note": "the empty sea"
+  },
+  {
+   "ch": "c4",
+   "t": 420.735,
+   "sfx": "waves",
+   "note": "an empty sea"
+  },
+  {
+   "ch": "c4",
+   "t": 421.305,
+   "sfx": "paper_rustle",
+   "note": "a year blows away"
+  },
+  {
+   "ch": "c4",
+   "t": 421.883,
+   "sfx": "paper_rustle",
+   "note": "another year"
+  },
+  {
+   "ch": "c4",
+   "t": 422.515,
+   "sfx": "paper_rustle",
+   "note": "another year"
+  },
+  {
+   "ch": "c4",
+   "t": 423.068,
+   "sfx": "paper_rustle",
+   "note": "another year"
+  },
+  {
+   "ch": "c4",
+   "t": 423.581,
+   "sfx": "paper_rustle",
+   "note": "another year"
+  },
+  {
+   "ch": "c4",
+   "t": 424.698,
+   "sfx": "paper_slide",
+   "note": "a newspaper"
+  },
+  {
+   "ch": "c4",
+   "t": 424.924,
+   "sfx": "paper_slide",
+   "note": "another"
+  },
+  {
+   "ch": "c4",
+   "t": 425.381,
+   "sfx": "thud",
+   "note": "the front page"
+  },
+  {
+   "ch": "c4",
+   "t": 426.42,
+   "sfx": "stamp",
+   "note": "April 1865"
+  },
+  {
+   "ch": "c4",
+   "t": 426.834,
+   "sfx": "quill",
+   "note": "underlined"
+  },
+  {
+   "ch": "c4",
+   "t": 427.512,
+   "sfx": "paper_slide",
+   "note": "the Atlantic"
+  },
+  {
+   "ch": "c4",
+   "t": 427.62,
+   "sfx": "waves",
+   "note": "a steamer"
+  },
+  {
+   "ch": "c4",
+   "t": 428.027,
+   "sfx": "clock_tick",
+   "note": "the days go by"
+  },
+  {
+   "ch": "c4",
+   "t": 431.026,
+   "sfx": "stamp",
+   "note": "12 days"
+  },
+  {
+   "ch": "c4",
+   "t": 431.817,
+   "sfx": "paper_slide",
+   "note": "the biggest ship in the world"
+  },
+  {
+   "ch": "c4",
+   "t": 431.962,
+   "sfx": "waves",
+   "note": "the sea"
+  },
+  {
+   "ch": "c4",
+   "t": 432.059,
+   "sfx": "pump",
+   "note": "the paddle wheel"
+  },
+  {
+   "ch": "c4",
+   "t": 433.396,
+   "sfx": "gulls",
+   "note": "gulls"
+  },
+  {
+   "ch": "c4",
+   "t": 434.482,
+   "sfx": "ui_whoosh",
+   "note": "back, to see all of her"
+  },
+  {
+   "ch": "c4",
+   "t": 435.917,
+   "sfx": "stamp",
+   "note": "Great Eastern"
+  },
+  {
+   "ch": "c4",
+   "t": 436.321,
+   "sfx": "ui_click_soft",
+   "note": "one ship of 1858"
+  },
+  {
+   "ch": "c4",
+   "t": 436.624,
+   "sfx": "ui_click_soft",
+   "note": "the other"
+  },
+  {
+   "ch": "c4",
+   "t": 437.096,
+   "sfx": "ui_click_soft",
+   "note": "half"
+  },
+  {
+   "ch": "c4",
+   "t": 437.236,
+   "sfx": "ui_click_soft",
+   "note": "half"
+  },
+  {
+   "ch": "c4",
+   "t": 438.209,
+   "sfx": "ui_pop",
+   "note": "the whole cable"
+  },
+  {
+   "ch": "c4",
+   "t": 439.972,
+   "sfx": "paper_slide",
+   "note": "the ocean from the side"
+  },
+  {
+   "ch": "c4",
+   "t": 440.071,
+   "sfx": "waves",
+   "note": "the ocean"
+  },
+  {
+   "ch": "c4",
+   "t": 440.701,
+   "sfx": "ui_click_soft",
+   "note": "2 days"
+  },
+  {
+   "ch": "c4",
+   "t": 441.732,
+   "sfx": "ui_whoosh",
+   "note": "closer, to the stern"
+  },
+  {
+   "ch": "c4",
+   "t": 442.57,
+   "sfx": "cable_snap",
+   "note": "the cable snaps"
+  },
+  {
+   "ch": "c4",
+   "t": 442.941,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "the end goes down"
+  },
+  {
+   "ch": "c4",
+   "t": 443.007,
+   "sfx": "deep_sea",
+   "note": "into deep water"
+  },
+  {
+   "ch": "c4",
+   "t": 444.685,
+   "sfx": "thud",
+   "note": "it lands on the sea floor"
+  },
+  {
+   "ch": "c4",
+   "t": 445.17,
+   "sfx": "ui_whoosh_short",
+   "note": "back up"
+  },
+  {
+   "ch": "c4",
+   "t": 445.848,
+   "sfx": "stamp",
+   "note": "2 miles"
+  },
+  {
+   "ch": "c4",
+   "t": 447.873,
+   "sfx": "ui_click_soft",
+   "note": "1866"
+  },
+  {
+   "ch": "c4",
+   "t": 447.946,
+   "sfx": "waves",
+   "note": "the ocean"
+  },
+  {
+   "ch": "c4",
+   "t": 450.755,
+   "sfx": "chain",
+   "note": "the new cable goes down"
+  },
+  {
+   "ch": "c4",
+   "t": 452.985,
+   "sfx": "splash",
+   "note": "a rowing boat takes the end ashore"
+  },
+  {
+   "ch": "c4",
+   "t": 453.576,
+   "sfx": "telegraph_run",
+   "note": "messages cross"
+  },
+  {
+   "ch": "c4",
+   "t": 453.619,
+   "sfx": "stamp",
+   "note": "it worked"
+  },
+  {
+   "ch": "c4",
+   "t": 457.278,
+   "sfx": "ui_click_soft",
+   "note": "the lost cable"
+  },
+  {
+   "ch": "c4",
+   "t": 459.088,
+   "sfx": "chain",
+   "note": "the hook goes over the side"
+  },
+  {
+   "ch": "c4",
+   "t": 459.259,
+   "sfx": "splash",
+   "note": "into the water"
+  },
+  {
+   "ch": "c4",
+   "t": 459.474,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "down"
+  },
+  {
+   "ch": "c4",
+   "t": 459.613,
+   "sfx": "deep_sea",
+   "note": "deep water"
+  },
+  {
+   "ch": "c4",
+   "t": 460.232,
+   "sfx": "ui_click_soft",
+   "note": "1 mile"
+  },
+  {
+   "ch": "c4",
+   "t": 460.816,
+   "sfx": "stamp",
+   "note": "2 miles"
+  },
+  {
+   "ch": "c4",
+   "t": 461.2,
+   "sfx": "thud",
+   "note": "the hook lands"
+  },
+  {
+   "ch": "c4",
+   "t": 461.536,
+   "sfx": "ship_creak",
+   "note": "it drags along the bottom"
+  },
+  {
+   "ch": "c4",
+   "t": 464.509,
+   "sfx": "chain",
+   "note": "it catches"
+  },
+  {
+   "ch": "c4",
+   "t": 464.574,
+   "sfx": "thud",
+   "note": "the cable"
+  },
+  {
+   "ch": "c4",
+   "t": 465.358,
+   "sfx": "ui_whoosh",
+   "note": "up again"
+  },
+  {
+   "ch": "c4",
+   "t": 466.128,
+   "sfx": "splash",
+   "note": "out of the water"
+  },
+  {
+   "ch": "c4",
+   "t": 466.169,
+   "sfx": "waves",
+   "note": "the ocean"
+  },
+  {
+   "ch": "c4",
+   "t": 467.358,
+   "sfx": "ui_pop",
+   "note": "joined to new cable"
+  },
+  {
+   "ch": "c4",
+   "t": 467.722,
+   "sfx": "chain",
+   "note": "the hook lets go and goes up"
+  },
+  {
+   "ch": "c4",
+   "t": 470.2,
+   "sfx": "splash",
+   "note": "a rowing boat takes the end ashore"
+  },
+  {
+   "ch": "c4",
+   "t": 470.776,
+   "sfx": "stamp",
+   "note": "two cables"
+  },
+  {
+   "ch": "c4",
+   "t": 470.877,
+   "sfx": "telegraph_run",
+   "note": "messages cross both"
+  },
+  {
+   "ch": "c4",
+   "t": 473.307,
+   "sfx": "paper_slide",
+   "note": "the workshop again"
+  },
+  {
+   "ch": "c4",
+   "t": 475.787,
+   "sfx": "quill",
+   "note": "struck out"
+  },
+  {
+   "ch": "c4",
+   "t": 477.087,
+   "sfx": "paper_slide",
+   "note": "the second room"
+  },
+  {
+   "ch": "c4",
+   "t": 479.963,
+   "sfx": "ui_click_soft",
+   "note": "listen better"
+  },
+  {
+   "ch": "c4",
+   "t": 481.702,
+   "sfx": "ui_whoosh_short",
+   "note": "the mirror comes down on its thread"
+  },
+  {
+   "ch": "c4",
+   "t": 482.12,
+   "sfx": "glass_clink",
+   "note": "a tiny mirror"
+  },
+  {
+   "ch": "c4",
+   "t": 483.734,
+   "sfx": "ui_pop",
+   "note": "it turns over"
+  },
+  {
+   "ch": "c4",
+   "t": 484.458,
+   "sfx": "ui_click_soft",
+   "note": "magnet"
+  },
+  {
+   "ch": "c4",
+   "t": 484.971,
+   "sfx": "paper_slide",
+   "note": "the coil and the lamp"
+  },
+  {
+   "ch": "c4",
+   "t": 485.843,
+   "sfx": "ui_click_soft",
+   "note": "the lamp is lit"
+  },
+  {
+   "ch": "c4",
+   "t": 486.193,
+   "sfx": "ui_click_soft",
+   "note": "wire coil"
+  },
+  {
+   "ch": "c4",
+   "t": 487.468,
+   "sfx": "spark",
+   "note": "a very weak current"
+  },
+  {
+   "ch": "c4",
+   "t": 489.556,
+   "sfx": "ui_whoosh_short",
+   "note": "the spot of light swings"
+  },
+  {
+   "ch": "c4",
+   "t": 491.637,
+   "sfx": "paper_slide",
+   "note": "the ocean from the side"
+  },
+  {
+   "ch": "c4",
+   "t": 492.421,
+   "sfx": "ui_click_soft",
+   "note": "16 hours"
+  },
+  {
+   "ch": "c4",
+   "t": 492.868,
+   "sfx": "clock_tick",
+   "note": "the clock"
+  },
+  {
+   "ch": "c4",
+   "t": 493.194,
+   "sfx": "paper_slide",
+   "note": "the old cable's thin copper"
+  },
+  {
+   "ch": "c4",
+   "t": 493.282,
+   "sfx": "stamp",
+   "note": "12 minutes"
+  },
+  {
+   "ch": "c4",
+   "t": 493.864,
+   "sfx": "paper_slide",
+   "note": "the new one has nearly three times as much"
+  },
+  {
+   "ch": "c4",
+   "t": 495.167,
+   "sfx": "paper_slide",
+   "note": "the telegraph office"
+  },
+  {
+   "ch": "c4",
+   "t": 495.804,
+   "sfx": "telegraph_tap",
+   "note": "one message"
+  },
+  {
+   "ch": "c4",
+   "t": 496.32,
+   "sfx": "ui_click_soft",
+   "note": "one at a time"
+  },
+  {
+   "ch": "c4",
+   "t": 497.29,
+   "sfx": "telegraph_tap",
+   "note": "the next message"
+  },
+  {
+   "ch": "c4",
+   "t": 497.996,
+   "sfx": "ui_riser",
+   "note": "the queue grows and grows"
+  },
+  {
+   "ch": "c4",
+   "t": 498.184,
+   "sfx": "ui_whoosh",
+   "note": "out, to see it all"
+  },
+  {
+   "ch": "c4",
+   "t": 498.985,
+   "sfx": "stamp",
+   "note": "a million at once?"
+  },
+  {
+   "ch": "c5",
+   "t": 502.825,
+   "sfx": "paper_slide",
+   "note": "card 4 opens to the full picture"
+  },
+  {
+   "ch": "c5",
+   "t": 503.391,
+   "sfx": "ui_click_soft",
+   "note": "Chapter 4"
+  },
+  {
+   "ch": "c5",
+   "t": 505.504,
+   "sfx": "stamp",
+   "note": "The Glass"
+  },
+  {
+   "ch": "c5",
+   "t": 507.166,
+   "sfx": "paper_slide",
+   "note": "the two houses by the sea wipe in"
+  },
+  {
+   "ch": "c5",
+   "t": 507.647,
+   "sfx": "waves",
+   "note": "the sea between them"
+  },
+  {
+   "ch": "c5",
+   "t": 510.158,
+   "sfx": "telegraph_run",
+   "note": "dots and dashes run through the cable"
+  },
+  {
+   "ch": "c5",
+   "t": 512.898,
+   "sfx": "key_down",
+   "note": "dot"
+  },
+  {
+   "ch": "c5",
+   "t": 513.103,
+   "sfx": "key_down",
+   "note": "dot"
+  },
+  {
+   "ch": "c5",
+   "t": 513.3,
+   "sfx": "key_down",
+   "note": "dot"
+  },
+  {
+   "ch": "c5",
+   "t": 513.615,
+   "sfx": "key_down",
+   "note": "dash"
+  },
+  {
+   "ch": "c5",
+   "t": 513.94,
+   "sfx": "key_down",
+   "note": "dash"
+  },
+  {
+   "ch": "c5",
+   "t": 514.257,
+   "sfx": "key_down",
+   "note": "dash"
+  },
+  {
+   "ch": "c5",
+   "t": 514.394,
+   "sfx": "ui_whoosh_short",
+   "note": "the telegraph makes room"
+  },
+  {
+   "ch": "c5",
+   "t": 514.592,
+   "sfx": "thud",
+   "note": "a telephone lands"
+  },
+  {
+   "ch": "c5",
+   "t": 514.711,
+   "sfx": "thud",
+   "note": "and one on the other side"
+  },
+  {
+   "ch": "c5",
+   "t": 514.948,
+   "sfx": "spark",
+   "note": "a voice goes into the wire"
+  },
+  {
+   "ch": "c5",
+   "t": 515.987,
+   "sfx": "paper_slide",
+   "note": "the laboratory"
+  },
+  {
+   "ch": "c5",
+   "t": 519.367,
+   "sfx": "ui_click_soft",
+   "note": "Charles Kao"
+  },
+  {
+   "ch": "c5",
+   "t": 521.667,
+   "sfx": "key_down",
+   "note": "the lamp goes on"
+  },
+  {
+   "ch": "c5",
+   "t": 522.187,
+   "sfx": "ui_whoosh_short",
+   "note": "a piece of glass comes down"
+  },
+  {
+   "ch": "c5",
+   "t": 522.547,
+   "sfx": "glass_clink",
+   "note": "it stands in the light"
+  },
+  {
+   "ch": "c5",
+   "t": 524.687,
+   "sfx": "paper_slide",
+   "note": "the test bench"
+  },
+  {
+   "ch": "c5",
+   "t": 526.567,
+   "sfx": "key_down",
+   "note": "the lamp goes on"
+  },
+  {
+   "ch": "c5",
+   "t": 528.467,
+   "sfx": "stamp",
+   "note": "65 feet"
+  },
+  {
+   "ch": "c5",
+   "t": 530.367,
+   "sfx": "ui_whoosh_short",
+   "note": "a magnifier"
+  },
+  {
+   "ch": "c5",
+   "t": 531.317,
+   "sfx": "ui_click_soft",
+   "note": "the glass"
+  },
+  {
+   "ch": "c5",
+   "t": 531.987,
+   "sfx": "ui_pop",
+   "note": "not to blame"
+  },
+  {
+   "ch": "c5",
+   "t": 533.507,
+   "sfx": "ui_click_soft",
+   "note": "the dirt"
+  },
+  {
+   "ch": "c5",
+   "t": 533.927,
+   "sfx": "stamp",
+   "note": "that is what stops the light"
+  },
+  {
+   "ch": "c5",
+   "t": 534.867,
+   "sfx": "ui_whoosh_short",
+   "note": "the magnifier goes"
+  },
+  {
+   "ch": "c5",
+   "t": 535.867,
+   "sfx": "glass_clink",
+   "note": "clear glass"
+  },
+  {
+   "ch": "c5",
+   "t": 537.827,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "from feet to miles"
+  },
+  {
+   "ch": "c5",
+   "t": 539.537,
+   "sfx": "stamp",
+   "note": "60 miles"
+  },
+  {
+   "ch": "c5",
+   "t": 541.207,
+   "sfx": "paper_slide",
+   "note": "a long thread"
+  },
+  {
+   "ch": "c5",
+   "t": 542.937,
+   "sfx": "ui_click_soft",
+   "note": "a thread of glass"
+  },
+  {
+   "ch": "c5",
+   "t": 543.617,
+   "sfx": "ui_whoosh",
+   "note": "to one end of it"
+  },
+  {
+   "ch": "c5",
+   "t": 545.397,
+   "sfx": "key_down",
+   "note": "the light goes on"
+  },
+  {
+   "ch": "c5",
+   "t": 547.109,
+   "sfx": "glass_clink",
+   "note": "it hits the side"
+  },
+  {
+   "ch": "c5",
+   "t": 548.134,
+   "sfx": "ui_click_soft",
+   "note": "Low angle"
+  },
+  {
+   "ch": "c5",
+   "t": 549.328,
+   "sfx": "ui_whoosh_short",
+   "note": "along with the light"
+  },
+  {
+   "ch": "c5",
+   "t": 550.157,
+   "sfx": "glass_clink",
+   "note": "it bounces back in"
+  },
+  {
+   "ch": "c5",
+   "t": 551.262,
+   "sfx": "glass_clink",
+   "note": "and again"
+  },
+  {
+   "ch": "c5",
+   "t": 551.814,
+   "sfx": "glass_clink",
+   "note": "and again"
+  },
+  {
+   "ch": "c5",
+   "t": 551.999,
+   "sfx": "glass_clink",
+   "note": "and again"
+  },
+  {
+   "ch": "c5",
+   "t": 552.186,
+   "sfx": "glass_clink",
+   "note": "and again"
+  },
+  {
+   "ch": "c5",
+   "t": 552.28,
+   "sfx": "ui_whoosh",
+   "note": "back to see the whole thread"
+  },
+  {
+   "ch": "c5",
+   "t": 552.376,
+   "sfx": "glass_clink",
+   "note": "and again"
+  },
+  {
+   "ch": "c5",
+   "t": 552.568,
+   "sfx": "glass_clink",
+   "note": "and again"
+  },
+  {
+   "ch": "c5",
+   "t": 552.761,
+   "sfx": "glass_clink",
+   "note": "and again"
+  },
+  {
+   "ch": "c5",
+   "t": 553.052,
+   "sfx": "ui_pop",
+   "note": "the far end"
+  },
+  {
+   "ch": "c5",
+   "t": 554.087,
+   "sfx": "paper_slide",
+   "note": "the ocean from the side"
+  },
+  {
+   "ch": "c5",
+   "t": 554.647,
+   "sfx": "ui_click_soft",
+   "note": "the old cable"
+  },
+  {
+   "ch": "c5",
+   "t": 555.847,
+   "sfx": "telegraph_tap",
+   "note": "a sharp tap in Ireland"
+  },
+  {
+   "ch": "c5",
+   "t": 556.817,
+   "sfx": "rumble",
+   "note": "a slow swell comes out"
+  },
+  {
+   "ch": "c5",
+   "t": 558.107,
+   "sfx": "ui_whoosh_short",
+   "note": "a thread of glass takes its place"
+  },
+  {
+   "ch": "c5",
+   "t": 558.467,
+   "sfx": "ui_click_soft",
+   "note": "a thread of glass"
+  },
+  {
+   "ch": "c5",
+   "t": 558.827,
+   "sfx": "ui_pop",
+   "note": "a flash"
+  },
+  {
+   "ch": "c5",
+   "t": 559.827,
+   "sfx": "ui_pop",
+   "note": "the same flash"
+  },
+  {
+   "ch": "c5",
+   "t": 562.937,
+   "sfx": "stamp",
+   "note": "speed of light"
+  },
+  {
+   "ch": "c5",
+   "t": 564.537,
+   "sfx": "paper_slide",
+   "note": "the first glass factory"
+  },
+  {
+   "ch": "c5",
+   "t": 565.807,
+   "sfx": "thud",
+   "note": "he jumps for joy"
+  },
+  {
+   "ch": "c5",
+   "t": 566.207,
+   "sfx": "thud",
+   "note": "and again"
+  },
+  {
+   "ch": "c5",
+   "t": 568.447,
+   "sfx": "ui_pop",
+   "note": "he tells them"
+  },
+  {
+   "ch": "c5",
+   "t": 568.867,
+   "sfx": "ui_click_soft",
+   "note": "light goes through the glass"
+  },
+  {
+   "ch": "c5",
+   "t": 570.287,
+   "sfx": "paper_slide",
+   "note": "the reel"
+  },
+  {
+   "ch": "c5",
+   "t": 570.597,
+   "sfx": "stamp",
+   "note": "1970"
+  },
+  {
+   "ch": "c5",
+   "t": 571.847,
+   "sfx": "ui_click_soft",
+   "note": "the first clear thread"
+  },
+  {
+   "ch": "c5",
+   "t": 572.617,
+   "sfx": "glass_clink",
+   "note": "the light comes out at the far end"
+  },
+  {
+   "ch": "c5",
+   "t": 573.994,
+   "sfx": "paper_slide",
+   "note": "the glass tower"
+  },
+  {
+   "ch": "c5",
+   "t": 574.368,
+   "sfx": "ui_whoosh_short",
+   "note": "the rod comes down"
+  },
+  {
+   "ch": "c5",
+   "t": 575.936,
+   "sfx": "thud",
+   "note": "into the furnace"
+  },
+  {
+   "ch": "c5",
+   "t": 576.675,
+   "sfx": "fire",
+   "note": "the furnace heats up"
+  },
+  {
+   "ch": "c5",
+   "t": 579.271,
+   "sfx": "ui_whoosh_short",
+   "note": "the drop falls"
+  },
+  {
+   "ch": "c5",
+   "t": 580.725,
+   "sfx": "ui_click_soft",
+   "note": "the glass"
+  },
+  {
+   "ch": "c5",
+   "t": 581.029,
+   "sfx": "ui_click_soft",
+   "note": "a closer look"
+  },
+  {
+   "ch": "c5",
+   "t": 581.477,
+   "sfx": "ui_click_soft",
+   "note": "a hair"
+  },
+  {
+   "ch": "c5",
+   "t": 582.046,
+   "sfx": "ui_whoosh",
+   "note": "back to see the whole tower"
+  },
+  {
+   "ch": "c5",
+   "t": 582.68,
+   "sfx": "ui_click_soft",
+   "note": "One rod"
+  },
+  {
+   "ch": "c5",
+   "t": 583.434,
+   "sfx": "stamp",
+   "note": "many miles"
+  },
+  {
+   "ch": "c5",
+   "t": 584.787,
+   "sfx": "paper_slide",
+   "note": "the bench"
+  },
+  {
+   "ch": "c5",
+   "t": 585.467,
+   "sfx": "ui_whoosh_short",
+   "note": "a copper tube"
+  },
+  {
+   "ch": "c5",
+   "t": 585.827,
+   "sfx": "ui_whoosh_short",
+   "note": "a pale coat"
+  },
+  {
+   "ch": "c5",
+   "t": 586.267,
+   "sfx": "chain",
+   "note": "steel wires"
+  },
+  {
+   "ch": "c5",
+   "t": 588.094,
+   "sfx": "stamp",
+   "note": "1988"
+  },
+  {
+   "ch": "c5",
+   "t": 592.227,
+   "sfx": "ui_pop",
+   "note": "it arrives"
+  },
+  {
+   "ch": "c5",
+   "t": 593.053,
+   "sfx": "paper_slide",
+   "note": "a telephone"
+  },
+  {
+   "ch": "c5",
+   "t": 593.6,
+   "sfx": "ui_riser",
+   "note": "more and more telephones"
+  },
+  {
+   "ch": "c5",
+   "t": 594.193,
+   "sfx": "ui_click_soft",
+   "note": "the calls count up"
+  },
+  {
+   "ch": "c5",
+   "t": 596.063,
+   "sfx": "stamp",
+   "note": "40,000 calls"
+  },
+  {
+   "ch": "c5",
+   "t": 596.84,
+   "sfx": "paper_slide",
+   "note": "the lamp and the glass"
+  },
+  {
+   "ch": "c5",
+   "t": 598.211,
+   "sfx": "key_down",
+   "note": "on"
+  },
+  {
+   "ch": "c5",
+   "t": 598.983,
+   "sfx": "key_up",
+   "note": "off"
+  },
+  {
+   "ch": "c5",
+   "t": 599.307,
+   "sfx": "paper_slide",
+   "note": "the strip of paper from Morse"
+  },
+  {
+   "ch": "c5",
+   "t": 599.43,
+   "sfx": "telegraph_run",
+   "note": "the same dots and dashes, in light"
+  },
+  {
+   "ch": "c5",
+   "t": 601.767,
+   "sfx": "ui_whoosh_short",
+   "note": "the strip goes"
+  },
+  {
+   "ch": "c5",
+   "t": 602.084,
+   "sfx": "ui_riser",
+   "note": "the flashes count up"
+  },
+  {
+   "ch": "c5",
+   "t": 603.343,
+   "sfx": "stamp",
+   "note": "a thousand million"
+  },
+  {
+   "ch": "c5",
+   "t": 605.644,
+   "sfx": "paper_slide",
+   "note": "down to the sea floor"
+  },
+  {
+   "ch": "c5",
+   "t": 605.804,
+   "sfx": "deep_sea",
+   "note": "deep water"
+  },
+  {
+   "ch": "c5",
+   "t": 607.008,
+   "sfx": "thud",
+   "note": "the hut lands on the sea floor"
+  },
+  {
+   "ch": "c5",
+   "t": 607.412,
+   "sfx": "ui_whoosh_short",
+   "note": "it turns into an amplifier"
+  },
+  {
+   "ch": "c5",
+   "t": 608.401,
+   "sfx": "ui_whoosh",
+   "note": "out along the cable"
+  },
+  {
+   "ch": "c5",
+   "t": 608.706,
+   "sfx": "ui_click_soft",
+   "note": "40 to 50 miles"
+  },
+  {
+   "ch": "c5",
+   "t": 609.821,
+   "sfx": "ui_whoosh_short",
+   "note": "back to the amplifier"
+  },
+  {
+   "ch": "c5",
+   "t": 610.783,
+   "sfx": "ui_click_soft",
+   "note": "weak"
+  },
+  {
+   "ch": "c5",
+   "t": 611.987,
+   "sfx": "ui_click_soft",
+   "note": "bright again"
+  },
+  {
+   "ch": "c5",
+   "t": 613.241,
+   "sfx": "paper_slide",
+   "note": "a modern cable"
+  },
+  {
+   "ch": "c5",
+   "t": 613.655,
+   "sfx": "sword",
+   "note": "a blade cuts it"
+  },
+  {
+   "ch": "c5",
+   "t": 613.743,
+   "sfx": "thud",
+   "note": "through"
+  },
+  {
+   "ch": "c5",
+   "t": 614.831,
+   "sfx": "ui_whoosh_short",
+   "note": "it makes room"
+  },
+  {
+   "ch": "c5",
+   "t": 615.455,
+   "sfx": "paper_slide",
+   "note": "the cable of 1858 comes next to it"
+  },
+  {
+   "ch": "c5",
+   "t": 615.981,
+   "sfx": "ui_click_soft",
+   "note": "a year"
+  },
+  {
+   "ch": "c5",
+   "t": 616.033,
+   "sfx": "ui_pop",
+   "note": "the end, seen from the front"
+  },
+  {
+   "ch": "c5",
+   "t": 617.073,
+   "sfx": "ui_click_soft",
+   "note": "a year"
+  },
+  {
+   "ch": "c5",
+   "t": 617.446,
+   "sfx": "ui_pop",
+   "note": "the end, seen from the front"
+  },
+  {
+   "ch": "c5",
+   "t": 619.001,
+   "sfx": "glass_clink",
+   "note": "thread"
+  },
+  {
+   "ch": "c5",
+   "t": 621.173,
+   "sfx": "paper_rustle",
+   "note": "coat"
+  },
+  {
+   "ch": "c5",
+   "t": 623.289,
+   "sfx": "chain",
+   "note": "steel"
+  },
+  {
+   "ch": "c5",
+   "t": 625.882,
+   "sfx": "paper_slide",
+   "note": "the world"
+  },
+  {
+   "ch": "c5",
+   "t": 626.296,
+   "sfx": "ui_click_soft",
+   "note": "the cables count up"
+  },
+  {
+   "ch": "c5",
+   "t": 627.827,
+   "sfx": "stamp",
+   "note": "600 cables"
+  },
+  {
+   "ch": "c5",
+   "t": 631.479,
+   "sfx": "spark",
+   "note": "a cable breaks"
+  },
+  {
+   "ch": "c5",
+   "t": 631.6,
+   "sfx": "spark",
+   "note": "and another"
+  },
+  {
+   "ch": "c5",
+   "t": 631.729,
+   "sfx": "spark",
+   "note": "and another"
+  },
+  {
+   "ch": "c5",
+   "t": 631.859,
+   "sfx": "spark",
+   "note": "and another"
+  },
+  {
+   "ch": "c5",
+   "t": 631.983,
+   "sfx": "spark",
+   "note": "and another"
+  },
+  {
+   "ch": "c5",
+   "t": 632.101,
+   "sfx": "spark",
+   "note": "and another"
+  },
+  {
+   "ch": "c5",
+   "t": 632.542,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "closer, to Tonga"
+  },
+  {
+   "ch": "c5",
+   "t": 633.644,
+   "sfx": "ui_click_soft",
+   "note": "Tonga"
+  },
+  {
+   "ch": "c5",
+   "t": 634.381,
+   "sfx": "ui_click_soft",
+   "note": "Fiji"
+  },
+  {
+   "ch": "c5",
+   "t": 635.52,
+   "sfx": "stamp",
+   "note": "one cable"
+  },
+  {
+   "ch": "c5",
+   "t": 637.935,
+   "sfx": "ui_whoosh",
+   "note": "closer, to the volcano"
+  },
+  {
+   "ch": "c5",
+   "t": 638.414,
+   "sfx": "ui_click_soft",
+   "note": "the volcano"
+  },
+  {
+   "ch": "c5",
+   "t": 639.216,
+   "sfx": "waves",
+   "note": "the sea around it"
+  },
+  {
+   "ch": "c5",
+   "t": 639.634,
+   "sfx": "rumble",
+   "note": "it starts to smoke"
+  },
+  {
+   "ch": "c5",
+   "t": 640.428,
+   "sfx": "cannon",
+   "note": "it blows up"
+  },
+  {
+   "ch": "c5",
+   "t": 640.452,
+   "sfx": "ui_impact_bass_1",
+   "note": "the blast"
+  },
+  {
+   "ch": "c5",
+   "t": 640.55,
+   "sfx": "rumble",
+   "note": "rocks and ash"
+  },
+  {
+   "ch": "c5",
+   "t": 641.318,
+   "sfx": "deep_sea",
+   "note": "under the sea"
+  },
+  {
+   "ch": "c5",
+   "t": 641.628,
+   "sfx": "rumble",
+   "note": "rocks roll down the slope"
+  },
+  {
+   "ch": "c5",
+   "t": 642.414,
+   "sfx": "cable_snap",
+   "note": "the cable tears"
+  },
+  {
+   "ch": "c5",
+   "t": 642.494,
+   "sfx": "spark",
+   "note": "the light goes out"
+  },
+  {
+   "ch": "c5",
+   "t": 643.306,
+   "sfx": "paper_slide",
+   "note": "the town"
+  },
+  {
+   "ch": "c5",
+   "t": 644.185,
+   "sfx": "ui_click_soft",
+   "note": "people count up"
+  },
+  {
+   "ch": "c5",
+   "t": 645.26,
+   "sfx": "stamp",
+   "note": "100,000 people"
+  },
+  {
+   "ch": "c5",
+   "t": 645.986,
+   "sfx": "key_up",
+   "note": "the signals go out"
+  },
+  {
+   "ch": "c5",
+   "t": 646.089,
+   "sfx": "key_up",
+   "note": "one by one"
+  },
+  {
+   "ch": "c5",
+   "t": 646.193,
+   "sfx": "key_up",
+   "note": "one by one"
+  },
+  {
+   "ch": "c5",
+   "t": 646.298,
+   "sfx": "key_up",
+   "note": "one by one"
+  },
+  {
+   "ch": "c5",
+   "t": 646.413,
+   "sfx": "thud",
+   "note": "dark"
+  },
+  {
+   "ch": "c5",
+   "t": 646.902,
+   "sfx": "paper_slide",
+   "note": "the repair ship"
+  },
+  {
+   "ch": "c5",
+   "t": 647.015,
+   "sfx": "waves",
+   "note": "the sea"
+  },
+  {
+   "ch": "c5",
+   "t": 647.339,
+   "sfx": "gulls",
+   "note": "gulls"
+  },
+  {
+   "ch": "c5",
+   "t": 648.472,
+   "sfx": "chain",
+   "note": "the hook goes down"
+  },
+  {
+   "ch": "c5",
+   "t": 649.514,
+   "sfx": "thud",
+   "note": "it lands on the sea floor"
+  },
+  {
+   "ch": "c5",
+   "t": 650.134,
+   "sfx": "chain",
+   "note": "it pulls up the cable"
+  },
+  {
+   "ch": "c5",
+   "t": 651.371,
+   "sfx": "paper_slide",
+   "note": "the same picture, twice"
+  },
+  {
+   "ch": "c5",
+   "t": 651.83,
+   "sfx": "chain",
+   "note": "up on both sides"
+  },
+  {
+   "ch": "c5",
+   "t": 653.064,
+   "sfx": "waves",
+   "note": "the sea"
+  },
+  {
+   "ch": "c5",
+   "t": 653.998,
+   "sfx": "paper_slide",
+   "note": "new cable"
+  },
+  {
+   "ch": "c5",
+   "t": 654.164,
+   "sfx": "ui_whoosh_short",
+   "note": "it is paid out"
+  },
+  {
+   "ch": "c5",
+   "t": 654.681,
+   "sfx": "ui_click_soft",
+   "note": "the miles count up"
+  },
+  {
+   "ch": "c5",
+   "t": 655.748,
+   "sfx": "stamp",
+   "note": "57 miles"
+  },
+  {
+   "ch": "c5",
+   "t": 655.935,
+   "sfx": "chain",
+   "note": "the end goes down on a line"
+  },
+  {
+   "ch": "c5",
+   "t": 656.704,
+   "sfx": "spark",
+   "note": "the last joint is closed"
+  },
+  {
+   "ch": "c5",
+   "t": 657.526,
+   "sfx": "paper_slide",
+   "note": "the calendar"
+  },
+  {
+   "ch": "c5",
+   "t": 657.703,
+   "sfx": "clock_tick",
+   "note": "the days go by"
+  },
+  {
+   "ch": "c5",
+   "t": 658.371,
+   "sfx": "stamp",
+   "note": "38 days"
+  },
+  {
+   "ch": "c5",
+   "t": 660.187,
+   "sfx": "paper_slide",
+   "note": "a dark roof on the island"
+  },
+  {
+   "ch": "c5",
+   "t": 662.014,
+   "sfx": "ui_click_soft",
+   "note": "the dish wakes up"
+  },
+  {
+   "ch": "c5",
+   "t": 662.197,
+   "sfx": "radio_ping",
+   "note": "it looks for a way out"
+  },
+  {
+   "ch": "c5",
+   "t": 664.225,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "up"
+  },
+  {
+   "ch": "c5",
+   "t": 665.475,
+   "sfx": "radio_ping",
+   "note": "a small light in the sky takes it"
+  },
+  {
+   "ch": "c6",
+   "t": 667.512,
+   "sfx": "paper_slide",
+   "note": "card 5 opens to the full picture"
+  },
+  {
+   "ch": "c6",
+   "t": 667.784,
+   "sfx": "radio_ping",
+   "note": "a signal from the satellite"
+  },
+  {
+   "ch": "c6",
+   "t": 668.0,
+   "sfx": "ui_click_soft",
+   "note": "Chapter 5"
+  },
+  {
+   "ch": "c6",
+   "t": 669.347,
+   "sfx": "stamp",
+   "note": "The Satellite"
+  },
+  {
+   "ch": "c6",
+   "t": 671.054,
+   "sfx": "paper_slide",
+   "note": "the telegraph line wipes in"
+  },
+  {
+   "ch": "c6",
+   "t": 671.436,
+   "sfx": "telegraph_run",
+   "note": "taps on the wire"
+  },
+  {
+   "ch": "c6",
+   "t": 672.624,
+   "sfx": "ui_click_soft",
+   "note": "relay"
+  },
+  {
+   "ch": "c6",
+   "t": 672.829,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "the hut goes up into the sky"
+  },
+  {
+   "ch": "c6",
+   "t": 673.65,
+   "sfx": "ui_whoosh_short",
+   "note": "it turns into a satellite"
+  },
+  {
+   "ch": "c6",
+   "t": 674.234,
+   "sfx": "radio_ping",
+   "note": "a signal goes up"
+  },
+  {
+   "ch": "c6",
+   "t": 675.452,
+   "sfx": "ui_whoosh_short",
+   "note": "the message goes up"
+  },
+  {
+   "ch": "c6",
+   "t": 676.657,
+   "sfx": "radio_ping",
+   "note": "and comes down somewhere else"
+  },
+  {
+   "ch": "c6",
+   "t": 677.82,
+   "sfx": "ui_pop",
+   "note": "it arrives"
+  },
+  {
+   "ch": "c6",
+   "t": 679.65,
+   "sfx": "paper_slide",
+   "note": "the whole Earth"
+  },
+  {
+   "ch": "c6",
+   "t": 679.8,
+   "sfx": "ui_whoosh",
+   "note": "a satellite comes round"
+  },
+  {
+   "ch": "c6",
+   "t": 680.64,
+   "sfx": "ui_click_soft",
+   "note": "Starlink"
+  },
+  {
+   "ch": "c6",
+   "t": 681.4,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "closer to it"
+  },
+  {
+   "ch": "c6",
+   "t": 682.67,
+   "sfx": "ui_whoosh_short",
+   "note": "down to the ground"
+  },
+  {
+   "ch": "c6",
+   "t": 682.98,
+   "sfx": "stamp",
+   "note": "300 miles"
+  },
+  {
+   "ch": "c6",
+   "t": 684.66,
+   "sfx": "paper_slide",
+   "note": "the house in the evening"
+  },
+  {
+   "ch": "c6",
+   "t": 685.08,
+   "sfx": "radio_ping",
+   "note": "the dish finds a satellite"
+  },
+  {
+   "ch": "c6",
+   "t": 686.818,
+   "sfx": "ui_click_soft",
+   "note": "a few minutes"
+  },
+  {
+   "ch": "c6",
+   "t": 688.293,
+   "sfx": "radio_ping",
+   "note": "the next one"
+  },
+  {
+   "ch": "c6",
+   "t": 690.085,
+   "sfx": "paper_slide",
+   "note": "the launch pad"
+  },
+  {
+   "ch": "c6",
+   "t": 690.578,
+   "sfx": "rumble",
+   "note": "the engines start"
+  },
+  {
+   "ch": "c6",
+   "t": 690.605,
+   "sfx": "fire",
+   "note": "the engines burn"
+  },
+  {
+   "ch": "c6",
+   "t": 692.48,
+   "sfx": "paper_slide",
+   "note": "the Earth"
+  },
+  {
+   "ch": "c6",
+   "t": 692.905,
+   "sfx": "ui_riser",
+   "note": "the satellites count up"
+  },
+  {
+   "ch": "c6",
+   "t": 693.081,
+   "sfx": "ui_click_soft",
+   "note": "the number"
+  },
+  {
+   "ch": "c6",
+   "t": 694.24,
+   "sfx": "stamp",
+   "note": "11,000 satellites"
+  },
+  {
+   "ch": "c6",
+   "t": 695.53,
+   "sfx": "paper_slide",
+   "note": "the roof"
+  },
+  {
+   "ch": "c6",
+   "t": 696.67,
+   "sfx": "ui_click_soft",
+   "note": "a message"
+  },
+  {
+   "ch": "c6",
+   "t": 696.97,
+   "sfx": "radio_ping",
+   "note": "up by radio"
+  },
+  {
+   "ch": "c6",
+   "t": 697.5,
+   "sfx": "ui_whoosh_short",
+   "note": "the message goes up"
+  },
+  {
+   "ch": "c6",
+   "t": 698.67,
+   "sfx": "ui_click_soft",
+   "note": "Radio"
+  },
+  {
+   "ch": "c6",
+   "t": 699.52,
+   "sfx": "paper_slide",
+   "note": "the house and the station"
+  },
+  {
+   "ch": "c6",
+   "t": 700.37,
+   "sfx": "ui_click_soft",
+   "note": "Ground station"
+  },
+  {
+   "ch": "c6",
+   "t": 702.17,
+   "sfx": "radio_ping",
+   "note": "straight back down"
+  },
+  {
+   "ch": "c6",
+   "t": 702.6,
+   "sfx": "ui_whoosh_short",
+   "note": "the message goes down"
+  },
+  {
+   "ch": "c6",
+   "t": 703.62,
+   "sfx": "ui_pop",
+   "note": "it arrives"
+  },
+  {
+   "ch": "c6",
+   "t": 704.47,
+   "sfx": "paper_slide",
+   "note": "the same house, far away"
+  },
+  {
+   "ch": "c6",
+   "t": 704.6,
+   "sfx": "waves",
+   "note": "the sea"
+  },
+  {
+   "ch": "c6",
+   "t": 705.02,
+   "sfx": "ui_click_soft",
+   "note": "No station"
+  },
+  {
+   "ch": "c6",
+   "t": 705.2,
+   "sfx": "radio_ping",
+   "note": "up from the island"
+  },
+  {
+   "ch": "c6",
+   "t": 706.52,
+   "sfx": "spark",
+   "note": "the first laser"
+  },
+  {
+   "ch": "c6",
+   "t": 706.7,
+   "sfx": "ui_whoosh_short",
+   "note": "over to the next one"
+  },
+  {
+   "ch": "c6",
+   "t": 707.52,
+   "sfx": "ui_pop",
+   "note": "it is there"
+  },
+  {
+   "ch": "c6",
+   "t": 708.34,
+   "sfx": "stamp",
+   "note": "Laser"
+  },
+  {
+   "ch": "c6",
+   "t": 709.67,
+   "sfx": "spark",
+   "note": "the second laser"
+  },
+  {
+   "ch": "c6",
+   "t": 709.9,
+   "sfx": "ui_whoosh_short",
+   "note": "along with it"
+  },
+  {
+   "ch": "c6",
+   "t": 710.82,
+   "sfx": "ui_pop",
+   "note": "it is there"
+  },
+  {
+   "ch": "c6",
+   "t": 711.22,
+   "sfx": "spark",
+   "note": "the third laser"
+  },
+  {
+   "ch": "c6",
+   "t": 711.9,
+   "sfx": "ui_pop",
+   "note": "it is there"
+  },
+  {
+   "ch": "c6",
+   "t": 712.42,
+   "sfx": "radio_ping",
+   "note": "down to the station"
+  },
+  {
+   "ch": "c6",
+   "t": 713.5,
+   "sfx": "ui_pop",
+   "note": "it arrives"
+  },
+  {
+   "ch": "c6",
+   "t": 713.98,
+   "sfx": "paper_slide",
+   "note": "the station"
+  },
+  {
+   "ch": "c6",
+   "t": 714.55,
+   "sfx": "ui_whoosh_short",
+   "note": "the message goes to the lead"
+  },
+  {
+   "ch": "c6",
+   "t": 715.0,
+   "sfx": "ui_whoosh",
+   "note": "down with it"
+  },
+  {
+   "ch": "c6",
+   "t": 716.0,
+   "sfx": "key_down",
+   "note": "the plug goes in"
+  },
+  {
+   "ch": "c6",
+   "t": 716.02,
+   "sfx": "thud",
+   "note": "it is in"
+  },
+  {
+   "ch": "c6",
+   "t": 716.68,
+   "sfx": "ui_click_soft",
+   "note": "Glass cable"
+  },
+  {
+   "ch": "c7",
+   "t": 721.454,
+   "sfx": "ui_whoosh",
+   "note": "down from the satellites to the sea floor"
+  },
+  {
+   "ch": "c7",
+   "t": 721.667,
+   "sfx": "deep_sea",
+   "note": "deep water"
+  },
+  {
+   "ch": "c7",
+   "t": 724.106,
+   "sfx": "paper_slide",
+   "note": "the two numbers, side by side"
+  },
+  {
+   "ch": "c7",
+   "t": 725.337,
+   "sfx": "radio_ping",
+   "note": "SpaceX: all the satellites"
+  },
+  {
+   "ch": "c7",
+   "t": 726.431,
+   "sfx": "ui_riser",
+   "note": "the number grows"
+  },
+  {
+   "ch": "c7",
+   "t": 728.835,
+   "sfx": "stamp",
+   "note": "450 trillion"
+  },
+  {
+   "ch": "c7",
+   "t": 731.727,
+   "sfx": "paper_slide",
+   "note": "one new cable"
+  },
+  {
+   "ch": "c7",
+   "t": 732.355,
+   "sfx": "thud",
+   "note": "its end, cut open"
+  },
+  {
+   "ch": "c7",
+   "t": 733.681,
+   "sfx": "ui_click_soft",
+   "note": "America"
+  },
+  {
+   "ch": "c7",
+   "t": 734.225,
+   "sfx": "ui_click_soft",
+   "note": "Spain"
+  },
+  {
+   "ch": "c7",
+   "t": 734.538,
+   "sfx": "ui_whoosh_short",
+   "note": "the line leaves the map"
+  },
+  {
+   "ch": "c7",
+   "t": 734.785,
+   "sfx": "paper_slide",
+   "note": "back to the two numbers"
+  },
+  {
+   "ch": "c7",
+   "t": 735.666,
+   "sfx": "stamp",
+   "note": "480 trillion"
+  },
+  {
+   "ch": "c7",
+   "t": 737.254,
+   "sfx": "paper_slide",
+   "note": "more of each"
+  },
+  {
+   "ch": "c7",
+   "t": 737.871,
+   "sfx": "ui_whoosh_short",
+   "note": "a launch"
+  },
+  {
+   "ch": "c7",
+   "t": 738.233,
+   "sfx": "ui_whoosh_short",
+   "note": "a launch"
+  },
+  {
+   "ch": "c7",
+   "t": 738.574,
+   "sfx": "ui_whoosh_short",
+   "note": "a launch"
+  },
+  {
+   "ch": "c7",
+   "t": 738.912,
+   "sfx": "ui_whoosh_short",
+   "note": "a launch"
+  },
+  {
+   "ch": "c7",
+   "t": 739.248,
+   "sfx": "ui_whoosh_short",
+   "note": "a launch"
+  },
+  {
+   "ch": "c7",
+   "t": 739.538,
+   "sfx": "ui_whoosh_short",
+   "note": "a launch"
+  },
+  {
+   "ch": "c7",
+   "t": 740.594,
+   "sfx": "stamp",
+   "note": "600"
+  },
+  {
+   "ch": "c7",
+   "t": 742.751,
+   "sfx": "ui_whoosh_short",
+   "note": "out at sea"
+  },
+  {
+   "ch": "c7",
+   "t": 743.056,
+   "sfx": "waves",
+   "note": "open sea"
+  },
+  {
+   "ch": "c7",
+   "t": 745.559,
+   "sfx": "radio_ping",
+   "note": "a beam to a ship"
+  },
+  {
+   "ch": "c7",
+   "t": 746.619,
+   "sfx": "ui_whoosh",
+   "note": "an airliner passes"
+  },
+  {
+   "ch": "c7",
+   "t": 746.901,
+   "sfx": "radio_ping",
+   "note": "a beam to the plane"
+  },
+  {
+   "ch": "c7",
+   "t": 749.142,
+   "sfx": "thud",
+   "note": "the cable snaps"
+  },
+  {
+   "ch": "c7",
+   "t": 749.163,
+   "sfx": "spark",
+   "note": "the light goes out"
+  },
+  {
+   "ch": "c7",
+   "t": 749.621,
+   "sfx": "radio_ping",
+   "note": "a beam to the island"
+  },
+  {
+   "ch": "c7",
+   "t": 750.233,
+   "sfx": "ui_whoosh",
+   "note": "up over the ocean"
+  },
+  {
+   "ch": "c7",
+   "t": 753.245,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "down into the water"
+  },
+  {
+   "ch": "c7",
+   "t": 753.757,
+   "sfx": "deep_sea",
+   "note": "deep water"
+  },
+  {
+   "ch": "c7",
+   "t": 755.53,
+   "sfx": "paper_slide",
+   "note": "the four journeys"
+  },
+  {
+   "ch": "c7",
+   "t": 755.609,
+   "sfx": "waves",
+   "note": "by ship"
+  },
+  {
+   "ch": "c7",
+   "t": 758.106,
+   "sfx": "ui_click_soft",
+   "note": "ten days"
+  },
+  {
+   "ch": "c7",
+   "t": 759.214,
+   "sfx": "paper_slide",
+   "note": "the first cable"
+  },
+  {
+   "ch": "c7",
+   "t": 759.658,
+   "sfx": "telegraph_tap",
+   "note": "one slow tap"
+  },
+  {
+   "ch": "c7",
+   "t": 760.63,
+   "sfx": "stamp",
+   "note": "sixteen hours"
+  },
+  {
+   "ch": "c7",
+   "t": 762.034,
+   "sfx": "paper_slide",
+   "note": "the next cable"
+  },
+  {
+   "ch": "c7",
+   "t": 762.383,
+   "sfx": "telegraph_run",
+   "note": "the taps run on"
+  },
+  {
+   "ch": "c7",
+   "t": 763.205,
+   "sfx": "stamp",
+   "note": "twelve minutes"
+  },
+  {
+   "ch": "c7",
+   "t": 764.47,
+   "sfx": "paper_slide",
+   "note": "the glass cable"
+  },
+  {
+   "ch": "c7",
+   "t": 765.843,
+   "sfx": "stamp",
+   "note": "a thirtieth of a second"
+  },
+  {
+   "ch": "c7",
+   "t": 767.67,
+   "sfx": "paper_slide",
+   "note": "tonight's roof"
+  },
+  {
+   "ch": "c7",
+   "t": 772.019,
+   "sfx": "wing_takeoff",
+   "note": "the pigeon takes off"
+  },
+  {
+   "ch": "c7",
+   "t": 773.303,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 773.517,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 773.731,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 773.945,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 774.16,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 774.376,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 774.595,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 774.599,
+   "sfx": "radio_ping",
+   "note": "satellites far above"
+  },
+  {
+   "ch": "c7",
+   "t": 774.815,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 775.036,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 775.259,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 775.484,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 775.711,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 775.942,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 776.173,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 776.406,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 776.45,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 776.706,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 776.963,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 777.219,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 777.476,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 777.732,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 777.988,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 778.245,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 778.501,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 778.758,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 779.014,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "c7",
+   "t": 779.271,
+   "sfx": "wing_flap",
+   "note": "wing beat"
+  },
+  {
+   "ch": "turn",
+   "t": 63.16,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 126.74,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 229.62,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 502.47,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 667.21,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 719.7,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  }
+ ]
+}

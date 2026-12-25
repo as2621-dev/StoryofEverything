@@ -1,387 +1,436 @@
 [
  {
-  "section": "1a",
+  "section": "0a",
   "para": 0,
   "kind": "visual",
   "anchor": null,
-  "text": "Cream. DATE: TODAY. REASON: -1. A paper hand holds a paper phone. At \"your voice\", a small sound wave leaves the phone. At \"going up\", the wave climbs to a paper cell tower and on up to a paper satellite, then down to a second tower and phone on the far right. Dotted path, labelled small: \"WHAT MOST OF US PICTURE\"."
+  "text": "1850. A paper pigeon flies over the roofs of Brussels; the camera flies with it. Fields and a railway slide in below. At \"train\", the bird passes a steam train: tag 8 HOURS. At \"bird\", tag 2 HOURS."
  },
  {
-  "section": "1a",
+  "section": "0a",
   "para": 1,
   "kind": "visual",
-  "anchor": "That is not",
-  "text": "A red paper strike lands across the satellite path; the satellite lifts off. At \"for your phone\", the tower stays, the phone glows. At \"by radio\", a short radio arc between phone and tower, label \"RADIO\". At \"a cable in the ground\", the view drops below the street: the signal runs down the tower's leg into a buried cable."
+  "anchor": "Today",
+  "text": "Time slows down. The wing makes one single beat. Behind it a globe turns, and a line of light runs from London to Auckland. It arrives as the wing finishes its beat, and everything holds: the message is there, the bird does not start to flap again."
  },
  {
-  "section": "1a",
+  "section": "0a",
   "para": 2,
   "kind": "visual",
-  "anchor": "Your voice is now",
-  "text": "Close on the buried cable, cut open. The sound wave breaks into a stream of teal 1 and 0 tokens. At \"flashes of light\", each token snaps into a short teal light dash inside a glass thread. At \"as thin as a hair\", a hair laid beside the thread for scale. At \"to the coast\", the camera pulls up into a paper map: the light dashes race inland roads to a coastline, and the coast's label lands: \"LANDING STATION\". At \"into the sea\", the cable leaves the beach and slides down a depth slope into the dark."
+  "anchor": "In between",
+  "text": "Back to full speed, one long flight. Poles and wires rise under the bird; the land ends; a ship lets a cable down to the sea floor; the bird climbs until the sky is black, and its wings turn into solar panels. At \"goes up\", lines of light climb from the Earth to the satellites. At \"does not\", the lines go out and the camera falls: clouds, sea, dark water, sea floor. At \"ninety-nine\", MORE THAN 99%. At \"garden hose\", a garden hose lies next to the cable."
  },
  {
-  "section": "1a",
+  "section": "0b",
   "para": 3,
   "kind": "visual",
-  "anchor": "The cable on the sea floor",
-  "text": "Navy. The cable lies on a dark sea floor; a cross-section pops beside it, with a garden hose cutout for scale: \"≈ 2 CM ACROSS\". At \"ninety-nine percent\", pull out to a flat world map: one line lights, then dozens, then the whole web of cables between continents, label \"MORE THAN 99% OF DATA BETWEEN CONTINENTS\". At \"this way\", the stream of teal dashes keeps running along one Atlantic line."
- },
- {
-  "section": "1a",
-  "para": 3,
-  "kind": "pause",
   "anchor": null,
-  "text": "PAUSE 3s"
+  "text": "The camera climbs from the cable back up through the sea to the bird, then to the satellites, and comes down again to the cable on \"under the sea\"."
  },
  {
-  "section": "1b",
+  "section": "0b",
   "para": 4,
   "kind": "visual",
   "anchor": null,
-  "text": "Navy map of the North Atlantic. DATE: 1858. REASON: -1. All modern lines fade except one, which turns copper: Valentia, Ireland, to Newfoundland. Pins land on the two ends. At \"pulses of electricity\", one copper-orange pulse dot sets off along it."
+  "text": "The road map. \"5 Chapters\". Each icon lands on its own word along a dotted line, then all five shrink into the bar at the top right."
  },
  {
-  "section": "1b",
+  "section": "1a",
   "para": 5,
   "kind": "visual",
-  "anchor": "On the sixteenth",
-  "text": "DATE: 16 AUGUST 1858. Camera pushes in from the wide Atlantic to the Irish end (VALENTIA), the cable line running across the centre of frame. A paper telegram card lands centre: \"QUEEN VICTORIA → PRESIDENT BUCHANAN · 98 WORDS\". At \"one word at a time\", the card's first word lifts off as a copper pulse dot and the camera tracks with it across the ocean to Newfoundland; a second dot follows, then a third, each a separate pulse with a gap between. A large HOURS counter centre-bottom ticks 00 → 16 h while the words keep leaving one by one; a small tally \"WORD 3 OF 98\" climbs. At \"sixteen hours\", the counter lands on 16 h and holds."
+  "anchor": null,
+  "text": "Chapter card. A pigeon lands under the words \"Chapter 1\"."
  },
  {
-  "section": "1b",
+  "section": "1a",
   "para": 6,
-  "kind": "visual",
-  "anchor": "Sixteen hours",
-  "text": "Centre frame, two big paper counters side by side. Left, a paper steamship on a long dotted line: \"BY SHIP · ≈ 10 DAYS\", ten day-tiles stacked. At \"less than a day\", right: \"BY CABLE · 16 HOURS\", and the ten tiles collapse into one. The rising-number chip then settles bottom-left: \"ONE MESSAGE ACROSS THE ATLANTIC · BY SHIP ≈ 10 DAYS · 1858: 98 WORDS IN 16 HOURS\"."
- },
- {
-  "section": "1b",
-  "para": 7,
-  "kind": "visual",
-  "anchor": "People went wild",
-  "text": "DATE: 17 AUGUST 1858. Night. Camera pushes in from a wide New York street (paper crowds, flags, parallax layers) to City Hall, centred. At \"fireworks\", layered paper fireworks burst behind the roofline. At \"on fire\", a paper flame catches the cupola. At \"fell through\", the paper statue of Justice tips and drops behind the roof with a puff of smoke."
- },
- {
-  "section": "1b",
-  "para": 8,
-  "kind": "visual",
-  "anchor": "On the first",
-  "text": "DATE: 1 SEPTEMBER 1858. A long paper parade crosses the bottom of the frame: flags, a float with a coil of cable. Above it, the copper line on the map: the pulse dot slows and blurs into a faint smear. At \"dead\", the line goes dark from the middle outward. Hold."
- },
- {
-  "section": "1b",
-  "para": 9,
-  "kind": "visual",
-  "anchor": "How does a wire",
-  "text": "Cream. A serif headline card: \"How did a wire that *died* become the thing that carries almost everything?\". At \"almost everything\", the dark copper line and the bright modern web sit side by side under it."
- },
- {
-  "section": "1b",
-  "para": 9,
   "kind": "pause",
   "anchor": null,
-  "text": "PAUSE 3s"
+  "text": "1.8s"
+ },
+ {
+  "section": "1a",
+  "para": 6,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The map: Aachen and Brussels, 75 MILES, no wires yet. Then Aachen up close: Reuter, his news sheet, the pigeon house on a red roof. The birds come out: 45."
+ },
+ {
+  "section": "1a",
+  "para": 7,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Side view of the whole trip: Brussels on the left, Aachen on the right. A bird flies right. At \"rode the train\", the basket goes left on the train. At \"tied a note\", close on the hands. At \"let it go\", the bird flies home."
+ },
+ {
+  "section": "1a",
+  "para": 8,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The pigeon stands in the middle while the world changes behind it: the tiny note, night, a one-way arrow, an ocean."
+ },
+ {
+  "section": "1a",
+  "para": 9,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The map again. The wires draw on from both sides: Paris to Brussels, Berlin to Aachen. Only the stretch in the middle is empty. Then the poles march in and the wire closes. The pigeons sit down on the wire. A spark runs under their feet."
  },
  {
   "section": "2a",
   "para": 10,
   "kind": "visual",
   "anchor": null,
-  "text": "Cream. DATE: 1858. REASON: 0. A length of paper cable slides in and is cut open; the layers pull apart one by one on their words. At \"copper wire\", the copper core glows. At \"brown gum\", the amber-brown layer wraps it. At \"iron wire\", tarred hemp and the iron strands close around it. Labels: \"COPPER · CARRIES THE CURRENT\", \"GUM · KEEPS IT IN\", \"IRON · KEEPS IT IN ONE PIECE\"."
+  "text": "Chapter card, telegraph pole."
+ },
+ {
+  "section": "2a",
+  "para": 11,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s"
  },
  {
   "section": "2a",
   "para": 11,
   "kind": "visual",
-  "anchor": "The gum was",
-  "text": "Close on the gum layer. At \"in a hurry\", coils of cable stack up in a yard. At \"summer sun\", a paper sun comes up over the coils; the gum layer in the cut-away sags and goes soft and uneven. At \"softened\", a magnifier shows a thin spot in the gum."
+  "anchor": null,
+  "text": "Washington to Baltimore on a map, 40 miles. Morse at his key. The strip prints WHAT HATH GOD WROUGHT while a pigeon has only just left."
  },
  {
   "section": "2a",
   "para": 12,
   "kind": "visual",
-  "anchor": "And the distance",
-  "text": "The copper line across the map again. A sharp copper pulse leaves Ireland; at \"faint and blurred\", it arrives in Newfoundland as a wide, low smear. Beside it, a paper operator squints at a dial that barely moves."
+  "anchor": null,
+  "text": "The parts land on their words: battery, switch, wire. A hand presses the switch: copper dots run. It lets go: they stop."
  },
  {
   "section": "2a",
-  "para": 12,
-  "kind": "pause",
-  "anchor": null,
-  "text": "PAUSE 1.5s"
- },
- {
-  "section": "2b",
   "para": 13,
   "kind": "visual",
   "anchor": null,
-  "text": "Cream, split frame. DATE: 1858. REASON: 0. Left: a name card \"WILDMAN WHITEHOUSE · THE COMPANY'S ELECTRICIAN\" (small anonymous paper figure, no likeness). At \"push harder\", a big paper induction coil; a voltage needle swings up: \"≈ 2,000 VOLTS\"."
+  "text": "The camera follows the wire to the far end: the coil on its iron core. The iron pulls the arm down, the arm marks the moving strip, the spring lifts it."
  },
  {
-  "section": "2b",
+  "section": "2a",
   "para": 14,
   "kind": "visual",
-  "anchor": "William Thomson",
-  "text": "Right side: Thomson portrait (Kit.portrait), name card \"WILLIAM THOMSON · LATER LORD KELVIN\". At \"a tiny mirror\", a small mirror on a thread. At \"a spot of light\", a beam reflects off it onto a paper scale and the spot swings with each faint pulse."
+  "anchor": null,
+  "text": "Close on the strip: a dot, a dash, then letters with their patterns."
  },
  {
   "section": "2b",
   "para": 15,
   "kind": "visual",
-  "anchor": "Thomson's mirror",
-  "text": "Dark slate. The cut-away cable from 2a. At \"pressing on\", the voltage needle pins and the copper core glows hot. At \"gave way\", a pinhole opens in the soft gum. At \"into the sea\", copper-orange current leaks out of the hole into the dark water. The pulse dot stops."
+  "anchor": null,
+  "text": "The line of poles crosses the fields; the dots fade. A relay hut: weak dots work the magnet, the switch closes, strong dots run on. Then hut after hut across the land."
  },
  {
   "section": "2b",
   "para": 16,
   "kind": "visual",
-  "anchor": "Historians",
-  "text": "The two halves of the frame side by side: the sun-softened coils and the voltage coil. At \"finished it\", the coil card stamps over the coils. Hold."
+  "anchor": null,
+  "text": "The poles reach the beach. The wire goes into the water and the dots leak out. A mail steamer crosses: 10 DAYS."
  },
  {
-  "section": "2b",
+  "section": "3a",
   "para": 17,
   "kind": "visual",
-  "anchor": "So everything",
-  "text": "Close on the amber-brown gum layer alone, turning slowly. At \"where did it come from\", it lifts away, leaving a question mark of gum."
+  "anchor": null,
+  "text": "Chapter card, the end of a cable."
  },
  {
-  "section": "2b",
-  "para": 17,
+  "section": "3a",
+  "para": 18,
   "kind": "pause",
   "anchor": null,
-  "text": "PAUSE 3s"
+  "text": "1.8s"
  },
  {
   "section": "3a",
   "para": 18,
   "kind": "visual",
   "anchor": null,
-  "text": "Navy map, then cream. DATE: SINGAPORE, 1840s. REASON: 1. A pin drops on Singapore. At \"under the sea\", a short paper wire dips into a blue water tank and sparks fizz out of its ordinary coating."
+  "text": "The gum tree, sap running into a cup. Hands knead the brown gum over hot water. It sets hard. A row of trees falls."
  },
  {
   "section": "3a",
   "para": 19,
   "kind": "visual",
-  "anchor": "William Montgomerie",
-  "text": "Cream. A name card \"WILLIAM MONTGOMERIE · SURGEON, SINGAPORE\" (small paper figure, no likeness). At \"a machete\", a paper parang with a dark amber handle slides in. At \"hot water\", the handle dips into a steaming bowl and droops soft. At \"set hard\", it lifts out and stiffens. At \"sap of a forest tree\", a label: \"SAP OF A FOREST TREE\"."
+  "anchor": null,
+  "text": "The press: bare copper goes in, coated wire comes out, the copper dead centre. Then the Channel, and London."
  },
  {
   "section": "3a",
   "para": 20,
   "kind": "visual",
-  "anchor": "In 1843",
-  "text": "DATE: 1843. A paper parcel travels on a dotted line from Singapore to London. At \"surgical tools\", the parcel opens on small splints and a moulded handle. At \"no idea\", hold on the parcel."
- },
- {
-  "section": "3a",
-  "para": 20,
-  "kind": "pause",
   "anchor": null,
-  "text": "PAUSE 1.5s"
+  "text": "The problem: the Channel, 20 miles, crossed. Then the map pulls out and out to the Atlantic, 2,000 miles. The same piece of cable lies across the Channel and is lost at the edge of the ocean. A big question."
  },
  {
   "section": "3b",
   "para": 21,
   "kind": "visual",
   "anchor": null,
-  "text": "Cream. DATE: BERLIN, 1847. REASON: 1. Siemens portrait (Kit.portrait), name card \"WERNER SIEMENS\". At \"press\", a paper screw press: a bare copper wire goes in one side and comes out the other wrapped in one smooth amber-brown coat. At \"Siemens, the company\", a small paper workshop sign \"SIEMENS & HALSKE · 1847\" and beside it a plain modern label \"SIEMENS\"."
+  "text": "Two warships stern to stern, the cable between them. Storm. Snap, snap, snap. Then it holds, and they sail apart with the cable going down two miles."
  },
  {
   "section": "3b",
   "para": 22,
   "kind": "visual",
-  "anchor": "In seawater",
-  "text": "Navy. The amber-coated wire lies in water; no sparks this time. At \"the English Channel\", a map of the Channel: a short line draws from Dover to Calais, and a pulse dot crosses it cleanly."
+  "anchor": null,
+  "text": "The Queen's message prints one word at a time while the clock runs to 16 hours. A steamer on the same line: 10 days."
  },
  {
   "section": "3b",
   "para": 23,
   "kind": "visual",
-  "anchor": "But the gum",
-  "text": "Dark green forest of paper trees. At \"cut down\", the trees fall one by one, each leaving a stump that bleeds a thin amber line. At \"sixty-nine thousand\", a counter: \"≈ 69,000 TREES · TWO YEARS OF EXPORTS (1847 ESTIMATE)\". At \"were gone\", the island of Singapore on the map turns bare, and the collecting moves further into the forest."
+  "anchor": null,
+  "text": "City Hall, fireworks, fire, the statue falls through."
  },
  {
   "section": "3b",
   "para": 24,
   "kind": "visual",
-  "anchor": "The Channel",
-  "text": "Map pulls out from the short Channel line to the whole North Atlantic. Labels: \"THE CHANNEL ≈ 20 MILES\", then \"THE ATLANTIC ≈ 2,000 MILES\". Hold."
+  "anchor": null,
+  "text": "The parade on Broadway. Under the street the signal fades out. The line goes flat."
  },
  {
   "section": "3b",
   "para": 24,
   "kind": "pause",
   "anchor": null,
-  "text": "PAUSE 3s"
+  "text": "PAUSE 2s"
  },
  {
-  "section": "4a",
+  "section": "3c",
   "para": 25,
   "kind": "visual",
   "anchor": null,
-  "text": "Cream. DATE: NEW YORK, 1854. REASON: 2. Field portrait (Kit.portrait), name card \"CYRUS FIELD · PAPER MERCHANT\". At \"thirty-three\", a small paper ledger closes."
+  "text": "The cut-away, coaxial, on a dashed centre line. Copper, gum, hemp, iron, each on its word."
  },
  {
-  "section": "4a",
+  "section": "3c",
   "para": 26,
   "kind": "visual",
-  "anchor": "The cable was",
-  "text": "Navy map. Two paper warships, one British, one American, each with a coil in its hold labelled \"HALF\". At \"meet in the middle\", they sail to one point in mid-ocean. At \"sail apart\", the plan is drawn as two dotted arrows from that point, east and west. Label: \"THE PLAN\"."
- },
- {
-  "section": "4a",
-  "para": 26,
-  "kind": "pause",
   "anchor": null,
-  "text": "PAUSE 1.5s"
+  "text": "The factory yard, coils in the sun. Back to the cut-away: the gum goes soft all the way round."
  },
  {
-  "section": "4b",
+  "section": "3c",
   "para": 27,
   "kind": "visual",
   "anchor": null,
-  "text": "Dark navy, rough sea. DATE: JUNE 1858. REASON: 2. HMS AGAMEMNON rolls in paper waves. At \"ten days\", a small day counter ticks to 10. At \"forty-five men\", a row of small paper figures, several of them tipping. Restraint: no injuries drawn."
+  "text": "On land, relays. Under the sea, none. A sharp tap goes into the long cable and comes out as a low, wide swell, like water filling a long hose."
  },
  {
-  "section": "4b",
+  "section": "3c",
   "para": 28,
   "kind": "visual",
-  "anchor": "On the twenty-ninth",
-  "text": "Calm navy map. DATE: 29 JULY 1858. The two ships meet at one point; a paper splice joins two cable ends between them. At \"turned away\", they part: AGAMEMNON east, NIAGARA west, and the copper line draws in both directions at once from the middle. At \"two miles down\", a small depth slope under the line: the cable sinking out of sight."
+  "anchor": null,
+  "text": "Whitehouse at his desk turns up the voltage. Sparks. Then inside the cable and on the sea floor: the soft gum gives way. Copper dots pour out into the water."
  },
  {
-  "section": "4b",
+  "section": "3d",
   "para": 29,
   "kind": "visual",
-  "anchor": "A week later",
-  "text": "DATE: AUGUST 1858. Both ends land: pins pop on Valentia and Trinity Bay. At \"the start\", the 98-word telegram card from 1b comes back, small. At \"silence\", the line goes dark again, faster this time."
+  "anchor": null,
+  "text": "A newspaper with the news of Lincoln, carried by a steamer: 12 DAYS."
  },
  {
-  "section": "4b",
+  "section": "3d",
   "para": 30,
   "kind": "visual",
-  "anchor": "Then America",
-  "text": "At \"went to war\", a small paper flag of the Union and the Confederacy faces off. At \"seven years\", the date label ticks from 1858 to 1865. Hold."
- },
- {
-  "section": "4b",
-  "para": 30,
-  "kind": "pause",
   "anchor": null,
-  "text": "PAUSE 3s"
+  "text": "The Great Eastern, next to the 1858 ships for size. The cable runs out behind her. It snaps, and the end sinks two miles."
  },
  {
-  "section": "5a",
+  "section": "3d",
   "para": 31,
   "kind": "visual",
   "anchor": null,
-  "text": "Navy. DATE: 1865. REASON: 3. The GREAT EASTERN slides in, huge: five funnels, six masts, paddle wheels; the 1858 warships appear beside it, small. At \"a failure\", a paper passenger ticket tears in half. At \"the whole cable\", her hold opens: one giant coil."
+  "text": "1866. A second line is laid. Then the hook goes down, drags along the sea floor, and catches the lost cable."
  },
  {
-  "section": "5a",
-  "para": 32,
-  "kind": "visual",
-  "anchor": "And this time",
-  "text": "On deck, a small cabin: Thomson's mirror and spot of light on its scale, the spot swinging cleanly with each pulse. Name card returns small: \"WILLIAM THOMSON · ON BOARD\"."
- },
- {
-  "section": "5a",
+  "section": "3d",
   "para": 32,
   "kind": "pause",
   "anchor": null,
-  "text": "PAUSE 1.5s"
+  "text": "1.6s"
  },
  {
-  "section": "5b",
+  "section": "3d",
+  "para": 32,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The two ends are joined. Two lines across the Atlantic."
+ },
+ {
+  "section": "3d",
   "para": 33,
   "kind": "visual",
   "anchor": null,
-  "text": "Dark slate sea. DATE: AUGUST 1865. REASON: 3. The Great Eastern paying out cable westward on the map; the copper line stops two days short of Newfoundland. At \"snapped\", the end whips over the stern. At \"sank\", a depth profile: the loose end falls down into very deep water. At \"and failed\", a paper grapnel on a rope goes down, drags the floor, and comes up empty."
+  "text": "The receiving room in the dark. Thomson, his mirror on a thread, the magnet, the lamp. A very weak current, and the spot of light swings."
  },
  {
-  "section": "5b",
+  "section": "3d",
   "para": 34,
   "kind": "visual",
-  "anchor": "A year later",
-  "text": "Navy map. DATE: 27 JULY 1866. A second copper line draws all the way across and lands at a pin: \"HEART'S CONTENT, NEWFOUNDLAND\". At \"Field sent\", a quote card: \"The cable is laid, and is in perfect working order.\" · source line \"Cyrus Field, 27 July 1866\"."
+  "anchor": null,
+  "text": "The Queen's message: 12 minutes. Then one dot at a time crosses, and a crowd of dots waits behind it."
  },
  {
-  "section": "5b",
+  "section": "4a",
   "para": 35,
   "kind": "visual",
-  "anchor": "Then the Great Eastern",
-  "text": "Depth profile again. The ship sails back to the spot of the 1865 break. At \"lowered a hook\", a long rope runs down and down into the dark. At \"fished it up\", the grapnel catches the old cable and slowly lifts it to the surface. At \"both of them worked\", two copper lines lie across the map, each with a clean pulse dot running."
+  "anchor": null,
+  "text": "Chapter card, a glass thread with a point of light."
  },
  {
-  "section": "5b",
-  "para": 36,
-  "kind": "visual",
-  "anchor": "At about eight words",
-  "text": "The rising-number chip returns and adds a line: \"1866: ≈ 12 MINUTES\". Hold."
- },
- {
-  "section": "5b",
+  "section": "4a",
   "para": 36,
   "kind": "pause",
   "anchor": null,
-  "text": "PAUSE 3s"
+  "text": "1.8s"
  },
  {
-  "section": "6a",
+  "section": "4a",
+  "para": 36,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Dots and dashes, then a voice wave, in a copper wire. Then a laboratory in the dark: Charles Kao, a lamp, a piece of glass."
+ },
+ {
+  "section": "4a",
   "para": 37,
   "kind": "visual",
   "anchor": null,
-  "text": "Navy world map. DATE: TODAY. REASON: 4. The two 1866 lines stay; around them, line after line draws until the full modern web is back, label \"≈ 600 CABLES\". At \"light, in glass\", one cable's cross-section: glass threads at the centre with a thin copper layer around them (label \"COPPER · POWERS THE AMPLIFIERS\"), teal light dashes in the glass."
+  "text": "The test bench. The beam dies in 65 feet of cloudy glass. The dirt goes out of the glass. The beam runs on and on, 60 miles."
  },
  {
-  "section": "6a",
+  "section": "4a",
   "para": 38,
   "kind": "visual",
-  "anchor": "But a modern cable",
-  "text": "Side by side, the two cut-aways: 1858 (copper, gum, iron) and today (glass, thin copper, a plastic coat, armour). Matching layers link with thin lines: \"CARRIES THE SIGNAL\", \"KEEPS THE SEA OUT\", \"KEEPS IT IN ONE PIECE\". At \"plastic\", the amber gum layer fades into a pale plastic one."
+  "anchor": null,
+  "text": "Inside the thread. The light bounces along to the far end. Then the two signals side by side: the slow swell of 1858, the sharp flash of light."
  },
  {
-  "section": "6a",
+  "section": "4a",
   "para": 39,
   "kind": "visual",
-  "anchor": "Ships still",
-  "text": "A modern cable ship on a navy sea. At \"lowers a hook\", a grapnel on a rope goes down into the dark exactly as in 5b, and lifts a cable to the surface."
- },
- {
-  "section": "6a",
-  "para": 39,
-  "kind": "pause",
   "anchor": null,
-  "text": "PAUSE 1.5s"
+  "text": "Kao with his suitcase, from one glass factory to the next. Then 1970: the first clear thread, lit from end to end."
  },
  {
-  "section": "6b",
+  "section": "4a",
   "para": 40,
   "kind": "visual",
   "anchor": null,
-  "text": "Cream, then underground, then navy. DATE: TODAY. REASON: -1. The opening animation in reverse: the paper phone in a hand, the voice wave, the tower, then down the tower's leg into the ground, the 1 and 0 tokens turning to teal light dashes, out along the coast and down the slope into the sea."
+  "text": "A glass rod in a furnace. A drop falls and pulls out a thread, which runs down onto a reel."
  },
  {
-  "section": "6b",
+  "section": "4a",
   "para": 41,
   "kind": "visual",
-  "anchor": "Queen Victoria's",
-  "text": "The rising-number chip fills the frame, all four lines: \"BY SHIP ≈ 10 DAYS · 1858: 98 WORDS IN 16 HOURS · 1866: ≈ 12 MINUTES · TODAY: ≈ 1/30 SECOND\". At \"a thirtieth of a second\", the last line lights teal."
+  "anchor": null,
+  "text": "1988: the Atlantic line turns to light. A wall of 40,000 calls. Then on and off, like Morse, faster and faster."
  },
  {
-  "section": "6b",
+  "section": "4a",
   "para": 42,
   "kind": "visual",
-  "anchor": "The first cable",
-  "text": "The Atlantic floor in the dark. The modern web glows faintly with teal dashes. Among the lines, one dark copper line lies still. Calm hold, no new motion."
+  "anchor": null,
+  "text": "An amplifier on the sea floor: the light comes in weak and goes out bright."
+ },
+ {
+  "section": "4a",
+  "para": 43,
+  "kind": "visual",
+  "anchor": null,
+  "text": "1858 and today, cut open side by side: thread, coat, steel. Then the whole web of cables on a world map."
+ },
+ {
+  "section": "4b",
+  "para": 44,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The map zooms to Tonga. One line runs to it. The volcano goes up. The line tears. The lights in the town go out."
+ },
+ {
+  "section": "4b",
+  "para": 45,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The repair ship, the hook, the broken end. The days count up to 38. The lights come back."
+ },
+ {
+  "section": "4b",
+  "para": 46,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The camera tilts from the dark island up into the sky."
+ },
+ {
+  "section": "5a",
+  "para": 47,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card, a satellite."
+ },
+ {
+  "section": "5a",
+  "para": 48,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s"
+ },
+ {
+  "section": "5a",
+  "para": 48,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The relay hut goes up into the sky and becomes a satellite. A signal goes up and comes down somewhere else."
+ },
+ {
+  "section": "5a",
+  "para": 49,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The Earth's edge, the satellites low above it: 300 MILES. One crosses the sky over a house, then the next, then the next. 2019: the first launch. The globe fills up: 11,000."
+ },
+ {
+  "section": "5a",
+  "para": 50,
+  "kind": "visual",
+  "anchor": null,
+  "text": "One message, all the way. The dish on the roof, up by radio. A station nearby: straight back down. Then the same from a ship on the open sea: up, across by laser from satellite to satellite, down to a station. The station's plug goes into a glass cable."
+ },
+ {
+  "section": "6a",
+  "para": 51,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The swarm on the left, one cable on the right, and two bars: 450 and 480. Then the bar for one cable is joined by six hundred lines."
+ },
+ {
+  "section": "6a",
+  "para": 52,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A ship, a plane, an island, each with a beam from the sky. Then the glass thread, full of light."
  },
  {
   "section": "6b",
-  "para": 42,
-  "kind": "pause",
+  "para": 53,
+  "kind": "visual",
   "anchor": null,
-  "text": "PAUSE 3s"
+  "text": "Four lanes across the Atlantic, one per time. 10 days, 16 hours, 12 minutes, 1/30 of a second."
+ },
+ {
+  "section": "6b",
+  "para": 54,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The pigeon sits on the roof beside the dish and takes off. It flies, and high above it the satellites go by. Hold. The end."
  }
 ]

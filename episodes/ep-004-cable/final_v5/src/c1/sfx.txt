@@ -1,0 +1,84 @@
+# c1: times under '@id' are those of the v4 narration (they go through that scene's clock), under '@new' those of this part
+
+@new
+0.32 paper_slide -8 card 1 opens to the full picture
+0.75 wing_takeoff -8 the pigeon flies over the roofs
+0.82 ui_click_soft -12 Chapter 1
+2.02 stamp -10 The Pigeon
+3.64 paper_slide -9 the town of Aachen
+9.72 paper_slide -10 the map
+10.66 paper_slide -13 the stock prices land at Brussels
+11.62 ui_click_soft -13 Brussels
+12.5 ui_whoosh_short -13 the way to Aachen is measured
+12.88 stamp -8 75 miles
+14.04 ui_whoosh_short -11 the pigeon house
+42.27 paper_slide -10 the map again
+54.0 paper_slide -10 the fields of 1851
+
+@tripA
+19.0 paper_slide -13 Reuter's portrait
+20.36 paper_slide -8 the news sheet
+22.0 stamp -7 first
+
+@tripB
+23.95 wing_takeoff -5 the birds come out
+24.5 wing_takeoff -7 more birds
+24.4 ui_click_soft -11 the number of birds counts up
+25.0 wing_takeoff -8 more birds
+25.6 wing_takeoff -11 the last birds
+27.7 ui_whoosh -11 back to see the whole trip
+flaps 28.6 30.7 3.1 -13
+29.86 ui_click_soft -12 only one way
+30.76 ui_pop -9 home
+31.9 ui_whoosh -12 closer, to the pigeon house
+34.0 train -4 the basket goes to Brussels on the train dur=4.3
+38.06 paper_slide -9 close on the hands
+39.2 paper_rustle -10 the note is tied on
+40.0 paper_slide -10 stock prices
+42.0 paper_slide -13 the sky
+42.25 wing_takeoff -3 "let it go"
+flaps 43.4 44.3 3.6 -12
+44.34 ui_pop -9 home again
+
+@standA
+45.42 ui_whoosh_short -14 the bird on the roof
+47.62 paper_slide -9 a whole newspaper is too big
+48.05 ui_whoosh -12 closer, to the leg
+48.8 quill -13 the note is circled dur=0.7
+49.0 ui_click_soft -11 a small note
+50.05 ui_whoosh -10 night falls
+51.0 ui_click_soft -11 only by day
+51.75 ui_whoosh_short -13 day again
+52.0 thud -10 the signpost
+53.0 thud -9 "Away" drops off
+53.75 ui_whoosh_short -13 down to the sea
+54.1 splash -9 the sea comes in
+54.3 waves -7 open sea dur=3.0
+56.08 stamp -7 no way across
+
+@mapB
+5.6 telegraph_run -13 the line from Paris to Brussels
+7.3 ui_click_soft -13 Paris
+8.2 ui_click_soft -12 Brussels
+9.7 telegraph_run -13 the line from Aachen to Berlin
+10.4 ui_click_soft -13 Aachen
+11.2 ui_click_soft -13 Berlin
+11.8 ui_whoosh -11 closer, to the gap
+13.9 ui_whoosh_short -12 the red gap is measured
+14.8 thud -9 "nothing"
+
+@standB
+58.45 thud -11 the poles march in from both sides
+58.75 thud -12 next poles
+59.05 thud -12 next poles
+59.4 thud -13 the last poles
+59.9 spark -6 the wire closes
+61.2 wing_flap -8 the first pigeon comes down
+61.4 wing_flap -9 and lands
+61.85 wing_flap -8 the second
+62.1 wing_flap -9 and lands
+62.6 wing_flap -8 the third
+62.85 wing_flap -9 and lands
+64.6 spark -7 a spark runs under their feet
+64.85 telegraph_tap -12 a message goes by
+65.82 wing_flap -13 the middle bird turns to look after it

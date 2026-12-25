@@ -1,0 +1,915 @@
+[
+ {
+  "t": 0.05,
+  "sfx": "deep_sea",
+  "note": "the dead cable on the sea floor",
+  "gain_db": -8.0,
+  "dur": 3.0
+ },
+ {
+  "t": 0.75,
+  "sfx": "ui_whoosh",
+  "note": "down to the cable",
+  "gain_db": -11.0
+ },
+ {
+  "t": 2.22,
+  "sfx": "sword",
+  "note": "a blade cuts it",
+  "gain_db": -7.0
+ },
+ {
+  "t": 2.34,
+  "sfx": "thud",
+  "note": "through",
+  "gain_db": -7.0
+ },
+ {
+  "t": 3.0,
+  "sfx": "paper_slide",
+  "note": "onto the page",
+  "gain_db": -13.0
+ },
+ {
+  "t": 3.35,
+  "sfx": "ui_pop",
+  "note": "the end, seen from the front",
+  "gain_db": -13.0
+ },
+ {
+  "t": 4.0,
+  "sfx": "ui_whoosh_short",
+  "note": "the coats slide off",
+  "gain_db": -13.0
+ },
+ {
+  "t": 4.75,
+  "sfx": "ui_click_soft",
+  "note": "copper",
+  "gain_db": -12.0
+ },
+ {
+  "t": 4.95,
+  "sfx": "fridge_hum",
+  "note": "the current",
+  "gain_db": -12.0,
+  "dur": 2.62
+ },
+ {
+  "t": 7.97,
+  "sfx": "ui_whoosh_short",
+  "note": "the gum goes round the copper",
+  "gain_db": -13.0
+ },
+ {
+  "t": 8.47,
+  "sfx": "ui_click_soft",
+  "note": "gum",
+  "gain_db": -13.0
+ },
+ {
+  "t": 11.97,
+  "sfx": "ui_whoosh_short",
+  "note": "hemp round the gum",
+  "gain_db": -13.0
+ },
+ {
+  "t": 12.37,
+  "sfx": "ui_click_soft",
+  "note": "tarred hemp",
+  "gain_db": -13.0
+ },
+ {
+  "t": 13.97,
+  "sfx": "chain",
+  "note": "iron wire round the hemp",
+  "gain_db": -10.0
+ },
+ {
+  "t": 14.42,
+  "sfx": "ui_click_soft",
+  "note": "iron wire",
+  "gain_db": -13.0
+ },
+ {
+  "t": 16.32,
+  "sfx": "ship_creak",
+  "note": "it is pulled and holds",
+  "gain_db": -11.0,
+  "dur": 1.3
+ },
+ {
+  "t": 18.31,
+  "sfx": "ui_whoosh_short",
+  "note": "back to the gum",
+  "gain_db": -13.0
+ },
+ {
+  "t": 18.88,
+  "sfx": "stamp",
+  "note": "problem 1",
+  "gain_db": -9.0
+ },
+ {
+  "t": 20.65,
+  "sfx": "paper_slide",
+  "note": "the factory yard",
+  "gain_db": -10.0
+ },
+ {
+  "t": 21.88,
+  "sfx": "ui_click_soft",
+  "note": "months in the sun",
+  "gain_db": -12.0
+ },
+ {
+  "t": 23.03,
+  "sfx": "ui_whoosh_short",
+  "note": "a night passes",
+  "gain_db": -15.0
+ },
+ {
+  "t": 25.503,
+  "sfx": "ui_whoosh_short",
+  "note": "closer, to the gum",
+  "gain_db": -11.0
+ },
+ {
+  "t": 25.963,
+  "sfx": "hiss",
+  "note": "it goes soft in the heat",
+  "gain_db": -14.0,
+  "dur": 2.597
+ },
+ {
+  "t": 27.71,
+  "sfx": "stamp",
+  "note": "soft",
+  "gain_db": -10.0
+ },
+ {
+  "t": 28.86,
+  "sfx": "paper_slide",
+  "note": "the ocean from the side",
+  "gain_db": -12.0
+ },
+ {
+  "t": 29.06,
+  "sfx": "waves",
+  "note": "the ocean",
+  "gain_db": -12.0,
+  "dur": 2.7
+ },
+ {
+  "t": 29.61,
+  "sfx": "stamp",
+  "note": "problem 2",
+  "gain_db": -9.0
+ },
+ {
+  "t": 30.76,
+  "sfx": "ui_click_soft",
+  "note": "2,000 miles",
+  "gain_db": -11.0
+ },
+ {
+  "t": 31.66,
+  "sfx": "paper_slide",
+  "note": "on land",
+  "gain_db": -10.0
+ },
+ {
+  "t": 32.11,
+  "sfx": "telegraph_tap",
+  "note": "a relay",
+  "gain_db": -11.0
+ },
+ {
+  "t": 33.31,
+  "sfx": "ui_click_soft",
+  "note": "relay",
+  "gain_db": -13.0
+ },
+ {
+  "t": 33.66,
+  "sfx": "telegraph_tap",
+  "note": "the next relay",
+  "gain_db": -11.0
+ },
+ {
+  "t": 34.76,
+  "sfx": "ui_whoosh_short",
+  "note": "down under the sea",
+  "gain_db": -13.0
+ },
+ {
+  "t": 37.35,
+  "sfx": "stamp",
+  "note": "no relay",
+  "gain_db": -9.0
+ },
+ {
+  "t": 37.53,
+  "sfx": "stamp",
+  "note": "no relay",
+  "gain_db": -11.0
+ },
+ {
+  "t": 37.68,
+  "sfx": "stamp",
+  "note": "no relay",
+  "gain_db": -13.0
+ },
+ {
+  "t": 38.73,
+  "sfx": "paper_slide",
+  "note": "a long cable",
+  "gain_db": -10.0
+ },
+ {
+  "t": 39.33,
+  "sfx": "fridge_hum",
+  "note": "it fills slowly",
+  "gain_db": -12.0,
+  "dur": 2.5
+ },
+ {
+  "t": 41.78,
+  "sfx": "ui_pop",
+  "note": "the same thing as a hose",
+  "gain_db": -12.0
+ },
+ {
+  "t": 41.98,
+  "sfx": "hiss",
+  "note": "water runs in",
+  "gain_db": -11.0,
+  "dur": 2.244
+ },
+ {
+  "t": 44.337,
+  "sfx": "paper_slide",
+  "note": "back to the ocean",
+  "gain_db": -10.0
+ },
+ {
+  "t": 45.06,
+  "sfx": "telegraph_tap",
+  "note": "a sharp tap in Ireland",
+  "gain_db": -4.0
+ },
+ {
+  "t": 46.46,
+  "sfx": "ui_click_soft",
+  "note": "Newfoundland",
+  "gain_db": -14.0
+ },
+ {
+  "t": 47.86,
+  "sfx": "rumble",
+  "note": "a slow swell comes out",
+  "gain_db": -8.0
+ },
+ {
+  "t": 50.46,
+  "sfx": "paper_slide",
+  "note": "two men, two answers",
+  "gain_db": -10.0
+ },
+ {
+  "t": 51.81,
+  "sfx": "ui_whoosh_short",
+  "note": "to the first",
+  "gain_db": -13.0
+ },
+ {
+  "t": 52.66,
+  "sfx": "ui_click_soft",
+  "note": "Wildman Whitehouse",
+  "gain_db": -11.0
+ },
+ {
+  "t": 54.41,
+  "sfx": "spark",
+  "note": "a spark",
+  "gain_db": -10.0
+ },
+ {
+  "t": 55.11,
+  "sfx": "ui_riser",
+  "note": "the volts go up",
+  "gain_db": -13.0
+ },
+ {
+  "t": 55.61,
+  "sfx": "stamp",
+  "note": "push harder",
+  "gain_db": -8.0
+ },
+ {
+  "t": 55.91,
+  "sfx": "spark",
+  "note": "a bigger spark",
+  "gain_db": -8.0
+ },
+ {
+  "t": 56.91,
+  "sfx": "spark",
+  "note": "bigger",
+  "gain_db": -6.0
+ },
+ {
+  "t": 57.91,
+  "sfx": "spark",
+  "note": "2,000 volts",
+  "gain_db": -4.0
+ },
+ {
+  "t": 58.51,
+  "sfx": "paper_slide",
+  "note": "the second room",
+  "gain_db": -11.0
+ },
+ {
+  "t": 60.46,
+  "sfx": "ui_click_soft",
+  "note": "listen better",
+  "gain_db": -9.0
+ },
+ {
+  "t": 61.61,
+  "sfx": "ui_whoosh_short",
+  "note": "the mirror comes down on its thread",
+  "gain_db": -15.0
+ },
+ {
+  "t": 62.41,
+  "sfx": "glass_clink",
+  "note": "a tiny mirror",
+  "gain_db": -13.0
+ },
+ {
+  "t": 64.41,
+  "sfx": "ui_pop",
+  "note": "it turns over",
+  "gain_db": -14.0
+ },
+ {
+  "t": 65.16,
+  "sfx": "ui_click_soft",
+  "note": "magnet",
+  "gain_db": -13.0
+ },
+ {
+  "t": 65.71,
+  "sfx": "paper_slide",
+  "note": "the coil and the lamp",
+  "gain_db": -14.0
+ },
+ {
+  "t": 66.61,
+  "sfx": "ui_click_soft",
+  "note": "the lamp is lit",
+  "gain_db": -11.0
+ },
+ {
+  "t": 67.01,
+  "sfx": "ui_click_soft",
+  "note": "wire coil",
+  "gain_db": -15.0
+ },
+ {
+  "t": 68.46,
+  "sfx": "spark",
+  "note": "a very weak current",
+  "gain_db": -15.0
+ },
+ {
+  "t": 70.41,
+  "sfx": "ui_whoosh_short",
+  "note": "the spot of light swings",
+  "gain_db": -14.0
+ },
+ {
+  "t": 72.424,
+  "sfx": "paper_slide",
+  "note": "inside the cable",
+  "gain_db": -12.0
+ },
+ {
+  "t": 72.47,
+  "sfx": "deep_sea",
+  "note": "deep water",
+  "gain_db": -9.0,
+  "dur": 10.547
+ },
+ {
+  "t": 73.53,
+  "sfx": "fridge_hum",
+  "note": "2,000 volts",
+  "gain_db": -7.0,
+  "dur": 3.3
+ },
+ {
+  "t": 73.58,
+  "sfx": "spark",
+  "note": "the current comes in",
+  "gain_db": -8.0
+ },
+ {
+  "t": 73.68,
+  "sfx": "stamp",
+  "note": "2,000 volts",
+  "gain_db": -11.0
+ },
+ {
+  "t": 75.33,
+  "sfx": "ui_click_soft",
+  "note": "weak gum",
+  "gain_db": -11.0
+ },
+ {
+  "t": 76.85,
+  "sfx": "paper_slide",
+  "note": "the cable on the sea floor",
+  "gain_db": -11.0
+ },
+ {
+  "t": 79.13,
+  "sfx": "thud",
+  "note": "it gives way",
+  "gain_db": -3.0
+ },
+ {
+  "t": 79.15,
+  "sfx": "spark",
+  "note": "the current breaks out",
+  "gain_db": -3.0
+ },
+ {
+  "t": 79.33,
+  "sfx": "hiss",
+  "note": "and leaks into the sea",
+  "gain_db": -7.0,
+  "dur": 2.965
+ },
+ {
+  "t": 83.153,
+  "sfx": "paper_slide",
+  "note": "the empty sea",
+  "gain_db": -11.0
+ },
+ {
+  "t": 83.198,
+  "sfx": "waves",
+  "note": "an empty sea",
+  "gain_db": -8.0,
+  "dur": 3.561
+ },
+ {
+  "t": 83.62,
+  "sfx": "paper_rustle",
+  "note": "a year blows away",
+  "gain_db": -8.0
+ },
+ {
+  "t": 84.12,
+  "sfx": "paper_rustle",
+  "note": "another year",
+  "gain_db": -9.0
+ },
+ {
+  "t": 84.62,
+  "sfx": "paper_rustle",
+  "note": "another year",
+  "gain_db": -8.0
+ },
+ {
+  "t": 85.12,
+  "sfx": "paper_rustle",
+  "note": "another year",
+  "gain_db": -9.0
+ },
+ {
+  "t": 85.62,
+  "sfx": "paper_rustle",
+  "note": "another year",
+  "gain_db": -9.0
+ },
+ {
+  "t": 86.692,
+  "sfx": "paper_slide",
+  "note": "a newspaper",
+  "gain_db": -7.0
+ },
+ {
+  "t": 86.884,
+  "sfx": "paper_slide",
+  "note": "another",
+  "gain_db": -7.0
+ },
+ {
+  "t": 87.31,
+  "sfx": "thud",
+  "note": "the front page",
+  "gain_db": -8.0
+ },
+ {
+  "t": 88.46,
+  "sfx": "stamp",
+  "note": "April 1865",
+  "gain_db": -8.0
+ },
+ {
+  "t": 89.06,
+  "sfx": "quill",
+  "note": "underlined",
+  "gain_db": -11.0,
+  "dur": 0.6
+ },
+ {
+  "t": 90.13,
+  "sfx": "paper_slide",
+  "note": "the Atlantic",
+  "gain_db": -10.0
+ },
+ {
+  "t": 90.31,
+  "sfx": "waves",
+  "note": "a steamer",
+  "gain_db": -10.0,
+  "dur": 3.4
+ },
+ {
+  "t": 90.91,
+  "sfx": "clock_tick",
+  "note": "the days go by",
+  "gain_db": -7.0,
+  "dur": 2.1
+ },
+ {
+  "t": 92.93,
+  "sfx": "stamp",
+  "note": "12 days",
+  "gain_db": -8.0
+ },
+ {
+  "t": 93.76,
+  "sfx": "paper_slide",
+  "note": "the biggest ship in the world",
+  "gain_db": -12.0
+ },
+ {
+  "t": 93.91,
+  "sfx": "waves",
+  "note": "the sea",
+  "gain_db": -7.0,
+  "dur": 7.68
+ },
+ {
+  "t": 94.01,
+  "sfx": "pump",
+  "note": "the paddle wheel",
+  "gain_db": -12.0,
+  "dur": 4.0
+ },
+ {
+  "t": 95.21,
+  "sfx": "gulls",
+  "note": "gulls",
+  "gain_db": -14.0,
+  "dur": 2.6
+ },
+ {
+  "t": 96.01,
+  "sfx": "ui_whoosh",
+  "note": "back, to see all of her",
+  "gain_db": -12.0
+ },
+ {
+  "t": 97.46,
+  "sfx": "stamp",
+  "note": "Great Eastern",
+  "gain_db": -8.0
+ },
+ {
+  "t": 97.76,
+  "sfx": "ui_click_soft",
+  "note": "one ship of 1858",
+  "gain_db": -14.0
+ },
+ {
+  "t": 97.96,
+  "sfx": "ui_click_soft",
+  "note": "the other",
+  "gain_db": -14.0
+ },
+ {
+  "t": 98.41,
+  "sfx": "ui_click_soft",
+  "note": "half",
+  "gain_db": -13.0
+ },
+ {
+  "t": 98.56,
+  "sfx": "ui_click_soft",
+  "note": "half",
+  "gain_db": -13.0
+ },
+ {
+  "t": 99.61,
+  "sfx": "ui_pop",
+  "note": "the whole cable",
+  "gain_db": -9.0
+ },
+ {
+  "t": 101.574,
+  "sfx": "paper_slide",
+  "note": "the ocean from the side",
+  "gain_db": -10.0
+ },
+ {
+  "t": 101.669,
+  "sfx": "waves",
+  "note": "the ocean",
+  "gain_db": -10.0,
+  "dur": 3.231
+ },
+ {
+  "t": 102.263,
+  "sfx": "ui_click_soft",
+  "note": "2 days",
+  "gain_db": -11.0
+ },
+ {
+  "t": 103.6,
+  "sfx": "ui_whoosh",
+  "note": "closer, to the stern",
+  "gain_db": -12.0
+ },
+ {
+  "t": 104.52,
+  "sfx": "cable_snap",
+  "note": "the cable snaps",
+  "gain_db": 0.0
+ },
+ {
+  "t": 104.9,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "the end goes down",
+  "gain_db": -8.0
+ },
+ {
+  "t": 105.0,
+  "sfx": "deep_sea",
+  "note": "into deep water",
+  "gain_db": -6.0,
+  "dur": 3.15
+ },
+ {
+  "t": 106.45,
+  "sfx": "thud",
+  "note": "it lands on the sea floor",
+  "gain_db": -10.0
+ },
+ {
+  "t": 107.05,
+  "sfx": "ui_whoosh_short",
+  "note": "back up",
+  "gain_db": -14.0
+ },
+ {
+  "t": 108.0,
+  "sfx": "stamp",
+  "note": "2 miles",
+  "gain_db": -9.0
+ },
+ {
+  "t": 109.364,
+  "sfx": "ui_click_soft",
+  "note": "1866",
+  "gain_db": -13.0
+ },
+ {
+  "t": 109.405,
+  "sfx": "waves",
+  "note": "the ocean",
+  "gain_db": -9.0,
+  "dur": 9.385
+ },
+ {
+  "t": 111.54,
+  "sfx": "chain",
+  "note": "the new cable goes down",
+  "gain_db": -13.0,
+  "dur": 2.0
+ },
+ {
+  "t": 112.94,
+  "sfx": "splash",
+  "note": "a rowing boat takes the end ashore",
+  "gain_db": -15.0
+ },
+ {
+  "t": 113.84,
+  "sfx": "telegraph_run",
+  "note": "messages cross",
+  "gain_db": -9.0
+ },
+ {
+  "t": 113.89,
+  "sfx": "stamp",
+  "note": "it worked",
+  "gain_db": -8.0
+ },
+ {
+  "t": 118.34,
+  "sfx": "ui_click_soft",
+  "note": "the lost cable",
+  "gain_db": -10.0
+ },
+ {
+  "t": 119.54,
+  "sfx": "chain",
+  "note": "the hook goes over the side",
+  "gain_db": -6.0
+ },
+ {
+  "t": 119.89,
+  "sfx": "splash",
+  "note": "into the water",
+  "gain_db": -7.0
+ },
+ {
+  "t": 120.34,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "down",
+  "gain_db": -10.0
+ },
+ {
+  "t": 120.59,
+  "sfx": "deep_sea",
+  "note": "deep water",
+  "gain_db": -5.0,
+  "dur": 6.403
+ },
+ {
+  "t": 121.34,
+  "sfx": "ui_click_soft",
+  "note": "1 mile",
+  "gain_db": -13.0
+ },
+ {
+  "t": 121.94,
+  "sfx": "stamp",
+  "note": "2 miles",
+  "gain_db": -11.0
+ },
+ {
+  "t": 122.34,
+  "sfx": "thud",
+  "note": "the hook lands",
+  "gain_db": -8.0
+ },
+ {
+  "t": 122.69,
+  "sfx": "ship_creak",
+  "note": "it drags along the bottom",
+  "gain_db": -8.0,
+  "dur": 2.8
+ },
+ {
+  "t": 125.61,
+  "sfx": "chain",
+  "note": "it catches",
+  "gain_db": -4.0
+ },
+ {
+  "t": 125.64,
+  "sfx": "thud",
+  "note": "the cable",
+  "gain_db": -5.0
+ },
+ {
+  "t": 126.338,
+  "sfx": "ui_whoosh",
+  "note": "up again",
+  "gain_db": -10.0
+ },
+ {
+  "t": 127.116,
+  "sfx": "splash",
+  "note": "out of the water",
+  "gain_db": -9.0
+ },
+ {
+  "t": 127.157,
+  "sfx": "waves",
+  "note": "the ocean",
+  "gain_db": -9.0,
+  "dur": 9.584
+ },
+ {
+  "t": 128.38,
+  "sfx": "ui_pop",
+  "note": "joined to new cable",
+  "gain_db": -9.0
+ },
+ {
+  "t": 128.73,
+  "sfx": "chain",
+  "note": "the hook lets go and goes up",
+  "gain_db": -12.0
+ },
+ {
+  "t": 130.655,
+  "sfx": "splash",
+  "note": "a rowing boat takes the end ashore",
+  "gain_db": -15.0
+ },
+ {
+  "t": 131.75,
+  "sfx": "stamp",
+  "note": "two cables",
+  "gain_db": -8.0
+ },
+ {
+  "t": 131.9,
+  "sfx": "telegraph_run",
+  "note": "messages cross both",
+  "gain_db": -10.0
+ },
+ {
+  "t": 134.2,
+  "sfx": "ui_click_soft",
+  "note": "16 hours",
+  "gain_db": -12.0
+ },
+ {
+  "t": 134.6,
+  "sfx": "clock_tick",
+  "note": "the clock",
+  "gain_db": -9.0,
+  "dur": 1.8
+ },
+ {
+  "t": 134.95,
+  "sfx": "paper_slide",
+  "note": "the old cable's thin copper",
+  "gain_db": -17.0
+ },
+ {
+  "t": 135.05,
+  "sfx": "stamp",
+  "note": "12 minutes",
+  "gain_db": -9.0
+ },
+ {
+  "t": 135.72,
+  "sfx": "paper_slide",
+  "note": "the new one has nearly three times as much",
+  "gain_db": -16.0
+ },
+ {
+  "t": 137.26,
+  "sfx": "paper_slide",
+  "note": "the telegraph office",
+  "gain_db": -11.0
+ },
+ {
+  "t": 137.912,
+  "sfx": "telegraph_tap",
+  "note": "one message",
+  "gain_db": -7.0
+ },
+ {
+  "t": 138.562,
+  "sfx": "ui_click_soft",
+  "note": "one at a time",
+  "gain_db": -12.0
+ },
+ {
+  "t": 139.412,
+  "sfx": "telegraph_tap",
+  "note": "the next message",
+  "gain_db": -8.0
+ },
+ {
+  "t": 140.112,
+  "sfx": "ui_riser",
+  "note": "the queue grows and grows",
+  "gain_db": -11.0
+ },
+ {
+  "t": 140.312,
+  "sfx": "ui_whoosh",
+  "note": "out, to see it all",
+  "gain_db": -11.0
+ },
+ {
+  "t": 141.312,
+  "sfx": "stamp",
+  "note": "a million at once?",
+  "gain_db": -6.0
+ }
+]

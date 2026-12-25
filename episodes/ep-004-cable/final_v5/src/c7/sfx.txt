@@ -1,0 +1,59 @@
+# c7: times under '@id' are those of the v4 narration (they go through that scene's clock), under '@new' those of this part
+
+@why
+1.7 ui_whoosh -10 down from the satellites to the sea floor
+1.9 deep_sea -8 deep water dur=3.0
+4.82 paper_slide -10 the two numbers, side by side
+5.75 radio_ping -11 SpaceX: all the satellites
+7.5 ui_riser -15 the number grows
+9.95 stamp -9 450 trillion
+12.72 paper_slide -10 one new cable
+13.42 thud -10 its end, cut open
+14.95 ui_click_soft -14 America
+15.48 ui_click_soft -14 Spain
+15.78 ui_whoosh_short -13 the line leaves the map
+16.02 paper_slide -11 back to the two numbers
+16.86 stamp -7 480 trillion
+18.22 paper_slide -11 more of each
+18.75 ui_whoosh_short -12 a launch
+19.1 ui_whoosh_short -13 a launch
+19.45 ui_whoosh_short -13 a launch
+19.8 ui_whoosh_short -14 a launch
+20.15 ui_whoosh_short -14 a launch
+20.45 ui_whoosh_short -15 a launch
+21.55 stamp -9 600
+
+@reach
+24.0 ui_whoosh_short -14 out at sea
+24.3 waves -9 open sea dur=7.6
+26.7 radio_ping -11 a beam to a ship
+28.0 ui_whoosh -14 an airliner passes
+28.35 radio_ping -13 a beam to the plane
+30.5 thud -8 the cable snaps
+30.52 spark -10 the light goes out
+31.0 radio_ping -11 a beam to the island
+31.65 ui_whoosh -11 up over the ocean
+34.4 ui_whoosh_cinematic -8 down into the water
+34.9 deep_sea -8 deep water dur=2.2
+
+@lanes
+37.4 waves -11 by ship dur=3.8
+39.95 ui_click_soft -9 ten days
+41.15 paper_slide -10 the first cable
+41.6 telegraph_tap -9 one slow tap
+42.55 stamp -11 sixteen hours
+43.85 paper_slide -10 the next cable
+44.2 telegraph_run -12 the taps run on
+45.05 stamp -10 twelve minutes
+46.3 paper_slide -10 the glass cable
+47.5 stamp -7 a thirtieth of a second
+
+@end
+52.95 wing_takeoff -4 the pigeon takes off
+flaps 54.3 57.6 4.3 -14
+flaps 57.6 60.6 3.9 -19
+55.7 radio_ping -13 satellites far above
+
+@new
+35.83 paper_slide -11 the four journeys
+47.97 paper_slide -12 tonight's roof

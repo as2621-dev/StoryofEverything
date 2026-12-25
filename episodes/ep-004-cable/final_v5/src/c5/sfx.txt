@@ -1,0 +1,198 @@
+# c5: times under '@id' are those of the v4 narration (they go through that scene's clock), under '@new' those of this part
+
+@voice
+0.32 paper_slide -8 card 4 opens to the full picture
+0.82 ui_click_soft -12 Chapter 4
+2.64 stamp -10 The Glass
+4.32 paper_slide -10 the two houses by the sea wipe in
+4.8 waves -11 the sea between them dur=6.6
+6.45 telegraph_run -9 dots and dashes run through the cable
+8.7 key_down -5 dot
+8.88 key_down -6 dot
+9.06 key_down -6 dot
+9.36 key_down -4 dash
+9.68 key_down -5 dash
+10.0 key_down -5 dash
+10.14 ui_whoosh_short -15 the telegraph makes room
+10.34 thud -10 a telephone lands
+10.46 thud -11 and one on the other side
+10.7 spark -13 a voice goes into the wire
+
+@bounce1
+45.28 glass_clink -7 it hits the side
+46.47 ui_click_soft -11 Low angle
+47.55 ui_whoosh_short -13 along with the light
+48.45 glass_clink -9 it bounces back in
+49.6 glass_clink -10 and again
+50.2 glass_clink -15 and again
+50.4 glass_clink -16 and again
+50.6 glass_clink -16 and again
+50.7 ui_whoosh -12 back to see the whole thread
+50.8 glass_clink -17 and again
+51.0 glass_clink -17 and again
+51.2 glass_clink -18 and again
+51.5 ui_pop -10 the far end
+
+@furnace
+31.78 paper_slide -10 the glass tower
+32.2 ui_whoosh_short -15 the rod comes down
+33.9 thud -14 into the furnace
+34.7 fire -7 the furnace heats up dur=3.4
+37.0 ui_whoosh_short -12 the drop falls
+38.42 ui_click_soft -13 the glass
+38.77 ui_click_soft -13 a closer look
+39.27 ui_click_soft -11 a hair
+39.85 ui_whoosh -11 back to see the whole tower
+40.47 ui_click_soft -11 One rod
+41.18 stamp -9 many miles
+
+@wall1
+60.97 stamp -9 1988
+63.5 ui_pop -11 it arrives
+64.22 paper_slide -10 a telephone
+64.7 ui_riser -11 more and more telephones
+65.17 ui_click_soft -11 the calls count up
+66.7 stamp -8 40,000 calls
+
+@bounce2
+52.37 paper_slide -11 the lamp and the glass
+53.8 key_down -4 on
+54.36 key_up -4 off
+54.6 paper_slide -13 the strip of paper from Morse
+54.7 telegraph_run -7 the same dots and dashes, in light
+56.7 ui_whoosh_short -13 the strip goes
+57.05 ui_riser -9 the flashes count up
+58.2 stamp -9 a thousand million
+
+@wall2
+67.72 paper_slide -9 down to the sea floor
+67.9 deep_sea -7 deep water dur=6.9
+69.15 thud -10 the hut lands on the sea floor
+69.5 ui_whoosh_short -11 it turns into an amplifier
+70.5 ui_whoosh -12 out along the cable
+70.77 ui_click_soft -11 40 to 50 miles
+71.8 ui_whoosh_short -13 back to the amplifier
+72.72 ui_click_soft -13 weak
+73.77 ui_click_soft -11 bright again
+
+@same
+74.63 paper_slide -10 a modern cable
+75.2 sword -8 a blade cuts it
+75.34 thud -8 through
+76.7 ui_whoosh_short -14 it makes room
+77.4 paper_slide -12 the cable of 1858 comes next to it
+77.97 ui_click_soft -13 a year
+78.02 ui_pop -15 the end, seen from the front
+78.77 ui_click_soft -13 a year
+79.02 ui_pop -15 the end, seen from the front
+80.42 glass_clink -9 thread
+82.42 paper_rustle -8 coat
+84.42 chain -8 steel
+
+@web
+86.08 paper_slide -10 the world
+86.87 ui_click_soft -12 the cables count up
+88.57 stamp -8 600 cables
+92.4 spark -8 a cable breaks
+92.5 spark -10 and another
+92.6 spark -9 and another
+92.7 spark -11 and another
+92.8 spark -10 and another
+92.9 spark -12 and another
+93.3 ui_whoosh_cinematic -11 closer, to Tonga
+94.47 ui_click_soft -11 Tonga
+95.37 ui_click_soft -12 Fiji
+96.72 stamp -9 one cable
+99.3 ui_whoosh -12 closer, to the volcano
+99.77 ui_click_soft -13 the volcano
+
+@volcano
+100.55 waves -9 the sea around it dur=2.0
+101.0 rumble -8 it starts to smoke
+102.05 cannon -11 it blows up
+102.08 ui_impact_bass_1 -11 the blast
+102.2 rumble -10 rocks and ash
+103.0 deep_sea -8 under the sea dur=2.1
+103.3 rumble -8 rocks roll down the slope
+104.2 cable_snap -1 the cable tears
+104.28 spark -7 the light goes out
+105.02 paper_slide -11 the town
+105.87 ui_click_soft -11 people count up
+106.95 stamp -9 100,000 people
+107.75 key_up -6 the signals go out
+107.86 key_up -8 one by one
+107.97 key_up -7 one by one
+108.08 key_up -9 one by one
+108.2 thud -10 dark
+
+@ship
+108.78 paper_slide -10 the repair ship
+109.0 waves -7 the sea dur=4.9
+109.6 gulls -14 gulls dur=2.0
+111.17 chain -9 the hook goes down
+112.12 thud -8 it lands on the sea floor
+112.8 chain -8 it pulls up the cable
+114.02 paper_slide -10 the same picture, twice
+114.6 chain -13 up on both sides
+116.0 waves -10 the sea dur=4.0
+117.02 paper_slide -11 new cable
+117.2 ui_whoosh_short -14 it is paid out
+117.72 ui_click_soft -11 the miles count up
+118.6 stamp -8 57 miles
+118.75 chain -16 the end goes down on a line dur=0.7
+119.4 spark -7 the last joint is closed
+120.22 paper_slide -10 the calendar
+120.4 clock_tick -7 the days go by dur=1.0
+121.02 stamp -7 38 days
+
+@up
+122.18 paper_slide -11 a dark roof on the island
+124.07 ui_click_soft -8 the dish wakes up
+124.25 radio_ping -14 it looks for a way out
+126.28 ui_whoosh_cinematic -6 up
+127.6 radio_ping -5 a small light in the sky takes it
+
+@new
+13.52 paper_slide -10 the laboratory
+16.9 ui_click_soft -11 Charles Kao
+19.2 key_down -6 the lamp goes on
+19.72 ui_whoosh_short -15 a piece of glass comes down
+20.08 glass_clink -9 it stands in the light
+22.22 paper_slide -10 the test bench
+24.1 key_down -7 the lamp goes on
+26.0 stamp -9 65 feet
+27.9 ui_whoosh_short -12 a magnifier
+28.85 ui_click_soft -12 the glass
+29.52 ui_pop -12 not to blame
+31.04 ui_click_soft -11 the dirt
+31.46 stamp -10 that is what stops the light
+32.4 ui_whoosh_short -13 the magnifier goes
+33.4 glass_clink -12 clear glass
+35.36 ui_whoosh_cinematic -7 from feet to miles
+37.07 stamp -7 60 miles
+38.74 paper_slide -10 a long thread
+40.47 ui_click_soft -12 a thread of glass
+41.15 ui_whoosh -12 to one end of it
+42.93 key_down -7 the light goes on
+51.62 paper_slide -10 the ocean from the side
+52.18 ui_click_soft -12 the old cable
+53.38 telegraph_tap -4 a sharp tap in Ireland
+54.35 rumble -9 a slow swell comes out
+55.64 ui_whoosh_short -12 a thread of glass takes its place
+56.0 ui_click_soft -13 a thread of glass
+56.36 ui_pop -10 a flash
+57.36 ui_pop -10 the same flash
+60.47 stamp -8 speed of light
+62.07 paper_slide -10 the first glass factory
+63.34 thud -17 he jumps for joy
+63.74 thud -17 and again
+65.98 ui_pop -11 he tells them
+66.4 ui_click_soft -13 light goes through the glass
+67.82 paper_slide -10 the reel
+68.13 stamp -9 1970
+69.38 ui_click_soft -11 the first clear thread
+70.15 glass_clink -8 the light comes out at the far end
+82.32 paper_slide -10 the bench
+83.0 ui_whoosh_short -12 a copper tube
+83.36 ui_whoosh_short -12 a pale coat
+83.8 chain -12 steel wires

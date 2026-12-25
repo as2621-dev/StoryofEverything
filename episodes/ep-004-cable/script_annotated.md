@@ -1,242 +1,275 @@
-# The Cable (ep-004, the first Atlantic cable, about 12 minutes): annotated script
+# The Cable (ep-004, final, cut v5): from the pigeon to the satellite, annotated script
 
-Fact base: `facts.md` (rows F1–F46). Every number, date, name and quote traces there.
-Whole-video question (opened 1b, answered 6b): how did a wire that died within weeks become the thing that carries
-almost everything we say to each other?
-Owner rule (2026-11-22): keep only the facts and people the story needs. Named people: Whitehouse, Thomson,
-Montgomerie, Siemens, Field (ship names stay on screen labels only). Nobody else is named.
+Fact base: `facts.md` (rows F1 to F88; the newest are F84 to F88). Critic on the final text: 36/40, no zero
+(`build_r5/agy/critic_1.out.md`); its two fact notes and the useful flow notes are fixed here.
+Owner's 13 notes on v4 (2026-12-24): `build_r5/owner_notes_v4.json`. v4 sources are kept in `v4_sources/`.
+Whole-film question (asked in 0b, answered in 6a): with more than eleven thousand satellites overhead, why do we still
+need a wire under the sea?
+Second thread: the relay. On land it makes a weak signal strong again; under the sea there was none; now it sits on the
+sea floor and in the sky.
 
-**Kit grammar** (as ep-001 to ep-003, `kit/KIT_API.md` §13):
-- **DATE** = top-left date label (`Kit.setDate`), plain. Every scene names it.
-- **REASON** = top-right chapter icon bar (`Kit.setReason`), this episode's five icons:
-  0 THE FAULT (lightning bolt), 1 THE GUM (leaf), 2 THE OCEAN (two ships bow to bow), 3 THE SHIP (one big ship,
-  five funnels), 4 THE FLOOR (a glass thread with a spark of light). `-1` = all muted.
-- **Two signals, always drawn the same way.** Today's signal = small teal **1** and **0** tokens that turn into
-  short teal light dashes inside a glass thread. The 1858 signal = a single copper-orange **pulse dot** that crawls
-  along a copper line, and blurs into a wide faint smear when it is weak.
-- **The gum** (gutta-percha) = amber-brown paper with a soft sheen, always the middle layer of the cable.
-- **Rising number:** a small paper chip, "ONE MESSAGE ACROSS THE ATLANTIC", first shown in 1b and updated in 5b and
-  6b: BY SHIP ≈ 10 DAYS → 1858: 98 WORDS IN 16 HOURS → 1866: ≈ 12 MINUTES → TODAY: ≈ 1/30 SECOND.
-- **LIFT** finished elements off (`Kit.exit(..., { style: "lift" })`). Themes: navy ocean for the sea and maps,
-  cream paper for explanation, dark slate for 2b's failure and 5b's lost cable.
-- **Quotes** go on a plain serif quote card with the source line under it, no added emphasis.
+**Kit grammar**: DATE top left. Five chapter icons top right: 0 PIGEON, 1 TELEGRAPH, 2 CABLE, 3 GLASS, 4 SATELLITE.
+Electricity = copper-orange dots. Light = teal dashes. Radio = teal wave fronts. Every cable is drawn coaxial: each
+layer comes out of the middle of the one around it.
 
-## 1a Down, not up
+## 0a The flight
 
-[VISUAL: Cream. DATE: TODAY. REASON: -1. A paper hand holds a paper phone. At "your voice", a small sound wave leaves the phone. At "going up", the wave climbs to a paper cell tower and on up to a paper satellite, then down to a second tower and phone on the far right. Dotted path, labelled small: "WHAT MOST OF US PICTURE".]
+[VISUAL: 1850. A paper pigeon flies over the roofs of Brussels; the camera flies with it. Fields and a railway slide in below. At "train", the bird passes a steam train: tag 8 HOURS. At "bird", tag 2 HOURS.]
 
-Call someone on the other side of an ocean, and picture where your voice goes. Most of us see it going up: from the phone to a tower, from the tower to a satellite, and back down on the far side.
+In 1850, the fastest way to get news from Brussels to the German city of Aachen was a pigeon. The train took about eight hours. The bird took about two.
 
-[VISUAL @ "That is not": A red paper strike lands across the satellite path; the satellite lifts off. At "for your phone", the tower stays, the phone glows. At "by radio", a short radio arc between phone and tower, label "RADIO". At "a cable in the ground", the view drops below the street: the signal runs down the tower's leg into a buried cable.]
+[VISUAL @ "Today": Time slows down. The wing makes one single beat. Behind it a globe turns, and a line of light runs from London to Auckland. It arrives as the wing finishes its beat, and everything holds: the message is there, the bird does not start to flap again.]
 
-That is not what happens. The tower is there for your phone. It catches your voice by radio, usually from a few miles away at most. Soon after that, your call is in a cable in the ground.
+Today, a message can reach the other side of the planet in the time it takes that bird to beat its wings once.
 
-[VISUAL @ "Your voice is now": Close on the buried cable, cut open. The sound wave breaks into a stream of teal 1 and 0 tokens. At "flashes of light", each token snaps into a short teal light dash inside a glass thread. At "as thin as a hair", a hair laid beside the thread for scale. At "to the coast", the camera pulls up into a paper map: the light dashes race inland roads to a coastline, and the coast's label lands: "LANDING STATION". At "into the sea", the cable leaves the beach and slides down a depth slope into the dark.]
+[VISUAL @ "In between": Back to full speed, one long flight. Poles and wires rise under the bird; the land ends; a ship lets a cable down to the sea floor; the bird climbs until the sky is black, and its wings turn into solar panels. At "goes up", lines of light climb from the Earth to the satellites. At "does not", the lines go out and the camera falls: clouds, sea, dark water, sea floor. At "ninety-nine", MORE THAN 99%. At "garden hose", a garden hose lies next to the cable.]
 
-Your voice is now a stream of ones and zeros. Under the street, they become flashes of light in a thread of glass, about as thin as a hair. The light runs to the coast, and at the coast, it goes into the sea.
+In between, we strung wires across the land, laid cables under the sea, and filled the sky with satellites. So it is easy to think that everything we send now goes up. It does not. More than ninety-nine percent of the data that crosses between continents runs along the bottom of the sea, in cables about as thick as a garden hose.
 
-[VISUAL @ "The cable on the sea floor": Navy. The cable lies on a dark sea floor; a cross-section pops beside it, with a garden hose cutout for scale: "≈ 2 CM ACROSS". At "ninety-nine percent", pull out to a flat world map: one line lights, then dozens, then the whole web of cables between continents, label "MORE THAN 99% OF DATA BETWEEN CONTINENTS". At "this way", the stream of teal dashes keeps running along one Atlantic line.]
+## 0b Five chapters
 
-The cable on the sea floor is about as thick as a garden hose. More than ninety-nine percent of the data that crosses between continents travels this way.
+[VISUAL: The camera climbs from the cable back up through the sea to the bird, then to the satellites, and comes down again to the cable on "under the sea".]
 
-[PAUSE 3s]
+So how did we get from a bird to that? And with more than eleven thousand Starlink satellites over our heads, why do we still need a wire under the sea?
 
-## 1b August 1858
+[VISUAL: The road map. "5 Chapters". Each icon lands on its own word along a dotted line, then all five shrink into the bar at the top right.]
 
-[VISUAL: Navy map of the North Atlantic. DATE: 1858. REASON: -1. All modern lines fade except one, which turns copper: Valentia, Ireland, to Newfoundland. Pins land on the two ends. At "pulses of electricity", one copper-orange pulse dot sets off along it.]
+The story has five chapters. The pigeon. The telegraph. The cable. The glass. And the satellite.
 
-The first cable across an ocean was laid in 1858, from Ireland to Newfoundland. It did not carry light. It carried pulses of electricity, along a copper wire.
+## 1a The pigeon
 
-[VISUAL @ "On the sixteenth": DATE: 16 AUGUST 1858. Camera pushes in from the wide Atlantic to the Irish end (VALENTIA), the cable line running across the centre of frame. A paper telegram card lands centre: "QUEEN VICTORIA → PRESIDENT BUCHANAN · 98 WORDS". At "one word at a time", the card's first word lifts off as a copper pulse dot and the camera tracks with it across the ocean to Newfoundland; a second dot follows, then a third, each a separate pulse with a gap between. A large HOURS counter centre-bottom ticks 00 → 16 h while the words keep leaving one by one; a small tally "WORD 3 OF 98" climbs. At "sixteen hours", the counter lands on 16 h and holds.]
+[VISUAL: Chapter card. A pigeon lands under the words "Chapter 1".]
 
-On the sixteenth of August, Queen Victoria sent a message to the American president. It was ninety-eight words long. It crossed one word at a time, and it took sixteen hours to get through.
+Chapter one, the pigeon.
 
-[VISUAL @ "Sixteen hours": Centre frame, two big paper counters side by side. Left, a paper steamship on a long dotted line: "BY SHIP · ≈ 10 DAYS", ten day-tiles stacked. At "less than a day", right: "BY CABLE · 16 HOURS", and the ten tiles collapse into one. The rising-number chip then settles bottom-left: "ONE MESSAGE ACROSS THE ATLANTIC · BY SHIP ≈ 10 DAYS · 1858: 98 WORDS IN 16 HOURS".]
+[PAUSE 1.8s]
 
-Sixteen hours sounds slow. But until that week, news crossed the Atlantic by ship, and it took about ten days. Now it took less than a day.
+[VISUAL: The map: Aachen and Brussels, 75 MILES, no wires yet. Then Aachen up close: Reuter, his news sheet, the pigeon house on a red roof. The birds come out: 45.]
 
-[VISUAL @ "People went wild": DATE: 17 AUGUST 1858. Night. Camera pushes in from a wide New York street (paper crowds, flags, parallax layers) to City Hall, centred. At "fireworks", layered paper fireworks burst behind the roofline. At "on fire", a paper flame catches the cupola. At "fell through", the paper statue of Justice tips and drops behind the roof with a puff of smoke.]
+In 1850, Julius Reuter sold news in Aachen, and he wanted to be first with it. The stock prices he needed were in Brussels, about seventy-five miles away. So he hired forty-five pigeons.
 
-People went wild. In New York, the celebrations were so big that the fireworks over City Hall set the building on fire. Its roof burned, and the wooden statue of Justice on top fell through into the hall below.
+[VISUAL: Side view of the whole trip: Brussels on the left, Aachen on the right. A bird flies right. At "rode the train", the basket goes left on the train. At "tied a note", close on the hands. At "let it go", the bird flies home.]
 
-[VISUAL @ "On the first": DATE: 1 SEPTEMBER 1858. A long paper parade crosses the bottom of the frame: flags, a float with a coil of cable. Above it, the copper line on the map: the pulse dot slows and blurs into a faint smear. At "dead", the line goes dark from the middle outward. Hold.]
+A homing pigeon flies only one way: home. So the birds lived in Aachen. Each day, they rode the train to Brussels in a basket. There, someone tied a note with the stock prices to a bird and let it go, and the bird flew home.
 
-On the first of September, the city held a parade for the cable. Those same days, its signals were fading. Within weeks, the line was dead.
+[VISUAL: The pigeon stands in the middle while the world changes behind it: the tiny note, night, a one-way arrow, an ocean.]
 
-[VISUAL @ "How does a wire": Cream. A serif headline card: "How did a wire that *died* become the thing that carries almost everything?". At "almost everything", the dark copper line and the bright modern web sit side by side under it.]
+It worked. But a pigeon could carry only a small note. It flew only by day, and only in one direction. And no pigeon could cross an ocean.
 
-How does a wire that died within weeks become the thing that now carries almost everything we say to each other?
+[VISUAL: The map again. The wires draw on from both sides: Paris to Brussels, Berlin to Aachen. Only the stretch in the middle is empty. Then the poles march in and the wire closes. The pigeons sit down on the wire. A spark runs under their feet.]
 
-[PAUSE 3s]
+Meanwhile, the telegraph was getting closer. One wire already ran from Paris to Brussels, and another one ran from Aachen to Berlin. Only the stretch between Brussels and Aachen was missing. By the spring of 1851, the wire had closed the gap, and the pigeons were out of work. How does a wire beat a bird?
 
-## 2a Inside the wire
+## 2a The telegraph
 
-[VISUAL: Cream. DATE: 1858. REASON: 0. A length of paper cable slides in and is cut open; the layers pull apart one by one on their words. At "copper wire", the copper core glows. At "brown gum", the amber-brown layer wraps it. At "iron wire", tarred hemp and the iron strands close around it. Labels: "COPPER · CARRIES THE CURRENT", "GUM · KEEPS IT IN", "IRON · KEEPS IT IN ONE PIECE".]
+[VISUAL: Chapter card, telegraph pole.]
 
-To see what went wrong, cut the cable open. At its heart was copper wire, to carry the current. Around it was a coat of brown gum, to keep the current in. Outside that came tarred hemp and iron wire, to keep the cable from snapping.
+Chapter two, the telegraph.
 
-[VISUAL @ "The gum was": Close on the gum layer. At "in a hurry", coils of cable stack up in a yard. At "summer sun", a paper sun comes up over the coils; the gum layer in the cut-away sags and goes soft and uneven. At "softened", a magnifier shows a thin spot in the gum.]
+[PAUSE 1.8s]
 
-The gum was the weak point. The cable had been made in a hurry, and much of it sat waiting for months, some of it out in the summer sun. The sun softened the gum.
+[VISUAL: Washington to Baltimore on a map, 40 miles. Morse at his key. The strip prints WHAT HATH GOD WROUGHT while a pigeon has only just left.]
 
-[VISUAL @ "And the distance": The copper line across the map again. A sharp copper pulse leaves Ireland; at "faint and blurred", it arrives in Newfoundland as a wide, low smear. Beside it, a paper operator squints at a dial that barely moves.]
+Six years before Reuter's pigeons, in May 1844, Samuel Morse sent four words from Washington to Baltimore, about forty miles away: What hath God wrought. A pigeon would have needed about an hour. The words arrived as fast as he could tap them.
 
-And the distance made it worse. Over two thousand miles of wire, a sharp pulse of current came out of the far end faint and blurred, like a shout heard across a valley. The operators could barely read it.
+[VISUAL: The parts land on their words: battery, switch, wire. A hand presses the switch: copper dots run. It lets go: they stop.]
 
-[PAUSE 1.5s]
+So how do you send a word down a wire? You need a battery, a switch and a very long wire. Press the switch, and electricity runs down the wire. Let go, and it stops.
 
-## 2b Push or listen
+[VISUAL: The camera follows the wire to the far end: the coil on its iron core. The iron pulls the arm down, the arm marks the moving strip, the spring lifts it.]
 
-[VISUAL: Cream, split frame. DATE: 1858. REASON: 0. Left: a name card "WILDMAN WHITEHOUSE · THE COMPANY'S ELECTRICIAN" (small anonymous paper figure, no likeness). At "push harder", a big paper induction coil; a voltage needle swings up: "≈ 2,000 VOLTS".]
+At the far end, the wire is wound around a piece of iron. When the electricity arrives, the iron turns into a magnet. It pulls down a metal arm, and the arm presses a mark into a moving strip of paper. When the electricity stops, a spring pulls the arm back up.
 
-Two men had two answers. Wildman Whitehouse, the company's electrician, was a surgeon who had taken up electricity. His answer was to push harder. He sent the signal with big induction coils, at up to about two thousand volts.
+[VISUAL: Close on the strip: a dot, a dash, then letters with their patterns.]
 
-[VISUAL @ "William Thomson": Right side: Thomson portrait (Kit.portrait), name card "WILLIAM THOMSON · LATER LORD KELVIN". At "a tiny mirror", a small mirror on a thread. At "a spot of light", a beam reflects off it onto a paper scale and the spot swings with each faint pulse.]
+A short press makes a dot. A long press makes a dash. Every letter has its own pattern.
 
-William Thomson, the man later known as Lord Kelvin, had the opposite answer: listen better. He built a tiny mirror on a thread. The faintest current turned it, and a spot of light reflected from it swung across a scale.
+## 2b The relay
 
-[VISUAL @ "Thomson's mirror": Dark slate. The cut-away cable from 2a. At "pressing on", the voltage needle pins and the copper core glows hot. At "gave way", a pinhole opens in the soft gum. At "into the sea", copper-orange current leaks out of the hole into the dark water. The pulse dot stops.]
+[VISUAL: The line of poles crosses the fields; the dots fade. A relay hut: weak dots work the magnet, the switch closes, strong dots run on. Then hut after hut across the land.]
 
-Thomson's mirror could read what was left of the signal. But Whitehouse's voltage was pressing on a coat of gum that was already weak. Somewhere along the cable, it gave way, and the current leaked out into the sea.
+But the longer the wire, the weaker the electricity gets. So every so often along the line, there was a relay: another magnet, another switch and a fresh battery. The weak current only had to work the magnet. The magnet closed the switch, and a strong new current ran on down the next wire. Relay after relay, a message could cross a whole country.
 
-[VISUAL @ "Historians": The two halves of the frame side by side: the sun-softened coils and the voltage coil. At "finished it", the coil card stamps over the coils. Hold.]
+[VISUAL: The poles reach the beach. The wire goes into the water and the dots leak out. A mail steamer crosses: 10 DAYS.]
 
-Historians still argue over how much of the blame was his. The cable was already sick. The voltage finished it.
+Until it came to the sea. Salt water carries electricity, so a bare wire in the sea leaks. News still crossed the Atlantic by ship, and that took about ten days. So how do you take a wire across an ocean?
 
-[VISUAL @ "So everything": Close on the amber-brown gum layer alone, turning slowly. At "where did it come from", it lifts away, leaving a question mark of gum.]
+## 3a The coat
 
-So everything had hung on that thin coat of gum. Where did it come from?
+[VISUAL: Chapter card, the end of a cable.]
 
-[PAUSE 3s]
+Chapter three, the cable.
 
-## 3a The machete
+[PAUSE 1.8s]
 
-[VISUAL: Navy map, then cream. DATE: SINGAPORE, 1840s. REASON: 1. A pin drops on Singapore. At "under the sea", a short paper wire dips into a blue water tank and sparks fizz out of its ordinary coating.]
+[VISUAL: The gum tree, sap running into a cup. Hands knead the brown gum over hot water. It sets hard. A row of trees falls.]
 
-Go back fifteen years, to Singapore. In the early 1840s, no coating then known could keep the current in for long under the sea.
+The wire needed a coat. The answer came from a tree in Southeast Asia. Its sap dries into a gum called gutta-percha. In hot water, it goes as soft as clay. When it cools, it sets hard again, and sea water does not rot it. Tens of thousands of trees were cut down for it.
 
-[VISUAL @ "William Montgomerie": Cream. A name card "WILLIAM MONTGOMERIE · SURGEON, SINGAPORE" (small paper figure, no likeness). At "a machete", a paper parang with a dark amber handle slides in. At "hot water", the handle dips into a steaming bowl and droops soft. At "set hard", it lifts out and stiffens. At "sap of a forest tree", a label: "SAP OF A FOREST TREE".]
+[VISUAL: The press: bare copper goes in, coated wire comes out, the copper dead centre. Then the Channel, and London.]
 
-William Montgomerie was a surgeon there. Someone showed him a machete with a handle made of a hard gum. Dip it in hot water, and it went soft as clay. Let it cool, and it set hard again. It came from the sap of a forest tree.
+In 1847, in Berlin, a machine pressed the warm gum around a copper wire in one smooth coat. Four years later, a cable made that way, wrapped in iron, was laid under the English Channel, and it worked. Reuter moved to London, and his stock prices went under the sea.
 
-[VISUAL @ "In 1843": DATE: 1843. A paper parcel travels on a dotted line from Singapore to London. At "surgical tools", the parcel opens on small splints and a moulded handle. At "no idea", hold on the parcel.]
+[VISUAL: The problem: the Channel, 20 miles, crossed. Then the map pulls out and out to the Atlantic, 2,000 miles. The same piece of cable lies across the Channel and is lost at the edge of the ocean. A big question.]
 
-In 1843, he sent samples to London. He had splints and surgical tools in mind. He had no idea what he had found.
+That worked for the Channel, which is only about twenty miles wide. But the Atlantic is about two thousand. How do you lay a cable that long?
 
-[PAUSE 1.5s]
+## 3b Sixteen hours
 
-## 3b The press
+[VISUAL: Two warships stern to stern, the cable between them. Storm. Snap, snap, snap. Then it holds, and they sail apart with the cable going down two miles.]
 
-[VISUAL: Cream. DATE: BERLIN, 1847. REASON: 1. Siemens portrait (Kit.portrait), name card "WERNER SIEMENS". At "press", a paper screw press: a bare copper wire goes in one side and comes out the other wrapped in one smooth amber-brown coat. At "Siemens, the company", a small paper workshop sign "SIEMENS & HALSKE · 1847" and beside it a plain modern label "SIEMENS".]
+In 1858, two warships sailed out, each one carrying half of a cable. The plan was to meet in the middle of the ocean, join the two halves, and sail apart, letting the cable down behind them. First they ran into a storm. Then the cable broke, three times. At the end of July, they joined it once more, and this time it held, all the way from Ireland to Newfoundland.
 
-In Berlin, a young Prussian army officer named Werner Siemens saw what else the gum could do. Warm, it could be pressed around a wire in one seamless coat. Siemens built a press to do it. That same year, 1847, he started a small telegraph workshop. It grew into Siemens, the company that still carries his name.
+[VISUAL: The Queen's message prints one word at a time while the clock runs to 16 hours. A steamer on the same line: 10 days.]
 
-[VISUAL @ "In seawater": Navy. The amber-coated wire lies in water; no sparks this time. At "the English Channel", a map of the Channel: a short line draws from Dover to Calais, and a pulse dot crosses it cleanly.]
+On the sixteenth of August, Queen Victoria sent a message to the American president. It was ninety-eight words long, and it took sixteen hours to get across. That is about ten minutes a word. But by ship, it would have taken ten days.
 
-In seawater, the gum did not rot, and the current stayed in. Within a few years, a cable coated in it lay under the English Channel, and it worked.
+[VISUAL: City Hall, fireworks, fire, the statue falls through.]
 
-[VISUAL @ "But the gum": Dark green forest of paper trees. At "cut down", the trees fall one by one, each leaving a stump that bleeds a thin amber line. At "sixty-nine thousand", a counter: "≈ 69,000 TREES · TWO YEARS OF EXPORTS (1847 ESTIMATE)". At "were gone", the island of Singapore on the map turns bare, and the collecting moves further into the forest.]
+In New York, people were so excited that they almost burned down City Hall. Their fireworks set the roof on fire, and the wooden statue of Justice fell through into the hall below.
 
-But the gum had a price. To collect it, the trees were cut down and drained. One estimate from 1847 put two years of exports at about sixty-nine thousand trees. Within a few years, the big trees on Singapore island were gone.
+[VISUAL: The parade on Broadway. Under the street the signal fades out. The line goes flat.]
 
-[VISUAL @ "The Channel": Map pulls out from the short Channel line to the whole North Atlantic. Labels: "THE CHANNEL ≈ 20 MILES", then "THE ATLANTIC ≈ 2,000 MILES". Hold.]
+On the first of September, the city held a big parade for the cable. Those same days, its signals were fading. Within weeks, the line was dead.
 
-The Channel is about twenty miles wide. The Atlantic is about two thousand. Could the gum cross that?
+[PAUSE 2s]
 
-[PAUSE 3s]
+## 3c Inside the wire
 
-## 4a The merchant
+[VISUAL: The cut-away, coaxial, on a dashed centre line. Copper, gum, hemp, iron, each on its word.]
 
-[VISUAL: Cream. DATE: NEW YORK, 1854. REASON: 2. Field portrait (Kit.portrait), name card "CYRUS FIELD · PAPER MERCHANT". At "thirty-three", a small paper ledger closes.]
+To see what went wrong, cut the cable open. In the middle is copper, to carry the current. Around the copper is the gum, to keep the current in. Around the gum is tarred hemp, and around that, iron wire, to keep the cable from snapping.
 
-In 1854, a New York paper merchant took it on: Cyrus Field. He had made his fortune, and retired at thirty-three.
+[VISUAL: The factory yard, coils in the sun. Back to the cut-away: the gum goes soft all the way round.]
 
-[VISUAL @ "The cable was": Navy map. Two paper warships, one British, one American, each with a coil in its hold labelled "HALF". At "meet in the middle", they sail to one point in mid-ocean. At "sail apart", the plan is drawn as two dotted arrows from that point, east and west. Label: "THE PLAN".]
+The first problem was the gum. The cable had waited for months before it was laid, some of it out in the summer sun. In places, the gum had gone soft.
 
-The cable was too big for any one ship, so it was split between two warships, one British and one American. The plan was to meet in the middle of the ocean, join the two halves, and sail apart, one ship to Ireland and one to Newfoundland, paying out cable behind them.
+[VISUAL: On land, relays. Under the sea, none. A sharp tap goes into the long cable and comes out as a low, wide swell, like water filling a long hose.]
 
-[PAUSE 1.5s]
+The second problem was the distance. On land, a relay makes the signal strong again. Under the sea, there was no relay. And a very long cable fills up with electricity slowly, like a long hose fills with water. So a sharp tap in Ireland came out in Newfoundland as a slow, weak swell.
 
-## 4b The splice
+[VISUAL: Whitehouse at his desk turns up the voltage. Sparks. Then inside the cable and on the sea floor: the soft gum gives way. Copper dots pour out into the water.]
 
-[VISUAL: Dark navy, rough sea. DATE: JUNE 1858. REASON: 2. HMS AGAMEMNON rolls in paper waves. At "ten days", a small day counter ticks to 10. At "forty-five men", a row of small paper figures, several of them tipping. Restraint: no injuries drawn.]
+Wildman Whitehouse, the cable company's electrician, had an answer: push harder, with up to about two thousand volts. But he was pushing on gum that was already weak. Somewhere on the sea floor, it gave way, and the current leaked into the sea.
 
-In June 1858, on the way out, the fleet ran into a storm that lasted about ten days. On the British ship, forty-five men were hurt, and part of the cable was damaged.
+## 3d The hook
 
-[VISUAL @ "On the twenty-ninth": Calm navy map. DATE: 29 JULY 1858. The two ships meet at one point; a paper splice joins two cable ends between them. At "turned away", they part: AGAMEMNON east, NIAGARA west, and the copper line draws in both directions at once from the middle. At "two miles down", a small depth slope under the line: the cable sinking out of sight.]
+[VISUAL: A newspaper with the news of Lincoln, carried by a steamer: 12 DAYS.]
 
-On the twenty-ninth of July, in mid-ocean, the two ships joined the ends. Then they turned away from each other, one east to Ireland and one west to Newfoundland, with the cable running out over their sterns day and night. If it snapped now, it was gone, two miles down.
+It was seven years before anyone tried the Atlantic again. When Abraham Lincoln was shot, in April 1865, the news still took twelve days to reach London.
 
-[VISUAL @ "A week later": DATE: AUGUST 1858. Both ends land: pins pop on Valentia and Trinity Bay. At "the start", the 98-word telegram card from 1b comes back, small. At "silence", the line goes dark again, faster this time.]
+[VISUAL: The Great Eastern, next to the 1858 ships for size. The cable runs out behind her. It snaps, and the end sinks two miles.]
 
-A week later, both ends were ashore. That is the cable you met at the start: ninety-eight words in sixteen hours, and within weeks, silence.
+That summer, the biggest ship in the world set out, the Great Eastern. She could carry the whole cable by herself. Two days short of Newfoundland, the cable snapped, and the end sank in water two miles deep.
 
-[VISUAL @ "Then America": At "went to war", a small paper flag of the Union and the Confederacy faces off. At "seven years", the date label ticks from 1858 to 1865. Hold.]
+[VISUAL: 1866. A second line is laid. Then the hook goes down, drags along the sea floor, and catches the lost cable.]
 
-Then America went to war with itself. The cable waited seven years.
+In 1866, she came back and laid another one, and this one worked. But the crew was not done. They went back for the cable they had lost. They let down a hook on a rope two miles long, dragged it across the sea floor, and caught it.
 
-[PAUSE 3s]
+[PAUSE 1.6s]
 
-## 5a The giant
+[VISUAL: The two ends are joined. Two lines across the Atlantic.]
 
-[VISUAL: Navy. DATE: 1865. REASON: 3. The GREAT EASTERN slides in, huge: five funnels, six masts, paddle wheels; the 1858 warships appear beside it, small. At "a failure", a paper passenger ticket tears in half. At "the whole cable", her hold opens: one giant coil.]
+They joined it to new cable and took it the rest of the way. Now there were two cables across the Atlantic.
 
-The ship was the Great Eastern, by far the biggest ship in the world. She was built to carry passengers, and as a liner she was a failure. But her hold could take the whole cable, and the coal to carry it across.
+[VISUAL: The receiving room in the dark. Thomson, his mirror on a thread, the magnet, the lamp. A very weak current, and the spot of light swings.]
 
-[VISUAL @ "And this time": On deck, a small cabin: Thomson's mirror and spot of light on its scale, the spot swinging cleanly with each pulse. Name card returns small: "WILLIAM THOMSON · ON BOARD".]
+And this time, nobody pushed harder. A scientist named William Thomson had a way to listen better. He hung a tiny mirror on a thread, with a magnet on its back. Even a very weak current could turn it, and a spot of light swung across a scale.
 
-And this time, Thomson was on board, with his mirror. The signal would be read, not forced.
+[VISUAL: The Queen's message: 12 minutes. Then one dot at a time crosses, and a crowd of dots waits behind it.]
 
-[PAUSE 1.5s]
+Now the Queen's message would have taken about twelve minutes. But it was still one message at a time. How do you send a million at once?
 
-## 5b The hook
+## 4a The glass
 
-[VISUAL: Dark slate sea. DATE: AUGUST 1865. REASON: 3. The Great Eastern paying out cable westward on the map; the copper line stops two days short of Newfoundland. At "snapped", the end whips over the stern. At "sank", a depth profile: the loose end falls down into very deep water. At "and failed", a paper grapnel on a rope goes down, drags the floor, and comes up empty.]
+[VISUAL: Chapter card, a glass thread with a point of light.]
 
-In the summer of 1865, two days short of Newfoundland, the cable snapped and slid over the side. It sank in water two miles deep. They lowered hooks on ropes to fish it up, and failed.
+Chapter four, the glass.
 
-[VISUAL @ "A year later": Navy map. DATE: 27 JULY 1866. A second copper line draws all the way across and lands at a pin: "HEART'S CONTENT, NEWFOUNDLAND". At "Field sent", a quote card: "The cable is laid, and is in perfect working order." · source line "Cyrus Field, 27 July 1866".]
+[PAUSE 1.8s]
 
-A year later they came back with a new cable. On the twenty-seventh of July 1866, it reached Heart's Content in Newfoundland, and Field sent word: the cable "is laid, and is in perfect working order."
+[VISUAL: Dots and dashes, then a voice wave, in a copper wire. Then a laboratory in the dark: Charles Kao, a lamp, a piece of glass.]
 
-[VISUAL @ "Then the Great Eastern": Depth profile again. The ship sails back to the spot of the 1865 break. At "lowered a hook", a long rope runs down and down into the dark. At "fished it up", the grapnel catches the old cable and slowly lifts it to the surface. At "both of them worked", two copper lines lie across the map, each with a clean pulse dot running.]
+For more than a hundred years, the cables carried electricity: first dots and dashes, then voices. Then, in the 1960s, an engineer named Charles Kao was experimenting with light and glass.
 
-Then the Great Eastern did something even harder. She sailed back to where the 1865 cable had gone down, lowered a hook on a rope two miles long, and fished it up off the floor of the ocean. The crew joined it to new cable and carried it the rest of the way. Before the summer was out, there were two cables across the Atlantic, and both of them worked.
+[VISUAL: The test bench. The beam dies in 65 feet of cloudy glass. The dirt goes out of the glass. The beam runs on and on, 60 miles.]
 
-[VISUAL @ "At about eight words": The rising-number chip returns and adds a line: "1866: ≈ 12 MINUTES". Hold.]
+In the glass they had then, light faded out after about sixty-five feet. But Kao found that the glass was not to blame. The dirt in it was. Shine a light into very clear glass, and it just keeps going, for sixty miles.
 
-At about eight words a minute, the Queen's message would now have taken about twelve minutes.
+[VISUAL: Inside the thread. The light bounces along to the far end. Then the two signals side by side: the slow swell of 1858, the sharp flash of light.]
 
-[PAUSE 3s]
+Take a long, thin thread of that glass. Light goes in at one end. It hits the side at such a low angle that it bounces back in, again and again, all the way to the far end. In the old cable, a sharp tap became a slow swell. A flash of light stays a flash, and it crosses the ocean at the speed of light.
 
-## 6a Glass for copper
+[VISUAL: Kao with his suitcase, from one glass factory to the next. Then 1970: the first clear thread, lit from end to end.]
 
-[VISUAL: Navy world map. DATE: TODAY. REASON: 4. The two 1866 lines stay; around them, line after line draws until the full modern web is back, label "≈ 600 CABLES". At "light, in glass", one cable's cross-section: glass threads at the centre with a thin copper layer around them (label "COPPER · POWERS THE AMPLIFIERS"), teal light dashes in the glass.]
+Kao was so excited that he went from one glass factory to the next to tell people about it. In 1970, the first thread that clear was made.
 
-Since then, the sea floor has filled with cables, about six hundred of them today. Now light, in glass, carries the signal.
+[VISUAL: A glass rod in a furnace. A drop falls and pulls out a thread, which runs down onto a reel.]
 
-[VISUAL @ "But a modern cable": Side by side, the two cut-aways: 1858 (copper, gum, iron) and today (glass, thin copper, a plastic coat, armour). Matching layers link with thin lines: "CARRIES THE SIGNAL", "KEEPS THE SEA OUT", "KEEPS IT IN ONE PIECE". At "plastic", the amber gum layer fades into a pale plastic one.]
+To make the thread, a rod of very pure glass is heated until it goes soft, and pulled out as thin as a hair. One rod makes many miles of it.
 
-But a modern cable is the same idea: a thread to carry the signal, a coat to keep the sea out, and armour. The gum lasted for most of a century, until plastic took its place.
+[VISUAL: 1988: the Atlantic line turns to light. A wall of 40,000 calls. Then on and off, like Morse, faster and faster.]
 
-[VISUAL @ "Ships still": A modern cable ship on a navy sea. At "lowers a hook", a grapnel on a rope goes down into the dark exactly as in 5b, and lifts a cable to the surface.]
+With that, they could build a cable. In 1988, the first glass cable crossed the Atlantic. It could carry about forty thousand phone calls at once. The message is still on and off, like Morse's dots and dashes. But now it flashes billions of times a second.
 
-Ships still lay the cables. And when one breaks, a ship still goes out, lowers a hook, and fishes it up off the sea floor.
+[VISUAL: An amplifier on the sea floor: the light comes in weak and goes out bright.]
 
-[PAUSE 1.5s]
+The relays are on the sea floor now. About every forty or fifty miles, an amplifier makes the light bright again.
 
-## 6b Down, not up
+[VISUAL: 1858 and today, cut open side by side: thread, coat, steel. Then the whole web of cables on a world map.]
 
-[VISUAL: Cream, then underground, then navy. DATE: TODAY. REASON: -1. The opening animation in reverse: the paper phone in a hand, the voice wave, the tower, then down the tower's leg into the ground, the 1 and 0 tokens turning to teal light dashes, out along the coast and down the slope into the sea.]
+Cut a modern cable open, and it is the same idea as in 1858: a thread to carry the signal, a coat to keep the sea out, and steel to keep it from snapping. There are about six hundred cables on the sea floor today.
 
-So when you call someone across an ocean, your voice does not go up. It goes down: to the tower, into the ground, and out along the bottom of the sea.
+## 4b Thirty-eight days
 
-[VISUAL @ "Queen Victoria's": The rising-number chip fills the frame, all four lines: "BY SHIP ≈ 10 DAYS · 1858: 98 WORDS IN 16 HOURS · 1866: ≈ 12 MINUTES · TODAY: ≈ 1/30 SECOND". At "a thirtieth of a second", the last line lights teal.]
+[VISUAL: The map zooms to Tonga. One line runs to it. The volcano goes up. The line tears. The lights in the town go out.]
 
-Queen Victoria's ninety-eight words took sixteen hours. Today, the same words cross the Atlantic in about a thirtieth of a second. Getting there took twelve years, one cable that died, and the big trees of Singapore.
+Cables still break. The islands of Tonga, in the Pacific, had one cable to the rest of the world. In January 2022, a volcano blew up under the sea and tore it apart. About a hundred thousand people were cut off.
 
-[VISUAL @ "The first cable": The Atlantic floor in the dark. The modern web glows faintly with teal dashes. Among the lines, one dark copper line lies still. Calm hold, no new motion.]
+[VISUAL: The repair ship, the hook, the broken end. The days count up to 38. The lights come back.]
 
-The first cable lasted a few weeks. Its descendants carry almost everything. They lie where it lay, in the dark, on the floor of the sea.
+A ship had to sail out, let down a hook and pull up the broken ends, just like in 1866. The crew put in about fifty-seven miles of new cable. It took thirty-eight days.
 
-[PAUSE 3s]
+[VISUAL: The camera tilts from the dark island up into the sky.]
+
+Until then, there was only one way to get a message out: up.
+
+## 5a The satellite
+
+[VISUAL: Chapter card, a satellite.]
+
+Chapter five, the satellite.
+
+[PAUSE 1.8s]
+
+[VISUAL: The relay hut goes up into the sky and becomes a satellite. A signal goes up and comes down somewhere else.]
+
+A satellite is a relay in the sky. It catches a radio signal from the ground and sends it down again somewhere else.
+
+[VISUAL: The Earth's edge, the satellites low above it: 300 MILES. One crosses the sky over a house, then the next, then the next. 2019: the first launch. The globe fills up: 11,000.]
+
+SpaceX's Starlink satellites fly low, about three hundred miles up. Each one crosses your sky in a few minutes, so there has to be another one right behind it. The first ones went up in 2019. Now there are more than eleven thousand.
+
+[VISUAL: One message, all the way. The dish on the roof, up by radio. A station nearby: straight back down. Then the same from a ship on the open sea: up, across by laser from satellite to satellite, down to a station. The station's plug goes into a glass cable.]
+
+A dish on your roof sends your message up by radio. If there is a station on the ground nearby, the satellite sends it straight back down. If there is not, it passes the message to the next satellite with a laser. That one passes it to the next, and the next, until there is a station below. And that station is plugged into a glass cable.
+
+## 6a Why the wire
+
+[VISUAL: The swarm on the left, one cable on the right, and two bars: 450 and 480. Then the bar for one cable is joined by six hundred lines.]
+
+So why do we still need a wire under the sea? In 2025, SpaceX said all its satellites together could carry about four hundred and fifty trillion bits a second. One new cable, from America to Spain, is built to carry four hundred and eighty. SpaceX keeps adding more. But there are about six hundred cables.
+
+[VISUAL: A ship, a plane, an island, each with a beam from the sky. Then the glass thread, full of light.]
+
+Satellites reach the places a cable cannot: a ship, a plane, an island whose cable has just snapped. Between continents, almost everything else goes through the glass.
+
+## 6b The bird
+
+[VISUAL: Four lanes across the Atlantic, one per time. 10 days, 16 hours, 12 minutes, 1/30 of a second.]
+
+By ship, the Queen's message would have taken ten days. The first cable took sixteen hours. The next one took twelve minutes. Now it takes a thirtieth of a second.
+
+[VISUAL: The pigeon sits on the roof beside the dish and takes off. It flies, and high above it the satellites go by. Hold. The end.]
+
+In 1850, the fastest thing we had was a bird. The birds are still up there, and now the satellites are up there with them.

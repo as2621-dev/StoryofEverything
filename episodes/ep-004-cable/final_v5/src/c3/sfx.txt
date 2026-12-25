@@ -1,0 +1,158 @@
+# c3: times under '@id' are those of the v4 narration (they go through that scene's clock), under '@new' those of this part
+
+@gum
+0.32 paper_slide -8 card 3 opens to the full picture
+0.6 waves -7 the sea dur=3.4
+0.82 ui_click_soft -12 Chapter 3
+1.0 gulls -14 gulls dur=2.4
+2.13 stamp -10 The Cable
+3.95 splash -11 down under the water
+4.0 deep_sea -10 deep water dur=2.7
+4.2 hiss -13 the current leaks out dur=2.3
+5.85 ui_click_soft -11 the outline of a coat
+6.62 paper_slide -10 the map
+7.0 ui_whoosh -11 across the world
+8.2 ui_pop -13 trees in Southeast Asia
+8.78 ui_click_soft -12 Southeast Asia
+9.6 ui_whoosh_short -11 into the forest
+10.35 ui_pop -17 a drop of sap
+10.95 ui_pop -18 a drop of sap
+11.55 ui_pop -18 a drop of sap
+12.2 thud -12 a lump of gum
+12.45 stamp -11 gutta-percha
+14.1 paper_slide -10 the bowl of hot water
+14.3 boil -11 hot water dur=2.9
+15.6 paper_rustle -14 the gum bends
+15.92 ui_click_soft -12 soft as clay
+17.32 paper_slide -11 it cools
+17.75 ice_crack -15 it sets hard
+18.72 thud -4 the hammer bounces off
+19.15 thud -7 and again
+18.88 ui_click_soft -13 hard again
+19.8 splash -9 into the sea
+19.9 deep_sea -8 deep water dur=2.4
+20.32 ui_click_soft -13 rope
+20.6 ui_click_soft -13 gum
+20.64 thud -13 the gum lands on the sand
+21.24 ui_pop -9 sea water does not rot it
+22.2 paper_slide -11 the forest
+22.62 thud -9 the axe
+23.1 thud -9 the axe
+23.6 thud -8 the axe
+23.95 tree_fall -8 the tree falls
+24.6 tree_fall -11 more trees
+25.0 tree_fall -13 and more
+
+@channel
+26.0 paper_slide -12 the map of Germany
+26.3 ui_whoosh -13 closer, to Berlin
+27.40 ui_click_soft -12 Berlin
+28.34 ui_whoosh_short -11 into the workshop
+28.7 pump -9 the press turns dur=4.7
+29.72 ui_click_soft -14 warm gum
+30.85 ui_click_soft -14 copper wire
+31.2 ui_pop -12 the end of the wire
+31.95 stamp -12 one smooth coat
+33.5 paper_slide -10 the finished wire
+35.24 ui_click_soft -13 gum
+35.6 ui_click_soft -13 copper
+36.25 chain -12 iron wire goes on
+36.6 ui_click_soft -14 hemp
+36.98 ui_click_soft -13 iron
+37.86 paper_slide -11 the English Channel
+37.95 waves -8 the sea dur=3.1
+38.72 ui_click_soft -14 England
+38.9 ui_click_soft -15 France
+39.52 spark -9 the first current goes across
+39.75 telegraph_run -11 it worked
+40.7 ui_whoosh_short -13 over the land to London
+41.4 paper_slide -11 Reuter's portrait
+42.36 ui_click_soft -13 London
+43.24 paper_rustle -11 his stock prices
+43.9 telegraph_run -10 go under the sea
+44.0 waves -11 the Channel dur=2.2
+46.0 paper_slide -10 the map of the Channel
+46.5 ui_pop -9 it worked here
+46.95 stamp -9 20 miles
+47.7 ui_whoosh -10 out to the whole Atlantic
+49.92 stamp -7 2,000 miles
+
+@ships
+52.4 waves -9 the ocean dur=12.8
+54.6 gulls -15 gulls dur=2.6
+56.4 chain -13 half of a cable each
+56.55 ui_click_soft -13 half
+56.75 ui_click_soft -13 half
+60.6 ui_pop -10 the halves are joined
+60.65 spark -11 joined
+62.3 quill -14 the ships sail apart dur=2.0
+65.25 paper_slide -9 the storm
+65.3 storm -2 wind and rain dur=2.8
+65.7 ship_creak -7 the ship rolls dur=2.2
+67.72 paper_slide -11 calm sea
+68.62 cable_snap -4 it breaks
+69.0 paper_slide -13 try again
+69.5 cable_snap -5 it breaks again
+69.6 paper_slide -14 try again
+70.12 cable_snap -5 and a third time
+71.28 paper_slide -10 the end of July
+71.35 waves -9 calm sea dur=8.45
+73.12 chain -10 joined once more
+73.2 ui_pop -11 joined
+75.78 stamp -8 it held
+77.2 splash -15 the rowing boats take the ends ashore
+77.6 ui_click_soft -14 Ireland
+78.82 spark -9 the first current
+78.6 ui_click_soft -14 Newfoundland
+79.0 telegraph_run -11 all the way across
+
+@queen
+81.6 paper_slide -11 Queen Victoria
+82.5 paper_rustle -13 her message
+83.2 spark -11 it goes into the cable
+84.1 paper_slide -11 the president
+85.45 ui_typing -9 98 words are laid out dur=1.0
+86.3 ui_click_soft -12 98 words
+87.0 ui_pop -14 the clock
+87.4 clock_tick -5 the hours go by dur=2.9
+88.55 stamp -9 16 hours
+91.0 telegraph_tap -10 one word
+91.7 stamp -10 10 minutes a word
+92.7 paper_rustle -11 the words are cleared away
+93.2 waves -8 a steamer dur=3.9
+95.88 stamp -8 10 days
+
+@cityhall
+97.3 paper_slide -11 New York, the next night
+97.6 crowd_cheer -10 the crowd dur=4.4
+98.3 fireworks -8 fireworks
+99.2 fireworks -10 fireworks
+102.72 ui_click_soft -13 City Hall
+101.4 fireworks -11 fireworks
+102.2 fireworks -11 fireworks
+102.85 spark -7 a spark lands on the tower
+105.1 spark -5 a rocket comes down on the roof
+103.0 fire -4 City Hall burns dur=6.7
+107.55 tree_fall -9 the roof gives way
+108.55 thud -2 the statue lands in the hall
+108.6 rumble -9 dust
+
+@parade
+109.75 paper_slide -12 Broadway
+109.9 crowd_cheer -8 the crowd dur=4.6
+110.1 march -7 the parade dur=4.4
+111.85 ui_click_soft -14 New York
+114.15 paper_slide -10 the paper strip slides in
+114.4 quill -9 the pen draws the signal dur=5.6
+114.6 telegraph_run -10 the signal
+115.74 ui_click_soft -14 the signal
+117.2 telegraph_run -15 it gets weaker
+119.2 telegraph_tap -18 the last tap
+
+@new
+49.64 paper_slide -10 the quay
+49.75 rumble -13 the drum rolls in dur=1.1
+50.74 thud -5 the drum stops at the edge
+50.8 stamp -11 2,000 miles
+51.2 ui_pop -7 how?
+52.55 paper_slide -11 the map of the ocean

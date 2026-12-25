@@ -1,0 +1,142 @@
+[
+ {
+  "t": 0.8,
+  "sfx": "paper_slide",
+  "note": "cut-away cable slides in",
+  "gain_db": -9
+ },
+ {
+  "t": 3.1,
+  "sfx": "paper_rustle",
+  "note": "iron, hemp and gum slide off one by one",
+  "gain_db": -7
+ },
+ {
+  "t": 5.2,
+  "sfx": "ui_pop",
+  "note": "push in; copper core glows",
+  "gain_db": -8
+ },
+ {
+  "t": 9.233,
+  "sfx": "paper_slide",
+  "note": "gum coat slides back over the copper",
+  "gain_db": -6
+ },
+ {
+  "t": 15.287,
+  "sfx": "chain",
+  "note": "iron armour closes round the cable",
+  "gain_db": -9
+ },
+ {
+  "t": 22.233,
+  "sfx": "ui_whoosh",
+  "note": "camera tilts down to the yard",
+  "gain_db": -9
+ },
+ {
+  "t": 22.633,
+  "sfx": "thud",
+  "note": "coils of cable stack up",
+  "gain_db": -8
+ },
+ {
+  "t": 27.283,
+  "sfx": "ui_riser",
+  "note": "big paper sun rises; warm light",
+  "gain_db": -11
+ },
+ {
+  "t": 32.883,
+  "sfx": "waves",
+  "note": "sea bed under the Atlantic map pull-out",
+  "gain_db": -14,
+  "dur": 17.0
+ },
+ {
+  "t": 38.433,
+  "sfx": "ui_click_soft",
+  "note": "sharp copper pulse leaves Valentia",
+  "gain_db": -6
+ },
+ {
+  "t": 46.383,
+  "sfx": "paper_slide",
+  "note": "operator card lands",
+  "gain_db": -9
+ },
+ {
+  "t": 47.133,
+  "sfx": "ui_click_soft",
+  "note": "needle barely stirs",
+  "gain_db": -10
+ },
+ {
+  "t": 48.083,
+  "sfx": "ui_pop",
+  "note": "question marks on the slip",
+  "gain_db": -11
+ },
+ {
+  "t": 60.5,
+  "sfx": "thud",
+  "note": "big induction coil set down",
+  "gain_db": -7
+ },
+ {
+  "t": 63.4,
+  "sfx": "spark",
+  "note": "spark jumps across the coil terminals",
+  "gain_db": -7
+ },
+ {
+  "t": 65.8,
+  "sfx": "ui_whoosh_short",
+  "note": "voltage needle snaps up to 2,000 volts",
+  "gain_db": -8
+ },
+ {
+  "t": 68.233,
+  "sfx": "paper_slide",
+  "note": "Thomson portrait placed; frame splits",
+  "gain_db": -7
+ },
+ {
+  "t": 80.633,
+  "sfx": "ui_click_soft",
+  "note": "spot of light strikes the scale",
+  "gain_db": -8
+ },
+ {
+  "t": 84.233,
+  "sfx": "waves",
+  "note": "dark water bed in the fault scene",
+  "gain_db": -14,
+  "dur": 15.0
+ },
+ {
+  "t": 89.033,
+  "sfx": "hiss",
+  "note": "needle pins, copper core glows hot",
+  "gain_db": -11
+ },
+ {
+  "t": 94.333,
+  "sfx": "spark",
+  "note": "gum tears open; core flashes",
+  "gain_db": -8
+ },
+ {
+  "t": 106.363,
+  "sfx": "stamp",
+  "note": "coil card stamps over the coils",
+  "gain_db": -5
+ },
+ {
+  "t": 112.683,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "fly into the gum's hollow core",
+  "gain_db": -9
+ }
+]

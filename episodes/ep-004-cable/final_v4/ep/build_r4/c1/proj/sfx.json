@@ -1,0 +1,461 @@
+[
+ {
+  "t": 0.32,
+  "sfx": "paper_slide",
+  "note": "card 1 opens to the full picture",
+  "gain_db": -8.0
+ },
+ {
+  "t": 0.75,
+  "sfx": "wing_takeoff",
+  "note": "the pigeon flies over the roofs",
+  "gain_db": -8.0
+ },
+ {
+  "t": 0.82,
+  "sfx": "ui_click_soft",
+  "note": "Chapter 1",
+  "gain_db": -12.0
+ },
+ {
+  "t": 1.44,
+  "sfx": "stamp",
+  "note": "The Pigeon",
+  "gain_db": -10.0
+ },
+ {
+  "t": 3.521,
+  "sfx": "paper_slide",
+  "note": "the map wipes in",
+  "gain_db": -10.0
+ },
+ {
+  "t": 5.47,
+  "sfx": "telegraph_run",
+  "note": "the line from Paris to Brussels",
+  "gain_db": -13.0
+ },
+ {
+  "t": 7.17,
+  "sfx": "ui_click_soft",
+  "note": "Paris",
+  "gain_db": -13.0
+ },
+ {
+  "t": 8.07,
+  "sfx": "ui_click_soft",
+  "note": "Brussels",
+  "gain_db": -12.0
+ },
+ {
+  "t": 9.57,
+  "sfx": "telegraph_run",
+  "note": "the line from Aachen to Berlin",
+  "gain_db": -13.0
+ },
+ {
+  "t": 10.27,
+  "sfx": "ui_click_soft",
+  "note": "Aachen",
+  "gain_db": -13.0
+ },
+ {
+  "t": 11.07,
+  "sfx": "ui_click_soft",
+  "note": "Berlin",
+  "gain_db": -13.0
+ },
+ {
+  "t": 11.67,
+  "sfx": "ui_whoosh",
+  "note": "closer, to the gap",
+  "gain_db": -11.0
+ },
+ {
+  "t": 13.77,
+  "sfx": "ui_whoosh_short",
+  "note": "the red gap is measured",
+  "gain_db": -12.0
+ },
+ {
+  "t": 14.67,
+  "sfx": "thud",
+  "note": "\"nothing\"",
+  "gain_db": -9.0
+ },
+ {
+  "t": 16.39,
+  "sfx": "stamp",
+  "note": "75 miles",
+  "gain_db": -7.0
+ },
+ {
+  "t": 17.86,
+  "sfx": "paper_slide",
+  "note": "the town of Aachen comes up",
+  "gain_db": -9.0
+ },
+ {
+  "t": 19.12,
+  "sfx": "paper_slide",
+  "note": "Reuter's portrait",
+  "gain_db": -13.0
+ },
+ {
+  "t": 20.03,
+  "sfx": "paper_slide",
+  "note": "the news sheet",
+  "gain_db": -8.0
+ },
+ {
+  "t": 21.67,
+  "sfx": "stamp",
+  "note": "first",
+  "gain_db": -7.0
+ },
+ {
+  "t": 22.47,
+  "sfx": "ui_whoosh_short",
+  "note": "across to the pigeon house",
+  "gain_db": -11.0
+ },
+ {
+  "t": 23.55,
+  "sfx": "wing_takeoff",
+  "note": "the birds come out",
+  "gain_db": -5.0
+ },
+ {
+  "t": 24.0,
+  "sfx": "ui_click_soft",
+  "note": "the number of birds counts up",
+  "gain_db": -11.0
+ },
+ {
+  "t": 24.1,
+  "sfx": "wing_takeoff",
+  "note": "more birds",
+  "gain_db": -7.0
+ },
+ {
+  "t": 24.6,
+  "sfx": "wing_takeoff",
+  "note": "more birds",
+  "gain_db": -8.0
+ },
+ {
+  "t": 25.2,
+  "sfx": "wing_takeoff",
+  "note": "the last birds",
+  "gain_db": -11.0
+ },
+ {
+  "t": 27.254,
+  "sfx": "ui_whoosh",
+  "note": "back to see the whole trip",
+  "gain_db": -11.0
+ },
+ {
+  "t": 28.11,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.0
+ },
+ {
+  "t": 28.433,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.5
+ },
+ {
+  "t": 28.755,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.0
+ },
+ {
+  "t": 29.078,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.5
+ },
+ {
+  "t": 29.37,
+  "sfx": "ui_click_soft",
+  "note": "only one way",
+  "gain_db": -12.0
+ },
+ {
+  "t": 29.4,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.0
+ },
+ {
+  "t": 29.723,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -14.5
+ },
+ {
+  "t": 30.045,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.0
+ },
+ {
+  "t": 30.27,
+  "sfx": "ui_pop",
+  "note": "home",
+  "gain_db": -9.0
+ },
+ {
+  "t": 31.41,
+  "sfx": "ui_whoosh",
+  "note": "closer, to the pigeon house",
+  "gain_db": -12.0
+ },
+ {
+  "t": 33.51,
+  "sfx": "train",
+  "note": "the basket goes to Brussels on the train",
+  "gain_db": -4.0,
+  "dur": 4.3
+ },
+ {
+  "t": 37.57,
+  "sfx": "paper_slide",
+  "note": "close on the hands",
+  "gain_db": -9.0
+ },
+ {
+  "t": 38.71,
+  "sfx": "paper_rustle",
+  "note": "the note is tied on",
+  "gain_db": -10.0
+ },
+ {
+  "t": 39.51,
+  "sfx": "paper_slide",
+  "note": "stock prices",
+  "gain_db": -10.0
+ },
+ {
+  "t": 41.51,
+  "sfx": "paper_slide",
+  "note": "the sky",
+  "gain_db": -13.0
+ },
+ {
+  "t": 41.76,
+  "sfx": "wing_takeoff",
+  "note": "\"let it go\"",
+  "gain_db": -3.0
+ },
+ {
+  "t": 42.85,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -12.0
+ },
+ {
+  "t": 43.118,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.5
+ },
+ {
+  "t": 43.396,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -12.0
+ },
+ {
+  "t": 43.673,
+  "sfx": "wing_flap",
+  "note": "wing beat",
+  "gain_db": -13.5
+ },
+ {
+  "t": 43.78,
+  "sfx": "ui_pop",
+  "note": "home again",
+  "gain_db": -9.0
+ },
+ {
+  "t": 44.789,
+  "sfx": "ui_whoosh_short",
+  "note": "the bird on the roof",
+  "gain_db": -14.0
+ },
+ {
+  "t": 46.94,
+  "sfx": "paper_slide",
+  "note": "a whole newspaper is too big",
+  "gain_db": -9.0
+ },
+ {
+  "t": 47.37,
+  "sfx": "ui_whoosh",
+  "note": "closer, to the leg",
+  "gain_db": -12.0
+ },
+ {
+  "t": 48.12,
+  "sfx": "quill",
+  "note": "the note is circled",
+  "gain_db": -13.0,
+  "dur": 0.7
+ },
+ {
+  "t": 48.32,
+  "sfx": "ui_click_soft",
+  "note": "a small note",
+  "gain_db": -11.0
+ },
+ {
+  "t": 49.37,
+  "sfx": "ui_whoosh",
+  "note": "night falls",
+  "gain_db": -10.0
+ },
+ {
+  "t": 50.32,
+  "sfx": "ui_click_soft",
+  "note": "only by day",
+  "gain_db": -11.0
+ },
+ {
+  "t": 51.07,
+  "sfx": "ui_whoosh_short",
+  "note": "day again",
+  "gain_db": -13.0
+ },
+ {
+  "t": 51.32,
+  "sfx": "thud",
+  "note": "the signpost",
+  "gain_db": -10.0
+ },
+ {
+  "t": 52.32,
+  "sfx": "thud",
+  "note": "\"Away\" drops off",
+  "gain_db": -9.0
+ },
+ {
+  "t": 53.07,
+  "sfx": "ui_whoosh_short",
+  "note": "down to the sea",
+  "gain_db": -13.0
+ },
+ {
+  "t": 53.42,
+  "sfx": "splash",
+  "note": "the sea comes in",
+  "gain_db": -9.0
+ },
+ {
+  "t": 53.62,
+  "sfx": "waves",
+  "note": "open sea",
+  "gain_db": -7.0,
+  "dur": 2.898
+ },
+ {
+  "t": 55.4,
+  "sfx": "stamp",
+  "note": "no way across",
+  "gain_db": -7.0
+ },
+ {
+  "t": 56.449,
+  "sfx": "paper_slide",
+  "note": "the fields of 1851",
+  "gain_db": -10.0
+ },
+ {
+  "t": 57.63,
+  "sfx": "thud",
+  "note": "the poles march in from both sides",
+  "gain_db": -11.0
+ },
+ {
+  "t": 57.93,
+  "sfx": "thud",
+  "note": "next poles",
+  "gain_db": -12.0
+ },
+ {
+  "t": 58.23,
+  "sfx": "thud",
+  "note": "next poles",
+  "gain_db": -12.0
+ },
+ {
+  "t": 58.58,
+  "sfx": "thud",
+  "note": "the last poles",
+  "gain_db": -13.0
+ },
+ {
+  "t": 59.08,
+  "sfx": "spark",
+  "note": "the wire closes",
+  "gain_db": -6.0
+ },
+ {
+  "t": 60.38,
+  "sfx": "wing_flap",
+  "note": "the first pigeon comes down",
+  "gain_db": -8.0
+ },
+ {
+  "t": 60.58,
+  "sfx": "wing_flap",
+  "note": "and lands",
+  "gain_db": -9.0
+ },
+ {
+  "t": 61.03,
+  "sfx": "wing_flap",
+  "note": "the second",
+  "gain_db": -8.0
+ },
+ {
+  "t": 61.28,
+  "sfx": "wing_flap",
+  "note": "and lands",
+  "gain_db": -9.0
+ },
+ {
+  "t": 61.78,
+  "sfx": "wing_flap",
+  "note": "the third",
+  "gain_db": -8.0
+ },
+ {
+  "t": 62.03,
+  "sfx": "wing_flap",
+  "note": "and lands",
+  "gain_db": -9.0
+ },
+ {
+  "t": 63.68,
+  "sfx": "spark",
+  "note": "a spark runs under their feet",
+  "gain_db": -7.0
+ },
+ {
+  "t": 63.93,
+  "sfx": "telegraph_tap",
+  "note": "a message goes by",
+  "gain_db": -12.0
+ },
+ {
+  "t": 64.9,
+  "sfx": "wing_flap",
+  "note": "the middle bird turns to look after it",
+  "gain_db": -13.0
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {"id": "0a", "title": "The flight", "wpm": 148, "pause": 0.8, "style": "", "chapter": "intro"},
+ {"id": "0b", "title": "Five chapters", "wpm": 148, "pause": 0.8, "style": "", "chapter": "intro"},
+ {"id": "1a", "title": "The pigeon", "wpm": 148, "pause": 0.8, "style": "", "chapter": "ch1"},
+ {"id": "2a", "title": "The telegraph", "wpm": 148, "pause": 0.8, "style": "", "chapter": "ch2"},
+ {"id": "2b", "title": "The relay", "wpm": 148, "pause": 0.8, "style": "", "chapter": "ch2"},
+ {"id": "3a", "title": "The coat", "wpm": 148, "pause": 0.8, "style": "", "chapter": "ch3"},
+ {"id": "3b", "title": "Sixteen hours", "wpm": 148, "pause": 0.8, "style": "", "chapter": "ch3"},
+ {"id": "3c", "title": "Inside the wire", "wpm": 148, "pause": 0.8, "style": "", "chapter": "ch3"},
+ {"id": "3d", "title": "The hook", "wpm": 148, "pause": 0.8, "style": "", "chapter": "ch3"},
+ {"id": "4a", "title": "The glass", "wpm": 148, "pause": 0.8, "style": "", "chapter": "ch4"},
+ {"id": "4b", "title": "Thirty-eight days", "wpm": 148, "pause": 0.8, "style": "", "chapter": "ch4"},
+ {"id": "5a", "title": "The first relays in the sky", "wpm": 148, "pause": 0.8, "style": "", "chapter": "ch5"},
+ {"id": "5b", "title": "Eleven thousand", "wpm": 148, "pause": 0.8, "style": "", "chapter": "ch5"},
+ {"id": "6a", "title": "Why the wire", "wpm": 148, "pause": 0.8, "style": "", "chapter": "end"},
+ {"id": "6b", "title": "The bird", "wpm": 148, "pause": 0.8, "style": "", "chapter": "end"}
+]

@@ -1,0 +1,127 @@
+[
+ {
+  "t": 0.35,
+  "sfx": "paper_slide",
+  "note": "Field's portrait placed, centred",
+  "gain_db": -9
+ },
+ {
+  "t": 3.75,
+  "sfx": "paper_rustle",
+  "note": "paper reams slide in on 'paper merchant'",
+  "gain_db": -6
+ },
+ {
+  "t": 9.5,
+  "sfx": "thud",
+  "note": "the ledger closes on 'thirty-three'",
+  "gain_db": -8
+ },
+ {
+  "t": 10.367,
+  "sfx": "ui_whoosh_short",
+  "note": "navy map wipes in from the right",
+  "gain_db": -8
+ },
+ {
+  "t": 10.867,
+  "sfx": "waves",
+  "note": "calm ocean bed under the plan map",
+  "gain_db": -13,
+  "dur": 19.5
+ },
+ {
+  "t": 14.517,
+  "sfx": "ui_whoosh_short",
+  "note": "the coil splits; camera pulls out",
+  "gain_db": -7
+ },
+ {
+  "t": 15.067,
+  "sfx": "paper_slide",
+  "note": "the two warships are placed",
+  "gain_db": -6
+ },
+ {
+  "t": 22.867,
+  "sfx": "quill",
+  "note": "the plan drawn as two dotted arrows",
+  "gain_db": -8
+ },
+ {
+  "t": 30.7,
+  "sfx": "storm",
+  "note": "June 1858 storm bed, Agamemnon rolling",
+  "gain_db": -11,
+  "dur": 13.0
+ },
+ {
+  "t": 35.45,
+  "sfx": "clock_tick",
+  "note": "day counter ticks up to 10",
+  "gain_db": -9,
+  "dur": 1.0
+ },
+ {
+  "t": 39.6,
+  "sfx": "paper_rustle",
+  "note": "crew figures tip on the deck",
+  "gain_db": -7
+ },
+ {
+  "t": 44.0,
+  "sfx": "waves",
+  "note": "calm sea bed, splice and the ships parting",
+  "gain_db": -13,
+  "dur": 16.0
+ },
+ {
+  "t": 48.25,
+  "sfx": "ui_pop",
+  "note": "the splice wraps the two cable ends",
+  "gain_db": -6
+ },
+ {
+  "t": 49.967,
+  "sfx": "ui_whoosh",
+  "note": "ships part; copper line draws both ways",
+  "gain_db": -8
+ },
+ {
+  "t": 60.317,
+  "sfx": "splash",
+  "note": "depth section drops in, cable sinks",
+  "gain_db": -9
+ },
+ {
+  "t": 65.417,
+  "sfx": "ui_pop",
+  "note": "landing pins pop at Valentia and Trinity Bay",
+  "gain_db": -6
+ },
+ {
+  "t": 68.117,
+  "sfx": "paper_slide",
+  "note": "the 98-word telegram card returns",
+  "gain_db": -7
+ },
+ {
+  "t": 69.017,
+  "sfx": "ui_click_soft",
+  "note": "word pulse 1 leaves Valentia",
+  "gain_db": -6
+ },
+ {
+  "t": 76.25,
+  "sfx": "flag",
+  "note": "Union and Confederate flags face off",
+  "gain_db": -7
+ },
+ {
+  "t": 79.3,
+  "sfx": "clock_tick",
+  "note": "date ticks 1858 to 1865",
+  "gain_db": -9,
+  "dur": 0.9
+ }
+]

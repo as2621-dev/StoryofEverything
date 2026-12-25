@@ -1,0 +1,209 @@
+[
+ {
+  "t": 0.12,
+  "sfx": "ui_click_soft",
+  "note": "phone rings, close on the screen",
+  "gain_db": -8
+ },
+ {
+  "t": 0.95,
+  "sfx": "ui_whoosh",
+  "note": "pull back: an ocean and a second phone",
+  "gain_db": -9
+ },
+ {
+  "t": 2.05,
+  "sfx": "ui_click_soft",
+  "note": "the far phone rings",
+  "gain_db": -10
+ },
+ {
+  "t": 4.55,
+  "sfx": "ui_pop",
+  "note": "the voice leaves the phone at 'your voice'",
+  "gain_db": -8
+ },
+ {
+  "t": 6.32,
+  "sfx": "paper_slide",
+  "note": "the town sheet slides in",
+  "gain_db": -10
+ },
+ {
+  "t": 9.45,
+  "sfx": "ui_whoosh_short",
+  "note": "phone to tower",
+  "gain_db": -9
+ },
+ {
+  "t": 10.2,
+  "sfx": "ui_pop",
+  "note": "the call lands on the mast",
+  "gain_db": -9
+ },
+ {
+  "t": 11.32,
+  "sfx": "paper_slide",
+  "note": "the wide view slides in",
+  "gain_db": -12
+ },
+ {
+  "t": 12.7,
+  "sfx": "ui_pop",
+  "note": "the call reaches the satellite",
+  "gain_db": -9
+ },
+ {
+  "t": 13.6,
+  "sfx": "ui_whoosh_short",
+  "note": "the call comes down the far side",
+  "gain_db": -11
+ },
+ {
+  "t": 14.35,
+  "sfx": "ui_click_soft",
+  "note": "the far phone takes the call",
+  "gain_db": -7
+ },
+ {
+  "t": 16.16,
+  "sfx": "stamp",
+  "note": "red cross lands on 'not'",
+  "gain_db": -5
+ },
+ {
+  "t": 16.8,
+  "sfx": "ui_whoosh",
+  "note": "the satellite is torn away",
+  "gain_db": -8
+ },
+ {
+  "t": 17.6,
+  "sfx": "paper_slide",
+  "note": "the town sheet slides back in",
+  "gain_db": -11
+ },
+ {
+  "t": 19.08,
+  "sfx": "ui_click_soft",
+  "note": "the phone lights up",
+  "gain_db": -8
+ },
+ {
+  "t": 21.2,
+  "sfx": "ui_pop",
+  "note": "radio reaches the mast",
+  "gain_db": -9
+ },
+ {
+  "t": 22.8,
+  "sfx": "ui_whoosh_short",
+  "note": "the distance is measured",
+  "gain_db": -11
+ },
+ {
+  "t": 26.0,
+  "sfx": "spark",
+  "note": "the call starts down the mast",
+  "gain_db": -9
+ },
+ {
+  "t": 27.3,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "under the ground, into the cable",
+  "gain_db": -6
+ },
+ {
+  "t": 30.2,
+  "sfx": "ui_whoosh",
+  "note": "push into the cable",
+  "gain_db": -8
+ },
+ {
+  "t": 36.6,
+  "sfx": "spark",
+  "note": "1/0 tokens snap into teal light dashes in the glass thread",
+  "gain_db": -6
+ },
+ {
+  "t": 41.5,
+  "sfx": "ui_whoosh",
+  "note": "pull up from the cable into the coastal map",
+  "gain_db": -7
+ },
+ {
+  "t": 44.95,
+  "sfx": "waves",
+  "note": "sea as the cable slides down the shelf",
+  "gain_db": -12,
+  "dur": 6.0
+ },
+ {
+  "t": 51.3,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "pull out from one Atlantic thread to the world web",
+  "gain_db": -6
+ },
+ {
+  "t": 51.5,
+  "sfx": "ui_pop",
+  "note": "99% lands on the word",
+  "gain_db": -6
+ },
+ {
+  "t": 68.2,
+  "sfx": "ui_click_soft",
+  "note": "first copper pulse sets off along the 1858 line",
+  "gain_db": -6
+ },
+ {
+  "t": 73.367,
+  "sfx": "paper_slide",
+  "note": "telegram card placed",
+  "gain_db": -6
+ },
+ {
+  "t": 80.667,
+  "sfx": "clock_tick",
+  "note": "words leave one pulse at a time while the hours climb to 16",
+  "gain_db": -12,
+  "dur": 3.2
+ },
+ {
+  "t": 85.783,
+  "sfx": "paper_slide",
+  "note": "cream sheet wipes up: ship against cable",
+  "gain_db": -6
+ },
+ {
+  "t": 95.967,
+  "sfx": "ui_whoosh_short",
+  "note": "ten day-tiles collapse into one",
+  "gain_db": -7
+ },
+ {
+  "t": 98.233,
+  "sfx": "fireworks",
+  "note": "fireworks over City Hall, crowd below",
+  "gain_db": -7
+ },
+ {
+  "t": 105.033,
+  "sfx": "fire",
+  "note": "the cupola catches fire, then the roof",
+  "gain_db": -12,
+  "dur": 7.6
+ },
+ {
+  "t": 110.083,
+  "sfx": "thud",
+  "note": "Justice drops through, puff of smoke",
+  "gain_db": -6
+ },
+ {
+  "t": 113.033,
+  "sfx": "march",
+  "note": "parade crosses the street",
+  "gain_db": -9
+ }
+]

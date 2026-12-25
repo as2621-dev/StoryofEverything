@@ -1,0 +1,884 @@
+[
+ {
+  "ch": "c1",
+  "t_global": 0.6,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "phone on a call, close on the screen"
+ },
+ {
+  "ch": "c1",
+  "t_global": 4.6,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "sound wave leaves the phone at 'your voice'"
+ },
+ {
+  "ch": "c1",
+  "t_global": 11.85,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "satellite drops in on the imagined path"
+ },
+ {
+  "ch": "c1",
+  "t_global": 16.15,
+  "sfx": "stamp",
+  "file": "stamp_1.mp3",
+  "note": "red strike lands across the satellite path"
+ },
+ {
+  "ch": "c1",
+  "t_global": 16.6,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "satellite lifts off"
+ },
+ {
+  "ch": "c1",
+  "t_global": 21.0,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "radio wave between phone and tower"
+ },
+ {
+  "ch": "c1",
+  "t_global": 27.7,
+  "sfx": "ui_whoosh_cinematic",
+  "file": "whoosh-cinematic.mp3",
+  "note": "camera rides the light down the mast into the buried cable"
+ },
+ {
+  "ch": "c1",
+  "t_global": 36.6,
+  "sfx": "spark",
+  "file": "spark_1.mp3",
+  "note": "1/0 tokens snap into teal light dashes in the glass thread"
+ },
+ {
+  "ch": "c1",
+  "t_global": 41.85,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "pull up from the cable into the coastal map"
+ },
+ {
+  "ch": "c1",
+  "t_global": 45.35,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "sea as the cable slides down the shelf"
+ },
+ {
+  "ch": "c1",
+  "t_global": 52.0,
+  "sfx": "ui_whoosh_cinematic",
+  "file": "whoosh-cinematic.mp3",
+  "note": "pull out from one Atlantic thread to the world web"
+ },
+ {
+  "ch": "c1",
+  "t_global": 69.3,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "first copper pulse sets off along the 1858 line"
+ },
+ {
+  "ch": "c1",
+  "t_global": 74.6,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "telegram card placed"
+ },
+ {
+  "ch": "c1",
+  "t_global": 81.9,
+  "sfx": "clock_tick",
+  "file": "clock_tick_1.mp3",
+  "note": "words leave one pulse at a time while the hours climb to 16"
+ },
+ {
+  "ch": "c1",
+  "t_global": 87.15,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "cream sheet wipes up: ship against cable"
+ },
+ {
+  "ch": "c1",
+  "t_global": 97.6,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "ten day-tiles collapse into one"
+ },
+ {
+  "ch": "c1",
+  "t_global": 100.0,
+  "sfx": "fireworks",
+  "file": "fireworks_1.mp3",
+  "note": "fireworks over City Hall, crowd below"
+ },
+ {
+  "ch": "c1",
+  "t_global": 106.8,
+  "sfx": "fire",
+  "file": "fire_1.mp3",
+  "note": "the cupola catches fire, then the roof"
+ },
+ {
+  "ch": "c1",
+  "t_global": 111.85,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "Justice drops through, puff of smoke"
+ },
+ {
+  "ch": "c1",
+  "t_global": 114.8,
+  "sfx": "march",
+  "file": "march_1.mp3",
+  "note": "parade crosses the street"
+ },
+ {
+  "ch": "c2",
+  "t_global": 136.133,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "cut-away cable slides in"
+ },
+ {
+  "ch": "c2",
+  "t_global": 138.433,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "iron, hemp and gum slide off one by one"
+ },
+ {
+  "ch": "c2",
+  "t_global": 140.733,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "push in; copper core glows"
+ },
+ {
+  "ch": "c2",
+  "t_global": 144.933,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "gum coat slides back over the copper"
+ },
+ {
+  "ch": "c2",
+  "t_global": 151.083,
+  "sfx": "chain",
+  "file": "chain_1.mp3",
+  "note": "iron armour closes round the cable"
+ },
+ {
+  "ch": "c2",
+  "t_global": 158.433,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "camera tilts down to the yard"
+ },
+ {
+  "ch": "c2",
+  "t_global": 158.833,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "coils of cable stack up"
+ },
+ {
+  "ch": "c2",
+  "t_global": 163.483,
+  "sfx": "ui_riser",
+  "file": "riser.mp3",
+  "note": "big paper sun rises; warm light"
+ },
+ {
+  "ch": "c2",
+  "t_global": 169.083,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "sea bed under the Atlantic map pull-out"
+ },
+ {
+  "ch": "c2",
+  "t_global": 175.033,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "sharp copper pulse leaves Valentia"
+ },
+ {
+  "ch": "c2",
+  "t_global": 197.233,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "big induction coil set down"
+ },
+ {
+  "ch": "c2",
+  "t_global": 200.133,
+  "sfx": "spark",
+  "file": "spark_2.mp3",
+  "note": "spark jumps across the coil terminals"
+ },
+ {
+  "ch": "c2",
+  "t_global": 202.533,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "voltage needle snaps up to 2,000 volts"
+ },
+ {
+  "ch": "c2",
+  "t_global": 205.133,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "Thomson portrait placed; frame splits"
+ },
+ {
+  "ch": "c2",
+  "t_global": 216.983,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "spot of light strikes the scale"
+ },
+ {
+  "ch": "c2",
+  "t_global": 221.333,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "dark water bed in the fault scene"
+ },
+ {
+  "ch": "c2",
+  "t_global": 226.233,
+  "sfx": "hiss",
+  "file": "hiss_1.mp3",
+  "note": "needle pins, copper core glows hot"
+ },
+ {
+  "ch": "c2",
+  "t_global": 231.533,
+  "sfx": "spark",
+  "file": "spark_1.mp3",
+  "note": "gum tears open; core flashes"
+ },
+ {
+  "ch": "c2",
+  "t_global": 243.663,
+  "sfx": "stamp",
+  "file": "stamp_2x.mp3",
+  "note": "coil card stamps over the coils"
+ },
+ {
+  "ch": "c2",
+  "t_global": 250.283,
+  "sfx": "ui_whoosh_cinematic",
+  "file": "whoosh-cinematic.mp3",
+  "note": "fly into the gum's hollow core"
+ },
+ {
+  "ch": "c3",
+  "t_global": 255.433,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "the dark core opens like an iris onto the sea"
+ },
+ {
+  "ch": "c3",
+  "t_global": 257.833,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "pin and glow on Singapore at the end of the push-in"
+ },
+ {
+  "ch": "c3",
+  "t_global": 259.783,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "water tank rises in the centre (cream)"
+ },
+ {
+  "ch": "c3",
+  "t_global": 263.833,
+  "sfx": "splash",
+  "file": "splash_1.mp3",
+  "note": "ordinary coated wire dips into the tank"
+ },
+ {
+  "ch": "c3",
+  "t_global": 264.283,
+  "sfx": "spark",
+  "file": "spark_2.mp3",
+  "note": "sparks fizz out of the coating"
+ },
+ {
+  "ch": "c3",
+  "t_global": 265.783,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "Montgomerie figure and name card placed"
+ },
+ {
+  "ch": "c3",
+  "t_global": 268.883,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "machete slides in"
+ },
+ {
+  "ch": "c3",
+  "t_global": 271.233,
+  "sfx": "boil",
+  "file": "boil_1.mp3",
+  "note": "steaming bowl of hot water"
+ },
+ {
+  "ch": "c3",
+  "t_global": 283.583,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "parcel travels Singapore to London, camera tracks it"
+ },
+ {
+  "ch": "c3",
+  "t_global": 286.283,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "parcel opens, splints and handle fan out"
+ },
+ {
+  "ch": "c3",
+  "t_global": 292.583,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "Siemens portrait placed"
+ },
+ {
+  "ch": "c3",
+  "t_global": 304.533,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "screw press lands"
+ },
+ {
+  "ch": "c3",
+  "t_global": 304.833,
+  "sfx": "ship_creak",
+  "file": "ship_creak_2.mp3",
+  "note": "press screw turns, wire comes out coated"
+ },
+ {
+  "ch": "c3",
+  "t_global": 309.683,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "SIEMENS & HALSKE 1847 sign placed on the wire timeline"
+ },
+ {
+  "ch": "c3",
+  "t_global": 311.583,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "modern SIEMENS label"
+ },
+ {
+  "ch": "c3",
+  "t_global": 314.983,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "gum-coated wire in seawater"
+ },
+ {
+  "ch": "c3",
+  "t_global": 318.183,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "pulse dot crosses the coated wire"
+ },
+ {
+  "ch": "c3",
+  "t_global": 325.983,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "pulse dot crosses Dover to Calais"
+ },
+ {
+  "ch": "c3",
+  "t_global": 332.033,
+  "sfx": "tree_fall",
+  "file": "tree_fall_1.mp3",
+  "note": "trees fall left to right during the push-in"
+ },
+ {
+  "ch": "c3",
+  "t_global": 348.433,
+  "sfx": "ui_whoosh_cinematic",
+  "file": "whoosh-cinematic.mp3",
+  "note": "one continuous pull-out from the Channel to the North Atlantic"
+ },
+ {
+  "ch": "c4",
+  "t_global": 357.267,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "Field's portrait placed, centred"
+ },
+ {
+  "ch": "c4",
+  "t_global": 360.317,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "paper reams slide in on 'paper merchant'"
+ },
+ {
+  "ch": "c4",
+  "t_global": 366.067,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "the ledger closes on 'thirty-three'"
+ },
+ {
+  "ch": "c4",
+  "t_global": 367.067,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "navy map wipes in from the right"
+ },
+ {
+  "ch": "c4",
+  "t_global": 367.567,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "calm ocean bed under the plan map"
+ },
+ {
+  "ch": "c4",
+  "t_global": 371.217,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "the coil splits; camera pulls out"
+ },
+ {
+  "ch": "c4",
+  "t_global": 371.767,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "the two warships are placed"
+ },
+ {
+  "ch": "c4",
+  "t_global": 379.567,
+  "sfx": "quill",
+  "file": "quill_1x.mp3",
+  "note": "the plan drawn as two dotted arrows"
+ },
+ {
+  "ch": "c4",
+  "t_global": 387.567,
+  "sfx": "storm",
+  "file": "storm_1.mp3",
+  "note": "June 1858 storm bed, Agamemnon rolling"
+ },
+ {
+  "ch": "c4",
+  "t_global": 392.317,
+  "sfx": "clock_tick",
+  "file": "clock_tick_1.mp3",
+  "note": "day counter ticks up to 10"
+ },
+ {
+  "ch": "c4",
+  "t_global": 396.467,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "crew figures tip on the deck"
+ },
+ {
+  "ch": "c4",
+  "t_global": 400.867,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "calm sea bed, splice and the ships parting"
+ },
+ {
+  "ch": "c4",
+  "t_global": 405.117,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "the splice wraps the two cable ends"
+ },
+ {
+  "ch": "c4",
+  "t_global": 406.967,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "ships part; copper line draws both ways"
+ },
+ {
+  "ch": "c4",
+  "t_global": 417.317,
+  "sfx": "splash",
+  "file": "splash_2.mp3",
+  "note": "depth section drops in, cable sinks"
+ },
+ {
+  "ch": "c4",
+  "t_global": 422.717,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "landing pins pop at Valentia and Trinity Bay"
+ },
+ {
+  "ch": "c4",
+  "t_global": 425.417,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "the 98-word telegram card returns"
+ },
+ {
+  "ch": "c4",
+  "t_global": 426.317,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "word pulse 1 leaves Valentia"
+ },
+ {
+  "ch": "c4",
+  "t_global": 433.717,
+  "sfx": "flag",
+  "file": "flag_1.mp3",
+  "note": "Union and Confederate flags face off"
+ },
+ {
+  "ch": "c4",
+  "t_global": 436.767,
+  "sfx": "clock_tick",
+  "file": "clock_tick_1.mp3",
+  "note": "date ticks 1858 to 1865"
+ },
+ {
+  "ch": "c5",
+  "t_global": 440.767,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "sea bed under the ship"
+ },
+ {
+  "ch": "c5",
+  "t_global": 441.217,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "the Great Eastern slides in"
+ },
+ {
+  "ch": "c5",
+  "t_global": 446.717,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "passenger ticket placed"
+ },
+ {
+  "ch": "c5",
+  "t_global": 449.267,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_1.mp3",
+  "note": "ticket tears in half at 'failure'"
+ },
+ {
+  "ch": "c5",
+  "t_global": 450.567,
+  "sfx": "ship_creak",
+  "file": "ship_creak_2.mp3",
+  "note": "the hold opens as the camera pushes in"
+ },
+ {
+  "ch": "c5",
+  "t_global": 451.567,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "the giant cable coil drops into the hold"
+ },
+ {
+  "ch": "c5",
+  "t_global": 454.367,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "push through the hold into the cabin"
+ },
+ {
+  "ch": "c5",
+  "t_global": 458.167,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "pulse: the spot of light swings"
+ },
+ {
+  "ch": "c5",
+  "t_global": 460.067,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "pulse: the spot of light swings"
+ },
+ {
+  "ch": "c5",
+  "t_global": 463.367,
+  "sfx": "ship_creak",
+  "file": "ship_creak_2.mp3",
+  "note": "paying out cable westward"
+ },
+ {
+  "ch": "c5",
+  "t_global": 468.267,
+  "sfx": "chain",
+  "file": "chain_2.mp3",
+  "note": "the cable snaps at the stern"
+ },
+ {
+  "ch": "c5",
+  "t_global": 471.767,
+  "sfx": "splash",
+  "file": "splash_1.mp3",
+  "note": "the loose end sinks"
+ },
+ {
+  "ch": "c5",
+  "t_global": 475.567,
+  "sfx": "chain",
+  "file": "chain_1.mp3",
+  "note": "the grapnel lowered on its rope"
+ },
+ {
+  "ch": "c5",
+  "t_global": 486.767,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "pin lands at Heart's Content"
+ },
+ {
+  "ch": "c5",
+  "t_global": 489.367,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "Field's quote card"
+ },
+ {
+  "ch": "c5",
+  "t_global": 507.267,
+  "sfx": "thud",
+  "file": "thud_1x.mp3",
+  "note": "the grapnel snags the old cable"
+ },
+ {
+  "ch": "c5",
+  "t_global": 510.467,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "splice: the old cable joined to new"
+ },
+ {
+  "ch": "c5",
+  "t_global": 518.667,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "both cables carry a pulse"
+ },
+ {
+  "ch": "c5",
+  "t_global": 520.617,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "the rising-number chip returns"
+ },
+ {
+  "ch": "c5",
+  "t_global": 524.467,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "new line 1866: about 12 minutes"
+ },
+ {
+  "ch": "c6",
+  "t_global": 529.1,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "modern cables start drawing across the world map"
+ },
+ {
+  "ch": "c6",
+  "t_global": 532.5,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "label lands: ≈ 600 CABLES"
+ },
+ {
+  "ch": "c6",
+  "t_global": 534.6,
+  "sfx": "ui_whoosh_cinematic",
+  "file": "whoosh-cinematic.mp3",
+  "note": "camera dives into one Atlantic cable"
+ },
+ {
+  "ch": "c6",
+  "t_global": 535.3,
+  "sfx": "paper_slide",
+  "file": "paper_slide_3.mp3",
+  "note": "cross-section opens full-centre (light, in glass)"
+ },
+ {
+  "ch": "c6",
+  "t_global": 538.99,
+  "sfx": "paper_slide",
+  "file": "paper_slide_1.mp3",
+  "note": "1858 and today cut-aways placed side by side"
+ },
+ {
+  "ch": "c6",
+  "t_global": 541.8,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "link: CARRIES THE SIGNAL; push-in; copper pulse dot sets off"
+ },
+ {
+  "ch": "c6",
+  "t_global": 543.9,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "link: KEEPS THE SEA OUT"
+ },
+ {
+  "ch": "c6",
+  "t_global": 546.1,
+  "sfx": "ui_click_soft",
+  "file": "click-soft.mp3",
+  "note": "link: KEEPS IT IN ONE PIECE"
+ },
+ {
+  "ch": "c6",
+  "t_global": 550.2,
+  "sfx": "paper_rustle",
+  "file": "paper_rustle_2.mp3",
+  "note": "amber gum layer fades into pale plastic"
+ },
+ {
+  "ch": "c6",
+  "t_global": 552.6,
+  "sfx": "waves",
+  "file": "waves_2.mp3",
+  "note": "sea bed under the cable ship scene"
+ },
+ {
+  "ch": "c6",
+  "t_global": 555.5,
+  "sfx": "thud",
+  "file": "thud_2x.mp3",
+  "note": "the cable breaks on the floor, light goes out (push-in)"
+ },
+ {
+  "ch": "c6",
+  "t_global": 558.2,
+  "sfx": "chain",
+  "file": "chain_2.mp3",
+  "note": "grapnel lowered on its rope, camera cranes down"
+ },
+ {
+  "ch": "c6",
+  "t_global": 561.1,
+  "sfx": "splash",
+  "file": "splash_2.mp3",
+  "note": "hook lifts the cable end to the surface"
+ },
+ {
+  "ch": "c6",
+  "t_global": 563.4,
+  "sfx": "ui_whoosh_short",
+  "file": "whoosh-short.mp3",
+  "note": "voice wave leaves the phone"
+ },
+ {
+  "ch": "c6",
+  "t_global": 566.15,
+  "sfx": "stamp",
+  "file": "stamp_3x.mp3",
+  "note": "red strike across the path going up"
+ },
+ {
+  "ch": "c6",
+  "t_global": 568.9,
+  "sfx": "ui_typing",
+  "file": "typing.mp3",
+  "note": "1/0 tokens run down the tower leg, camera rides with them"
+ },
+ {
+  "ch": "c6",
+  "t_global": 570.05,
+  "sfx": "ui_whoosh",
+  "file": "whoosh.mp3",
+  "note": "tokens snap into light; camera follows the light out to sea"
+ },
+ {
+  "ch": "c6",
+  "t_global": 573.7,
+  "sfx": "paper_slide",
+  "file": "paper_slide_2.mp3",
+  "note": "rising-number chip grows to fill the frame"
+ },
+ {
+  "ch": "c6",
+  "t_global": 580.5,
+  "sfx": "ui_pop",
+  "file": "pop.mp3",
+  "note": "last chip line lights teal (1/30 second), push-in"
+ },
+ {
+  "ch": "c6",
+  "t_global": 588.75,
+  "sfx": "waves",
+  "file": "waves_1.mp3",
+  "note": "deep, quiet sea under the final floor push-in and hold"
+ },
+ {
+  "ch": "turn",
+  "t_global": 59.83,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 135.32,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 254.84,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 356.57,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 440.17,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ },
+ {
+  "ch": "turn",
+  "t_global": 528.09,
+  "sfx": "ui_impact_bass_2",
+  "file": "impact-bass-2.mp3",
+  "note": "chapter turn"
+ }
+]

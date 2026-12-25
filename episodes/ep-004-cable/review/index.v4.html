@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Cable, cut v4 review</title>
+<meta name="claude:search" content="Clip-by-clip review page for an animated video, The Cable, cut v4. Each of the 83 shots plays on the left with its script line; on the right is a note box with file attachments and a Send to Claude button. Also called a video review page or cutting list.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an editor's cutting list. Each shot is a row: clip on the left, a large note pad on the right. */
+:root {
+  --bg: #eceeed; --panel: #f8f9f8; --ink: #17191a; --muted: #5d6366; --line: #cfd4d3;
+  --red: #b3261e; --red-soft: #f6dcd9; --ok: #2f6b3f; --ok-soft: #dcebdf;
+  --f-head: "Archivo Narrow", "Arial Narrow", system-ui, sans-serif;
+  --f-text: "Source Serif 4", Georgia, serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-head); }
+.wrap { max-width: 1320px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 80px; }
+header.top { display: grid; gap: 10px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
+h1 { font-size: clamp(26px, 4vw, 40px); margin: 0; letter-spacing: .01em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--red); }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; color: var(--muted); font-size: 15px; }
+.meta a { color: var(--red); font-weight: 700; }
+.tools { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding-block: 12px; border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.count { font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.count b { color: var(--red); font-weight: 500; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: 600 14px var(--f-head); padding: 6px 12px; background: var(--panel); color: var(--ink); border: 0; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+label.chk { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; cursor: pointer; }
+.status { margin-left: auto; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.status.bad { color: var(--red); }
+h2.sec { font-size: 20px; margin: 34px 0 6px; display: flex; gap: 10px; align-items: baseline; }
+h2.sec span { font-family: var(--f-mono); font-size: 13px; color: var(--red); font-weight: 500; }
+.shot { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding: 18px 0;
+  border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+.shot.playing .clip video { outline: 3px solid var(--red); outline-offset: 2px; }
+.clip { display: grid; gap: 8px; min-width: 0; }
+.clip video { width: 100%; max-width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; }
+.tag { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.tag .id { color: var(--ink); font-weight: 500; font-size: 15px; }
+.tag .tc { color: var(--red); }
+.line { font-family: var(--f-text); font-size: 16px; line-height: 1.5; margin: 0; max-width: 65ch; }
+.note { display: grid; gap: 8px; align-content: start; min-width: 0; }
+textarea { width: 100%; box-sizing: border-box; min-height: 190px; resize: vertical; padding: 12px 14px;
+  font: 16px/1.5 var(--f-text); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: transparent; }
+textarea:disabled { opacity: .6; }
+.foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.pill { padding: 2px 8px; border-radius: 99px; font-weight: 500; }
+.pill.open { background: var(--red-soft); color: var(--red); }
+.pill.done { background: var(--ok-soft); color: var(--ok); }
+.reply { font-family: var(--f-text); font-size: 15px; line-height: 1.45; background: var(--ok-soft); color: var(--ink);
+  border-radius: 6px; padding: 8px 12px; margin: 0; }
+.reply b { font-family: var(--f-head); color: var(--ok); }
+.mic { font: 600 13px var(--f-head); padding: 5px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.mic.rec { background: var(--red); color: #fff; border-color: var(--red); }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.acts button { font: 600 14px var(--f-head); min-height: 40px; padding: 6px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.acts .send { background: var(--red); color: #fff; border-color: var(--red); }
+.acts button:disabled { opacity: .5; cursor: default; }
+.acts .sent { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.files { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.files li { display: flex; gap: 10px; align-items: center; font-family: var(--f-mono); font-size: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; min-width: 0; }
+.files img, .files video { width: 72px; height: 48px; object-fit: cover; border-radius: 3px; background: #000; flex: none; }
+.files a { color: var(--ink); overflow-wrap: anywhere; flex: 1; }
+.files .x { font: 600 12px var(--f-head); border: 0; background: none; color: var(--red); cursor: pointer; padding: 4px 6px; }
+.pill.working { background: #fdf0c8; color: #7a5600; }
+.pv { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; outline: 3px solid var(--ok); outline-offset: 2px; }
+.partial { font-family: var(--f-mono); font-size: 12px; color: var(--muted); margin: 0; }
+.hist { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.hist summary { cursor: pointer; padding: 4px 0; list-style: none; }
+.hist summary::-webkit-details-marker { display: none; }
+.hist summary::before { content: "▸ "; }
+.hist[open] summary::before { content: "▾ "; }
+.hist .h { display: grid; gap: 4px; padding: 8px 0 4px; border-top: 1px dashed var(--line); }
+.hist .q { font-family: var(--f-text); font-size: 15px; line-height: 1.45; margin: 0; color: var(--ink); }
+.hist .q b, .hist .reply b { font-family: var(--f-head); font-weight: 700; }
+.hist .reply { margin: 0; }
+button:focus-visible, a:focus-visible, video:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 760px) { .shot { grid-template-columns: minmax(0, 1fr); } textarea { min-height: 140px; } .status { margin-left: 0; width: 100%; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <h1 id="h1"></h1>
+    <div class="meta" id="meta"></div>
+  </header>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Show">
+      <button id="f-all" aria-pressed="true">All shots</button>
+      <button id="f-noted" aria-pressed="false">With notes</button>
+      <button id="f-open" aria-pressed="false">Open notes</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="auto" checked> Play next clip automatically</label>
+    <span class="count" id="count"></span>
+    <span class="status" id="status">Connecting to the notes store…</span>
+  </div>
+  <main id="list"></main>
+</div>
+
+<script>
+const DATA = {"title": "The Cable, cut v4", "drive": "https://drive.google.com/file/d/1eLZBBxAJlz_iTmmSBXlU0D5Dk1cnyPkb/view", "total": 808.1, "shots": [{"id": "v4-0-1", "n": 1, "sec": "0", "secTitle": "Intro: from a bird to a satellite", "start": 0.0, "dur": 13.62, "kind": "A pigeon flies over Brussels and races a steam train to Aachen", "line": "In 1850, the fastest way to get news from Brussels to the German city of Aachen was a pigeon. The train took about eight hours. The bird took about two.", "clip": "v4/clips/v4-0-1.mp4", "poster": "v4/posters/v4-0-1.jpg"}, {"id": "v4-0-2", "n": 2, "sec": "0", "secTitle": "Intro: from a bird to a satellite", "start": 13.62, "dur": 8.4, "kind": "Time slows down: one wingbeat against a message from London to Auckland", "line": "Today, a message can reach the other side of the planet in the time it takes that bird to beat its wings once.", "clip": "v4/clips/v4-0-2.mp4", "poster": "v4/posters/v4-0-2.jpg"}, {"id": "v4-0-3", "n": 3, "sec": "0", "secTitle": "Intro: from a bird to a satellite", "start": 22.02, "dur": 7.49, "kind": "Poles, wires and the first sea cable come up under the same bird", "line": "In between, we strung wires across the land, laid cables under the sea,", "clip": "v4/clips/v4-0-3.mp4", "poster": "v4/posters/v4-0-3.jpg"}, {"id": "v4-0-4", "n": 4, "sec": "0", "secTitle": "Intro: from a bird to a satellite", "start": 29.51, "dur": 8.55, "kind": "The bird climbs into space and its wings turn into solar panels", "line": "and filled the sky with satellites. So it is easy to think that everything we send now goes up.", "clip": "v4/clips/v4-0-4.mp4", "poster": "v4/posters/v4-0-4.jpg"}, {"id": "v4-0-5", "n": 5, "sec": "0", "secTitle": "Intro: from a bird to a satellite", "start": 38.06, "dur": 8.69, "kind": "The beams go out and the camera falls to the sea floor: more than 99%", "line": "It does not. More than ninety-nine percent of the data that crosses between continents runs along the bottom of the sea,", "clip": "v4/clips/v4-0-5.mp4", "poster": "v4/posters/v4-0-5.jpg"}, {"id": "v4-0-6", "n": 6, "sec": "0", "secTitle": "Intro: from a bird to a satellite", "start": 46.76, "dur": 4.23, "kind": "The cut cable next to a garden hose", "line": "in cables about as thick as a garden hose.", "clip": "v4/clips/v4-0-6.mp4", "poster": "v4/posters/v4-0-6.jpg"}, {"id": "v4-0-7", "n": 7, "sec": "0", "secTitle": "Intro: from a bird to a satellite", "start": 50.99, "dur": 3.79, "kind": "1850 and today, side by side", "line": "So how did we get from a bird to that?", "clip": "v4/clips/v4-0-7.mp4", "poster": "v4/posters/v4-0-7.jpg"}, {"id": "v4-0-8", "n": 8, "sec": "0", "secTitle": "Intro: from a bird to a satellite", "start": 54.78, "dur": 8.13, "kind": "The Earth in its shell of satellites, then the question", "line": "And with more than eleven thousand Starlink satellites over our heads, why do we still need a wire under the sea?", "clip": "v4/clips/v4-0-8.mp4", "poster": "v4/posters/v4-0-8.jpg"}, {"id": "v4-0-9", "n": 9, "sec": "0", "secTitle": "Intro: from a bird to a satellite", "start": 62.92, "dur": 11.25, "kind": "Five covered cards; each one opens on its word", "line": "The story has five chapters. The pigeon. The telegraph. The cable. The glass. And the satellite.", "clip": "v4/clips/v4-0-9.mp4", "poster": "v4/posters/v4-0-9.jpg"}, {"id": "v4-1-1", "n": 10, "sec": "1", "secTitle": "Chapter 1: The Pigeon", "start": 74.17, "dur": 3.52, "kind": "Card 1 opens to the full picture", "line": "Chapter one, the pigeon.", "clip": "v4/clips/v4-1-1.mp4", "poster": "v4/posters/v4-1-1.jpg"}, {"id": "v4-1-2", "n": 11, "sec": "1", "secTitle": "Chapter 1: The Pigeon", "start": 77.69, "dur": 15.13, "kind": "The map: two telegraph lines and the 75-mile gap", "line": "In 1850, a telegraph wire ran from Paris to Brussels, and another one ran from Aachen to Berlin. Between Brussels and Aachen, there was nothing. The gap was about seventy-five miles.", "clip": "v4/clips/v4-1-2.mp4", "poster": "v4/posters/v4-1-2.jpg"}, {"id": "v4-1-3", "n": 12, "sec": "1", "secTitle": "Chapter 1: The Pigeon", "start": 92.82, "dur": 8.87, "kind": "Reuter, his news, and 45 birds out of the pigeon house", "line": "Julius Reuter sold news, and he wanted to be first with it. So he hired forty-five pigeons to fly across the gap.", "clip": "v4/clips/v4-1-3.mp4", "poster": "v4/posters/v4-1-3.jpg"}, {"id": "v4-1-4", "n": 13, "sec": "1", "secTitle": "Chapter 1: The Pigeon", "start": 101.7, "dur": 10.36, "kind": "The whole trip from the side; the basket goes back by train", "line": "A homing pigeon flies only one way: home. So the birds lived in Aachen. Each day, they rode the train to Brussels in a basket.", "clip": "v4/clips/v4-1-4.mp4", "poster": "v4/posters/v4-1-4.jpg"}, {"id": "v4-1-5", "n": 14, "sec": "1", "secTitle": "Chapter 1: The Pigeon", "start": 112.06, "dur": 6.88, "kind": "The note is tied on and the bird flies home", "line": "There, someone tied a note with the stock prices to a bird and let it go, and the bird flew home.", "clip": "v4/clips/v4-1-5.mp4", "poster": "v4/posters/v4-1-5.jpg"}, {"id": "v4-1-6", "n": 15, "sec": "1", "secTitle": "Chapter 1: The Pigeon", "start": 118.94, "dur": 11.68, "kind": "One bird, and the world changes behind it: note, night, one way, ocean", "line": "It worked. But a pigeon could carry only a small note. It flew only by day, and only in one direction. And no pigeon could cross an ocean.", "clip": "v4/clips/v4-1-6.mp4", "poster": "v4/posters/v4-1-6.jpg"}, {"id": "v4-1-7", "n": 16, "sec": "1", "secTitle": "Chapter 1: The Pigeon", "start": 130.62, "dur": 10.85, "kind": "The poles close the gap and the pigeons sit down on the wire", "line": "By the spring of 1851, the wire had closed the gap, and the pigeons were out of work. How does a wire beat a bird?", "clip": "v4/clips/v4-1-7.mp4", "poster": "v4/posters/v4-1-7.jpg"}, {"id": "v4-2-1", "n": 17, "sec": "2", "secTitle": "Chapter 2: The Telegraph", "start": 141.47, "dur": 3.62, "kind": "Card 2 opens to the full picture", "line": "Chapter two, the telegraph.", "clip": "v4/clips/v4-2-1.mp4", "poster": "v4/posters/v4-2-1.jpg"}, {"id": "v4-2-2", "n": 18, "sec": "2", "secTitle": "Chapter 2: The Telegraph", "start": 145.09, "dur": 14.56, "kind": "Battery, switch and a long wire; the finger presses and lets go", "line": "How do you send a word down a wire? You need a battery, a switch and a very long wire. Press the switch, and electricity runs down the wire. Let go, and it stops.", "clip": "v4/clips/v4-2-2.mp4", "poster": "v4/posters/v4-2-2.jpg"}, {"id": "v4-2-3", "n": 19, "sec": "2", "secTitle": "Chapter 2: The Telegraph", "start": 159.65, "dur": 18.88, "kind": "The far end: coil, iron, arm, paper strip, spring", "line": "At the far end, the wire is wound around a piece of iron. When the electricity arrives, the iron turns into a magnet. It pulls down a metal arm, and the arm presses a mark into a moving strip of paper. When the electricity stops, a spring pulls the arm back up.", "clip": "v4/clips/v4-2-3.mp4", "poster": "v4/posters/v4-2-3.jpg"}, {"id": "v4-2-4", "n": 20, "sec": "2", "secTitle": "Chapter 2: The Telegraph", "start": 178.53, "dur": 7.55, "kind": "A dot, a dash, then the letters", "line": "A short press makes a dot. A long press makes a dash. Every letter has its own pattern.", "clip": "v4/clips/v4-2-4.mp4", "poster": "v4/posters/v4-2-4.jpg"}, {"id": "v4-2-5", "n": 21, "sec": "2", "secTitle": "Chapter 2: The Telegraph", "start": 186.07, "dur": 16.84, "kind": "Washington to Baltimore: four words against a pigeon", "line": "In May 1844, Samuel Morse sent four words from Washington to Baltimore, about forty miles away: What hath God wrought. A pigeon would have needed about an hour. The words arrived as fast as he could tap them.", "clip": "v4/clips/v4-2-5.mp4", "poster": "v4/posters/v4-2-5.jpg"}, {"id": "v4-2-6", "n": 22, "sec": "2", "secTitle": "Chapter 2: The Telegraph", "start": 202.92, "dur": 7.96, "kind": "The current fades along the poles; a relay hut", "line": "But the longer the wire, the weaker the electricity gets. So every so often along the line, there was a relay:", "clip": "v4/clips/v4-2-6.mp4", "poster": "v4/posters/v4-2-6.jpg"}, {"id": "v4-2-7", "n": 23, "sec": "2", "secTitle": "Chapter 2: The Telegraph", "start": 210.88, "dur": 12.61, "kind": "Inside the hut: the weak current closes the switch for a strong one", "line": "another magnet, another switch and a fresh battery. The weak current only had to work the magnet. The magnet closed the switch, and a strong new current ran on down the next wire.", "clip": "v4/clips/v4-2-7.mp4", "poster": "v4/posters/v4-2-7.jpg"}, {"id": "v4-2-8", "n": 24, "sec": "2", "secTitle": "Chapter 2: The Telegraph", "start": 223.49, "dur": 4.6, "kind": "Hut after hut across the country", "line": "Relay after relay, a message could cross a whole country.", "clip": "v4/clips/v4-2-8.mp4", "poster": "v4/posters/v4-2-8.jpg"}, {"id": "v4-2-9", "n": 25, "sec": "2", "secTitle": "Chapter 2: The Telegraph", "start": 228.09, "dur": 7.54, "kind": "The bare wire goes into the sea and leaks", "line": "Until it came to the sea. Salt water carries electricity, so a bare wire in the sea leaks.", "clip": "v4/clips/v4-2-9.mp4", "poster": "v4/posters/v4-2-9.jpg"}, {"id": "v4-2-10", "n": 26, "sec": "2", "secTitle": "Chapter 2: The Telegraph", "start": 235.63, "dur": 9.74, "kind": "Ten days by steamer, and the question", "line": "News still crossed the Atlantic by ship, and that took about ten days. So how do you take a wire across an ocean?", "clip": "v4/clips/v4-2-10.mp4", "poster": "v4/posters/v4-2-10.jpg"}, {"id": "v4-3-1", "n": 27, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 245.37, "dur": 3.74, "kind": "Card 3 opens to the full picture", "line": "Chapter three, the cable.", "clip": "v4/clips/v4-3-1.mp4", "poster": "v4/posters/v4-3-1.jpg"}, {"id": "v4-3-2", "n": 28, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 249.11, "dur": 5.41, "kind": "The leaking wire needs a coat; the map flies to Southeast Asia", "line": "The wire needed a coat. The answer came from a tree in Southeast Asia.", "clip": "v4/clips/v4-3-2.mp4", "poster": "v4/posters/v4-3-2.jpg"}, {"id": "v4-3-3", "n": 29, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 254.52, "dur": 4.1, "kind": "Sap runs down the tree and dries into gum", "line": "Its sap dries into a gum called gutta-percha.", "clip": "v4/clips/v4-3-3.mp4", "poster": "v4/posters/v4-3-3.jpg"}, {"id": "v4-3-4", "n": 30, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 258.62, "dur": 5.55, "kind": "Soft in hot water, hard again when cold", "line": "In hot water, it goes as soft as clay. When it cools, it sets hard again,", "clip": "v4/clips/v4-3-4.mp4", "poster": "v4/posters/v4-3-4.jpg"}, {"id": "v4-3-5", "n": 31, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 264.17, "dur": 5.91, "kind": "It does not rot in the sea; the forest comes down for it", "line": "and sea water does not rot it. Tens of thousands of trees were cut down for it.", "clip": "v4/clips/v4-3-5.mp4", "poster": "v4/posters/v4-3-5.jpg"}, {"id": "v4-3-6", "n": 32, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 270.07, "dur": 7.45, "kind": "The press puts the gum around the wire: one smooth, even coat, same centre as the copper", "line": "In 1847, in Berlin, a machine pressed the warm gum around a copper wire in one smooth coat.", "clip": "v4/clips/v4-3-6.mp4", "poster": "v4/posters/v4-3-6.jpg"}, {"id": "v4-3-7", "n": 33, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 277.52, "dur": 11.9, "kind": "The finished cable, the English Channel, and Reuter in London", "line": "Four years later, a cable made that way, wrapped in iron, was laid under the English Channel, and it worked. Reuter moved to London, and his stock prices went under the sea.", "clip": "v4/clips/v4-3-7.mp4", "poster": "v4/posters/v4-3-7.jpg"}, {"id": "v4-3-8", "n": 34, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 289.43, "dur": 5.87, "kind": "20 miles against 2,000 miles, at one scale", "line": "The Channel is about twenty miles wide. The Atlantic is about two thousand.", "clip": "v4/clips/v4-3-8.mp4", "poster": "v4/posters/v4-3-8.jpg"}, {"id": "v4-3-9", "n": 35, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 295.3, "dur": 12.56, "kind": "The plan of 1858 on the map", "line": "In 1858, two warships sailed out, each one carrying half of a cable. The plan was to meet in the middle of the ocean, join the two halves, and sail apart, letting the cable down behind them.", "clip": "v4/clips/v4-3-9.mp4", "poster": "v4/posters/v4-3-9.jpg"}, {"id": "v4-3-10", "n": 36, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 307.85, "dur": 5.59, "kind": "The storm, then the cable breaks three times", "line": "First they ran into a storm. Then the cable broke, three times.", "clip": "v4/clips/v4-3-10.mp4", "poster": "v4/posters/v4-3-10.jpg"}, {"id": "v4-3-11", "n": 37, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 313.44, "dur": 8.56, "kind": "Joined once more, and it holds from shore to shore", "line": "At the end of July, they joined it once more, and this time it held, all the way from Ireland to Newfoundland.", "clip": "v4/clips/v4-3-11.mp4", "poster": "v4/posters/v4-3-11.jpg"}, {"id": "v4-3-12", "n": 38, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 322.0, "dur": 16.62, "kind": "The Queen's 98 words, 16 hours", "line": "On the sixteenth of August, Queen Victoria sent a message to the American president. It was ninety-eight words long, and it took sixteen hours to get across. That is about ten minutes a word. But by ship, it would have taken ten days.", "clip": "v4/clips/v4-3-12.mp4", "poster": "v4/posters/v4-3-12.jpg"}, {"id": "v4-3-13", "n": 39, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 338.62, "dur": 12.13, "kind": "Fireworks set City Hall on fire", "line": "In New York, people set off fireworks over City Hall, and the fireworks set City Hall on fire. The roof burned, and the wooden statue of Justice fell through into the hall below.", "clip": "v4/clips/v4-3-13.mp4", "poster": "v4/posters/v4-3-13.jpg"}, {"id": "v4-3-14", "n": 40, "sec": "3", "secTitle": "Chapter 3: The Cable, laying it", "start": 350.75, "dur": 11.31, "kind": "The parade above, the dying signal below", "line": "On the first of September, the city held a big parade for the cable. Those same days, its signals were fading. Within weeks, the line was dead.", "clip": "v4/clips/v4-3-14.mp4", "poster": "v4/posters/v4-3-14.jpg"}, {"id": "v4-4-1", "n": 41, "sec": "4", "secTitle": "Chapter 3: The Cable, why it died", "start": 362.07, "dur": 18.17, "kind": "The 1858 cable cut open: every layer round the same centre", "line": "To see what went wrong, cut the cable open. In the middle is copper, to carry the current. Around the copper is the gum, to keep the current in. Around the gum is tarred hemp, and around that, iron wire, to keep the cable from snapping.", "clip": "v4/clips/v4-4-1.mp4", "poster": "v4/posters/v4-4-1.jpg"}, {"id": "v4-4-2", "n": 42, "sec": "4", "secTitle": "Chapter 3: The Cable, why it died", "start": 380.24, "dur": 10.69, "kind": "The gum went soft in the sun", "line": "The first problem was the gum. The cable had waited for months before it was laid, some of it out in the summer sun. In places, the gum had gone soft.", "clip": "v4/clips/v4-4-2.mp4", "poster": "v4/posters/v4-4-2.jpg"}, {"id": "v4-4-3", "n": 43, "sec": "4", "secTitle": "Chapter 3: The Cable, why it died", "start": 390.93, "dur": 9.87, "kind": "2,000 miles with no relay", "line": "The second problem was the distance. On land, a relay makes the signal strong again. Under the sea, there was no relay.", "clip": "v4/clips/v4-4-3.mp4", "poster": "v4/posters/v4-4-3.jpg"}, {"id": "v4-4-4", "n": 44, "sec": "4", "secTitle": "Chapter 3: The Cable, why it died", "start": 400.8, "dur": 11.73, "kind": "A long hose fills slowly: a sharp tap comes out as a slow swell", "line": "And a very long cable fills up with electricity slowly, like a long hose fills with water. So a sharp tap in Ireland came out in Newfoundland as a slow, weak swell.", "clip": "v4/clips/v4-4-4.mp4", "poster": "v4/posters/v4-4-4.jpg"}, {"id": "v4-4-5", "n": 45, "sec": "4", "secTitle": "Chapter 3: The Cable, why it died", "start": 412.53, "dur": 8.47, "kind": "Whitehouse pushes harder", "line": "Two men had two answers. Wildman Whitehouse, the company's electrician, pushed harder, with up to about two thousand volts.", "clip": "v4/clips/v4-4-5.mp4", "poster": "v4/posters/v4-4-5.jpg"}, {"id": "v4-4-6", "n": 46, "sec": "4", "secTitle": "Chapter 3: The Cable, why it died", "start": 421.0, "dur": 13.49, "kind": "Thomson's tiny mirror and its spot of light", "line": "William Thomson listened better. He hung a tiny mirror on a thread, with a magnet on its back. Even a very weak current could turn it, and a spot of light swung across a scale.", "clip": "v4/clips/v4-4-6.mp4", "poster": "v4/posters/v4-4-6.jpg"}, {"id": "v4-4-7", "n": 47, "sec": "4", "secTitle": "Chapter 3: The Cable, why it died", "start": 434.49, "dur": 10.73, "kind": "The current breaks through the thin gum", "line": "But Whitehouse's high voltage was pushing on gum that was already weak. Somewhere on the sea floor, it gave way, and the current leaked into the sea.", "clip": "v4/clips/v4-4-7.mp4", "poster": "v4/posters/v4-4-7.jpg"}, {"id": "v4-4-8", "n": 48, "sec": "4", "secTitle": "Chapter 3: The Cable, why it died", "start": 445.22, "dur": 10.61, "kind": "Seven empty years, and the news of Lincoln by ship", "line": "It was seven years before anyone tried the Atlantic again. When Abraham Lincoln was shot, in April 1865, the news still took twelve days to reach London.", "clip": "v4/clips/v4-4-8.mp4", "poster": "v4/posters/v4-4-8.jpg"}, {"id": "v4-4-9", "n": 49, "sec": "4", "secTitle": "Chapter 3: The Cable, why it died", "start": 455.83, "dur": 15.32, "kind": "The Great Eastern sets out, and the cable snaps", "line": "That summer, the biggest ship in the world set out, the Great Eastern. She could carry the whole cable by herself. Two days short of Newfoundland, the cable snapped, and the end sank in water two miles deep.", "clip": "v4/clips/v4-4-9.mp4", "poster": "v4/posters/v4-4-9.jpg"}, {"id": "v4-4-10", "n": 50, "sec": "4", "secTitle": "Chapter 3: The Cable, why it died", "start": 471.15, "dur": 18.08, "kind": "1866: a new cable, then a hook on a two-mile rope", "line": "In 1866, she came back and laid another one, and this one worked. But the crew was not done. They went back for the cable they had lost. They let down a hook on a rope two miles long, dragged it across the sea floor, and caught it.", "clip": "v4/clips/v4-4-10.mp4", "poster": "v4/posters/v4-4-10.jpg"}, {"id": "v4-4-11", "n": 51, "sec": "4", "secTitle": "Chapter 3: The Cable, why it died", "start": 489.23, "dur": 10.1, "kind": "Two cables; the Queen's message in 12 minutes", "line": "They joined it to new cable and took it the rest of the way. Now there were two cables across the Atlantic, and the Queen's message would have taken about twelve minutes.", "clip": "v4/clips/v4-4-11.mp4", "poster": "v4/posters/v4-4-11.jpg"}, {"id": "v4-4-12", "n": 52, "sec": "4", "secTitle": "Chapter 3: The Cable, why it died", "start": 499.33, "dur": 7.07, "kind": "One message at a time, and a crowd of messages behind it", "line": "But it was still one message at a time. How do you send a million at once?", "clip": "v4/clips/v4-4-12.mp4", "poster": "v4/posters/v4-4-12.jpg"}, {"id": "v4-5-1", "n": 53, "sec": "5", "secTitle": "Chapter 4: The Glass", "start": 506.4, "dur": 4.22, "kind": "Card 4 opens to the full picture", "line": "Chapter four, the glass.", "clip": "v4/clips/v4-5-1.mp4", "poster": "v4/posters/v4-5-1.jpg"}, {"id": "v4-5-2", "n": 54, "sec": "5", "secTitle": "Chapter 4: The Glass", "start": 510.62, "dur": 14.6, "kind": "Dots, voices, and Charles Kao's thread of glass", "line": "For more than a hundred years, the cables carried electricity: first dots and dashes, then voices. In 1966, an engineer named Charles Kao worked out that a thread of glass could carry light instead.", "clip": "v4/clips/v4-5-2.mp4", "poster": "v4/posters/v4-5-2.jpg"}, {"id": "v4-5-3", "n": 55, "sec": "5", "secTitle": "Chapter 4: The Glass", "start": 525.22, "dur": 12.56, "kind": "Cloudy glass against clear glass", "line": "The trouble was the glass. It was so impure that light faded out after about sixty-five feet. If the glass was pure enough, Kao said, light could go sixty miles.", "clip": "v4/clips/v4-5-3.mp4", "poster": "v4/posters/v4-5-3.jpg"}, {"id": "v4-5-4", "n": 56, "sec": "5", "secTitle": "Chapter 4: The Glass", "start": 537.78, "dur": 10.61, "kind": "A rod of glass is pulled into a thread", "line": "To make the thread, a rod of very pure glass is heated until it goes soft, and pulled out as thin as a hair. One rod makes many miles of it.", "clip": "v4/clips/v4-5-4.mp4", "poster": "v4/posters/v4-5-4.jpg"}, {"id": "v4-5-5", "n": 57, "sec": "5", "secTitle": "Chapter 4: The Glass", "start": 548.39, "dur": 10.02, "kind": "Inside the thread: the light bounces along", "line": "Light goes in at one end. It hits the side at such a low angle that it bounces back in, again and again, all the way to the far end.", "clip": "v4/clips/v4-5-5.mp4", "poster": "v4/posters/v4-5-5.jpg"}, {"id": "v4-5-6", "n": 58, "sec": "5", "secTitle": "Chapter 4: The Glass", "start": 558.41, "dur": 7.72, "kind": "Morse's dots, then flashes too fast to see", "line": "The message is still on and off, like Morse's dots and dashes. But now it flashes billions of times a second.", "clip": "v4/clips/v4-5-6.mp4", "poster": "v4/posters/v4-5-6.jpg"}, {"id": "v4-5-7", "n": 59, "sec": "5", "secTitle": "Chapter 4: The Glass", "start": 566.13, "dur": 14.37, "kind": "1988: 40,000 calls at once, and relays on the sea floor", "line": "In 1988, the first glass cable crossed the Atlantic. It could carry about forty thousand phone calls at once. And the relays are on the sea floor now. About every forty or fifty miles, an amplifier makes the light bright again.", "clip": "v4/clips/v4-5-7.mp4", "poster": "v4/posters/v4-5-7.jpg"}, {"id": "v4-5-8", "n": 60, "sec": "5", "secTitle": "Chapter 4: The Glass", "start": 580.5, "dur": 11.46, "kind": "1858 and today, end to end: the same three jobs, round one centre", "line": "Cut a modern cable open, and it is the same idea as in 1858: a thread to carry the signal, a coat to keep the sea out, and steel to keep it from snapping.", "clip": "v4/clips/v4-5-8.mp4", "poster": "v4/posters/v4-5-8.jpg"}, {"id": "v4-5-9", "n": 61, "sec": "5", "secTitle": "Chapter 4: The Glass", "start": 591.97, "dur": 5.06, "kind": "The world's 600 cables draw themselves", "line": "There are about six hundred cables on the sea floor today.", "clip": "v4/clips/v4-5-9.mp4", "poster": "v4/posters/v4-5-9.jpg"}, {"id": "v4-5-10", "n": 62, "sec": "5", "secTitle": "Chapter 4: The Glass", "start": 597.03, "dur": 7.48, "kind": "Tonga hangs on one cable", "line": "Cables still break. The islands of Tonga, in the Pacific, had one cable to the rest of the world.", "clip": "v4/clips/v4-5-10.mp4", "poster": "v4/posters/v4-5-10.jpg"}, {"id": "v4-5-11", "n": 63, "sec": "5", "secTitle": "Chapter 4: The Glass", "start": 604.51, "dur": 9.89, "kind": "The volcano tears it apart and the islands go dark", "line": "In January 2022, a volcano blew up under the sea and tore it apart. About a hundred thousand people were cut off.", "clip": "v4/clips/v4-5-11.mp4", "poster": "v4/posters/v4-5-11.jpg"}, {"id": "v4-5-12", "n": 64, "sec": "5", "secTitle": "Chapter 4: The Glass", "start": 614.4, "dur": 12.82, "kind": "The same hook as in 1866", "line": "A ship had to sail out, let down a hook and pull up the broken ends, just like in 1866. The crew put in about fifty-seven miles of new cable. It took thirty-eight days.", "clip": "v4/clips/v4-5-12.mp4", "poster": "v4/posters/v4-5-12.jpg"}, {"id": "v4-5-13", "n": 65, "sec": "5", "secTitle": "Chapter 4: The Glass", "start": 627.22, "dur": 6.89, "kind": "A dish, and the only way out", "line": "Until then, there was only one way to get a message out: up.", "clip": "v4/clips/v4-5-13.mp4", "poster": "v4/posters/v4-5-13.jpg"}, {"id": "v4-6-1", "n": 66, "sec": "6", "secTitle": "Chapter 5: The Satellite", "start": 634.1, "dur": 3.82, "kind": "Card 5 opens to the full picture", "line": "Chapter five, the satellite.", "clip": "v4/clips/v4-6-1.mp4", "poster": "v4/posters/v4-6-1.jpg"}, {"id": "v4-6-2", "n": 67, "sec": "6", "secTitle": "Chapter 5: The Satellite", "start": 637.92, "dur": 7.62, "kind": "The relay hut goes up into the sky and becomes a satellite", "line": "A satellite is a relay in the sky. It catches a radio signal from the ground and sends it down again somewhere else.", "clip": "v4/clips/v4-6-2.mp4", "poster": "v4/posters/v4-6-2.jpg"}, {"id": "v4-6-3", "n": 68, "sec": "6", "secTitle": "Chapter 5: The Satellite", "start": 645.54, "dur": 13.18, "kind": "Telstar: live television for twenty minutes at a time", "line": "In 1962, a satellite called Telstar carried live television across the Atlantic for the first time. But it was moving, and each time it came around, it could link the two sides for only about twenty minutes.", "clip": "v4/clips/v4-6-3.mp4", "poster": "v4/posters/v4-6-3.jpg"}, {"id": "v4-6-4", "n": 69, "sec": "6", "secTitle": "Chapter 5: The Satellite", "start": 658.72, "dur": 10.01, "kind": "22,000 miles up, it turns with the Earth", "line": "So the next ones went much higher. Twenty-two thousand miles up, a satellite takes one day to go around the Earth, so it seems to stand still in the sky.", "clip": "v4/clips/v4-6-4.mp4", "poster": "v4/posters/v4-6-4.jpg"}, {"id": "v4-6-5", "n": 70, "sec": "6", "secTitle": "Chapter 5: The Satellite", "start": 668.73, "dur": 7.94, "kind": "To scale: a question, an answer, half a second", "line": "But that is a long way for a message to go. Ask a question, and you wait half a second for the answer.", "clip": "v4/clips/v4-6-5.mp4", "poster": "v4/posters/v4-6-5.jpg"}, {"id": "v4-6-6", "n": 71, "sec": "6", "secTitle": "Chapter 5: The Satellite", "start": 676.67, "dur": 6.38, "kind": "SpaceX flies low", "line": "SpaceX went the other way. Its satellites fly low, about three hundred miles up, so the wait almost disappears.", "clip": "v4/clips/v4-6-6.mp4", "poster": "v4/posters/v4-6-6.jpg"}, {"id": "v4-6-7", "n": 72, "sec": "6", "secTitle": "Chapter 5: The Satellite", "start": 683.05, "dur": 8.51, "kind": "One after another across the sky", "line": "But down there, each one crosses your sky in a few minutes. So you need another one right behind it, and another one behind that.", "clip": "v4/clips/v4-6-7.mp4", "poster": "v4/posters/v4-6-7.jpg"}, {"id": "v4-6-8", "n": 73, "sec": "6", "secTitle": "Chapter 5: The Satellite", "start": 691.56, "dur": 2.22, "kind": "2019: the first launch, by night", "line": "The first ones went up in 2019.", "clip": "v4/clips/v4-6-8.mp4", "poster": "v4/posters/v4-6-8.jpg"}, {"id": "v4-6-9", "n": 74, "sec": "6", "secTitle": "Chapter 5: The Satellite", "start": 693.78, "dur": 4.11, "kind": "More than 11,000 of them, one dot each", "line": "Now there are more than eleven thousand, and the network is called Starlink.", "clip": "v4/clips/v4-6-9.mp4", "poster": "v4/posters/v4-6-9.jpg"}, {"id": "v4-6-10", "n": 75, "sec": "6", "secTitle": "Chapter 5: The Satellite", "start": 697.89, "dur": 13.06, "kind": "Inside the dish: hundreds of antennas aim one beam", "line": "How does a dish on a roof keep up with them? It does not turn. Inside it are hundreds of tiny antennas, and together they aim a radio beam at one satellite, follow it, and jump to the next.", "clip": "v4/clips/v4-6-10.mp4", "poster": "v4/posters/v4-6-10.jpg"}, {"id": "v4-6-11", "n": 76, "sec": "6", "secTitle": "Chapter 5: The Satellite", "start": 710.95, "dur": 8.78, "kind": "Down to the ground, or along by laser", "line": "The satellite sends your message back down to a station on the ground. If there is no station nearby, the satellites pass it along to each other with lasers.", "clip": "v4/clips/v4-6-11.mp4", "poster": "v4/posters/v4-6-11.jpg"}, {"id": "v4-6-12", "n": 77, "sec": "6", "secTitle": "Chapter 5: The Satellite", "start": 719.73, "dur": 17.31, "kind": "The station plugs into the glass; 5G does the same", "line": "And the station on the ground is plugged into a glass cable. 5G is the same story. It is radio, but only from your phone to the nearest tower, usually a few miles at most. Soon after that, your message is in a cable in the ground.", "clip": "v4/clips/v4-6-12.mp4", "poster": "v4/posters/v4-6-12.jpg"}, {"id": "v4-7-1", "n": 78, "sec": "7", "secTitle": "The end", "start": 737.03, "dur": 12.19, "kind": "All the satellites together: 450", "line": "So why do we still need a wire under the sea? In 2025, SpaceX said all its satellites together could carry about four hundred and fifty trillion bits a second.", "clip": "v4/clips/v4-7-1.mp4", "poster": "v4/posters/v4-7-1.jpg"}, {"id": "v4-7-2", "n": 79, "sec": "7", "secTitle": "The end", "start": 749.22, "dur": 10.72, "kind": "One new cable: 480. And about 600 cables", "line": "One new cable, from America to Spain, is built to carry four hundred and eighty. SpaceX keeps adding more. But there are about six hundred cables.", "clip": "v4/clips/v4-7-2.mp4", "poster": "v4/posters/v4-7-2.jpg"}, {"id": "v4-7-3", "n": 80, "sec": "7", "secTitle": "The end", "start": 759.94, "dur": 12.3, "kind": "A ship, a plane, an island; the rest goes through the glass", "line": "Satellites reach the places a cable cannot: a ship, a plane, an island whose cable has just snapped. Between continents, almost everything else goes through the glass.", "clip": "v4/clips/v4-7-3.mp4", "poster": "v4/posters/v4-7-3.jpg"}, {"id": "v4-7-4", "n": 81, "sec": "7", "secTitle": "The end", "start": 772.24, "dur": 11.95, "kind": "The Queen's message four times: ship, 1858, 1866, today", "line": "By ship, the Queen's message would have taken ten days. The first cable took sixteen hours. The next one took twelve minutes. Now it takes a thirtieth of a second.", "clip": "v4/clips/v4-7-4.mp4", "poster": "v4/posters/v4-7-4.jpg"}, {"id": "v4-7-5", "n": 82, "sec": "7", "secTitle": "The end", "start": 784.19, "dur": 8.41, "kind": "The bird again, with the satellites above it", "line": "In 1850, the fastest thing we had was a bird. The birds are still up there, and now the satellites are up there with them.", "clip": "v4/clips/v4-7-5.mp4", "poster": "v4/posters/v4-7-5.jpg"}, {"id": "v4-7-6", "n": 83, "sec": "7", "secTitle": "The end", "start": 792.61, "dur": 15.53, "kind": "The message falls from a phone to the sea floor, into the glass", "line": "But the message goes the other way. It goes down to the beach, into the water, and along the bottom of the sea, in the dark, through a thread of glass.", "clip": "v4/clips/v4-7-6.mp4", "poster": "v4/posters/v4-7-6.jpg"}], "collection": "notes-v4", "prev": "notes-v3"};
+const prevBy = {};       // this version's shot id -> earlier notes that point at it
+const $ = (s, el = document) => el.querySelector(s);
+const tc = t => { const m = Math.floor(t / 60), s = t - m * 60; return m + ":" + s.toFixed(1).padStart(4, "0"); };
+const docs = {};          // shot id -> stored doc body
+const rowsById = {};
+let db = null, canWrite = true, filter = "all", dictating = false;
+function pauseAll() { document.querySelectorAll("video").forEach(v => v.pause()); }
+
+document.title = DATA.title + " review";
+$("#h1").innerHTML = "";
+$("#h1").append(DATA.title + " ", Object.assign(document.createElement("em"), { textContent: "clip review" }));
+const meta = $("#meta");
+meta.append(`${DATA.shots.length} shots · ${tc(DATA.total)} · type a note beside any clip; it saves by itself`);
+if (DATA.drive) { const a = document.createElement("a"); a.href = DATA.drive; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Full video on Google Drive"; meta.append(a); }
+
+function status(msg, bad) { const s = $("#status"); s.textContent = msg; s.classList.toggle("bad", !!bad); }
+
+let lastSec = null;
+const list = $("#list");
+DATA.shots.forEach((s, i) => {
+  if (s.sec !== lastSec) {
+    lastSec = s.sec;
+    const h = document.createElement("h2"); h.className = "sec";
+    h.append(s.secTitle);
+    list.append(h);
+  }
+  const row = document.createElement("article"); row.className = "shot"; row.id = s.id;
+  row.innerHTML = `
+    <div class="clip">
+      <video controls preload="none" playsinline poster="${s.poster}" src="${s.clip}"></video>
+      <div class="tag"><span class="id"></span><span class="tc"></span><span class="kind"></span></div>
+      <p class="line"></p>
+    </div>
+    <div class="note">
+      <textarea id="note-${s.id}" placeholder="What should change in this shot? Script, image, marks, motion, sound, timing…"></textarea>
+      <div class="foot"><span class="saved"></span><span class="state"></span><button type="button" class="mic" hidden>Dictate</button></div>
+      <p class="partial" hidden></p>
+      <ul class="files"></ul>
+      <div class="acts">
+        <button type="button" class="att" hidden>Attach files</button>
+        <input type="file" class="pick" multiple hidden>
+        <button type="button" class="send">Send to Claude</button>
+        <span class="sent"></span>
+      </div>
+      <p class="reply" hidden></p>
+      <details class="hist" hidden><summary></summary><div class="hlist"></div></details>
+    </div>`;
+  $(".id", row).textContent = "Shot " + s.n + " · " + s.id;
+  $(".tc", row).textContent = tc(s.start) + " – " + tc(s.start + s.dur);
+  $(".kind", row).textContent = s.kind;
+  $(".line", row).textContent = s.line;
+  const ta = $("textarea", row);
+  let timer = null;
+  ta.addEventListener("focus", pauseAll);
+  ta.addEventListener("input", () => { $(".saved", row).textContent = "typing…"; clearTimeout(timer); timer = setTimeout(() => save(s, row), 1200); });
+  ta.addEventListener("blur", () => { if (timer) { clearTimeout(timer); timer = null; save(s, row); } });
+  $(".att", row).addEventListener("click", () => $(".pick", row).click());
+  $(".pick", row).addEventListener("change", e => { attach(s, row, [...e.target.files]); e.target.value = ""; });
+  $(".send", row).addEventListener("click", () => { clearTimeout(timer); timer = null; send(s, row); });
+  const v = $("video", row);
+  v.addEventListener("play", () => { document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); }); document.querySelectorAll(".shot.playing").forEach(r => r.classList.remove("playing")); row.classList.add("playing"); });
+  v.addEventListener("ended", () => {
+    row.classList.remove("playing");
+    // Reason: never move on while a note is being typed or dictated.
+    if (!$("#auto").checked || (document.activeElement && document.activeElement.tagName === "TEXTAREA") || dictating) return;
+    let j = i + 1; while (j < DATA.shots.length && rowsById[DATA.shots[j].id].hidden) j++;
+    if (j >= DATA.shots.length) return;
+    const next = rowsById[DATA.shots[j].id];
+    next.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    $("video", next).play().catch(() => {});
+  });
+  rowsById[s.id] = row;
+  list.append(row);
+});
+
+
+const pending = {}, inflight = {};
+async function save(s, row) {
+  if (!db || !canWrite) { $(".saved", row).textContent = db ? "read-only" : "not saved: notes store unavailable"; return; }
+  const body = { shot: s.id, n: s.n, tc: tc(s.start), text: $("textarea", row).value };
+  const old = docs[s.id];
+  if (old && old.text === body.text) { $(".saved", row).textContent = old.updatedAt ? "saved" : ""; return; }
+  if (inflight[s.id]) { pending[s.id] = true; return; }
+  inflight[s.id] = true;
+  body.updatedAt = new Date().toISOString();
+  body.status = (body.text.trim() || (old && old.files && old.files.length)) ? (old && old.status === "done" && old.text === body.text ? "done" : "open") : "empty";
+  $(".saved", row).textContent = "saving…";
+  try {
+    const ref = db.collection(DATA.collection || "notes").doc(s.id);
+    if (old) await ref.update(body); else await ref.set(body);
+    docs[s.id] = { ...(old || {}), ...body };
+    $(".saved", row).textContent = "saved " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    paint(s.id);
+  } catch (e) {
+    if (e && e.code === "invalid_argument" && !old) { canWrite = false; status("You can read these notes but not write them.", true); }
+    $(".saved", row).textContent = "not saved (" + (e && e.code || "error") + ")";
+  } finally {
+    inflight[s.id] = false;
+    if (pending[s.id]) { pending[s.id] = false; save(s, row); }
+  }
+}
+
+// Write some fields of a shot's note (attachments, the sent mark) without touching the rest.
+async function patch(s, fields) {
+  const old = docs[s.id];
+  const ref = db.collection(DATA.collection || "notes").doc(s.id);
+  const body = { ...fields, updatedAt: new Date().toISOString() };
+  if (old) await ref.update(body); else await ref.set({ shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open", ...body });
+  docs[s.id] = { ...(old || {}), ...(old ? {} : { shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open" }), ...body };
+  paint(s.id);
+}
+
+// ---- Attachments: reference images, videos or other files, stored with the artifact, listed on the note ----
+let assets = null;
+async function attach(s, row, files) {
+  if (!assets || !db || !canWrite || !files.length) return;
+  const sent = $(".sent", row);
+  const list = [...((docs[s.id] && docs[s.id].files) || [])];
+  for (const f of files) {
+    sent.textContent = "uploading " + f.name + "…";
+    try {
+      const a = await assets.upload(f);
+      list.push({ id: a.id, name: f.name, type: a.contentType || f.type || "", size: a.sizeBytes || f.size });
+    } catch (e) {
+      sent.textContent = f.name + ": not uploaded (" + ((e && e.message) || (e && e.code) || "error") + ")";
+      continue;
+    }
+    try { await patch(s, { files: list }); sent.textContent = "attached " + f.name; }
+    catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; }
+  }
+}
+async function detach(s, fileId) {
+  const list = ((docs[s.id] && docs[s.id].files) || []).filter(f => f.id !== fileId);
+  try { await patch(s, { files: list }); } catch {}
+}
+function paintFiles(id) {
+  const row = rowsById[id], ul = $(".files", row), fs = (docs[id] && docs[id].files) || [];
+  ul.innerHTML = "";
+  fs.forEach(f => {
+    const li = document.createElement("li"), url = "/_blob/" + encodeURIComponent(f.id);
+    if (/^image\//.test(f.type)) li.append(Object.assign(document.createElement("img"), { src: url, alt: "" }));
+    else if (/^video\//.test(f.type)) li.append(Object.assign(document.createElement("video"), { src: url, muted: true, preload: "metadata" }));
+    const a = Object.assign(document.createElement("a"), { href: url, target: "_blank", rel: "noopener", textContent: f.name || f.id });
+    const x = Object.assign(document.createElement("button"), { type: "button", className: "x", textContent: "Remove" });
+    x.setAttribute("aria-label", "Remove " + (f.name || "file"));
+    x.addEventListener("click", () => detach(DATA.shots.find(s => s.id === id), f.id));
+    li.append(a, x); ul.append(li);
+  });
+}
+
+// ---- Send to Claude: saves the note, marks it sent, and pings the Claude session through the comment channel ----
+let comments = null;
+async function send(s, row) {
+  const sent = $(".sent", row), btn = $(".send", row);
+  const text = $("textarea", row).value.trim(), fs = (docs[s.id] && docs[s.id].files) || [];
+  if (!text && !fs.length) { sent.textContent = "write a note or attach a file first"; return; }
+  if (!db || !canWrite) { sent.textContent = "not sent: notes store unavailable"; return; }
+  btn.disabled = true; sent.textContent = "sending…";
+  try {
+    await save(s, row);
+    await patch(s, { sentAt: new Date().toISOString(), status: "open" });
+  } catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; btn.disabled = false; return; }
+  let pinged = false;
+  try {
+    if (comments && (await comments.canSendToClaude()) === "available") {
+      const msg = "Review note for shot " + s.n + " (" + s.id + ", " + tc(s.start) + "), saved in " + (DATA.collection || "notes") + "/" + s.id +
+        (fs.length ? " with " + fs.length + " attachment" + (fs.length > 1 ? "s" : "") : "") + ":\n" + text.slice(0, 3000);
+      await comments.sendToClaude({ anchor: await comments.anchorFor(row), text: msg });
+      pinged = true;
+    }
+  } catch {}
+  sent.textContent = pinged ? "sent: Claude is starting on it" : "saved as sent; Claude will pick it up at the next check";
+  btn.disabled = false;
+}
+
+function paint(id) {
+  const row = rowsById[id], d = docs[id];
+  if (!row) return;
+  const ta = $("textarea", row);
+  if (d && document.activeElement !== ta && !inflight[id]) {
+    ta.value = d.text || "";
+  }
+  const st = $(".state", row);
+  st.textContent = ""; st.className = "state";
+  if (d && hasNote(id) && (d.status === "open" || d.status === "done" || d.status === "working")) {
+    st.textContent = d.status === "done" ? "done" : d.status === "working" ? "Claude working" : d.sentAt ? "sent" : "open";
+    st.className = "state pill " + d.status;
+  }
+  paintFiles(id);
+  const rep = $(".reply", row);
+  if (d && d.reply) { rep.hidden = false; rep.innerHTML = ""; rep.append(Object.assign(document.createElement("b"), { textContent: "Claude: " }), d.reply); } else rep.hidden = true;
+  // the changed shot, when Claude has rendered one: an asset id in `preview`
+  let pv = $(".pv", row);
+  if (d && d.preview) {
+    const src = "/_blob/" + encodeURIComponent(d.preview);
+    if (!pv) { pv = Object.assign(document.createElement("video"), { className: "pv", controls: true, preload: "metadata", playsInline: true }); rep.after(pv); }
+    if (pv.getAttribute("src") !== src) pv.src = src;
+  } else if (pv) pv.remove();
+  applyFilter();
+}
+
+function hasNote(id) { const d = docs[id]; return d && ((d.text || "").trim() || (d.files && d.files.length)); }
+function applyFilter() {
+  let noted = 0, open = 0;
+  DATA.shots.forEach(s => {
+    const n = hasNote(s.id), o = n && docs[s.id].status !== "done";
+    if (n) noted++; if (o) open++;
+    rowsById[s.id].hidden = filter === "noted" ? !n : filter === "open" ? !o : false;
+  });
+  document.querySelectorAll("h2.sec").forEach(h => {
+    let el = h.nextElementSibling, any = false;
+    while (el && el.tagName !== "H2") { if (!el.hidden) any = true; el = el.nextElementSibling; }
+    h.hidden = !any;
+  });
+  $("#count").innerHTML = "";
+  $("#count").append("Notes: ", Object.assign(document.createElement("b"), { textContent: open + " open" }), " · " + (noted - open) + " done");
+}
+["all", "noted", "open"].forEach(f => $("#f-" + f).addEventListener("click", () => {
+  filter = f; ["all", "noted", "open"].forEach(g => $("#f-" + g).setAttribute("aria-pressed", g === f ? "true" : "false")); applyFilter();
+}));
+applyFilter();
+
+// ---- Dictate button on every box: Claude's own speech-to-text, a fallback for outside dictation tools ----
+(async () => {
+  let dict = null;
+  try { dict = window.claude ? await window.claude.use("dictation") : null; } catch { dict = null; }
+  if (!dict) return;
+  let target = null;   // the row being dictated into
+  document.querySelectorAll(".mic").forEach(b => b.hidden = false);
+  dict.onPartial(({ text }) => { if (!target) return; const p = $(".partial", target); p.hidden = !text; p.textContent = text; });
+  dict.onFinal(({ text }) => {
+    if (!text || !target) return;
+    const ta = $("textarea", target), sep = ta.value && !/\s$/.test(ta.value) ? " " : "";
+    ta.value = ta.value + sep + text.trim();
+    ta.dispatchEvent(new Event("input"));
+    $(".partial", target).hidden = true;
+  });
+  dict.onState(({ state, reason }) => {
+    dictating = state !== "idle";
+    document.querySelectorAll(".mic").forEach(b => { const on = dictating && target && b.closest(".shot") === target; b.textContent = on ? "Stop" : "Dictate"; b.classList.toggle("rec", on); });
+    if (state === "idle") {
+      if (target) { $(".partial", target).hidden = true; $("textarea", target).dispatchEvent(new Event("blur")); }
+      target = null;
+      if (reason === "not_granted" || reason === "unavailable") document.querySelectorAll(".mic").forEach(b => b.hidden = true);
+    }
+  });
+  document.querySelectorAll(".mic").forEach(b => b.addEventListener("click", () => {
+    if (dictating) { dict.stop().catch(() => {}); return; }
+    pauseAll(); target = b.closest(".shot");
+    dict.start().catch(() => {});
+  }));
+})();
+
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) { status("Notes store unavailable here: open this page on claude.ai, signed in, to save notes.", true); return; }
+  const loading = setTimeout(() => status("Notes store not answering yet; notes typed now may not save.", true), 10000);
+  db.collection(DATA.collection || "notes").onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(loading); status("Notes save automatically"); }
+    snap.docChanges().forEach(ch => {
+      if (ch.type === "removed") delete docs[ch.doc.id]; else docs[ch.doc.id] = ch.doc.data();
+      paint(ch.doc.id);
+    });
+  }, e => { clearTimeout(loading); status("Notes store stopped (" + e.code + "). Reload the page.", true); });
+  // Earlier round's notes sit under the shot they now belong to, folded: a note's `next` lists this version's shot ids.
+  if (DATA.prev) db.collection(DATA.prev).onSnapshot(snap => {
+    Object.keys(prevBy).forEach(k => delete prevBy[k]);
+    snap.docs.map(d => d.data()).filter(d => (d.text || "").trim()).forEach(d => {
+      (Array.isArray(d.next) && d.next.length ? d.next : [d.shot]).forEach(id => { if (rowsById[id]) (prevBy[id] = prevBy[id] || []).push(d); });
+    });
+    DATA.shots.forEach(s => {
+      const box = $(".hist", rowsById[s.id]), ps = prevBy[s.id] || [];
+      box.hidden = ps.length === 0;
+      if (!ps.length) return;
+      const done = ps.filter(d => d.status === "done").length;
+      $("summary", box).textContent = "Last round: " + ps.length + (ps.length === 1 ? " note" : " notes") + " · " + (done === ps.length ? "all changed" : (ps.length - done) + " still open");
+      const hl = $(".hlist", box); hl.innerHTML = "";
+      ps.sort((x, y) => (x.n || 0) - (y.n || 0)).forEach(d => {
+        const w = document.createElement("div"); w.className = "h";
+        const q = document.createElement("p"); q.className = "q";
+        q.append(Object.assign(document.createElement("b"), { textContent: "You said" + (d.n ? " (old shot " + d.n + ")" : "") + ": " }), d.text);
+        const r = document.createElement("p"); r.className = "reply";
+        r.append(Object.assign(document.createElement("b"), { textContent: "What changed: " }), d.reply || "Not changed yet.");
+        w.append(q, r); hl.append(w);
+      });
+    });
+  }, () => {});
+  try {
+    const user = window.claude ? await window.claude.use("user") : null;
+    const w = user && user.can ? await user.can("data.write") : null;
+    if (w === false) { canWrite = false; document.querySelectorAll("textarea, .acts button").forEach(t => t.disabled = true); status("You can read these notes but not write them."); }
+  } catch {}
+  try { assets = window.claude ? await window.claude.use("assets") : null; } catch { assets = null; }
+  if (assets && canWrite) document.querySelectorAll(".att").forEach(b => b.hidden = false);
+  try { comments = window.claude ? await window.claude.use("comments") : null; } catch { comments = null; }
+})();
+</script>
+</body>
+</html>

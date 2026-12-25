@@ -1,0 +1,56 @@
+<!doctype html><meta charset="utf-8"><base href="../build_r5/c5/proj/"><title>ep-004 thumbnails: open with #a, #b or #c</title>
+<link rel="stylesheet" href="assets/kit/kit.css">
+<style>body{margin:0}#root{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;font-family:Newsreader,serif}
+.t{position:absolute;font:800 250px/0.9 Newsreader,serif;letter-spacing:-.02em;color:#F4ECD8;text-shadow:0 8px 0 rgba(0,0,0,.28);white-space:nowrap}
+.t b{color:#F2B63C;font-weight:800}
+.l{position:absolute;font:800 150px/1 Newsreader,serif;padding:34px 50px 28px;background:#F1E8D2;color:#242018;transform:rotate(-2deg);box-shadow:0 8px 14px rgba(0,0,0,.35)}
+.r{background:#C03F27;color:#fff}</style>
+<div id="root" data-composition-id="t"></div>
+<script src="assets/vendor/gsap.min.js"></script><script src="assets/vendor/d3-array.min.js"></script><script src="assets/vendor/d3-geo.min.js"></script>
+<script src="assets/vendor/topojson-client.min.js"></script><script src="assets/vendor/land-110m.js"></script><script src="assets/vendor/land-50m.js"></script>
+<script src="assets/vendor/land-channel.js"></script><script src="assets/kit/kit.js"></script><script src="assets/c1/icons.js"></script><script src="assets/c1/signal.js"></script>
+<script src="assets/c2/c2.js"></script><script src="assets/c2/cutaway.js"></script><script src="assets/v4/sizes.js"></script><script src="assets/v4/v4.js"></script>
+<script src="assets/v4/gear.js"></script><script src="assets/v4/ocean.js"></script><script src="assets/v4/fx.js"></script><script src="assets/v4/town.js"></script>
+<script src="assets/v4/space.js"></script><script src="assets/v4/cables.js"></script>
+<script>
+const v=location.hash.slice(1)||"a", root=document.getElementById("root"), {S,C,f2}=V4;
+const st=Kit.stage(root,{theme:"navy",chrome:false,tabs:false}), paper=c=>Kit.paperFill(st.svg,c), lift=Kit.filter(st.svg,"lift");
+const T=(h,css,c)=>{const e=document.createElement("div");e.className=c||"t";e.style.cssText=css;e.innerHTML=h;root.appendChild(e)};
+const rect=(p,x,y,w,h,c)=>S("rect",{x,y,width:w,height:h,fill:paper(c)},p);
+// the cable of today, cut open, light coming out of its glass threads (the picture of chapter 4, with thicker threads for a small screen)
+const cable=(p,x,y,s,r)=>{const G=S("g",{transform:`translate(${x},${y}) rotate(${r}) scale(${s})`},p),g0=V4.glow(G,"teal",470);g0.at(700,0,.62,1);
+ for(let i=0;i<7;i++){const u=i-3,P=V4.path(V4.curve([[430,u*8],[520,u*16],[650,u*46],[790,u*82],[930-13*u*u,u*106]],14));V4.wire(G,P,[["#5F918D",24],["#EAF5F2",16]]).draw(0,P.L);V4.flow(G,P,{color:"#4FD0BD",r:7,gap:86,dash:46,halo:.5}).paint(i*31,0,P.L);const e=P.at(1);V4.glow(G,"teal",112).at(e[0],e[1],1,1);V4.glow(G,"white",40).at(e[0],e[1],1,1)}
+ const c=CableCutaway(st,{parent:G,x:0,y:0,scale:1,variant:"today",x0:-1700,steps:{armour:0,coat:230,copper:350,glass:455}});c.layers.glass.lights.setAttribute("opacity",1);return G};
+// the whole satellite, centred on x, y; h is its height
+const sat=(p,x,y,h,r)=>V4.pic(p,"starlink",{h,ax:.5,ay:.5}).at(x,y,{r,o:1});
+if(v==="a"){
+ const g=S("g",null,st.top);rect(g,-20,-20,1960,1120,"#264459");
+ V4.deep(g,{x0:-40,x1:1960,y:-40,to:1300,at:[0,250,470,690],colors:["#264459","#1E384C","#182D40","#132536"]}).paint(1);
+ V4.stars(g,"th4",70,[20,40,1900,760],"#9CC9D2")(1);V4.strip(g,"seafloor",{w:1300,x:400,y:1120-731,tiles:[-1,0,1]});
+ cable(st.top,560,800,1.22,-9);
+ T("This is the<br><b>internet.</b>","left:80px;top:62px;font-size:236px");
+}
+if(v==="b"){
+ const half=(x,c,draw)=>{const id="k"+x,d=S("defs",null,st.top);S("circle",{cx:x,cy:450,r:404},S("clipPath",{id},d));S("circle",{cx:x,cy:450,r:416,fill:paper("#F4EFE2"),filter:lift},st.top);
+  const g=S("g",{"clip-path":`url(#${id})`},st.top);rect(g,x-420,30,840,840,c);draw(g)};
+ half(480,"#F3E3B8",g=>{SPACE.sheets(st,g,[["#E8E6CF",620,.4],["#D3E0D8",470,1.6],["#BCD3D6",300,2.9]],{x0:40,x1:920,top:-60});S("circle",{cx:690,cy:250,r:104,fill:paper("#F3C262")},g);
+  V4.clouds(g,[[1,60,560,330,0],[4,640,470,240,0]])(0);const b=V4.bird(g,{w:560});b.paint({x:476,y:500,s:1.02,r:-6,p:.06,note:true,o:1})});
+ half(1440,"#24425A",g=>{SPACE.sheets(st,g,[["#1C3449",690,.7],["#162A3C",520,2.1],["#112231",310,3.3],["#0D1A27",120,4.4]],{x0:1000,x1:1880,top:-60});V4.stars(g,"thb",120,[1030,40,1850,840])(1);SPACE.bigStars(g,"thb2",10,[1060,70,1820,800])(1);
+  V4.glow(g,"teal",300).at(1420,560,.5,1);sat(g,1440,452,640,-14)});
+ T("1850","left:270px;top:806px","l");T("Today","left:1200px;top:806px","l r");
+}
+if(v==="c"){
+ const g=S("g",null,st.top);rect(g,-20,-20,1960,1120,"#1C3449");SPACE.sheets(st,g,[["#1C3449",560,.7],["#162A3C",400,2.1],["#112231",220,3.3],["#0D1A27",60,4.4]],{x0:-20,x1:1940,top:-60});
+ V4.stars(g,"thc",150,[0,20,1920,600])(1);SPACE.bigStars(g,"thc2",12,[900,40,1880,560])(1);
+ sat(g,1500,336,520,-14);
+ const X=S("g",{transform:"translate(1500,338)"},g);[42,-42].forEach(r=>S("rect",{x:-380,y:-29,width:760,height:58,rx:5,fill:paper("#C03F27"),filter:lift,transform:`rotate(${r})`},X));
+ V4.sea(g,{x0:-40,x1:1960,y:690,rows:2,wl:170,amp:11,to:900,colors:["#6E9BAE","#4C7C95"]}).paint(1);V4.deep(g,{x0:-40,x1:1960,y:760,to:1300,at:[0,90,180],colors:["#3B647D","#2A4A62","#1D364B"]}).paint(1);
+ V4.strip(g,"seafloor",{w:1000,x:0,y:1150-563,tiles:[-1,0,1]});
+ const P=V4.path(V4.curve([[-60,948],[300,972],[760,986],[1200,972],[1600,986],[1990,948]],16));V4.glow(g,"teal",10);
+ for(let x=.055;x<1;x+=.127){const e=P.at(x);V4.glow(g,"teal",150).at(e[0],e[1],.85,1)}
+ V4.wire(g,P,[["#0E1822",74],["#7F868B",60],["#A9AFB2",34,.8],["#C9CDCF",10,.9]]).draw(0,P.L);for(let q=0;q<P.L;q+=17){const a=P.atL(q),b=P.atL(Math.min(P.L,q+1)),n=Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI;S("path",{d:"M-5,-28 Q3,0 -5,28",stroke:"#5E656B","stroke-width":3.4,fill:"none",transform:`translate(${f2(a[0])},${f2(a[1])}) rotate(${f2(n)})`},g)}
+ for(let x=.055;x<1;x+=.127){const e=P.at(x);V4.glow(g,"teal",74).at(e[0],e[1],1,1);V4.glow(g,"white",30).at(e[0],e[1],1,1)}
+ T("It’s not<br><b>up there.</b>","left:80px;top:80px;font-size:236px");
+}
+document.fonts.ready.then(()=>Promise.all([...document.querySelectorAll("image")].map(i=>i.decode?i.decode().catch(()=>{}):0))).then(()=>window.ready=true);
+</script>

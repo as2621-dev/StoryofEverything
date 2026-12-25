@@ -1,0 +1,706 @@
+[
+ {
+  "id": "v5-0-1",
+  "ch": "0",
+  "start": 0.0,
+  "kind": "A pigeon flies over Brussels and races a steam train to Aachen",
+  "line": "In 1850, the fastest way to get news from Brussels to the German city of Aachen was a pigeon. The train took about eight hours. The bird took about two.",
+  "end": 12.3
+ },
+ {
+  "id": "v5-0-2",
+  "ch": "0",
+  "start": 12.3,
+  "kind": "Time slows down: one wingbeat, and a message is already in Auckland",
+  "line": "Today, a message can reach the other side of the planet in the time it takes that bird to beat its wings once.",
+  "end": 20.1
+ },
+ {
+  "id": "v5-0-3",
+  "ch": "0",
+  "start": 20.1,
+  "kind": "Poles, wires and the first sea cable come up under the same bird",
+  "line": "In between, we strung wires across the land, laid cables under the sea,",
+  "end": 24.95
+ },
+ {
+  "id": "v5-0-4",
+  "ch": "0",
+  "start": 24.95,
+  "kind": "The bird climbs into space and its wings turn into solar panels",
+  "line": "and filled the sky with satellites. So it is easy to think that everything we send now goes up.",
+  "end": 31.11
+ },
+ {
+  "id": "v5-0-5",
+  "ch": "0",
+  "start": 31.11,
+  "kind": "The beams go out and the camera falls to the sea floor: more than 99%",
+  "line": "It does not. More than ninety-nine percent of the data that crosses between continents runs along the bottom of the sea,",
+  "end": 38.7
+ },
+ {
+  "id": "v5-0-6",
+  "ch": "0",
+  "start": 38.7,
+  "kind": "The cut cable next to a garden hose",
+  "line": "in cables about as thick as a garden hose.",
+  "end": 42.1
+ },
+ {
+  "id": "v5-0-7",
+  "ch": "0",
+  "start": 42.1,
+  "kind": "1850 and today, side by side",
+  "line": "So how did we get from a bird to that?",
+  "end": 46.06
+ },
+ {
+  "id": "v5-0-8",
+  "ch": "0",
+  "start": 46.06,
+  "kind": "The Earth in its shell of satellites, then the question",
+  "line": "And with more than eleven thousand Starlink satellites over our heads, why do we still need a wire under the sea?",
+  "end": 53.3
+ },
+ {
+  "id": "v5-0-9",
+  "ch": "0",
+  "start": 53.3,
+  "kind": "Five covered cards; each one opens on its word",
+  "line": "The story has five chapters. The pigeon. The telegraph. The cable. The glass. And the satellite.",
+  "end": 63.167
+ },
+ {
+  "id": "v5-1-1",
+  "ch": "1",
+  "start": 63.167,
+  "kind": "Card 1 opens to the full picture",
+  "line": "Chapter one, the pigeon.",
+  "end": 67.07
+ },
+ {
+  "id": "v5-1-2",
+  "ch": "1",
+  "start": 67.07,
+  "kind": "Reuter in Aachen, first with the news",
+  "line": "In 1850, Julius Reuter sold news in Aachen, and he wanted to be first with it.",
+  "end": 73.42
+ },
+ {
+  "id": "v5-1-3",
+  "ch": "1",
+  "start": 73.42,
+  "kind": "The map: Brussels and Aachen, 75 miles apart, and no wire yet",
+  "line": "The stock prices he needed were in Brussels, about seventy-five miles away.",
+  "end": 77.85
+ },
+ {
+  "id": "v5-1-4",
+  "ch": "1",
+  "start": 77.85,
+  "kind": "45 birds come out of the pigeon house",
+  "line": "So he hired forty-five pigeons.",
+  "end": 79.87
+ },
+ {
+  "id": "v5-1-5",
+  "ch": "1",
+  "start": 79.87,
+  "kind": "The whole trip from the side; the basket goes back by train",
+  "line": "A homing pigeon flies only one way: home. So the birds lived in Aachen. Each day, they rode the train to Brussels in a basket.",
+  "end": 89.76
+ },
+ {
+  "id": "v5-1-6",
+  "ch": "1",
+  "start": 89.76,
+  "kind": "The note is tied on and the bird flies home",
+  "line": "There, someone tied a note with the stock prices to a bird and let it go, and the bird flew home.",
+  "end": 95.87
+ },
+ {
+  "id": "v5-1-7",
+  "ch": "1",
+  "start": 95.87,
+  "kind": "One bird, and the world changes behind it: note, night, one way, ocean",
+  "line": "It worked. But a pigeon could carry only a small note. It flew only by day, and only in one direction. And no pigeon could cross an ocean.",
+  "end": 105.57
+ },
+ {
+  "id": "v5-1-8",
+  "ch": "1",
+  "start": 105.57,
+  "kind": "Only now the telegraph: two lines and the gap between them",
+  "line": "Meanwhile, the telegraph was getting closer. One wire already ran from Paris to Brussels, and another one ran from Aachen to Berlin. Only the stretch between Brussels and Aachen was missing.",
+  "end": 117.05
+ },
+ {
+  "id": "v5-1-9",
+  "ch": "1",
+  "start": 117.05,
+  "kind": "The poles close the gap and the pigeons sit down on the wire",
+  "line": "By the spring of 1851, the wire had closed the gap, and the pigeons were out of work. How does a wire beat a bird?",
+  "end": 126.733
+ },
+ {
+  "id": "v5-2-1",
+  "ch": "2",
+  "start": 126.733,
+  "kind": "Card 2 opens to the full picture",
+  "line": "Chapter two, the telegraph.",
+  "end": 130.73
+ },
+ {
+  "id": "v5-2-2",
+  "ch": "2",
+  "start": 130.73,
+  "kind": "A real message first: Morse, Washington to Baltimore, against a pigeon",
+  "line": "Six years before Reuter's pigeons, in May 1844, Samuel Morse sent four words from Washington to Baltimore, about forty miles away: What hath God wrought. A pigeon would have needed about an hour. The words arrived as fast as he could tap them.",
+  "end": 147.33
+ },
+ {
+  "id": "v5-2-3",
+  "ch": "2",
+  "start": 147.33,
+  "kind": "Now how it works: battery, switch and a long wire",
+  "line": "So how do you send a word down a wire? You need a battery, a switch and a very long wire. Press the switch, and electricity runs down the wire. Let go, and it stops.",
+  "end": 161.83
+ },
+ {
+  "id": "v5-2-4",
+  "ch": "2",
+  "start": 161.83,
+  "kind": "The far end: coil, iron, arm, paper strip, spring",
+  "line": "At the far end, the wire is wound around a piece of iron. When the electricity arrives, the iron turns into a magnet. It pulls down a metal arm, and the arm presses a mark into a moving strip of paper. When the electricity stops, a spring pulls the arm back up.",
+  "end": 180.48
+ },
+ {
+  "id": "v5-2-5",
+  "ch": "2",
+  "start": 180.48,
+  "kind": "A dot, a dash, then the letters",
+  "line": "A short press makes a dot. A long press makes a dash. Every letter has its own pattern.",
+  "end": 188.43
+ },
+ {
+  "id": "v5-2-6",
+  "ch": "2",
+  "start": 188.43,
+  "kind": "The current fades along the poles; a relay hut",
+  "line": "But the longer the wire, the weaker the electricity gets. So every so often along the line, there was a relay:",
+  "end": 196.23
+ },
+ {
+  "id": "v5-2-7",
+  "ch": "2",
+  "start": 196.23,
+  "kind": "Inside the hut: the weak current closes the switch for a strong one",
+  "line": "another magnet, another switch and a fresh battery. The weak current only had to work the magnet. The magnet closed the switch, and a strong new current ran on down the next wire.",
+  "end": 208.61
+ },
+ {
+  "id": "v5-2-8",
+  "ch": "2",
+  "start": 208.61,
+  "kind": "Hut after hut across the country",
+  "line": "Relay after relay, a message could cross a whole country.",
+  "end": 213.13
+ },
+ {
+  "id": "v5-2-9",
+  "ch": "2",
+  "start": 213.13,
+  "kind": "The bare wire goes into the sea and leaks",
+  "line": "Until it came to the sea. Salt water carries electricity, so a bare wire in the sea leaks.",
+  "end": 220.45
+ },
+ {
+  "id": "v5-2-10",
+  "ch": "2",
+  "start": 220.45,
+  "kind": "Ten days by steamer, and the question",
+  "line": "News still crossed the Atlantic by ship, and that took about ten days. So how do you take a wire across an ocean?",
+  "end": 229.633
+ },
+ {
+  "id": "v5-3-1",
+  "ch": "3",
+  "start": 229.633,
+  "kind": "Card 3 opens to the full picture",
+  "line": "Chapter three, the cable.",
+  "end": 233.63
+ },
+ {
+  "id": "v5-3-2",
+  "ch": "3",
+  "start": 233.63,
+  "kind": "The leaking wire needs a coat; the map flies to Southeast Asia",
+  "line": "The wire needed a coat. The answer came from a tree in Southeast Asia.",
+  "end": 238.89
+ },
+ {
+  "id": "v5-3-3",
+  "ch": "3",
+  "start": 238.89,
+  "kind": "Sap runs down the tree and dries into gum",
+  "line": "Its sap dries into a gum called gutta-percha.",
+  "end": 242.52
+ },
+ {
+  "id": "v5-3-4",
+  "ch": "3",
+  "start": 242.52,
+  "kind": "Soft in hot water, hard again when cold",
+  "line": "In hot water, it goes as soft as clay. When it cools, it sets hard again,",
+  "end": 248.25
+ },
+ {
+  "id": "v5-3-5",
+  "ch": "3",
+  "start": 248.25,
+  "kind": "It does not rot in the sea; the forest comes down for it",
+  "line": "and sea water does not rot it. Tens of thousands of trees were cut down for it.",
+  "end": 253.93
+ },
+ {
+  "id": "v5-3-6",
+  "ch": "3",
+  "start": 253.93,
+  "kind": "The press puts the gum around the wire: one smooth, even coat",
+  "line": "In 1847, in Berlin, a machine pressed the warm gum around a copper wire in one smooth coat.",
+  "end": 261.27
+ },
+ {
+  "id": "v5-3-7",
+  "ch": "3",
+  "start": 261.27,
+  "kind": "The finished cable, the English Channel, and Reuter in London",
+  "line": "Four years later, a cable made that way, wrapped in iron, was laid under the English Channel, and it worked. Reuter moved to London, and his stock prices went under the sea.",
+  "end": 272.43
+ },
+ {
+  "id": "v5-3-8",
+  "ch": "3",
+  "start": 272.43,
+  "kind": "The problem: 20 miles worked, but the Atlantic is 2,000",
+  "line": "That worked for the Channel, which is only about twenty miles wide. But the Atlantic is about two thousand.",
+  "end": 279.09
+ },
+ {
+  "id": "v5-3-9",
+  "ch": "3",
+  "start": 279.09,
+  "kind": "The problem, drawn: 2,000 miles of cable on one drum, and one ship",
+  "line": "How do you lay a cable that long?",
+  "end": 282.38
+ },
+ {
+  "id": "v5-3-10",
+  "ch": "3",
+  "start": 282.38,
+  "kind": "The plan of 1858 on the map",
+  "line": "In 1858, two warships sailed out, each one carrying half of a cable. The plan was to meet in the middle of the ocean, join the two halves, and sail apart, letting the cable down behind them.",
+  "end": 297.16
+ },
+ {
+  "id": "v5-3-11",
+  "ch": "3",
+  "start": 297.16,
+  "kind": "The storm, then the cable breaks three times",
+  "line": "First they ran into a storm. Then the cable broke, three times.",
+  "end": 303.18
+ },
+ {
+  "id": "v5-3-12",
+  "ch": "3",
+  "start": 303.18,
+  "kind": "Joined once more, and it holds from shore to shore",
+  "line": "At the end of July, they joined it once more, and this time it held, all the way from Ireland to Newfoundland.",
+  "end": 311.03
+ },
+ {
+  "id": "v5-3-13",
+  "ch": "3",
+  "start": 311.03,
+  "kind": "The Queen's 98 words, 16 hours",
+  "line": "On the sixteenth of August, Queen Victoria sent a message to the American president. It was ninety-eight words long, and it took sixteen hours to get across. That is about ten minutes a word. But by ship, it would have taken ten days.",
+  "end": 328.33
+ },
+ {
+  "id": "v5-3-14",
+  "ch": "3",
+  "start": 328.33,
+  "kind": "So excited that they almost burn down City Hall",
+  "line": "In New York, people were so excited that they almost burned down City Hall. Their fireworks set the roof on fire, and the wooden statue of Justice fell through into the hall below.",
+  "end": 340.33
+ },
+ {
+  "id": "v5-3-15",
+  "ch": "3",
+  "start": 340.33,
+  "kind": "The parade above, the dying signal below",
+  "line": "On the first of September, the city held a big parade for the cable. Those same days, its signals were fading. Within weeks, the line was dead.",
+  "end": 352.667
+ },
+ {
+  "id": "v5-4-1",
+  "ch": "4",
+  "start": 352.667,
+  "kind": "The 1858 cable cut open: every layer round the same centre",
+  "line": "To see what went wrong, cut the cable open. In the middle is copper, to carry the current. Around the copper is the gum, to keep the current in. Around the gum is tarred hemp, and around that, iron wire, to keep the cable from snapping.",
+  "end": 370.77
+ },
+ {
+  "id": "v5-4-2",
+  "ch": "4",
+  "start": 370.77,
+  "kind": "The gum went soft in the sun",
+  "line": "The first problem was the gum. The cable had waited for months before it was laid, some of it out in the summer sun. In places, the gum had gone soft.",
+  "end": 381.47
+ },
+ {
+  "id": "v5-4-3",
+  "ch": "4",
+  "start": 381.47,
+  "kind": "2,000 miles with no relay",
+  "line": "The second problem was the distance. On land, a relay makes the signal strong again. Under the sea, there was no relay.",
+  "end": 390.56
+ },
+ {
+  "id": "v5-4-4",
+  "ch": "4",
+  "start": 390.56,
+  "kind": "A long hose fills slowly: a sharp tap comes out as a slow swell",
+  "line": "And a very long cable fills up with electricity slowly, like a long hose fills with water. So a sharp tap in Ireland came out in Newfoundland as a slow, weak swell.",
+  "end": 402.67
+ },
+ {
+  "id": "v5-4-5",
+  "ch": "4",
+  "start": 402.67,
+  "kind": "Whitehouse pushes harder",
+  "line": "Wildman Whitehouse, the cable company's electrician, had an answer: push harder, with up to about two thousand volts.",
+  "end": 411.79
+ },
+ {
+  "id": "v5-4-6",
+  "ch": "4",
+  "start": 411.79,
+  "kind": "And it breaks: the current bursts through the soft gum",
+  "line": "But he was pushing on gum that was already weak. Somewhere on the sea floor, it gave way, and the current leaked into the sea.",
+  "end": 420.77
+ },
+ {
+  "id": "v5-4-7",
+  "ch": "4",
+  "start": 420.77,
+  "kind": "Seven empty years, and the news of Lincoln by ship",
+  "line": "It was seven years before anyone tried the Atlantic again. When Abraham Lincoln was shot, in April 1865, the news still took twelve days to reach London.",
+  "end": 431.87
+ },
+ {
+  "id": "v5-4-8",
+  "ch": "4",
+  "start": 431.87,
+  "kind": "The Great Eastern sets out, and the cable snaps",
+  "line": "That summer, the biggest ship in the world set out, the Great Eastern. She could carry the whole cable by herself. Two days short of Newfoundland, the cable snapped, and the end sank in water two miles deep.",
+  "end": 447.27
+ },
+ {
+  "id": "v5-4-9",
+  "ch": "4",
+  "start": 447.27,
+  "kind": "1866: a new cable, then a hook on a two-mile rope",
+  "line": "In 1866, she came back and laid another one, and this one worked. But the crew was not done. They went back for the cable they had lost. They let down a hook on a rope two miles long, dragged it across the sea floor, and caught it.",
+  "end": 465.97
+ },
+ {
+  "id": "v5-4-10",
+  "ch": "4",
+  "start": 465.97,
+  "kind": "Two cables across the Atlantic",
+  "line": "They joined it to new cable and took it the rest of the way. Now there were two cables across the Atlantic.",
+  "end": 473.27
+ },
+ {
+  "id": "v5-4-11",
+  "ch": "4",
+  "start": 473.27,
+  "kind": "Nobody pushes; Thomson listens better, with a tiny mirror",
+  "line": "And this time, nobody pushed harder. A scientist named William Thomson had a way to listen better. He hung a tiny mirror on a thread, with a magnet on its back. Even a very weak current could turn it, and a spot of light swung across a scale.",
+  "end": 491.87
+ },
+ {
+  "id": "v5-4-12",
+  "ch": "4",
+  "start": 491.87,
+  "kind": "The Queen's message in 12 minutes",
+  "line": "Now the Queen's message would have taken about twelve minutes.",
+  "end": 495.51
+ },
+ {
+  "id": "v5-4-13",
+  "ch": "4",
+  "start": 495.51,
+  "kind": "One message at a time, and a crowd of messages behind it",
+  "line": "But it was still one message at a time. How do you send a million at once?",
+  "end": 502.467
+ },
+ {
+  "id": "v5-5-1",
+  "ch": "5",
+  "start": 502.467,
+  "kind": "Card 4 opens to the full picture",
+  "line": "Chapter four, the glass.",
+  "end": 507.07
+ },
+ {
+  "id": "v5-5-2",
+  "ch": "5",
+  "start": 507.07,
+  "kind": "Dots, then voices, on the electric cable",
+  "line": "For more than a hundred years, the cables carried electricity: first dots and dashes, then voices.",
+  "end": 515.89
+ },
+ {
+  "id": "v5-5-3",
+  "ch": "5",
+  "start": 515.89,
+  "kind": "Charles Kao tries light and glass",
+  "line": "Then, in the 1960s, an engineer named Charles Kao was experimenting with light and glass.",
+  "end": 524.07
+ },
+ {
+  "id": "v5-5-4",
+  "ch": "5",
+  "start": 524.07,
+  "kind": "The light fades in dirty glass; he takes the dirt out",
+  "line": "In the glass they had then, light faded out after about sixty-five feet. But Kao found that the glass was not to blame. The dirt in it was.",
+  "end": 534.97
+ },
+ {
+  "id": "v5-5-5",
+  "ch": "5",
+  "start": 534.97,
+  "kind": "In very clear glass, the light just keeps going",
+  "line": "Shine a light into very clear glass, and it just keeps going, for sixty miles.",
+  "end": 541.07
+ },
+ {
+  "id": "v5-5-6",
+  "ch": "5",
+  "start": 541.07,
+  "kind": "Inside the thread: the light bounces along",
+  "line": "Take a long, thin thread of that glass. Light goes in at one end. It hits the side at such a low angle that it bounces back in, again and again, all the way to the far end.",
+  "end": 554.31
+ },
+ {
+  "id": "v5-5-7",
+  "ch": "5",
+  "start": 554.31,
+  "kind": "The old cable against the thread: a slow swell, and a flash",
+  "line": "In the old cable, a sharp tap became a slow swell. A flash of light stays a flash, and it crosses the ocean at the speed of light.",
+  "end": 564.27
+ },
+ {
+  "id": "v5-5-8",
+  "ch": "5",
+  "start": 564.27,
+  "kind": "Kao goes from one glass factory to the next",
+  "line": "Kao was so excited that he went from one glass factory to the next to tell people about it. In 1970, the first thread that clear was made.",
+  "end": 573.97
+ },
+ {
+  "id": "v5-5-9",
+  "ch": "5",
+  "start": 573.97,
+  "kind": "How it is made: a rod of glass is pulled into a thread",
+  "line": "To make the thread, a rod of very pure glass is heated until it goes soft, and pulled out as thin as a hair. One rod makes many miles of it.",
+  "end": 585.17
+ },
+ {
+  "id": "v5-5-10",
+  "ch": "5",
+  "start": 585.17,
+  "kind": "The thread becomes a cable; 40,000 calls at once",
+  "line": "With that, they could build a cable. In 1988, the first glass cable crossed the Atlantic. It could carry about forty thousand phone calls at once.",
+  "end": 597.17
+ },
+ {
+  "id": "v5-5-11",
+  "ch": "5",
+  "start": 597.17,
+  "kind": "Morse's dots, then flashes too fast to see",
+  "line": "The message is still on and off, like Morse's dots and dashes. But now it flashes billions of times a second.",
+  "end": 605.67
+ },
+ {
+  "id": "v5-5-12",
+  "ch": "5",
+  "start": 605.67,
+  "kind": "The relays are on the sea floor now",
+  "line": "The relays are on the sea floor now. About every forty or fifty miles, an amplifier makes the light bright again.",
+  "end": 613.37
+ },
+ {
+  "id": "v5-5-13",
+  "ch": "5",
+  "start": 613.37,
+  "kind": "1858 and today, end to end: the same three jobs",
+  "line": "Cut a modern cable open, and it is the same idea as in 1858: a thread to carry the signal, a coat to keep the sea out, and steel to keep it from snapping.",
+  "end": 626.12
+ },
+ {
+  "id": "v5-5-14",
+  "ch": "5",
+  "start": 626.12,
+  "kind": "The world's 600 cables draw themselves",
+  "line": "There are about six hundred cables on the sea floor today.",
+  "end": 630.57
+ },
+ {
+  "id": "v5-5-15",
+  "ch": "5",
+  "start": 630.57,
+  "kind": "Tonga hangs on one cable",
+  "line": "Cables still break. The islands of Tonga, in the Pacific, had one cable to the rest of the world.",
+  "end": 637.96
+ },
+ {
+  "id": "v5-5-16",
+  "ch": "5",
+  "start": 637.96,
+  "kind": "The volcano tears it apart and the islands go dark",
+  "line": "In January 2022, a volcano blew up under the sea and tore it apart. About a hundred thousand people were cut off.",
+  "end": 647.07
+ },
+ {
+  "id": "v5-5-17",
+  "ch": "5",
+  "start": 647.07,
+  "kind": "The same hook as in 1866",
+  "line": "A ship had to sail out, let down a hook and pull up the broken ends, just like in 1866. The crew put in about fifty-seven miles of new cable. It took thirty-eight days.",
+  "end": 660.27
+ },
+ {
+  "id": "v5-5-18",
+  "ch": "5",
+  "start": 660.27,
+  "kind": "A dish, and the only way out",
+  "line": "Until then, there was only one way to get a message out: up.",
+  "end": 667.2
+ },
+ {
+  "id": "v5-6-1",
+  "ch": "6",
+  "start": 667.2,
+  "kind": "Card 5 opens to the full picture",
+  "line": "Chapter five, the satellite.",
+  "end": 671.4
+ },
+ {
+  "id": "v5-6-2",
+  "ch": "6",
+  "start": 671.4,
+  "kind": "The relay hut goes up into the sky and becomes a satellite",
+  "line": "A satellite is a relay in the sky. It catches a radio signal from the ground and sends it down again somewhere else.",
+  "end": 679.6
+ },
+ {
+  "id": "v5-6-3",
+  "ch": "6",
+  "start": 679.6,
+  "kind": "Straight to the low satellites: Starlink, 300 miles up",
+  "line": "SpaceX's Starlink satellites fly low, about three hundred miles up.",
+  "end": 684.86
+ },
+ {
+  "id": "v5-6-4",
+  "ch": "6",
+  "start": 684.86,
+  "kind": "One after another across the sky",
+  "line": "Each one crosses your sky in a few minutes, so there has to be another one right behind it.",
+  "end": 690.26
+ },
+ {
+  "id": "v5-6-5",
+  "ch": "6",
+  "start": 690.26,
+  "kind": "2019: the first launch, by night",
+  "line": "The first ones went up in 2019.",
+  "end": 692.95
+ },
+ {
+  "id": "v5-6-6",
+  "ch": "6",
+  "start": 692.95,
+  "kind": "More than 11,000 of them, one dot each",
+  "line": "Now there are more than eleven thousand.",
+  "end": 695.5
+ },
+ {
+  "id": "v5-6-7",
+  "ch": "6",
+  "start": 695.5,
+  "kind": "Up by radio, and straight down to a station",
+  "line": "A dish on your roof sends your message up by radio. If there is a station on the ground nearby, the satellite sends it straight back down.",
+  "end": 704.5
+ },
+ {
+  "id": "v5-6-8",
+  "ch": "6",
+  "start": 704.5,
+  "kind": "No station: along by laser, from one satellite to the next",
+  "line": "If there is not, it passes the message to the next satellite with a laser. That one passes it to the next, and the next, until there is a station below.",
+  "end": 714.23
+ },
+ {
+  "id": "v5-6-9",
+  "ch": "6",
+  "start": 714.23,
+  "kind": "The station plugs into the glass cable, and the chapter stops there",
+  "line": "And that station is plugged into a glass cable.",
+  "end": 719.7
+ },
+ {
+  "id": "v5-7-1",
+  "ch": "7",
+  "start": 719.7,
+  "kind": "All the satellites together: 450",
+  "line": "So why do we still need a wire under the sea? In 2025, SpaceX said all its satellites together could carry about four hundred and fifty trillion bits a second.",
+  "end": 731.7
+ },
+ {
+  "id": "v5-7-2",
+  "ch": "7",
+  "start": 731.7,
+  "kind": "One new cable: 480. And about 600 cables",
+  "line": "One new cable, from America to Spain, is built to carry four hundred and eighty. SpaceX keeps adding more. But there are about six hundred cables.",
+  "end": 742.9
+ },
+ {
+  "id": "v5-7-3",
+  "ch": "7",
+  "start": 742.9,
+  "kind": "A ship, a plane, an island; the rest goes through the glass",
+  "line": "Satellites reach the places a cable cannot: a ship, a plane, an island whose cable has just snapped. Between continents, almost everything else goes through the glass.",
+  "end": 755.5
+ },
+ {
+  "id": "v5-7-4",
+  "ch": "7",
+  "start": 755.5,
+  "kind": "The Queen's message four times: ship, 1858, 1866, today",
+  "line": "By ship, the Queen's message would have taken ten days. The first cable took sixteen hours. The next one took twelve minutes. Now it takes a thirtieth of a second.",
+  "end": 767.8
+ },
+ {
+  "id": "v5-7-5",
+  "ch": "7",
+  "start": 767.8,
+  "kind": "The bird again, with the satellites above it, and the film ends",
+  "line": "In 1850, the fastest thing we had was a bird. The birds are still up there, and now the satellites are up there with them.",
+  "end": 782.5
+ }
+]

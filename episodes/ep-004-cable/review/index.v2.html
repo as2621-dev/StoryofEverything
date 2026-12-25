@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Cable, cut v2 review</title>
+<meta name="claude:search" content="Clip-by-clip review page for an animated video, The Cable, cut v2. Each of the 43 shots plays on the left with its script line; on the right is a note box with file attachments and a Send to Claude button. Also called a video review page or cutting list.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an editor's cutting list. Each shot is a row: clip on the left, a large note pad on the right. */
+:root {
+  --bg: #eceeed; --panel: #f8f9f8; --ink: #17191a; --muted: #5d6366; --line: #cfd4d3;
+  --red: #b3261e; --red-soft: #f6dcd9; --ok: #2f6b3f; --ok-soft: #dcebdf;
+  --f-head: "Archivo Narrow", "Arial Narrow", system-ui, sans-serif;
+  --f-text: "Source Serif 4", Georgia, serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-head); }
+.wrap { max-width: 1320px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 80px; }
+header.top { display: grid; gap: 10px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
+h1 { font-size: clamp(26px, 4vw, 40px); margin: 0; letter-spacing: .01em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--red); }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; color: var(--muted); font-size: 15px; }
+.meta a { color: var(--red); font-weight: 700; }
+.tools { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding-block: 12px; border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.count { font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.count b { color: var(--red); font-weight: 500; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: 600 14px var(--f-head); padding: 6px 12px; background: var(--panel); color: var(--ink); border: 0; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+label.chk { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; cursor: pointer; }
+.status { margin-left: auto; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.status.bad { color: var(--red); }
+h2.sec { font-size: 20px; margin: 34px 0 6px; display: flex; gap: 10px; align-items: baseline; }
+h2.sec span { font-family: var(--f-mono); font-size: 13px; color: var(--red); font-weight: 500; }
+.shot { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding: 18px 0;
+  border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+.shot.playing .clip video { outline: 3px solid var(--red); outline-offset: 2px; }
+.clip { display: grid; gap: 8px; min-width: 0; }
+.clip video { width: 100%; max-width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; }
+.tag { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.tag .id { color: var(--ink); font-weight: 500; font-size: 15px; }
+.tag .tc { color: var(--red); }
+.line { font-family: var(--f-text); font-size: 16px; line-height: 1.5; margin: 0; max-width: 65ch; }
+.note { display: grid; gap: 8px; align-content: start; min-width: 0; }
+textarea { width: 100%; box-sizing: border-box; min-height: 190px; resize: vertical; padding: 12px 14px;
+  font: 16px/1.5 var(--f-text); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: transparent; }
+textarea:disabled { opacity: .6; }
+.foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.pill { padding: 2px 8px; border-radius: 99px; font-weight: 500; }
+.pill.open { background: var(--red-soft); color: var(--red); }
+.pill.done { background: var(--ok-soft); color: var(--ok); }
+.reply { font-family: var(--f-text); font-size: 15px; line-height: 1.45; background: var(--ok-soft); color: var(--ink);
+  border-radius: 6px; padding: 8px 12px; margin: 0; }
+.reply b { font-family: var(--f-head); color: var(--ok); }
+.mic { font: 600 13px var(--f-head); padding: 5px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.mic.rec { background: var(--red); color: #fff; border-color: var(--red); }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.acts button { font: 600 14px var(--f-head); min-height: 40px; padding: 6px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.acts .send { background: var(--red); color: #fff; border-color: var(--red); }
+.acts button:disabled { opacity: .5; cursor: default; }
+.acts .sent { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.files { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.files li { display: flex; gap: 10px; align-items: center; font-family: var(--f-mono); font-size: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; min-width: 0; }
+.files img, .files video { width: 72px; height: 48px; object-fit: cover; border-radius: 3px; background: #000; flex: none; }
+.files a { color: var(--ink); overflow-wrap: anywhere; flex: 1; }
+.files .x { font: 600 12px var(--f-head); border: 0; background: none; color: var(--red); cursor: pointer; padding: 4px 6px; }
+.pill.working { background: #fdf0c8; color: #7a5600; }
+.pv { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; outline: 3px solid var(--ok); outline-offset: 2px; }
+.partial { font-family: var(--f-mono); font-size: 12px; color: var(--muted); margin: 0; }
+.hist { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.hist summary { cursor: pointer; padding: 4px 0; list-style: none; }
+.hist summary::-webkit-details-marker { display: none; }
+.hist summary::before { content: "▸ "; }
+.hist[open] summary::before { content: "▾ "; }
+.hist .h { display: grid; gap: 4px; padding: 8px 0 4px; border-top: 1px dashed var(--line); }
+.hist .q { font-family: var(--f-text); font-size: 15px; line-height: 1.45; margin: 0; color: var(--ink); }
+.hist .q b, .hist .reply b { font-family: var(--f-head); font-weight: 700; }
+.hist .reply { margin: 0; }
+button:focus-visible, a:focus-visible, video:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 760px) { .shot { grid-template-columns: minmax(0, 1fr); } textarea { min-height: 140px; } .status { margin-left: 0; width: 100%; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <h1 id="h1"></h1>
+    <div class="meta" id="meta"></div>
+  </header>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Show">
+      <button id="f-all" aria-pressed="true">All shots</button>
+      <button id="f-noted" aria-pressed="false">With notes</button>
+      <button id="f-open" aria-pressed="false">Open notes</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="auto" checked> Play next clip automatically</label>
+    <span class="count" id="count"></span>
+    <span class="status" id="status">Connecting to the notes store…</span>
+  </div>
+  <main id="list"></main>
+</div>
+
+<script>
+const DATA = {"title": "The Cable, cut v2", "drive": "https://drive.google.com/file/d/1FRb_vm79cG0dYeqPZWe4aIL3XSDHJY3Y/view", "total": 602.3, "shots": [{"id": "1a-1", "n": 1, "sec": "1a", "secTitle": "", "start": 0.0, "dur": 16.0, "kind": "Cream. DATE: TODAY. REASON: -1. A paper hand holds a paper phone. At \"your voice\", a small sound wave leaves the phone. At \"going up\", the w", "line": "Call someone on the other side of an ocean, and picture where your voice goes. Most of us see it going up: from the phone to a tower, from the tower to a satellite, and back down on the far side.", "clip": "v2b/clips/1a-1.mp4", "poster": "v2b/posters/1a-1.jpg"}, {"id": "1a-2", "n": 2, "sec": "1a", "secTitle": "", "start": 16.0, "dur": 15.1, "kind": "A red paper strike lands across the satellite path; the satellite lifts off. At \"for your phone\", the tower stays, the phone glows. At \"by r", "line": "That is not what happens. The tower is there for your phone. It catches your voice by radio, usually from a few miles away at most. Soon after that, your call is in a cable in the ground.", "clip": "v2b/clips/1a-2.mp4", "poster": "v2b/posters/1a-2.jpg"}, {"id": "1a-3", "n": 3, "sec": "1a", "secTitle": "", "start": 31.1, "dur": 16.52, "kind": "Close on the buried cable, cut open. The sound wave breaks into a stream of teal 1 and 0 tokens. At \"flashes of light\", each token snaps int", "line": "Your voice is now a stream of ones and zeros. Under the street, they become flashes of light in a thread of glass, about as thin as a hair. The light runs to the coast, and at the coast, it goes into the sea.", "clip": "v2b/clips/1a-3.mp4", "poster": "v2b/posters/1a-3.jpg"}, {"id": "1a-4", "n": 4, "sec": "1a", "secTitle": "", "start": 47.62, "dur": 13.01, "kind": "Navy. The cable lies on a dark sea floor; a cross-section pops beside it, with a garden hose cutout for scale: \"≈ 2 CM ACROSS\". At \"ninety-n", "line": "The cable on the sea floor is about as thick as a garden hose. More than ninety-nine percent of the data that crosses between continents travels this way.", "clip": "v2b/clips/1a-4.mp4", "poster": "v2b/posters/1a-4.jpg"}, {"id": "1b-1", "n": 5, "sec": "1b", "secTitle": "", "start": 60.63, "dur": 12.57, "kind": "Navy map of the North Atlantic. DATE: 1858. REASON: -1. All modern lines fade except one, which turns copper: Valentia, Ireland, to Newfound", "line": "The first cable across an ocean was laid in 1858, from Ireland to Newfoundland. It did not carry light. It carried pulses of electricity, along a copper wire.", "clip": "v2b/clips/1b-1.mp4", "poster": "v2b/posters/1b-1.jpg"}, {"id": "1b-2", "n": 6, "sec": "1b", "secTitle": "", "start": 73.2, "dur": 14.6, "kind": "DATE: 16 AUGUST 1858. Camera pushes in from the wide Atlantic to the Irish end (VALENTIA), the cable line running across the centre of frame", "line": "On the sixteenth of August, Queen Victoria sent a message to the American president. It was ninety-eight words long. It crossed one word at a time, and it took sixteen hours to get through.", "clip": "v2b/clips/1b-2.mp4", "poster": "v2b/posters/1b-2.jpg"}, {"id": "1b-3", "n": 7, "sec": "1b", "secTitle": "", "start": 87.8, "dur": 11.82, "kind": "Centre frame, two big paper counters side by side. Left, a paper steamship on a long dotted line: \"BY SHIP · ≈ 10 DAYS\", ten day-tiles stack", "line": "Sixteen hours sounds slow. But until that week, news crossed the Atlantic by ship, and it took about ten days. Now it took less than a day.", "clip": "v2b/clips/1b-3.mp4", "poster": "v2b/posters/1b-3.jpg"}, {"id": "1b-4", "n": 8, "sec": "1b", "secTitle": "", "start": 99.62, "dur": 15.08, "kind": "DATE: 17 AUGUST 1858. Night. Camera pushes in from a wide New York street (paper crowds, flags, parallax layers) to City Hall, centred. At \"", "line": "People went wild. In New York, the celebrations were so big that the fireworks over City Hall set the building on fire. Its roof burned, and the wooden statue of Justice on top fell through into the hall below.", "clip": "v2b/clips/1b-4.mp4", "poster": "v2b/posters/1b-4.jpg"}, {"id": "1b-5", "n": 9, "sec": "1b", "secTitle": "", "start": 114.7, "dur": 11.56, "kind": "DATE: 1 SEPTEMBER 1858. A long paper parade crosses the bottom of the frame: flags, a float with a coil of cable. Above it, the copper line ", "line": "On the first of September, the city held a parade for the cable. Those same days, its signals were fading. Within weeks, the line was dead.", "clip": "v2b/clips/1b-5.mp4", "poster": "v2b/posters/1b-5.jpg"}, {"id": "1b-6", "n": 10, "sec": "1b", "secTitle": "", "start": 126.26, "dur": 9.86, "kind": "Cream. A serif headline card: \"How did a wire that *died* become the thing that carries almost everything?\". At \"almost everything\", the dar", "line": "How does a wire that died within weeks become the thing that now carries almost everything we say to each other?", "clip": "v2b/clips/1b-6.mp4", "poster": "v2b/posters/1b-6.jpg"}, {"id": "2a-1", "n": 11, "sec": "2a", "secTitle": "", "start": 136.12, "dur": 30.56, "kind": "Cream. DATE: 1858. REASON: 0. A length of paper cable slides in and is cut open; the layers pull apart one by one on their words. At \"copper", "line": "To see what went wrong, cut the cable open. At its heart was copper wire, to carry the current. Around it was a coat of brown gum, to keep the current in. Outside that came tarred hemp and iron wire, to keep the cable from snapping.", "clip": "v2b/clips/2a-1.mp4", "poster": "v2b/posters/2a-1.jpg"}, {"id": "2a-2", "n": 12, "sec": "2a", "secTitle": "", "start": 166.68, "dur": 2.4, "kind": "Close on the gum layer. At \"in a hurry\", coils of cable stack up in a yard. At \"summer sun\", a paper sun comes up over the coils; the gum la", "line": "The gum was the weak point. The cable had been made in a hurry, and much of it sat waiting for months, some of it out in the summer sun. The sun softened the gum.", "clip": "v2b/clips/2a-2.mp4", "poster": "v2b/posters/2a-2.jpg"}, {"id": "2a-3", "n": 13, "sec": "2a", "secTitle": "", "start": 169.08, "dur": 18.66, "kind": "The copper line across the map again. A sharp copper pulse leaves Ireland; at \"faint and blurred\", it arrives in Newfoundland as a wide, low", "line": "And the distance made it worse. Over two thousand miles of wire, a sharp pulse of current came out of the far end faint and blurred, like a shout heard across a valley. The operators could barely read it.", "clip": "v2b/clips/2a-3.mp4", "poster": "v2b/posters/2a-3.jpg"}, {"id": "2b-1", "n": 14, "sec": "2b", "secTitle": "", "start": 187.74, "dur": 17.19, "kind": "Cream, split frame. DATE: 1858. REASON: 0. Left: a name card \"WILDMAN WHITEHOUSE · THE COMPANY'S ELECTRICIAN\" (small anonymous paper figure,", "line": "Two men had two answers. Wildman Whitehouse, the company's electrician, was a surgeon who had taken up electricity. His answer was to push harder. He sent the signal with big induction coils, at up to about two thousand volts.", "clip": "v2b/clips/2b-1.mp4", "poster": "v2b/posters/2b-1.jpg"}, {"id": "2b-2", "n": 15, "sec": "2b", "secTitle": "", "start": 204.93, "dur": 16.05, "kind": "Right side: Thomson portrait (Kit.portrait), name card \"WILLIAM THOMSON · LATER LORD KELVIN\". At \"a tiny mirror\", a small mirror on a thread", "line": "William Thomson, the man later known as Lord Kelvin, had the opposite answer: listen better. He built a tiny mirror on a thread. The faintest current turned it, and a spot of light reflected from it swung across a scale.", "clip": "v2b/clips/2b-2.mp4", "poster": "v2b/posters/2b-2.jpg"}, {"id": "2b-3", "n": 16, "sec": "2b", "secTitle": "", "start": 220.98, "dur": 16.1, "kind": "Dark slate. The cut-away cable from 2a. At \"pressing on\", the voltage needle pins and the copper core glows hot. At \"gave way\", a pinhole op", "line": "Thomson's mirror could read what was left of the signal. But Whitehouse's voltage was pressing on a coat of gum that was already weak. Somewhere along the cable, it gave way, and the current leaked out into the sea.", "clip": "v2b/clips/2b-3.mp4", "poster": "v2b/posters/2b-3.jpg"}, {"id": "2b-4", "n": 17, "sec": "2b", "secTitle": "", "start": 237.08, "dur": 8.92, "kind": "The two halves of the frame side by side: the sun-softened coils and the voltage coil. At \"finished it\", the coil card stamps over the coils", "line": "Historians still argue over how much of the blame was his. The cable was already sick. The voltage finished it.", "clip": "v2b/clips/2b-4.mp4", "poster": "v2b/posters/2b-4.jpg"}, {"id": "2b-5", "n": 18, "sec": "2b", "secTitle": "", "start": 246.0, "dur": 9.64, "kind": "Close on the amber-brown gum layer alone, turning slowly. At \"where did it come from\", it lifts away, leaving a question mark of gum.", "line": "So everything had hung on that thin coat of gum. Where did it come from?", "clip": "v2b/clips/2b-5.mp4", "poster": "v2b/posters/2b-5.jpg"}, {"id": "3a-1", "n": 19, "sec": "3a", "secTitle": "", "start": 255.64, "dur": 10.14, "kind": "Navy map, then cream. DATE: SINGAPORE, 1840s. REASON: 1. A pin drops on Singapore. At \"under the sea\", a short paper wire dips into a blue w", "line": "Go back fifteen years, to Singapore. In the early 1840s, no coating then known could keep the current in for long under the sea.", "clip": "v2b/clips/3a-1.mp4", "poster": "v2b/posters/3a-1.jpg"}, {"id": "3a-2", "n": 20, "sec": "3a", "secTitle": "", "start": 265.78, "dur": 15.94, "kind": "Cream. A name card \"WILLIAM MONTGOMERIE · SURGEON, SINGAPORE\" (small paper figure, no likeness). At \"a machete\", a paper parang with a dark ", "line": "William Montgomerie was a surgeon there. Someone showed him a machete with a handle made of a hard gum. Dip it in hot water, and it went soft as clay. Let it cool, and it set hard again. It came from the sap of a forest tree.", "clip": "v2b/clips/3a-2.mp4", "poster": "v2b/posters/3a-2.jpg"}, {"id": "3a-3", "n": 21, "sec": "3a", "secTitle": "", "start": 281.72, "dur": 10.41, "kind": "DATE: 1843. A paper parcel travels on a dotted line from Singapore to London. At \"surgical tools\", the parcel opens on small splints and a m", "line": "In 1843, he sent samples to London. He had splints and surgical tools in mind. He had no idea what he had found.", "clip": "v2b/clips/3a-3.mp4", "poster": "v2b/posters/3a-3.jpg"}, {"id": "3b-1", "n": 22, "sec": "3b", "secTitle": "", "start": 292.13, "dur": 22.91, "kind": "Cream. DATE: BERLIN, 1847. REASON: 1. Siemens portrait (Kit.portrait), name card \"WERNER SIEMENS\". At \"press\", a paper screw press: a bare c", "line": "In Berlin, a young Prussian army officer named Werner Siemens saw what else the gum could do. Warm, it could be pressed around a wire in one seamless coat. Siemens built a press to do it. That same year, 1847, he started a small telegraph workshop. It grew into Siemens, the company that still carries his name.", "clip": "v2b/clips/3b-1.mp4", "poster": "v2b/posters/3b-1.jpg"}, {"id": "3b-2", "n": 23, "sec": "3b", "secTitle": "", "start": 315.04, "dur": 13.02, "kind": "Navy. The amber-coated wire lies in water; no sparks this time. At \"the English Channel\", a map of the Channel: a short line draws from Dove", "line": "In seawater, the gum did not rot, and the current stayed in. Within a few years, a cable coated in it lay under the English Channel, and it worked.", "clip": "v2b/clips/3b-2.mp4", "poster": "v2b/posters/3b-2.jpg"}, {"id": "3b-3", "n": 24, "sec": "3b", "secTitle": "", "start": 328.06, "dur": 18.0, "kind": "Dark green forest of paper trees. At \"cut down\", the trees fall one by one, each leaving a stump that bleeds a thin amber line. At \"sixty-ni", "line": "But the gum had a price. To collect it, the trees were cut down and drained. One estimate from 1847 put two years of exports at about sixty-nine thousand trees. Within a few years, the big trees on Singapore island were gone.", "clip": "v2b/clips/3b-3.mp4", "poster": "v2b/posters/3b-3.jpg"}, {"id": "3b-4", "n": 25, "sec": "3b", "secTitle": "", "start": 346.06, "dur": 11.31, "kind": "Map pulls out from the short Channel line to the whole North Atlantic. Labels: \"THE CHANNEL ≈ 20 MILES\", then \"THE ATLANTIC ≈ 2,000 MILES\". ", "line": "The Channel is about twenty miles wide. The Atlantic is about two thousand. Could the gum cross that?", "clip": "v2b/clips/3b-4.mp4", "poster": "v2b/posters/3b-4.jpg"}, {"id": "4a-1", "n": 26, "sec": "4a", "secTitle": "", "start": 357.37, "dur": 10.59, "kind": "Cream. DATE: NEW YORK, 1854. REASON: 2. Field portrait (Kit.portrait), name card \"CYRUS FIELD · PAPER MERCHANT\". At \"thirty-three\", a small ", "line": "In 1854, a New York paper merchant took it on: Cyrus Field. He had made his fortune, and retired at thirty-three.", "clip": "v2b/clips/4a-1.mp4", "poster": "v2b/posters/4a-1.jpg"}, {"id": "4a-2", "n": 27, "sec": "4a", "secTitle": "", "start": 367.96, "dur": 19.76, "kind": "Navy map. Two paper warships, one British, one American, each with a coil in its hold labelled \"HALF\". At \"meet in the middle\", they sail to", "line": "The cable was too big for any one ship, so it was split between two warships, one British and one American. The plan was to meet in the middle of the ocean, join the two halves, and sail apart, one ship to Ireland and one to Newfoundland, paying out cable behind them.", "clip": "v2b/clips/4a-2.mp4", "poster": "v2b/posters/4a-2.jpg"}, {"id": "4b-1", "n": 28, "sec": "4b", "secTitle": "", "start": 387.72, "dur": 13.16, "kind": "Dark navy, rough sea. DATE: JUNE 1858. REASON: 2. HMS AGAMEMNON rolls in paper waves. At \"ten days\", a small day counter ticks to 10. At \"fo", "line": "In June 1858, on the way out, the fleet ran into a storm that lasted about ten days. On the British ship, forty-five men were hurt, and part of the cable was damaged.", "clip": "v2b/clips/4b-1.mp4", "poster": "v2b/posters/4b-1.jpg"}, {"id": "4b-2", "n": 29, "sec": "4b", "secTitle": "", "start": 400.88, "dur": 19.88, "kind": "Calm navy map. DATE: 29 JULY 1858. The two ships meet at one point; a paper splice joins two cable ends between them. At \"turned away\", they", "line": "On the twenty-ninth of July, in mid-ocean, the two ships joined the ends. Then they turned away from each other, one east to Ireland and one west to Newfoundland, with the cable running out over their sterns day and night. If it snapped now, it was gone, two miles down.", "clip": "v2b/clips/4b-2.mp4", "poster": "v2b/posters/4b-2.jpg"}, {"id": "4b-3", "n": 30, "sec": "4b", "secTitle": "", "start": 420.76, "dur": 12.08, "kind": "DATE: AUGUST 1858. Both ends land: pins pop on Valentia and Trinity Bay. At \"the start\", the 98-word telegram card from 1b comes back, small", "line": "A week later, both ends were ashore. That is the cable you met at the start: ninety-eight words in sixteen hours, and within weeks, silence.", "clip": "v2b/clips/4b-3.mp4", "poster": "v2b/posters/4b-3.jpg"}, {"id": "4b-4", "n": 31, "sec": "4b", "secTitle": "", "start": 432.84, "dur": 8.13, "kind": "At \"went to war\", a small paper flag of the Union and the Confederacy faces off. At \"seven years\", the date label ticks from 1858 to 1865. H", "line": "Then America went to war with itself. The cable waited seven years.", "clip": "v2b/clips/4b-4.mp4", "poster": "v2b/posters/4b-4.jpg"}, {"id": "5a-1", "n": 32, "sec": "5a", "secTitle": "", "start": 440.97, "dur": 14.11, "kind": "Navy. DATE: 1865. REASON: 3. The GREAT EASTERN slides in, huge: five funnels, six masts, paddle wheels; the 1858 warships appear beside it, ", "line": "The ship was the Great Eastern, by far the biggest ship in the world. She was built to carry passengers, and as a liner she was a failure. But her hold could take the whole cable, and the coal to carry it across.", "clip": "v2b/clips/5a-1.mp4", "poster": "v2b/posters/5a-1.jpg"}, {"id": "5a-2", "n": 33, "sec": "5a", "secTitle": "", "start": 455.08, "dur": 8.07, "kind": "On deck, a small cabin: Thomson's mirror and spot of light on its scale, the spot swinging cleanly with each pulse. Name card returns small:", "line": "And this time, Thomson was on board, with his mirror. The signal would be read, not forced.", "clip": "v2b/clips/5a-2.mp4", "poster": "v2b/posters/5a-2.jpg"}, {"id": "5b-1", "n": 34, "sec": "5b", "secTitle": "", "start": 463.15, "dur": 17.07, "kind": "Dark slate sea. DATE: AUGUST 1865. REASON: 3. The Great Eastern paying out cable westward on the map; the copper line stops two days short o", "line": "In the summer of 1865, two days short of Newfoundland, the cable snapped and slid over the side. It sank in water two miles deep. They lowered hooks on ropes to fish it up, and failed.", "clip": "v2b/clips/5b-1.mp4", "poster": "v2b/posters/5b-1.jpg"}, {"id": "5b-2", "n": 35, "sec": "5b", "secTitle": "", "start": 480.22, "dur": 15.34, "kind": "Navy map. DATE: 27 JULY 1866. A second copper line draws all the way across and lands at a pin: \"HEART'S CONTENT, NEWFOUNDLAND\". At \"Field s", "line": "A year later they came back with a new cable. On the twenty-seventh of July 1866, it reached Heart's Content in Newfoundland, and Field sent word: the cable \"is laid, and is in perfect working order.\"", "clip": "v2b/clips/5b-2.mp4", "poster": "v2b/posters/5b-2.jpg"}, {"id": "5b-3", "n": 36, "sec": "5b", "secTitle": "", "start": 495.56, "dur": 25.06, "kind": "Depth profile again. The ship sails back to the spot of the 1865 break. At \"lowered a hook\", a long rope runs down and down into the dark. A", "line": "Then the Great Eastern did something even harder. She sailed back to where the 1865 cable had gone down, lowered a hook on a rope two miles long, and fished it up off the floor of the ocean. The crew joined it to new cable and carried it the rest of the way. Before the summer was out, there were two cables across the Atlantic, and both of them worked.", "clip": "v2b/clips/5b-3.mp4", "poster": "v2b/posters/5b-3.jpg"}, {"id": "5b-4", "n": 37, "sec": "5b", "secTitle": "", "start": 520.62, "dur": 8.27, "kind": "The rising-number chip returns and adds a line: \"1866: ≈ 12 MINUTES\". Hold.", "line": "At about eight words a minute, the Queen's message would now have taken about twelve minutes.", "clip": "v2b/clips/5b-4.mp4", "poster": "v2b/posters/5b-4.jpg"}, {"id": "6a-1", "n": 38, "sec": "6a", "secTitle": "", "start": 528.89, "dur": 10.09, "kind": "Navy world map. DATE: TODAY. REASON: 4. The two 1866 lines stay; around them, line after line draws until the full modern web is back, label", "line": "Since then, the sea floor has filled with cables, about six hundred of them today. Now light, in glass, carries the signal.", "clip": "v2b/clips/6a-1.mp4", "poster": "v2b/posters/6a-1.jpg"}, {"id": "6a-2", "n": 39, "sec": "6a", "secTitle": "", "start": 538.98, "dur": 13.58, "kind": "Side by side, the two cut-aways: 1858 (copper, gum, iron) and today (glass, thin copper, a plastic coat, armour). Matching layers link with ", "line": "But a modern cable is the same idea: a thread to carry the signal, a coat to keep the sea out, and armour. The gum lasted for most of a century, until plastic took its place.", "clip": "v2b/clips/6a-2.mp4", "poster": "v2b/posters/6a-2.jpg"}, {"id": "6a-3", "n": 40, "sec": "6a", "secTitle": "", "start": 552.56, "dur": 10.33, "kind": "A modern cable ship on a navy sea. At \"lowers a hook\", a grapnel on a rope goes down into the dark exactly as in 5b, and lifts a cable to th", "line": "Ships still lay the cables. And when one breaks, a ship still goes out, lowers a hook, and fishes it up off the sea floor.", "clip": "v2b/clips/6a-3.mp4", "poster": "v2b/posters/6a-3.jpg"}, {"id": "6b-1", "n": 41, "sec": "6b", "secTitle": "", "start": 562.89, "dur": 10.93, "kind": "Cream, then underground, then navy. DATE: TODAY. REASON: -1. The opening animation in reverse: the paper phone in a hand, the voice wave, th", "line": "So when you call someone across an ocean, your voice does not go up. It goes down: to the tower, into the ground, and out along the bottom of the sea.", "clip": "v2b/clips/6b-1.mp4", "poster": "v2b/posters/6b-1.jpg"}, {"id": "6b-2", "n": 42, "sec": "6b", "secTitle": "", "start": 573.82, "dur": 14.92, "kind": "The rising-number chip fills the frame, all four lines: \"BY SHIP ≈ 10 DAYS · 1858: 98 WORDS IN 16 HOURS · 1866: ≈ 12 MINUTES · TODAY: ≈ 1/30", "line": "Queen Victoria's ninety-eight words took sixteen hours. Today, the same words cross the Atlantic in about a thirtieth of a second. Getting there took twelve years, one cable that died, and the big trees of Singapore.", "clip": "v2b/clips/6b-2.mp4", "poster": "v2b/posters/6b-2.jpg"}, {"id": "6b-3", "n": 43, "sec": "6b", "secTitle": "", "start": 588.74, "dur": 13.56, "kind": "The Atlantic floor in the dark. The modern web glows faintly with teal dashes. Among the lines, one dark copper line lies still. Calm hold, ", "line": "The first cable lasted a few weeks. Its descendants carry almost everything. They lie where it lay, in the dark, on the floor of the sea.", "clip": "v2b/clips/6b-3.mp4", "poster": "v2b/posters/6b-3.jpg"}], "collection": "notes-v2", "prev": ""};
+const prevBy = {};       // this version's shot id -> earlier notes that point at it
+const $ = (s, el = document) => el.querySelector(s);
+const tc = t => { const m = Math.floor(t / 60), s = t - m * 60; return m + ":" + s.toFixed(1).padStart(4, "0"); };
+const docs = {};          // shot id -> stored doc body
+const rowsById = {};
+let db = null, canWrite = true, filter = "all", dictating = false;
+function pauseAll() { document.querySelectorAll("video").forEach(v => v.pause()); }
+
+document.title = DATA.title + " review";
+$("#h1").innerHTML = "";
+$("#h1").append(DATA.title + " ", Object.assign(document.createElement("em"), { textContent: "clip review" }));
+const meta = $("#meta");
+meta.append(`${DATA.shots.length} shots · ${tc(DATA.total)} · type a note beside any clip; it saves by itself`);
+if (DATA.drive) { const a = document.createElement("a"); a.href = DATA.drive; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Full-quality cut on Google Drive"; meta.append(a); }
+
+function status(msg, bad) { const s = $("#status"); s.textContent = msg; s.classList.toggle("bad", !!bad); }
+
+let lastSec = null;
+const list = $("#list");
+DATA.shots.forEach((s, i) => {
+  if (s.sec !== lastSec) {
+    lastSec = s.sec;
+    const h = document.createElement("h2"); h.className = "sec";
+    h.append(Object.assign(document.createElement("span"), { textContent: "Section " + s.sec }), s.secTitle);
+    list.append(h);
+  }
+  const row = document.createElement("article"); row.className = "shot"; row.id = s.id;
+  row.innerHTML = `
+    <div class="clip">
+      <video controls preload="none" playsinline poster="${s.poster}" src="${s.clip}"></video>
+      <div class="tag"><span class="id"></span><span class="tc"></span><span class="kind"></span></div>
+      <p class="line"></p>
+    </div>
+    <div class="note">
+      <textarea id="note-${s.id}" placeholder="What should change in this shot? Script, image, marks, motion, sound, timing…"></textarea>
+      <div class="foot"><span class="saved"></span><span class="state"></span><button type="button" class="mic" hidden>Dictate</button></div>
+      <p class="partial" hidden></p>
+      <ul class="files"></ul>
+      <div class="acts">
+        <button type="button" class="att" hidden>Attach files</button>
+        <input type="file" class="pick" multiple hidden>
+        <button type="button" class="send">Send to Claude</button>
+        <span class="sent"></span>
+      </div>
+      <p class="reply" hidden></p>
+      <details class="hist" hidden><summary></summary><div class="hlist"></div></details>
+    </div>`;
+  $(".id", row).textContent = "Shot " + s.n + " · " + s.id;
+  $(".tc", row).textContent = tc(s.start) + " – " + tc(s.start + s.dur);
+  $(".kind", row).textContent = s.kind;
+  $(".line", row).textContent = s.line;
+  const ta = $("textarea", row);
+  let timer = null;
+  ta.addEventListener("focus", pauseAll);
+  ta.addEventListener("input", () => { $(".saved", row).textContent = "typing…"; clearTimeout(timer); timer = setTimeout(() => save(s, row), 1200); });
+  ta.addEventListener("blur", () => { if (timer) { clearTimeout(timer); timer = null; save(s, row); } });
+  $(".att", row).addEventListener("click", () => $(".pick", row).click());
+  $(".pick", row).addEventListener("change", e => { attach(s, row, [...e.target.files]); e.target.value = ""; });
+  $(".send", row).addEventListener("click", () => { clearTimeout(timer); timer = null; send(s, row); });
+  const v = $("video", row);
+  v.addEventListener("play", () => { document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); }); document.querySelectorAll(".shot.playing").forEach(r => r.classList.remove("playing")); row.classList.add("playing"); });
+  v.addEventListener("ended", () => {
+    row.classList.remove("playing");
+    // Reason: never move on while a note is being typed or dictated.
+    if (!$("#auto").checked || (document.activeElement && document.activeElement.tagName === "TEXTAREA") || dictating) return;
+    let j = i + 1; while (j < DATA.shots.length && rowsById[DATA.shots[j].id].hidden) j++;
+    if (j >= DATA.shots.length) return;
+    const next = rowsById[DATA.shots[j].id];
+    next.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    $("video", next).play().catch(() => {});
+  });
+  rowsById[s.id] = row;
+  list.append(row);
+});
+
+
+const pending = {}, inflight = {};
+async function save(s, row) {
+  if (!db || !canWrite) { $(".saved", row).textContent = db ? "read-only" : "not saved: notes store unavailable"; return; }
+  const body = { shot: s.id, n: s.n, tc: tc(s.start), text: $("textarea", row).value };
+  const old = docs[s.id];
+  if (old && old.text === body.text) { $(".saved", row).textContent = old.updatedAt ? "saved" : ""; return; }
+  if (inflight[s.id]) { pending[s.id] = true; return; }
+  inflight[s.id] = true;
+  body.updatedAt = new Date().toISOString();
+  body.status = (body.text.trim() || (old && old.files && old.files.length)) ? (old && old.status === "done" && old.text === body.text ? "done" : "open") : "empty";
+  $(".saved", row).textContent = "saving…";
+  try {
+    const ref = db.collection(DATA.collection || "notes").doc(s.id);
+    if (old) await ref.update(body); else await ref.set(body);
+    docs[s.id] = { ...(old || {}), ...body };
+    $(".saved", row).textContent = "saved " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    paint(s.id);
+  } catch (e) {
+    if (e && e.code === "invalid_argument" && !old) { canWrite = false; status("You can read these notes but not write them.", true); }
+    $(".saved", row).textContent = "not saved (" + (e && e.code || "error") + ")";
+  } finally {
+    inflight[s.id] = false;
+    if (pending[s.id]) { pending[s.id] = false; save(s, row); }
+  }
+}
+
+// Write some fields of a shot's note (attachments, the sent mark) without touching the rest.
+async function patch(s, fields) {
+  const old = docs[s.id];
+  const ref = db.collection(DATA.collection || "notes").doc(s.id);
+  const body = { ...fields, updatedAt: new Date().toISOString() };
+  if (old) await ref.update(body); else await ref.set({ shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open", ...body });
+  docs[s.id] = { ...(old || {}), ...(old ? {} : { shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open" }), ...body };
+  paint(s.id);
+}
+
+// ---- Attachments: reference images, videos or other files, stored with the artifact, listed on the note ----
+let assets = null;
+async function attach(s, row, files) {
+  if (!assets || !db || !canWrite || !files.length) return;
+  const sent = $(".sent", row);
+  const list = [...((docs[s.id] && docs[s.id].files) || [])];
+  for (const f of files) {
+    sent.textContent = "uploading " + f.name + "…";
+    try {
+      const a = await assets.upload(f);
+      list.push({ id: a.id, name: f.name, type: a.contentType || f.type || "", size: a.sizeBytes || f.size });
+    } catch (e) {
+      sent.textContent = f.name + ": not uploaded (" + ((e && e.message) || (e && e.code) || "error") + ")";
+      continue;
+    }
+    try { await patch(s, { files: list }); sent.textContent = "attached " + f.name; }
+    catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; }
+  }
+}
+async function detach(s, fileId) {
+  const list = ((docs[s.id] && docs[s.id].files) || []).filter(f => f.id !== fileId);
+  try { await patch(s, { files: list }); } catch {}
+}
+function paintFiles(id) {
+  const row = rowsById[id], ul = $(".files", row), fs = (docs[id] && docs[id].files) || [];
+  ul.innerHTML = "";
+  fs.forEach(f => {
+    const li = document.createElement("li"), url = "/_blob/" + encodeURIComponent(f.id);
+    if (/^image\//.test(f.type)) li.append(Object.assign(document.createElement("img"), { src: url, alt: "" }));
+    else if (/^video\//.test(f.type)) li.append(Object.assign(document.createElement("video"), { src: url, muted: true, preload: "metadata" }));
+    const a = Object.assign(document.createElement("a"), { href: url, target: "_blank", rel: "noopener", textContent: f.name || f.id });
+    const x = Object.assign(document.createElement("button"), { type: "button", className: "x", textContent: "Remove" });
+    x.setAttribute("aria-label", "Remove " + (f.name || "file"));
+    x.addEventListener("click", () => detach(DATA.shots.find(s => s.id === id), f.id));
+    li.append(a, x); ul.append(li);
+  });
+}
+
+// ---- Send to Claude: saves the note, marks it sent, and pings the Claude session through the comment channel ----
+let comments = null;
+async function send(s, row) {
+  const sent = $(".sent", row), btn = $(".send", row);
+  const text = $("textarea", row).value.trim(), fs = (docs[s.id] && docs[s.id].files) || [];
+  if (!text && !fs.length) { sent.textContent = "write a note or attach a file first"; return; }
+  if (!db || !canWrite) { sent.textContent = "not sent: notes store unavailable"; return; }
+  btn.disabled = true; sent.textContent = "sending…";
+  try {
+    await save(s, row);
+    await patch(s, { sentAt: new Date().toISOString(), status: "open" });
+  } catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; btn.disabled = false; return; }
+  let pinged = false;
+  try {
+    if (comments && (await comments.canSendToClaude()) === "available") {
+      const msg = "Review note for shot " + s.n + " (" + s.id + ", " + tc(s.start) + "), saved in " + (DATA.collection || "notes") + "/" + s.id +
+        (fs.length ? " with " + fs.length + " attachment" + (fs.length > 1 ? "s" : "") : "") + ":\n" + text.slice(0, 3000);
+      await comments.sendToClaude({ anchor: await comments.anchorFor(row), text: msg });
+      pinged = true;
+    }
+  } catch {}
+  sent.textContent = pinged ? "sent: Claude is starting on it" : "saved as sent; Claude will pick it up at the next check";
+  btn.disabled = false;
+}
+
+function paint(id) {
+  const row = rowsById[id], d = docs[id];
+  if (!row) return;
+  const ta = $("textarea", row);
+  if (d && document.activeElement !== ta && !inflight[id]) {
+    ta.value = d.text || "";
+  }
+  const st = $(".state", row);
+  st.textContent = ""; st.className = "state";
+  if (d && hasNote(id) && (d.status === "open" || d.status === "done" || d.status === "working")) {
+    st.textContent = d.status === "done" ? "done" : d.status === "working" ? "Claude working" : d.sentAt ? "sent" : "open";
+    st.className = "state pill " + d.status;
+  }
+  paintFiles(id);
+  const rep = $(".reply", row);
+  if (d && d.reply) { rep.hidden = false; rep.innerHTML = ""; rep.append(Object.assign(document.createElement("b"), { textContent: "Claude: " }), d.reply); } else rep.hidden = true;
+  // the changed shot, when Claude has rendered one: an asset id in `preview`
+  let pv = $(".pv", row);
+  if (d && d.preview) {
+    const src = "/_blob/" + encodeURIComponent(d.preview);
+    if (!pv) { pv = Object.assign(document.createElement("video"), { className: "pv", controls: true, preload: "metadata", playsInline: true }); rep.after(pv); }
+    if (pv.getAttribute("src") !== src) pv.src = src;
+  } else if (pv) pv.remove();
+  applyFilter();
+}
+
+function hasNote(id) { const d = docs[id]; return d && ((d.text || "").trim() || (d.files && d.files.length)); }
+function applyFilter() {
+  let noted = 0, open = 0;
+  DATA.shots.forEach(s => {
+    const n = hasNote(s.id), o = n && docs[s.id].status !== "done";
+    if (n) noted++; if (o) open++;
+    rowsById[s.id].hidden = filter === "noted" ? !n : filter === "open" ? !o : false;
+  });
+  document.querySelectorAll("h2.sec").forEach(h => {
+    let el = h.nextElementSibling, any = false;
+    while (el && el.tagName !== "H2") { if (!el.hidden) any = true; el = el.nextElementSibling; }
+    h.hidden = !any;
+  });
+  $("#count").innerHTML = "";
+  $("#count").append("Notes: ", Object.assign(document.createElement("b"), { textContent: open + " open" }), " · " + (noted - open) + " done");
+}
+["all", "noted", "open"].forEach(f => $("#f-" + f).addEventListener("click", () => {
+  filter = f; ["all", "noted", "open"].forEach(g => $("#f-" + g).setAttribute("aria-pressed", g === f ? "true" : "false")); applyFilter();
+}));
+applyFilter();
+
+// ---- Dictate button on every box: Claude's own speech-to-text, a fallback for outside dictation tools ----
+(async () => {
+  let dict = null;
+  try { dict = window.claude ? await window.claude.use("dictation") : null; } catch { dict = null; }
+  if (!dict) return;
+  let target = null;   // the row being dictated into
+  document.querySelectorAll(".mic").forEach(b => b.hidden = false);
+  dict.onPartial(({ text }) => { if (!target) return; const p = $(".partial", target); p.hidden = !text; p.textContent = text; });
+  dict.onFinal(({ text }) => {
+    if (!text || !target) return;
+    const ta = $("textarea", target), sep = ta.value && !/\s$/.test(ta.value) ? " " : "";
+    ta.value = ta.value + sep + text.trim();
+    ta.dispatchEvent(new Event("input"));
+    $(".partial", target).hidden = true;
+  });
+  dict.onState(({ state, reason }) => {
+    dictating = state !== "idle";
+    document.querySelectorAll(".mic").forEach(b => { const on = dictating && target && b.closest(".shot") === target; b.textContent = on ? "Stop" : "Dictate"; b.classList.toggle("rec", on); });
+    if (state === "idle") {
+      if (target) { $(".partial", target).hidden = true; $("textarea", target).dispatchEvent(new Event("blur")); }
+      target = null;
+      if (reason === "not_granted" || reason === "unavailable") document.querySelectorAll(".mic").forEach(b => b.hidden = true);
+    }
+  });
+  document.querySelectorAll(".mic").forEach(b => b.addEventListener("click", () => {
+    if (dictating) { dict.stop().catch(() => {}); return; }
+    pauseAll(); target = b.closest(".shot");
+    dict.start().catch(() => {});
+  }));
+})();
+
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) { status("Notes store unavailable here: open this page on claude.ai, signed in, to save notes.", true); return; }
+  const loading = setTimeout(() => status("Notes store not answering yet; notes typed now may not save.", true), 10000);
+  db.collection(DATA.collection || "notes").onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(loading); status("Notes save automatically"); }
+    snap.docChanges().forEach(ch => {
+      if (ch.type === "removed") delete docs[ch.doc.id]; else docs[ch.doc.id] = ch.doc.data();
+      paint(ch.doc.id);
+    });
+  }, e => { clearTimeout(loading); status("Notes store stopped (" + e.code + "). Reload the page.", true); });
+  // Earlier round's notes sit under the shot they now belong to, folded: a note's `next` lists this version's shot ids.
+  if (DATA.prev) db.collection(DATA.prev).onSnapshot(snap => {
+    Object.keys(prevBy).forEach(k => delete prevBy[k]);
+    snap.docs.map(d => d.data()).filter(d => (d.text || "").trim()).forEach(d => {
+      (Array.isArray(d.next) && d.next.length ? d.next : [d.shot]).forEach(id => { if (rowsById[id]) (prevBy[id] = prevBy[id] || []).push(d); });
+    });
+    DATA.shots.forEach(s => {
+      const box = $(".hist", rowsById[s.id]), ps = prevBy[s.id] || [];
+      box.hidden = ps.length === 0;
+      if (!ps.length) return;
+      const done = ps.filter(d => d.status === "done").length;
+      $("summary", box).textContent = "Last round: " + ps.length + (ps.length === 1 ? " note" : " notes") + " · " + (done === ps.length ? "all changed" : (ps.length - done) + " still open");
+      const hl = $(".hlist", box); hl.innerHTML = "";
+      ps.sort((x, y) => (x.n || 0) - (y.n || 0)).forEach(d => {
+        const w = document.createElement("div"); w.className = "h";
+        const q = document.createElement("p"); q.className = "q";
+        q.append(Object.assign(document.createElement("b"), { textContent: "You said (old shot " + d.n + "): " }), d.text);
+        const r = document.createElement("p"); r.className = "reply";
+        r.append(Object.assign(document.createElement("b"), { textContent: "What changed: " }), d.reply || "Not changed yet.");
+        w.append(q, r); hl.append(w);
+      });
+    });
+  }, () => {});
+  try {
+    const user = window.claude ? await window.claude.use("user") : null;
+    const w = user && user.can ? await user.can("data.write") : null;
+    if (w === false) { canWrite = false; document.querySelectorAll("textarea, .acts button").forEach(t => t.disabled = true); status("You can read these notes but not write them."); }
+  } catch {}
+  try { assets = window.claude ? await window.claude.use("assets") : null; } catch { assets = null; }
+  if (assets && canWrite) document.querySelectorAll(".att").forEach(b => b.hidden = false);
+  try { comments = window.claude ? await window.claude.use("comments") : null; } catch { comments = null; }
+})();
+</script>
+</body>
+</html>

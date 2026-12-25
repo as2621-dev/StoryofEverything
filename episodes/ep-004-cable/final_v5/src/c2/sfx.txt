@@ -1,0 +1,110 @@
+# c2: times under '@id' are those of the v4 narration (they go through that scene's clock), under '@new' those of this part
+
+@line
+43.75 ui_click_soft -14 1849
+44.17 ui_click_soft -14 1848
+44.59 ui_click_soft -13 1847
+45.01 ui_click_soft -13 1846
+45.43 ui_click_soft -12 1845
+46.42 stamp -9 1844
+46.95 ui_whoosh_short -13 the years drop away
+47.2 paper_slide -10 portrait of Samuel Morse
+49.0 telegraph_run -15 the poles go up from city to city
+50.12 ui_click_soft -13 Washington
+51.02 ui_click_soft -13 Baltimore
+52.32 stamp -9 40 miles
+53.35 paper_slide -9 the strip of paper
+53.9 telegraph_run -5 the four words are tapped out
+57.0 wing_takeoff -9 a pigeon leaves at the same moment
+flaps 58.4 59.5 4.2 -17
+58.42 ui_click_soft -12 about 1 hour
+59.5 telegraph_run -7 the words arrive one after the other
+
+@how
+5.02 paper_rustle -11 the word Hello
+6.35 ui_pop -10 how?
+7.4 ui_whoosh_short -14 the table is cleared
+8.02 glass_clink -13 the battery lands
+8.05 thud -13 on the table
+9.02 thud -12 the switch lands
+9.95 ui_whoosh -10 out to the whole wire
+11.55 ui_whoosh -11 back to the switch
+12.42 key_down -3 the switch is pressed
+12.5 spark -9 the current starts
+12.6 fridge_hum -8 current in the wire dur=3.5
+15.97 key_up -4 the switch is let go
+18.6 ui_whoosh_cinematic -10 along the wire to the far end
+21.5 ui_click_soft -12 iron
+23.3 spark -10 the current arrives
+23.4 fridge_hum -11 current in the coil dur=11.0
+25.82 ui_click_soft -10 magnet
+27.05 key_down -2 the arm is pulled down
+27.5 ui_click_soft -14 metal arm
+28.0 quill -13 the mark on the paper dur=4.8
+28.5 ui_whoosh_short -14 closer
+34.25 ui_click_soft -13 the current stops
+35.62 ui_click_soft -13 spring
+35.8 key_up -2 the arm jumps back up
+37.8 paper_slide -10 a closer look at the switch
+38.72 key_down -3 short press
+39.05 key_up -5 let go
+39.3 ui_click_soft -14 dot
+40.7 key_down -3 long press
+41.45 key_up -5 let go
+41.7 ui_click_soft -14 dash
+42.4 paper_slide -12 the table is cleared
+42.75 ui_click_soft -11 a letter
+42.9 ui_click_soft -13 a letter
+43.05 ui_click_soft -12 a letter
+43.2 ui_click_soft -13 a letter
+43.35 ui_click_soft -11 a letter
+43.5 ui_click_soft -13 a letter
+43.62 ui_click_soft -12 a letter
+43.76 ui_click_soft -13 a letter
+43.9 ui_click_soft -11 a letter
+44.05 ui_click_soft -13 a letter
+44.2 ui_click_soft -12 a letter
+44.35 ui_click_soft -13 the last letter
+45.65 paper_slide -10 the map wipes in
+
+@relay
+63.55 paper_slide -11 the long line of poles
+70.0 ui_whoosh -12 closer, to the hut
+70.32 stamp -9 relay
+71.3 ui_whoosh_short -10 the wall opens
+72.3 ui_click_soft -11 magnet
+73.5 ui_click_soft -11 switch
+74.62 glass_clink -14 fresh battery
+78.0 fridge_hum -14 the weak current works the magnet dur=3.6
+79.85 key_down -2 the magnet closes the switch
+79.92 spark -9 contact
+81.2 spark -7 a strong new current
+81.4 fridge_hum -7 and it runs on dur=2.9
+84.15 paper_slide -10 the whole line
+85.55 telegraph_tap -8 relay
+86.25 telegraph_tap -8 after relay
+86.95 telegraph_tap -8 after relay
+87.6 telegraph_tap -9 across the country
+89.1 ui_whoosh -12 down to the end of the line
+89.8 waves -7 the beach dur=7.7
+90.6 gulls -14 gulls dur=2.6
+92.7 splash -12 the wire goes under
+94.3 hiss -13 the current leaks into the water dur=2.9
+95.2 spark -12 a leak
+96.3 spark -12 another
+97.32 paper_slide -10 the Atlantic
+97.9 waves -9 a steamer crosses dur=4.6
+98.2 clock_tick -9 the days go by dur=3.0
+101.25 stamp -8 10 days
+102.6 paper_slide -14 the ship goes
+103.0 spark -13 two loose ends
+104.72 ui_pop -7 how?
+
+@new
+0.32 paper_slide -8 card 2 opens to the full picture
+0.55 telegraph_run -10 pulses on the wire
+0.82 ui_click_soft -12 Chapter 2
+1.0 train -11 a train passes under the line dur=2.9
+1.99 stamp -10 The Telegraph
+3.64 paper_slide -10 the map
+20.57 paper_slide -10 the room

@@ -1,109 +1,137 @@
-## 1a Down, not up
+## 0a The flight
 
-Call someone on the other side of an ocean, and picture where your voice goes. Most of us see it going up: from the phone to a tower, from the tower to a satellite, and back down on the far side.
+In 1850, the fastest way to get news from Brussels to the German city of Aachen was a pigeon. The train took about eight hours. The bird took about two.
 
-That is not what happens. The tower is there for your phone. It catches your voice by radio, usually from a few miles away at most. Soon after that, your call is in a cable in the ground.
+Today, a message can reach the other side of the planet in the time it takes that bird to beat its wings once.
 
-Your voice is now a stream of ones and zeros. Under the street, they become flashes of light in a thread of glass, about as thin as a hair. The light runs to the coast, and at the coast, it goes into the sea.
+In between, we strung wires across the land, laid cables under the sea, and filled the sky with satellites. So it is easy to think that everything we send now goes up. It does not. More than ninety-nine percent of the data that crosses between continents runs along the bottom of the sea, in cables about as thick as a garden hose.
 
-The cable on the sea floor is about as thick as a garden hose. More than ninety-nine percent of the data that crosses between continents travels this way.
+## 0b Five chapters
 
-## 1b August 1858
+So how did we get from a bird to that? And with more than eleven thousand Starlink satellites over our heads, why do we still need a wire under the sea?
 
-The first cable across an ocean was laid in 1858, from Ireland to Newfoundland. It did not carry light. It carried pulses of electricity, along a copper wire.
+The story has five chapters. The pigeon. The telegraph. The cable. The glass. And the satellite.
 
-On the sixteenth of August, Queen Victoria sent a message to the American president. It was ninety-eight words long. It crossed one word at a time, and it took sixteen hours to get through.
+## 1a The pigeon
 
-Sixteen hours sounds slow. But until that week, news crossed the Atlantic by ship, and it took about ten days. Now it took less than a day.
+Chapter one, the pigeon.
 
-People went wild. In New York, the celebrations were so big that the fireworks over City Hall set the building on fire. Its roof burned, and the wooden statue of Justice on top fell through into the hall below.
+In 1850, Julius Reuter sold news in Aachen, and he wanted to be first with it. The stock prices he needed were in Brussels, about seventy-five miles away. So he hired forty-five pigeons.
 
-On the first of September, the city held a parade for the cable. Those same days, its signals were fading. Within weeks, the line was dead.
+A homing pigeon flies only one way: home. So the birds lived in Aachen. Each day, they rode the train to Brussels in a basket. There, someone tied a note with the stock prices to a bird and let it go, and the bird flew home.
 
-How does a wire that died within weeks become the thing that now carries almost everything we say to each other?
+It worked. But a pigeon could carry only a small note. It flew only by day, and only in one direction. And no pigeon could cross an ocean.
 
-## 2a Inside the wire
+Meanwhile, the telegraph was getting closer. One wire already ran from Paris to Brussels, and another one ran from Aachen to Berlin. Only the stretch between Brussels and Aachen was missing. By the spring of 1851, the wire had closed the gap, and the pigeons were out of work. How does a wire beat a bird?
 
-To see what went wrong, cut the cable open. At its heart was copper wire, to carry the current. Around it was a coat of brown gum, to keep the current in. Outside that came tarred hemp and iron wire, to keep the cable from snapping.
+## 2a The telegraph
 
-The gum was the weak point. The cable had been made in a hurry, and much of it sat waiting for months, some of it out in the summer sun. The sun softened the gum.
+Chapter two, the telegraph.
 
-And the distance made it worse. Over two thousand miles of wire, a sharp pulse of current came out of the far end faint and blurred, like a shout heard across a valley. The operators could barely read it.
+Six years before Reuter's pigeons, in May 1844, Samuel Morse sent four words from Washington to Baltimore, about forty miles away: What hath God wrought. A pigeon would have needed about an hour. The words arrived as fast as he could tap them.
 
-## 2b Push or listen
+So how do you send a word down a wire? You need a battery, a switch and a very long wire. Press the switch, and electricity runs down the wire. Let go, and it stops.
 
-Two men had two answers. Wildman Whitehouse, the company's electrician, was a surgeon who had taken up electricity. His answer was to push harder. He sent the signal with big induction coils, at up to about two thousand volts.
+At the far end, the wire is wound around a piece of iron. When the electricity arrives, the iron turns into a magnet. It pulls down a metal arm, and the arm presses a mark into a moving strip of paper. When the electricity stops, a spring pulls the arm back up.
 
-William Thomson, the man later known as Lord Kelvin, had the opposite answer: listen better. He built a tiny mirror on a thread. The faintest current turned it, and a spot of light reflected from it swung across a scale.
+A short press makes a dot. A long press makes a dash. Every letter has its own pattern.
 
-Thomson's mirror could read what was left of the signal. But Whitehouse's voltage was pressing on a coat of gum that was already weak. Somewhere along the cable, it gave way, and the current leaked out into the sea.
+## 2b The relay
 
-Historians still argue over how much of the blame was his. The cable was already sick. The voltage finished it.
+But the longer the wire, the weaker the electricity gets. So every so often along the line, there was a relay: another magnet, another switch and a fresh battery. The weak current only had to work the magnet. The magnet closed the switch, and a strong new current ran on down the next wire. Relay after relay, a message could cross a whole country.
 
-So everything had hung on that thin coat of gum. Where did it come from?
+Until it came to the sea. Salt water carries electricity, so a bare wire in the sea leaks. News still crossed the Atlantic by ship, and that took about ten days. So how do you take a wire across an ocean?
 
-## 3a The machete
+## 3a The coat
 
-Go back fifteen years, to Singapore. In the early 1840s, no coating then known could keep the current in for long under the sea.
+Chapter three, the cable.
 
-William Montgomerie was a surgeon there. Someone showed him a machete with a handle made of a hard gum. Dip it in hot water, and it went soft as clay. Let it cool, and it set hard again. It came from the sap of a forest tree.
+The wire needed a coat. The answer came from a tree in Southeast Asia. Its sap dries into a gum called gutta-percha. In hot water, it goes as soft as clay. When it cools, it sets hard again, and sea water does not rot it. Tens of thousands of trees were cut down for it.
 
-In 1843, he sent samples to London. He had splints and surgical tools in mind. He had no idea what he had found.
+In 1847, in Berlin, a machine pressed the warm gum around a copper wire in one smooth coat. Four years later, a cable made that way, wrapped in iron, was laid under the English Channel, and it worked. Reuter moved to London, and his stock prices went under the sea.
 
-## 3b The press
+That worked for the Channel, which is only about twenty miles wide. But the Atlantic is about two thousand. How do you lay a cable that long?
 
-In Berlin, a young Prussian army officer named Werner Siemens saw what else the gum could do. Warm, it could be pressed around a wire in one seamless coat. Siemens built a press to do it. That same year, 1847, he started a small telegraph workshop. It grew into Siemens, the company that still carries his name.
+## 3b Sixteen hours
 
-In seawater, the gum did not rot, and the current stayed in. Within a few years, a cable coated in it lay under the English Channel, and it worked.
+In 1858, two warships sailed out, each one carrying half of a cable. The plan was to meet in the middle of the ocean, join the two halves, and sail apart, letting the cable down behind them. First they ran into a storm. Then the cable broke, three times. At the end of July, they joined it once more, and this time it held, all the way from Ireland to Newfoundland.
 
-But the gum had a price. To collect it, the trees were cut down and drained. One estimate from 1847 put two years of exports at about sixty-nine thousand trees. Within a few years, the big trees on Singapore island were gone.
+On the sixteenth of August, Queen Victoria sent a message to the American president. It was ninety-eight words long, and it took sixteen hours to get across. That is about ten minutes a word. But by ship, it would have taken ten days.
 
-The Channel is about twenty miles wide. The Atlantic is about two thousand. Could the gum cross that?
+In New York, people were so excited that they almost burned down City Hall. Their fireworks set the roof on fire, and the wooden statue of Justice fell through into the hall below.
 
-## 4a The merchant
+On the first of September, the city held a big parade for the cable. Those same days, its signals were fading. Within weeks, the line was dead.
 
-In 1854, a New York paper merchant took it on: Cyrus Field. He had made his fortune, and retired at thirty-three.
+## 3c Inside the wire
 
-The cable was too big for any one ship, so it was split between two warships, one British and one American. The plan was to meet in the middle of the ocean, join the two halves, and sail apart, one ship to Ireland and one to Newfoundland, paying out cable behind them.
+To see what went wrong, cut the cable open. In the middle is copper, to carry the current. Around the copper is the gum, to keep the current in. Around the gum is tarred hemp, and around that, iron wire, to keep the cable from snapping.
 
-## 4b The splice
+The first problem was the gum. The cable had waited for months before it was laid, some of it out in the summer sun. In places, the gum had gone soft.
 
-In June 1858, on the way out, the fleet ran into a storm that lasted about ten days. On the British ship, forty-five men were hurt, and part of the cable was damaged.
+The second problem was the distance. On land, a relay makes the signal strong again. Under the sea, there was no relay. And a very long cable fills up with electricity slowly, like a long hose fills with water. So a sharp tap in Ireland came out in Newfoundland as a slow, weak swell.
 
-On the twenty-ninth of July, in mid-ocean, the two ships joined the ends. Then they turned away from each other, one east to Ireland and one west to Newfoundland, with the cable running out over their sterns day and night. If it snapped now, it was gone, two miles down.
+Wildman Whitehouse, the cable company's electrician, had an answer: push harder, with up to about two thousand volts. But he was pushing on gum that was already weak. Somewhere on the sea floor, it gave way, and the current leaked into the sea.
 
-A week later, both ends were ashore. That is the cable you met at the start: ninety-eight words in sixteen hours, and within weeks, silence.
+## 3d The hook
 
-Then America went to war with itself. The cable waited seven years.
+It was seven years before anyone tried the Atlantic again. When Abraham Lincoln was shot, in April 1865, the news still took twelve days to reach London.
 
-## 5a The giant
+That summer, the biggest ship in the world set out, the Great Eastern. She could carry the whole cable by herself. Two days short of Newfoundland, the cable snapped, and the end sank in water two miles deep.
 
-The ship was the Great Eastern, by far the biggest ship in the world. She was built to carry passengers, and as a liner she was a failure. But her hold could take the whole cable, and the coal to carry it across.
+In 1866, she came back and laid another one, and this one worked. But the crew was not done. They went back for the cable they had lost. They let down a hook on a rope two miles long, dragged it across the sea floor, and caught it.
 
-And this time, Thomson was on board, with his mirror. The signal would be read, not forced.
+They joined it to new cable and took it the rest of the way. Now there were two cables across the Atlantic.
 
-## 5b The hook
+And this time, nobody pushed harder. A scientist named William Thomson had a way to listen better. He hung a tiny mirror on a thread, with a magnet on its back. Even a very weak current could turn it, and a spot of light swung across a scale.
 
-In the summer of 1865, two days short of Newfoundland, the cable snapped and slid over the side. It sank in water two miles deep. They lowered hooks on ropes to fish it up, and failed.
+Now the Queen's message would have taken about twelve minutes. But it was still one message at a time. How do you send a million at once?
 
-A year later they came back with a new cable. On the twenty-seventh of July 1866, it reached Heart's Content in Newfoundland, and Field sent word: the cable "is laid, and is in perfect working order."
+## 4a The glass
 
-Then the Great Eastern did something even harder. She sailed back to where the 1865 cable had gone down, lowered a hook on a rope two miles long, and fished it up off the floor of the ocean. The crew joined it to new cable and carried it the rest of the way. Before the summer was out, there were two cables across the Atlantic, and both of them worked.
+Chapter four, the glass.
 
-At about eight words a minute, the Queen's message would now have taken about twelve minutes.
+For more than a hundred years, the cables carried electricity: first dots and dashes, then voices. Then, in the 1960s, an engineer named Charles Kao was experimenting with light and glass.
 
-## 6a Glass for copper
+In the glass they had then, light faded out after about sixty-five feet. But Kao found that the glass was not to blame. The dirt in it was. Shine a light into very clear glass, and it just keeps going, for sixty miles.
 
-Since then, the sea floor has filled with cables, about six hundred of them today. Now light, in glass, carries the signal.
+Take a long, thin thread of that glass. Light goes in at one end. It hits the side at such a low angle that it bounces back in, again and again, all the way to the far end. In the old cable, a sharp tap became a slow swell. A flash of light stays a flash, and it crosses the ocean at the speed of light.
 
-But a modern cable is the same idea: a thread to carry the signal, a coat to keep the sea out, and armour. The gum lasted for most of a century, until plastic took its place.
+Kao was so excited that he went from one glass factory to the next to tell people about it. In 1970, the first thread that clear was made.
 
-Ships still lay the cables. And when one breaks, a ship still goes out, lowers a hook, and fishes it up off the sea floor.
+To make the thread, a rod of very pure glass is heated until it goes soft, and pulled out as thin as a hair. One rod makes many miles of it.
 
-## 6b Down, not up
+With that, they could build a cable. In 1988, the first glass cable crossed the Atlantic. It could carry about forty thousand phone calls at once. The message is still on and off, like Morse's dots and dashes. But now it flashes billions of times a second.
 
-So when you call someone across an ocean, your voice does not go up. It goes down: to the tower, into the ground, and out along the bottom of the sea.
+The relays are on the sea floor now. About every forty or fifty miles, an amplifier makes the light bright again.
 
-Queen Victoria's ninety-eight words took sixteen hours. Today, the same words cross the Atlantic in about a thirtieth of a second. Getting there took twelve years, one cable that died, and the big trees of Singapore.
+Cut a modern cable open, and it is the same idea as in 1858: a thread to carry the signal, a coat to keep the sea out, and steel to keep it from snapping. There are about six hundred cables on the sea floor today.
 
-The first cable lasted a few weeks. Its descendants carry almost everything. They lie where it lay, in the dark, on the floor of the sea.
+## 4b Thirty-eight days
+
+Cables still break. The islands of Tonga, in the Pacific, had one cable to the rest of the world. In January 2022, a volcano blew up under the sea and tore it apart. About a hundred thousand people were cut off.
+
+A ship had to sail out, let down a hook and pull up the broken ends, just like in 1866. The crew put in about fifty-seven miles of new cable. It took thirty-eight days.
+
+Until then, there was only one way to get a message out: up.
+
+## 5a The satellite
+
+Chapter five, the satellite.
+
+A satellite is a relay in the sky. It catches a radio signal from the ground and sends it down again somewhere else.
+
+SpaceX's Starlink satellites fly low, about three hundred miles up. Each one crosses your sky in a few minutes, so there has to be another one right behind it. The first ones went up in 2019. Now there are more than eleven thousand.
+
+A dish on your roof sends your message up by radio. If there is a station on the ground nearby, the satellite sends it straight back down. If there is not, it passes the message to the next satellite with a laser. That one passes it to the next, and the next, until there is a station below. And that station is plugged into a glass cable.
+
+## 6a Why the wire
+
+So why do we still need a wire under the sea? In 2025, SpaceX said all its satellites together could carry about four hundred and fifty trillion bits a second. One new cable, from America to Spain, is built to carry four hundred and eighty. SpaceX keeps adding more. But there are about six hundred cables.
+
+Satellites reach the places a cable cannot: a ship, a plane, an island whose cable has just snapped. Between continents, almost everything else goes through the glass.
+
+## 6b The bird
+
+By ship, the Queen's message would have taken ten days. The first cable took sixteen hours. The next one took twelve minutes. Now it takes a thirtieth of a second.
+
+In 1850, the fastest thing we had was a bird. The birds are still up there, and now the satellites are up there with them.

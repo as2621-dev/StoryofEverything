@@ -1,0 +1,125 @@
+[
+ {
+  "t": 0.6,
+  "sfx": "ui_whoosh_short",
+  "note": "the dark core opens like an iris onto the sea",
+  "gain_db": -11
+ },
+ {
+  "t": 3.0,
+  "sfx": "ui_pop",
+  "note": "pin and glow on Singapore at the end of the push-in",
+  "gain_db": -6
+ },
+ {
+  "t": 4.95,
+  "sfx": "paper_slide",
+  "note": "water tank rises in the centre (cream)",
+  "gain_db": -7
+ },
+ {
+  "t": 9.0,
+  "sfx": "splash",
+  "note": "ordinary coated wire dips into the tank",
+  "gain_db": -7
+ },
+ {
+  "t": 9.45,
+  "sfx": "spark",
+  "note": "sparks fizz out of the coating",
+  "gain_db": -5
+ },
+ {
+  "t": 10.783,
+  "sfx": "paper_slide",
+  "note": "Montgomerie figure and name card placed",
+  "gain_db": -7
+ },
+ {
+  "t": 13.883,
+  "sfx": "paper_slide",
+  "note": "machete slides in",
+  "gain_db": -6
+ },
+ {
+  "t": 16.233,
+  "sfx": "boil",
+  "note": "steaming bowl of hot water",
+  "gain_db": -12,
+  "dur": 6.4
+ },
+ {
+  "t": 28.583,
+  "sfx": "ui_whoosh",
+  "note": "parcel travels Singapore to London, camera tracks it",
+  "gain_db": -7
+ },
+ {
+  "t": 31.283,
+  "sfx": "paper_rustle",
+  "note": "parcel opens, splints and handle fan out",
+  "gain_db": -5
+ },
+ {
+  "t": 37.15,
+  "sfx": "paper_slide",
+  "note": "Siemens portrait placed",
+  "gain_db": -7
+ },
+ {
+  "t": 49.1,
+  "sfx": "thud",
+  "note": "screw press lands",
+  "gain_db": -6
+ },
+ {
+  "t": 49.4,
+  "sfx": "ship_creak",
+  "note": "press screw turns, wire comes out coated",
+  "gain_db": -12,
+  "dur": 2.3
+ },
+ {
+  "t": 54.25,
+  "sfx": "paper_slide",
+  "note": "SIEMENS & HALSKE 1847 sign placed on the wire timeline",
+  "gain_db": -6
+ },
+ {
+  "t": 56.15,
+  "sfx": "ui_click_soft",
+  "note": "modern SIEMENS label",
+  "gain_db": -6
+ },
+ {
+  "t": 59.55,
+  "sfx": "waves",
+  "note": "gum-coated wire in seawater",
+  "gain_db": -13,
+  "dur": 5.8
+ },
+ {
+  "t": 62.75,
+  "sfx": "ui_click_soft",
+  "note": "pulse dot crosses the coated wire",
+  "gain_db": -5
+ },
+ {
+  "t": 70.6,
+  "sfx": "ui_click_soft",
+  "note": "pulse dot crosses Dover to Calais",
+  "gain_db": -5
+ },
+ {
+  "t": 76.5,
+  "sfx": "tree_fall",
+  "note": "trees fall left to right during the push-in",
+  "gain_db": -5
+ },
+ {
+  "t": 93.3,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "one continuous pull-out from the Channel to the North Atlantic",
+  "gain_db": -6
+ }
+]

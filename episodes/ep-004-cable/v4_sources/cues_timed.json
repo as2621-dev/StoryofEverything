@@ -1,0 +1,612 @@
+[
+ {
+  "section": "0a",
+  "para": 0,
+  "kind": "visual",
+  "anchor": null,
+  "text": "1850. A paper pigeon flies over the roofs of Brussels; the camera flies with it. Fields and a railway slide in below. At \"train\", the bird passes a steam train: tag 8 HOURS. At \"bird\", tag 2 HOURS.",
+  "t": 0.0,
+  "para_start": 0.0,
+  "para_end": 13.46
+ },
+ {
+  "section": "0a",
+  "para": 1,
+  "kind": "visual",
+  "anchor": "Today",
+  "text": "Time slows down. The wing starts one single beat. Behind it a globe turns, and a line of light runs from London to Auckland. It arrives as the wing finishes its beat.",
+  "t": 14.34,
+  "para_start": 14.46,
+  "para_end": 22.61
+ },
+ {
+  "section": "0a",
+  "para": 2,
+  "kind": "visual",
+  "anchor": "In between",
+  "text": "Back to full speed, one long flight. Poles and wires rise under the bird; the land ends; a ship lets a cable down to the sea floor; the bird climbs until the sky is black, and its wings turn into solar panels. At \"goes up\", lines of light climb from the Earth to the satellites. At \"does not\", the lines go out and the camera falls: clouds, sea, dark water, sea floor. At \"ninety-nine\", MORE THAN 99%. At \"garden hose\", a garden hose lies next to the cable.",
+  "t": 22.96,
+  "para_start": 23.06,
+  "para_end": 51.3
+ },
+ {
+  "section": "0b",
+  "para": 3,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The camera climbs from the cable back up through the sea to the bird, then to the satellites, and comes down again to the cable on \"under the sea\".",
+  "t": 52.9,
+  "para_start": 52.9,
+  "para_end": 64.85
+ },
+ {
+  "section": "0b",
+  "para": 4,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The road map. \"5 Chapters\". Each icon lands on its own word along a dotted line, then all five shrink into the bar at the top right.",
+  "t": 65.68,
+  "para_start": 65.68,
+  "para_end": 74.66
+ },
+ {
+  "section": "1a",
+  "para": 5,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card. A pigeon lands under the words \"Chapter 1\".",
+  "t": 77.86,
+  "para_start": 77.86,
+  "para_end": 79.61
+ },
+ {
+  "section": "1a",
+  "para": 6,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 95.51,
+  "para_start": 81.41,
+  "para_end": 95.51
+ },
+ {
+  "section": "1a",
+  "para": 6,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Map of Europe. The two wires draw on: Paris to Brussels, Berlin to Aachen, with pulses running. The gap glows red: 75 MILES.",
+  "t": 81.41,
+  "para_start": 81.41,
+  "para_end": 95.51
+ },
+ {
+  "section": "1a",
+  "para": 7,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The map zooms into Aachen. A pigeon house on a red roof. The birds come out: 45.",
+  "t": 96.09,
+  "para_start": 96.09,
+  "para_end": 104.32
+ },
+ {
+  "section": "1a",
+  "para": 8,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Side view of the whole trip: Brussels on the left, Aachen on the right. A bird flies right. At \"rode the train\", the basket goes left on the train. At \"tied a note\", close on the hands. At \"let it go\", the bird flies home.",
+  "t": 105.27,
+  "para_start": 105.27,
+  "para_end": 122.12
+ },
+ {
+  "section": "1a",
+  "para": 9,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The pigeon stands in the middle while the world changes behind it: the tiny note, night, a one-way arrow, an ocean.",
+  "t": 122.92,
+  "para_start": 122.92,
+  "para_end": 133.84
+ },
+ {
+  "section": "1a",
+  "para": 10,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Poles march across the gap and the wire closes. The pigeon sits down on the wire. A spark runs under its feet.",
+  "t": 134.67,
+  "para_start": 134.67,
+  "para_end": 143.59
+ },
+ {
+  "section": "2a",
+  "para": 11,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card, telegraph pole.",
+  "t": 146.79,
+  "para_start": 146.79,
+  "para_end": 148.71
+ },
+ {
+  "section": "2a",
+  "para": 12,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 164.17,
+  "para_start": 150.51,
+  "para_end": 164.17
+ },
+ {
+  "section": "2a",
+  "para": 12,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The parts land on their words: battery, switch, wire. A hand presses the switch: copper dots run. It lets go: they stop.",
+  "t": 150.51,
+  "para_start": 150.51,
+  "para_end": 164.17
+ },
+ {
+  "section": "2a",
+  "para": 13,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The camera follows the wire to the far end: the coil on its iron core. The iron pulls the arm down, the arm marks the moving strip, the spring lifts it.",
+  "t": 164.76,
+  "para_start": 164.76,
+  "para_end": 183.29
+ },
+ {
+  "section": "2a",
+  "para": 14,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Close on the strip: a dot, a dash, then letters with their patterns.",
+  "t": 184.29,
+  "para_start": 184.29,
+  "para_end": 191.12
+ },
+ {
+  "section": "2a",
+  "para": 15,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Washington to Baltimore on a map, 40 miles. The strip prints WHAT HATH GOD WROUGHT while a pigeon has only just left.",
+  "t": 192.12,
+  "para_start": 192.12,
+  "para_end": 208.38
+ },
+ {
+  "section": "2b",
+  "para": 16,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The line of poles crosses the fields; the dots fade. A relay hut: weak dots work the magnet, the switch closes, strong dots run on. Then hut after hut across the land.",
+  "t": 209.98,
+  "para_start": 209.98,
+  "para_end": 235.06
+ },
+ {
+  "section": "2b",
+  "para": 17,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The poles reach the beach. The wire goes into the water and the dots leak out. A mail steamer crosses: 10 DAYS.",
+  "t": 236.06,
+  "para_start": 236.06,
+  "para_end": 251.4
+ },
+ {
+  "section": "3a",
+  "para": 18,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card, the end of a cable.",
+  "t": 254.6,
+  "para_start": 254.6,
+  "para_end": 256.73
+ },
+ {
+  "section": "3a",
+  "para": 19,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 279.01,
+  "para_start": 258.53,
+  "para_end": 279.01
+ },
+ {
+  "section": "3a",
+  "para": 19,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The gum tree, sap running into a cup. Hands knead the brown gum over hot water. It sets hard. A row of trees falls.",
+  "t": 258.53,
+  "para_start": 258.53,
+  "para_end": 279.01
+ },
+ {
+  "section": "3a",
+  "para": 20,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The press: bare copper goes in, coated wire comes out, the copper dead centre. Then the Channel, and London.",
+  "t": 279.95,
+  "para_start": 279.95,
+  "para_end": 298.9
+ },
+ {
+  "section": "3a",
+  "para": 21,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The Channel and the Atlantic drawn to the same scale.",
+  "t": 299.9,
+  "para_start": 299.9,
+  "para_end": 305.04
+ },
+ {
+  "section": "3b",
+  "para": 22,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Two warships stern to stern, the cable between them. Storm. Snap, snap, snap. Then it holds, and they sail apart with the cable going down two miles.",
+  "t": 306.64,
+  "para_start": 306.64,
+  "para_end": 333.14
+ },
+ {
+  "section": "3b",
+  "para": 23,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The Queen's message prints one word at a time while the clock runs to 16 hours. A steamer on the same line: 10 days.",
+  "t": 334.14,
+  "para_start": 334.14,
+  "para_end": 350.62
+ },
+ {
+  "section": "3b",
+  "para": 24,
+  "kind": "visual",
+  "anchor": null,
+  "text": "City Hall, fireworks, fire, the statue falls through.",
+  "t": 351.59,
+  "para_start": 351.59,
+  "para_end": 363.07
+ },
+ {
+  "section": "3b",
+  "para": 25,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The parade on Broadway. Under the street the signal fades out. The line goes flat.",
+  "t": 364.07,
+  "para_start": 364.07,
+  "para_end": 374.76
+ },
+ {
+  "section": "3b",
+  "para": 25,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 2s",
+  "t": 374.76,
+  "para_start": 364.07,
+  "para_end": 374.76
+ },
+ {
+  "section": "3c",
+  "para": 26,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The cut-away, coaxial, on a dashed centre line. Copper, gum, hemp, iron, each on its word.",
+  "t": 376.76,
+  "para_start": 376.76,
+  "para_end": 393.81
+ },
+ {
+  "section": "3c",
+  "para": 27,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The factory yard, coils in the sun. Back to the cut-away: the gum goes soft all the way round.",
+  "t": 394.77,
+  "para_start": 394.77,
+  "para_end": 404.68
+ },
+ {
+  "section": "3c",
+  "para": 28,
+  "kind": "visual",
+  "anchor": null,
+  "text": "On land, relays. Under the sea, none. A sharp tap goes into the long cable and comes out as a low, wide swell, like water filling a long hose.",
+  "t": 405.58,
+  "para_start": 405.58,
+  "para_end": 426.19
+ },
+ {
+  "section": "3c",
+  "para": 29,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Two desks. Whitehouse turns up the voltage. Thomson's mirror turns and the spot of light swings across the scale.",
+  "t": 427.08,
+  "para_start": 427.08,
+  "para_end": 448.63
+ },
+ {
+  "section": "3c",
+  "para": 30,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The sea floor. The soft gum gives way. Copper dots pour out into the water.",
+  "t": 449.58,
+  "para_start": 449.58,
+  "para_end": 458.67
+ },
+ {
+  "section": "3d",
+  "para": 31,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A newspaper with the news of Lincoln, carried by a steamer: 12 DAYS.",
+  "t": 460.27,
+  "para_start": 460.27,
+  "para_end": 470.36
+ },
+ {
+  "section": "3d",
+  "para": 32,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The Great Eastern, next to the 1858 ships for size. The cable runs out behind her. It snaps, and the end sinks two miles.",
+  "t": 471.15,
+  "para_start": 471.15,
+  "para_end": 486.04
+ },
+ {
+  "section": "3d",
+  "para": 33,
+  "kind": "visual",
+  "anchor": null,
+  "text": "1866. A second line is laid. Then the hook goes down, drags along the sea floor, and catches the lost cable.",
+  "t": 486.92,
+  "para_start": 486.92,
+  "para_end": 503.72
+ },
+ {
+  "section": "3d",
+  "para": 34,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.6s",
+  "t": 521.06,
+  "para_start": 505.32,
+  "para_end": 521.06
+ },
+ {
+  "section": "3d",
+  "para": 34,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Two lines across the Atlantic. The Queen's message: 12 minutes. Then one dot at a time crosses, and a crowd of dots waits behind it.",
+  "t": 505.32,
+  "para_start": 505.32,
+  "para_end": 521.06
+ },
+ {
+  "section": "4a",
+  "para": 35,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card, a glass thread with a point of light.",
+  "t": 524.26,
+  "para_start": 524.26,
+  "para_end": 526.72
+ },
+ {
+  "section": "4a",
+  "para": 36,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 554.88,
+  "para_start": 528.52,
+  "para_end": 554.88
+ },
+ {
+  "section": "4a",
+  "para": 36,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Dots and dashes, then a voice wave, in a copper wire. Then glass: a beam dies in 65 feet of cloudy glass, and runs 60 miles in clear glass.",
+  "t": 528.52,
+  "para_start": 528.52,
+  "para_end": 554.88
+ },
+ {
+  "section": "4a",
+  "para": 37,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A glass rod in a furnace. A drop falls and pulls out a thread, which runs down onto a reel.",
+  "t": 555.63,
+  "para_start": 555.63,
+  "para_end": 565.78
+ },
+ {
+  "section": "4a",
+  "para": 38,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Inside the thread. The light bounces along. It goes on and off, faster and faster.",
+  "t": 566.49,
+  "para_start": 566.49,
+  "para_end": 583.17
+ },
+ {
+  "section": "4a",
+  "para": 39,
+  "kind": "visual",
+  "anchor": null,
+  "text": "1988: the Atlantic line turns to light. A wall of 40,000 calls. An amplifier on the sea floor: the light comes in weak and goes out bright.",
+  "t": 584.03,
+  "para_start": 584.03,
+  "para_end": 598.0
+ },
+ {
+  "section": "4a",
+  "para": 40,
+  "kind": "visual",
+  "anchor": null,
+  "text": "1858 and today, cut open side by side: thread, coat, steel. Then the whole web of cables on a world map.",
+  "t": 598.8,
+  "para_start": 598.8,
+  "para_end": 613.63
+ },
+ {
+  "section": "4b",
+  "para": 41,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The map zooms to Tonga. One line runs to it. The volcano goes up. The line tears. The lights in the town go out.",
+  "t": 615.23,
+  "para_start": 615.23,
+  "para_end": 632.4
+ },
+ {
+  "section": "4b",
+  "para": 42,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The repair ship, the hook, the broken end. The days count up to 38. The lights come back.",
+  "t": 632.85,
+  "para_start": 632.85,
+  "para_end": 645.71
+ },
+ {
+  "section": "4b",
+  "para": 43,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The camera tilts from the dark island up into the sky.",
+  "t": 646.32,
+  "para_start": 646.32,
+  "para_end": 650.65
+ },
+ {
+  "section": "5a",
+  "para": 44,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card, a satellite.",
+  "t": 653.85,
+  "para_start": 653.85,
+  "para_end": 655.89
+ },
+ {
+  "section": "5a",
+  "para": 45,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 678.04,
+  "para_start": 657.69,
+  "para_end": 678.04
+ },
+ {
+  "section": "5a",
+  "para": 45,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A signal goes up and comes down somewhere else. Telstar crosses the Atlantic sky; the television picture is there only while both sides can see it.",
+  "t": 657.69,
+  "para_start": 657.69,
+  "para_end": 678.04
+ },
+ {
+  "section": "5a",
+  "para": 46,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The Earth and the high orbit, to scale. The satellite turns with the Earth. A question goes up and down, the answer goes up and down: half a second.",
+  "t": 678.65,
+  "para_start": 678.65,
+  "para_end": 695.03
+ },
+ {
+  "section": "5b",
+  "para": 47,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The low orbit next to the high one. One satellite crosses the sky, then the next, then the next, until the globe is full of them.",
+  "t": 696.63,
+  "para_start": 696.63,
+  "para_end": 717.7
+ },
+ {
+  "section": "5b",
+  "para": 48,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The house with the dish. Inside the dish, hundreds of antennas. The beam follows one satellite and jumps to the next. Down to a ground station. Lasers pass it on over the ocean. The ground station's plug goes into a glass cable.",
+  "t": 718.52,
+  "para_start": 718.52,
+  "para_end": 743.28
+ },
+ {
+  "section": "5b",
+  "para": 49,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The phone and the 5G tower. Radio to the tower, then down the tower and into the cable in the ground.",
+  "t": 744.03,
+  "para_start": 744.03,
+  "para_end": 755.23
+ },
+ {
+  "section": "6a",
+  "para": 50,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The swarm on the left, one cable on the right, and two bars: 450 and 480. Then the bar for one cable is joined by six hundred lines.",
+  "t": 758.43,
+  "para_start": 758.43,
+  "para_end": 781.12
+ },
+ {
+  "section": "6a",
+  "para": 51,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A ship, a plane, an island, each with a beam from the sky. Then the glass thread, full of light.",
+  "t": 782.03,
+  "para_start": 782.03,
+  "para_end": 793.74
+ },
+ {
+  "section": "6b",
+  "para": 52,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Four lanes across the Atlantic, one per time. 10 days, 16 hours, 12 minutes, 1/30 of a second.",
+  "t": 795.34,
+  "para_start": 795.34,
+  "para_end": 806.66
+ },
+ {
+  "section": "6b",
+  "para": 53,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The pigeon sits on the roof beside the dish and takes off. The camera goes the other way: beach, water, sea floor, the thread of light in the dark. Hold.",
+  "t": 807.65,
+  "para_start": 807.65,
+  "para_end": 827.69
+ }
+]

@@ -1,0 +1,11 @@
+/* c5: rising-number chip and quote card */
+.c5-chip { position: absolute; padding: 18px 24px 16px; }
+.c5-chip-body { position: relative; }
+.c5-chip-head { font-family: "IBM Plex Mono", monospace; font-size: 17px; font-weight: 600; letter-spacing: 0.16em; color: #6A5F4C; margin-bottom: 10px; }
+.c5-chip-row { position: relative; font-family: "IBM Plex Mono", monospace; font-size: 25px; font-weight: 600; letter-spacing: 0.08em; color: #242018; line-height: 40px; padding: 0 10px; }
+.c5-chip-hl { position: absolute; inset: 3px 0 3px 0; background: #E9C77E; border-radius: 3px; opacity: 0; }
+.c5-chip-txt { position: relative; }
+.c5-quote { position: absolute; padding: 54px 70px 46px; }
+.c5-quote-body { position: relative; }
+.c5-quote-text { font-family: "Newsreader", serif; font-size: 58px; font-weight: 600; line-height: 1.18; color: #242018; letter-spacing: -0.01em; text-wrap: balance; }
+.c5-quote-src { margin-top: 28px; font-family: "IBM Plex Mono", monospace; font-size: 22px; font-weight: 600; letter-spacing: 0.16em; color: #5A5040; }

@@ -1,0 +1,48 @@
+// c5 "wall", shown in two places: PART wall1 (old times 60.1-68.3) and PART wall2 (old times 67.55-75.05): 1988, the line of light crosses the Atlantic; one phone becomes 40,000; the relay hut sinks to the sea floor and
+// becomes an amplifier; every 40 to 50 miles the light is made bright again.
+const { C, E, S, f2, seg, win, track, spline, mix, clamp, land } = V4;
+const W1 = PART === "wall1", T0 = W1 ? 60.1 : 67.55, LEN = W1 ? 8.3 : 7.5, sc = V4.scene("wall", LEN, { t0: T0, date: " ", active: 3 }), st = sc.st, tl = sc.tl, top = sc.top;
+const paper = (c) => Kit.paperFill(st.svg, c), rect = (p, x, y, w, h, c) => S("rect", { x, y, width: w, height: h, fill: paper(c) }, p), uid = st.ctx.id;
+V4.wipe(sc); if (W1) { sc.date(60.65, "1988"); sc.date(64.2, " "); }
+// ================================================================ 1: the Atlantic
+const AW = sc.world(T0, 64.85), W = S("g", null, AW), mp = V4.map(W, { center: [-38, 45], scale: 1130, r: [2300, 1500], k: 20 }), ll = (a) => V4.path(V4.curve(a.map((q) => mp.P(q)), 14));
+const old = ll([[-10.3, 51.95], [-20, 52.6], [-32, 52.3], [-44, 50.4], [-53.3, 47.9]]), trunk = ll([[-74.2, 39.6], [-69, 39.6], [-60, 40.6], [-50, 42.8], [-38, 45.8], [-26, 47.9], [-14, 48.9]]), b1 = ll([[-14, 48.9], [-9, 49.7], [-4.6, 50.8]]), b2 = ll([[-14, 48.9], [-9, 48.6], [-4.4, 47.8]]);
+const wo = V4.wire(W, old, [["#4A2A14", 15], [C.copper, 9]]), of = V4.flow(W, old, { color: "#FFD9A8", r: 4.4, gap: 46, halo: 0.3 }), tw = [trunk, b1, b2].map((p) => V4.wire(W, p, [["#0E4F48", 20], ["#7FEFDC", 12], ["#FFFFFF", 4]])), tf = V4.flow(W, trunk, { color: "#FFFFFF", r: 4, dash: 26, gap: 90, halo: 0.35 }), hd = V4.glow(W, "teal", 130), hw = V4.glow(W, "white", 34), rg = V4.rings(W, C.teal, 3), ends = [[-74.2, 39.6], [-4.6, 50.8], [-4.4, 47.8]].map((q) => { const p = mp.P(q); return S("circle", { cx: f2(p[0]), cy: f2(p[1]), r: 13, fill: C.cream, stroke: "#0E4F48", "stroke-width": 7 }, W); });
+const t0 = V4.tag(W, "1866", { size: 54, color: C.copperDark }), t1 = V4.tag(W, "1988", { size: 84, color: "#0E6B60" });
+const cam = V4.cam([[W, 1]], [0, 0]);
+sc.on((t) => {
+  const u = seg(t, T0, 64.9, E.sine); cam({ x: mix(-60, 20, u), y: mix(-30, -50, u), s: mix(1.04, 1.16, u) }); of.paint(t * 90, 0, old.L, 1);
+  const g = seg(t, 62.15, 63.45, E.io2), LL = trunk.L * g, q = trunk.atL(LL); tw[0].draw(0, LL); tw[0].o(g > 0 ? 1 : 0); const h = seg(t, 63.45, 63.75, E.lin); tw[1].draw(0, b1.L * h); tw[2].draw(0, b2.L * h); tw[1].o(h > 0 ? 1 : 0); tw[2].o(h > 0 ? 1 : 0); tf.paint(t * 620, 0, LL, g > 0 ? 1 : 0); hd.at(q[0], q[1], g > 0 && h < 1 ? 1 : 0); hw.at(q[0], q[1], g > 0 && h < 1 ? 1 : 0);
+  V4.op(ends[0], seg(t, 62.0, 62.15)); V4.op(ends[1], h); V4.op(ends[2], h); const pe = mp.P([-4.6, 50.8]); rg(t, 63.72, pe[0], pe[1], 130);
+  const p0 = old.at(0.5), p1 = trunk.at(0.5), l = land(t, 60.95), o1 = seg(t, 60.4, 60.7); t0.at(p0[0], p0[1] - 62, { o: o1 }); t1.at(p1[0] + 10, p1[1] + 172, l);
+}, T0, 64.85);
+// ================================================================ 2: one phone, then forty thousand
+const PW = sc.world(64.1, W1 ? 99 : 64.1), PG = S("g", null, PW), G = S("g", null, PG); rect(PG, -20, -20, 1960, 1120, "#E9E0CA"); PG.appendChild(G); const cw = 100, ch = 87.9, pid = "wl-p" + uid, pt = S("pattern", { id: pid, patternUnits: "userSpaceOnUse", x: 0, y: 0, width: cw, height: ch }, st.ctx.defs); S("image", { href: "assets/v4/desk-phone.webp", x: 9, y: f2((ch - 82 * 859 / 1576) / 2), width: 82, height: f2(82 * 859 / 1576), preserveAspectRatio: "none" }, pt);
+S("rect", { x: -125 * cw, y: -80 * ch, width: 250 * cw, height: 160 * ch, fill: "url(#" + pid + ")" }, G); const nt = V4.tag(PW, "40,000 calls", { size: 150, w: 980 }); nt.text.set("1 call"); V4.slide(sc, AW, PW, 64.2, 0.5, "x", 1);
+sc.on((t) => {
+  const z = seg(t, 64.75, 66.75, E.io2), s = Math.exp(mix(Math.log(9.4), Math.log(0.0768), z)), k = seg(z, 0, 0.5, E.lin); G.setAttribute("transform", "translate(960,540) scale(" + s.toFixed(5) + ") translate(" + f2(-mix(cw / 2, 0, k)) + "," + f2(-mix(ch / 2, 0, k)) + ")");
+  const n = Math.min(40000, Math.max(1, Math.round((1920 / (cw * s)) * (1080 / (ch * s))))), v = z >= 1 ? 40000 : n < 100 ? n : n < 1000 ? Math.round(n / 10) * 10 : Math.round(n / 100) * 100, l = land(t, 65.15); nt.text.set(String(v).replace(/\B(?=(\d{3})+(?!\d))/g, ",") + (v === 1 ? " call" : " calls")); nt.at(960, 540, { s: l.s * (1 + 0.05 * Math.max(0, 1 - Math.abs(t - 66.8) / 0.18)), o: l.o });
+}, 64.1, W1 ? 99 : 64.1);
+// ================================================================ 3: the sea floor
+const SW = sc.world(W1 ? 99 : 67.5, 100), D = S("g", null, SW);
+const LV = -640; rect(D, -7000, -4200, 16000, 3700, "#DDE4DC"); V4.clouds(D, [[1, -1300, -1500, 1500], [2, 1200, -1650, 1300], [3, 3400, -1450, 1400]])(0); const sh = V4.pic(D, "cargo-ship", { w: 1300, ax: 0.5, ay: 0.93 }), sea = V4.sea(D, { x0: -7000, x1: 9000, y: LV, rows: 2, step: 110, wl: 300, amp: 26, to: -200, colors: ["#8BADBA", "#6F93A4"] });
+[["#557789", -430], ["#3E5D71", -160], ["#2C475C", 90], ["#223C52", 300], ["#1D3448", 460], ["#182C3F", 620]].forEach(([c, y], i) => { let d = "M-7000," + y; for (let x = -7000; x <= 9000; x += 80) d += " L" + x + "," + f2(y + 16 * Math.sin(x / 230 + i * 2) + 6 * Math.sin(x / 97 + i)); S("path", { d: d + " V1700 H-7000 Z", fill: paper(c) }, D); });
+const TW = 1960, TH = TW * 1210 / 2150; V4.strip(D, "seafloor", { x: -6160, y: 1100 - TH, w: TW, tiles: [0, 1, 2, 3, 4, 5, 6] }); rect(D, -7000, 1090, 16000, 5000, "#0F1C2A");
+const YC = 868, SPC = 2050, XA = [960 - 2 * SPC, 960 - SPC, 960, 960 + SPC, 960 + 2 * SPC], AWD = 900, near = (x) => { let m = 1e9; XA.forEach((a) => { m = Math.min(m, Math.abs(x - a)); }); return clamp((m - 430) / 300, 0, 1); }, cp = []; for (let x = -5200; x <= 7100; x += 30) cp.push([x, YC + near(x) * (15 * Math.sin(x / 190) + 9 * Math.sin(x / 83))]); const CP = V4.path(cp), lx = (x) => { for (let i = 1; i < cp.length; i++) if (cp[i][0] >= x) return CP.acc[i]; return CP.L; };
+V4.wire(D, CP, [["#0C151D", 34], ["#59656D", 23], ["#8A959B", 6]]); const segs = []; for (let i = -1; i < 5; i++) { const a = i < 0 ? -5200 : XA[i] + 380, b = i > 3 ? 7100 : XA[i + 1] - 380, N = 6; for (let j = 0; j < N; j++) segs.push([lx(mix(a, b, j / N)), lx(mix(a, b, (j + 1) / N)), Math.pow(1 - j / (N - 0.35), 1.15), V4.flow(D, CP, { color: "#8FF0DE", r: 7.5, dash: 26, gap: 96, halo: 0.5 })]); }
+const amps = XA.map((x) => { const p = V4.pic(D, "amplifier", { w: AWD }); return [p, x]; }), ag = V4.glow(D, "teal", 330); D.insertBefore(ag.g, amps[0][0].g);
+const uw = FX.tint(st, "wl-uw" + uid, [0.42, 0, 0, 0, 0.05, 0, 0.55, 0, 0, 0.11, 0, 0, 0.72, 0, 0.18, 0, 0, 0, 1, 0]), hG = S("g", null, D), hut = V4.pic(hG, "relay-hut", { w: 640, ax: 0.5, ay: 0.985 }); hut.im.setAttribute("filter", uw); const bub = []; { const r = Kit.rng("wl-b"); for (let i = 0; i < 26; i++) bub.push([S("circle", { fill: "none", stroke: "#CFE6EA", "stroke-width": 4, r: f2(6 + 13 * r()) }, D), r(), r(), r()]); } const du = FX.dust(D, 16, "#5B7285", "wl-d");
+const dim = S("g", null, D), dl = S("path", { d: "M0,0", stroke: "#F4EFE2", "stroke-width": 14, "stroke-linecap": "round", fill: "none" }, dim), UI = sc.world(W1 ? 99 : 69.9, 100), tM = V4.tag(UI, "40 to 50 miles", { size: 76 }), weak = V4.tag(UI, "Weak", { size: 66, color: "#6A7F84" }), bri = V4.tag(UI, "Bright again", { size: 76, color: "#0E6B60" }), cam3 = V4.cam([[D, 1]]);
+sc.on((t) => {
+  const v = cam3({ x: track(t, [[67.6, 960], [69.9, 960], [70.75, 960 + SPC / 2, E.io3], [71.75, 960 + SPC / 2 + 30, E.lin], [72.75, 960, E.io3], [T0 + LEN, 985, E.lin]]), y: track(t, [[67.6, 560], [69.9, 590, E.sine], [70.75, 120, E.io3], [71.75, 110], [72.75, 760, E.io3], [T0 + LEN, 764]]), s: Math.exp(track(t, [[67.6, 0], [69.9, 0.06], [70.75, Math.log(0.37), E.io3], [71.75, Math.log(0.362), E.lin], [72.75, Math.log(1.32), E.io3], [T0 + LEN, Math.log(1.38), E.lin]])) });
+  sea.paint(t); sh.at(700 + 60 * (t - 70), LV + 34 + 7 * Math.sin(t * 1.2), { r: 0.6 * Math.sin(t) });
+  // the hut goes down, lands, and turns into an amplifier
+  const f = seg(t, 67.95, 69.15, (u) => 1 - Math.pow(1 - u, 1.7)), y = mix(-60, YC + 26, f), go = seg(t, 69.42, 69.68, E.in2); hG.setAttribute("transform", "translate(960," + f2(y) + ") rotate(" + f2(5 * Math.sin((t - 67.9) * 3.1) * (1 - f)) + ") scale(" + f2(1 - 0.25 * go) + "," + f2(1 - 0.92 * go) + ")"); V4.op(hG, 1 - seg(go, 0.8, 1)); du.paint(t, 69.12, 960, YC + 22, 420);
+  bub.forEach(([c, a, b, q]) => { const s0 = 67.95 + 1.5 * a, u = (t - s0) / 1.3; if (u <= 0 || u >= 1 || t > 70.4) { V4.op(c, 0); return; } const yb = mix(-60, YC, seg(s0, 67.95, 69.15, E.out2)) - 200; c.setAttribute("cx", f2(960 + (b - 0.5) * 460 + 16 * Math.sin(t * 5 + q * 9))); c.setAttribute("cy", f2(yb - 520 * u)); V4.op(c, 0.8 * (1 - u)); });
+  amps.forEach(([p, x], i) => { const l = i === 2 ? land(t, 69.55, 0.36) : { s: 1, o: seg(t, 69.6, 69.9) }; p.at(x, YC, l); });
+  segs.forEach(([a, b, k, fw]) => fw.paint(t * 520, a, b, seg(t, 69.7, 70.0) * mix(0.16, 1, k)));
+  const pu = 0.5 + 0.5 * Math.sin(t * 6); ag.at(960, YC, seg(t, 72.4, 72.9) * (0.5 + 0.25 * pu), 1.25);
+  const X = (x) => 960 + (x - v.x) * v.s, Yy = (yy) => 540 + (yy - v.y) * v.s, o = win(t, 70.5, 72.0, 0.25, 0.25), l = land(t, 70.75); dl.setAttribute("d", "M960," + (YC - 250) + " v70 M" + (960 + SPC) + "," + (YC - 250) + " v70 M960," + (YC - 215) + " H" + f2(960 + SPC * seg(t, 70.5, 71.1, E.out2))); V4.op(dim, o); tM.at(X(960 + SPC / 2), Yy(YC - 215) - 78, { s: l.s, o: l.o * (1 - seg(t, 71.75, 72.0)) });
+  const a = land(t, 72.7), b = land(t, 73.75); weak.at(238, 470, { s: a.s, o: a.o }); bri.at(1560, 470, { s: b.s, o: b.o });
+}, W1 ? 99 : 67.5, 100);
+sc.done();
