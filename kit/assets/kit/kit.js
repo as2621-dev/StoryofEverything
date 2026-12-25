@@ -248,7 +248,7 @@
       var v = getVars(), cs = getComputedStyle(root);
       var cssChan = (cs.getPropertyValue("--channel") || "").trim().replace(/^["']|["']$/g, "");
       var cssTabs = (cs.getPropertyValue("--chapters") || "").trim().replace(/^["']|["']$/g, "");
-      logo(st, { channel: opts.channel || v.channel || cssChan || "STORY OF EVERYTHING" }); // v2: bottom-right
+      logo(st, { channel: opts.channel || v.channel || cssChan || "STORY OF EVERYTHING INTERESTING" }); // v2: bottom-right
       if (opts.date != null) dateLabel(st, opts.date); // v2: top-left
       var v1tabs = (opts.tabs && opts.tabs !== true) || (!opts.reasons && (v.chapters || cssTabs));
       if (opts.tabs !== false && opts.reasons !== false) {

@@ -16,7 +16,7 @@
 .kit-logo { position: absolute; right: 66px; bottom: 38px; display: flex; align-items: center; gap: 12px; }
 .kit-mark { display: block; overflow: visible; }
 .kit-wordstrip { position: relative; padding: 9px 10px 8px 16px; }
-.kit-wordmark { position: relative; font-family: "IBM Plex Mono", monospace; font-size: 18px; font-weight: 600; letter-spacing: 0.3em; line-height: 1; }
+.kit-wordmark { position: relative; font-family: "IBM Plex Mono", monospace; font-size: 15px; font-weight: 600; letter-spacing: 0.08em; line-height: 1; }
 .kit-tabs { position: absolute; right: 66px; top: 44px; display: flex; gap: 8px; }
 .kit-tab { position: relative; padding: 11px 16px 10px; }
 .kit-tab-sheet { position: absolute; inset: 0; border-radius: 3px 3px 2px 2px; background-size: 256px 256px; }
