@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story of Everything: the channel's music</title>
+<meta name="claude:search" content="Listening page for a YouTube channel's own music: eight original pieces for introduction, normal, curious, excited, sad, tense, wonder and ending scenes, each with a player and a note box. Also an old-against-new music comparison on a full film, and a short study of how ten explainer channels use music and sound effects.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: the channel's review-page format. What to hear on the left, a large note pad on the right; one row per piece. */
+:root {
+  --bg: #eceeed; --panel: #f8f9f8; --ink: #17191a; --muted: #5d6366; --line: #cfd4d3;
+  --red: #b3261e; --red-soft: #f6dcd9; --ok: #2f6b3f; --ok-soft: #dcebdf; --work: #fdf0c8; --work-ink: #7a5600;
+  --m1: #24384a; --m2: #4a7446; --m3: #1c7480; --m4: #a35f0d; --m5: #55668e; --m6: #a8322a; --m7: #7c4a86; --m8: #6e5640;
+  --f-head: "Archivo Narrow", "Arial Narrow", system-ui, sans-serif;
+  --f-text: "Source Serif 4", Georgia, serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; --work: #3b3115; --work-ink: #e9c766;
+  --m1: #8fb0cc; --m2: #9cc797; --m3: #6fc3ce; --m4: #e8a94f; --m5: #a3b3da; --m6: #ef7f74; --m7: #cd9bd6; --m8: #c9ab8c; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; --work: #3b3115; --work-ink: #e9c766;
+  --m1: #8fb0cc; --m2: #9cc797; --m3: #6fc3ce; --m4: #e8a94f; --m5: #a3b3da; --m6: #ef7f74; --m7: #cd9bd6; --m8: #c9ab8c; color-scheme: dark }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--f-head); }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 24px 16px 80px; }
+header.top { display: grid; gap: 10px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
+h1 { font-size: clamp(28px, 4vw, 42px); margin: 0; text-wrap: balance; }
+h2 { font-size: 24px; margin: 44px 0 6px; text-wrap: balance; }
+h3 { font-size: 22px; margin: 0; }
+p, li, td, th { font-family: var(--f-text); font-size: 16px; line-height: 1.5; }
+p { margin: 0; max-width: 68ch; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--muted); font-size: 16px; }
+.status { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.status.bad { color: var(--red); }
+a { color: var(--red); }
+audio { width: 100%; height: 42px; display: block; }
+label.chk { display: inline-flex; gap: 6px; align-items: center; font-size: 15px; cursor: pointer; }
+
+.reel { display: grid; gap: 12px; margin-top: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips button { font: 600 15px var(--f-head); min-height: 40px; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
+.chips button i { width: 12px; height: 12px; border-radius: 2px; background: var(--c); flex: none; }
+.chips button span { font-family: var(--f-mono); font-weight: 400; font-size: 12px; color: var(--muted); }
+.chips button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.chips button[aria-pressed="true"] span { color: inherit; }
+
+.row { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--line); scroll-margin-top: 20px; }
+.row.playing .still { outline: 3px solid var(--red); outline-offset: 2px; }
+.piece { display: grid; grid-template-columns: 232px minmax(0, 1fr); gap: 14px 18px; align-content: start; }
+.still { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; display: block; background: #000; }
+.txt { display: grid; gap: 4px; align-content: start; min-width: 0; }
+.mood { font: 700 15px var(--f-head); color: var(--c); }
+.sound { color: var(--muted); }
+.piece audio, .tune { grid-column: 1 / -1; }
+.tune { display: flex; gap: 14px; align-items: center; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.tune svg { width: 180px; height: 56px; flex: none; background: var(--panel); border-radius: 4px; }
+.tune rect { fill: var(--c); }
+
+.note { display: grid; gap: 8px; align-content: start; min-width: 0; }
+textarea { width: 100%; min-height: 170px; resize: vertical; padding: 12px 14px; font: 16px/1.5 var(--f-text); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: transparent; }
+textarea:disabled { opacity: .6; }
+.foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.pill { padding: 2px 8px; border-radius: 99px; font-weight: 500; }
+.pill.open { background: var(--red-soft); color: var(--red); }
+.pill.done { background: var(--ok-soft); color: var(--ok); }
+.pill.working { background: var(--work); color: var(--work-ink); }
+.reply { font-size: 15px; background: var(--ok-soft); border-radius: 6px; padding: 8px 12px; }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.acts button, .jump button, .seg button, .mic { font: 600 15px var(--f-head); min-height: 40px; padding: 6px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.mic.rec, .acts .send { background: var(--red); color: #fff; border-color: var(--red); }
+:root[data-theme="dark"] .mic.rec, :root[data-theme="dark"] .acts .send { color: #17191a; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .mic.rec, :root:not([data-theme="light"]) .acts .send { color: #17191a; } }
+.acts button:disabled { opacity: .5; cursor: default; }
+.sent, .partial { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+
+.film { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.film video { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; }
+.bar { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }
+.seg { display: inline-flex; }
+.seg button { border-radius: 0; }
+.seg button:first-child { border-radius: 6px 0 0 6px; }
+.seg button:last-child { border-radius: 0 6px 6px 0; border-left: 0; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.jump { display: flex; flex-wrap: wrap; gap: 8px; }
+.jump button span { font-family: var(--f-mono); font-weight: 400; font-size: 12px; color: var(--muted); margin-right: 6px; }
+
+ul.plain, ol.plain { margin: 12px 0 0; padding-left: 20px; display: grid; gap: 8px; max-width: 74ch; }
+.scroll { overflow-x: auto; margin-top: 16px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 8px 14px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 700 15px var(--f-head); color: var(--muted); }
+td.n { font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.us td { font-weight: 600; background: var(--panel); }
+.facts { max-width: 720px; }
+.small { font-size: 14px; color: var(--muted); margin-top: 12px; max-width: 80ch; }
+button:focus-visible, a:focus-visible, video:focus-visible, audio:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 860px) { .row { grid-template-columns: minmax(0, 1fr); } textarea { min-height: 130px; } }
+@media (max-width: 520px) { .piece { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>The channel's music</h1>
+    <div class="meta"><span>Eight original pieces, one family</span><span>Draft 0.1</span><span>Nothing is locked until you approve it</span></div>
+    <span class="status" id="status">Connecting to the notes store…</span>
+  </header>
+
+  <h2>Hear all eight in one go</h2>
+  <p>Four minutes. The pieces run into each other the same way they do inside a film.</p>
+  <div class="reel">
+    <audio id="reel" controls preload="metadata" src="audio/reel.mp3"></audio>
+    <div class="chips" id="chips"></div>
+    <a href="https://drive.google.com/file/d/1ha3GTrZbTv60kV8vWP_nOgumJwaZIFNM/view" target="_blank" rel="noopener">The same four minutes as a video with titles (Google Drive)</a>
+  </div>
+
+  <h2>The eight pieces</h2>
+  <p>Play one, then type what you think beside it. Notes save by themselves.</p>
+  <label class="chk" style="margin-top:10px"><input type="checkbox" id="auto" checked> Play the next piece automatically</label>
+  <main id="list"></main>
+
+  <h2>Why they fit together</h2>
+  <ul class="plain">
+    <li><b>One tune.</b> All eight are built on the same six notes. Only the starting note, the speed and the chords change. The small drawings above show it.</li>
+    <li><b>One set of notes.</b> Every piece uses the same seven notes, so any piece can follow any other without a clash.</li>
+    <li><b>One band.</b> The same real instruments play everything: piano, harp, plucked and bowed strings, wooden flute, marimba, bells and hand drums.</li>
+    <li><b>Written joins.</b> A change is a bar of music, not one track fading over another. The old rhythm stops, one shared note holds, and the next tune leads in at its own speed.</li>
+    <li><b>Played to the narration.</b> The music is performed again for each film, so changes land in the narrator's pauses and nothing is looped or stretched.</li>
+  </ul>
+
+  <h2>The Cable: old music against new</h2>
+  <p>Switch at any moment; the film keeps its place. Picture, voice and sound effects are the same in both.</p>
+  <article class="row" id="cable">
+    <div class="film">
+      <video id="film" controls preload="metadata" playsinline poster="img/film.jpg" src="film/new.mp4"></video>
+      <div class="bar">
+        <div class="seg" role="group" aria-label="Which music">
+          <button type="button" id="m-new" aria-pressed="true">New music</button><button type="button" id="m-old" aria-pressed="false">Old music</button>
+        </div>
+        <a href="https://drive.google.com/file/d/1jaRPnJS9A72Qb-loFan01q_TcrLfIXNw/view" target="_blank" rel="noopener">Full-size film with the new music (Google Drive)</a>
+      </div>
+      <div class="jump" id="jump" aria-label="Jump to"></div>
+      <div class="scroll facts">
+        <table>
+          <tr><th></th><th>Old music</th><th>New music</th></tr>
+          <tr><td>What it is</td><td>28 separate AI clips</td><td>All eight pieces of this set</td></tr>
+          <tr><td>Changes that cut into a sentence</td><td class="n">17 of 27</td><td class="n">0 of 20</td></tr>
+          <tr><td>Changes where the two pieces clash</td><td class="n">18 of 27</td><td class="n">0 of 20</td></tr>
+          <tr><td>Music below the voice (typical)</td><td class="n">17 dB</td><td class="n">21 dB</td></tr>
+          <tr><td>Time the music crowds a word</td><td class="n">11%</td><td class="n">3%</td></tr>
+        </table>
+      </div>
+      <p>The new music stops three times, each time the cable goes dead: 2:03, 7:01 and 7:40.</p>
+    </div>
+  </article>
+
+  <h2>What ten top channels do</h2>
+  <p>I studied one popular video from each of ten explainer channels.</p>
+  <ul class="plain">
+    <li><b>They keep one sound per video.</b> Nine of the ten move between different pieces in the same style. That is how this set works.</li>
+    <li><b>Three of them are acoustic.</b> Primal Space, TED-Ed and Vox use plucked strings, marimba, harp and woodwind. The others mix in synth or electric sounds. I went acoustic because it suits a world made of paper.</li>
+    <li><b>The music changes every 16 to 32 seconds.</b> The Cable now changes about every 31.</li>
+    <li><b>They change it musically.</b> A chord rings out into silence (Vox), a harp run leads in (TED-Ed), a drum fill lands on the beat (Kurzgesagt), players join or drop out (Wendover). This set uses the first, second and fourth.</li>
+    <li><b>It sits well under the voice.</b> In eight of the ten it is 10 to 21 dB below. The Cable is now at 21.</li>
+    <li><b>The biggest ones have their own composers.</b> <a href="https://kurzgesagt.org/youtube/" target="_blank" rel="noopener">Kurzgesagt</a>'s music is written for it by Epic Mountain, <a href="https://www.tomfox.site/" target="_blank" rel="noopener">Johnny Harris</a>'s company had its own director of music from 2022 to 2026, and <a href="https://jonnyhyman.com/" target="_blank" rel="noopener">Veritasium</a> had four albums' worth written for it from 2019 to 2021.</li>
+  </ul>
+  <div class="scroll">
+    <table>
+      <tr><th>Channel (video studied)</th><th>Sound</th><th>Where the music comes from</th><th>Changes a minute</th><th>Below the voice</th><th>Effects a minute</th></tr>
+      <tr><td><a href="https://www.youtube.com/watch?v=lXvTnzTXmK8" target="_blank" rel="noopener">Primal Space</a></td><td>Acoustic: strings, marimba, guitar</td><td>Artlist, Epidemic Sound</td><td class="n">1.8</td><td class="n">18 dB</td><td class="n">2–4</td></tr>
+      <tr><td><a href="https://www.youtube.com/watch?v=JhxuP0AuRPA" target="_blank" rel="noopener">TED-Ed</a></td><td>Acoustic: woodwind, harp, plucked strings</td><td>Composed by <a href="https://www.workplaywork.com/" target="_blank" rel="noopener">WorkPlayWork</a></td><td class="n">1.5</td><td class="n">15 dB</td><td class="n">12–16, paper and wood</td></tr>
+      <tr><td><a href="https://www.youtube.com/watch?v=ldmIpC5tqqw" target="_blank" rel="noopener">Vox</a></td><td>Acoustic: marimba, harp, brushed drums</td><td>Not credited</td><td class="n">1.7</td><td class="n">18 dB</td><td class="n">0–2</td></tr>
+      <tr><td><a href="https://www.youtube.com/watch?v=3axv-sGQ1Lw" target="_blank" rel="noopener">Manicule</a></td><td>Slow electric piano chords</td><td>Not credited</td><td class="n">2.4</td><td class="n">35 dB</td><td class="n">4–6</td></tr>
+      <tr><td><a href="https://www.youtube.com/watch?v=_y9JuojAIg0" target="_blank" rel="noopener">Kurzgesagt</a></td><td>Playful electronic and orchestral</td><td>Own composers, Epic Mountain</td><td class="n">1.9</td><td class="n">12 dB</td><td class="n">10–12</td></tr>
+      <tr><td><a href="https://www.youtube.com/watch?v=NiCgcUTL9_Q" target="_blank" rel="noopener">Veritasium</a></td><td>Strings and synth</td><td>Not credited here</td><td class="n">1.7</td><td class="n">21 dB</td><td class="n">6–8</td></tr>
+      <tr><td><a href="https://www.youtube.com/watch?v=20CgG5pUv9Q" target="_blank" rel="noopener">Johnny Harris</a></td><td>Cello, guitar, piano, synth</td><td>Epidemic, Musicbed, Soundstripe</td><td class="n">1.8</td><td class="n">10 dB</td><td class="n">8–10</td></tr>
+      <tr><td><a href="https://www.youtube.com/watch?v=PSHQ_MuxxNw" target="_blank" rel="noopener">fern</a></td><td>Dark electronic, guitar, drums</td><td>Artlist, Epidemic, Blue Saga; own intro</td><td class="n">1.8</td><td class="n">14 dB</td><td class="n">6–8</td></tr>
+      <tr><td><a href="https://www.youtube.com/watch?v=gLkbK8h_9fc" target="_blank" rel="noopener">Wendover</a></td><td>Synth, piano, cello</td><td>Manni Simon and Dony Bullen credited for sound</td><td class="n">2.0</td><td class="n">18 dB</td><td class="n">0–2</td></tr>
+      <tr><td><a href="https://www.youtube.com/watch?v=V14RCK_QiG0" target="_blank" rel="noopener">RealLifeLore</a></td><td>Lo-fi beats</td><td>Not credited</td><td class="n">1.6</td><td class="n">30 dB</td><td class="n">1–3</td></tr>
+      <tr class="us"><td>The Cable, new music</td><td>Acoustic</td><td>This set</td><td class="n">2.1</td><td class="n">21 dB</td><td class="n">16</td></tr>
+    </table>
+  </div>
+  <p class="small">Changes and loudness are computer estimates, made after splitting each voice from its music. The sound descriptions and effects a minute come from Gemini listening to two 75-second excerpts per video, so treat them as an informed ear, not a count. Music sources are from each video's description and the linked pages.</p>
+
+  <h2>Sound effects</h2>
+  <p>The Cable has 155 effects, 16 a minute. Of the ten channels only TED-Ed uses that many, and TED-Ed's are paper, wood and footsteps. In the Cable, 65 are computer sounds: 27 whooshes, 22 clicks and 15 pops, plus one riser.</p>
+  <p style="margin-top:10px">I suggest keeping the real sounds (waves, chain, paper, fire), swapping the clicks and pops for paper, wood and pencil, and dropping about half of the whooshes. Two also stick out against the voice: the boiling bowl at 4:25 and the pen scratching at 6:12. I have changed none of this.</p>
+
+  <h2>Your call</h2>
+  <article class="row" id="all">
+    <div>
+      <ol class="plain" style="margin-top:0">
+        <li><b>The set.</b> Approve it, or say which pieces to change. Once you approve, no other music goes into this channel's videos.</li>
+        <li><b>The Cable.</b> Use the new music in the next cut?</li>
+        <li><b>The nutmeg and White Gold.</b> Keep their current music, or score them again with this set so all three videos match?</li>
+        <li><b>Sound effects.</b> Make the swap described above?</li>
+        <li><b>A burst of static.</b> The nutmeg's final cut has a fifth of a second of static just after the last word, at 11:18. The Cable's current cut has the same at 9:46; the new-music version is already clean. Repair the nutmeg too?</li>
+      </ol>
+    </div>
+  </article>
+  <p class="small">The music is written by Claude and played on recordings of real instruments released into the public domain (CC0), so it needs no licence and no credit line.</p>
+</div>
+
+<script>
+const COLLECTION = "notes-v1";
+// piece: id, title, mood, what it is for, how it sounds, length, where it starts in the reel, still, first six notes (MIDI) and their lengths in beats, first home note
+const L = [.5, .5, 1, .5, 1.5, 1];
+const PIECES = [
+  { id: "1-page-one", c: 1, title: "Page One", mood: "Introduction", use: "Opens every video, while the first question is asked.", sound: "Soft piano alone, then plucked strings, a wooden flute and a harp join in.", len: "2:06", at: .5, img: "theme", tune: [57, 62, 64, 66, 71, 69], home: "D" },
+  { id: "2-everyday", c: 2, title: "Everyday", mood: "Normal", use: "The default: how something works, who did what.", sound: "A walking bass, light plucked strings and piano. Easy pace, room for the voice.", len: "2:56", at: 33, img: "everyday", tune: [57, 62, 64, 66, 71, 69], beats: [.5, .5, 1, 1.5, .5, 1], home: "D" },
+  { id: "3-how-come", c: 3, title: "How Come?", mood: "Curious, interesting", use: "A question, a strange fact, a closer look.", sound: "Tiptoeing low strings, marimba, and a small plucked pattern that keeps turning.", len: "2:24", at: 55.5, img: "curious", tune: [59, 64, 66, 67, 73, 71], home: "E" },
+  { id: "4-full-sail", c: 4, title: "Full Sail", mood: "Excited", use: "Races, celebrations, a plan that works.", sound: "Fast strings, hand drums and flute. The quickest and brightest piece.", len: "1:44", at: 85.5, img: "excited", tune: [64, 69, 71, 73, 78, 76], home: "A" },
+  { id: "5-what-was-lost", c: 5, title: "What Was Lost", mood: "Sad", use: "Loss, and the price somebody paid.", sound: "Slow piano, then a cello takes the tune over low strings.", len: "2:32", at: 139.88, img: "sad", tune: [54, 59, 61, 62, 67, 66], home: "B" },
+  { id: "6-trouble", c: 6, title: "Trouble", mood: "Tense", use: "Storms, danger, something going wrong.", sound: "A low pulse, a soft drum like a heartbeat, the tune down in the bassoon.", len: "1:36", at: 117.38, img: "tense", tune: [49, 54, 55, 57, 62, 61], home: "F sharp" },
+  { id: "7-the-big-picture", c: 7, title: "The Big Picture", mood: "Wonder", use: "The reveal, and anything huge.", sound: "Harp and wide strings under flute and bells.", len: "1:56", at: 169.88, img: "wonder", tune: [62, 67, 69, 71, 76, 74], home: "G" },
+  { id: "8-last-page", c: 8, title: "Last Page", mood: "Ending", use: "The last lines of every video.", sound: "The opening tune again, slower, on piano, closing on a settled last note.", len: "1:06", at: 202.38, img: "outro", tune: [57, 62, 64, 66, 71, 69], home: "D" }
+];
+const JUMPS = [[0, "The opening"], [96, "City Hall catches fire"], [120, "The line goes dead"], [180, "Two rival answers"], [317, "The price of the gum"], [404, "Within weeks, silence"], [452, "The cable snaps"], [513, "Into the present"], [546, "The ending"]];
+const NOTES = [...PIECES.map(p => ({ id: p.id, title: p.title, hint: "Keep it, or what should change? Instruments, speed, mood, tune, too busy, too plain…" })),
+  { id: "cable", title: "The Cable with the new music", hint: "Where does the music fit, and where does it not? A time like 5:21 helps." },
+  { id: "all", title: "The whole set", hint: "Your answers, or anything about the set as a whole.", approve: true }];
+
+const $ = (s, el = document) => el.querySelector(s);
+const make = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+const tc = t => Math.floor(t / 60) + ":" + String(Math.floor(t % 60)).padStart(2, "0");
+const typing = () => document.activeElement && document.activeElement.tagName === "TEXTAREA";
+let dictating = false;
+const others = me => document.querySelectorAll("audio, video").forEach(m => { if (m !== me) m.pause(); });
+
+// ---- the reel
+const reel = $("#reel");
+const order = [...PIECES].sort((a, b) => a.at - b.at);
+order.forEach(p => {
+  const b = make("button", { type: "button" }, make("i"), p.title, make("span", { textContent: tc(p.at) }));
+  b.style.setProperty("--c", `var(--m${p.c})`); b.setAttribute("aria-pressed", "false"); p.chip = b;
+  b.addEventListener("click", () => { reel.currentTime = p.at; reel.play().catch(() => {}); });
+  $("#chips").append(b);
+});
+reel.addEventListener("timeupdate", () => { const now = order.filter(p => p.at <= reel.currentTime + .3).pop(); order.forEach(p => p.chip.setAttribute("aria-pressed", p === now && !(reel.paused && reel.currentTime === 0) ? "true" : "false")); });
+reel.addEventListener("play", () => others(reel));
+
+// ---- the pieces
+function drawing(p) {
+  const NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg"); svg.setAttribute("viewBox", "0 0 180 56"); svg.setAttribute("aria-hidden", "true");
+  let x = 10; (p.beats || L).forEach((d, i) => { const r = document.createElementNS(NS, "rect"), w = d * 32; r.setAttribute("x", x); r.setAttribute("y", 50 - (p.tune[i] - 48) * 1.5); r.setAttribute("width", w - 3); r.setAttribute("height", 5); r.setAttribute("rx", 1); svg.append(r); x += w; });
+  return svg;
+}
+PIECES.forEach((p, i) => {
+  const row = make("article", { className: "row", id: p.id }); row.style.setProperty("--c", `var(--m${p.c})`);
+  const audio = make("audio", { controls: true, preload: "none", src: "audio/" + p.id + ".mp3" }); audio.setAttribute("aria-label", p.title); p.audio = audio;
+  row.append(make("div", { className: "piece" },
+    make("img", { className: "still", src: "img/" + p.img + ".jpg", alt: "", loading: "lazy", width: 640, height: 360 }),
+    make("div", { className: "txt" }, make("h3", { textContent: p.title }), make("span", { className: "mood", textContent: p.mood + " · " + p.len }), make("p", { textContent: p.use }), make("p", { className: "sound", textContent: p.sound })),
+    audio, make("div", { className: "tune" }, drawing(p), "The six-note tune, starting from " + p.home)));
+  audio.addEventListener("play", () => { others(audio); row.classList.add("playing"); });
+  audio.addEventListener("pause", () => row.classList.remove("playing"));
+  audio.addEventListener("ended", () => {
+    const next = PIECES[i + 1];
+    if (!next || !$("#auto").checked || typing() || dictating) return;  // never move on while a note is being written
+    document.getElementById(next.id).scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    next.audio.play().catch(() => {});
+  });
+  $("#list").append(row);
+});
+
+// ---- the film, with either music
+const film = $("#film"); let music = "new"; const whole = {};
+film.addEventListener("play", () => others(film));
+async function show(which, t, play) {
+  const reachable = () => film.seekable.length && film.seekable.end(film.seekable.length - 1) >= t - .5;
+  const settle = () => { film.currentTime = t; if (play) film.play().catch(() => {}); };
+  if (which === music && film.readyState > 0 && reachable()) return settle();
+  if (which !== music || film.readyState === 0) {
+    music = which; ["new", "old"].forEach(m => $("#m-" + m).setAttribute("aria-pressed", m === which ? "true" : "false"));
+    film.src = whole[which] || "film/" + which + ".mp4";
+    await new Promise(ok => { film.addEventListener("loadedmetadata", ok, { once: true }); film.addEventListener("error", ok, { once: true }); film.load(); });
+    if (reachable()) return settle();
+  }
+  // the server would not let us skip ahead: fetch the whole file once, then skip inside it
+  if (!whole[which]) { try { whole[which] = URL.createObjectURL(await (await fetch("film/" + which + ".mp4")).blob()); } catch { return settle(); } }
+  film.src = whole[which]; film.addEventListener("loadedmetadata", settle, { once: true }); film.load();
+}
+["new", "old"].forEach(m => $("#m-" + m).addEventListener("click", () => { if (m !== music) show(m, film.currentTime, !film.paused); }));
+JUMPS.forEach(([t, label]) => { const b = make("button", { type: "button" }, make("span", { textContent: tc(t) }), label); b.addEventListener("click", () => show(music, t, true)); $("#jump").append(b); });
+
+// ---- notes: saved in the page's database, sent to Claude with the button
+const docs = {}, rows = {}, pending = {}, inflight = {}; let db = null, canWrite = true, comments = null, assets = null;
+function status(msg, bad) { const s = $("#status"); s.textContent = msg; s.classList.toggle("bad", !!bad); }
+NOTES.forEach(s => {
+  const row = document.getElementById(s.id), box = make("div", { className: "note" }); rows[s.id] = box;
+  const ta = make("textarea", { id: "note-" + s.id, placeholder: s.hint }); ta.setAttribute("aria-label", "Note: " + s.title);
+  const pick = make("input", { type: "file", multiple: true, hidden: true, id: "file-" + s.id });
+  const mic = make("button", { type: "button", className: "mic", hidden: true, textContent: "Dictate" }), att = make("button", { type: "button", className: "att", hidden: true, textContent: "Attach files" }), go = make("button", { type: "button", className: "send", textContent: "Send to Claude" });
+  const acts = make("div", { className: "acts" });
+  if (s.approve) { const ok = make("button", { type: "button", className: "ok", textContent: "Approve all eight" }); ok.addEventListener("click", () => { ta.value = (ta.value.trim() ? ta.value.trim() + "\n" : "") + "Approved: lock these eight pieces."; send(s); }); acts.append(ok); }
+  acts.append(go, mic, att, pick, make("span", { className: "sent" }));
+  box.append(ta, make("div", { className: "foot" }, make("span", { className: "saved" }), make("span", { className: "state" })), make("p", { className: "partial", hidden: true }), make("ul", { className: "plain files", hidden: true }), acts, make("p", { className: "reply", hidden: true }));
+  row.append(box);
+  let timer = null;
+  ta.addEventListener("input", () => { $(".saved", box).textContent = "typing…"; clearTimeout(timer); timer = setTimeout(() => { timer = null; save(s); }, 1200); });
+  ta.addEventListener("blur", () => { if (timer) { clearTimeout(timer); timer = null; save(s); } });
+  go.addEventListener("click", () => { clearTimeout(timer); timer = null; send(s); });
+  att.addEventListener("click", () => pick.click());
+  pick.addEventListener("change", () => { const f = [...pick.files]; pick.value = ""; attach(s, f); });
+});
+const ref = id => db.collection(COLLECTION).doc(id);
+async function put(s, body) {
+  const old = docs[s.id]; body.updatedAt = new Date().toISOString();
+  if (old) await ref(s.id).update(body); else { body = { item: s.id, title: s.title, text: "", status: "open", ...body }; await ref(s.id).set(body); }
+  docs[s.id] = { ...(old || {}), ...body }; paint(s.id);
+}
+async function save(s) {
+  const box = rows[s.id], out = $(".saved", box), text = $("textarea", box).value, old = docs[s.id];
+  if (!db || !canWrite) { out.textContent = db ? "read-only" : "not saved: notes store unavailable"; return false; }
+  if (old ? old.text === text : !text) { out.textContent = old ? "saved" : ""; return true; }
+  if (inflight[s.id]) { pending[s.id] = true; return true; }
+  inflight[s.id] = true; out.textContent = "saving…"; let ok = true;
+  try { await put(s, { text, status: text.trim() ? "open" : "empty" }); out.textContent = "saved " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }); }
+  catch (e) { ok = false; out.textContent = "not saved (" + (e && e.code || "error") + ")"; }
+  inflight[s.id] = false; if (pending[s.id]) { pending[s.id] = false; return save(s); }
+  return ok;
+}
+async function attach(s, files) {
+  const sent = $(".sent", rows[s.id]); if (!assets || !db || !canWrite) return;
+  for (const f of files) {
+    sent.textContent = "uploading " + f.name + "…";
+    try { const a = await assets.upload(f); await put(s, { files: [...((docs[s.id] || {}).files || []), { id: a.id, name: f.name, type: a.contentType || f.type || "" }] }); sent.textContent = "attached " + f.name; }
+    catch (e) { sent.textContent = f.name + ": not attached (" + ((e && (e.message || e.code)) || "error") + ")"; }
+  }
+}
+async function send(s) {
+  const box = rows[s.id], sent = $(".sent", box), btn = $(".send", box), text = $("textarea", box).value.trim(), n = ((docs[s.id] || {}).files || []).length;
+  if (!text && !n) { sent.textContent = "write a note or attach a file first"; return; }
+  if (!db || !canWrite) { sent.textContent = "not sent: notes store unavailable"; return; }
+  btn.disabled = true; sent.textContent = "sending…";
+  try { if (!await save(s)) throw 0; await put(s, { sentAt: new Date().toISOString(), status: "open" }); } catch { sent.textContent = "not sent: the note did not save"; btn.disabled = false; return; }
+  let pinged = false;
+  try { if (comments && await comments.canSendToClaude() === "available") { await comments.sendToClaude({ anchor: await comments.anchorFor(box.parentElement), text: "Music note for \"" + s.title + "\", saved in " + COLLECTION + "/" + s.id + (n ? " with " + n + " attachment(s)" : "") + ":\n" + text.slice(0, 3000) }); pinged = true; } } catch {}
+  sent.textContent = pinged ? "sent: Claude is starting on it" : "saved; Claude reads it at the next check"; btn.disabled = false;
+}
+function paint(id) {
+  const box = rows[id], d = docs[id]; if (!box || !d) return;
+  const ta = $("textarea", box); if (document.activeElement !== ta && !inflight[id]) ta.value = d.text || "";
+  const st = $(".state", box), fs = d.files || [], has = (d.text || "").trim() || fs.length; st.textContent = ""; st.className = "state";
+  if (has && ["open", "done", "working"].includes(d.status)) { st.textContent = d.status === "done" ? "done" : d.status === "working" ? "Claude working" : d.sentAt ? "sent" : "open"; st.className = "state pill " + d.status; }
+  const ul = $(".files", box); ul.replaceChildren(...fs.map(f => make("li", {}, make("a", { href: "/_blob/" + encodeURIComponent(f.id), target: "_blank", rel: "noopener", textContent: f.name || f.id })))); ul.hidden = !fs.length;
+  const rep = $(".reply", box); rep.hidden = !d.reply; rep.textContent = d.reply ? "Claude: " + d.reply : "";
+}
+(async () => {
+  const use = async n => { try { return window.claude ? await window.claude.use(n) : null; } catch { return null; } };
+  db = await use("db");
+  if (!db) { status("Notes can't be saved here. Open this page on claude.ai, signed in.", true); return; }
+  const slow = setTimeout(() => status("The notes store is not answering yet; notes typed now may not save.", true), 10000);
+  db.collection(COLLECTION).onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(slow); status("Notes save automatically"); }
+    snap.docChanges().forEach(ch => { if (ch.type === "removed") delete docs[ch.doc.id]; else docs[ch.doc.id] = ch.doc.data(); paint(ch.doc.id); });
+  }, e => { clearTimeout(slow); status("The notes store stopped (" + e.code + "). Reload the page.", true); });
+  const user = await use("user");
+  try { if (user && user.can && await user.can("data.write") === false) { canWrite = false; document.querySelectorAll(".note textarea, .note button").forEach(b => b.disabled = true); status("You can read these notes but not write them."); return; } } catch {}
+  comments = await use("comments"); assets = await use("assets");
+  if (assets) document.querySelectorAll(".att").forEach(b => b.hidden = false);
+  const dict = await use("dictation"); if (!dict) return;
+  let target = null; const mics = document.querySelectorAll(".mic"); mics.forEach(b => b.hidden = false);
+  dict.onPartial(({ text }) => { if (target) { const p = $(".partial", target); p.hidden = !text; p.textContent = text; } });
+  dict.onFinal(({ text }) => { if (!text || !target) return; const ta = $("textarea", target); ta.value += (ta.value && !/\s$/.test(ta.value) ? " " : "") + text.trim(); ta.dispatchEvent(new Event("input")); $(".partial", target).hidden = true; });
+  dict.onState(({ state, reason }) => {
+    dictating = state !== "idle"; mics.forEach(b => { const on = dictating && target && target.contains(b); b.textContent = on ? "Stop" : "Dictate"; b.classList.toggle("rec", !!on); });
+    if (state === "idle") { if (target) { $(".partial", target).hidden = true; $("textarea", target).dispatchEvent(new Event("blur")); } target = null; if (reason === "not_granted" || reason === "unavailable") mics.forEach(b => b.hidden = true); }
+  });
+  mics.forEach(b => b.addEventListener("click", () => { if (dictating) { dict.stop().catch(() => {}); return; } others(null); target = b.closest(".note"); dict.start().catch(() => {}); }));
+})();
+</script>
+</body>
+</html>

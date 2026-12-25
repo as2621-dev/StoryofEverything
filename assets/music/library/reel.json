@@ -1,0 +1,53 @@
+[
+ {
+  "piece": "theme",
+  "title": "Page One",
+  "mood": "introduction",
+  "start": 0.5
+ },
+ {
+  "piece": "everyday",
+  "title": "Everyday",
+  "mood": "normal",
+  "start": 33.0
+ },
+ {
+  "piece": "curious",
+  "title": "How Come?",
+  "mood": "curious, interesting",
+  "start": 55.5
+ },
+ {
+  "piece": "excited",
+  "title": "Full Sail",
+  "mood": "excited",
+  "start": 85.5
+ },
+ {
+  "piece": "tense",
+  "title": "Trouble",
+  "mood": "tense, danger",
+  "start": 117.38
+ },
+ {
+  "piece": "sad",
+  "title": "What Was Lost",
+  "mood": "sad",
+  "start": 139.88
+ },
+ {
+  "piece": "wonder",
+  "title": "The Big Picture",
+  "mood": "wonder, the reveal",
+  "start": 169.88
+ },
+ {
+  "piece": "outro",
+  "title": "Last Page",
+  "mood": "ending",
+  "start": 202.38
+ },
+ {
+  "end": 242.87
+ }
+]

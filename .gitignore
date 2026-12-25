@@ -101,6 +101,9 @@ experiments/**/out/*.mp4
 renders/
 cache/
 .cache/
+# the channel's own music: recorded instruments (CC0; score/README.md says how to fetch them) and scratch files
+assets/music/instruments/
+assets/music/_work/
 # secrets (more patterns)
 auth*.txt
 *token*.txt
