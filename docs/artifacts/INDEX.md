@@ -13,10 +13,29 @@ artifact's db (`notes-vN` collections), not in this HTML.
 | ep-002 The Machine That Doesn't Make Cold | 5-minute sample v1 review | https://claude.ai/artifact/4RpktEBaDxgD7WyBzwaMTp | 1795114021-91b7 | [ep-002-cold-machine-sample-v1-review.html](ep-002-cold-machine-sample-v1-review.html) |
 | ep-003 White Gold (guano) | Script | https://claude.ai/artifact/Kv83xTozASwdLtn3jYkpPs | 1795384101-327d | [ep-003-white-gold-script.html](ep-003-white-gold-script.html) |
 | ep-003 White Gold (guano) | Cut v7 review (rebuilt from scratch, new music) | https://claude.ai/artifact/1cTz714AvTp2WtawhyNGs3 | 1795420033-5f3e | [ep-003-white-gold-cut-v7-review.html](ep-003-white-gold-cut-v7-review.html) |
-| ep-003 White Gold (guano) | Cut v7 review, republished 2026-12-22 with attachments and Send to Claude (use this one) | https://claude.ai/artifact/TNWucdhdbVfrbEyh8wR9sY | - | [../../episodes/ep-003-guano/review/index.html](../../episodes/ep-003-guano/review/index.html) |
+| ep-003 White Gold (guano) | Cut v7 review, republished 2026-12-22 with attachments and Send to Claude (replaced by v8) | https://claude.ai/artifact/TNWucdhdbVfrbEyh8wR9sY | - | [../../episodes/ep-003-guano/review/index.html](../../episodes/ep-003-guano/review/index.html) |
+| ep-003 White Gold (guano) | Cut v8 review (replaced by v9 on the same link; page and clips in the Drive folder `review-v8`) | https://claude.ai/artifact/1cTz714AvTp2WtawhyNGs3 | 1798007602-e8d6 | - |
+| ep-003 White Gold (guano) | Cut v9 review (replaced by v10 on the same link; page and clips in the Drive folder `review-v9`) | https://claude.ai/artifact/1cTz714AvTp2WtawhyNGs3 | 1798053351-f733 | - |
+| ep-003 White Gold (guano) | Cut v10 review (replaced by v11 on the same link; page and clips in the Drive folder `review-v10`) | https://claude.ai/artifact/1cTz714AvTp2WtawhyNGs3 | 1798060489-c6f5 | - |
+| ep-003 White Gold (guano) | Cut v11 review (approved 2026-12-24; the final v12 differs only in the three birds of clip 3a-2) | https://claude.ai/artifact/1cTz714AvTp2WtawhyNGs3 | 1798096839-999e | [../../episodes/ep-003-guano/review/index.html](../../episodes/ep-003-guano/review/index.html) |
+| ep-003 White Gold (guano) | YouTube upload kit: title, thumbnails, description, tags, subtitles, final script | https://claude.ai/artifact/MqsBEEMLEgWkNqgt2gHo84 | 1798171379-9f77 | [../../episodes/ep-003-guano/publish/index.html](../../episodes/ep-003-guano/publish/index.html) |
 | ep-004 The Cable | Outline v2 | https://claude.ai/artifact/MV65idovrcT9vDVEmuu6et | 1795373559-223d | [ep-004-cable-outline.html](ep-004-cable-outline.html) |
-| ep-004 The Cable | Cut v2 review | https://claude.ai/artifact/JESJEL7XUNUsG31Ji6UcTC | 1795473299-6ca5 | [ep-004-cable-cut-v2-review.html](ep-004-cable-cut-v2-review.html) |
+| ep-004 The Cable | Cut v2 review | https://claude.ai/artifact/TDDigRqe2fo2xFwXP9G3be | 1797954011-6e16 | [ep-004-cable-cut-v2-review.html](ep-004-cable-cut-v2-review.html) |
+| ep-004 The Cable | Cut v3 draft 2 review (replaced by v4 on the same link; page and clips in the Drive folder `review-v3-draft2`) | https://claude.ai/artifact/JESJEL7XUNUsG31Ji6UcTC | 1798047517-f05b | - |
+| ep-004 The Cable | Cut v4 review (replaced by v5 on the same link; page and clips in the Drive folder `review-v4`) | https://claude.ai/artifact/JESJEL7XUNUsG31Ji6UcTC | 1798099221-cd61 | - |
+| ep-004 The Cable | Final version (v5) review (use this one; clips + notes, `notes-v5`) | https://claude.ai/artifact/JESJEL7XUNUsG31Ji6UcTC | 1798145677-4edb | [../../episodes/ep-004-cable/review/index.html](../../episodes/ep-004-cable/review/index.html) |
+| ep-004 The Cable | YouTube upload kit: title, thumbnails, description, tags, subtitles, final script | https://claude.ai/artifact/MjX9UXLaiqeWdupkQYkmHv | 1798157358-24bf | [../../episodes/ep-004-cable/publish/index.html](../../episodes/ep-004-cable/publish/index.html) |
 | ep-005 Mauve | Script | https://claude.ai/artifact/YRyZhk8ub9DCwa7pQgrxYw | 1795406783-1c0d | [ep-005-mauve-script.html](ep-005-mauve-script.html) |
+| ep-006 The Dot (GPS) | Outline v1 (approved except its ending, which cut v1 replaces) | https://claude.ai/artifact/NhhsFNfcYCyDjTBHa5yyG4 | 1798143082-0f55 | [../../episodes/ep-006-gps/outline.html](../../episodes/ep-006-gps/outline.html) |
+| ep-006 The Dot (GPS) | Cut v1 review (replaced by v2 on the same link; page and clips in the Drive folder `review-v1`) | https://claude.ai/artifact/Ck8ceHgw31xD149GyfZkjS | 1798156587-a8fb | - |
+| ep-006 The Dot (GPS) | Final version (v2) review (use this one; clips + notes, `notes-v2`; the ten notes on v1 are answered on the page) | https://claude.ai/artifact/Ck8ceHgw31xD149GyfZkjS | 1798176077-d6e3 | [../../episodes/ep-006-gps/review/index.html](../../episodes/ep-006-gps/review/index.html) |
+| ep-006 The Dot (GPS) | YouTube upload kit: title, thumbnails, description, tags, subtitles, final script | https://claude.ai/artifact/LFn2zkCjvd13VQze5rGX5a | 1798176271-ecba | [../../episodes/ep-006-gps/publish/index.html](../../episodes/ep-006-gps/publish/index.html) |
+
+## Channel
+
+| Page | Live link | Version saved | File |
+|---|---|---|---|
+| The channel's music, draft 0.1: eight pieces, old and new music on the Cable, study of ten channels (notes in `notes-v1`) | https://claude.ai/artifact/GNqWXvpLmCTCGAUMwkMBgM | 1798060572-74ab | [../../score/review/index.html](../../score/review/index.html) |
 
 ## Style experiments (`experiments/`)
 

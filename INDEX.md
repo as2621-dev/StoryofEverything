@@ -16,8 +16,9 @@ built in the `trade-routes` workspace and merged here with its history.
 | Script craft | [`reference/storytelling-guide.md`](reference/storytelling-guide.md), [`reference/script-analysis.md`](reference/script-analysis.md) |
 | Visual style | [`reference/style-analysis.md`](reference/style-analysis.md), [`design-references/RESOURCES.md`](design-references/RESOURCES.md) |
 | Workflow / pipeline | "Pipeline" section of [`HANDOFF-ep001-nutmeg.md`](HANDOFF-ep001-nutmeg.md); current status in [`HANDOFF-ep002-cold-machine.md`](HANDOFF-ep002-cold-machine.md) |
-| Episodes | `episodes/ep-001-run-and-manhattan` (nutmeg), `ep-002-cold-machine`, `ep-003-guano` (White Gold), `ep-004-cable` (The Cable), `ep-005-mauve` — each with `script_annotated.md` (truth), `facts.md`, `critique.md`, `sections.json`, `episode.json` |
+| Episodes | `episodes/ep-001-run-and-manhattan` (nutmeg), `ep-002-cold-machine`, `ep-003-guano` (White Gold), `ep-004-cable` (The Cable), `ep-005-mauve`, `ep-006-gps` (The Dot, final v2) — each with `script_annotated.md` (truth), `facts.md`, `critique.md`, `sections.json`, `episode.json` |
 | Kit | [`kit/`](kit/) (`KIT.md`, `KIT_API.md`, `assets/kit/kit.js`), starter in [`kit-starter/`](kit-starter/) |
+| Music | [`score/README.md`](score/README.md) — the channel's own eight pieces, draft 0.1, waiting for the owner's approval; the instruments are not in git |
 | Sound | [`assets/sfx/manifest.json`](assets/sfx/manifest.json), CC BY credits `assets/sfx/CREDITS.md` |
 | Tools | [`tools/`](tools/) — `tts_onetake.py`, `align_cues.py`, `make_packets.py`, `sound_mix.py`, `assemble.py`, `make_review_clips.py`, `build_review_page.py` + `review_page.html`, `keyframes.py`, … |
 | Experiments | [`experiments/`](experiments/) — cel-test, comix-style, flow-short, semmelweis-short. `experiments/zelva` is Goldilocks Studio material, kept on disk only (git-ignored). |
