@@ -5,6 +5,12 @@
 close-up of the Banda Islands in red. 2a-1: the Moluccas are coloured as a whole region, cloves first, nutmeg after.
 7b-6: "Tell us in the comments" replaces "up for debate". 7b-8: the channel name is "Story of Everything Interesting",
 spoken and on screen; the corner logo is changed in every shot.
+**Sources:** `final_v8/src/` is a text copy of the live files of `build_r5/` (git ignores build folders), plus the two narration scripts
+(`audio/`) and the picture credits (`portraits/`). To put the eight chapter projects together again: copy the rest of it to `build_r5/`, copy
+`kit/assets/` into each `cN/proj/assets/`, and add `coen_waben_westfriesmuseum_1920px.jpg` to `c5/proj/assets/portraits/` and
+`poivre_grognard_1783.jpg` to `c7/proj/assets/portraits/` (Drive row below). Tested on 2026-12-25: all 231 project files come out identical;
+the film was not rendered again. `build_v8.sh` renders and mixes; its pause-tightening step also reads the voice before tightening
+(`audio/narration.wav`, `audio/timeline.json`), which is only on the owner's PC. The finished voice and mix are on Drive.
 **Next:** upload to YouTube with the upload kit (`publish.md`: title, description, chapters, tags, settings).
 
 | Deliverable | Version | Date | Local path | Size | Drive | Account | Artifact |
@@ -35,6 +41,8 @@ spoken and on screen; the corner logo is changed in every shot.
 | Full mix | v6 | 2026-12-21 | `episodes/ep-001-run-and-manhattan/final_v6/ep/audio/mix.wav` | 196.7 MB | [open](https://drive.google.com/file/d/1G5PdFphVhSqf8_VzUmwl2wRyiOqX23MR/view) | channel Drive | - |
 | Final cut | v5 | 2026-11-18 | `episodes/ep-001-run-and-manhattan/out/ep-001-nutmeg-v5-final.mp4` | 292.0 MB | [open](https://drive.google.com/file/d/1RnoDXPe8EQdvPgtLIUihYP2kiTsz2jGu/view) | channel Drive | - |
 | Review page | v5 | 2026-12-21 | - | 58.6 KB | [open](https://drive.google.com/file/d/1zIrFF0MJlSs6zDYZaTyrb8hFoXAWjtX5/view) | channel Drive | - |
+| Portraits and period pictures (7, public domain or CC0; two are in the film) | v5 to v8 | 2026-12-25 | `episodes/ep-001-run-and-manhattan/assets_r2/portraits/` | 7.4 MB | [open](https://drive.google.com/drive/folders/1oLrBQe7u6Cqt5q_YzWQFhVFruR9s1X7o) | channel Drive | - |
+| Music clips (28, made for this film before the channel had its own music) | v6 to v8 | 2026-11-17 | `episodes/ep-001-run-and-manhattan/audio/music_r3/` | 176.2 MB | [open](https://drive.google.com/drive/folders/1MquX_EZqznQrO6z84Fh8GBobzXLl9-oU) | channel Drive | - |
 
 Single-shot v6 previews (`ep-001-*-v6-preview-*.mp4`) are loose in the Drive's `Story of Everything` folder; v6 replaces them.
 Older cuts (v1 to v4) are only in the personal Drive, old channel-name folder.

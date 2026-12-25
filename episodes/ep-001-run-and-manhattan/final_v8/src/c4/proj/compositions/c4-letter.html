@@ -1,0 +1,60 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+    .kit-scroll-quote { font-family: "Newsreader", serif; font-size: 50px; font-weight: 500; font-style: italic; line-height: 1.32; }
+    .kit-scroll-word { font-family: "Newsreader", serif; font-size: 66px; font-weight: 700; font-style: italic; line-height: 1.25; position: relative; display: table; margin: 4px 0 8px; }
+    .kit-scroll-src { font-family: "IBM Plex Mono", monospace; font-size: 17px; font-weight: 600; letter-spacing: 0.14em; color: #6A5A44; margin-top: 26px; }
+  </style>
+  <div id="root" data-composition-id="c4-letter" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      // 4a, chapter 46.05–53.7: the English letter (Spurway's narrative, 1617), typed on a scroll. Run only, no other name.
+      const G0 = 46.05, LEN = 7.65, L = (t) => t - G0;
+      const root = document.querySelector('[data-composition-id="c4-letter"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", active: 3, date: "December 1616" });
+      st.fadeIn(tl, 0, 0.35);
+
+      const lines = [
+        { text: "An English letter", style: "head" },
+        { text: "They agreed to", style: "quote" },
+        { text: "“…surrender their island …", style: "quote" },
+        { text: "to our sovereign the king", style: "quote" },
+        { text: "of England.”", style: "quote" },
+        { text: "Thomas Spurway, 1617", style: "sign" },
+        { text: "KERR'S VOYAGES, VOL. 9", style: "src" }
+      ];
+      const sc = Kit.scrollPaper(st, { x: 330, y: 230, w: 880, h: 440, lines });
+      const ranges = []; let n = 0;
+      lines.forEach((ln) => { ranges.push([n, n + ln.text.length]); n += ln.text.length; });
+      const typed = { n: 0 };
+      const show = () => { const k = Math.round(typed.n); sc.chars.forEach((c, i) => { c.style.visibility = i < k ? "visible" : "hidden"; }); };
+      show();
+      // 46.27 the scroll unrolls
+      sc.unroll(tl, L(46.27), 0.85);
+      // [line, start, end] in chapter time, landed on the narration
+      [[0, 46.6, 47.15], [1, 47.6, 48.85], [2, 49.2, 50.3], [3, 50.5, 51.3], [4, 51.4, 51.9], [5, 52.05, 52.5], [6, 52.5, 52.8]].forEach(([i, a, b]) => {
+        tl.fromTo(typed, { n: ranges[i][0] }, { n: ranges[i][1], duration: b - a, ease: "none", onUpdate: show, immediateRender: false }, L(a));
+      });
+      // the text scrolls up so the quote's key line sits at the centre of the sheet
+      tl.fromTo(sc.content, { y: 0 }, { y: -16, duration: 2.0, ease: "power2.inOut", immediateRender: false }, L(49.2));
+
+      // 50.1 "their island": Run
+      const runC = Kit.cutout(st, "runIsland", { x: 1525, y: 520, size: 260 });
+      runC.place(tl, L(50.1), { from: "bottom" });
+      const runL = Kit.label(st.top, [1525, 680], "Run", { anchor: "middle", size: 30, haloColor: "bg", weight: 700 });
+      runL.in(tl, L(50.3));
+
+      // 52.95 the scroll lifts off (the split frame lands at 53.15)
+      Kit.exit(tl, L(52.95), [sc, runC, runL], { style: "lift", stagger: 0.04 });
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4-letter"] = C4.warp(tl, G0, LEN);
+    })();
+  </script>
+</template>

@@ -1,0 +1,101 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c6-claims" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c6/r5.js"></script>
+  <script src="assets/c6/c6.js"></script>
+  <script>
+    (function () {
+      // 6b, chapter-local 86.57–109.35 s: navy. The two-island map: claim arrows (red English to Run, blue Dutch to Manhattan),
+      // each lifted off as it is dropped; then the VOC line Banda → Amsterdam, its last gap at Run closing; the crack.
+      // Times below are round-3 chapter-local; M() maps them onto the round-4 words (host start 86.57).
+      const A = [[68.65, 86.57], [76.0, 93.92], [78.0, 95.6], [78.1, 95.7], [81.35, 98.4], [82.8, 99.4], [89.8, 106.3], [92.65, 109.35]];
+      const M = (t) => { for (let i = 1; i < A.length; i++) if (t <= A[i][0]) { const a = A[i - 1], b = A[i]; return a[1] + (t - a[0]) * (b[1] - a[1]) / (b[0] - a[0]); } return t + 16.7; };
+      const START = 86.57, L = (t) => +(M(t) - START).toFixed(3);
+      const root = document.querySelector('[data-composition-id="c6-claims"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "navy", active: 4, date: "31 July 1667", disclaimer: "Arrows show claims · routes illustrative" });
+      st.fadeIn(tl, 0, 0.5);
+
+      const map = Kit.flatMap(st.svg, { projection: "naturalEarth", fitBounds: [[-100, -42], [146, 64]], land: "110m", graticuleStep: 30 });
+      const P = (ll) => map.project(ll);
+      const run = Kit.places.run, man = Kit.places.newAmsterdam, lon = Kit.places.london, ams = Kit.places.amsterdam;
+      const pRun = Kit.pin(map, run, "Run", { pos: "r", dx: 4 });
+      const pMan = Kit.pin(map, man, "Manhattan", { pos: "l" });
+      const pEng = Kit.pin(map, lon, "England", { pos: "l", r: 8, color: "red" });
+      const pNl = Kit.pin(map, ams, "Netherlands", { pos: "ur", r: 8, color: "blue" });
+      pRun.in(tl, L(68.9)); pMan.in(tl, L(69)); pEng.in(tl, L(69.1)); pNl.in(tl, L(69.2));
+
+      // the claim arrows (arcs in screen space, not routes)
+      const arcPts = (a, b, lift) => { const A = P(a), B = P(b), M = [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2 - lift]; return [A, M, B]; };
+      const red = Kit.route(st.svg, null, arcPts(lon, run, 260), { greatCircle: false, smooth: true, color: Kit.C.redNavy || "red", dash: false, width: 7, arrow: true, casing: true });
+      const blue = Kit.route(st.svg, null, arcPts(ams, man, 95), { greatCircle: false, smooth: true, color: "#7FA8C8", dash: false, width: 7, arrow: true, casing: true });
+      red.drawOn(tl, L(69.1), 1.2, "power2.inOut");
+      blue.drawOn(tl, L(69.8), 1.0, "power2.inOut");
+      const rM = Kit.pathPoint(red, 0.5), bM = Kit.pathPoint(blue, 0.5);
+      const rTag = C6.sheet(st, { x: rM.x - 170, y: rM.y - 70, text: "ENGLISH CLAIM, 1616", size: 21, color: Kit.C.red, textColor: Kit.C.ivory, pad: "10px 16px 9px", rot: -2 });
+      const bTag = C6.sheet(st, { x: bM.x - 100, y: bM.y - 72, text: "DUTCH CLAIM", size: 21, color: Kit.C.blue, textColor: Kit.C.ivory, pad: "10px 16px 9px", rot: 2 });
+      tl.fromTo(rTag.el, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.4)" }, L(69.9));
+      tl.fromTo(bTag.el, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(1.4)" }, L(70.5));
+      // 72.75 / 75.2 (r4 91.1 "England dropped" / 93.3 "The Dutch dropped")
+      Kit.exit(tl, L(72.75), [red, rTag.el], { style: "lift", stagger: 0.04 });
+      Kit.exit(tl, L(75.2), [blue, bTag.el], { style: "lift", stagger: 0.04 });
+
+      // 78.1: the orange VOC line Banda → Amsterdam returns, with a red gap at Run
+      Kit.dim(tl, [pEng.group, pNl.group, pMan.group], L(78), 0.3);
+      const voc = Kit.route(st.svg, map, Kit.routes.bandaAmsterdam, { greatCircle: false, smooth: true, color: Kit.C.orange, dash: false, width: 6 });
+      voc.drawOn(tl, L(78.1), 1.0, "power2.out");
+      const pts = []; for (let i = 0; i <= 10; i++) { const q = Kit.pathPoint(voc, i / 10 * 0.035); pts.push(q.x.toFixed(1) + "," + q.y.toFixed(1)); }
+      const gapD = "M" + pts.join(" L");
+      const hole = C6.S("path", { d: gapD, fill: "none", stroke: Kit.C.seaNavy, "stroke-width": 10, "stroke-linecap": "butt" }, voc.g);
+      const glow = C6.S("path", { d: gapD, fill: "none", stroke: Kit.C.red, "stroke-width": 22, "stroke-linecap": "round", filter: Kit.filter(st.svg, "glow"), opacity: 0 }, voc.g);
+      const gapLine = C6.S("path", { d: gapD, fill: "none", stroke: Kit.C.redNavy || "#DF716B", "stroke-width": 3, "stroke-dasharray": "5 7", opacity: 0 }, voc.g);
+      tl.fromTo(hole, { opacity: 1 }, { opacity: 1, duration: 0.01, immediateRender: true }, 0);
+      tl.fromTo([glow, gapLine], { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: true }, L(78.8));
+      tl.to(glow, { opacity: 0.45, duration: 0.4, ease: "sine.inOut", yoyo: true, repeat: 3 }, L(79.2));
+      // 81.35 (r4 98.4 "gap"): the gap closes
+      tl.to([hole, glow, gapLine], { opacity: 0, duration: 0.45, ease: "power2.inOut" }, L(81.35));
+
+      // the VOC logo at Banda raises its two flags and they wave
+      const bxy = P(Kit.places.banda);
+      const logo = Kit.vocLogo(st, { x: bxy[0] - 20, y: bxy[1] + 190, size: 150 });
+      tl.fromTo(logo.body, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, ease: "back.out(1.2)", immediateRender: true }, L(80.4));
+      logo.flags.forEach((f, i) => tl.fromTo(f.el, { y: 190, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, ease: "back.out(1.1)", immediateRender: true }, L(82.8 + i * 0.16)));
+      logo.wave(tl, L(82.8), L(92.65) - L(82.8));
+
+      // 89.8: a hairline crack at the western (Amsterdam) end
+      const c = Kit.pathPoint(voc, 0.955), a = (c.angle + 90) * Math.PI / 180, ux = Math.cos(a), uy = Math.sin(a), tx = Math.cos(c.angle * Math.PI / 180), ty = Math.sin(c.angle * Math.PI / 180);
+      const z = [[-14, 1], [-6, -3], [0, 2], [6, -2], [14, 1]].map(([s, o]) => (c.x + ux * s + tx * o).toFixed(1) + "," + (c.y + uy * s + ty * o).toFixed(1));
+      const crack = C6.S("path", { d: "M" + z.join(" L"), fill: "none", stroke: Kit.C.ivory, "stroke-width": 2, "stroke-linejoin": "miter" }, voc.g);
+      const cl = crack.getTotalLength();
+      crack.setAttribute("stroke-dasharray", cl + " " + cl);
+      tl.fromTo(crack, { attr: { "stroke-dashoffset": cl } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.5, ease: "power2.out", immediateRender: true }, L(89.8));
+
+      tl.to({}, { duration: 0.01 }, L(92.65) - 0.01);
+      R5.retime(tl, 86.57); // round 5: onto the one-take voice (v4 data-start 86.57)
+      // v6 (owner note 6b-9): "The monopoly lasted about a hundred years." - a card fades in, counts to 100 years
+      // along a 1667 -> c. 1770 bar, then fades out before the chapter's calm hold. v5 scene times from the narration:
+      // "The monopoly" 19.61, "lasted about" 20.52, "a hundred years" 21.22-21.54.
+      const yc = Kit.card(st, { x: 930, y: 560, w: 600, eyebrow: "The VOC nutmeg monopoly", big: "0 years", bigSize: 60, seed: 9 });
+      const bar = document.createElement("div");
+      bar.innerHTML = '<div style="position:relative;height:10px;margin:18px 0 10px;background:rgba(239,233,217,.22);border-radius:5px"><div class="ybar" style="position:absolute;left:0;top:0;bottom:0;width:0;background:#C03F27;border-radius:5px"></div></div>' +
+        '<div style="display:flex;justify-content:space-between;font:600 24px IBM Plex Mono,monospace;letter-spacing:.08em;color:#EFE9D9"><span>1667</span><span>c. 1770</span></div>';
+      yc.parts.big.after(bar);
+      tl.fromTo(yc.el, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.6, ease: "power2.out", immediateRender: true }, 19.65);
+      Kit.counter(yc.parts.big, 0, 100, { format: (v) => "About " + Math.round(v) + " years", tl, at: 20.55, dur: 1.0, ease: "power2.out" });
+      tl.fromTo(bar.querySelector(".ybar"), { width: "0%" }, { width: "100%", duration: 1.0, ease: "power2.out", immediateRender: true }, 20.55);
+      tl.to(yc.el, { opacity: 0, duration: 0.7, ease: "power1.inOut" }, 22.45);
+      window.__timelines["c6-claims"] = tl;
+    })();
+  </script>
+</template>

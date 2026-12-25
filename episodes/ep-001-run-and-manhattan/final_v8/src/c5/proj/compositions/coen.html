@@ -1,0 +1,64 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="coen" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c5/c5.js"></script>
+  <script>
+    (function () {
+// 5a, paragraph 43 (0.00-14.78): Coen's real portrait (B&W), the letter, the motto. Scene time = chapter time.
+const { root, tl, T, T5 } = C5.scene("coen", 0, 0);
+const LEN = T(15.3);
+const st = C5.stage(root, null, "1620");
+// the real portrait, black and white, hand-placed from an empty navy desk
+const por = Kit.portrait(st, { src: "assets/portraits/coen_waben_westfriesmuseum_1920px.jpg", fit: "xMidYMin slice",
+  name: "Jan Pieterszoon Coen", role: "VOC Governor-General", x: 440, y: 500, w: 380, seed: 7 });
+por.in(tl, T(0.1));
+const credit = Kit.chip(st, "Portrait: Jacques Waben, c. 1625 · Westfries Museum, Hoorn", { x: 196, y: 862 });
+credit.in(tl, T(1.0));
+
+// the letter opens beside him; the line is typed with the narration, then drawn over in red
+const c1 = Kit.card(st, { x: 820, y: 236, w: 1000, eyebrow: "Letter · 26 October 1620", big: " ", small: "J. P. COEN", bigSize: 50, bigColor: "ink", seed: 3 });
+c1.parts.big.style.fontWeight = "500";
+c1.parts.big.style.lineHeight = "1.18";
+c1.parts.big.style.minHeight = "120px";
+c1.parts.big.innerHTML = '<span class="oq">“</span><span class="q"></span><span class="cq">”</span>';
+const q1 = c1.parts.big.querySelector(".q"), cq1 = c1.parts.big.querySelector(".cq");
+Object.assign(q1.style, { backgroundImage: "linear-gradient(#DF716B,#DF716B)", backgroundRepeat: "no-repeat", backgroundPosition: "0 94%", backgroundSize: "0% 5px" });
+const seal = document.createElement("div");
+Object.assign(seal.style, { position: "absolute", right: "26px", top: "20px", width: "54px", height: "54px", borderRadius: "50%", background: "#D9792B", boxShadow: "inset 0 0 0 5px #B45F1E, 0 3px 5px rgba(0,0,0,0.35)" });
+c1.el.appendChild(seal);
+tl.fromTo(c1.el, { opacity: 0, x: 40, y: 10, rotation: 2.5, scaleY: 0.25, transformOrigin: "50% 0%" },
+  { opacity: 1, x: 0, y: 0, rotation: 0, scaleY: 1, duration: 0.6, ease: "back.out(1.2)" }, T(2.45));
+const t1 = C5.typed(q1, "to once again subjugate Banda, and populate it with other people");
+tl.fromTo(c1.parts.big.querySelector(".oq"), { opacity: 0 }, { opacity: 1, duration: 0.1 }, T(4.15));
+t1.type(tl, T(4.2), T(8.2));
+tl.fromTo(cq1, { opacity: 0 }, { opacity: 1, duration: 0.1 }, T(8.2));
+tl.fromTo(q1, { backgroundSize: "0% 5px" }, { backgroundSize: "100% 5px", duration: 2.4, ease: "power1.inOut" }, T(5.7));
+
+// 8.66: the motto card slides under the first
+const c2 = Kit.card(st, { x: 900, y: 640, w: 880, eyebrow: "His motto · 1618", big: " ", bigSize: 50, bigColor: "ink", seed: 11 });
+c2.parts.big.style.fontWeight = "500";
+c2.parts.big.style.lineHeight = "1.18";
+c2.parts.big.innerHTML = '“<span class="q"></span>”';
+const t2 = C5.typed(c2.parts.big.querySelector(".q"), "Despair not, spare not your enemies");
+c2.in(tl, T(8.66), "place");
+t2.type(tl, T(10.3), T(13.0));
+
+// 14.78: everything lifts off
+Kit.exit(tl, T5(17.15), [por, c1.el, c2.el, credit.el], { style: "lift", stagger: 0.06 });
+tl.to({}, { duration: 0.01 }, LEN - 0.01);
+window.__timelines["coen"] = tl;
+    })();
+  </script>
+</template>

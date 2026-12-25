@@ -1,0 +1,65 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="kei" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c8/c8.js"></script>
+  <script>
+    (function () {
+      // 7b, chapter 29.2–43.0 s (round 4): some survivors flee Banda; a boat with a Bandanese man and woman sails east to the
+      // Kei Islands, where two villages on Kei Besar (Banda Eli, Banda Elat) still speak their language.
+      const T0 = 29.2, T5 = C8.v5(T0), at = (t) => +(C8.v5(t) - T5).toFixed(3), LEN = 12.379; // round 5: v4 times through the time map
+      const root = document.querySelector('[data-composition-id="kei"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "navy", date: "1620–1621", active: -1 });
+      st.chrome.querySelectorAll("text, div").forEach((n) => n.setAttribute("data-layout-allow-overlap", "")); // identical chrome overlaps itself during the crossfade
+      st.fadeIn(tl, 0, 0.45);
+      Kit.setDate(tl, at(29.5), "1621");
+      const map = Kit.flatMap(st.svg, { projection: "equirect", fitBounds: [[128.9, -7.0], [134.1, -3.4]], land: "50m", minArea: 0.3, graticuleStep: 1 });
+
+      const BANDA = [129.89, -4.53], ELI = [133.11, -5.42], ELAT = [133.16, -5.56];
+      const pB = Kit.pin(map, BANDA, "Banda Islands", { color: "gold", r: 8, size: 20, pos: "ul" });
+      pB.in(tl, at(29.45));
+
+      // the boat: a prau with a Bandanese man and woman on deck (sail behind them, hull in front of their feet)
+      const boat = Kit.vehicle(map, "prau", { scale: 1.0 });
+      const hull = Array.prototype.slice.call(boat.art.childNodes, 0, 3);
+      const man = Kit.figure(boat.art, "bandanese", { x: -52, y: -34, scale: 0.42, variant: "male" });
+      const wom = Kit.figure(boat.art, "bandanese", { x: 48, y: -34, scale: 0.42, variant: "female" });
+      hull.forEach((n) => boat.art.appendChild(n));
+      const road = Kit.route(st.svg, map, [[130.12, -4.68], [131.2, -5.1], [132.0, -5.32], [132.6, -5.42]], { color: "gold", width: 4, dash: "dotted", greatCircle: false, smooth: true });
+      map.gRoutes.insertBefore(road.g, boat.el);
+      tl.fromTo(boat.body, { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.out" }, at(29.6));
+      // leaves on "flee" (30.4), arrives on "Kei Islands" (36.1)
+      Kit.ride(boat, road, tl, at(30.4), at(36.1) - at(30.4), "power1.inOut", { lift: -4 });
+      boat.wobble(tl, at(29.6), LEN - 0.1 - at(29.6), { px: 1.2, deg: 0.8, fps: 6 });
+
+      const kx = map.project([132.5, -5.83]);
+      const keiL = Kit.label(map.gLabels, [kx[0], kx[1]], "Kei Islands", { anchor: "end", size: 24, color: "gold", haloColor: "#192D3E", haloWidth: 4, tracking: "0.2em" });
+      keiL.in(tl, at(36.1));
+      const p1 = Kit.pin(map, ELI, "Banda Eli", { color: "red", r: 8, size: 20, pos: "r" });
+      const p2 = Kit.pin(map, ELAT, "Banda Elat", { color: "red", r: 8, size: 20, pos: "r" });
+      p1.in(tl, at(37.6)); p2.in(tl, at(37.8));
+      Kit.setDate(tl, at(37.0), "Today");
+
+      // "still speak" (38.2)
+      const card = Kit.card(st, { x: 960, y: 790, w: 480, eyebrow: "Banda language", big: "≈ 3,000", bigSize: 74, small: "speakers (1987) · Kei Besar", seed: 6 });
+      card.in(tl, at(38.2), "place");
+      const chip = Kit.chip(st, "Village positions approximate");
+      chip.in(tl, at(37.9));
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["kei"] = tl;
+    })();
+  </script>
+</template>

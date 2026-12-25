@@ -1,0 +1,402 @@
+[
+ {
+  "t": 0.87,
+  "sfx": "ui_click_soft",
+  "gain_db": -6,
+  "note": "v6 (owner note 4a-1): chapter icon switches to THE ISLAND on 'Chapter'"
+ },
+ {
+  "t": 2.1,
+  "sfx": "ui_click_soft",
+  "gain_db": -6,
+  "note": "v6 (owner note 4a-1): Run island pops in on 'the island'"
+ },
+ {
+  "t": 2.14,
+  "sfx": "waves",
+  "dur": 1.2,
+  "gain_db": -14,
+  "note": "v6 (owner note 4a-1): soft surf under the island"
+ },
+ {
+  "t": 4.34,
+  "sfx": "ui_pop",
+  "gain_db": -6,
+  "note": "London pin"
+ },
+ {
+  "t": 9.17,
+  "sfx": "stamp",
+  "gain_db": -2,
+  "note": "VOC seal stamps behind the monogram"
+ },
+ {
+  "t": 9.46,
+  "sfx": "paper_slide",
+  "gain_db": 0,
+  "note": "card: a string of trading posts"
+ },
+ {
+  "t": 10.18,
+  "sfx": "ui_pop",
+  "gain_db": -8,
+  "note": "Surat pin"
+ },
+ {
+  "t": 11.7,
+  "sfx": "ui_pop",
+  "gain_db": -8,
+  "note": "Hirado pin"
+ },
+ {
+  "t": 13.96,
+  "sfx": "paper_rustle",
+  "gain_db": -4,
+  "note": "one English ship sets off; crowd of VOC ships"
+ },
+ {
+  "t": 15.79,
+  "sfx": "ui_whoosh",
+  "gain_db": -4,
+  "note": "London map lifts off"
+ },
+ {
+  "t": 16.17,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "orang kaya placed on Run"
+ },
+ {
+  "t": 19.64,
+  "sfx": "paper_slide",
+  "gain_db": 0,
+  "note": "card: asked England for protection"
+ },
+ {
+  "t": 24.51,
+  "sfx": "waves",
+  "gain_db": -8,
+  "note": "the Swan and the Defence sail from Bantam",
+  "dur": 3.4
+ },
+ {
+  "t": 29.17,
+  "sfx": "paper_slide",
+  "gain_db": 0,
+  "note": "Courthope silhouette frame placed"
+ },
+ {
+  "t": 31.54,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -4,
+  "note": "silhouette lifts off; deck scene"
+ },
+ {
+  "t": 35.66,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "nutmeg sapling laid down"
+ },
+ {
+  "t": 37.13,
+  "sfx": "thud",
+  "gain_db": -6,
+  "note": "clod of earth laid down"
+ },
+ {
+  "t": 38.86,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "goat laid down"
+ },
+ {
+  "t": 39.19,
+  "sfx": "flag",
+  "gain_db": -4,
+  "note": "English flag runs up the pole on Run",
+  "dur": 1.9
+ },
+ {
+  "t": 42.58,
+  "sfx": "cannon",
+  "gain_db": -2,
+  "note": "first puffs along the Swan's side"
+ },
+ {
+  "t": 43.05,
+  "sfx": "cannon",
+  "gain_db": -5,
+  "note": "puffs continue; 30 guns"
+ },
+ {
+  "t": 44.68,
+  "sfx": "scroll",
+  "gain_db": 0,
+  "note": "parchment scroll unrolls"
+ },
+ {
+  "t": 45.79,
+  "sfx": "quill",
+  "gain_db": -4,
+  "note": "'They agreed to' writes on"
+ },
+ {
+  "t": 46.54,
+  "sfx": "ui_typing",
+  "gain_db": -10,
+  "note": "quote types on",
+  "dur": 2.7
+ },
+ {
+  "t": 47.21,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "Run cutout"
+ },
+ {
+  "t": 49.28,
+  "sfx": "ui_whoosh",
+  "gain_db": -4,
+  "note": "scroll lifts off; split frame"
+ },
+ {
+  "t": 49.86,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "Run, fort and flag placed"
+ },
+ {
+  "t": 51.31,
+  "sfx": "paper_rustle",
+  "gain_db": -6,
+  "note": "39 figures fill in"
+ },
+ {
+  "t": 53.24,
+  "sfx": "stamp",
+  "gain_db": -2,
+  "note": "VOC seal stamps; the army side"
+ },
+ {
+  "t": 53.27,
+  "sfx": "march",
+  "gain_db": -6,
+  "note": "rows of VOC soldiers stack up",
+  "dur": 3.1
+ },
+ {
+  "t": 56.74,
+  "sfx": "waves",
+  "gain_db": -10,
+  "note": "sea around Run (hard cut in)",
+  "dur": 4.5
+ },
+ {
+  "t": 56.89,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "cannon cutouts roll off; forts draw on"
+ },
+ {
+  "t": 57.91,
+  "sfx": "ship_creak",
+  "gain_db": -6,
+  "note": "three Dutch ships anchor",
+  "dur": 2.4
+ },
+ {
+  "t": 62.53,
+  "sfx": "cannon",
+  "gain_db": -3,
+  "note": "the fight for the Swan"
+ },
+ {
+  "t": 62.91,
+  "sfx": "clock_tick",
+  "gain_db": -8,
+  "note": "card: 90 minutes",
+  "dur": 1.6
+ },
+ {
+  "t": 63.23,
+  "sfx": "musket",
+  "gain_db": -6,
+  "note": "fight on deck"
+ },
+ {
+  "t": 65.26,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "card: 9 men · mutiny"
+ },
+ {
+  "t": 65.72,
+  "sfx": "sword",
+  "gain_db": -6,
+  "note": "the Defence's cable is cut"
+ },
+ {
+  "t": 66.85,
+  "sfx": "ship_creak",
+  "gain_db": -8,
+  "note": "the Defence sails to the Dutch",
+  "dur": 2.0
+ },
+ {
+  "t": 69.84,
+  "sfx": "paper_slide",
+  "gain_db": 0,
+  "note": "card: both ships lost"
+ },
+ {
+  "t": 71.6,
+  "sfx": "flag",
+  "gain_db": -4,
+  "note": "the English flag rises again",
+  "dur": 1.4
+ },
+ {
+  "t": 73.53,
+  "sfx": "clock_tick",
+  "gain_db": -14,
+  "note": "day counter climbs",
+  "dur": 8.6
+ },
+ {
+  "t": 76.02,
+  "sfx": "waves",
+  "gain_db": -10,
+  "note": "canoes slip in from Seram",
+  "dur": 4.2
+ },
+ {
+  "t": 83.11,
+  "sfx": "waves",
+  "gain_db": -10,
+  "note": "three English relief ships set out",
+  "dur": 3.0
+ },
+ {
+  "t": 87.81,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "card: 2 captured · 1 vanished"
+ },
+ {
+  "t": 88.13,
+  "sfx": "ui_whoosh",
+  "gain_db": -4,
+  "note": "to London, 1619"
+ },
+ {
+  "t": 89.24,
+  "sfx": "quill",
+  "gain_db": -6,
+  "note": "the two men sign"
+ },
+ {
+  "t": 91.28,
+  "sfx": "paper_slide",
+  "gain_db": 0,
+  "note": "card: peace in Europe"
+ },
+ {
+  "t": 94.26,
+  "sfx": "ui_whoosh",
+  "gain_db": -4,
+  "note": "camera swings back to Run"
+ },
+ {
+  "t": 94.39,
+  "sfx": "clock_tick",
+  "gain_db": -14,
+  "note": "day counter still climbing",
+  "dur": 3.3
+ },
+ {
+  "t": 98.16,
+  "sfx": "ui_whoosh_cinematic",
+  "gain_db": -6,
+  "note": "night over Banda, October 1620"
+ },
+ {
+  "t": 98.56,
+  "sfx": "waves",
+  "gain_db": -12,
+  "note": "night sea under the whole Lonthor shot",
+  "dur": 30.6
+ },
+ {
+  "t": 104.46,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "card: ready to defy the Dutch"
+ },
+ {
+  "t": 109.19,
+  "sfx": "ui_pop",
+  "gain_db": -10,
+  "note": "paper moon"
+ },
+ {
+  "t": 114.26,
+  "sfx": "ui_pop",
+  "gain_db": -8,
+  "note": "tag: a spy · one account"
+ },
+ {
+  "t": 120.37,
+  "sfx": "ui_impact_bass_1",
+  "gain_db": -6,
+  "note": "Dutch boats close in from the dark"
+ },
+ {
+  "t": 123.72,
+  "sfx": "musket",
+  "gain_db": -2,
+  "note": "musket flashes"
+ },
+ {
+  "t": 123.95,
+  "sfx": "musket",
+  "gain_db": -5,
+  "note": "musket flashes"
+ },
+ {
+  "t": 124.26,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "paraphrase card"
+ },
+ {
+  "t": 125.93,
+  "sfx": "splash",
+  "gain_db": 0,
+  "note": "Courthope goes over the side"
+ },
+ {
+  "t": 132.06,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -6,
+  "note": "siege ends; cards lift"
+ },
+ {
+  "t": 132.44,
+  "sfx": "flag",
+  "gain_db": -6,
+  "note": "English flag on Run lowered",
+  "dur": 1.0
+ },
+ {
+  "t": 132.82,
+  "sfx": "paper_slide",
+  "gain_db": 0,
+  "note": "Coen's letter slides in"
+ },
+ {
+  "t": 133.21,
+  "sfx": "stamp",
+  "gain_db": -2,
+  "note": "orange wax seal stamps"
+ }
+]

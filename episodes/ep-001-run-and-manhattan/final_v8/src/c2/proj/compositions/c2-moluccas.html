@@ -1,0 +1,132 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c2-moluccas" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c2/c2.js"></script>
+  <script>
+    (function () {
+      // 2a, paragraphs 12-13 (start): the island groups of the Moluccas (owner note 2a-1). Scene starts at chapter 0.
+      const LEN = 11.1; // v8: 0.5 longer, so the Banda Islands and the nutmeg have their beat
+      const root = document.querySelector('[data-composition-id="c2-moluccas"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", active: -1, date: "c. 1500", disclaimer: "Map schematic" });
+      const S = C2.S, P = (hex) => C2.paper(st, hex), F = (n) => C2.filt(st, n), C = Kit.C, f = (n) => n.toFixed(2);
+
+      // the map is on the desk from frame 0 (hard-cut join from c1)
+      const map = Kit.flatMap(st.svg, { projection: "equirect", land: "50m", fitBounds: [[118.5, -9], [138, 3.6]], minArea: 0.4 });
+      const pr = (ll) => map.project(ll);
+
+      // title: chapter one
+      const title = Kit.title(st, "The *seed*", { x: 66, y: 120, size: 64, kicker: "CHAPTER ONE" });
+      // r5 opening beat: card + icon-bar highlight land in the 0.8 s before the first word (outer, v5 time)
+
+      // ---------- v8 (owner note 2a-1): the Moluccas as one region in its own colour, no circles or bracket. Its islands
+      // turn gold north to south on "these island groups"; the name lands on "the Moluccas".
+      const GOLD = P("#DDA23F"), DRED = P("#96291A");
+      const inMol = (x, y) => (x > 126.9 && x < 129.7 && y > -1.8 && y < 2.7)      // Halmahera, Morotai, Bacan, Obi, Ternate, Tidore, Gebe
+        || (x > 124.3 && x < 126.4 && y > -2.5 && y < -1.5)                       // the Sula Islands
+        || (x > 126 && x < 131 && y > -4 && y < -2.9)                             // Buru, Seram, Ambon
+        || (x > 125.8 && x < 132 && y > -8.3 && y < -7)                           // Wetar to Tanimbar
+        || (x > 132.6 && x < 135 && y > -7 && y < -5.2);                          // Kai and Aru
+      const golds = [];
+      map.sheets.forEach((e) => {
+        const n = e.getAttribute("d").match(/-?[\d.]+/g).map(Number); let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+        for (let i = 0; i + 1 < n.length; i += 2) { x0 = Math.min(x0, n[i]); x1 = Math.max(x1, n[i]); y0 = Math.min(y0, n[i + 1]); y1 = Math.max(y1, n[i + 1]); }
+        const ll = map.proj.invert([(x0 + x1) / 2, (y0 + y1) / 2]);
+        if (!inMol(ll[0], ll[1])) return;
+        golds.push([ll[1], S("path", { d: e.getAttribute("d"), fill: GOLD, opacity: 0 }, map.gLand)]);
+      });
+      golds.forEach(([lat, e]) => tl.fromTo(e, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power1.out" }, 2.45 + (2.7 - lat) * 0.06));
+      const tt = pr([127.39, 0.73]);          // Ternate + Tidore
+      const bd = pr([129.82, -4.54]);         // the Banda group
+      // small paper islands so the groups read even where the 50m coastline drops them
+      function isle(p, r, fill) { return S("ellipse", { cx: f(p[0]), cy: f(p[1]), rx: r, ry: r * 0.85, fill: fill, filter: F("piece"), opacity: 0 }, st.top); }
+      const BI = [[[129.69, -4.55], 3.5], [[129.77, -4.53], 4], [[129.87, -4.52], 4], [[129.90, -4.53], 3.5], [[129.95, -4.57], 4.5]];
+      const isles = BI.map(([ll, r]) => isle(pr(ll), r, GOLD));
+      isles.forEach((e) => tl.fromTo(e, { opacity: 0 }, { opacity: 1, duration: 0.25 }, 2.9));
+      const molLab = Kit.label(st.top, pr([127.1, -5.75]), "The Moluccas", { size: 36, anchor: "middle", color: "ink", haloColor: "sea", tracking: "0.2em", weight: 600 });
+      molLab.in(tl, 4.72);
+      const molSub = Kit.label(st.top, [pr([127.1, 0])[0], pr([0, -5.75])[1] + 36], "Eastern Indonesia", { size: 20, anchor: "middle", color: "ink2", haloColor: "sea" });
+      molSub.in(tl, 4.95);
+
+      // ---------- north: TERNATE, TIDORE picked out in dark red, then the cloves
+      const terI = isle([tt[0] - 1, tt[1] - 11], 9, DRED), tidI = isle([tt[0] + 1, tt[1] + 10], 9, DRED);
+      const ter = Kit.label(st.top, [tt[0] - 28, tt[1] - 10], "Ternate", { size: 24, anchor: "end", color: "red", haloColor: "sea" });
+      const tid = Kit.label(st.top, [tt[0] - 28, tt[1] + 26], "Tidore", { size: 24, anchor: "end", color: "red", haloColor: "sea" });
+      [[terI, ter, 6.3], [tidI, tid, 7.05]].forEach(([d, l, t]) => { tl.fromTo(d, { opacity: 0 }, { opacity: 1, duration: 0.25 }, t); l.in(tl, t); });
+      // clove icon: a stem with a round bud and four sepals, cut paper, on the open sea east of Halmahera
+      const cx = tt[0] + 190, cy = tt[1] - 40;
+      const cloveO = S("g", { transform: `translate(${f(cx)},${f(cy)}) scale(1.55) translate(${f(-cx)},${f(-cy)})` }, st.top);
+      const clove = S("g", {}, cloveO), cb = S("g", { filter: F("lift") }, clove);
+      S("path", { d: `M${cx - 4},${cy - 8} C${cx - 3},${cy + 20} ${cx - 1},${cy + 44} ${cx + 1},${cy + 62} L${cx + 4},${cy + 62} C${cx + 5},${cy + 44} ${cx + 6},${cy + 20} ${cx + 6},${cy - 8}Z`, fill: P("#7A4A2C"), filter: F("piece") }, cb);
+      [[-12, -14, -30], [12, -14, 30], [-6, -20, -10], [6, -20, 10]].forEach(([dx, dy, r]) =>
+        S("ellipse", { cx: cx + 1 + dx, cy: cy + dy, rx: 6, ry: 11, transform: `rotate(${r} ${cx + 1 + dx} ${cy + dy})`, fill: P("#8E5634"), filter: F("piece") }, cb));
+      S("circle", { cx: cx + 1, cy: cy - 26, r: 11, fill: P("#B07A4E"), filter: F("piece") }, cb);
+      const clLab = Kit.label(st.top, [cx + 42, cy + 12], "Cloves", { size: 24, color: "ink", haloColor: "sea" });
+      tl.fromTo(clove, { opacity: 0, y: -18, rotation: 8, svgOrigin: `${cx} ${cy}` }, { opacity: 1, y: 0, rotation: 0, duration: 0.45, ease: "back.out(1.5)", svgOrigin: `${cx} ${cy}` }, 7.6);
+      clLab.in(tl, 7.8);
+
+      // ---------- shot 2a-2 opens: only now the Banda Islands (in red), then the nutmeg
+      BI.forEach(([ll, r]) => { const e = isle(pr(ll), r + 2, P("#C8452C")); isles.push(e); tl.fromTo(e, { opacity: 0 }, { opacity: 1, duration: 0.2 }, 9.06); });
+      const banLab = Kit.label(st.top, [bd[0], bd[1] + 50], "The Banda Islands", { size: 24, anchor: "middle", color: "red", haloColor: "sea" });
+      banLab.in(tl, 9.14);
+      const nut = Kit.cutout(st, "nutmegFruit", { x: bd[0], y: bd[1] + 122, size: 92 });
+      nut.place(tl, 9.45, { from: "right", dist: 30, seed: 3 });
+
+      // ---------- 9.26: the northern labels lift off; the camera pushes into the Banda group
+      Kit.exit(tl, 8.6, [molLab.el, molSub.el], { style: "fade", dur: 0.3 });
+      Kit.exit(tl, 8.9, [ter.el, tid.el, terI, tidI, clove, clLab.el, title.el], { style: "lift", stagger: 0.03 });
+      Kit.exit(tl, 10.21, [banLab.el, nut], { style: "lift", stagger: 0.03 });
+      const cam = { k: 0 };
+      const camG = [map.g];
+      const setCam = () => {
+        const sc = 1 + 5 * cam.k, tx = (960 - bd[0]) * cam.k, ty = (600 - bd[1]) * cam.k;
+        const tr = `translate(${f(tx + bd[0])},${f(ty + bd[1])}) scale(${sc.toFixed(4)}) translate(${f(-bd[0])},${f(-bd[1])})`;
+        camG.forEach((g) => g.setAttribute("transform", tr));
+        isles.forEach((e) => e.setAttribute("transform", tr));
+      };
+      setCam();
+      tl.fromTo(cam, { k: 0 }, { k: 1, duration: 0.7, ease: "power3.inOut", onUpdate: setCam, immediateRender: false }, 10.17);
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      // v6 (owner note 2a-1): "Chapter one, the seed" plays on a clean cream card like "5 Chapters", not on the map.
+      // Outer (v5, scene-local) times from the narration's energy: "Chapter" 0.86, "seed" 2.02, line ends 2.30,
+      // "Look" 2.72. The card covers the map, then fades away just before "Look"; the map's corner title is dropped.
+      gsap.set(title.el, { opacity: 0 });
+      const cover = st.el.querySelector(".kit-bg").cloneNode(true);
+      st.el.insertBefore(cover, st.el.querySelector(".kit-vignette"));
+      const head = Kit.title(st, "Chapter 1", { align: "center", y: 300, size: 132 });
+      cover.appendChild(head.el);
+      const cs = S("svg", { class: "kit-svg", viewBox: "0 0 1920 1080", width: 1920, height: 1080 }, cover);
+      const SX = 960, SY = 640;
+      const glow = S("circle", { cx: SX, cy: SY, r: 120, fill: "#E8B04A", opacity: 0 }, cs);
+      glow.style.filter = "blur(26px)";
+      const seedG = S("g", {}, cs);
+      const seed = Kit.cutout(seedG, "nutmegSeed", { x: SX, y: SY, size: 190 });
+      const sLab = Kit.label(cs, [SX, SY + 168], "The Seed", { font: "serif", weight: 700, size: 54, anchor: "middle", color: "red", halo: false });
+      window.__timelines["c2-moluccas"] = C2.warp(tl, 0, LEN, (o) => {
+        head.in(o, 0.80);
+        Kit.setReason(o, 0.82, 0);
+        o.fromTo(seedG, { opacity: 0, scale: 0.55, svgOrigin: SX + " " + SY }, { opacity: 1, scale: 1, duration: 0.42, ease: "back.out(1.7)", svgOrigin: SX + " " + SY, immediateRender: true }, 1.98);
+        o.to(seedG, { scale: 1.08, duration: 0.8, ease: "sine.inOut", svgOrigin: SX + " " + SY }, 2.40);
+        o.fromTo(glow, { opacity: 0, attr: { r: 110 } }, { opacity: 0.38, attr: { r: 135 }, duration: 0.3, ease: "sine.inOut", immediateRender: true }, 2.02);
+        o.to(glow, { opacity: 0.22, attr: { r: 120 }, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1 }, 2.32);
+        o.fromTo(sLab.el, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out", immediateRender: true }, 2.06);
+        o.to(cover, { opacity: 0, duration: 0.42, ease: "power1.inOut" }, 2.34);
+        o.set(cover, { display: "none" }, 2.80);
+        o.fromTo(st.el.querySelector(".kit-chip"), { opacity: 0 }, { opacity: 1, duration: 0.42, ease: "power1.inOut", immediateRender: true }, 2.34);
+      });
+    })();
+  </script>
+</template>

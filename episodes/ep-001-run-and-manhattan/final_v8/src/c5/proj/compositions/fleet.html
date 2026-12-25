@@ -1,0 +1,79 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="fleet" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c5/c5.js"></script>
+  <script>
+    (function () {
+// 5a, paragraph 44 (14.76-28.4): the fleet from Batavia, the force, the goal.
+const { root, tl, T, T5 } = C5.scene("fleet", 14.76, 17.1);   // round 5: starts on "He"
+const LEN = 14.2;
+const st = C5.stage(root, "Route illustrative", "1620");
+st.fadeIn(tl, 0, 0.5);
+Kit.setDate(tl, T5(17.25), "1621");
+const map = Kit.flatMap(st.svg, { projection: "mercator", fitBounds: [[101, -12.5], [135, 1.5]], graticuleStep: 5 });
+const bat = Kit.pin(map, Kit.places.batavia, "Batavia (Java)", { pos: "dl" });
+const ban = Kit.pin(map, Kit.places.banda, "Banda", { pos: "ur" });
+bat.in(tl, T(15.4)); ban.in(tl, T(16.4));
+const sea = [[106.82, -6.13], [109.5, -5.7], [113, -5.4], [117, -6.0], [121, -6.6], [125.2, -5.9], [128.2, -5.0], [129.9, -4.53]];
+const road = Kit.route(st.svg, map, sea, { color: "red", greatCircle: false, smooth: true, arrow: true, glow: "red" });
+road.drawOn(tl, T(15.3), 1.9);
+
+// 19 paper ships along the lane, each under a waving VOC flag
+const ships = [];
+for (let i = 0; i < 19; i++) {
+  const row = i < 7 ? 0 : i < 13 ? 1 : 2, k = row === 0 ? i : row === 1 ? i - 7 : i - 13;
+  const p = Kit.pathPoint(road, 0.30 + k * 0.075 + row * 0.035);
+  const s = Kit.vehicle(st.top, "eastIndiaman", { x: p.x + (row - 1) * 14, y: p.y - 70 + row * 46, scale: 0.17 });
+  Kit.flag(s.art || s.wob, "voc", { x: 4, y: -236, w: 150, pole: 0.9, amp: 1.2 });
+  s.place(tl, T(17.35) + i * 0.035, { from: "left", dist: 34, dur: 0.45, seed: 40 + i });
+  ships.push(s);
+}
+const mid = Kit.pathPoint(road, 0.55);
+const lShips = Kit.label(st.top, [mid.x, mid.y - 170], "19 SHIPS", { anchor: "middle", size: 30, haloColor: "sea", color: "gold", weight: 600 });
+lShips.in(tl, T(17.6));
+
+// the force: Dutch soldiers (VOC pennants), Japanese mercenaries; Courthope's 39 beside them
+Kit.dim(tl, [map.g, road.g, bat.group, ban.group].concat(ships.map(s => s.el)), T(18.3), 0.16, 0.45);
+Kit.exit(tl, T(18.3), lShips.el, { style: "fade" });
+const FS = 0.5, dutch = [], japan = [];
+for (let i = 0; i < 12; i++) {
+  const f = Kit.figure(st, "dutchman", { x: 170 + i * 88, y: 400, scale: FS, flagOnTop: i % 3 === 0 ? "voc" : null });
+  f.place(tl, T(18.4) + i * 0.06, { from: "bottom", dist: 30, seed: 60 + i });
+  dutch.push(f);
+}
+const l1 = Kit.label(st.top, [130, 548], "1,655 DUTCH SOLDIERS", { size: 30, haloColor: "bg", weight: 600 });
+l1.in(tl, T(19.5));
+for (let i = 0; i < 2; i++) {
+  const f = Kit.figure(st, "japaneseMercenary", { x: 170 + i * 88, y: 680, scale: FS });
+  f.place(tl, T(21.45) + i * 0.1, { from: "bottom", dist: 30, seed: 80 + i });
+  japan.push(f);
+}
+const l2 = Kit.label(st.top, [130, 828], "286 JAPANESE MERCENARIES", { size: 30, haloColor: "bg", color: "gold", weight: 600 });
+l2.in(tl, T(22.4));
+const k0 = Kit.label(st.top, [130, 878], "FIGURES IN PROPORTION, NOT ONE PER MAN", { size: 16, haloColor: "bg", color: "ink2", tracking: "0.18em" });
+k0.in(tl, T(22.9));
+// 24.2 'His goal': the route comes back up and a red stamp lands across it
+Kit.dim(tl, [road.g, ban.group], T(23.5), 1, 0.4);
+Kit.dim(tl, map.g, T(23.5), 0.32, 0.4);
+const goal = Kit.stamp(st, "TOTAL SUBJUGATION", { x: 1330, y: 610, rotate: -6, color: "red", size: 56 });
+goal.in(tl, T5(26.7));   // "His goal"
+Kit.waveFlags(tl, 0, LEN, st);
+// v5 30.3 'In March': the fleet lifts off (the next scene fades in over it)
+Kit.exit(tl, T5(30.3), [dutch, japan, l1, l2, k0, goal.el, ships], { style: "lift", stagger: 0.01 });
+tl.to({}, { duration: 0.01 }, LEN - 0.01);
+window.__timelines["fleet"] = tl;
+    })();
+  </script>
+</template>

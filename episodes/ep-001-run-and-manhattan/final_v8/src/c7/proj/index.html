@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"channel","type":"string","label":"Channel wordmark","default":"STORY OF EVERYTHING INTERESTING"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #192733; }
+      #root { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- c7 = section 7a "The escape", 1639 frames (v5 voice) -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="54.6167" data-width="1920" data-height="1080">
+      <div id="poivre" data-composition-id="poivre" data-composition-src="compositions/poivre.html"
+        data-start="0" data-duration="20.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="banda" data-composition-id="banda" data-composition-src="compositions/banda.html"
+        data-start="19.6" data-duration="7.15" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 2"></div>
+      <div id="dawn" data-composition-id="dawn" data-composition-src="compositions/dawn.html"
+        data-start="26.25" data-duration="9.45" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 3"></div>
+      <div id="spread" data-composition-id="spread" data-composition-src="compositions/spread.html"
+        data-start="35.2" data-duration="9.2" data-track-index="4" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 4"></div>
+      <div id="grenada" data-composition-id="grenada" data-composition-src="compositions/grenada.html"
+        data-start="43.9" data-duration="10.7167" data-track-index="5" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5"></div>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

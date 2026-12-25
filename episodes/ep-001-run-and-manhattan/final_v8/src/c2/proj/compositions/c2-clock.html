@@ -1,0 +1,116 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c2-clock" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c2/c2.js"></script>
+  <script>
+    (function () {
+      // 2a, paragraph 16 (owner note 2a-5): the tree in the middle grows sapling -> full tree while a horizontal
+      // timeline draws beneath it (YEAR 0 · 3 · 7–9 FIRST FRUIT · 20 FULL CROP) and a marker moves in step.
+      // Local = chapter - 33.0.
+      const T0 = 33.0, LEN = 6.75, L = (t) => t - T0;
+      const root = document.querySelector('[data-composition-id="c2-clock"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", active: 0, date: "c. 1500" });
+      st.fadeIn(tl, 0, 0.4);
+      const S = C2.S, P = (hex) => C2.paper(st, hex), F = (n) => C2.filt(st, n), C = Kit.C, f = (n) => n.toFixed(2);
+
+      const CX = 960, BASE = 800;                 // tree base (trunk foot)
+      const X0 = 420, X20 = 1500, LY = 905;       // the timeline
+      const xy = (y) => X0 + (X20 - X0) * y / 20;
+
+      // ---------- ground
+      const ground = S("g", { filter: F("lift") }, st.top);
+      S("path", { d: `M${CX - 230},${BASE + 8} C${CX - 140},${BASE - 34} ${CX + 140},${BASE - 34} ${CX + 230},${BASE + 8} C${CX + 140},${BASE + 28} ${CX - 140},${BASE + 28} ${CX - 230},${BASE + 8}Z`, fill: P(C.sand), filter: F("piece") }, ground);
+      tl.fromTo(ground, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.5, ease: "back.out(1.3)" }, L(33.3));
+
+      // ---------- the tree (local units: trunk foot at y=96, crown top near y=-120)
+      const treeOuter = S("g", {}, st.top), tree = S("g", { filter: F("lift") }, treeOuter);
+      S("path", { d: "M-12,96 C-10,60 -8,20 -4,-20 L6,-20 C8,20 10,60 14,96Z", fill: P(C.darkBrown), filter: F("piece") }, tree);
+      S("path", { d: "M-2,10 C-20,0 -34,-6 -44,-20", stroke: C.darkBrown, "stroke-width": 6, fill: "none", "stroke-linecap": "round" }, tree);
+      S("path", { d: "M3,-2 C18,-10 30,-16 40,-30", stroke: C.darkBrown, "stroke-width": 5, fill: "none", "stroke-linecap": "round" }, tree);
+      [[0, -50, 84, 62, C.leaf], [-38, -66, 48, 40, C.teal], [34, -80, 44, 36, C.leafLight], [4, -24, 52, 26, C.teal], [-4, -96, 40, 28, C.leafLight]].forEach((e) =>
+        S("ellipse", { cx: e[0], cy: e[1], rx: e[2], ry: e[3], fill: P(e[4]), filter: F("piece") }, tree));
+      const fruitsA = [[-40, -32, 8], [24, -42, 8], [-8, -78, 8]], fruitsB = [[50, -58, 7], [-60, -60, 7], [8, -8, 7], [-22, -50, 7], [38, -20, 6], [-30, -90, 6], [20, -98, 6]];
+      const mkFruit = (c) => S("circle", { cx: c[0], cy: c[1], r: c[2], fill: P(C.apricot), stroke: C.apricotDark, "stroke-width": 1.5 }, tree);
+      const fa = fruitsA.map(mkFruit), fb = fruitsB.map(mkFruit);
+
+      // ---------- the timeline
+      const line = S("g", {}, st.top);
+      const band = S("path", { d: `M${f(xy(7))},${LY} H${f(xy(9))}`, stroke: C.gold, "stroke-width": 22, fill: "none", filter: F("piece") }, line);
+      const base = S("path", { d: `M${X0},${LY} H${X20}`, stroke: C.ink, "stroke-width": 3, fill: "none", "stroke-linecap": "round" }, line);
+      const prog = S("path", { d: `M${X0},${LY} H${X20}`, stroke: C.red, "stroke-width": 7, fill: "none", "stroke-linecap": "round" }, line);
+      const PL = X20 - X0;
+      prog.setAttribute("stroke-dasharray", `${PL} ${PL + 4}`);
+      prog.setAttribute("stroke-dashoffset", PL);
+      // ticks every year, major at 0, 3, 7, 9, 20
+      const ticks = S("g", {}, line);
+      for (let y = 0; y <= 20; y++) {
+        const major = y === 0 || y === 3 || y === 7 || y === 9 || y === 20;
+        S("line", { x1: f(xy(y)), y1: LY - (major ? 14 : 8), x2: f(xy(y)), y2: LY + (major ? 14 : 8), stroke: C.ink, "stroke-width": major ? 3 : 2, opacity: major ? 0.9 : 0.5 }, ticks);
+      }
+      function yLabel(x, txt, sub) {
+        const a = S("text", { x: f(x), y: LY + 52, "text-anchor": "middle", class: "kit-label kit-label-mono kit-mono", "font-size": 22, fill: C.ink, "letter-spacing": "0.12em" }, line);
+        a.textContent = txt;
+        let b = null;
+        if (sub) { b = S("text", { x: f(x), y: LY + 84, "text-anchor": "middle", class: "kit-label kit-label-mono kit-mono", "font-size": 20, fill: C.red, "font-weight": 700, "letter-spacing": "0.14em" }, line); b.textContent = sub; }
+        return { a, b };
+      }
+      const y0 = yLabel(xy(0), "YEAR 0"), y3 = yLabel(xy(3), "YEAR 3"), y79 = yLabel(xy(8), "YEAR 7–9", "FIRST FRUIT"), y20 = yLabel(xy(20), "YEAR 20", "FULL CROP");
+
+      // marker: a red paper disc riding the line
+      const mk = S("g", { filter: F("pinlift") }, line);
+      S("circle", { cx: 0, cy: 0, r: 15, fill: P(C.red), stroke: C.ink, "stroke-width": 2.5 }, mk);
+      S("circle", { cx: 0, cy: 0, r: 5, fill: C.ivory }, mk);
+
+      // ---------- growth state: the tree's size is a function of the marker's year
+      const pr = { v: 0, pop: 0 };
+      function setProg() {
+        const v = pr.v, s = (0.32 + 2.28 * Math.pow(v / 20, 0.75)) * pr.pop;
+        treeOuter.setAttribute("transform", `translate(${CX},${BASE}) scale(${Math.max(0.001, s).toFixed(4)}) translate(0,-96)`);
+        prog.setAttribute("stroke-dashoffset", f(PL * (1 - v / 20)));
+        mk.setAttribute("transform", `translate(${f(xy(v))},${LY})`);
+      }
+      setProg();
+
+      // the timeline draws left to right; labels arrive as the line reaches them
+      C2.drawOn(tl, base, L(33.4), 0.8, "power2.inOut");
+      tl.fromTo(ticks, { opacity: 0 }, { opacity: 1, duration: 0.5 }, L(33.45));
+      tl.fromTo(band, { opacity: 0 }, { opacity: 0.25, duration: 0.3 }, L(33.6));
+      [[y0, 33.35], [y3, 33.5], [y79, 33.65], [y20, 34.0]].forEach(([o, t]) => tl.fromTo(o.a, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, L(t)));
+      tl.fromTo(mk, { opacity: 0 }, { opacity: 1, duration: 0.25 }, L(33.5));
+
+      // "A nutmeg tree": the sapling pops up at year 0
+      tl.fromTo(pr, { pop: 0 }, { pop: 1, duration: 0.5, ease: "back.out(1.8)", onUpdate: setProg, immediateRender: false }, L(33.55));
+      // "takes seven": years 0 -> 7
+      tl.fromTo(pr, { v: 0 }, { v: 7, duration: L(34.85) - L(33.95), ease: "power1.inOut", onUpdate: setProg, immediateRender: false }, L(33.95));
+      // "to nine": the gold band lights, 7 -> 9
+      tl.fromTo(band, { opacity: 0.25 }, { opacity: 1, duration: 0.3, immediateRender: false }, L(34.8));
+      tl.fromTo(pr, { v: 7 }, { v: 9, duration: 0.8, ease: "power1.inOut", onUpdate: setProg, immediateRender: false }, L(34.85));
+      // "to bear fruit": first fruit pops onto the branches
+      fa.forEach((el, i) => tl.fromTo(el, { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.28, ease: "back.out(2.2)" }, L(36.8) + i * 0.1));
+      tl.fromTo(y79.b, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, L(36.9));
+      // then on to year 20: the full tree, full crop
+      // r5: finished by the section break (voice ends ~35.5 v5), then a calm hold through the 3 s gap
+      const V = (t5) => L(C2.v4(t5));             // v5 chapter time -> this scene's v4 local time
+      tl.fromTo(pr, { v: 9 }, { v: 20, duration: V(35.95) - V(35.2), ease: "power1.inOut", onUpdate: setProg, immediateRender: false }, V(35.2));
+      fb.forEach((el, i) => tl.fromTo(el, { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.18, ease: "back.out(2)" }, V(35.5) + i * 0.05));
+      tl.fromTo(y20.b, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.2, ease: "power2.out" }, V(35.75));
+      Kit.wobble(tl, { wob: tree, scale: 1, x: 5, y: 9 }, V(36.0), LEN - 0.1 - V(36.0), { seed: 9, px: 0.5, deg: 0.4 });
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c2-clock"] = C2.warp(tl, T0, LEN);
+    })();
+  </script>
+</template>

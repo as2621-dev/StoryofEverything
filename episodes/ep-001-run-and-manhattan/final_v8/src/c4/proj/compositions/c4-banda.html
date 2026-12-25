@@ -1,0 +1,81 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4-banda" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      // 4a, chapter 16.40–31.90 (local = chapter − 16.4): Run's leaders, having watched Ai fall, ask England for
+      // protection; Bantam sends the Swan and the Defence; Nathaniel Courthope (no portrait: a shadow silhouette)
+      const G0 = 16.4, LEN = 15.5, L = (t) => t - G0;
+      const root = document.querySelector('[data-composition-id="c4-banda"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", active: 3, date: "1616", disclaimer: "Banda Islands · schematic" });
+      st.fadeIn(tl, 0, 0.4);
+
+      const isl = Kit.islands(st.svg, { center: [129.735, -4.545], scale: 9500, x: 1080, y: 600, labelSide: { run: "below", ai: "below", nailaka: "above" } });
+      ["ai", "run", "nailaka"].forEach(k => { const l = isl.islands[k].label; if (l) tl.set(l.el, { opacity: 1 }, 0); });
+      const run = isl.islands.run.xy, ai = isl.islands.ai.xy;
+
+      // Ai under a VOC flag (it had just fallen)
+      const fAi = Kit.flag(st, "voc", { x: ai[0] - 4, y: ai[1] - 120, w: 96, pole: 1.9 });
+      fAi.place(tl, 0.1, { from: "bottom", dist: 26 });
+      const aiL = Kit.label(st.top, [ai[0], ai[1] + 96], "Taken by the VOC", { anchor: "middle", size: 18, color: "ink2", haloColor: "sea" });
+      aiL.in(tl, L(18.2));
+
+      // 16.50 "Run's leaders": orang kaya on Run, facing east toward Ai; 17.90 "watched Ai fall": they look across
+      const chiefs = [[-70, -8], [-10, -18], [50, -6]].map(([dx, dy], i) => {
+        const f = Kit.figure(st, "orangKaya", { x: run[0] + dx, y: run[1] + dy - 40, scale: 0.36 });
+        f.place(tl, L(16.5) + i * 0.12, { from: "bottom", dist: 24 });
+        return f;
+      });
+      const look = Kit.route(st.svg, null, [[run[0] + 110, run[1] - 70], [ai[0] - 110, ai[1] - 70]], { greatCircle: false, dash: [6, 8], width: 3, color: "ink2", arrow: true });
+      look.drawOn(tl, L(17.9), 0.7);
+
+      // 19.90 "asked England for protection"
+      const ask = Kit.card(st, { x: 250, y: 190, w: 520, eyebrow: "Run's leaders, 1616", big: "Asked England for *protection*", bigSize: 46 });
+      ask.in(tl, L(19.9), "place");
+
+      // 21.80 "the English base on Java": a dotted line west to Bantam
+      const wx = 60, line = Kit.route(st.svg, null, [[run[0] - 110, run[1] + 30], [420, run[1] + 120], [wx, run[1] + 150]], { greatCircle: false, smooth: true, dash: "dotted", width: 4 });
+      line.drawOn(tl, L(21.8), 1.0);
+      const bL = Kit.label(st.top, [80, run[1] + 205], "← Bantam (Java)", { size: 22, haloColor: "sea", weight: 700 });
+      bL.in(tl, L(22.5));
+      Kit.exit(tl, L(24.2), [ask.el, look], { style: "lift", stagger: 0.05 });
+
+      // 24.90 "Two ships": the Swan (26.40) and the Defence (27.40) sail in from Bantam
+      const ships = [["Swan", 26.4, 0], ["Defence", 27.3, 70]].map(([name, tName, off], i) => {
+        const s = C4.ship(st, { type: "englishShip", x: 0, y: 0, scale: 0.42 });
+        const r = Kit.route(st.svg, null, [[-150, run[1] + 160 + off], [380, run[1] + 130 + off], [run[0] - 250 + i * 110, run[1] + 40 + i * 110]], { greatCircle: false, smooth: true });
+        const pr = { p: 0 };
+        const put = () => { const q = Kit.pathPoint(r, pr.p); gsap.set(s.g, { x: q.x, y: q.y - 4 }); };
+        put();
+        tl.fromTo(pr, { p: 0 }, { p: 1, duration: 3.0, ease: "power2.out", onUpdate: put, immediateRender: false }, L(24.9) + i * 0.35);
+        const lab = Kit.label(s.g, [0, 34], name, { anchor: "middle", size: 22, haloColor: "sea", weight: 700 });
+        lab.in(tl, L(tName));
+        return s;
+      });
+      Kit.waveFlags(tl, 0, LEN);
+
+      // 28.81 "In command was Nathaniel Courthope": a shadow silhouette of an Englishman, no portrait text
+      Kit.dim(tl, [isl.g, fAi.el, aiL.el, line.g, bL.el].concat(chiefs.map(f => f.el), ships.map(s => s.g)), L(28.75), 0.45, 0.5);
+      const por = C4.shadowPortrait(st, { name: "Nathaniel Courthope", role: "English East India Company", x: 1010, y: 500, w: 290 });
+      por.in(tl, L(28.81));
+      // 31.34 the portrait lifts off
+      por.out(tl, L(31.34));
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4-banda"] = C4.warp(tl, G0, LEN);
+    })();
+  </script>
+</template>

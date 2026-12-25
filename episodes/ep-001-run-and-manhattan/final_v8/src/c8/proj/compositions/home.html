@@ -1,0 +1,232 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="home" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c8/c8.js"></script>
+  <script>
+    (function () {
+      // 7b round 4, chapter 42.6–70.3 s (cream): the two islands again, Run's trees grow back; the islands lift off for
+      // the counters (reused from v3 1b-1: Manhattan's trillion vs Run's harvest = ten seconds); the islands return
+      // with the balance, which never settles (who got the better deal?); then everything lifts (no Run move).
+      const T0 = 42.6, T5 = C8.v5(T0), at = (t) => +(C8.v5(t) - T5).toFixed(3), LEN = 24.138, L5 = (t) => +(t - T5).toFixed(3); // round 5: v4 times through the time map; L5 = a v5 chapter time
+      const root = document.querySelector('[data-composition-id="home"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", date: "Today", active: -1 });
+      st.chrome.querySelectorAll("text, div").forEach((n) => n.setAttribute("data-layout-allow-overlap", "")); // identical chrome overlaps itself during the crossfade
+      st.fadeIn(tl, 0, 0.3);
+      const S = C8.S, C = Kit.C, f2 = C8.f2;
+      const PF = (c) => Kit.paperFill(st.svg, c), PIECE = Kit.filter(st.svg, "piece"), LIFT = Kit.filter(st.svg, "lift");
+      const LAND = "#CDBE98";
+      // v6 (owner note 7b-5): Manhattan drawn as in 1b-1 - true proportions (no widening), north up, New Amsterdam's fort
+      // marked red at the southern tip, on a round water plate with a thin ink rim, like an inset on an old chart
+      const MH = [[-74.017, 40.7005], [-74.0195, 40.706], [-74.0175, 40.712], [-74.014, 40.72], [-74.0125, 40.728], [-74.011, 40.736], [-74.0105, 40.745],
+        [-74.007, 40.754], [-74.002, 40.762], [-73.996, 40.772], [-73.99, 40.78], [-73.985, 40.788], [-73.979, 40.796], [-73.97, 40.808], [-73.96, 40.822],
+        [-73.952, 40.835], [-73.946, 40.847], [-73.938, 40.86], [-73.93, 40.871], [-73.924, 40.877], [-73.917, 40.8795], [-73.911, 40.878], [-73.912, 40.872],
+        [-73.917, 40.865], [-73.926, 40.856], [-73.932, 40.846], [-73.935, 40.834], [-73.934, 40.82], [-73.933, 40.808], [-73.929, 40.798], [-73.936, 40.789],
+        [-73.943, 40.78], [-73.95, 40.771], [-73.958, 40.76], [-73.966, 40.749], [-73.971, 40.739], [-73.973, 40.728], [-73.975, 40.719], [-73.978, 40.711],
+        [-73.987, 40.708], [-73.997, 40.706], [-74.006, 40.703], [-74.012, 40.7005]];
+      const mhInset = (parent, k) => {
+        const LAT0 = 40.79, LON0 = -73.965, KM = 1450, CLm = Math.cos(LAT0 * Math.PI / 180);
+        const mp = MH.map(([lo, la]) => [(lo - LON0) * CLm * KM, -(la - LAT0) * KM]);
+        const g = S("g", { transform: "scale(" + k + ")" }, parent), a = S("g", { filter: Kit.filter(st.svg, "lift") }, g), PIECE = Kit.filter(st.svg, "piece");
+        S("circle", { cx: 0, cy: 0, r: 158, fill: Kit.paperFill(st.svg, C.sea), filter: PIECE }, a);
+        S("circle", { cx: 0, cy: 0, r: 150, fill: "none", stroke: C.ink2, "stroke-width": 2, opacity: 0.55 }, a);
+        S("path", { d: "M" + mp.map((q) => q[0].toFixed(1) + "," + q[1].toFixed(1)).join(" L") + "Z", fill: Kit.paperFill(st.svg, C.land), stroke: C.ink2, "stroke-width": 1.5, "stroke-linejoin": "round", filter: PIECE }, a);
+        S("circle", { cx: mp[0][0] + 4, cy: mp[0][1] - 6, r: 6, fill: C.red }, a);
+        return g;
+      };
+
+      const map = Kit.flatMap(st.svg, { projection: "equirect", fitBounds: [[-100, -30], [150, 62]], land: "110m" });
+      Kit.dim(tl, [map.gLand, map.gGrat], at(42.65), 0.35, 0.01);
+      const NYC = [-74.0, 40.71], RUN = [129.69, -4.55];
+      const pN = Kit.pin(map, NYC, null, { color: "red", r: 9 }), pR = Kit.pin(map, RUN, null, { color: "red", r: 9 });
+      pN.in(tl, at(42.85)); pR.in(tl, at(42.95));
+
+      // ---- the balance geometry: pivot, beam half-length, pan depth. The islands sit in the pans.
+      const PX = 960, PY = 300, L = 480, HANG = 330, PANY = PY + HANG;
+
+      // ---- Manhattan (gMo: lift-off / return wrapper; gMw: wobble offset attribute)
+      const L0 = -73.966, P0 = 40.782, CL = Math.cos(P0 * Math.PI / 180);
+      const gMo = S("g", null, st.top);
+      const gMw = S("g", null, gMo);
+      const gM = S("g", null, gMw);
+      const gMi = S("g", { transform: "translate(" + (PX - L) + "," + (PANY - 112) + ")" }, gM);
+      mhInset(gMi, 0.74);
+      tl.fromTo(gM, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.55, ease: "back.out(1.2)" }, at(42.85));
+      const nyl = Kit.label(gMw, [PX - L, PANY + 60], "New York", { anchor: "middle", size: 24, haloColor: "bg", tracking: "0.2em" });
+      nyl.in(tl, at(43.15));
+      const lN = Kit.route(st.svg, null, [[pN.xy[0] + 8, pN.xy[1] + 12], [PX - L - 50, PANY - 210]], { color: "ink2", width: 2, dash: [5, 7], greatCircle: false });
+      lN.drawOn(tl, at(42.85), 0.5);
+
+      // ---- Run, with the nutmeg trees growing back
+      const tmp = Kit.islands(st.svg, { center: RUN, scale: 1, x: 0, y: 0, labels: false, shallows: false, sea: false });
+      const o0 = tmp.project(RUN);
+      const runDeg = tmp.islands.run.pts.map((p) => [p[0] - o0[0], p[1] - o0[1]]);
+      const naiDeg = tmp.islands.nailaka.pts.map((p) => [p[0] - o0[0], p[1] - o0[1]]);
+      tmp.g.remove();
+      const KR = 6000;
+      const rc = runDeg.reduce((a, p) => [a[0] + p[0] / runDeg.length, a[1] + p[1] / runDeg.length], [0, 0]);
+      const runLoc = runDeg.map((p) => [(p[0] - rc[0]) * KR, (p[1] - rc[1]) * KR]);
+      const naiLoc = naiDeg.map((p) => [(p[0] - rc[0]) * KR, (p[1] - rc[1]) * KR]);
+      const maxY = Math.max(...runLoc.map((p) => p[1]), ...naiLoc.map((p) => p[1]));
+      const RCX = PX + L, RCY = PANY - 8 - maxY;
+      const gRo = S("g", null, st.top);
+      const gRw = S("g", null, gRo);
+      const gR = S("g", { transform: "translate(" + f2(RCX) + "," + f2(RCY) + ")" }, gRw);
+      const gRL = S("g", { filter: Kit.filter(st.svg, "cut") }, gR);
+      S("path", { d: C8.d(runLoc), fill: Kit.paperFill(st.svg, LAND) }, gRL);
+      S("path", { d: C8.d(naiLoc), fill: Kit.paperFill(st.svg, LAND) }, gRL);
+      tl.fromTo(gRL, { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, at(42.95));
+      const rl = Kit.label(gRw, [RCX, PANY + 60], "Run", { anchor: "middle", size: 24, haloColor: "bg", tracking: "0.2em" });
+      rl.in(tl, at(43.25));
+      const lR = Kit.route(st.svg, null, [[pR.xy[0] - 10, pR.xy[1] + 12], [RCX + 110, RCY - 40]], { color: "ink2", width: 2, dash: [5, 7], greatCircle: false });
+      lR.drawOn(tl, at(42.95), 0.5);
+      // trees along the island's long axis, growing back one by one on "trees ... grown back" (43.5)
+      let far = [0, 0, 0];
+      runLoc.forEach((a, i) => runLoc.forEach((b, j) => { const dd = Math.hypot(a[0] - b[0], a[1] - b[1]); if (dd > far[0]) far = [dd, i, j]; }));
+      const A = runLoc[far[1]], B = runLoc[far[2]];
+      const gT = S("g", null, gRw);
+      const trees = [0.2, 0.36, 0.52, 0.68, 0.84].map((f, i) => {
+        const x = RCX + A[0] + (B[0] - A[0]) * f, y = RCY + A[1] + (B[1] - A[1]) * f - 10;
+        const t = C8.obj(gT, C8.P.tree(), { x, y, size: 34 + (i % 2) * 6 });
+        tl.fromTo(t.body, { scale: 0.02, opacity: 0, svgOrigin: "0 96" }, { scale: 1, opacity: 1, duration: 0.5, ease: "back.out(1.3)", svgOrigin: "0 96" }, at(43.5 + i * 0.2));
+        return t;
+      });
+      const pop = Kit.card(st, { x: 1590, y: 380, w: 230, eyebrow: "Pop.", big: "0", bigSize: 56, small: "Run, 2022", seed: 3 });
+      pop.in(tl, at(43.1), "place");
+      Kit.counter(pop.parts.big, 0, 1572, { format: "int", tl, at: at(43.3), dur: 1.2, ease: "power2.out" });
+      const chip1 = Kit.chip(st, "Islands schematic · not to scale");
+      chip1.in(tl, at(43.05));
+
+      // ---- 46.15: the islands lift off for the counters (they return with the balance at 56.15)
+      Kit.exit(tl, at(46.15), [pop.el, lN.g, lR.g], { style: "lift", stagger: 0.03 });
+      tl.to([gMo, gRo], { opacity: 0, y: -26, duration: 0.5, ease: "power2.in" }, at(46.15));
+      tl.to([map.g, chip1.el], { opacity: 0, duration: 0.4, ease: "power1.inOut" }, at(46.2));
+      Kit.dim(tl, [pN.g, pR.g], at(46.2), 0.0, 0.3);
+
+      // ================= REUSED v3 1b-1: Manhattan's trillion vs Run's harvest (ten seconds)
+      const mhO = S("g", { transform: "translate(440,400)" }, st.top), mhB = S("g", null, mhO);
+      mhInset(mhB, 1.0);
+      const mh = { el: mhO, body: mhB, x: 440, y: 400, scale: 1 };
+      Kit.place(tl, mh, at(46.45), { from: "left", dist: 50, rot: -3 });
+      const cM = Kit.card(st, { x: 200, y: 610, w: 480, eyebrow: "Manhattan's economy", big: "≈ $0", small: "a year · source: BEA, 2024", bigSize: 64 });
+      cM.in(tl, at(47.5), "place");
+      Kit.counter(cM.parts.big, 0, 1000, { format: (v) => v >= 999.5 ? "≈ $1 trillion" : "≈ $" + Math.round(v) + " billion", tl, at: at(48.4), dur: 0.9, ease: "power2.inOut" });
+      const run = Kit.cutout(st, "runIsland", { x: 1440, y: 390, scale: 1.3 });
+      run.place(tl, at(50.7), { from: "right", dist: 50, rot: 3 });
+      const sack = Kit.cutout(st, "sack", { x: 1690, y: 478, size: 150 });
+      const vocTxt = sack.art.querySelectorAll("text")[1]; if (vocTxt) vocTxt.remove(); // the "VOC" stencil belongs to 1621, not today
+      sack.place(tl, at(51.6), { from: "top", dist: 50, rot: 4 });
+      const cR = Kit.card(st, { x: 1240, y: 610, w: 480, eyebrow: "Run's nutmeg harvest", big: "≈ 50 tonnes", small: "of nutmeg a year · estimate", bigSize: 64 });
+      cR.in(tl, at(52.0), "place");
+
+      // "ten seconds" (53.7): the stopwatch ticks 0 to 10; a coin stack grows under Manhattan to match the sack
+      const SW = [960, 400], R = 104;
+      const sw = S("g", { transform: "translate(" + SW[0] + "," + SW[1] + ")" }, st.top), swB = S("g", null, sw), swA = S("g", { filter: LIFT }, swB);
+      S("rect", { x: -16, y: -R - 34, width: 32, height: 22, rx: 4, fill: PF("#7E8A90"), filter: PIECE }, swA);
+      S("rect", { x: -26, y: -R - 46, width: 52, height: 16, rx: 6, fill: PF("#5C676D"), filter: PIECE }, swA);
+      S("circle", { r: R + 12, fill: PF("#5C676D"), filter: PIECE }, swA);
+      S("circle", { r: R, fill: PF(C.ivory), filter: PIECE }, swA);
+      for (let i = 0; i < 10; i++) {
+        const a = i / 10 * Math.PI * 2, c = Math.sin(a), d = -Math.cos(a);
+        S("path", { d: "M" + (c * (R - 8)).toFixed(1) + "," + (d * (R - 8)).toFixed(1) + " L" + (c * (R - 24)).toFixed(1) + "," + (d * (R - 24)).toFixed(1), stroke: C.ink, "stroke-width": 4, "stroke-linecap": "round" }, swA);
+      }
+      const sweep = S("path", { d: "M0,0", fill: C.red, opacity: 0.22 }, swA);
+      const hand = S("path", { d: "M-3,10 L0," + (-(R - 14)) + " L3,10Z", fill: C.red }, swA);
+      S("circle", { r: 7, fill: C.ink }, swA);
+      const read = S("text", { y: 52, "text-anchor": "middle", "font-family": "IBM Plex Mono", "font-weight": 700, "font-size": 26, fill: C.ink, class: "kit-mono" }, swA);
+      read.textContent = "0 s";
+      Kit.place(tl, { el: sw, body: swB, x: SW[0], y: SW[1], scale: 1 }, at(53.3), { from: "top", dist: 50, rot: -3, dur: 0.4 });
+      const tick = { n: 0 }, TICK = 1.5;
+      const wt = () => {
+        const n = Math.min(10, Math.floor(tick.n + 1e-4)), a = n / 10 * 360;
+        hand.setAttribute("transform", "rotate(" + a + ")");
+        read.textContent = n + " s";
+        const ar = a * Math.PI / 180, big = a > 180 ? 1 : 0;
+        sweep.setAttribute("d", n === 0 ? "M0,0" : n === 10 ? "M0," + (-(R - 4)) + " A" + (R - 4) + "," + (R - 4) + " 0 1 1 -0.01," + (-(R - 4)) + "Z" : "M0,0 L0," + (-(R - 4)) + " A" + (R - 4) + "," + (R - 4) + " 0 " + big + " 1 " + (Math.sin(ar) * (R - 4)).toFixed(1) + "," + (-Math.cos(ar) * (R - 4)).toFixed(1) + "Z");
+      };
+      wt();
+      tl.fromTo(tick, { n: 0 }, { n: 10, duration: TICK, ease: "none", immediateRender: false, onUpdate: wt }, at(53.7));
+      // coins: one per second
+      const CB = [676, 556], coins = [];
+      for (let i = 0; i < 10; i++) {
+        const g = S("g", { filter: PIECE, opacity: 0 }, st.top);
+        S("ellipse", { cx: CB[0], cy: CB[1] - i * 14.5, rx: 44, ry: 13, fill: PF("#B07F2A") }, g);
+        S("ellipse", { cx: CB[0], cy: CB[1] - i * 14.5 - 4, rx: 44, ry: 12, fill: PF(C.gold) }, g);
+        tl.fromTo(g, { opacity: 0, y: -26 }, { opacity: 1, y: 0, duration: 0.14, ease: "power2.in", immediateRender: false }, at(53.7) + (i + 0.6) * (TICK / 10));
+        coins.push(g);
+      }
+      const lvl = S("path", { d: "M" + (CB[0] - 60) + "," + (CB[1] - 9 * 14.5 - 16) + " L" + 1780 + "," + (CB[1] - 9 * 14.5 - 16), stroke: C.red, "stroke-width": 2.5, "stroke-dasharray": "2 8", "stroke-linecap": "round", fill: "none" }, st.top);
+      st.top.insertBefore(lvl, st.top.firstChild);
+      const LL = lvl.getTotalLength();
+      lvl.setAttribute("stroke-dasharray", LL + " " + LL);
+      tl.fromTo(lvl, { attr: { "stroke-dashoffset": LL } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.4, ease: "power2.inOut" }, L5(53.8));
+      tl.set(lvl, { attr: { "stroke-dasharray": "2 8" } }, L5(54.22));
+      const cT = Kit.card(st, { x: 560, y: 846, w: 800, eyebrow: "Run's whole harvest", big: "≈ *10 seconds* of Manhattan", bigSize: 60 });
+      cT.in(tl, L5(52.95), "place"); // round 5: on "seconds" (52.9), so it reads before the lift
+      // 55.55: the counters lift off
+      Kit.exit(tl, L5(54.3), [mh, cM.el, run, sack, cR.el, swB, cT.el].concat(coins), { style: "lift", stagger: 0.01 });
+      Kit.exit(tl, L5(54.3), lvl, { style: "fade" });
+
+      // ---- 56.15: the islands return; the balance (from chapter five) returns at 56.27 and never settles
+      tl.fromTo([gMo, gRo], { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: "back.out(1.2)", immediateRender: false }, at(56.15));
+      tl.fromTo([map.g, chip1.el], { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power1.inOut", immediateRender: false }, at(56.15));
+      const bal = C8.balance(st, { x: PX, y: PY, L: L, hang: HANG, post: 500, panW: 300 });
+      st.top.insertBefore(bal.el, gMo); // islands in front of the pans' strings
+      tl.fromTo(bal.body, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.6, ease: "back.out(1.2)" }, at(56.27));
+      // the islands' flags
+      const fM = Kit.flag(gMw, "union1606", { x: PX - L + 8, y: PANY - 330, w: 110, pole: 1.9 });
+      const fR = Kit.flag(gRw, "dutchRepublic", { x: RCX + 14, y: PANY - 250, w: 110, pole: 1.9 });
+      fM.place(tl, at(56.7), { from: "bottom", dist: 30 }); fR.place(tl, at(56.85), { from: "bottom", dist: 30 });
+      fM.wave(tl, at(56.7), at(69.1) - at(56.7)); fR.wave(tl, at(56.7), at(69.1) - at(56.7));
+      const dL = Kit.label(gRw, [RCX, PANY + 96], "The Dutch", { anchor: "middle", size: 22, haloColor: "bg", color: "blue" });
+      const eL = Kit.label(gMw, [PX - L, PANY + 96], "The English", { anchor: "middle", size: 22, haloColor: "bg", color: "#9E2F1C" });
+      dL.in(tl, at(59.8)); eL.in(tl, at(62.1));
+
+      // wobble: two incommensurate sines, never at rest; the islands ride their pans
+      const W0 = at(56.43), W1 = LEN, wob = { t: 0 };
+      function angle(tt) {
+        const env = Math.min(1, Math.max(0, tt / 0.9));
+        return env * (5.2 * Math.sin(tt * 1.55 + 0.4) + 2.1 * Math.sin(tt * 2.7 + 1.9));
+      }
+      function applyWob() {
+        const a = angle(wob.t), r = a * Math.PI / 180;
+        bal.set(a);
+        const dx = L * Math.cos(r) - L, dy = L * Math.sin(r);
+        gRw.setAttribute("transform", "translate(" + f2(dx) + "," + f2(dy) + ")");
+        gMw.setAttribute("transform", "translate(" + f2(-dx) + "," + f2(-dy) + ")");
+      }
+      tl.fromTo(wob, { t: 0 }, { t: W1 - W0, duration: W1 - W0, ease: "none", onUpdate: applyWob }, W0);
+      tl.call(applyWob, null, W0);
+
+      const q1 = Kit.title(st, "So, was it worth it?", { align: "center", y: 118, size: 40 });
+      q1.in(tl, at(56.27)); tl.set(q1.el.querySelectorAll("*"), { filter: "none" }, at(57.3));
+      const q2 = Kit.title(st, "Who got the *better deal?*", { align: "center", y: 168, size: 64 });
+      q2.in(tl, at(57.6)); tl.set(q2.el.querySelectorAll("*"), { filter: "none" }, at(58.7));
+      const tell = Kit.card(st, { x: 700, y: 872, w: 560, big: "Tell us in the comments", bigSize: 46, bigColor: "ink", seed: 11 });
+      tell.in(tl, L5(61.88), "place"); // v8: "Tell us" now follows the question directly (61.99)
+      const bub = C8.obj(st.top, C8.P.bubble(), { x: 640, y: 930, size: 110 });
+      bub.place(tl, L5(62.05), { from: "left", dist: 30 });
+
+      // ---- 69.01 "time you grate": the balance and everything lift off; the kitchen dissolves in (end.html)
+      Kit.exit(tl, at(69.01), [q1.el, q2.el, tell.el, bub, fM, fR, dL.el, eL.el, nyl.el, rl.el].concat(trees), { style: "lift", stagger: 0.02 });
+      tl.to(bal.body, { opacity: 0, y: -26, duration: 0.5, ease: "power2.in" }, at(69.05));
+      tl.to([gMo, gRo], { opacity: 0, y: -26, duration: 0.5, ease: "power2.in" }, at(69.1));
+      tl.to([map.g, chip1.el], { opacity: 0, duration: 0.6, ease: "power1.inOut" }, at(69.1));
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["home"] = tl;
+    })();
+  </script>
+</template>

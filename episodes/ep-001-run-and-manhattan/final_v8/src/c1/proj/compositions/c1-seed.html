@@ -1,0 +1,273 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c1-seed" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c1/c1.js"></script>
+  <script>
+    (function () {
+      // 1a, 0.00–37.60 (round 4): kitchen (as v3) -> swords over Banda -> fifteen islanders, one remains -> Grenada's flag
+      // -> the deal: Manhattan signed away, the seed on Banda glows. Times are round-4 local seconds (= global; c1 starts at 0).
+      const root = document.querySelector('[data-composition-id="c1-seed"]');
+      const tl = gsap.timeline({ paused: true });
+      const LEN = 34.3;
+      // round 5: v4 local -> v5 local (piecewise-linear through the time map, one row per spoken word)
+      const A5 = [[0.0,0.0],[0.0,0.0],[0.36,0.34],[0.62,0.76],[0.78,1.02],[1.46,1.52],[2.14,1.88],[3.2,2.74],[3.56,3.38],[4.02,3.66],[4.12,3.78],[4.28,3.96],[4.64,4.32],[5.04,4.64],[5.64,5.26],[5.9,5.74],[6.58,5.9],[7.1,6.36],[7.38,6.64],[7.68,6.92],[7.82,7.12],[7.94,7.26],[9.16,8.38],[9.88,9.02],[10.38,9.42],[10.88,9.84],[11.78,10.48],[12.02,10.78],[12.3,11.14],[12.84,11.68],[13.06,11.88],[14.24,12.92],[14.6,13.24],[14.88,13.7],[15.26,14.1],[15.48,14.42],[16.36,15.44],[16.72,15.76],[17.06,16.02],[17.52,16.5],[18.32,17.32],[18.9,17.8],[19.9,20.12],[20.62,20.76],[21.14,21.18],[21.58,21.38],[22.16,21.74],[22.76,22.2],[23.12,22.44],[23.26,22.54],[23.38,22.64],[24.02,23.0],[25.26,23.48],[25.62,23.94],[25.76,24.04],[26.04,24.4],[26.38,24.7],[26.54,24.86],[26.62,24.92],[27.96,26.26],[28.4,26.9],[28.72,27.26],[28.88,27.38],[29.16,27.62],[29.46,27.72],[29.76,27.98],[30.02,28.22],[30.36,28.48],[31.02,28.8],[31.78,29.34],[32.1,29.88],[33.0,30.3],[33.28,30.56],[33.54,30.74],[33.92,31.1],[34.56,31.4],[36.9,33.7],[37.54,34.24],[38.16,34.5],[38.52,34.74],[38.94,34.96],[39.58,35.4],[39.92,35.68],[40.1,35.86],[41.12,36.56],[41.76,37.1],[41.98,37.24],[42.1,37.32],[42.3,37.46],[42.54,37.62],[42.62,37.7],[42.76,37.82],[43.24,38.2],[43.9,38.86],[44.46,39.52],[44.7,39.68],[44.88,39.86],[45.96,41.36],[46.6,41.9],[46.86,42.12],[47.1,42.34],[47.4,42.82],[48.04,43.54],[48.68,44.08],[49.12,44.46],[49.56,45.0],[49.94,45.71],[50.48,45.98],[50.94,46.42],[51.52,47.0],[51.98,47.5],[52.58,48.12],[52.64,48.22],[55.07,51.07]];
+      const R = (g) => { for (let i = 1; i < A5.length; i++) if (g <= A5[i][0]) { const a = A5[i - 1], b = A5[i]; return b[0] === a[0] ? a[1] : +(a[1] + (g - a[0]) * (b[1] - a[1]) / (b[0] - a[0])).toFixed(3); } return g - 4; };
+      const st = Kit.stage(root, { theme: "cream", date: "Today", reasons: false });
+      const S = C1.S, C = Kit.C, PF = (c) => Kit.paperFill(st.svg, c), PIECE = Kit.filter(st.svg, "piece"), LIFT = Kit.filter(st.svg, "lift");
+
+      // ---------- the kitchen table
+      const kitchen = S("g", null, st.top);
+      const table = S("g", { filter: PIECE }, kitchen);
+      S("path", { d: "M-40,700 C400,690 1500,690 1960,700 L1960,1120 L-40,1120Z", fill: PF("#B07A48") }, table);
+      ["M-40,800 C500,794 1400,796 1960,802", "M-40,925 C600,918 1300,922 1960,930", "M-40,1045 C500,1040 1400,1042 1960,1050"].forEach((d) =>
+        S("path", { d, fill: "none", stroke: "#8E5E34", "stroke-width": 3, opacity: 0.55 }, table));
+      S("path", { d: "M-40,700 C400,690 1500,690 1960,700", fill: "none", stroke: "#D1A273", "stroke-width": 5, opacity: 0.8 }, table);
+      // a folded tea towel, front right
+      const towelO = S("g", { transform: "translate(1660,930) rotate(6)" }, kitchen), towel = S("g", { filter: PIECE }, towelO);
+      S("rect", { x: -170, y: -60, width: 340, height: 130, rx: 6, fill: PF("#EFE4CC") }, towel);
+      for (let i = 0; i < 6; i++) S("rect", { x: -170 + i * 59, y: -60, width: 24, height: 130, fill: "#B5442F", opacity: 0.78 }, towel);
+      for (let j = 0; j < 3; j++) S("rect", { x: -170, y: -52 + j * 46, width: 340, height: 16, fill: "#B5442F", opacity: 0.5 }, towel);
+      // a slice of pie on a plate
+      const PX = 600, PY = 700;
+      const pie = S("g", { transform: "translate(" + PX + "," + PY + ") scale(1.3)" }, kitchen), pieB = S("g", null, pie), pieA = S("g", { filter: LIFT }, pieB);
+      // v6 (owner note 1a-1): the shadow is a ring outside the plate only (an ellipse behind the plate showed through its torn-paper edge)
+      const pieSh = S("path", { d: "M-242,36 a246,50 0 1,0 492,0 a246,50 0 1,0 -492,0Z M-240,30 a240,42 0 1,1 480,0 a240,42 0 1,1 -480,0Z",
+        "fill-rule": "evenodd", fill: "#3B2A1A", opacity: 0.2 }, pieB);
+      S("ellipse", { cx: 0, cy: 30, rx: 240, ry: 42, fill: PF("#EDE6D6"), filter: PIECE }, pieA);
+      S("ellipse", { cx: 0, cy: 26, rx: 196, ry: 30, fill: PF("#DCD3BF"), filter: PIECE }, pieA);
+      S("path", { d: "M-170,8 L150,8 L150,-62 L-170,-18Z", fill: PF("#C9832F"), filter: PIECE }, pieA);              // filling, front face
+      S("path", { d: "M-170,8 L150,8 L150,24 L-166,24Z", fill: PF("#D9A65A"), filter: PIECE }, pieA);                // bottom crust
+      S("path", { d: "M150,-62 C186,-64 204,-34 196,4 L150,24Z", fill: PF("#D9A65A"), filter: PIECE }, pieA);         // back crust rim
+      S("path", { d: "M150,-62 C186,-64 204,-34 196,4", fill: "none", stroke: "#B9803C", "stroke-width": 4 }, pieA);
+      S("path", { d: "M-170,-18 L150,-62", fill: "none", stroke: "#E9B160", "stroke-width": 5, "stroke-linecap": "round" }, pieA);
+      S("path", { d: "M40,-52 C30,-86 70,-102 92,-86 C120,-98 140,-70 124,-54 C110,-40 54,-38 40,-52Z", fill: PF("#FBF3E0"), filter: PIECE }, pieA); // cream
+      // the mug of eggnog
+      const MX = 1060, MY = 480;
+      const mug = S("g", { transform: "translate(" + MX + "," + MY + ")" }, kitchen), mugB = S("g", null, mug), mugA = S("g", { filter: LIFT }, mugB);
+      // v6: a tight contact shadow just under the base (it used to start 28 px up the mug and darken its bottom)
+      S("ellipse", { cx: 12, cy: 246, rx: 128, ry: 12, fill: "#3B2A1A", opacity: 0.22 }, mugB);
+      S("path", { d: "M150,-60 C262,-78 270,118 142,118", fill: "none", stroke: "#A2402B", "stroke-width": 38, "stroke-linecap": "round", filter: PIECE }, mugA);
+      S("path", { d: "M-158,-96 L158,-96 L146,196 C144,222 124,234 96,234 L-96,234 C-124,234 -144,222 -146,196Z", fill: PF("#BE5238"), filter: PIECE }, mugA);
+      S("path", { d: "M-154,4 L154,4 L151,56 L-151,56Z", fill: PF("#EFE4CC"), filter: PIECE }, mugA);
+      [-110, -55, 0, 55, 110].forEach((x) => S("circle", { cx: x, cy: 30, r: 9, fill: "#BE5238" }, mugA));
+      S("ellipse", { cx: 0, cy: -96, rx: 158, ry: 36, fill: PF("#9E3E29"), filter: PIECE }, mugA);
+      S("ellipse", { cx: 0, cy: -92, rx: 142, ry: 28, fill: PF("#F4E4B4"), filter: PIECE }, mugA);
+      S("path", { d: "M-80,-94 C-40,-110 20,-74 70,-96 C90,-104 104,-98 112,-92", fill: "none", stroke: "#FFF6DC", "stroke-width": 6, "stroke-linecap": "round" }, mugA);
+      // "warm": two curls of steam rise off the eggnog
+      const steam = [-40, 36].map((dx, i) => {
+        const g = S("path", { d: "M" + (MX + dx) + "," + (MY - 130) + " c-18,-30 18,-50 0,-80 c-18,-30 18,-50 0,-80", fill: "none", stroke: "#FFFFFF", "stroke-width": 7, "stroke-linecap": "round", opacity: 0 }, kitchen);
+        for (let k = 0; k < 3; k++) {
+          const t0 = 0.7 + i * 0.5 + k * 2.4; // ambient steam, ends before the 8.28 lift
+          tl.fromTo(g, { opacity: 0, y: 20 }, { opacity: 0.6, y: -10, duration: 1.1, ease: "sine.out", immediateRender: false }, t0);
+          tl.to(g, { opacity: 0, y: -40, duration: 1.1, ease: "sine.in" }, t0 + 1.1);
+        }
+        return g;
+      });
+      // the grater, leaning in from the right
+      const GX = 1520, GY = 510;   // v6: 10 px lower, so its foot stands on the table
+      const grater = S("g", { transform: "translate(" + GX + "," + GY + ") rotate(16)" }, kitchen), grB = S("g", null, grater), grA = S("g", { filter: LIFT }, grB);
+      S("path", { d: "M-58,-150 L58,-150 L70,180 L-70,180Z", fill: PF("#C9C5BA"), filter: PIECE }, grA);
+      for (let r = 0; r < 10; r++) for (let c = 0; c < 5; c++) {
+        const x = -44 + c * 22 + (r % 2 ? 11 : 0), y = -120 + r * 28; if (x > 50) continue;
+        S("path", { d: "M" + (x - 6) + "," + (y + 3) + " C" + (x - 4) + "," + (y - 6) + " " + (x + 4) + "," + (y - 6) + " " + (x + 6) + "," + (y + 3) + "Z", fill: "#7F7B71" }, grA);
+      }
+      S("path", { d: "M-34,-150 C-34,-220 34,-220 34,-150", fill: "none", stroke: "#6E4A2C", "stroke-width": 16, "stroke-linecap": "round", filter: PIECE }, grA);
+      Kit.place(tl, { el: grater, body: grB, x: GX, y: GY, scale: 1 }, R(0.15), { from: "right", dist: 80, rot: 4, dur: 0.5 });
+      // v6: a contact shadow where the grater's foot meets the table, fading in as it lands
+      const grSh = S("ellipse", { cx: GX + 22, cy: 704, rx: 48, ry: 6, fill: "#3B2A1A", opacity: 0 }, kitchen);
+      kitchen.insertBefore(grSh, grater);
+      tl.to(grSh, { opacity: 0.22, duration: 0.3 }, R(0.15) + 0.3);
+
+      // ---------- the seed (it lifts off with the kitchen at 9.88)
+      const SX = 1380, SY = 360;
+      const seed = Kit.cutout(st, "nutmegSeed", { x: SX, y: SY, size: 150, rotate: -12 });
+      seed.place(tl, R(0.35), { from: "right", dist: 70, rot: -4, dur: 0.5 });
+
+      const nm = Kit.label(st.top, [SX, SY - 100], "NUTMEG", { anchor: "middle", size: 28, haloColor: "bg", color: "ink" });
+      nm.in(tl, R(0.6));
+
+      // v6 (owner note 1a-1). Times are v5 seconds from the narration's energy: "We" 3.30-3.50, "grate" heard from 3.56,
+      // "pies" 3.94-4.30, "eggnog" 4.64-5.24.
+      // "We": the seed moves in onto the top of the grater's face; its label goes.
+      const TOP = { x: 1552, y: 408, r: -14 }, LOW = { x: 1510, y: 548, r: -6 };   // along the face, tilted 16 deg like the grater
+      tl.to(nm.el, { opacity: 0, duration: 0.25 }, 3.0);
+      C1.move(tl, seed, 3.0, 0.45, TOP, "power2.inOut");
+      // "grate": three strokes down the face, the first landing on the word
+      const STROKE = 0.28, G0 = 3.62;
+      for (let k = 0; k < 3; k++) {
+        C1.move(tl, seed, G0 + k * STROKE, STROKE / 2, LOW, "power1.in");
+        C1.move(tl, seed, G0 + k * STROKE + STROKE / 2, STROKE / 2, TOP, "power1.out");
+      }
+      // v7 (owner note 1a-1): grating done (4.46), the seed glides back to where it started and rests there until the lift
+      C1.move(tl, seed, 4.58, 0.8, { x: SX, y: SY, r: seed.rotate || 0 }, "power2.inOut");
+      // the grated flakes come off the foot of the grater at the bottom of each stroke, a pair per stroke, never before;
+      // the first pair lands on the pie on "pies", the last on the eggnog's foam on "eggnog"
+      const FX0 = 1486, FY0 = 622;
+      // pie flakes sit along the filling's top edge, off the cream (two dots on the cream read as a face)
+      const flakeTo = [[PX + 20, PY - 58, 0], [PX - 40, PY - 50, 0], [PX - 120, PY - 40, 1], [MX - 50, MY - 92, 1], [MX + 12, MY - 96, 2], [MX + 60, MY - 86, 2]];
+      const fl = flakeTo.map(([tx, ty, k], i) => {
+        const t0 = G0 + k * STROKE + STROKE / 2 + (i % 2) * 0.05, dur = 0.5 + (k === 2 ? 0.08 : 0);
+        const g = S("g", { transform: "translate(" + FX0 + "," + FY0 + ")" }, kitchen);
+        S("path", { d: "M-9,-5 L6,-8 L10,3 L-2,8 L-10,3Z", fill: PF(i % 2 ? "#8A5A2E" : "#6E4424"), filter: PIECE }, g);
+        const o = { x: FX0, y: FY0, r: 0 };
+        tl.fromTo(o, { x: FX0, y: FY0, r: 0 }, { x: tx, y: ty, r: 140 + i * 40, duration: dur, ease: "sine.inOut", immediateRender: false,
+          onUpdate: () => g.setAttribute("transform", "translate(" + o.x.toFixed(1) + "," + (o.y - Math.sin(Math.PI * (FX0 - o.x) / (FX0 - tx)) * 60).toFixed(1) + ") rotate(" + o.r.toFixed(1) + ")") }, t0);
+        tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: 0.08, immediateRender: true }, t0);
+        return g;
+      });
+
+      // "as medicine": a small apothecary jar slides in beside them
+      const JX = 230, JY = 600;
+      const jar = S("g", { transform: "translate(" + JX + "," + JY + ")" }, kitchen), jarB = S("g", null, jar), jarA = S("g", { filter: LIFT }, jarB);
+      const JP = "M-70,-80 C-96,-70 -100,-40 -100,0 L-100,92 C-100,112 -84,124 -64,124 L64,124 C84,124 100,112 100,92 L100,0 C100,-40 96,-70 70,-80Z";
+      S("path", { d: JP, fill: PF("#E3E4D6"), filter: PIECE }, jarA);
+      [[-50, 100], [-14, 106], [24, 100], [60, 104], [-32, 80], [8, 82], [44, 78]].forEach(([x, y]) => S("ellipse", { cx: x, cy: y, rx: 17, ry: 13, fill: PF("#5E3A22"), filter: PIECE }, jarA));
+      S("path", { d: JP, fill: "none", stroke: "#7C8F8A", "stroke-width": 4 }, jarA);
+      S("rect", { x: -76, y: -104, width: 152, height: 30, rx: 6, fill: PF("#3E5F5A"), filter: PIECE }, jarA);
+      S("path", { d: "M-60,-104 C-58,-138 58,-138 60,-104Z", fill: PF("#8B5A34"), filter: PIECE }, jarA);
+      S("rect", { x: -62, y: -36, width: 124, height: 80, rx: 4, fill: PF("#F4EDDC"), filter: PIECE }, jarA);
+      S("rect", { x: -54, y: -28, width: 108, height: 64, rx: 2, fill: "none", stroke: "#B5332A", "stroke-width": 2 }, jarA);
+      Kit.cutout(jarA, "nutmegSeed", { x: 0, y: 4, size: 46, rotate: -20, paper: false });
+      S("path", { d: "M74,-60 C86,-40 90,0 88,40", fill: "none", stroke: "#FFFFFF", "stroke-width": 6, "stroke-linecap": "round", opacity: 0.6 }, jarA);
+      Kit.place(tl, { el: jar, body: jarB, x: JX, y: JY, scale: 1 }, R(7.8), { from: "left", dist: 70, rot: -3, dur: 0.45 });
+      // ---------- 8.28 (v5) "Four hundred years ago": the kitchen AND the seed lift off; night, 1600s; the map of eastern Indonesia
+      Kit.exit(tl, 8.28, [pieB, mugB, jarB, grB, towel, nm.el, seed], { style: "lift", stagger: 0.03 });
+      Kit.exit(tl, 8.28, fl.concat(steam, [grSh]), { style: "fade" });
+      Kit.exit(tl, 8.32, table, { style: "fade", dur: 0.5 });
+      Kit.setDate(tl, 8.28, "1600s");
+      Kit.themeFlip(tl, 8.28);
+      const map = Kit.flatMap(st.svg, { projection: "equirect", fitBounds: [[115.5, -14], [144.3, 5]], land: "50m", graticuleStep: 5 });
+      const BXY = map.project(Kit.places.banda);
+      tl.set(map.g, { opacity: 0 }, 0);
+      tl.fromTo(map.g, { x: 150, opacity: 0 }, { x: 0, opacity: 1, duration: 0.8, ease: "power3.out", immediateRender: false }, 8.28);
+      const bpin = Kit.pin(st.top, [BXY[0], BXY[1]], "BANDA ISLANDS", { screen: true, color: "red", pos: "b", dy: 150 });
+      bpin.in(tl, 8.9);
+
+      // v7 (owner note 1a-2): "400 YEARS AGO" on the open sea, upper right; each word fades up as it is spoken (Whisper:
+      // "Four hundred" 8.72, "years" 9.04, "ago" 9.42), holds, then fades out smoothly
+      const ago = Kit.title(st, "400 YEARS AGO", { x: 1220, y: 160, w: 680, size: 76 });
+      ago.el.style.whiteSpace = "nowrap";
+      ago.words.forEach((w, i) => tl.fromTo(w, { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: true }, [8.70, 9.02, 9.40][i]));
+      tl.to(ago.el, { opacity: 0, duration: 0.6, ease: "power1.inOut" }, 10.5);
+
+      // "wars were fought": the crossed swords stamp down big over Banda. Nothing else.
+      function swords(x, y, s) {
+        const o = S("g", { transform: "translate(" + x + "," + y + ") scale(" + s + ")" }, st.top), b = S("g", { filter: PIECE }, o);
+        [-42, 42].forEach((a) => {
+          const g = S("g", { transform: "rotate(" + a + ")" }, b);
+          S("path", { d: "M-5,-62 L0,-76 L5,-62 L5,26 L-5,26Z", fill: PF("#D8D4CA") }, g);
+          S("path", { d: "M0,-70 L0,24", stroke: "#9C988E", "stroke-width": 1.6 }, g);
+          S("rect", { x: -18, y: 26, width: 36, height: 8, rx: 3, fill: PF("#C9962E") }, g);
+          S("rect", { x: -4, y: 34, width: 8, height: 22, rx: 2, fill: PF("#6E4A2C") }, g);
+          S("circle", { cx: 0, cy: 60, r: 6.5, fill: PF("#C9962E") }, g);
+        });
+        return b;
+      }
+      const sw = swords(BXY[0], BXY[1] - 10, 2.5);
+      tl.fromTo(sw, { opacity: 0, scale: 1.7, rotation: -10, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, rotation: 0, duration: 0.22, ease: "power3.in", transformOrigin: "50% 50%", immediateRender: true }, R(10.75));
+      tl.to(sw, { scale: 1.06, duration: 0.08, yoyo: true, repeat: 1, transformOrigin: "50% 50%" }, R(10.75) + 0.22);
+
+      // ---------- 14.24 "An indigenous people": the swords lift; the camera pushes in to the Banda shore; 15 islanders
+      Kit.exit(tl, R(14.24), sw, { style: "lift" });
+      tl.to(map.g, { scale: 2.4, transformOrigin: BXY[0] + "px " + BXY[1] + "px", duration: 1.1, ease: "power3.inOut" }, R(14.24));
+      // v8 (owner note 1a-3): the red marker opens into a close-up of the Banda Islands, all of them in red, on
+      // "The people who grew it"; the label moves under it. Times are v5 seconds.
+      tl.to(bpin.label.el, { opacity: 0, duration: 0.25 }, 12.95);
+      const IX = 960, IY = 392, IR = 272;
+      const inset = S("g", { opacity: 0 }, st.top), insB = S("g", null, inset), insA = S("g", { filter: LIFT }, insB);
+      S("circle", { cx: IX, cy: IY, r: IR, fill: "#C8452C", filter: PIECE }, insA);
+      S("circle", { cx: IX, cy: IY, r: IR - 9, fill: PF("#24394A") }, insA);
+      const isl = Kit.islands(insA, { center: [129.822, -4.535], scale: 1660, x: IX, y: IY, sea: false, labels: false });
+      Object.keys(isl.islands).forEach((k) => isl.islands[k].shape.setAttribute("fill", PF("#D2452B")));
+      isl.islands.api.extra.forEach((e, i) => e.setAttribute("fill", PF(["#B23A24", "#8E2A1B", "#5E1A12"][i])));
+      const io = { k: 0 };
+      const openIn = () => { const s = 0.03 + 0.97 * io.k; insB.setAttribute("transform", "translate(" + (BXY[0] + (IX - BXY[0]) * io.k).toFixed(2) + "," + (BXY[1] + (IY - BXY[1]) * io.k).toFixed(2) + ") scale(" + s.toFixed(4) + ") translate(" + -IX + "," + -IY + ")"); };
+      openIn();
+      tl.set(inset, { opacity: 1 }, 13.0);
+      tl.fromTo(io, { k: 0 }, { k: 1, duration: 0.75, ease: "back.out(1.15)", immediateRender: false, onUpdate: openIn }, 13.0);
+      const insL = Kit.label(st.top, [IX, IY + IR + 50], "THE BANDA ISLANDS", { anchor: "middle", size: 28, color: "red", haloColor: "sea", weight: 600 });
+      insL.in(tl, 13.45);
+      const shore = S("g", { filter: PIECE }, st.top), shoreB = S("g", null, shore);
+      S("path", { d: "M-40,880 C300,858 620,890 960,872 C1300,856 1600,884 1960,866 L1960,1120 L-40,1120Z", fill: PF("#CDB78A") }, shoreB);
+      S("path", { d: "M-40,880 C300,858 620,890 960,872 C1300,856 1600,884 1960,866", fill: "none", stroke: "#EFE6D2", "stroke-width": 5, opacity: 0.75 }, shoreB);
+      tl.fromTo(shoreB, { y: 230 }, { y: 0, duration: 0.6, ease: "power3.out", immediateRender: true }, R(14.4));
+      const N = 15, SURV = 7, FS = 0.72, FEET = 950, xs = (i) => 250 + i * 101.4;
+      const figs = [];
+      for (let i = 0; i < N; i++) {
+        const f = Kit.figure(st, "bandanese", { variant: i % 2 ? "female" : "male", x: xs(i), y: FEET - 100 * FS, scale: FS });
+        f.place(tl, R(14.5) + Math.abs(i - SURV) * 0.03, { from: "bottom", dist: 40, dur: 0.45, seed: i + 11 });
+        figs.push(f);
+      }
+      // from "massacred": fourteen fall one after another, scattered across the whole line; each lifts off once down.
+      // By "one remained" only the one in the middle stands. No numbers on screen.
+      const order = [3, 11, 0, 9, 13, 5, 1, 10, 6, 14, 2, 12, 4, 8];
+      order.forEach((i, k) => {
+        const t0 = 14.4 + k * 0.15; // v8: "massacred" is spoken at 14.37
+        figs[i].fall(tl, t0, { dir: i < SURV ? "left" : "right" });
+        Kit.exit(tl, t0 + 1.0, figs[i], { style: "lift", dist: 20 });
+      });
+
+      // ---------- 20.62 "And later": the last islander lifts off; 1974, Grenada's flag rises (v3 1a-4, re-timed)
+      Kit.exit(tl, R(20.62), [figs[SURV], bpin, inset, insL.el], { style: "lift", stagger: 0.06 });
+      Kit.exit(tl, R(20.68), shore, { style: "fade", dur: 0.5 });
+      tl.to(map.g, { opacity: 0, duration: 0.7, ease: "power1.inOut" }, R(20.68));
+      Kit.setDate(tl, R(20.62), "1974");
+      const camG = S("g", null, st.top), cam = C1.cam(camG);
+      const FX = 1010, FY = 250, FW = 540, fsc = FW / 50;
+      const flag = Kit.flag(camG, "grenada", { x: FX, y: FY, w: FW, pole: 1.85, label: "GRENADA", labelOpts: { size: 26, color: "ink" } });
+      flag.place(tl, R(20.81), { from: "bottom", dist: 120, rot: 2.5, dur: 0.8, ease: "back.out(1.1)" });
+      flag.wave(tl, R(20.76), 26.8 - R(20.76));
+      const NX = FX + (4.4 + (25 - 4.4) * 0.36) * fsc, NY = FY + 15 * fsc; // the nutmeg in the hoist triangle (kit geometry)
+      cam.to(tl, 22.4, 1.0, { s: 3.2, cx: NX + 10, cy: NY }, "power3.inOut");
+      const ring = S("circle", { cx: NX, cy: NY, r: 34, fill: "none", stroke: C.gold, "stroke-width": 2.2, "stroke-dasharray": "5 4", "stroke-linecap": "round" }, camG);
+      Kit.enter(tl, ring, 23.0, "pop", { dur: 0.3 });
+      const nl = Kit.label(st.top, [960, 905], "A NUTMEG, ON THE FLAG OF GRENADA", { anchor: "middle", size: 26, color: "gold", haloColor: "bg" });
+      nl.in(tl, 23.1);
+      // "on the other side of the world": the camera pulls back to the whole flag and holds
+      Kit.exit(tl, 23.95, ring, { style: "fade" });
+      Kit.exit(tl, 24.95, nl.el, { style: "fade" });
+      cam.to(tl, 24.0, 1.1, { s: 1, cx: 960, cy: 540 }, "power3.inOut");
+
+      // ---------- 26.20 (v5) "And in the deal": the flag lifts off; navy world map, 1667; a plain seed on Banda
+      Kit.exit(tl, 26.2, flag, { style: "lift" });
+      Kit.setDate(tl, 26.2, "1667");
+      const wmap = Kit.flatMap(st.svg, { projection: "equirect", fitBounds: [[-168, -56], [178, 78]], land: "110m", graticuleStep: 20 });
+      tl.set(wmap.g, { opacity: 0 }, 0);
+      tl.fromTo(wmap.g, { opacity: 0 }, { opacity: 1, duration: 0.6, ease: "power2.out", immediateRender: false }, 26.25);
+      const bw = wmap.project(Kit.places.banda), mw = wmap.project(Kit.places.manhattan);
+      const glow = S("circle", { cx: bw[0], cy: bw[1], r: 70, fill: "#E7A73A", opacity: 0, filter: Kit.filter(st.svg, "glow") }, st.top);
+      const wseed = Kit.cutout(st, "nutmegSeed", { x: bw[0], y: bw[1], size: 70, rotate: -12 });
+      wseed.place(tl, 26.55, { from: "top", dist: 40, rot: -4, dur: 0.45 });
+      const bl = Kit.label(st.top, [bw[0], bw[1] + 75], "BANDA ISLANDS", { anchor: "middle", size: 22, color: "ink", haloColor: "sea" });
+      bl.in(tl, 26.8);
+      // "the Dutch": Manhattan slides in at the mouth of the Hudson
+      const mh = Kit.cutout(st, "manhattanIsland", { x: mw[0], y: mw[1], scale: 0.45, water: false });
+      mh.place(tl, R(31.0), { from: "right", dist: 70, rot: 3, dur: 0.5 });
+      const mhL = Kit.label(st.top, [mw[0], mw[1] + 82], "MANHATTAN", { anchor: "middle", size: 22, color: "ink", haloColor: "sea" });
+      mhL.in(tl, R(31.2));
+      // "signed away": a treaty seal stamps across Manhattan; Manhattan slides off west; the seed on Banda glows amber
+      const seal = Kit.stamp(st, "SIGNED AWAY", { x: mw[0], y: mw[1], rotate: -10, color: "red", size: 34 });
+      seal.in(tl, R(32.05));
+      C1.move(tl, mh, R(33.0), 1.0, { x: mw[0] - 1000 }, "power3.in");
+      tl.to([seal.el, mhL.el], { x: -1000, duration: 1.0, ease: "power3.in" }, R(33.0));
+      tl.fromTo(glow, { opacity: 0, attr: { r: 40 } }, { opacity: 0.85, attr: { r: 80 }, duration: 0.8, ease: "power2.out", immediateRender: false }, R(33.0));
+      tl.to(glow, { opacity: 0.6, duration: 1.2, yoyo: true, repeat: 1, ease: "sine.inOut" }, R(33.8));
+      tl.to(wseed.body, { scale: 1.12, transformOrigin: "50% 50%", duration: 0.35, yoyo: true, repeat: 1, ease: "power2.out" }, R(33.0));
+      // hold through the pause; c1-roadmap fades in on top at 33.95 (v5)
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c1-seed"] = tl;
+    })();
+  </script>
+</template>

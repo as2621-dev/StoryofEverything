@@ -1,0 +1,203 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="run" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c5/c5.js"></script>
+  <script>
+    (function () {
+// 5b, paragraphs 48-51 (62.35-115.65): Run's trees cut down; why; 7-9 years; the yearly inspections.
+const { root, tl, O5, T5 } = C5.scene("run", 62.35, 68.741);
+const LEN = 114.65 - O5;   // round 5: to the chapter end
+// round 4: re-timed to the r4 packet; the round-2 cue times (old chapter seconds) are mapped word by word onto the new narration
+const MAP = [[76.93, 62.35], [77.0, 62.46], [78.5, 64.0], [80.5, 65.9], [81.5, 67.1], [83.0, 68.3], [84.0, 70.0], [85.0, 71.4],
+  [87.8, 73.4], [90.2, 75.4], [93.6, 79.2], [94.6, 80.4], [95.3, 81.0], [96.1, 81.4], [96.9, 82.5], [100.7, 86.2], [102.2, 87.8],
+  [104.37, 89.90], [106.6, 92.0], [109.0, 94.3], [109.8, 95.3], [111.7, 97.4], [114.6, 100.3], [116.8, 102.8], [118.7, 104.5],
+  [119.7, 105.3], [122.3, 107.3], [122.9, 108.3], [124.5, 109.8], [125.7, 111.4], [127.4, 113.1], [130.08, 115.65]];
+const T = (x) => { let i = 1; while (i < MAP.length - 1 && x > MAP[i][0]) i++;
+  const [a, A] = MAP[i - 1], [b, B] = MAP[i]; return C5.M(A + (B - A) * (x - a) / (b - a)) - O5; };   // round 5: then v4 -> v5 through the time map
+const st = C5.stage(root, "Run · schematic", "1621");
+st.fadeIn(tl, 0, 0.5);
+const isl = Kit.islands(st.svg, { center: [129.69, -4.55], scale: 23000, x: 760, y: 580, labels: false });
+const run = isl.islands.run, P = run.pts;
+const xs = P.map(p => p[0]), ys = P.map(p => p[1]);
+const bx = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
+const west = P.reduce((a, p) => p[0] < a[0] ? p : a, P[0]);
+const east = P.reduce((a, p) => p[0] > a[0] ? p : a, P[0]);
+const beach = P.reduce((a, p) => (p[1] > a[1] && p[0] > (bx[0] + bx[2]) / 2) ? p : a, P[0]);
+const cx = (bx[0] + bx[2]) / 2, cy = (bx[1] + bx[3]) / 2;
+const along = (u, off) => [west[0] + (east[0] - west[0]) * u, west[1] + (east[1] - west[1]) * u + off];
+const nm = Kit.label(st.top, [cx, bx[1] - 40], "RUN", { anchor: "middle", size: 30, haloColor: "sea", weight: 600, tracking: "0.24em" });
+nm.in(tl, T(77.2));
+
+// nutmeg trees dot the island (seeded, inside the coast, sorted west to east); a VOC flag on the beach
+const rr = Kit.rng("run-trees"), spots = [];
+let guard = 0;
+while (spots.length < 11 && guard++ < 4000) {
+  const p = [bx[0] + rr() * (bx[2] - bx[0]), bx[1] + rr() * (bx[3] - bx[1])];
+  const ok = [[0, 0], [30, 0], [-30, 0], [0, 26], [0, -70]].every(o => C5.inPoly([p[0] + o[0], p[1] + o[1]], P));
+  if (ok && spots.every(s => Math.hypot(s[0] - p[0], s[1] - p[1]) > 95)) spots.push(p);
+}
+spots.sort((a, b) => a[0] - b[0]);
+const TS = 0.55, trees = spots.map((p, i) => {
+  const t = Kit.cutout(st.top, "nutmegTree", { x: p[0], y: p[1] - 96 * TS, scale: TS });
+  t.place(tl, T(77.0) + i * 0.1, { from: "top", dist: 34, dur: 0.5, seed: 70 + i });
+  return t;
+});
+const flag = Kit.flag(st, "voc", { x: beach[0], y: beach[1] - 120, w: 110, pole: 1.9 });
+flag.place(tl, T(77.7), { from: "bottom", dist: 40, rot: 0 });
+
+// what was done to the people of Run (words only, restrained)
+const c1 = Kit.label(st.top, [66, 846], "THE MEN KILLED OR ENSLAVED", { size: 24, haloColor: "sea", tracking: "0.16em" });
+const c2 = Kit.label(st.top, [66, 888], "THE WOMEN AND CHILDREN SENT AWAY", { size: 24, haloColor: "sea", tracking: "0.16em" });
+c1.in(tl, T(78.5)); c2.in(tl, T(81.5));
+const lane = Kit.route(st.svg, null, [[1240, 760], [1450, 900], [1760, 1010], [2060, 1080]], { greatCircle: false, smooth: true });
+const boat = Kit.vehicle(st.top, "prau", { scale: 0.4 });
+Kit.ride(boat, lane, tl, T(81.7), 3.2, "power1.in", { draw: false });
+tl.fromTo(boat.body, { opacity: 0 }, { opacity: 1, duration: 0.3 }, T(81.7));
+Kit.exit(tl, T(83.8), [c1.el, c2.el], { style: "lift", stagger: 0.05 });
+
+// 84.0 'Then they cut down': the trees tip over and lift off, one after another
+trees.forEach((t, i) => {
+  const at = T(84.8) + i * 0.27, dir = i % 2 ? 1 : -1;
+  tl.fromTo(t.wob, { rotation: 0, svgOrigin: "0 96" }, { rotation: 84 * dir, svgOrigin: "0 96", duration: 0.42, ease: "power2.in", immediateRender: false }, at);
+  Kit.exit(tl, at + 0.36, t, { style: "lift", dur: 0.35 });
+  // r6 5b-3: a stump stays where the tree stood
+  const sp = spots[i], stump = C5.cut(st.top, sp[0], sp[1], 0.55, (Pn) => {
+    Pn("path", { d: "M-16,0 L-14,-26 L14,-26 L16,0 Z", paper: "#5B3A24" });
+    Pn("ellipse", { cx: 0, cy: -26, rx: 14, ry: 5, paper: "#C9A877" });
+  });
+  tl.fromTo(stump.el, { opacity: 0 }, { opacity: 1, duration: 0.25, immediateRender: false }, at + 0.3);
+});
+const c3 = Kit.label(st.top, [66, 888], "EVERY NUTMEG TREE CUT DOWN", { size: 26, haloColor: "sea", color: "red", weight: 600, tracking: "0.16em" });
+c3.in(tl, T(86.3));
+Kit.exit(tl, T(89.9), c3.el, { style: "lift" });
+
+// 90.18: why not just hold it?
+const why = Kit.card(st, { x: 1210, y: 180, w: 600, eyebrow: "Why destroy what they came for?", big: "Why not just *hold* it?", bigSize: 56, seed: 4 });
+why.in(tl, T5(79.9), "place");
+const guardFig = Kit.figure(st, "dutchman", { x: beach[0] - 80, y: beach[1] - 80, scale: 0.42, flagOnTop: "voc" });
+guardFig.place(tl, T(94.6), { from: "bottom", dist: 24, rot: 0, seed: 3 });
+const did = Kit.label(st.top, [beach[0] - 80, beach[1] + 40], "THEY DID", { anchor: "middle", size: 20, haloColor: "sea", tracking: "0.2em", weight: 600 });
+did.in(tl, T(95.0));
+// 96.1 'But on paper': England's claim arrives from the west; English ships keep coming back
+const claim = Kit.route(st.svg, null, [[-30, west[1] - 20], [200, west[1] - 30], [west[0] - 30, west[1]]], { color: "red", width: 7, dash: false, greatCircle: false, smooth: true, arrow: true });
+claim.drawOn(tl, T(96.2), 1.2, "power2.out");
+const cl = Kit.label(st.top, [70, west[1] - 60], "ENGLISH CLAIM · 1616", { size: 26, haloColor: "sea", color: "red", weight: 600, tracking: "0.16em" });
+cl.in(tl, T(97.0));
+const ships = [[230, 330, "1622", 100.7], [470, 250, "1638", 101.5]].map(([x, y, yr, at], i) => {
+  const s = Kit.vehicle(st.top, "englishShip", { x, y, scale: 0.34, label: yr, labelDy: 64, labelOpts: { size: 22, haloColor: "sea", weight: 600 } });
+  s.place(tl, T(at), { from: "left", dist: 40, seed: 20 + i });
+  return s;
+});
+Kit.exit(tl, T(103.9), [why.el, did.el], { style: "lift", stagger: 0.05 });
+
+// 104.37: the tree clock from 2a returns (c2's dial: years 1-20, gold band on 7-9)
+const DX = 1530, DY = 450, R = 160, RR = R - 30;
+const ang = (y) => (-90 + y * 18) * Math.PI / 180;
+let dial_ring, dial_ptr, dial_tree;
+const dial = C5.cut(st.top, DX, DY, 1, (Pn, art) => {
+  Pn("circle", { cx: 0, cy: 0, r: R, paper: "#EFE9D9", filter: Kit.filter(st.top, "cut") });
+  const b0 = ang(6.5), b1 = ang(9.5), RB = R - 12;
+  C5.S("path", { d: "M" + (Math.cos(b0) * RB).toFixed(1) + "," + (Math.sin(b0) * RB).toFixed(1) + " A" + RB + "," + RB + " 0 0,1 " + (Math.cos(b1) * RB).toFixed(1) + "," + (Math.sin(b1) * RB).toFixed(1), fill: "none", stroke: "#E2AF51", "stroke-width": 16 }, art);
+  for (let y = 1; y <= 20; y++) {
+    const a = ang(y);
+    C5.S("line", { x1: Math.cos(a) * (R - 4), y1: Math.sin(a) * (R - 4), x2: Math.cos(a) * (R - 18), y2: Math.sin(a) * (R - 18), stroke: "#242018", "stroke-width": 2.5 }, art);
+    const tx = C5.S("text", { x: Math.cos(a) * (R - 34), y: Math.sin(a) * (R - 34) + 6, "text-anchor": "middle", "font-family": "IBM Plex Mono", "font-size": 16, "font-weight": 600, fill: "#242018" }, art);
+    tx.textContent = y;
+  }
+  C5.S("circle", { cx: 0, cy: 0, r: RR - 16, fill: "none", stroke: "#D8CDB4", "stroke-width": 8 }, art);
+  dial_ring = C5.S("circle", { cx: 0, cy: 0, r: RR - 16, fill: "none", stroke: "#C03F27", "stroke-width": 8, pathLength: 1, "stroke-dasharray": "0 1", transform: "rotate(-90)" }, art);
+  dial_ptr = C5.S("path", { d: "M0,-" + (RR - 30) + " L-9,-" + (RR - 6) + " L9,-" + (RR - 6) + " Z", fill: "#C03F27" }, art);
+  C5.S("ellipse", { cx: 0, cy: 56, rx: 52, ry: 13, fill: Kit.paperFill(st.top, "#D9C9A0") }, art);
+  dial_tree = Kit.cutout(art, "nutmegTree", { x: 0, y: 56 - 96 * 0.45, scale: 0.45, paper: false });
+});
+Kit.place(tl, dial, T(104.4), { from: "right", dist: 44, rot: 3 });
+const clk = { y: 0 };
+const yr = Kit.label(st.top, [DX, DY + R + 44], "YEAR 0", { anchor: "middle", size: 28, haloColor: "sea", weight: 600, color: "gold" });
+const setClk = () => {
+  dial_ring.setAttribute("stroke-dasharray", (clk.y / 20).toFixed(4) + " 1");
+  dial_ptr.setAttribute("transform", "rotate(" + (clk.y * 18).toFixed(2) + ")");
+  yr.el.textContent = "YEAR " + Math.round(clk.y);
+};
+setClk();
+yr.in(tl, T(104.6));
+tl.fromTo(dial_tree.wob, { scale: 0.25, svgOrigin: "0 96" }, { scale: 1, svgOrigin: "0 96", duration: 2.2, ease: "power1.inOut", immediateRender: false }, T(106.4));
+tl.fromTo(clk, { y: 0 }, { y: 9, duration: 2.2, ease: "power1.inOut", onUpdate: setClk, immediateRender: false }, T(106.4));
+const ck = Kit.label(st.top, [DX, DY + R + 86], "7–9 YEARS TO FIRST FRUIT", { anchor: "middle", size: 26, haloColor: "sea", color: "gold", weight: 600, tracking: "0.12em" });
+ck.in(tl, T(107.5));
+// 109.8 'With no trees': the clock runs back to zero
+tl.fromTo(clk, { y: 9 }, { y: 0, duration: 1.2, ease: "power3.inOut", onUpdate: setClk, immediateRender: false }, T(109.9));
+tl.fromTo(dial_tree.wob, { scale: 1, svgOrigin: "0 96" }, { scale: 0, svgOrigin: "0 96", duration: 1.0, ease: "power2.in", immediateRender: false }, T(109.9));
+
+// r6 5b-3: 'an English return' - an English ship sails in to bare Run; 'nothing to sell' - an empty sack, struck through
+const retLane = Kit.route(st.svg, null, [[-140, west[1] - 250], [150, west[1] - 230], [west[0] - 140, west[1] - 180]], { greatCircle: false, smooth: true });
+const retShip = Kit.vehicle(st.top, "englishShip", { scale: 0.36 });
+tl.fromTo(retShip.body, { opacity: 0 }, { opacity: 1, duration: 0.3 }, T5(98.38));
+Kit.ride(retShip, retLane, tl, T5(98.38), 1.3, "power2.out", { draw: false });
+Kit.wobble(tl, retShip, T5(99.7), 3.4, { px: 1.2, deg: 1.5, seed: 41 });
+const SKX = west[0] - 140, SKY = west[1] - 330;
+const sack = Kit.cutout(st.top, "sack", { x: SKX, y: SKY, scale: 0.55 });
+sack.place(tl, T5(99.95), { from: "top", dist: 30, dur: 0.4, seed: 44 });
+const nx = C5.S("g", { transform: "translate(" + SKX + "," + SKY + ")" }, st.top);
+C5.S("path", { d: "M-60,-60 L60,60 M60,-60 L-60,60", stroke: "#C03F27", "stroke-width": 11, "stroke-linecap": "round", fill: "none", pathLength: 1, "stroke-dasharray": "1 1" }, nx);
+tl.fromTo(nx.firstChild, { attr: { "stroke-dashoffset": 1 } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.35, ease: "power2.out", immediateRender: false }, T5(100.25));
+tl.set(nx, { opacity: 0 }, 0); tl.set(nx, { opacity: 1 }, T5(100.25));
+const nts = Kit.label(st.top, [SKX, SKY + 96], "NOTHING TO SELL", { anchor: "middle", size: 28, haloColor: "sea", color: "red", weight: 600, tracking: "0.16em" });
+nts.in(tl, T5(100.3));
+// the logic, step by step (facts2 R7.1, R7.3)
+const logic = Kit.card(st, { x: 1130, y: 730, w: 660, eyebrow: "The monopoly logic", big: " ", bigSize: 24, seed: 8 });
+Object.assign(logic.parts.big.style, { fontFamily: "'IBM Plex Mono', monospace", fontWeight: "600", lineHeight: "1.55", letterSpacing: "0.04em" });
+const rows = ["NO TREES ON RUN", "→ AN ENGLISH RETURN: NOTHING TO SELL", "→ ENGLAND'S CLAIM MADE WORTHLESS", "→ FEWER ISLANDS FOR THE VOC TO GUARD"];
+logic.parts.big.innerHTML = rows.map(t => '<div class="lrow">' + t + '</div>').join("");
+const lrows = logic.parts.big.querySelectorAll(".lrow");
+logic.in(tl, T(110.5), "place");
+[110.7, 112.1, 113.4, 114.6].forEach((t, i) => tl.fromTo(lrows[i], { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, T(t)));
+tl.fromTo(lrows[2], { color: "#242018" }, { color: "#C03F27", duration: 0.3, immediateRender: false }, T(113.6));
+Kit.exit(tl, T5(103.4), [dial, yr.el, ck.el, logic.el, ships, guardFig, retShip, sack, nx, nts.el], { style: "fade", dur: 0.7, stagger: 0.03 });
+
+// 116.8: the yearly inspections: a Dutch boat circles Run once at each date; an official walks the bare island
+const rx = (bx[2] - bx[0]) / 2 + 170, ry = (bx[3] - bx[1]) / 2 + 90;
+const ring = [];
+for (let i = 0; i <= 48; i++) { const a = Math.PI / 2 + i / 48 * Math.PI * 2; ring.push([cx + Math.cos(a) * rx, cy + Math.sin(a) * ry]); }
+const loop = Kit.route(st.svg, null, ring, { color: "ink", width: 2.5, dash: [6, 9], greatCircle: false, smooth: true });
+const patrol = Kit.vehicle(st.top, "eastIndiaman", { scale: 0.28 });
+Kit.flag(patrol.art, "voc", { x: 4, y: -236, w: 130, pole: 0.9 });
+tl.fromTo(patrol.body, { opacity: 0 }, { opacity: 1, duration: 0.3 }, T(116.9));
+Kit.ride(patrol, loop, tl, T(116.9), 2.8, "power1.inOut");
+Kit.ride(patrol, loop, tl, T(119.7), 1.9, "power1.inOut", { draw: false });
+Kit.ride(patrol, loop, tl, T(122.3), 2.6, "power1.inOut", { draw: false });
+Kit.setDate(tl, T(116.8), "1622");
+Kit.setDate(tl, T(119.7), "1640s");
+Kit.setDate(tl, T(122.3), "1660s");
+const op = along(0.6, -50);
+const off = Kit.figure(st, "dutchman", { pose: "sign", x: op[0], y: op[1], scale: 0.42, flagOnTop: "voc" });
+off.place(tl, T(118.1), { from: "bottom", dist: 24, rot: 0, seed: 12 });
+off.walk(tl, T(118.6), 5.0, { dx: 150, fps: 4 });
+const insp = Kit.card(st, { x: 1210, y: 180, w: 600, eyebrow: "VOC officials · 1622–1667", big: "Inspected *every year*", bigSize: 56, seed: 6 });
+insp.in(tl, T(118.7), "place");
+const empty = Kit.label(st.top, [cx + rx + 40, cy + 8], "EMPTY", { anchor: "start", size: 26, haloColor: "sea", tracking: "0.3em", weight: 600 });
+empty.in(tl, T5(108.75));   // "empty"
+// 125.7 'The English claim was not': the red arrow glows and points on, west toward the Atlantic
+const glow = Kit.route(st.svg, null, [[west[0] - 50, west[1] - 70], [320, west[1] - 150], [-40, west[1] - 190]], { color: "red", width: 7, dash: false, greatCircle: false, smooth: true, arrow: true, glow: "red" });
+glow.drawOn(tl, T(125.8), 1.3, "power2.inOut");
+tl.fromTo(claim.g, { opacity: 1 }, { opacity: 0.55, duration: 0.3, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, T(125.7));
+const atl = Kit.label(st.top, [70, west[1] - 290], "THE ENGLISH CLAIM", { size: 24, haloColor: "sea", color: "red", weight: 600, tracking: "0.14em" });
+const atl2 = Kit.label(st.top, [70, west[1] - 252], "← ON TOWARD THE ATLANTIC", { size: 24, haloColor: "sea", color: "red", weight: 600, tracking: "0.14em" });
+atl.in(tl, T(126.2)); atl2.in(tl, T(126.7));
+Kit.waveFlags(tl, 0, LEN, st);
+tl.to({}, { duration: 0.01 }, LEN - 0.01);
+window.__timelines["run"] = tl;
+    })();
+  </script>
+</template>

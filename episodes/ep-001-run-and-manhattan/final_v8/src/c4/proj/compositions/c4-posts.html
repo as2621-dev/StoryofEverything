@@ -1,0 +1,111 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4-posts" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      // 4a, chapter 0.00–16.90: Chapter four, the island. The English East India Company was not nearly as big as the VOC:
+      // a string of trading posts from India to Japan, and some years a single ship.
+      const G0 = 0, LEN = 16.9;
+      const root = document.querySelector('[data-composition-id="c4-posts"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", active: 2, date: "1616", disclaimer: "Posts as of 1616 · ships schematic" });
+
+      // the map is down from the first frame (hard cut from c3)
+      const map = Kit.flatMap(st.svg, { projection: "equirect", fitBounds: [[-22, -24], [150, 60]], land: "110m" });
+      const P = { london: Kit.places.london, surat: [72.83, 21.17], bantam: [106.15, -6.03], macassar: Kit.places.makassar, hirado: [129.55, 33.37] };
+
+      // round 5 opening beat: the title card and the icon-bar highlight land in the 0.8 s of silence before "Chapter
+      // four" (1.0), on the unwarped v5 timeline (OPEN below), so the voice starts on a settled frame
+      const ttl = Kit.title(st, "The *island*", { kicker: "Chapter four", y: 190 });
+
+      // 3.60 "England's": London
+      const pins = [];
+      const pL = Kit.pin(map, P.london, "London", { pos: "ul" }); pL.in(tl, 3.6); pins.push(pL);
+      const flags = [];
+      const fL = Kit.flag(st, "england1616", { x: map.project(P.london)[0] - 2, y: map.project(P.london)[1] - 62, w: 44, pole: 1.7 });
+      fL.place(tl, 3.68, { from: "bottom", dist: 20 }); flags.push(fL);
+
+      // 7.40 "the VOC": the VOC logo, its two mirrored flags waving (over the Indian Ocean)
+      const logo = Kit.vocLogo(st, { x: 1010, y: 770, size: 165 });
+      logo.in(tl, 7.3);
+
+      // 9.30 "a string of trading posts": the card, then the posts India → Japan, each with a small waving English flag
+      const card = Kit.card(st, { x: 66, y: 700, w: 520, eyebrow: "England's East India Company, 1616", big: "A string of *trading posts*", bigSize: 52 });
+      card.in(tl, 9.3, "place");
+      [["surat", "Surat (India)", 10.0, "ul"], ["bantam", "Bantam (Java)", 10.55, "dl"], ["macassar", "Macassar", 11.1, "dr"], ["hirado", "Hirado (Japan)", 11.8, "ur"]].forEach(([k, lab, t, pos]) => {
+        const p = Kit.pin(map, P[k], lab, { pos }); p.in(tl, t); pins.push(p);
+        const xy = map.project(P[k]);
+        const f = Kit.flag(st, "england1616", { x: xy[0] - 2, y: xy[1] - 62, w: 44, pole: 1.7 });
+        f.place(tl, t + 0.08, { from: "bottom", dist: 20 });
+        flags.push(f);
+      });
+
+      // 14.60 "a single ship": one English ship leaves London; under the logo, a crowd of VOC ships
+      const lxy = map.project(P.london);
+      const road = Kit.route(st.svg, null, [[-1, 50.6], [-7, 48.6], [-13, 43], [-16, 34], [-19.5, 24]].map(c => map.project(c)), { greatCircle: false, smooth: true, dash: "dotted", width: 4 });
+      const rEnd = map.project([-19.5, 24]);
+      const one = Kit.vehicle(st.svg, "englishShip", { scale: 0.26 });
+      Kit.ride(one, road, tl, 14.5, 1.5, "power1.out");
+      tl.fromTo(one.body, { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: true }, 14.5);
+      const oneL = Kit.label(st.top, [rEnd[0] + 34, rEnd[1] + 8], "Some years · 1 ship", { anchor: "start", size: 20, haloColor: "bg", color: "red", weight: 700 });
+      oneL.in(tl, 14.8);
+      const crowd = [];
+      for (let i = 0; i < 14; i++) {
+        const r = Math.floor(i / 7), c = i % 7;
+        const v = Kit.vehicle(st.svg, "eastIndiaman", { x: 850 + c * 56 + r * 28, y: 930 + r * 42, scale: 0.2 });
+        tl.fromTo(v.body, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(1.6)", immediateRender: true }, 14.6 + i * 0.04);
+        crowd.push(v);
+      }
+      Kit.waveFlags(tl, 0, LEN);
+
+      // 16.20 the London map lifts off
+      Kit.exit(tl, 16.2, [card.el, oneL, logo].concat(flags, pins, crowd, [one, road]), { style: "lift", stagger: 0.01 });
+      Kit.exit(tl, 16.28, map.g, { style: "lift" });
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      const OPEN = C4.warp(tl, G0, LEN);
+      // ---------- v6 chapter card (owner note 4a-1), replacing the old title. Outer (v5) times from the narration's
+      // energy: "Chapter" 0.87, "the island" 2.10-2.69, "At the time" 3.76.
+      gsap.set(ttl.el, { opacity: 0 });
+      const NS = "http://www.w3.org/2000/svg";
+      const S = (tag, at, par) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (par) par.appendChild(e); return e; };
+      const cover = st.el.querySelector(".kit-bg").cloneNode(true);
+      st.el.insertBefore(cover, st.el.querySelector(".kit-vignette"));
+      const head = Kit.title(st, "Chapter 4", { align: "center", y: 300, size: 132 });
+      cover.appendChild(head.el);
+      const cvs = S("svg", { class: "kit-svg", viewBox: "0 0 1920 1080", width: 1920, height: 1080 }, cover);
+      const RX = 960, RY = 640;
+      const glow = S("circle", { cx: RX, cy: RY, r: 210, fill: "#E8B04A", opacity: 0 }, cvs);
+      glow.style.filter = "blur(30px)";
+      const iG = S("g", {}, cvs);
+      Kit.cutout(iG, "runIsland", { x: RX - 16, y: RY + 14, scale: 1.65 });
+      const iLab = Kit.label(cvs, [RX, RY + 228], "The Island", { font: "serif", weight: 700, size: 54, anchor: "middle", color: "red", halo: false });
+      const runLab = Kit.label(cvs, [RX + 150, RY - 4], "Run", { size: 24, anchor: "start", tracking: "0.16em" });
+      const chipEl = st.el.querySelector(".kit-chip");
+      head.in(OPEN, 0.80);
+      Kit.setReason(OPEN, 0.87, 3);
+      OPEN.fromTo(iG, { opacity: 0, scale: 0.6, svgOrigin: RX + " " + RY }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.5)", svgOrigin: RX + " " + RY, immediateRender: true }, 2.10);
+      OPEN.to(iG, { scale: 1.07, duration: 0.9, ease: "sine.inOut", svgOrigin: RX + " " + RY }, 2.60);
+      OPEN.fromTo(glow, { opacity: 0, attr: { r: 190 } }, { opacity: 0.36, attr: { r: 235 }, duration: 0.3, ease: "sine.inOut", immediateRender: true }, 2.16);
+      OPEN.to(glow, { opacity: 0.2, attr: { r: 210 }, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 1 }, 2.46);
+      OPEN.fromTo(iLab.el, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out", immediateRender: true }, 2.22);
+      OPEN.fromTo(runLab.el, { opacity: 0 }, { opacity: 1, duration: 0.3, immediateRender: true }, 2.40);
+      OPEN.to(cover, { opacity: 0, duration: 0.45, ease: "power1.inOut" }, 3.05);
+      OPEN.set(cover, { display: "none" }, 3.52);
+      if (chipEl) OPEN.fromTo(chipEl, { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power1.inOut", immediateRender: true }, 3.05);
+      window.__timelines["c4-posts"] = OPEN;
+    })();
+  </script>
+</template>

@@ -1,0 +1,114 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+    .c6-cols { display: flex; gap: 36px; margin-top: 30px; border-top: 2px solid rgba(58, 42, 26, 0.35); padding-top: 22px; }
+    .c6-col { flex: 1; }
+    .c6-col-head { font-family: "IBM Plex Mono", monospace; font-size: 19px; font-weight: 600; letter-spacing: 0.16em; color: #6B5638; }
+    .c6-col-item { font-family: "Newsreader", serif; font-size: 50px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.05; margin-top: 10px; color: #3A2A1A; }
+    .c6-col-sub { font-family: "IBM Plex Mono", monospace; font-size: 21px; font-weight: 600; letter-spacing: 0.12em; color: #8A2E1C; margin-top: 6px; }
+  </style>
+  <div id="root" data-composition-id="c6-breda" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c6/r5.js"></script>
+  <script src="assets/c6/c6.js"></script>
+  <script src="assets/c6/c1.js"></script>
+  <script>
+    (function () {
+      // 6b, host start 55.45 (chapter-local 55.45–78.4 s), navy, 31 July 1667.
+      // Reuses v3 c1 1a-5 (the Breda envoys on the world map) and 1b-2 (the uti possidetis parchment), then the v3 c6
+      // two columns typed onto the same parchment. L(t) converts chapter-local time to scene time.
+      const START = 55.45, L = (t) => +(t - START).toFixed(3);
+      const root = document.querySelector('[data-composition-id="c6-breda"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "navy", active: 4, date: "31 July 1667" });
+      st.fadeIn(tl, 0, 0.4);
+      const S = C1.S, C = Kit.C, P = Kit.places, D = C6.D;
+      const map = Kit.flatMap(st.svg, { projection: "equirect", fitBounds: [[-168, -56], [178, 78]], land: "110m", graticuleStep: 20 });
+      const pr = map.project;
+
+      // ---- 56.5 Breda; the two envoys over the North Sea, each under his own pennant; the treaty scroll between them
+      const breda = Kit.pin(map, P.breda, "BREDA", { color: "gold", pos: "b", dy: 4 });
+      breda.in(tl, L(56.5));
+      const bx = pr(P.breda);
+      const FS = 1.0, FEET = 480;
+      const eng = Kit.figure(st, "englishman", { pose: "sign", x: bx[0] - 250, y: FEET - 100 * FS, scale: FS, flagOnTop: "england1616" });
+      const dut = Kit.figure(st, "dutchman", { pose: "sign", x: bx[0] + 250, y: FEET - 100 * FS, scale: FS, flagOnTop: "dutchRepublic" });
+      eng.place(tl, L(57.7), { from: "left", dist: 60, rot: -3, dur: 0.6 });
+      dut.place(tl, L(58.7), { from: "right", dist: 60, rot: 3, dur: 0.6 });
+      const pE = C1.plate(st, bx[0] - 250, FEET + 18, "ENGLAND", "#B8322A", 210);
+      const pD = C1.plate(st, bx[0] + 250, FEET + 18, "THE DUTCH REPUBLIC", "#21468B", 330);
+      Kit.enter(tl, pE, L(57.95), "fadeUp"); Kit.enter(tl, pD, L(58.95), "fadeUp");
+      const scroll = Kit.cutout(st, "treatyScroll", { x: bx[0], y: FEET - 120, size: 150 });
+      scroll.art.querySelectorAll("text").forEach((e) => { if (e.textContent === "VOC") e.remove(); }); // signed by the States General, not the VOC
+      Kit.exit(tl, L(59.45), [breda.group, breda.label && breda.label.el], { style: "lift" });
+      scroll.place(tl, L(59.6), { from: "top", dist: 50, rot: -4, dur: 0.55 });
+      scroll.wobble(tl, L(60.2), 1.6, { px: 0.6, deg: 0.3 });
+      const title = Kit.label(st.top, [960, 190], "TREATY OF BREDA", { anchor: "middle", size: 44, color: "gold", haloColor: "sea", tracking: "0.12em" });
+      title.in(tl, L(60.6));
+      Kit.waveFlags(tl, 0, L(78.4));
+
+      // ---- 61.99 "It ran on": the envoys step back, the map dims, a parchment unrolls: uti possidetis
+      Kit.exit(tl, L(61.85), [scroll, title.el], { style: "lift", stagger: 0.04 });
+      Kit.dim(tl, map.g, L(61.95), 0.35, 0.5);
+      const DX = 470;
+      C1.move(tl, eng, L(62.0), 0.7, { x: bx[0] - 250 - DX }, "power3.inOut");
+      C1.move(tl, dut, L(62.0), 0.7, { x: bx[0] + 250 + DX }, "power3.inOut");
+      tl.to(pE, { x: -DX, duration: 0.7, ease: "power3.inOut" }, L(62.0));
+      tl.to(pD, { x: DX, duration: 0.7, ease: "power3.inOut" }, L(62.0));
+
+      const SX = 500, SY = 230, SW = 920, H = 520, H1 = 290, ROLL = 30;
+      const sc = Kit.scrollPaper(st, { x: SX, y: SY, w: SW, h: H, lines: [{ text: "UTI POSSIDETIS", style: "head" }, { text: "WHAT YOU HAVE, YOU HOLD.", style: "body" }] });
+      const rows = sc.content.children;
+      Object.assign(rows[0].style, { fontSize: "82px", textAlign: "center", marginTop: "18px", letterSpacing: "0.04em" });
+      Object.assign(rows[1].style, { fontSize: "46px", textAlign: "center", marginTop: "14px", letterSpacing: "0.06em", lineHeight: "1.2" });
+      const view = sc.el.querySelector(".kit-scroll-view"), rBot = sc.el.querySelector(".kit-scroll-roll-bot");
+      const clipAt = (h) => "inset(0% 0% " + ((H - h) / (H + 12) * 100).toFixed(2) + "% 0%)";
+      // unroll to the rule's height first (62.1), the rest at 68.25 for the two columns
+      tl.fromTo(sc.el, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.25, ease: "power2.out", immediateRender: true }, L(62.1));
+      tl.fromTo(view, { clipPath: "inset(0% 0% 100% 0%)" }, { clipPath: clipAt(H1), duration: 0.9, ease: "power2.inOut", immediateRender: true }, L(62.25));
+      tl.fromTo(rBot, { y: 0 }, { y: H1 + ROLL - 6, duration: 0.9, ease: "power2.inOut", immediateRender: true }, L(62.25));
+      tl.to(view, { clipPath: clipAt(H), duration: 0.7, ease: "power2.inOut" }, L(68.25));
+      tl.to(rBot, { y: H + ROLL - 6, duration: 0.7, ease: "power2.inOut" }, L(68.25));
+      const kick = Kit.label(st.top, [960, 205], "THE TREATY'S OLD LATIN RULE", { anchor: "middle", size: 22, color: "ink2", haloColor: "bg" });
+      kick.in(tl, L(63.2));
+      // typing: "UTI POSSIDETIS" at "uti" (64.6), "WHAT YOU HAVE, YOU HOLD." from "what" (65.8)
+      const n0 = "UTI POSSIDETIS".length, typed = { n: 0 }; let shown = -1;
+      const show = () => { const n = Math.round(typed.n); if (n === shown) return; shown = n; sc.chars.forEach((c, i) => { c.style.visibility = i < n ? "visible" : "hidden"; }); };
+      tl.fromTo(typed, { n: 0 }, { n: n0, duration: 0.7, ease: "none", onUpdate: show, immediateRender: false }, L(64.6));
+      tl.to(typed, { n: sc.chars.length, duration: 1.7, ease: "none", onUpdate: show }, L(65.8));
+
+      // ---- 68.25: the parchment unrolls further and types two columns
+      const cols = D("div", "c6-cols", sc.content);
+      const colL = D("div", "c6-col", cols), colR = D("div", "c6-col", cols);
+      const el = (p, cls, text) => { const e = D("div", cls, p); e.textContent = text; return e; };
+      // England (left, by the English envoy), the Dutch (right, by the Dutch envoy), as in v3
+      const hR = el(colR, "c6-col-head", "THE DUTCH KEEP"), iRun = el(colR, "c6-col-item", "Run"), iSur = el(colR, "c6-col-item", "Suriname");
+      const hL = el(colL, "c6-col-head", "ENGLAND KEEPS"), iNN = el(colL, "c6-col-item", "New Netherland"), iNY = el(colL, "c6-col-sub", "BY THEN NEW YORK");
+      const fade = (e, t) => tl.fromTo(e, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: true }, L(t));
+      tl.fromTo(cols, { borderTopColor: "rgba(58,42,26,0)" }, { borderTopColor: "rgba(58,42,26,0.35)", duration: 0.4, immediateRender: true }, L(68.4));
+      fade(hR, 68.8); fade(iRun, 71.3); fade(iSur, 72.5);
+      fade(hL, 73.9); fade(iNN, 74.4); fade(iNY, 76.1);
+
+      // a Suriname pin drops on South America (72.5); the New York pin (76.1)
+      const g = Kit.globe(st.svg, { rotate: [62, -22, 0], radius: 100, center: [960, 935] });
+      tl.fromTo(g.g, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power1.out", immediateRender: true }, L(71.8));
+      const pS = Kit.pin(g, [-55.9, 4.6], "Suriname", { pos: "r", size: 20, r: 8 });
+      const pN = Kit.pin(g, [-74.0, 40.7], "New York", { pos: "r", size: 20, r: 8, color: "gold" });
+      pS.in(tl, L(72.5)); pN.in(tl, L(76.1));
+
+      // ---- 78.0: the scroll and the envoys lift off
+      Kit.exit(tl, L(77.9), [sc, kick.el, eng, dut, pE, pD, g.g, pS, pN], { style: "lift", stagger: 0.03 });
+      tl.to({}, { duration: 0.01 }, L(78.4) - 0.01);
+      R5.retime(tl, 55.45); // round 5: onto the one-take voice (v4 data-start 55.45)
+      window.__timelines["c6-breda"] = tl;
+    })();
+  </script>
+</template>

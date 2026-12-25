@@ -1,0 +1,97 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+    .c8-sub { position: absolute; left: 840px; top: 838px; width: 380px; height: 96px; }
+    .c8-sub-t { position: relative; height: 96px; line-height: 96px; text-align: center; font-family: "IBM Plex Mono", monospace; font-size: 34px; font-weight: 700; letter-spacing: 0.2em; color: #F4EFE2; }
+  </style>
+  <div id="root" data-composition-id="end" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c8/c8.js"></script>
+  <script>
+    (function () {
+      // 7b round 4, chapter 69.15–89.75 s (no Run-over-Manhattan move any more): a slow dissolve back to the kitchen table (the eggnog, a pinch of nutmeg), then the
+      // end card on navy: the logo moves to the centre, the line, like and subscribe in cut paper. Hold to the last frame (the film ends here).
+      const T0 = 69.15, T5 = C8.v5(T0), at = (t) => +(C8.v5(t) - T5).toFixed(3), LEN = 17.052, L5 = (t) => +(t - T5).toFixed(3); // round 5: v4 times through the time map; L5 = a v5 chapter time
+      const root = document.querySelector('[data-composition-id="end"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", date: "Today", active: -1 });
+      st.chrome.querySelectorAll("text, div").forEach((n) => n.setAttribute("data-layout-allow-overlap", "")); // identical chrome overlaps itself during the crossfade
+      st.fadeIn(tl, 0, 1.0);
+      const S = C8.S;
+
+      // ---------------- the kitchen table
+      // round 5: 1a's table, red mug and grater (the same art as this chapter's opening beat and c1's opener)
+      const K = C8.kitchen1a(st, { grater: { x: 1200, y: 180, rotate: 16, scale: 0.8 } }), table = K.table, mug = K.mug.body, grater = K.grater;
+      // v6 (owner note 7b-7). Scene times from local Whisper on the one-take voice: "grate" 0.34-0.56, "pinch" 0.64-0.90,
+      // "eggnog" 1.30-1.74, "that seed" 2.80-3.38. The seed sits on the grater's face from the start, is rubbed down it in
+      // four strokes from "grate", a pair of flakes leaves the grater's foot at the bottom of each stroke and lands on the foam
+      // (the last on "eggnog"); on "remember what that seed" it drops to the table and glows on "seed".
+      const gPt = (ly) => { const th = 16 * Math.PI / 180; return [1200 - ly * Math.sin(th) * 0.8, 180 + ly * Math.cos(th) * 0.8]; };
+      const TOP = gPt(-70), LOW = gPt(95), REST = [1370, 650];
+      const seed = Kit.cutout(st, "nutmegSeed", { x: TOP[0], y: TOP[1], size: 74, rotate: 16 });
+      const sp = { x: TOP[0], y: TOP[1], r: 16 };
+      const pose = () => seed.setPose(sp.x, sp.y, sp.r, 1);
+      const STROKE = 0.3, G0 = 0.36, NS = 4;
+      for (let k = 0; k < NS; k++) {
+        tl.to(sp, { x: LOW[0], y: LOW[1], duration: STROKE / 2, ease: "power1.in", onUpdate: pose, immediateRender: false }, G0 + k * STROKE);
+        tl.to(sp, { x: TOP[0], y: TOP[1], duration: STROKE / 2, ease: "power1.out", onUpdate: pose, immediateRender: false }, G0 + k * STROKE + STROKE / 2);
+      }
+      tl.fromTo(grater.wob, { x: 0 }, { x: -4, duration: STROKE / 2, ease: "power1.inOut", yoyo: true, repeat: NS * 2 - 1, immediateRender: false }, G0);
+      // "remember what that seed": off the grater, down to the table beside the mug; a warm glow on "seed"
+      tl.to(sp, { x: REST[0], y: REST[1], r: -8, duration: 0.55, ease: "power2.inOut", onUpdate: pose, immediateRender: false }, 2.3);
+      const sGlow = S("circle", { cx: REST[0], cy: REST[1], r: 70, fill: "#E8B04A", opacity: 0 }, st.top);
+      sGlow.style.filter = "blur(18px)";
+      st.top.insertBefore(sGlow, seed.el);
+      tl.fromTo(sGlow, { opacity: 0 }, { opacity: 0.55, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: true }, 2.95);
+      tl.fromTo(seed.wob, { scale: 1, svgOrigin: "0 0" }, { scale: 1.12, svgOrigin: "0 0", duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: false }, 2.95);
+      // the flakes: a pair off the grater's foot at the bottom of each stroke, falling onto the foam and staying there
+      const FOAM_Y = K.MY - 104, flakes = [], r = Kit.rng("c8-pinch"), FOOT = gPt(185);
+      const gF = S("g", { filter: Kit.filter(st.top, "pinlift") }, st.top);
+      for (let i = 0; i < NS * 2; i++) {
+        const k = Math.floor(i / 2), x1 = 975 + r() * 150, y1 = FOAM_Y + 2 + r() * 16;
+        const e = S("ellipse", { cx: 0, cy: 0, rx: 4 + r() * 3, ry: 2.4 + r() * 1.2, fill: i % 3 ? "#7A4E2D" : "#5E3A22" }, gF);
+        const t0 = G0 + k * STROKE + STROKE / 2 + (i % 2) * 0.05;
+        tl.fromTo(e, { x: FOOT[0] + (r() - 0.5) * 20, y: FOOT[1], opacity: 0, rotation: r() * 90 }, { x: x1, y: y1, opacity: 1, rotation: r() * 360, duration: 0.7, ease: "power1.in", immediateRender: true }, t0);
+        flakes.push(e);
+      }
+
+      // ---------------- the end card (navy)
+      Kit.exit(tl, at(76.11), [mug, seed, grater.body, gF, sGlow], { style: "lift", stagger: 0.03 });
+      tl.to(table, { opacity: 0, duration: 0.45, ease: "power1.inOut" }, at(76.17));
+      const logo = st.chrome.querySelector(".kit-logo");
+      const lw = 390, lh = 42; // "STORY OF EVERYTHING INTERESTING" (v8 owner note), (kit.css is not applied yet when this script runs)
+      const dx = 960 - (1920 - 66 - lw / 2), dy = 440 - (1080 - 38 - lh / 2);
+      tl.fromTo(logo, { x: 0, y: 0, scale: 1 }, { x: dx, y: dy, scale: 3.2, duration: 1.1, ease: "power3.inOut", transformOrigin: "50% 50%" }, at(76.27));
+      const line = Kit.title(st, "Stories like this from around the *world*", { align: "center", y: 560, size: 58 });
+      line.in(tl, at(79.1) + 0.3); tl.set(line.el.querySelectorAll("*"), { filter: "none" }, at(80.3) + 0.3);
+      const when = Kit.title(st, "Three times a week", { align: "center", y: 650, size: 40 });
+      when.in(tl, at(81.5) + 0.2); tl.set(when.el.querySelectorAll("*"), { filter: "none" }, at(82.2) + 0.2);
+
+      const like = C8.obj(st.top, C8.P.like(), { x: 750, y: 886, size: 120 });
+      like.place(tl, at(83.8) + 0.25, { from: "bottom", dist: 40 });
+      tl.fromTo(like.wob, { scale: 1, svgOrigin: "0 0" }, { scale: 1.12, svgOrigin: "0 0", duration: 0.14, ease: "power2.out", yoyo: true, repeat: 1, immediateRender: false }, at(84.1) + 0.25);
+      const sub = document.createElement("div"); sub.className = "c8-sub";
+      const sh = document.createElement("div"); sh.className = "kit-sheet"; sh.style.backgroundColor = "#B5332A"; sh.style.backgroundImage = "url(" + Kit.texture("fibre") + ")"; sh.style.filter = Kit.filter(st.svg, "cut"); sh.style.borderRadius = "10px"; sub.appendChild(sh);
+      const stx = document.createElement("div"); stx.className = "c8-sub-t"; stx.textContent = "SUBSCRIBE"; sub.appendChild(stx);
+      st.layer.appendChild(sub);
+      tl.fromTo(sub, { opacity: 0, x: 60, rotation: 3 }, { opacity: 1, x: 0, rotation: 0, duration: 0.55, ease: "back.out(1.3)" }, L5(77.1)); // round 5: lands by "subscribe" (77.3)
+      // pressed on "subscribe"
+      tl.fromTo(sub, { scale: 1 }, { scale: 0.94, duration: 0.1, ease: "power2.in", immediateRender: false }, L5(77.6));
+      tl.to(sub, { scale: 1, duration: 0.3, ease: "back.out(2)" }, L5(77.7));
+
+      Kit.themeFlip(tl, at(76.27), { to: "navy" });
+      // the last chapter: the end card holds, still, to the final frame
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["end"] = tl;
+    })();
+  </script>
+</template>

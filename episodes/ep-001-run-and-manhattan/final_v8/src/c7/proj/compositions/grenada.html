@@ -1,0 +1,67 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+    .c7-chip { position: absolute; padding: 5px 9px 4px; font-family: "IBM Plex Mono", monospace; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; color: #4A4234; text-transform: uppercase; white-space: nowrap; }
+    .c7-chip-sheet { position: absolute; inset: 0; }
+    .c7-chip-text { position: relative; }
+    .c7-note { position: absolute; padding: 10px 16px 9px; font-family: "IBM Plex Mono", monospace; font-size: 20px; font-weight: 600; letter-spacing: 0.12em; color: #242018; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="grenada" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c7/c7.js"></script>
+  <script>
+    (function () {
+      // 7a end (chapter 43.9–54.6167, v5 voice): Grenada's flag rises and waves; the camera pushes into the hoist triangle, onto the nutmeg.
+      const T0 = 43.9, at = (t) => t - T0, LEN = 10.7167;
+      const root = document.querySelector('[data-composition-id="grenada"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", date: "1974", active: -1 });
+      st.fadeIn(tl, 0, 0.5);
+
+      // the flag (from 1a), large, on a camera group
+      const FX = 600, FY = 250, FW = 800, SC = FW / 50;
+      const cam = C7.S("g", null, st.svg);
+      const flag = Kit.flag(cam, "grenada", { x: FX, y: FY, w: FW, pole: 1.35 });
+      flag.place(tl, at(44.45), { from: "bottom", dist: 70, rot: 2 });
+      flag.wave(tl, 0, LEN, 0.4);
+
+      const card = Kit.card(st, { x: 66, y: 560, w: 400, eyebrow: "Grenada · the Caribbean", big: "*Nutmeg*", bigSize: 64, small: "One of the world's biggest producers" });
+      card.in(tl, at(45.55), "place");
+      const adopt = Kit.label(st.top, [FX + FW / 2, FY + 480 + 70], "Flag adopted at independence · 7 Feb 1974", { size: 22, anchor: "middle", halo: false });
+      adopt.in(tl, at(48.9));
+      Kit.exit(tl, at(49.6), [card.el, adopt.el], { style: "lift", stagger: 0.05 });
+
+      // push into the green hoist triangle, onto the nutmeg (lands on "seed")
+      const NX = FX + (4.4 + (25 - 4.4) * 0.36) * SC, NY = FY + 15 * SC, S1 = 2.8, TX = 960, TY = 600;
+      const c = { u: 0 };
+      function camSet() {
+        const u = c.u, s = 1 + (S1 - 1) * u, px = NX, py = NY, sx = NX + (TX - NX) * u, sy = NY + (TY - NY) * u;
+        cam.setAttribute("transform", `translate(${C7.f2(sx)},${C7.f2(sy)}) scale(${C7.f2(s)}) translate(${C7.f2(-px)},${C7.f2(-py)})`);
+      }
+      camSet();
+      tl.fromTo(c, { u: 0 }, { u: 1, duration: 1.15, ease: "power3.inOut", onUpdate: camSet }, at(49.85));
+
+      // the reason bar: all five icons light for a beat, then mute again
+      const items = st.reasons.items;
+      items.forEach((it, i) => {
+        const t1 = at(51.55) + i * 0.06, t2 = at(52.75);
+        tl.to(it.el, { y: -6, duration: 0.4, ease: "back.out(1.3)" }, t1); tl.to(it.rim, { opacity: 1, duration: 0.25 }, t1);
+        tl.to(it.sheet, { backgroundColor: Kit.C.ivory, duration: 0.3 }, t1); tl.to(it.icon, { filter: "grayscale(0) opacity(1)", duration: 0.3 }, t1);
+        tl.to(it.el, { y: 0, duration: 0.35, ease: "power2.out" }, t2); tl.to(it.rim, { opacity: 0, duration: 0.25 }, t2);
+        tl.to(it.sheet, { backgroundColor: "#E1D8C2", duration: 0.3 }, t2); tl.to(it.icon, { filter: "grayscale(1) opacity(0.42)", duration: 0.3 }, t2);
+      });
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["grenada"] = tl;
+    })();
+  </script>
+</template>

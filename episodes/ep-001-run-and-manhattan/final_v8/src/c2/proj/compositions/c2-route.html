@@ -1,0 +1,275 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+    #root .c2-bar { display: inline-block; height: 14px; border-radius: 2px; transform-origin: 0 50%; }
+  </style>
+  <div id="root" data-composition-id="c2-route" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c2/c2.js"></script>
+  <script>
+    (function () {
+      // 2b, paragraphs 17-21: the relay route, then the owner's pick, the price LADDER of the kit demo (note 2b-4).
+      // Local = chapter - 39.4.
+      const T0 = 39.4, LEN = 78.6833 - 39.4, L = (t) => t - T0;
+      const root = document.querySelector('[data-composition-id="c2-route"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", active: 0, date: "c. 1500", disclaimer: "Routes illustrative" });
+      st.fadeIn(tl, 0, 0.3);
+      const S = C2.S, P = (hex) => C2.paper(st, hex), F = (n) => C2.filt(st, n), C = Kit.C, PL = Kit.places;
+      const f = (n) => n.toFixed(2);
+      Kit.setDate(tl, L(39.67), "1400s");
+      // v6 (owner note 2b-1): "Chapter two, the route" plays on a clean cream card (as "Chapter 1"); the reason icon
+      // lights on "Chapter" and the map's zoom-out starts as the card fades (outer v5 scene times, see the warp below).
+      const O = (t) => C2.v4(C2.v5(T0) + t) - T0;   // inner (v4 local) time of outer (v5 scene-local) time t
+
+      // sea underlay so the zoom never shows the desk
+      const under = S("rect", { x: -40, y: -40, width: 2000, height: 1160, fill: Kit.paperFill(st.svg, C.sea) });
+      st.svg.insertBefore(under, st.svg.firstChild);
+      const map = Kit.flatMap(st.svg, { projection: "equirect", land: "50m", fitBounds: [[-24, -40], [142, 60]] });
+
+      // the map zooms out from Banda to the Indian Ocean
+      const bxy = map.project(PL.banda);
+      const cam = { k: 1 };
+      const setCam = () => { const k = cam.k, sc = 1 + 2.8 * k, tx = (960 - bxy[0]) * k, ty = (600 - bxy[1]) * k;
+        map.g.setAttribute("transform", `translate(${f(tx + bxy[0])},${f(ty + bxy[1])}) scale(${sc.toFixed(4)}) translate(${f(-bxy[0])},${f(-bxy[1])})`); };
+      setCam();
+      tl.fromTo(cam, { k: 1 }, { k: 0, duration: 1.5, ease: "power3.inOut", onUpdate: setCam, immediateRender: false }, O(1.95));
+
+      const title = Kit.title(st, "The *route*", { x: 66, y: 120, size: 64, kicker: "CHAPTER TWO" });
+      gsap.set(title.el, { opacity: 0 });         // v6: the card names the chapter; no corner title on the map
+
+      // ---------- the sea lanes, port to port (shapes illustrative)
+      const lane = { color: "red", width: 5, greatCircle: false, smooth: true };
+      const STOP = { banda: PL.banda, malacca: PL.malacca, calicut: PL.calicut, aden: PL.aden, alexandria: PL.alexandria, venice: PL.venice };
+      const legs = [
+        Kit.route(st.svg, map, [STOP.banda, [126, -6.2], [120.5, -7.0], [113, -5.4], [107.5, -3.4], [104.6, 1.0], STOP.malacca], lane),
+        Kit.route(st.svg, map, [STOP.malacca, [98.6, 4.6], [94.6, 6.4], [86, 5.2], [80.6, 5.4], [77.6, 7.3], STOP.calicut], lane),
+        Kit.route(st.svg, map, [STOP.calicut, [66, 13.4], [58, 13.6], [52, 13.2], STOP.aden], lane),
+        Kit.route(st.svg, map, [STOP.aden, [42.2, 14.8], [38.2, 21], [34.3, 27.4], [32.55, 29.97], [31.24, 30.04], STOP.alexandria], lane),
+        Kit.route(st.svg, map, [STOP.alexandria, [26, 33.6], [21.5, 36.0], [19.2, 39.6], [16.8, 41.8], [13.8, 44.2], STOP.venice], lane)
+      ];
+
+      // ---------- pins, Banda's "×1" tag and coin, and the riding seed (Kit.priceClimb). The other stops' coins and
+      // tags stay hidden: the price ladder below carries the climb (owner note 2b-4).
+      const climb = Kit.priceClimb(st, map, [
+        { at: "banda", label: "Banda", value: 1, coins: 1, pos: "b" },
+        { at: "malacca", label: "Malacca", value: 1, coins: 0, pos: "dl" },
+        { at: "calicut", label: "Calicut", value: 1, coins: 0, pos: "l" },
+        { at: "aden", label: "Aden", value: 1, coins: 0, pos: "b" },
+        { at: "alexandria", label: "Alexandria", value: 1, coins: 0, pos: "l" },
+        { at: "venice", label: "Venice", value: 1, coins: 0, pos: "dl" }
+      ], { format: () => "×1", card: false });
+      climb.route.draw(0);
+      climb.route.g.setAttribute("opacity", 0); // the sea lanes above carry the line
+      for (let i = 1; i < 6; i++) { climb.stacks[i].el.setAttribute("opacity", 0); climb.tags[i].el.setAttribute("opacity", 0); }
+      const tok = climb.token;
+      tl.fromTo(tok.body, { opacity: 0, scale: 0.4, svgOrigin: "0 0" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)", svgOrigin: "0 0", immediateRender: true }, L(42.3));
+      const putTok = (route, p, lift) => { const q = Kit.pathPoint(route, p); tok.setPose(q.x, q.y - lift, 0, 1); };
+      putTok(legs[0], 0, 40);
+
+      // P17: Banda, first tag ×1
+      climb.pins[0].in(tl, L(42.4));
+      tl.fromTo(climb.stacks[0].coins[0], { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: 0.18, ease: "power2.out", immediateRender: true }, L(42.5));
+      tl.fromTo(climb.tags[0].el, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out", immediateRender: true }, L(42.6));
+
+      // Banda -> Malacca: Bandanese, Javanese and Malay boats (praus), the nutmeg riding the lead boat
+      const t1 = L(43.6), d1 = L(47.55) - t1;
+      const lead = Kit.vehicle(map, "prau", { scale: 0.3 });
+      Kit.ride(lead, legs[0], tl, t1, d1, "none");
+      tl.fromTo(lead.body, { opacity: 0 }, { opacity: 1, duration: 0.25 }, t1);
+      tl.to(lead.body, { opacity: 0, duration: 0.3 }, L(47.9));
+      [[0.22, 0.55], [0.2, 1.1]].forEach(([sc, lag]) => {
+        const v = Kit.vehicle(map, "prau", { scale: sc });
+        Kit.ride(v, legs[0], tl, t1 + lag, d1 - lag - 0.4, "none", { draw: false });
+        tl.fromTo(v.body, { opacity: 0 }, { opacity: 0.85, duration: 0.25 }, t1 + lag);
+        tl.to(v.body, { opacity: 0, duration: 0.3 }, L(47.5));
+      });
+      const tp0 = { p: 0 };
+      tl.fromTo(tp0, { p: 0 }, { p: 1, duration: d1, ease: "none", onUpdate: () => putTok(legs[0], tp0.p, 40), immediateRender: false }, t1);
+      climb.pins[1].in(tl, L(47.5));
+
+      // the distance: more than 3,000 km
+      const km3 = Kit.card(st, { x: 1000, y: 760, w: 420, eyebrow: "Banda → Malacca · more than", big: "0 *km*", bigSize: 64 });
+      km3.in(tl, L(45.2), "place");
+      const kp = { v: 0 };
+      const kmText = (v) => { km3.parts.big.innerHTML = Kit.fmtInt(v) + ' <em class="kit-accent">km</em>'; km3.parts.big.querySelector(".kit-accent").style.color = Kit.C.blue; };
+      kmText(0);
+      tl.fromTo(kp, { v: 0 }, { v: 3000, duration: 0.6, ease: "power2.out", onUpdate: () => kmText(Math.round(kp.v / 50) * 50), immediateRender: false }, L(45.3));
+      Kit.exit(tl, L(52.5), [km3.el], { style: "lift" });
+
+      // P18: on to India, Arabia, Egypt and Venice; pins pop in rhythm
+      const hops = [[1, L(48.85), L(49.55)], [2, L(49.6), L(50.05)], [3, L(50.1), L(50.95)], [4, L(51.0), L(52.25)]];
+      hops.forEach(([i, a, b]) => {
+        const pr = { p: 0 };
+        tl.fromTo(pr, { p: 0 }, { p: 1, duration: b - a, ease: "power1.inOut", immediateRender: false,
+          onUpdate: () => { legs[i].draw(pr.p); putTok(legs[i], pr.p, 22); } }, a);
+        climb.pins[i + 1].in(tl, b - 0.12);
+      });
+      // between the ride and the hops the token drops onto Malacca
+      const drop = { k: 0 };
+      tl.fromTo(drop, { k: 0 }, { k: 1, duration: 0.3, ease: "power2.out", immediateRender: false, onUpdate: () => putTok(legs[0], 1, 40 - 18 * drop.k) }, L(48.4));
+
+      // the distance in a straight line: ≈ 14,000 km (v7, owner note 2b-2: matches the voice)
+      const dist = Kit.card(st, { x: 1000, y: 760, w: 480, eyebrow: "Banda → Venice", big: "≈ 0 km", bigSize: 64, small: "Straight line · real routes were longer" });
+      dist.in(tl, L(52.65), "place");
+      tl.fromTo(dist.parts.small, { opacity: 0 }, { opacity: 1, duration: 0.35 }, L(55.25));
+      const dp = { v: 0 };
+      tl.fromTo(dp, { v: 0 }, { v: 14000, duration: 1.2, ease: "power2.out", immediateRender: false, onUpdate: () => { dist.parts.big.textContent = "≈ " + Kit.fmtInt(Math.round(dp.v / 100) * 100) + " km"; } }, L(52.85));
+      dist.parts.big.textContent = "≈ 0 km";
+      const straight = Kit.route(st.svg, map, [PL.banda, PL.venice], { color: "ink", width: 2.5, dash: "dotted", greatCircle: true });
+      straight.drawOn(tl, L(55.1), 0.8, "power2.inOut");
+      Kit.exit(tl, L(56.3), [dist.el, straight], { style: "lift", stagger: 0.04 });
+
+      // ---------- P19: THE PRICE LADDER (kit demo style). One row per port, each bar longer than the last.
+      // Only two sourced numbers: Banda ×1 and Europe more than ×100 (Amy Jordan, 2016). Middle rows: bars, no numbers.
+      const PORTS = ["Banda", "Malacca", "Calicut", "Aden", "Alexandria", "Venice"];
+      const BARMAX = 170, BARS = [12, 26, 40, 54, 68, 84];
+      const ladder = Kit.priceLadder(st, PORTS.map((p) => ({ label: p, value: 1, text: " " })),
+        { x: 66, y: 560, w: 500, eyebrow: "Price of nutmeg", small: "Each hand takes its cut",
+          format: (v) => v < 1.5 ? "×1" : v >= 99.5 ? "×100+" : "×" + Math.round(v) });
+      const bars = ladder.rows.map((r, i) => {
+        r.val.textContent = "";
+        Object.assign(r.val.style, { display: "flex", alignItems: "center", gap: "10px", width: (BARMAX + 84) + "px", alignSelf: "center" });
+        const b = document.createElement("span");
+        b.className = "c2-bar";
+        Object.assign(b.style, { display: "inline-block", height: "14px", borderRadius: "2px", transformOrigin: "0 50%", flex: "none", width: (i === 5 ? BARMAX : BARS[i]) + "px", background: i === 5 ? C.red : C.ochre });
+        r.val.appendChild(b);
+        const t = document.createElement("span");
+        t.textContent = i === 0 ? "×1" : i === 5 ? "×100+" : "";
+        r.val.appendChild(t);
+        return { bar: b, txt: t };
+      });
+      ladder.in(tl, L(56.5));
+      const stepAt = [56.7, 57.05, 58.0, 59.0, 59.8, 60.6];
+      stepAt.forEach((t, i) => {
+        tl.fromTo(ladder.rows[i].el, { opacity: 0, x: -10 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out", immediateRender: false }, L(t));
+        if (i > 0) tl.fromTo(ladder.rows[i - 1].el, { opacity: 1 }, { opacity: 0.55, duration: 0.3, immediateRender: false }, L(t));
+        const s1 = i === 5 ? BARS[5] / BARMAX : 1;
+        tl.fromTo(bars[i].bar, { scaleX: 0 }, { scaleX: s1, duration: 0.45, ease: "power2.out" }, L(t) + 0.05);
+        // the pin on the map answers its row
+        const pn = climb.pins[i], so = f(pn.xy[0]) + " " + f(pn.xy[1]);
+        tl.fromTo(pn.dot, { scale: 1, svgOrigin: so }, { scale: 1.6, duration: 0.18, ease: "power2.out", svgOrigin: so, yoyo: true, repeat: 1, immediateRender: false }, L(t));
+      });
+      tl.set(bars[5].txt, { opacity: 0 }, 0);
+      // the big ×1 steps back while the bars carry the rise (no unsourced middle numbers)
+      tl.to(ladder.card.parts.big, { opacity: 0.3, duration: 0.3 }, L(57.05));
+
+      // ---------- P20: the Venice bar shoots past the others; its tag and the big counter count to ×100+
+      Kit.dim(tl, [map.g], L(62.12), 0.5);
+      const src = document.createElement("div");
+      src.className = ladder.card.parts.small.className;
+      src.textContent = "Estimate · Amy Jordan, 2016";
+      src.style.marginTop = "6px";
+      src.style.color = C.red;
+      ladder.card.body.appendChild(src);
+      tl.fromTo(src, { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, L(62.6));
+      tl.to(ladder.rows.slice(0, 5).map((r) => r.el), { opacity: 0.4, duration: 0.3 }, L(65.6));
+      tl.to(ladder.rows[5].el, { opacity: 1, duration: 0.2 }, L(65.6));
+      tl.fromTo(bars[5].bar, { scaleX: BARS[5] / BARMAX }, { scaleX: 1, duration: 0.7, ease: "power3.in", immediateRender: false }, L(65.6));
+      tl.fromTo(bars[5].txt, { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, L(66.25));
+      tl.to(ladder.card.parts.big, { opacity: 1, duration: 0.2 }, L(65.6));
+      ladder.counter.tween(tl, L(65.7), 0.6, "power2.in", 100, 1);
+      tl.fromTo(ladder.card.parts.big, { color: C.ink }, { color: C.red, duration: 0.3, immediateRender: false }, L(66.25));
+
+      // the coffee cup: $2 swells to $200+
+      const CXc = 780, CYc = 740;
+      const cupOuter = S("g", {}, st.top), cup = S("g", { filter: F("lift") }, cupOuter);
+      S("ellipse", { cx: 0, cy: 118, rx: 150, ry: 26, fill: P(C.sand), filter: F("piece") }, cup);
+      S("path", { d: "M78,-10 C150,-14 150,80 66,78", stroke: C.ivory, "stroke-width": 20, fill: "none", "stroke-linecap": "round", filter: F("piece") }, cup);
+      S("path", { d: "M-100,-40 L100,-40 C96,40 70,104 0,108 C-70,104 -96,40 -100,-40Z", fill: P(C.ivory), filter: F("piece") }, cup);
+      S("path", { d: "M-96,-6 C-30,4 30,4 96,-6 L92,14 C30,24 -30,24 -92,14Z", fill: P(C.red) }, cup);
+      S("ellipse", { cx: 0, cy: -40, rx: 100, ry: 18, fill: P(C.brown) }, cup);
+      S("ellipse", { cx: 0, cy: -38, rx: 84, ry: 12, fill: P(C.darkBrown) }, cup);
+      S("path", { d: "M-30,-70 C-44,-96 -16,-110 -30,-140 M10,-74 C-4,-100 24,-114 10,-146 M46,-68 C34,-92 58,-104 46,-130", stroke: C.ink2, "stroke-width": 4, fill: "none", "stroke-linecap": "round", opacity: 0.45 }, cup);
+      const cs = { s: 0.8 };
+      const setCup = () => cupOuter.setAttribute("transform", `translate(${CXc},${CYc + 118}) scale(${cs.s.toFixed(3)}) translate(0,-118)`);
+      setCup();
+      const cupWrap = S("g", {}, st.top);
+      cupWrap.appendChild(cupOuter);
+      const cupLab = S("text", { x: CXc, y: CYc + 220, "text-anchor": "middle", "font-family": "Newsreader", "font-weight": 700, "font-size": 88, fill: C.blue }, cupWrap);
+      cupLab.textContent = "$2";
+      tl.fromTo(cup, { opacity: 0, y: 40, rotation: 3, svgOrigin: "0 0" }, { opacity: 1, y: 0, rotation: 0, duration: 0.55, ease: "back.out(1.2)", svgOrigin: "0 0" }, L(68.4));
+      tl.fromTo(cupLab, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, L(69.0));
+      const cv = { v: 2 };
+      tl.fromTo(cv, { v: 2 }, { v: 200, duration: 0.5, ease: "power2.in", onUpdate: () => { cupLab.textContent = cv.v >= 199.5 ? "$200+" : "$" + Math.round(cv.v); }, immediateRender: false }, L(71.0));
+      tl.fromTo(cs, { s: 0.8 }, { s: 1.08, duration: 0.8, ease: "power2.out", onUpdate: setCup, immediateRender: false }, L(71.0));
+      tl.fromTo(cupLab, { fill: C.blue }, { fill: C.red, duration: 0.3, immediateRender: false }, L(71.5));
+
+      // P21: the whole climb lifts off; one dotted line straight from Banda around Africa to Europe
+      Kit.exit(tl, L(73.23), [ladder.el, cupWrap, climb, legs, title.el], { style: "lift", stagger: 0.015 });
+      Kit.dim(tl, [map.g], L(73.3), 1, 0.5);
+      // v6 (owner note 2b-5): the line now runs Europe -> Banda and a v6ship sails it on "sailed" (see the warp pre below)
+      const cape = Kit.route(st.svg, map, [PL.banda, [125, -9.6], [116, -11.2], [104, -10.5], [82, -20], [55, -33], [32, -37], [18, -36.2], [11, -28], [7, -12], [4, -2], [-8, 2.5], [-17, 9], [-20, 18], [-15, 30], [-11.5, 38], [-9.5, 44], [-5, 47.6]].reverse(),
+        { color: "red", width: 5, dash: "dotted", greatCircle: false, smooth: true });
+      const v6shipG = S("g", { opacity: 0 }, st.svg);
+      const v6ship = Kit.vehicle(v6shipG, "eastIndiaman", { x: 0, y: 0, scale: 0.42 });
+      const richG = S("g", { opacity: 0, "data-layout-allow-overlap": "" }, st.svg);
+      const cGlow = S("circle", { cx: bxy[0] + 76, cy: bxy[1] - 84, r: 90, fill: "#E8B04A", opacity: 0.45 }, richG);
+      cGlow.style.filter = "blur(18px)";
+      const richCoins = [[50, -50, 0.42, "poundCoin"], [104, -66, 0.42, "guilderCoin"], [76, -106, 0.44, "poundCoin"], [124, -118, 0.38, "guilderCoin"], [30, -96, 0.36, "guilderCoin"]]
+        .map(([dx, dy, sc, k]) => { const g = S("g", { opacity: 0, "data-layout-allow-overlap": "" }, richG); Kit.cutout(g, k, { x: bxy[0] + dx, y: bxy[1] + dy, scale: sc }); return g; });
+      const richLab = Kit.label(st.svg, [bxy[0] + 78, bxy[1] - 180], "Rich", { font: "serif", weight: 700, size: 48, anchor: "middle", color: "red", haloColor: "sea" });
+      const pB = Kit.pin(map, PL.banda, "Banda", { pos: "b" });
+      pB.in(tl, L(73.6));
+      const eu = map.project([-5, 47.6]);
+      const euLab = Kit.label(st.svg, [eu[0] + 20, eu[1] + 34], "Europe", { size: 22, haloColor: "sea" });
+      euLab.in(tl, L(75.8));
+      const qp = map.project([66, -27.2]);
+      const q = Kit.label(st.top, [qp[0], qp[1] - 18], "?", { font: "serif", size: 120, anchor: "middle", color: "red", halo: true, haloColor: "sea", weight: 700 });
+      tl.fromTo(q.el, { opacity: 0, scale: 0.4, svgOrigin: `${f(qp[0])} ${f(qp[1] - 50)}` }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2)", svgOrigin: `${f(qp[0])} ${f(qp[1] - 50)}` }, L(75.9));
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      // ---------- v6 chapter card. Outer (v5 scene-local) times from the narration's energy: "Chapter" 0.33,
+      // "route" 1.32, line ends 1.65, "Bandanese" 2.40.
+      const cover = st.el.querySelector(".kit-bg").cloneNode(true);
+      st.el.insertBefore(cover, st.el.querySelector(".kit-vignette"));
+      const head = Kit.title(st, "Chapter 2", { align: "center", y: 300, size: 132 });
+      cover.appendChild(head.el);
+      const cvs = S("svg", { class: "kit-svg", viewBox: "0 0 1920 1080", width: 1920, height: 1080 }, cover);
+      const RX = 960, RY = 640;
+      const glow = S("circle", { cx: RX, cy: RY, r: 150, fill: "#E8B04A", opacity: 0 }, cvs);
+      glow.style.filter = "blur(30px)";
+      const rG = S("g", {}, cvs);
+      const clip = S("clipPath", { id: "c2r-wake" }, S("defs", {}, cvs));
+      const wr = S("rect", { x: RX - 190, y: RY - 120, width: 0, height: 240 }, clip);
+      S("path", { d: `M${RX - 180},${RY + 52} C${RX - 110},${RY + 30} ${RX - 50},${RY + 70} ${RX + 20},${RY + 46} C${RX + 80},${RY + 28} ${RX + 130},${RY + 40} ${RX + 180},${RY + 22}`,
+        stroke: C.red, "stroke-width": 7, "stroke-dasharray": "14 11", fill: "none", "stroke-linecap": "round", "clip-path": "url(#c2r-wake)" }, rG);
+      const boatG = S("g", {}, rG);
+      Kit.vehicle(boatG, "dhow", { x: RX + 6, y: RY + 30, scale: 1.05 });
+      const rLab = Kit.label(cvs, [RX, RY + 168], "The Route", { font: "serif", weight: 700, size: 54, anchor: "middle", color: "red", halo: false });
+      const chipEl = st.el.querySelector(".kit-chip");
+      window.__timelines["c2-route"] = C2.warp(tl, T0, LEN, (o) => {
+        head.in(o, 0.28);
+        Kit.setReason(o, 0.33, 1);
+        o.fromTo(rG, { opacity: 0, scale: 0.6, svgOrigin: RX + " " + RY }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.5)", svgOrigin: RX + " " + RY, immediateRender: true }, 1.26);
+        o.fromTo(wr, { attr: { width: 0 } }, { attr: { width: 380 }, duration: 0.55, ease: "power2.out", immediateRender: true }, 1.30);
+        o.to(rG, { scale: 1.07, duration: 0.9, ease: "sine.inOut", svgOrigin: RX + " " + RY }, 1.76);
+        o.fromTo(boatG, { y: 0 }, { y: -5, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: 1, immediateRender: true }, 1.40);
+        o.fromTo(glow, { opacity: 0, attr: { r: 140 } }, { opacity: 0.36, attr: { r: 170 }, duration: 0.3, ease: "sine.inOut", immediateRender: true }, 1.32);
+        o.to(glow, { opacity: 0.2, attr: { r: 150 }, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 1 }, 1.62);
+        o.fromTo(rLab.el, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out", immediateRender: true }, 1.36);
+        o.to(cover, { opacity: 0, duration: 0.45, ease: "power1.inOut" }, 1.95);
+        o.set(cover, { display: "none" }, 2.42);
+        if (chipEl) o.fromTo(chipEl, { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power1.inOut", immediateRender: true }, 1.95);
+        // v6 (owner note 2b-5). Outer times from the narration's energy: "sailed" 32.84, "to Banda" 33.65-34.06, "rich" 34.75.
+        o.to(v6shipG, { opacity: 1, duration: 0.2, ease: "none" }, 32.80);
+        Kit.ride(v6ship, cape, o, 32.84, 1.35, "power1.inOut", { orient: "flip", maxTilt: 6 });
+        o.to(v6shipG, { opacity: 0, duration: 0.3, ease: "power1.in" }, 34.35);
+        o.set(richG, { opacity: 1 }, 34.70);
+        o.fromTo(cGlow, { opacity: 0, attr: { r: 50 } }, { opacity: 0.45, attr: { r: 100 }, duration: 0.35, ease: "sine.out", immediateRender: true }, 34.70);
+        o.to(cGlow, { opacity: 0.25, attr: { r: 88 }, duration: 0.35, ease: "sine.inOut", yoyo: true, repeat: 3 }, 35.05);
+        richCoins.forEach((g, i) => o.fromTo(g, { opacity: 0, y: -26 }, { opacity: 1, y: 0, duration: 0.24, ease: "back.out(2)", immediateRender: true }, 34.72 + i * 0.06));
+        o.fromTo(richLab.el, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out", immediateRender: true }, 34.80);
+      });
+    })();
+  </script>
+</template>

@@ -1,0 +1,83 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c6-globe" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c6/r5.js"></script>
+  <script src="assets/c6/c1.js"></script>
+  <script>
+    (function () {
+      // 6a opener, local 0.0–6.7 s (reuses v3 c1 1a-6/1a-7, reversed): cream world map, 1626, THE TREATY.
+      // From the Banda Sea a dotted line runs west to the Hudson (≈ 15,000 km); an amber pin; Manhattan lifts off.
+      // Frame 0 is a still map with the ring on the Banda Sea (hard cut from c5).
+      const root = document.querySelector('[data-composition-id="c6-globe"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", active: 3, date: "1626" });
+      const S = C1.S, C = Kit.C, P = Kit.places;
+      const map = Kit.flatMap(st.svg, { projection: "equirect", fitBounds: [[-168, -56], [178, 78]], land: "110m", graticuleStep: 20 });
+      const pr = map.project;
+      const mhXY = pr(P.manhattan), runXY = pr(P.run);
+
+      // the Banda Sea, ringed from frame 0
+      S("circle", { cx: runXY[0], cy: runXY[1], r: 26, fill: "none", stroke: C.gold, "stroke-width": 3, "stroke-dasharray": "7 6" }, map.gPins);
+      Kit.label(st.top, [runXY[0], runXY[1] + 58], "BANDA", { anchor: "middle", size: 24, haloColor: "bg", color: "ink" });
+
+      // 2.6 "On the other side of the world": the dotted line runs west to the Hudson; the counter climbs
+      const road = Kit.route(st.svg, map, [P.run, [112, -9], [92, -10], [62, -24], [28, -38], [5, -14], [-14, 12], [-45, 33], P.manhattan], { color: "gold", width: 4, dash: "dotted", greatCircle: false, smooth: true, glow: true });
+      road.drawOn(tl, 2.6, 2.3, "power2.inOut");
+      Kit.chip(st, "Route illustrative · distance approximate", {}).in(tl, 2.7);
+      const km = Kit.card(st, { x: 700, y: 780, w: 520, eyebrow: "Banda → Manhattan", big: "≈ 0 km", bigSize: 74 });
+      km.in(tl, 2.8, "place");
+      Kit.counter(km.parts.big, 0, 15000, { format: (v) => "≈ " + Kit.fmtInt(Math.round(v / 100) * 100) + " km", tl, at: 3.2, dur: 1.5, ease: "power2.inOut" });
+
+      // 5.0 "in Manhattan": an amber pin on the mouth of the Hudson; Manhattan lifts off the map
+      const mhPin = Kit.pin(map, P.manhattan, null, { color: "gold" });
+      mhPin.in(tl, 4.95);
+      const tgt = [mhXY[0] - 190, mhXY[1] + 300];
+      const lead = S("path", { d: "M" + mhXY[0] + "," + (mhXY[1] + 12) + " C" + (mhXY[0] - 10) + "," + (mhXY[1] + 90) + " " + (tgt[0] + 40) + "," + (tgt[1] - 170) + " " + (tgt[0] + 20) + "," + (tgt[1] - 120), fill: "none", stroke: C.gold, "stroke-width": 2.5, "stroke-dasharray": "3 6", "stroke-linecap": "round" }, st.top);
+      C1.drawLine(tl, lead, 5.1, 0.35);
+      const mh = Kit.cutout(st, "manhattanIsland", { x: mhXY[0], y: mhXY[1], scale: 0.1 });
+      tl.fromTo(mh.body, { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: true }, 5.15);
+      C1.move(tl, mh, 5.15, 0.75, { x: tgt[0], y: tgt[1], s: 1.05, r: -3 }, "back.out(1.3)");
+      C1.move(tl, mh, 5.9, 0.5, { r: 0 }, "power2.out");
+      const mhL = Kit.label(st.top, [tgt[0], tgt[1] + 150], "MANHATTAN", { anchor: "middle", size: 26, haloColor: "bg", color: "ink" });
+      mhL.in(tl, 5.35);
+      tl.to({}, { duration: 0.01 }, 6.69);
+      R5.retime(tl, 0); // round 5: onto the one-take voice (v4 data-start 0)
+      // ---------- v6 chapter card (owner note 6a-1), built like chapters 1-4. v5 times from the narration's energy:
+      // "Chapter five" 1.47-1.92, "the treaty" 2.66-2.97, "On the other side" 4.29.
+      const NS = "http://www.w3.org/2000/svg";
+      const SV = (tag, at, par) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); if (par) par.appendChild(e); return e; };
+      const cover = st.el.querySelector(".kit-bg").cloneNode(true);
+      st.el.insertBefore(cover, st.el.querySelector(".kit-vignette"));
+      const head = Kit.title(st, "Chapter 5", { align: "center", y: 300, size: 132 });
+      cover.appendChild(head.el);
+      const cvs = SV("svg", { class: "kit-svg", viewBox: "0 0 1920 1080", width: 1920, height: 1080 }, cover);
+      const RX = 960, RY = 640;
+      const glow = SV("circle", { cx: RX, cy: RY, r: 210, fill: "#E8B04A", opacity: 0 }, cvs);
+      glow.style.filter = "blur(30px)";
+      const iG = SV("g", {}, cvs);
+      Kit.cutout(iG, "treatyScroll", { x: RX, y: RY, size: 300 });
+      const iLab = Kit.label(cvs, [RX, RY + 228], "The Treaty", { font: "serif", weight: 700, size: 54, anchor: "middle", color: "red", halo: false });
+      head.in(tl, 1.40);
+      Kit.setReason(tl, 1.47, 4);
+      tl.fromTo(iG, { opacity: 0, scale: 0.6, svgOrigin: RX + " " + RY }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.5)", svgOrigin: RX + " " + RY, immediateRender: true }, 2.66);
+      tl.to(iG, { scale: 1.07, duration: 0.9, ease: "sine.inOut", svgOrigin: RX + " " + RY }, 3.16);
+      tl.fromTo(glow, { opacity: 0, attr: { r: 190 } }, { opacity: 0.36, attr: { r: 235 }, duration: 0.3, ease: "sine.inOut", immediateRender: true }, 2.72);
+      tl.to(glow, { opacity: 0.2, attr: { r: 210 }, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 1 }, 3.02);
+      tl.fromTo(iLab.el, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out", immediateRender: true }, 2.78);
+      tl.to(cover, { opacity: 0, duration: 0.45, ease: "power1.inOut" }, 3.62);
+      tl.set(cover, { display: "none" }, 4.08);
+      window.__timelines["c6-globe"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #192733; }
+      #root { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- ep-001 round 5, chapter c5 (5a + 5b): 3440 frames = (3440 - 0.5) / 30 s -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="114.6500" data-width="1920" data-height="1080">
+      <div id="coen" data-composition-id="coen" data-composition-src="compositions/coen.html"
+        data-start="0.000" data-duration="18.380" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="fleet" data-composition-id="fleet" data-composition-src="compositions/fleet.html"
+        data-start="17.100" data-duration="14.200" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 2"></div>
+      <div id="banda" data-composition-id="banda" data-composition-src="compositions/banda.html"
+        data-start="30.350" data-duration="13.120" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 3"></div>
+      <div id="people" data-composition-id="people" data-composition-src="compositions/people.html"
+        data-start="42.241" data-duration="27.143" data-track-index="4" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 4"></div>
+      <div id="run" data-composition-id="run" data-composition-src="compositions/run.html"
+        data-start="68.741" data-duration="45.909" data-track-index="5" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5"></div>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

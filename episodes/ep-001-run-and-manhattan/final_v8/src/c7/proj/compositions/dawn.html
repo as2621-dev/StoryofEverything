@@ -1,0 +1,106 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+    .c7-chip { position: absolute; padding: 5px 9px 4px; font-family: "IBM Plex Mono", monospace; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; color: #4A4234; text-transform: uppercase; white-space: nowrap; }
+    .c7-chip-sheet { position: absolute; inset: 0; }
+    .c7-chip-text { position: relative; }
+    .c7-note { position: absolute; padding: 10px 16px 9px; font-family: "IBM Plex Mono", monospace; font-size: 20px; font-weight: 600; letter-spacing: 0.12em; color: #242018; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="dawn" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c7/c7.js"></script>
+  <script>
+    (function () {
+      // 7a part 3 (chapter 26.25–35.7, v5 voice): c. 1800, the wars with France: sailors climb to Fort Belgica at dawn, the VOC flag comes down, the British flag rises;
+      // they dig up the nutmeg seedlings, pack them in soil and load them on a ship.
+      const T0 = 26.25, at = (t) => t - T0, LEN = 9.45;
+      const root = document.querySelector('[data-composition-id="dawn"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", date: "c. 1800", active: -1, disclaimer: "Banda Neira · schematic" });
+      st.fadeIn(tl, 0, 0.5);
+      const S = C7.S, PF = (c) => Kit.paperFill(st.svg, c), CUT = Kit.filter(st.svg, "cut");
+
+      // dawn glow + sun (behind the hill)
+      const glow = document.createElement("div");
+      glow.style.cssText = "position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 60% 70% at 82% 40%, rgba(242,186,93,0.55) 0%, rgba(242,186,93,0.18) 45%, rgba(242,186,93,0) 75%);mix-blend-mode:multiply;";
+      st.el.insertBefore(glow, st.svg);
+      const sun = C7.obj(st.svg, C7.P.sun(), { x: 1560, y: 430, size: 230 });
+      tl.fromTo(sun.body, { y: 420, opacity: 0 }, { y: 0, opacity: 1, duration: 3.2, ease: "power2.out" }, at(26.4));
+      tl.fromTo(glow, { opacity: 0 }, { opacity: 1, duration: 3.2, ease: "power1.inOut" }, at(26.4));
+
+      // the hill of Banda Neira and the sea (side view)
+      const PEAK = [1250, 540], slopeY = (x) => x <= PEAK[0] ? 885 - (x - 520) * (885 - PEAK[1]) / (PEAK[0] - 520) : PEAK[1] + (x - PEAK[0]) * (885 - PEAK[1]) / (1980 - PEAK[0]);
+      S("path", { d: "M440,900 C620,840 900,660 1120,560 C1200,525 1300,522 1380,560 C1600,660 1820,800 1990,860 L1990,1000 L440,1000Z", fill: PF("#9DB07E"), filter: CUT }, st.svg);
+      S("path", { d: "M1120,600 C1210,560 1300,560 1370,596 C1300,580 1200,582 1120,600Z", fill: PF("#B9C493") }, st.svg);
+      S("path", { d: "M-20,882 C300,872 700,890 1000,884 C1400,876 1700,892 1940,880 L1940,1100 L-20,1100Z", fill: PF(Kit.C.sea), filter: CUT }, st.svg);
+      S("path", { d: "M-20,930 C400,922 900,936 1940,926", fill: "none", stroke: "#E9EEEA", "stroke-width": 2, opacity: 0.6 }, st.svg);
+
+      // Fort Belgica on the hilltop: the pentagon seen from an angle
+      const fg = S("g", { transform: `translate(${PEAK[0]},${PEAK[1] - 6}) scale(1.15,0.5)` }, st.top);
+      C7.obj(fg, C7.P.belgica().map((p) => Object.assign({}, p, { fill: p.fill === "#CDBF9C" ? "#CDBF9C" : "#7E7562" })), { x: 0, y: 34, size: 200 });
+      C7.obj(fg, C7.P.belgica(), { x: 0, y: 0, size: 200 });
+      Kit.label(st.top, [PEAK[0], PEAK[1] + 110], "Fort Belgica", { size: 22, anchor: "middle", halo: false }).in(tl, at(26.7));
+
+      // flagpole: the VOC flag comes down, the British flag goes up (lands on "1800")
+      const POLE = 190, px = PEAK[0], py = PEAK[1] - 10;
+      S("rect", { x: px - 3, y: py - POLE, width: 5, height: POLE, fill: "#5A3E28", filter: Kit.filter(st.top, "pinlift") }, st.top);
+      S("circle", { cx: px - 0.5, cy: py - POLE - 3, r: 6, fill: Kit.C.gold }, st.top);
+      const wD = S("g", null, st.top), wB = S("g", null, st.top);
+      Kit.flag(wD, "voc", { x: px + 2, y: py - POLE, w: 130, pole: 0 });
+      Kit.flag(wB, "union1606", { x: px + 2, y: py - POLE, w: 140, pole: 0 });
+      tl.to(wD, { y: POLE * 0.6, duration: 0.55, ease: "power2.in" }, at(28.1));
+      tl.to(wD, { opacity: 0, duration: 0.2 }, at(28.5));
+      tl.fromTo(wB, { y: POLE * 0.6, opacity: 0 }, { y: 0, opacity: 1, duration: 0.75, ease: "power2.out" }, at(28.6));
+
+      // card: the wars with France (lands on "wars")
+      const card = Kit.card(st, { x: 80, y: 190, w: 470, eyebrow: "c. 1800", big: "THE WARS WITH *FRANCE*", bigSize: 44 });
+      card.in(tl, at(27.4), "place");
+
+      // a line of British sailors climbs from the shore to the fort
+      const sailors = [0, 1, 2, 3].map((k) => {
+        const x0 = 600 + k * 74, x1 = x0 + 300, y0 = slopeY(x0), y1 = slopeY(x1), sc = 0.5;
+        const f = Kit.figure(st, "sailor", { x: x0, y: y0 - 100 * sc, scale: sc, flagOnTop: k % 2 ? null : "union1606" });
+        f.place(tl, at(26.55 + k * 0.1), { from: "bottom", dist: 30 });
+        f.walk(tl, at(26.9 + k * 0.08), 1.7, { dx: x1 - x0, dy: y1 - y0 });
+        return f;
+      });
+      Kit.exit(tl, at(29.95), sailors.concat([card.el]), { style: "lift", stagger: 0.05 });
+
+      // the nutmeg trees on the far slope; a ship waits offshore
+      const TX = [1450, 1580, 1710];
+      const trees = TX.map((x, i) => { const o = C7.obj(st.top, C7.P.tree(), { x, y: slopeY(x) - 96 * 0.6 + 6, size: 120 }); return o; });
+      const ship = Kit.vehicle(st.top, "englishShip", { scale: 0.62, x: 1800, y: 900 });
+      ship.setPose(1790, 902, 0, -1);
+      Kit.flag(ship.wob, "union1606", { x: -106, y: -104, w: 62, pole: 0.95 });
+
+      // "They dug up seedlings": kneeling sailors at the trees, the trees lift away, potted seedlings appear
+      const diggers = TX.map((x, i) => Kit.figure(st, "sailor", { pose: "kneel", x: x - 58, y: slopeY(x - 58) - 100 * 0.42 + 4, scale: 0.42 }));
+      diggers.forEach((f, i) => f.place(tl, at(31.0 + i * 0.08), { from: "bottom", dist: 24 }));
+      Kit.exit(tl, at(32.85), trees, { style: "lift", stagger: 0.08 });
+      const pots = TX.map((x, i) => {
+        const p = C7.obj(st.top, C7.P.pot(), { x: x + 6, y: slopeY(x) - 34, size: 90 });
+        tl.fromTo(p.body, { opacity: 0, scale: 0.3, svgOrigin: "0 40" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.6)", svgOrigin: "0 40" }, at(33.65 + i * 0.1));
+        return p;
+      });
+      const pl = Kit.label(st.top, [1040, 990], "Seedlings · packed in soil", { size: 22, haloColor: "sea" });
+      pl.in(tl, at(33.7));
+      tl.fromTo(pots.map((p) => p.wob), { y: -2 }, { y: 4, duration: 0.18, ease: "power1.inOut", yoyo: true, repeat: 1, stagger: 0.06 }, at(34.6));
+      Kit.exit(tl, at(34.75), diggers, { style: "lift", stagger: 0.05 });
+      // loaded aboard
+      pots.forEach((p, i) => tl.to(p.wob, { x: (1745 + i * 34 - p.x) / p.scale, y: (868 - p.y) / p.scale, duration: 0.45, ease: "power2.inOut" }, at(34.75 + i * 0.06)));
+
+      Kit.waveFlags(tl, 0, LEN);
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["dawn"] = tl;
+    })();
+  </script>
+</template>

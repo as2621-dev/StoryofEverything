@@ -1,0 +1,142 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+    .c8-adj { margin-top: 14px; padding-top: 12px; border-top: 2px solid rgba(36, 32, 24, 0.18); font-family: "IBM Plex Mono", monospace; font-size: 22px; font-weight: 600; letter-spacing: 0.08em; color: #C03F27; line-height: 1.35; }
+    .c8-adj b { font-family: "Newsreader", serif; font-size: 40px; font-weight: 700; letter-spacing: 0; }
+    .c8-day { position: absolute; width: 58px; height: 58px; }
+    .c8-day-t { position: relative; text-align: center; line-height: 58px; font-family: "IBM Plex Mono", monospace; font-size: 20px; font-weight: 600; }
+  </style>
+  <div id="root" data-composition-id="price" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c8/c8.js"></script>
+  <script>
+    (function () {
+      // 7b, chapter 0–29.8 s (round 4) (host at 0, so scene time = chapter time). The price in 1626 and today on the kitchen
+      // table (cream), then what the seed cost, big and clear (navy): Courthope falls, Run's tree falls, 15 → 1.
+      const LEN = 30.84, R = (t) => +C8.v5(t).toFixed(3); // round 5: v4 times through the time map
+      const root = document.querySelector('[data-composition-id="price"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", date: "Today", active: -1 });
+      const S = C8.S;
+
+      // ---------------- the kitchen table
+      // round 5, "Now, back to the kitchen.": 1a's table rises in the opening silence (0.15), then 1a's mug of eggnog
+      // ("Now", 0.8) and grater ("back", 1.1) slide back in; they lift off on "In" (2.1) before the 1626 card lands.
+      const K = C8.kitchen1a(st), table = K.table;
+      tl.fromTo(K.tableA, { y: 420 }, { y: 0, duration: 0.6, ease: "power3.out" }, 0.1);
+      Kit.place(tl, K.mug, 0.8, { from: "left", dist: 80, rot: -3, dur: 0.5 });
+      Kit.place(tl, K.grater, 1.1, { from: "right", dist: 80, rot: 4, dur: 0.5 });
+      Kit.exit(tl, 2.1, [K.mug.body, K.grater.body], { style: "lift", stagger: 0.05 });
+
+      const lab = Kit.figure(st, "sailor", { x: 230, y: 780, scale: 1.25 });
+      lab.place(tl, R(0.3), { from: "left" });
+      const labL = Kit.label(st.top, [230, 952], "Stand-in: a labourer", { anchor: "middle", size: 18, halo: false, color: "ink" });
+      labL.in(tl, R(0.9));
+
+      // left card: 1626 (on "1626"), with the inflation line added in red (on "By one inflation estimate")
+      const then = Kit.card(st, { x: 420, y: 140, w: 660, eyebrow: "1626 · Amsterdam · one kilo", big: "≈ <em class=\"kit-accent\">4 guilders</em>", bigSize: 66, small: "≈ a labourer's week of pay", seed: 4 });
+      then.in(tl, 2.75, "place"); // round 5: on "1626" (2.8)
+      // "four guilders" (3.3), "nearly a week's pay" (5.3) write on as they are spoken
+      tl.fromTo(then.parts.big, { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.5, ease: "power1.inOut" }, R(3.3));
+      tl.fromTo(then.parts.small, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out" }, R(5.3));
+      const adj = document.createElement("div"); adj.className = "c8-adj";
+      adj.innerHTML = "<b>≈ $75 today</b><br>INFLATION-ADJUSTED · ROUGH ESTIMATE";
+      then.body.appendChild(adj);
+      tl.fromTo(adj, { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.6, ease: "power1.inOut" }, R(7.9));
+
+      // a week of days filling in on "a week's pay"
+      const days = ["M", "T", "W", "T", "F", "S", "S"].map((d, i) => {
+        const el = document.createElement("div"); el.className = "c8-day"; el.style.left = (440 + i * 70) + "px"; el.style.top = "560px";
+        const sh = document.createElement("div"); sh.className = "kit-sheet"; sh.style.backgroundColor = "#EFE9D9"; sh.style.backgroundImage = "url(" + Kit.texture("fibre") + ")"; sh.style.filter = Kit.filter(st.svg, "piece"); el.appendChild(sh);
+        const tx = document.createElement("div"); tx.className = "c8-day-t"; tx.textContent = d; tx.style.color = "#242018"; el.appendChild(tx);
+        st.layer.appendChild(el);
+        tl.fromTo(el, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.25, ease: "power2.out" }, R(6.1 + i * 0.05));
+        tl.fromTo(sh, { backgroundColor: "#EFE9D9" }, { backgroundColor: "#C03F27", duration: 0.2, ease: "power1.out", immediateRender: false }, R(6.6 + i * 0.06));
+        tl.fromTo(tx, { color: "#242018" }, { color: "#F4EFE2", duration: 0.2, ease: "power1.out", immediateRender: false }, R(6.6 + i * 0.06));
+        return el;
+      });
+
+      // a kilo bag of nutmeg on the table ("a kilo of nutmeg")
+      const bag = C8.obj(st.top, C8.P.bag({ kind: "nutmeg" }), { x: 1700, y: 830, size: 220 });
+      bag.place(tl, R(1.7), { from: "top", dist: 40 });
+
+      // right card: today, to the farmer (on "Today, the farmer")
+      const now = Kit.card(st, { x: 1200, y: 140, w: 600, eyebrow: "Today · to the farmer", big: "≈ <em class=\"kit-accent\">$6</em> a kilo", bigSize: 66, small: "Indonesia, farm gate", seed: 9 });
+      now.in(tl, R(11.9), "place");
+
+      // the paper bar pair: $75 (on "$75") vs $6 (on "six")
+      const barA = Kit.bar(st, [{ label: "1626, in today's $", value: 75, text: "≈ $75", color: "red" }], { x: 470, y: 730, w: 1000, max: 75, labelWidth: 270, barHeight: 44 });
+      const barB = Kit.bar(st, [{ label: "Farmer, today", value: 6, text: "≈ $6", color: "blue" }], { x: 470, y: 800, w: 1000, max: 75, labelWidth: 270, barHeight: 44 });
+      barA.grow(tl, R(10.45)); barB.grow(tl, R(15.15));
+
+      const chip = Kit.chip(st, "Sources: de Zwart · Allen (1626) · CBI 2023 (farm gate)");
+      chip.in(tl, R(1.0));
+
+      // ---------------- 17.04 "The fight for": the kitchen lifts off; navy
+      Kit.exit(tl, R(17.0), [then.el, now.el, labL.el, lab, bag, barA.el, barB.el].concat(days), { style: "lift", stagger: 0.025 });
+      tl.to([table, chip.el], { opacity: 0, duration: 0.45, ease: "power1.inOut" }, R(17.05));
+      Kit.themeFlip(tl, R(17.15), { to: "navy" });
+      Kit.setDate(tl, R(17.3), "1620–1621");
+
+      const GY = 770;
+      // Courthope: a large englishman as a solid ink-black silhouette with a paper rim (no portrait survives)
+      const CS = 2.4;
+      const cour = Kit.figure(st, "englishman", { x: 860, y: GY - 100 * CS, scale: CS });
+      const fid = "c8-sil";
+      const fl = S("filter", { id: fid, x: "-20%", y: "-20%", width: "140%", height: "140%", "color-interpolation-filters": "sRGB" }, st.svg.querySelector("defs") || S("defs", null, st.svg));
+      S("feMorphology", { in: "SourceAlpha", operator: "dilate", radius: 1.6, result: "d" }, fl);
+      S("feFlood", { "flood-color": "#EFE9D9", "flood-opacity": 0.85, result: "rc" }, fl);
+      S("feComposite", { in: "rc", in2: "d", operator: "in", result: "rim" }, fl);
+      const blk = S("feFlood", { "flood-color": "#100E0B", "flood-opacity": 1, result: "bc" }, fl);
+      S("feComposite", { in: "bc", in2: "SourceAlpha", operator: "in", result: "blk" }, fl);
+      const mg = S("feMerge", null, fl); S("feMergeNode", { in: "rim" }, mg); S("feMergeNode", { in: "SourceGraphic" }, mg); S("feMergeNode", { in: "blk" }, mg);
+      cour.parts.body.setAttribute("filter", "url(#" + fid + ")");
+      // a tall capotain crown over the kit's hat (the owner's Courthope silhouette: capotain, flat collar, doublet)
+      S("path", { d: "M-13,-80 L-10,-113 C-6,-117 6,-117 10,-113 L13,-80Z", fill: "#2E2620" }, cour.parts.head);
+      cour.place(tl, R(17.45), { from: "bottom", dist: 40, rot: 0 });
+      // "Courthope" (18.6): turns red and falls, and stays lying full-length
+      tl.fromTo(blk, { attr: { "flood-opacity": 1 } }, { attr: { "flood-opacity": 0 }, duration: 0.35, ease: "power1.inOut", immediateRender: false }, R(18.6));
+      cour.fall(tl, R(18.6), { dir: "left" });
+      const cL = Kit.label(st.top, [620, GY + 150], "COURTHOPE · 1620", { anchor: "middle", size: 26, haloColor: "bg", weight: 600, tracking: "0.16em", color: "red" });
+      cL.in(tl, R(19.1));
+
+      // Run's nutmeg tree: large, tips over on "Run every tree" (20.9) and lies full-length beside him
+      const TS = 2.25;
+      const tree = Kit.cutout(st, "nutmegTree", { x: 1120, y: GY - 96 * TS, scale: TS });
+      tree.place(tl, R(17.6), { from: "bottom", dist: 40, rot: 0 });
+      tl.fromTo(tree.wob, { rotation: 0, svgOrigin: "0 96" }, { rotation: 92, svgOrigin: "0 96", duration: 0.55, ease: "power2.in", immediateRender: false }, R(20.9));
+      tl.to(tree.wob, { rotation: 88, svgOrigin: "0 96", duration: 0.25, ease: "power2.out" }, R(20.9) + 0.55); // settles straight after the fall (not stretched)
+      tl.fromTo(tree.body, { y: 0 }, { y: -45, duration: 0.3, ease: "power2.out", immediateRender: false }, R(20.9) + 0.5);
+      const tL = Kit.label(st.top, [1340, GY + 150], "RUN · EVERY TREE", { anchor: "middle", size: 26, haloColor: "bg", weight: 600, tracking: "0.16em", color: "red" });
+      tL.in(tl, R(21.5));
+
+      // "fifteen thousand" (25.1): the fifteen-figure row from 5a; at "one thousand" (27.4) fourteen lift off
+      const N = 15, GAP = 80, X0 = 960 - (N - 1) / 2 * GAP, FY = 330, sexes = "mfmmfmffmfmfmfm", figs = [];
+      for (let i = 0; i < N; i++) {
+        const f = Kit.figure(st, "bandanese", { variant: sexes[i] === "f" ? "female" : "male", x: X0 + i * GAP, y: FY, scale: 0.44 });
+        f.place(tl, R(25.0 + i * 0.03), { from: "bottom", dist: 20, rot: 0, seed: 200 + i });
+        figs.push(f);
+      }
+      const KEEP = 7;
+      Kit.exit(tl, R(27.4), figs.filter((f, i) => i !== KEEP), { style: "lift", stagger: 0.02 });
+      const n1 = Kit.label(st.top, [944, FY + 120], "≈ 15,000", { anchor: "end", size: 30, haloColor: "bg", weight: 600, tracking: "0.1em" });
+      const n2 = Kit.label(st.top, [976, FY + 120], "→ ≈ 1,000", { anchor: "start", size: 30, haloColor: "bg", weight: 600, tracking: "0.1em", color: "red" });
+      n1.in(tl, R(25.3)); n2.in(tl, R(27.5));
+
+      // ---------------- 28.85 "Some survivors": everything lifts off
+      Kit.exit(tl, R(28.75), [cour, tree, cL.el, tL.el, figs[KEEP], n1.el, n2.el], { style: "lift", stagger: 0.03 });
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["price"] = tl;
+    })();
+  </script>
+</template>

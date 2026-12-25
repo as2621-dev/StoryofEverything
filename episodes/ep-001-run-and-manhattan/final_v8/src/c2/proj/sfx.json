@@ -1,0 +1,301 @@
+[
+ {
+  "t": 1.96,
+  "sfx": "ui_click_soft",
+  "gain_db": -6,
+  "note": "v6 (owner note 2a-1): nutmeg seed pops in on 'the seed'"
+ },
+ {
+  "t": 3.43,
+  "sfx": "paper_rustle",
+  "gain_db": -6,
+  "note": "v8: the Moluccas turn gold"
+ },
+ {
+  "t": 5.99,
+  "sfx": "ui_pop",
+  "gain_db": -6,
+  "note": "THE MOLUCCAS label"
+ },
+ {
+  "t": 9.27,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "clove drops in"
+ },
+ {
+  "t": 11.25,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "v8: nutmeg slides in, after the Banda Islands turn red"
+ },
+ {
+  "t": 11.95,
+  "sfx": "ui_whoosh",
+  "gain_db": -3,
+  "note": "camera pushes into Banda"
+ },
+ {
+  "t": 13.58,
+  "sfx": "waves",
+  "dur": 3.9,
+  "gain_db": -11,
+  "note": "v6 (owner note 2a-2): soft surf under 'a handful of small volcanic islands'"
+ },
+ {
+  "t": 13.62,
+  "sfx": "gulls",
+  "dur": 2.2,
+  "gain_db": -17,
+  "note": "v6 (owner note 2a-2): distant gulls as the islands settle"
+ },
+ {
+  "t": 14.38,
+  "sfx": "thud",
+  "gain_db": -9,
+  "note": "v6 (owner note 2a-2): low rumble on 'volcanic' (Gunung Api)"
+ },
+ {
+  "t": 16.2,
+  "sfx": "ui_click_soft",
+  "gain_db": -5,
+  "note": "v6 (owner note 2a-2): Run outlined on 'Run'"
+ },
+ {
+  "t": 16.9,
+  "sfx": "ui_click_soft",
+  "gain_db": -8,
+  "note": "v6 (owner note 2a-2): WESTERN END label"
+ },
+ {
+  "t": 18.61,
+  "sfx": "paper_rustle",
+  "gain_db": -3,
+  "note": "nutmeg tree grows on Run"
+ },
+ {
+  "t": 19.23,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "branch with fruit placed"
+ },
+ {
+  "t": 20.15,
+  "sfx": "paper_rustle",
+  "gain_db": -4,
+  "note": "fruit opens like a flower"
+ },
+ {
+  "t": 21.96,
+  "sfx": "quill",
+  "gain_db": -5,
+  "note": "mace strands draw on"
+ },
+ {
+  "t": 24.62,
+  "sfx": "ui_pop",
+  "gain_db": -6,
+  "note": "NUTMEG label"
+ },
+ {
+  "t": 26.25,
+  "sfx": "ui_pop",
+  "gain_db": -6,
+  "note": "MACE label"
+ },
+ {
+  "t": 27.58,
+  "sfx": "ui_whoosh",
+  "gain_db": -3,
+  "note": "tree lifts off, world map"
+ },
+ {
+  "t": 28.22,
+  "sfx": "ui_pop",
+  "gain_db": -5,
+  "note": "Banda glows amber"
+ },
+ {
+  "t": 29.9,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "THE WORLD'S ONLY SOURCE card"
+ },
+ {
+  "t": 32.14,
+  "sfx": "paper_slide",
+  "gain_db": -3,
+  "note": "ground and sapling, tree timeline"
+ },
+ {
+  "t": 32.9,
+  "sfx": "clock_tick",
+  "dur": 4.8,
+  "gain_db": -12,
+  "note": "years ticking as the marker runs 0 to 20"
+ },
+ {
+  "t": 34.98,
+  "sfx": "ui_pop",
+  "gain_db": -4,
+  "note": "first fruit pops on"
+ },
+ {
+  "t": 35.78,
+  "sfx": "ui_pop",
+  "gain_db": -5,
+  "note": "FULL CROP"
+ },
+ {
+  "t": 39.77,
+  "sfx": "ui_click_soft",
+  "gain_db": -6,
+  "note": "v6 (owner note 2b-1): route emblem pops in on 'the route'"
+ },
+ {
+  "t": 40.48,
+  "sfx": "ui_whoosh_cinematic",
+  "gain_db": -3,
+  "note": "map zooms out, chapter two (v6: after the chapter card, owner note 2b-1)"
+ },
+ {
+  "t": 41.15,
+  "sfx": "ui_pop",
+  "gain_db": -5,
+  "note": "nutmeg token and Banda x1 tag"
+ },
+ {
+  "t": 42.34,
+  "sfx": "waves",
+  "dur": 4.3,
+  "gain_db": -8,
+  "note": "praus sail Banda to Malacca"
+ },
+ {
+  "t": 43.8,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "3,000 km card"
+ },
+ {
+  "t": 48.28,
+  "sfx": "ui_click_soft",
+  "gain_db": -4,
+  "note": "CALICUT pin"
+ },
+ {
+  "t": 48.84,
+  "sfx": "ui_click_soft",
+  "gain_db": -4,
+  "note": "ADEN pin"
+ },
+ {
+  "t": 49.66,
+  "sfx": "ui_click_soft",
+  "gain_db": -4,
+  "note": "ALEXANDRIA pin"
+ },
+ {
+  "t": 51.04,
+  "sfx": "ui_click_soft",
+  "gain_db": -4,
+  "note": "VENICE pin"
+ },
+ {
+  "t": 52.02,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "14,400 km card"
+ },
+ {
+  "t": 54.16,
+  "sfx": "quill",
+  "gain_db": -5,
+  "note": "straight dotted line draws"
+ },
+ {
+  "t": 55.66,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "price ladder card"
+ },
+ {
+  "t": 56.2,
+  "sfx": "coins",
+  "gain_db": -6,
+  "note": "Malacca bar"
+ },
+ {
+  "t": 56.85,
+  "sfx": "coins",
+  "gain_db": -6,
+  "note": "Calicut bar"
+ },
+ {
+  "t": 57.7,
+  "sfx": "coins",
+  "gain_db": -6,
+  "note": "Aden bar"
+ },
+ {
+  "t": 58.63,
+  "sfx": "coins",
+  "gain_db": -6,
+  "note": "Alexandria bar"
+ },
+ {
+  "t": 59.41,
+  "sfx": "coins",
+  "gain_db": -6,
+  "note": "Venice bar"
+ },
+ {
+  "t": 61.21,
+  "sfx": "quill",
+  "gain_db": -5,
+  "note": "source line Amy Jordan 2016"
+ },
+ {
+  "t": 64.37,
+  "sfx": "ui_impact_bass_1",
+  "gain_db": -2,
+  "note": "Venice bar shoots past, x100+"
+ },
+ {
+  "t": 66.81,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "coffee cup"
+ },
+ {
+  "t": 69.13,
+  "sfx": "coins",
+  "gain_db": -3,
+  "note": "$2 swells to $200+"
+ },
+ {
+  "t": 70.83,
+  "sfx": "ui_whoosh",
+  "gain_db": -3,
+  "note": "price climb lifts off"
+ },
+ {
+  "t": 71.37,
+  "sfx": "ship_creak",
+  "dur": 1.4,
+  "gain_db": -6,
+  "note": "v6 (owner note 2b-5): ship sails Europe to Banda on 'sailed'"
+ },
+ {
+  "t": 72.94,
+  "sfx": "ui_pop",
+  "gain_db": -4,
+  "note": "question mark"
+ },
+ {
+  "t": 73.26,
+  "sfx": "coins",
+  "gain_db": -4,
+  "note": "v6 (owner note 2b-5): coins and 'Rich' at Banda on 'rich'"
+ }
+]

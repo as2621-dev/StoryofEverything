@@ -1,0 +1,99 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="banda" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c5/c5.js"></script>
+  <script>
+    (function () {
+// 5a, paragraph 45 (27.4-38.6): the Dutch land on Lonthor and Banda Neira; May 1621, the orang kaya killed.
+const { root, tl, T, T5 } = C5.scene("banda", 27.4, 30.35);   // round 5: opens on "In March"
+const LEN = T(38.6);
+const st = C5.stage(root, "Banda Islands · schematic", "1621");
+st.fadeIn(tl, 0, 0.32);
+Kit.setDate(tl, T5(30.6), "March 1621");   // "In March sixteen twenty-one"
+const isl = Kit.islands(st.svg, { center: [129.9, -4.545], scale: 10000, x: 960, y: 600,
+  names: { lonthor: "LONTHOR (BANDA BESAR)" }, labelSide: { neira: "left", lonthor: "below" } });
+const I = isl.islands;
+const KEYS = ["lonthor", "api", "neira", "ai", "run", "nailaka"];
+KEYS.forEach((k, i) => I[k].label.in(tl, T5(30.9) + i * 0.05));
+
+// 27.9 'landed': VOC flags run up across Lonthor; Dutch soldiers march ashore on Lonthor and Banda Neira
+const LP = I.lonthor.pts, lxs = LP.map(p => p[0]);
+const lx0 = Math.min(...lxs), lx1 = Math.max(...lxs), lflags = [], lsold = [];
+const midY = (x) => { const near = LP.filter(p => Math.abs(p[0] - x) < 30).map(p => p[1]); return (Math.min(...near) + Math.max(...near)) / 2; };
+[0.12, 0.38, 0.62, 0.86].forEach((u, i) => {
+  const x = lx0 + (lx1 - lx0) * u, gy = midY(x);
+  const f = Kit.flag(st, "voc", { x: x, y: gy - 78, w: 72, pole: 1.6 });
+  f.place(tl, T(28.0) + i * 0.2, { from: "bottom", dist: 40, rot: 0, seed: 30 + i });
+  lflags.push(f);
+});
+[0.25, 0.5, 0.75].forEach((u, i) => {
+  const x = lx0 + (lx1 - lx0) * u, gy = midY(x);
+  const f = Kit.figure(st, "dutchman", { x: x - 40, y: gy + 60, scale: 0.3 });
+  f.place(tl, T(28.05) + i * 0.12, { from: "bottom", dist: 30, rot: 0, seed: 40 + i });
+  f.walk(tl, T(28.4) + i * 0.12, 1.2, { dx: 40 });
+  lsold.push(f);
+});
+const NX0 = I.neira.xy[0], NY0 = I.neira.xy[1];
+const nsold = [0, 1].map(i => {
+  const f = Kit.figure(st, "dutchman", { x: NX0 - 70 + i * 40, y: NY0 + 10, scale: 0.3, flagOnTop: i === 0 ? "voc" : null });
+  f.place(tl, T(28.2) + i * 0.12, { from: "bottom", dist: 30, rot: 0, seed: 45 + i });
+  f.walk(tl, T(28.6) + i * 0.12, 1.0, { dx: 36 });
+  return f;
+});
+
+// 29.3 'carried out the plan': the wide view clears; the camera moves in on Banda Neira
+Kit.exit(tl, T(29.25), [lflags, lsold, nsold, KEYS.map(k => I[k].label.el)], { style: "lift", stagger: 0.02 });
+const S = 3.0, NX = 640, NY = 590;
+const cam = { k: 0 };
+tl.fromTo(cam, { k: 0 }, { k: 1, duration: 1.0, ease: "power3.inOut", immediateRender: false, onUpdate: () => {
+  const s = 1 + (S - 1) * cam.k, tx = (NX - S * NX0) * cam.k, ty = (NY - S * NY0) * cam.k;
+  isl.g.setAttribute("transform", "translate(" + tx.toFixed(2) + "," + ty.toFixed(2) + ") scale(" + s.toFixed(4) + ")");
+} }, T(29.35));
+const nlab = Kit.label(st.top, [NX, NY + 400], "BANDA NEIRA", { anchor: "middle", size: 26, haloColor: "sea", tracking: "0.24em", weight: 600 });
+nlab.in(tl, T(30.1));
+
+// the orang kaya stand on Banda Neira (rows of 2, 3, 2); Dutch soldiers under VOC flags beside them
+const SC = 0.55, DXF = 86, rowsY = [NY - 120, NY + 10, NY + 140], layout = [[-0.5, 0], [0.5, 0], [-1, 1], [0, 1], [1, 1], [-0.5, 2], [0.5, 2]];
+const ok = layout.map(([c, r], i) => {
+  const f = Kit.figure(st, "orangKaya", { x: NX + c * DXF, y: rowsY[r], scale: SC });
+  f.place(tl, T(30.0) + i * 0.08, { from: "bottom", dist: 28, rot: 0, seed: 50 + i });
+  return f;
+});
+const guard = [0, 1, 2].map(i => {
+  const f = Kit.figure(st, "dutchman", { x: NX + 330 + i * 92, y: NY + 10, scale: 0.5, flagOnTop: i !== 1 ? "voc" : null });
+  f.place(tl, T(30.1) + i * 0.1, { from: "right", dist: 40, rot: 0, seed: 60 + i });
+  return f;
+});
+const tg = Kit.label(st.top, [1430, 330], "THE DUTCH LANDED · MARCH 1621", { anchor: "middle", size: 26, haloColor: "sea", tracking: "0.14em", weight: 600 });
+tg.in(tl, T(29.9));
+
+// 31.28 May: three mercenaries behind the rows (no weapons); the leaders turn red and fall, one at a time
+Kit.setDate(tl, T5(34.7), "May 1621");
+Kit.exit(tl, T5(34.7), tg.el, { style: "lift" });
+const merc = [-1, 0, 1].map(j => Kit.figure(st, "japaneseMercenary", { x: NX + j * DXF * 1.1, y: NY - 240, scale: 0.5 }));
+merc.forEach((m, i) => m.place(tl, T5(34.75) + i * 0.15, { from: "top", dist: 24, rot: 0, seed: 70 + i }));
+const c2 = Kit.label(st.top, [1430, 840], "DOZENS OF ORANG KAYA KILLED", { anchor: "middle", size: 26, haloColor: "sea", tracking: "0.14em", weight: 600 });
+const c2b = Kit.label(st.top, [1430, 880], "BEHEADED BY JAPANESE MERCENARIES", { anchor: "middle", size: 26, haloColor: "sea", color: "red", tracking: "0.14em", weight: 600 });
+c2.in(tl, T(32.0)); c2b.in(tl, T(34.7));
+[3, 0, 6, 2, 5, 1, 4].forEach((k, i) => ok[k].fall(tl, T(33.3) + i * 0.45, { dir: layout[k][0] < 0 ? "left" : "right" }));
+// then all lift off together
+Kit.exit(tl, T(37.1), [ok, merc, guard, c2.el, c2b.el, nlab.el], { style: "lift", stagger: 0.03 });
+tl.to(isl.g, { opacity: 0, duration: 0.4, ease: "power1.in" }, T(37.4));
+Kit.waveFlags(tl, 0, LEN, st);
+tl.to({}, { duration: 0.01 }, LEN - 0.01);
+window.__timelines["banda"] = tl;
+    })();
+  </script>
+</template>

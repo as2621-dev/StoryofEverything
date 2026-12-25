@@ -1,0 +1,135 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c2-fruit" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c2/c2.js"></script>
+  <script>
+    (function () {
+      // 2a, paragraph 14: the fruit splits; seed = nutmeg, red net = mace. Scene starts at chapter 18.0; local = chapter - 18.0.
+      const T0 = 18.0, LEN = 10.4, L = (t) => t - T0;
+      const root = document.querySelector('[data-composition-id="c2-fruit"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", active: 0, date: "c. 1500" });
+      st.fadeIn(tl, 0, 0.5);
+      const S = C2.S, P = (hex) => C2.paper(st, hex), F = (n) => C2.filt(st, n), C = Kit.C;
+
+      // ---------- the branch, leaves and the hanging fruit (one placed group)
+      const outer = S("g", {}, st.top), shift = S("g", { transform: "translate(0,70)" }, outer), place = S("g", {}, shift);
+      const coLayer = S("g", { transform: "translate(0,70)" }, st.top);
+      const tree = S("g", { filter: F("lift") }, place);
+      S("path", { d: "M-60,262 C260,236 520,300 820,286 C1100,272 1300,200 1560,150", stroke: C.darkBrown, "stroke-width": 20, "stroke-linecap": "round", fill: "none", filter: F("piece") }, tree);
+      S("path", { d: "M1180,236 C1250,170 1300,140 1380,120", stroke: C.darkBrown, "stroke-width": 10, "stroke-linecap": "round", fill: "none", filter: F("piece") }, tree);
+      function leaf(x, y, rot, len, col) {
+        const g = S("g", { transform: `translate(${x},${y}) rotate(${rot}) scale(${len / 200})` }, tree);
+        S("path", { d: "M0,0 C40,-46 130,-52 200,0 C130,52 40,46 0,0Z", fill: P(col), filter: F("piece") }, g);
+        S("path", { d: "M6,0 C70,-4 130,-2 192,0", stroke: C.leafLight, "stroke-width": 4, fill: "none", "stroke-linecap": "round" }, g);
+      }
+      [[150, 258, -150, 190, C.leaf], [330, 252, -30, 210, C.leafLight], [470, 274, 150, 180, C.leaf], [610, 286, -40, 220, C.leaf],
+       [990, 280, -150, 200, C.leafLight], [1080, 268, 30, 210, C.leaf], [1250, 214, -60, 190, C.leaf], [1380, 120, -10, 170, C.leafLight],
+       [1470, 170, 40, 200, C.leaf]].forEach((l) => leaf(...l));
+      // stalk down to the fruit
+      const swingG = S("g", {}, tree), swingIn = S("g", {}, swingG);
+      S("path", { d: "M842,288 C838,340 826,390 822,446", stroke: C.darkBrown, "stroke-width": 9, "stroke-linecap": "round", fill: "none", filter: F("piece") }, swingIn);
+
+      // fruit, drawn at 2× around (820, 630) in the kit's ~180-unit fruit coordinates
+      const fruit = S("g", { transform: "translate(820,630) scale(2)" }, swingIn);
+      const wob = S("g", {}, fruit);
+      // inside: the seed and the mace (behind the halves)
+      const inner = S("g", {}, wob);
+      S("ellipse", { cx: 3, cy: 8, rx: 40, ry: 58, fill: P(C.flesh), filter: F("piece") }, inner);
+      S("ellipse", { cx: 4, cy: 6, rx: 27, ry: 39, fill: P(C.seed), filter: F("piece") }, inner);
+      const glint = S("ellipse", { cx: -6, cy: -8, rx: 9, ry: 14, fill: P(C.seedLight), opacity: 0 }, inner);
+      const MACE = [
+        ["M-2,-34 C-18,-22 -26,-4 -20,14 C-16,28 -10,38 -2,44", 5], ["M6,-35 C0,-18 -8,-2 -2,12 C4,26 0,36 6,46", 5],
+        ["M12,-33 C24,-18 30,0 24,16 C20,30 16,38 10,44", 5], ["M-8,-36 C0,-43 10,-43 16,-34", 6],
+        ["M-19,-8 C-12,-14 -6,-4 0,-10", 3.5], ["M2,4 C8,-2 16,8 25,0", 3.5], ["M-18,22 C-10,16 -4,26 2,20", 3.5],
+        ["M4,30 C10,24 16,32 21,26", 3.5], ["M-8,-24 C-2,-30 8,-22 16,-26", 3.5]];
+      const maceG = S("g", { filter: F("piece") }, inner);
+      const strands = MACE.map((m) => S("path", { d: m[0], stroke: C.mace, "stroke-width": m[1], fill: "none", "stroke-linecap": "round", "stroke-linejoin": "round" }, maceG));
+      // the two halves of the husk. Round 4 (owner note): they open LIKE A FLOWER, each half turning 90° outward about
+      // its own vertical hinge (its outer edge), so its cut face swings round to face us like a petal, tops leaning out.
+      const seam = "C4,80 -8,50 0,20 C8,-10 -6,-50 0,-90Z";
+      const DEP = 62, TX = 64, TILT = 12;            // cut-face half-width, outward slide, petal lean (deg)
+      function half(sd) {
+        const outer = S("g", {}, wob), skin = S("g", {}, outer), face = S("g", {}, outer);
+        S("path", { d: sd < 0 ? "M0,-90 C-46,-90 -88,-56 -88,2 C-88,54 -50,92 0,92 " + seam : "M0,-90 C46,-90 88,-56 88,2 C88,54 50,92 0,92 " + seam, fill: P(C.apricot), filter: F("piece") }, skin);
+        if (sd > 0) S("path", { d: "M34,-78 C72,-56 92,-12 82,30 C72,70 40,90 6,92 C46,70 62,34 60,0 C58,-36 50,-60 34,-78Z", fill: P(C.apricotDark) }, skin);
+        // the cut face: pale flesh, apricot rind at the rim, the hollow where the seed sat
+        const rims = [[1, 91, 1, P(C.apricot), F("piece")], [0.86, 82, 2, P(C.flesh), null], [0.5, 52, 6, P(C.apricotDark), null]].map(([f, ry, cy, fill, filter]) => {
+          const e = S("ellipse", { cx: 0, cy, rx: 0, ry, fill, filter }, face); e._f = f; return e;
+        });
+        rims[2].setAttribute("opacity", 0.55);
+        return { sd, outer, skin, face, rims };
+      }
+      const halves = [half(-1), half(1)];
+      const groove = S("path", { d: "M0,-88 C-6,-50 8,-10 0,20 C-8,50 4,80 0,90", stroke: C.apricotDark, "stroke-width": 2.5, fill: "none" }, wob);
+
+      const op = { k: 0 };
+      function setOpen() {
+        const k = op.k, th = k * Math.PI / 2, cs = Math.cos(th), sn = Math.sin(th);
+        halves.forEach(({ sd, outer, skin, face, rims }) => {
+          const h = sd * 88;                          // hinge x (outer edge)
+          const hx = h + sd * TX * k;
+          outer.setAttribute("transform", `rotate(${(sd * TILT * k).toFixed(2)} ${hx.toFixed(2)} 88) translate(${(sd * TX * k).toFixed(2)},0)`);
+          // the rind foreshortens toward its hinge; the cut face widens as it turns toward us
+          skin.setAttribute("transform", `translate(${h},0) scale(${Math.max(cs, 0.0001).toFixed(4)},1) translate(${-h},0)`);
+          face.setAttribute("transform", `translate(${(h - sd * 88 * cs).toFixed(2)},0)`);
+          rims.forEach((e) => e.setAttribute("rx", (e._f * DEP * sn).toFixed(2)));
+          face.setAttribute("opacity", Math.min(1, k * 8).toFixed(3));
+        });
+        groove.setAttribute("opacity", (1 - Math.min(1, k * 3)).toFixed(3));
+      }
+      setOpen();
+
+      // here grows a tree: the branch is placed from the top
+      const pl = { y: -48, r: 2.6 };
+      function setPlace() { place.setAttribute("transform", `translate(0,${pl.y.toFixed(2)}) rotate(${pl.r.toFixed(3)} 820 300)`); }
+      tl.fromTo(pl, { y: -48, r: 2.6 }, { y: 0, r: 0, duration: 0.6, ease: "back.out(1.2)", onUpdate: setPlace }, L(18.0));
+      tl.fromTo(place, { opacity: 0 }, { opacity: 1, duration: 0.14, ease: "none" }, L(18.0));
+      // one fruit swings forward on its stalk
+      [[0, 1, 7, 1.06, 0.3, "power2.out"], [7, 1.06, -3.5, 1.03, 0.3, "sine.inOut"], [-3.5, 1.03, 0, 1, 0.32, "sine.out"]].forEach(([r0, s0, r1, s1, d, e], k) =>
+        tl.fromTo(swingG, { rotation: r0, scale: s0, svgOrigin: "842 288" }, { rotation: r1, scale: s1, duration: d, ease: e, svgOrigin: "842 288", immediateRender: k === 0 }, L(18.3) + [0, 0.3, 0.6][k]));
+      setPlace();
+
+      // split its fruit open
+      tl.fromTo(op, { k: 0 }, { k: 1, duration: 1.15, ease: "power3.inOut", onUpdate: setOpen, immediateRender: false }, L(19.05));
+      // inside, a brown seed
+      tl.fromTo(glint, { opacity: 0 }, { opacity: 0.85, duration: 0.4, ease: "power2.out" }, L(20.2));
+      // wrapped in a red, lacy net: the mace draws on strand by strand
+      strands.forEach((s, i) => C2.drawOn(tl, s, L(21.4) + i * 0.06, 0.45, "power2.out"));
+      Kit.wobble(tl, { wob: wob, scale: 2, x: 3, y: 7 }, L(20.2), L(27.7) - L(20.2), { seed: 7, px: 0.5, deg: 0.25 });
+
+      // labels with leader lines
+      function callout(fromXY, toXY, text, sub, color, t) {
+        const g = S("g", {}, coLayer);
+        const ln = S("path", { d: `M${fromXY[0]},${fromXY[1]} V${toXY[1] - 8} H${toXY[0] - 14}`, stroke: C.ink, "stroke-width": 2, fill: "none" }, g);
+        const dot = S("circle", { cx: fromXY[0], cy: fromXY[1], r: 5, fill: C.ink }, g);
+        const a = Kit.label(g, [toXY[0], toXY[1]], text, { size: 34, color, halo: false, tracking: "0.2em" });
+        const b = Kit.label(g, [toXY[0], toXY[1] + 32], sub, { size: 17, color: "ink2", halo: false, tracking: "0.18em" });
+        tl.fromTo(dot, { opacity: 0 }, { opacity: 1, duration: 0.15 }, t);
+        C2.drawOn(tl, ln, t, 0.35, "power2.out");
+        a.in(tl, t + 0.25); b.in(tl, t + 0.4);
+        return g;
+      }
+      const co1 = callout([838, 690], [1300, 912], "Nutmeg", "The seed", "ink", L(24.05));
+      const co2 = callout([872, 618], [1300, 470], "Mace", "The red net", C.mace, L(26.2));
+
+      // 27.88: the tree lifts off
+      Kit.exit(tl, L(27.88), [co1, co2, outer], { style: "lift", stagger: 0.05 });
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c2-fruit"] = C2.warp(tl, T0, LEN);
+    })();
+  </script>
+</template>

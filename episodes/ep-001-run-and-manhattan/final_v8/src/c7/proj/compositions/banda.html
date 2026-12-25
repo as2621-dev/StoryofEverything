@@ -1,0 +1,81 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+    .c7-chip { position: absolute; padding: 5px 9px 4px; font-family: "IBM Plex Mono", monospace; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; color: #4A4234; text-transform: uppercase; white-space: nowrap; }
+    .c7-chip-sheet { position: absolute; inset: 0; }
+    .c7-chip-text { position: relative; }
+    .c7-note { position: absolute; padding: 10px 16px 9px; font-family: "IBM Plex Mono", monospace; font-size: 20px; font-weight: 600; letter-spacing: 0.12em; color: #242018; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="banda" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c7/c7.js"></script>
+  <script>
+    (function () {
+      // 7a part 2 (chapter 19.6–26.75, v5 voice): "Then the tables turned again": a paper card flips from the Dutch to the British side;
+      // British warships under the Union flag sail in and anchor at Banda. (The taking itself plays in "dawn".)
+      const T0 = 19.6, at = (t) => t - T0, LEN = 7.15;
+      const root = document.querySelector('[data-composition-id="banda"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", date: "c. 1800", active: -1, disclaimer: "Banda Islands · schematic" });
+      st.fadeIn(tl, 0, 0.5);
+      const S = C7.S;
+
+      const isl = Kit.islands(st.svg, { center: [129.888, -4.522], scale: 13500, x: 1060, y: 600, labelSide: { neira: "right", api: "left", lonthor: "below" } });
+      ["run", "ai", "nailaka", "lonthor"].forEach((k) => isl.islands[k].label && gsap.set(isl.islands[k].label.el, { opacity: 0 }));
+      ["api", "neira"].forEach((k, i) => isl.islands[k].label && isl.islands[k].label.in(tl, at(25.05 + i * 0.15)));
+
+      // Fort Belgica on Banda Neira, the VOC flag still flying
+      const fxy = isl.project([129.8975, -4.5255]);
+      const fort = C7.obj(st.top, C7.P.belgica(), { x: fxy[0], y: fxy[1], size: 150 });
+      gsap.set(fort.body, { opacity: 1 });
+      const POLE = 150;
+      S("rect", { x: fxy[0] - 4, y: fxy[1] - POLE, width: 4, height: POLE, fill: "#5A3E28", filter: Kit.filter(st.top, "pinlift") }, st.top);
+      S("circle", { cx: fxy[0], cy: fxy[1] - POLE - 3, r: 5, fill: Kit.C.gold }, st.top);
+      Kit.flag(st.top, "voc", { x: fxy[0], y: fxy[1] - POLE, w: 120, pole: 0 });
+
+      // "the tables turned": a paper card, Dutch face up, flips over to the British face
+      const CX = 330, CY = 560, CW = 300, CH = 230;
+      const cardG = S("g", { class: "c7-table" }, st.top);
+      const flipG = S("g", null, cardG);
+      const face = (type, name) => {
+        const g = S("g", null, flipG);
+        S("rect", { x: CX - CW / 2, y: CY - CH / 2, width: CW, height: CH, rx: 6, fill: Kit.paperFill(st.top, Kit.C.ivory), filter: Kit.filter(st.top, "lift") }, g);
+        S("rect", { x: CX - CW / 2 + 10, y: CY - CH / 2 + 10, width: CW - 20, height: CH - 20, rx: 3, fill: "none", stroke: Kit.C.ink2 || "#4A4234", "stroke-width": 1.5, opacity: 0.6 }, g);
+        Kit.flag(g, type, { x: CX - 80, y: CY - 78, w: 160, pole: 0, wave: false });
+        const t = S("text", { x: CX, y: CY + 82, "text-anchor": "middle", "font-family": "IBM Plex Mono", "font-size": 20, "font-weight": 600, "letter-spacing": "0.16em", fill: Kit.C.ink }, g);
+        t.textContent = name;
+        return g;
+      };
+      const front = face("voc", "DUTCH"), back = face("union1606", "BRITISH");
+      gsap.set(back, { opacity: 0 });
+      tl.fromTo(cardG, { opacity: 0, y: 40, rotation: -4, svgOrigin: `${CX} ${CY}` }, { opacity: 1, y: 0, rotation: -2, svgOrigin: `${CX} ${CY}`, duration: 0.35, ease: "back.out(1.5)" }, at(20.15));
+      tl.to(flipG, { scaleX: 0, svgOrigin: `${CX} ${CY}`, duration: 0.18, ease: "power2.in" }, at(20.95));
+      tl.set(front, { opacity: 0 }, at(21.13)); tl.set(back, { opacity: 1 }, at(21.13));
+      tl.to(flipG, { scaleX: 1, svgOrigin: `${CX} ${CY}`, duration: 0.25, ease: "back.out(1.6)" }, at(21.13));
+      Kit.exit(tl, at(23.4), cardG, { style: "lift" });
+
+      // British warships under the Union flag sail in and anchor at Banda
+      const anchors = [[1500, 520], [1660, 800]];
+      anchors.forEach((end, k) => {
+        const ship = Kit.vehicle(st.svg, "englishShip", { scale: k ? 0.46 : 0.54 });
+        Kit.flag(ship.wob, "union1606", { x: -106, y: -104, w: 58, pole: 0.95 });
+        const lane = Kit.route(st.svg, null, [[2100, 300 + k * 330], [1860, 380 + k * 360], end], { color: "red", width: 4, dash: [14, 10], greatCircle: false, smooth: true });
+        Kit.ride(ship, lane, tl, at(21.75 + k * 0.4), 2.6, "power2.out");
+      });
+      isl.highlight(tl, at(25.05), "neira");
+
+      Kit.waveFlags(tl, 0, LEN);
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["banda"] = tl;
+    })();
+  </script>
+</template>

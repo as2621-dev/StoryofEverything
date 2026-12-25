@@ -1,0 +1,127 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="people" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c5/c5.js"></script>
+  <script>
+    (function () {
+// 5a, paragraphs 46-47 (37.9-62.9): fifteen figures; 15,000 - 1,000 = 14,000 gone, by fate; one remains; 68 plantations.
+const { root, tl, T } = C5.scene("people", 37.9, 42.241);
+const LEN = T(62.9);
+const st = C5.stage(root, "Banda Islands · schematic", "1621");
+st.fadeIn(tl, 0, 0.28);
+const isl = Kit.islands(st.svg, { labelSide: { run: "below" } });
+const I = isl.islands;
+tl.fromTo(isl.g, { opacity: 0.1 }, { opacity: 0.1, duration: 0.01 }, 0);   // the map stays as faint context
+
+// fifteen islanders, men and women; each stands for about 1,000 people
+const N = 15, GAP = 116, X0 = 960 - (N - 1) / 2 * GAP, Y = 540, SC = 0.62;
+const sexes = "mfmmfmffmfmfmfm";
+const figs = [];
+for (let i = 0; i < N; i++) {
+  const f = Kit.figure(st, "bandanese", { variant: sexes[i] === "f" ? "female" : "male", x: X0 + i * GAP, y: Y, scale: SC });
+  f.place(tl, T(38.2) + i * 0.05, { from: "bottom", dist: 26, rot: 0, seed: 100 + i });
+  figs.push(f);
+}
+const k0 = Kit.label(st.top, [960, 392], "EACH ≈ 1,000 PEOPLE", { anchor: "middle", size: 22, haloColor: "bg", color: "ink2", tracking: "0.2em" });
+k0.in(tl, T(38.7));
+// the big counter: ≈ 15,000, then at 'about one thousand' it runs down to ≈ 1,000
+const cnt = Kit.label(st.top, [960, 330], "≈ 15,000", { anchor: "middle", size: 96, haloColor: "bg", color: "gold", weight: 600 });
+cnt.in(tl, T(39.7));
+Kit.counter(cnt.el, 15000, 1000, { format: "int", prefix: "≈ ", tl, at: T(43.8), dur: 0.8, ease: "power2.inOut" });
+
+// 45.4 'Some fourteen thousand': the sum card writes; fourteen figures go, as each fate is named
+const sum = Kit.card(st, { x: 560, y: 850, w: 800, big: " ", bigSize: 48, seed: 21 });
+sum.parts.big.style.fontFamily = "'IBM Plex Mono', monospace";
+sum.parts.big.style.fontWeight = "600";
+sum.parts.big.style.textAlign = "center";
+sum.in(tl, T(45.3), "place");
+C5.typed(sum.parts.big, "15,000 − 1,000 = 14,000 GONE").type(tl, T(45.45), T(46.4));
+const LY = Y + 150, KEEP = 7;
+const fate = (txt, x, at, color) => { const l = Kit.label(st.top, [x, LY], txt, { anchor: "middle", size: 24, haloColor: "bg", color: color || "ink", weight: 600, tracking: "0.16em" }); l.in(tl, T(at)); return l; };
+const cx = (ks) => X0 + (ks.reduce((a, k) => a + k, 0) / ks.length) * GAP;
+// killed: turn red and fall
+const KILLED = [4, 5, 6, 8];
+KILLED.forEach((k, i) => figs[k].fall(tl, T(46.45) + i * 0.06, { dir: k < KEEP ? "left" : "right" }));
+const lK = fate("KILLED", cx(KILLED), 46.5, "red");
+Kit.exit(tl, T(47.5), [KILLED.map(k => figs[k]), lK], { style: "lift", stagger: 0.03 });
+// starved: slump
+const STARVED = [9, 10, 11];
+STARVED.forEach((k, i) => figs[k].pose(tl, T(46.9) + i * 0.06, "kneel", 0.45));
+const lS = fate("STARVED", cx(STARVED), 46.9);
+Kit.exit(tl, T(48.0), [STARVED.map(k => figs[k]), lS], { style: "lift", stagger: 0.03 });
+// enslaved: walk off west in a line
+const ENSLAVED = [0, 1, 2, 3];
+ENSLAVED.forEach((k) => figs[k].walk(tl, T(47.7), 1.0, { dx: -140 }));
+const lE = fate("← ENSLAVED", cx(ENSLAVED) - 60, 47.7);
+Kit.exit(tl, T(48.65), [ENSLAVED.map(k => figs[k]), lE], { style: "lift", stagger: 0.03 });
+// driven away: row away east
+const DRIVEN = [12, 13, 14];
+const bx0 = X0 + 13 * GAP + 10, by0 = Y + 96;
+const boat = Kit.vehicle(st.top, "prau", { x: bx0, y: by0, scale: 0.6 });
+boat.place(tl, T(48.6), { from: "right", dist: 40, seed: 7 });
+DRIVEN.forEach((k) => figs[k].walk(tl, T(48.75), 0.5, { dx: 30 }));
+Kit.exit(tl, T(49.25), DRIVEN.map(k => figs[k]), { style: "fade", dur: 0.2 });
+const bp = { u: 0 };
+tl.fromTo(bp, { u: 0 }, { u: 1, duration: 1.2, ease: "power1.in", immediateRender: false, onUpdate: () => boat.setPose(bx0 + 420 * bp.u, by0, 0, 1) }, T(49.0));
+const lD = fate("DRIVEN AWAY →", cx(DRIVEN), 48.8);
+Kit.exit(tl, T(49.9), [boat, lD], { style: "lift", stagger: 0.03 });
+const k1 = Kit.label(st.top, [960, LY + 44], "SPLIT BETWEEN FATES ILLUSTRATIVE", { anchor: "middle", size: 16, haloColor: "bg", color: "ink2", tracking: "0.18em" });
+k1.in(tl, T(47.0));
+Kit.exit(tl, T(49.9), k1.el, { style: "fade" });
+
+// 49.9 'Of every fifteen': fourteen spaces stand empty; one figure remains, alone, centre
+const outlines = [];
+for (let i = 0; i < N; i++) {
+  if (i === KEEP) continue;
+  const o = C5.figure(st.top, X0 + i * GAP, Y + 8, 124, "none");
+  o.setAttribute("stroke", C5.INK2); o.setAttribute("stroke-width", 4); o.setAttribute("stroke-dasharray", "9 7");
+  tl.fromTo(o, { opacity: 0 }, { opacity: 0.6, duration: 0.3, ease: "power2.out" }, T(50.0) + Math.abs(i - KEEP) * 0.04);
+  outlines.push(o);
+}
+Kit.exit(tl, T(49.9), k0.el, { style: "fade" });
+const remain = Kit.label(st.top, [960, LY], "1 IN 15 REMAINED", { anchor: "middle", size: 30, haloColor: "bg", color: "gold", weight: 600, tracking: "0.16em" });
+remain.in(tl, T(50.7));
+
+// 54.30: the last figure lifts off; the land is cut into 68 plantations
+Kit.exit(tl, T(54.24), [figs[KEEP], outlines, remain.el, cnt.el, sum.el], { style: "lift", stagger: 0.01 });
+tl.fromTo(isl.g, { opacity: 0.1 }, { opacity: 1, duration: 0.5, ease: "power1.inOut", immediateRender: false }, T(54.45));
+const clip = C5.S("clipPath", { id: "perk-clip" }, st.svg);
+["lonthor", "neira", "ai"].forEach(k => C5.S("path", { d: I[k].shape.getAttribute("d") }, clip));
+const grid = C5.S("g", { "clip-path": "url(#perk-clip)", stroke: C5.INK, "stroke-width": 1.8, opacity: 0.9, fill: "none" }, st.svg);
+const r = Kit.rng("perken"), lines = [];
+for (let x = 600; x <= 1800; x += 40) lines.push(C5.S("path", { d: "M" + (x + (r() - 0.5) * 10) + ",180 L" + (x - 160 + (r() - 0.5) * 10) + ",1000", pathLength: 1, "stroke-dasharray": "1 1", "stroke-dashoffset": 1 }, grid));
+for (let y = 300; y <= 900; y += 42) lines.push(C5.S("path", { d: "M560," + (y + (r() - 0.5) * 8) + " L1800," + (y - 60 + (r() - 0.5) * 8), pathLength: 1, "stroke-dasharray": "1 1", "stroke-dashoffset": 1 }, grid));
+tl.fromTo(lines, { attr: { "stroke-dashoffset": 1 } }, { attr: { "stroke-dashoffset": 0 }, duration: 0.6, ease: "power1.inOut", stagger: 0.025, immediateRender: false }, T(55.2));
+const pk = Kit.card(st, { x: 420, y: 170, w: 480, eyebrow: "The land, cut up", big: "68 *plantations*", bigSize: 64, small: "WORKED BY ENSLAVED PEOPLE", seed: 9 });
+pk.in(tl, T(55.7), "place");
+// arrows bring small figures in from across Asia
+const arrows = [
+  { at: 57.4, pts: [[1940, 1010], [1760, 900], [1580, 790]] },
+  { at: 58.15, pts: [[-20, 1000], [300, 900], [620, 760]] },
+  { at: 58.8, pts: [[1500, 150], [1420, 300], [1380, 460]] }
+];
+arrows.forEach((a) => {
+  const rt = Kit.route(st.svg, null, a.pts, { color: "red", dash: "dotted", width: 4, greatCircle: false, smooth: true, arrow: true });
+  const who = Kit.cutout(st.top, "silhouettePerson", { size: 44, color: "#EFE9D9" });
+  Kit.ride(who, rt, tl, T(a.at), 1.3, "power1.out", { orient: "none", lift: -26 });
+  tl.fromTo(who.body, { opacity: 0 }, { opacity: 1, duration: 0.2 }, T(a.at));
+});
+Kit.label(st.top, [960, 1000], "ENSLAVED PEOPLE BROUGHT IN FROM ACROSS ASIA", { anchor: "middle", size: 20, haloColor: "sea", tracking: "0.16em", color: "red" }).in(tl, T(59.5));
+["lonthor", "api", "neira", "ai", "run", "nailaka"].forEach((k, i) => I[k].label.in(tl, T(54.6) + i * 0.05));
+tl.to({}, { duration: 0.01 }, LEN - 0.01);
+window.__timelines["people"] = tl;
+    })();
+  </script>
+</template>

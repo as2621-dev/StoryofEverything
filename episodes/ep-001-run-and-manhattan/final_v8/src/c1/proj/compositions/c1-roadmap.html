@@ -1,0 +1,134 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c1-roadmap" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c1/c1.js"></script>
+  <script>
+    (function () {
+      // 1b, round 5 33.95–51.05 (v5 local): "Why kill for a seed?" -> the five reasons, revealed one by one, shrink into the reason bar
+      const root = document.querySelector('[data-composition-id="c1-roadmap"]');
+      const tl = gsap.timeline({ paused: true });
+      const START4 = 37.2, LEN = 17.1;
+      // round-3 global word times -> round-4 global (word anchors from the two packets)
+      const A4 = [[77.1,37.5],[77.7,38.2],[78.1,38.5],[78.5,38.9],[79.1,39.6],[79.5,39.9],[79.7,40.1],[80.8,41.1],[81.3,41.8],
+        [81.5,42.0],[81.7,42.1],[81.9,42.3],[82.1,42.5],[82.2,42.6],[82.3,42.8],[82.8,43.2],[83.5,43.9],[84.0,44.5],[84.3,44.7],
+        [84.4,44.9],[85.6,46.0],[86.2,46.6],[86.4,46.9],[86.7,47.1],[86.9,47.4],[87.7,48.0],[88.2,48.7],[88.7,49.1],[89.1,49.6],
+        [89.5,49.9],[90.0,50.5],[90.5,50.9],[91.1,51.5],[91.5,52.0],[92.1,52.6],[92.2,52.6],[94.6167,55.05]];
+      const M4 = (g) => {
+        if (g <= A4[0][0]) return g + (A4[0][1] - A4[0][0]);
+        for (let i = 1; i < A4.length; i++) if (g <= A4[i][0]) { const a = A4[i - 1], b = A4[i]; return a[1] + (g - a[0]) * (b[1] - a[1]) / (b[0] - a[0]); }
+        return g + (A4[A4.length - 1][1] - A4[A4.length - 1][0]);
+      };
+      const START5 = 33.95; // round 5: this scene starts at v5 local 33.95 (= v4 37.20 through the time map)
+      const A5 = [[0.0,0.0],[0.0,0.0],[0.36,0.34],[0.62,0.76],[0.78,1.02],[1.46,1.52],[2.14,1.88],[3.2,2.74],[3.56,3.38],[4.02,3.66],[4.12,3.78],[4.28,3.96],[4.64,4.32],[5.04,4.64],[5.64,5.26],[5.9,5.74],[6.58,5.9],[7.1,6.36],[7.38,6.64],[7.68,6.92],[7.82,7.12],[7.94,7.26],[9.16,8.38],[9.88,9.02],[10.38,9.42],[10.88,9.84],[11.78,10.48],[12.02,10.78],[12.3,11.14],[12.84,11.68],[13.06,11.88],[14.24,12.92],[14.6,13.24],[14.88,13.7],[15.26,14.1],[15.48,14.42],[16.36,15.44],[16.72,15.76],[17.06,16.02],[17.52,16.5],[18.32,17.32],[18.9,17.8],[19.9,20.12],[20.62,20.76],[21.14,21.18],[21.58,21.38],[22.16,21.74],[22.76,22.2],[23.12,22.44],[23.26,22.54],[23.38,22.64],[24.02,23.0],[25.26,23.48],[25.62,23.94],[25.76,24.04],[26.04,24.4],[26.38,24.7],[26.54,24.86],[26.62,24.92],[27.96,26.26],[28.4,26.9],[28.72,27.26],[28.88,27.38],[29.16,27.62],[29.46,27.72],[29.76,27.98],[30.02,28.22],[30.36,28.48],[31.02,28.8],[31.78,29.34],[32.1,29.88],[33.0,30.3],[33.28,30.56],[33.54,30.74],[33.92,31.1],[34.56,31.4],[36.9,33.7],[37.54,34.24],[38.16,34.5],[38.52,34.74],[38.94,34.96],[39.58,35.4],[39.92,35.68],[40.1,35.86],[41.12,36.56],[41.76,37.1],[41.98,37.24],[42.1,37.32],[42.3,37.46],[42.54,37.62],[42.62,37.7],[42.76,37.82],[43.24,38.2],[43.9,38.86],[44.46,39.52],[44.7,39.68],[44.88,39.86],[45.96,41.36],[46.6,41.9],[46.86,42.12],[47.1,42.34],[47.4,42.82],[48.04,43.54],[48.68,44.08],[49.12,44.46],[49.56,45.0],[49.94,45.71],[50.48,45.98],[50.94,46.42],[51.52,47.0],[51.98,47.5],[52.58,48.12],[52.64,48.22],[55.07,51.07]];
+      const M5 = (g) => { for (let i = 1; i < A5.length; i++) if (g <= A5[i][0]) { const a = A5[i - 1], b = A5[i]; return b[0] === a[0] ? a[1] : a[1] + (g - a[0]) * (b[1] - a[1]) / (b[0] - a[0]); } return g - 4; };
+      const T = (g) => +(M5(M4(C1.R(g))) - START5).toFixed(3); // round-2 times -> r3 -> r4 -> round 5 local
+      const st = Kit.stage(root, { theme: "cream", date: "Today", active: -1 });
+      st.fadeIn(tl, 0, 0.3);
+      const S = C1.S, C = Kit.C;
+      const bar = st.reasons;
+      bar.items.forEach((it) => gsap.set(it.el, { opacity: 0 })); // the bar's icons arrive one by one on the roadmap words
+
+      // ---------- the question
+      const ttl = Kit.title(st, "Why *kill* for a seed?", { align: "center", y: 300, size: 124 });
+      ttl.el.querySelectorAll(".kit-accent").forEach((w) => { w.style.color = C.red; });
+      const TIN = 0.17; // round 5: the headline lands on the cut to cream (34.12, just before "why")
+      ttl.in(tl, TIN);
+      tl.set(ttl.words, { filter: "none" }, TIN + ttl.words.length * 0.07 + 0.2);
+      // v6 (owner note 1b-1): ~28% larger, in the order the voice names them (seed, flag, Manhattan), three even columns on
+      // one centre line, each with a small vintage label under it; each pops in as its word starts (v5 words: "seed?" 35.86,
+      // "flag" 37.82, "Manhattan?" 39.86).
+      const CX = [560, 960, 1360], CY = 640, LY = 835, W0 = { seed: 35.86, flag: 37.82, mh: 39.86 };
+      const at = (w) => +(w - START5 - 0.05).toFixed(3);
+      const seedC = Kit.cutout(st, "nutmegSeed", { x: CX[0], y: CY, size: 166, rotate: -10 });
+      seedC.place(tl, at(W0.seed), { from: "bottom", dist: 40, rot: -4, dur: 0.45 });
+      const FW = 295, FPOLE = 1.5, FH = FW * 0.6 * FPOLE;                 // pole height, top to foot (1.5 x the cloth's height)
+      const flag = Kit.flag(st, "grenada", { x: CX[1] - FW / 2, y: CY - FH / 2, w: FW, pole: FPOLE });
+      flag.place(tl, at(W0.flag), { from: "bottom", dist: 50, rot: 3, dur: 0.45 });
+      flag.wave(tl, at(W0.flag), 41.3 - START5 - at(W0.flag));
+      // Manhattan: true proportions (no widening), north up, New Amsterdam's fort marked at the southern tip, on a clean round
+      // water plate with a thin ink rim, like an inset on an old chart
+      const MH = [[-74.017, 40.7005], [-74.0195, 40.706], [-74.0175, 40.712], [-74.014, 40.72], [-74.0125, 40.728], [-74.011, 40.736], [-74.0105, 40.745],
+        [-74.007, 40.754], [-74.002, 40.762], [-73.996, 40.772], [-73.99, 40.78], [-73.985, 40.788], [-73.979, 40.796], [-73.97, 40.808], [-73.96, 40.822],
+        [-73.952, 40.835], [-73.946, 40.847], [-73.938, 40.86], [-73.93, 40.871], [-73.924, 40.877], [-73.917, 40.8795], [-73.911, 40.878], [-73.912, 40.872],
+        [-73.917, 40.865], [-73.926, 40.856], [-73.932, 40.846], [-73.935, 40.834], [-73.934, 40.82], [-73.933, 40.808], [-73.929, 40.798], [-73.936, 40.789],
+        [-73.943, 40.78], [-73.95, 40.771], [-73.958, 40.76], [-73.966, 40.749], [-73.971, 40.739], [-73.973, 40.728], [-73.975, 40.719], [-73.978, 40.711],
+        [-73.987, 40.708], [-73.997, 40.706], [-74.006, 40.703], [-74.012, 40.7005]];
+      const LAT0 = 40.79, LON0 = -73.965, KM = 1450, CL = Math.cos(LAT0 * Math.PI / 180);
+      const mp = MH.map(([lo, la]) => [(lo - LON0) * CL * KM, -(la - LAT0) * KM]);
+      const mhO = S("g", { transform: "translate(" + CX[2] + "," + CY + ")" }, st.top), mhB = S("g", null, mhO);
+      const mhA = S("g", { filter: Kit.filter(st.svg, "lift") }, mhB), PIECE = Kit.filter(st.svg, "piece");
+      S("circle", { cx: 0, cy: 0, r: 158, fill: Kit.paperFill(st.svg, C.sea), filter: PIECE }, mhA);
+      S("circle", { cx: 0, cy: 0, r: 150, fill: "none", stroke: C.ink2, "stroke-width": 2, opacity: 0.55 }, mhA);
+      S("path", { d: "M" + mp.map((p) => p[0].toFixed(1) + "," + p[1].toFixed(1)).join(" L") + "Z", fill: Kit.paperFill(st.svg, C.land), stroke: C.ink2, "stroke-width": 1.5, "stroke-linejoin": "round", filter: PIECE }, mhA);
+      S("circle", { cx: mp[0][0] + 4, cy: mp[0][1] - 6, r: 6, fill: C.red }, mhA);
+      Kit.place(tl, { el: mhO, body: mhB, x: CX[2], y: CY, scale: 1 }, at(W0.mh), { from: "bottom", dist: 50, rot: -3, dur: 0.45 });
+      // the labels: small, italic, letter-spaced serif in faded ink, each in just after its picture
+      const qLabs = [["Seed", CX[0], W0.seed], ["Flag", CX[1], W0.flag], ["Manhattan", CX[2], W0.mh]].map(([txt, x, w]) => {
+        const l = Kit.label(st.top, [x, LY], txt, { font: "ocean", size: 34, anchor: "middle", color: "ink2", halo: false });
+        tl.fromTo(l.el, { opacity: 0, y: 8 }, { opacity: 0.85, y: 0, duration: 0.35, ease: "power2.out", immediateRender: true }, at(w) + 0.12);
+        return l.el;
+      });
+      Kit.exit(tl, 41.3 - START5, [ttl, seedC, flag, mhB].concat(qLabs), { style: "lift", stagger: 0.05 });
+
+      // ---------- v6 (owner note 1b-2): no dotted line. "5 Chapters" lands big and bold on "five"; then each chapter's
+      // icon and its name, in large bold type, land on its word (v5 onsets from the narration's energy: "five" 42.72,
+      // "seed" 44.15, "route" 45.03, "company" 46.00, "island" 47.05, "treaty" 48.25); the one being spoken is red.
+      const Y = 560, XS = [250, 605, 960, 1315, 1670], SC = 2.0, V5 = [44.15, 45.03, 46.00, 47.05, 48.25];
+      // round 2 of the note: the title sits in the middle of the screen, only through "five chapters" (42.72-43.39),
+      // then fades out smoothly; the dotted line draws on under it and the icons and names land on it one by one
+      const head = Kit.title(st, "5 Chapters", { align: "center", y: 470, size: 132 });
+      head.in(tl, 42.72 - START5 - 0.05);
+      tl.to(head.el, { opacity: 0, duration: 0.4, ease: "power1.inOut" }, 43.42 - START5);
+      const line = Kit.route(st.svg, null, [[150, Y], [1770, Y]], { color: "ink2", width: 5, dash: "dotted", greatCircle: false });
+      line.drawOn(tl, 43.72 - START5, 0.38, "power2.inOut");
+      const big = Kit.reasonBar(st, Kit.reasons, -1);
+      st.reasons = bar; st.tabs = bar;          // the small bar stays the scene's reason bar
+      Object.assign(big.el.style, { right: "auto", left: "0px", top: "0px" });
+      big.el.querySelector(".kit-reason-labels").style.display = "none";
+      const BL = 0, BT = Y - SC * 35;
+      gsap.set(big.el, { x: BL, y: BT, scale: SC, transformOrigin: "0px 0px" });
+      big.items.forEach((it, i) => {
+        it.sheet.style.backgroundColor = C.ivory; it.icon.style.filter = "none"; it.rim.style.opacity = 0;
+        const dx = (XS[i] - BL) / SC - 82 * i - 35;
+        gsap.set(it.el, { x: dx, opacity: 0 });
+        it.dx = dx;
+      });
+      const names = ["The Seed", "The Route", "The Company", "The Island", "The Treaty"];
+      const labs = V5.map((w, i) => {
+        const t = +(w - START5 - 0.08).toFixed(3), it = big.items[i];
+        tl.fromTo(it.el, { opacity: 0, scale: 0.55, y: 18 }, { opacity: 1, scale: 1, y: 0, duration: 0.42, ease: "back.out(1.7)", immediateRender: false }, t);
+        const l = Kit.label(st.top, [XS[i], Y + SC * 35 + 92], names[i], { font: "serif", weight: 700, size: 54, anchor: "middle", color: "ink", halo: false });
+        tl.fromTo(l.el, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out", immediateRender: true }, t + 0.04);
+        tl.set(l.el, { fill: C.red }, t + 0.04);
+        if (i < V5.length - 1) tl.set(l.el, { fill: C.ink }, +(V5[i + 1] - START5 - 0.08).toFixed(3));
+        // the matching small icon arrives and lights, with its label
+        tl.fromTo(bar.items[i].el, { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power2.out", immediateRender: false }, t);
+        Kit.setReason(tl, t, i);
+        return l;
+      });
+
+      // ---------- the big icons shrink up into the bar; REASON returns to -1
+      const UP = T(85.95), D = 0.6;
+      Kit.exit(tl, UP - 0.05, labs.map((l) => l.el), { style: "fade", dur: 0.25 });
+      Kit.exit(tl, UP - 0.05, line.g, { style: "fade", dur: 0.3 });
+      tl.to(big.el, { x: 1456, y: 34, scale: 1, duration: D, ease: "power3.inOut" }, UP);
+      big.items.forEach((it, i) => tl.to(it.el, { x: 0, duration: D, ease: "power3.inOut" }, UP + i * 0.025));
+      tl.to(big.el, { opacity: 0, duration: 0.2, ease: "power1.in" }, UP + D - 0.12);
+      Kit.setReason(tl, UP + D - 0.15, -1);
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c1-roadmap"] = tl;
+    })();
+  </script>
+</template>

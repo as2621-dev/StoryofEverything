@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"channel","type":"string","label":"Channel wordmark","default":"STORY OF EVERYTHING INTERESTING"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #192733; }
+      #root { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- c6 (6a "The treaty", 6b "Breda"), round 5: 3432 frames at 30 fps -> (3432 - 0.5) / 30 -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="114.3833" data-width="1920" data-height="1080">
+      <div id="c6-globe" data-composition-id="c6-globe" data-composition-src="compositions/c6-globe.html"
+        data-start="0.0" data-duration="7.123" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="c6-harbour" data-composition-id="c6-harbour" data-composition-src="compositions/c6-harbour.html"
+        data-start="6.742" data-duration="41.303" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 2"></div>
+      <div id="c6-medway" data-composition-id="c6-medway" data-composition-src="compositions/c6-medway.html"
+        data-start="47.566" data-duration="9.504" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 3"></div>
+      <div id="c6-breda" data-composition-id="c6-breda" data-composition-src="compositions/c6-breda.html"
+        data-start="56.409" data-duration="26.098" data-track-index="4" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 4"></div>
+      <div id="c6-run" data-composition-id="c6-run" data-composition-src="compositions/c6-run.html"
+        data-start="82.147" data-duration="8.032" data-track-index="5" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5"></div>
+      <div id="c6-claims" data-composition-id="c6-claims" data-composition-src="compositions/c6-claims.html"
+        data-start="89.908" data-duration="24.475" data-track-index="6" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 6"></div>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

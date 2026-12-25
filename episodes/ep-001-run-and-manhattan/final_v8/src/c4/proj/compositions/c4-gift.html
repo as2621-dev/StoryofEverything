@@ -1,0 +1,101 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4-gift" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      // 4a, chapter 31.3–47: December 1616, on the Swan's deck off Run: a nutmeg tree, a clod of earth, a live goat;
+      // the English flag goes up on Run and the Swan fires thirty guns (Spurway, facts2 R3.5)
+      const G0 = 31.3, LEN = 15.4, L = (t) => t - G0;
+      const root = document.querySelector('[data-composition-id="c4-gift"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", active: 3, date: "December 1616", disclaimer: "Schematic" });
+      st.fadeIn(tl, 0, 0.45);
+      const S = C4.S, svg = st.svg, pf = (c) => Kit.paperFill(svg, c), piece = Kit.filter(svg, "piece"), cut = Kit.filter(svg, "cut");
+
+      // backdrop: sea, Run's shore with nutmeg trees, the Defence at anchor
+      S("rect", { x: -20, y: 500, width: 1960, height: 600, fill: pf(Kit.C.sea) }, svg);
+      S("path", { d: "M-20,500 L1940,500", stroke: "#9FB4BA", "stroke-width": 2 }, svg);
+      const shore = S("g", { filter: cut }, svg);
+      S("path", { d: "M1060,560 C1180,520 1260,430 1420,400 C1560,372 1700,380 1940,350 L1940,640 L1060,640Z", fill: pf(Kit.C.land) }, shore);
+      S("path", { d: "M1060,560 C1200,580 1500,600 1940,590 L1940,640 L1060,640Z", fill: pf("#D2C7A6") }, shore);
+      const runL = Kit.label(svg, [1700, 470], "Run", { anchor: "middle", size: 26, haloColor: "sea" });
+      tl.set(runL.el, { opacity: 1 }, 0);
+      [[1300, 470, 120], [1460, 430, 140], [1610, 410, 120], [1800, 395, 150]].forEach(([x, y, s]) => Kit.cutout(svg, "nutmegTree", { x, y, size: s }));
+      const def = C4.ship(st, { type: "englishShip", x: 760, y: 540, scale: 0.8 });
+      const defL = Kit.label(svg, [760, 596], "Defence", { anchor: "middle", size: 20, haloColor: "sea", weight: 700 });
+      tl.set(defL.el, { opacity: 1 }, 0);
+
+      // the Swan's deck in the foreground: rail, planks, mast with the English flag
+      const deck = S("g", { filter: cut }, svg);
+      S("path", { d: "M-20,740 L1420,740 L1470,1100 L-20,1100Z", fill: pf("#9A6B3F") }, deck);
+      const pl = []; for (let i = 0; i < 6; i++) pl.push("M-20," + (800 + i * 50) + " L" + (1428 + i * 7) + "," + (800 + i * 50));
+      S("path", { d: pl.join(" "), stroke: "#6E4A2E", "stroke-width": 2.5, fill: "none" }, svg);
+      const rail = S("g", { filter: piece }, svg);
+      S("path", { d: "M-20,700 L1432,700 L1432,716 L-20,716Z", fill: pf("#7A5232") }, rail);
+      const bal = []; for (let x = 20; x < 1420; x += 46) bal.push("M" + x + ",716 L" + x + ",742");
+      S("path", { d: bal.join(" "), stroke: "#5B3A24", "stroke-width": 7 }, svg);
+      S("path", { d: "M150,1100 L150,150", stroke: "#5B3A24", "stroke-width": 16 }, svg);
+      const mastFlag = Kit.flag(st, "england1616", { x: 158, y: 160, w: 170, pole: 0 });
+      const swanL = Kit.label(st.top, [176, 672], "The Swan", { anchor: "start", size: 20, haloColor: "bg", weight: 700 });
+      tl.set(swanL.el, { opacity: 1 }, 0);
+
+      // Courthope (red coat) waits on deck
+      const eng = Kit.figure(st, "englishman", { x: 330, y: 860, scale: 0.95, flagOnTop: "england1616" });
+      eng.place(tl, 0.25, { from: "left", dist: 30 });
+
+      // 34.2 "Run's chiefs came aboard": three orang kaya step in from the shore side
+      const chiefs = [0, 1, 2].map(i => {
+        const f = Kit.figure(st, "orangKaya", { x: 1160 + i * 120, y: 860, scale: 0.9 });
+        tl.fromTo(f.body, { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: true }, L(34.2) + i * 0.25);
+        f.walk(tl, L(34.2) + i * 0.25, 1.3, { dx: -60 });
+        return f;
+      });
+
+      // the gifts, laid down one by one as named
+      const gifts = [
+        { t: 36.75, who: 0, mk: () => Kit.cutout(st, "nutmegTree", { x: 430, y: 880, size: 130 }), lab: "A nutmeg tree", lx: 430 },
+        { t: 38.1, who: 1, mk: () => C4.cut(st, C4.P.clod(), { x: 690, y: 930, size: 92 }), lab: "A clod of earth", lx: 690 },
+        { t: 39.7, who: 2, mk: () => C4.cut(st, C4.P.goat(), { x: 950, y: 900, size: 120 }), lab: "A live goat", lx: 955 }
+      ].map(g => {
+        const c = g.mk();
+        Kit.place(tl, c, L(g.t), { from: "right", dist: 40, rot: 3 });
+        const lab = Kit.label(st.top, [g.lx, 1010], g.lab, { anchor: "middle", size: 21, haloColor: "bg", weight: 700 });
+        lab.in(tl, L(g.t) + 0.25);
+        chiefs[g.who].pose(tl, L(g.t) - 0.35, "kneel", 0.3);
+        chiefs[g.who].pose(tl, L(g.t) + 0.5, "stand", 0.35);
+        return c;
+      });
+
+      // 40.7 → 42.6 "raised their flag": an English flag runs up a pole on Run's shore and waves
+      S("path", { d: "M1530,404 L1530,236", stroke: "#4E3220", "stroke-width": 5 }, svg);
+      S("circle", { cx: 1530, cy: 233, r: 5, fill: Kit.C.gold }, svg);
+      const shoreFlag = Kit.flag(svg, "england1616", { x: 1532, y: 240, w: 110, pole: 0 });
+      tl.fromTo(shoreFlag.body, { y: 120 / shoreFlag.scale, opacity: 0 }, { y: 0, opacity: 1, duration: 1.9, ease: "power2.out", immediateRender: true }, L(40.7));
+
+      // 44 "fired thirty guns": thirty puffs ripple along the Swan's rail; the counter
+      const puffs = [];
+      for (let i = 0; i < 30; i++) {
+        const x = 30 + i * 41, y = 690 - (i % 2) * 8;
+        const p = S("g", { opacity: 0, filter: piece }, st.top);
+        S("path", { d: `M${x - 18},${y} c-6,-16 10,-28 22,-20 c8,-14 30,-10 30,6 c14,0 16,18 4,22 c-8,8 -44,8 -56,-8Z`, fill: pf("#F4EFE2") }, p);
+        tl.fromTo(p, { opacity: 0, scale: 0.4, svgOrigin: `${x} ${y}` }, { opacity: 1, scale: 1, duration: 0.18, ease: "power2.out", svgOrigin: `${x} ${y}`, immediateRender: true }, L(44) + i * 0.034);
+        tl.to(p, { opacity: 0, y: -24, duration: 0.9, ease: "power1.in" }, L(44.7) + i * 0.034);
+        puffs.push(p);
+      }
+      const gc = Kit.card(st, { x: 560, y: 178, w: 300, eyebrow: "The Swan fired", big: "0 guns", bigSize: 60, bigColor: "red" });
+      gc.in(tl, L(43.95), "place");
+      Kit.counter(gc.parts.big, 0, 30, { format: "int", suffix: " guns", tl, at: L(44), dur: 1.0, ease: "none" });
+      Kit.waveFlags(tl, 0, LEN);
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4-gift"] = C4.warp(tl, G0, LEN);
+    })();
+  </script>
+</template>

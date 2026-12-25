@@ -1,0 +1,328 @@
+[
+ {
+  "t": 0.89,
+  "sfx": "ui_click_soft",
+  "gain_db": -6,
+  "note": "v6 (owner note 3a-1): chapter icon switches to THE COMPANY on 'Chapter'"
+ },
+ {
+  "t": 2.6,
+  "sfx": "waves",
+  "gain_db": -10,
+  "note": "v7 (owner note 3a-1): Portuguese carrack sails in to Banda and moors",
+  "dur": 4.0
+ },
+ {
+  "t": 1.9,
+  "sfx": "ui_click_soft",
+  "gain_db": -6,
+  "note": "v6 (owner note 3a-1): VOC flag pops in on 'the company'"
+ },
+ {
+  "t": 4.6,
+  "sfx": "stamp",
+  "gain_db": 0,
+  "note": "1512 stamp"
+ },
+ {
+  "t": 7.9,
+  "sfx": "thud",
+  "gain_db": -6,
+  "note": "v6 (owner note 3a-2): fort walls rise on 'build a fort'"
+ },
+ {
+  "t": 8.04,
+  "sfx": "thud",
+  "gain_db": -8,
+  "note": "v6 (owner note 3a-2): towers rise"
+ },
+ {
+  "t": 8.22,
+  "sfx": "flag",
+  "gain_db": -8,
+  "note": "v6 (owner note 3a-2): Portuguese flag up"
+ },
+ {
+  "t": 8.42,
+  "sfx": "march",
+  "gain_db": -8,
+  "note": "v6 (owner note 3a-2): Bandanese rush the fort",
+  "dur": 0.8
+ },
+ {
+  "t": 9.02,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -5,
+  "note": "v6 (owner note 3a-2): arrows fly on 'attacked'"
+ },
+ {
+  "t": 9.3,
+  "sfx": "ui_impact_bass_1",
+  "gain_db": -6,
+  "note": "v6 (owner note 3a-2): arrows hit, fort shakes"
+ },
+ {
+  "t": 9.36,
+  "sfx": "fire",
+  "dur": 1.0,
+  "gain_db": -8,
+  "note": "v6 (owner note 3a-2): fort catches fire"
+ },
+ {
+  "t": 9.75,
+  "sfx": "crowd_cheer",
+  "dur": 0.9,
+  "gain_db": -14,
+  "note": "v6 (owner note 3a-2): attackers' shout as the fort falls"
+ },
+ {
+  "t": 10.3,
+  "sfx": "paper_slide",
+  "gain_db": 0,
+  "note": "council mat and orang kaya figures land"
+ },
+ {
+  "t": 11.12,
+  "sfx": "quill",
+  "gain_db": -2,
+  "note": "red strike through the crown (no king)"
+ },
+ {
+  "t": 13.64,
+  "sfx": "ui_pop",
+  "gain_db": -7,
+  "note": "v6 (owner note 3a-3): village huts and links to the council"
+ },
+ {
+  "t": 14.76,
+  "sfx": "coins",
+  "gain_db": -5,
+  "note": "v6 (owner note 3a-3): coins over the council on 'rich men'"
+ },
+ {
+  "t": 16.05,
+  "sfx": "stamp",
+  "gain_db": 2,
+  "note": "ORANG KAYA card stamps on large"
+ },
+ {
+  "t": 17.95,
+  "sfx": "paper_rustle",
+  "gain_db": -2,
+  "note": "council lifts off"
+ },
+ {
+  "t": 18.2,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -4,
+  "note": "arrow Banda to Malacca draws"
+ },
+ {
+  "t": 21.33,
+  "sfx": "stamp",
+  "gain_db": 0,
+  "note": "MALACCA stamp"
+ },
+ {
+  "t": 22.53,
+  "sfx": "waves",
+  "gain_db": -10,
+  "note": "sea strip, Dutch East Indiamen arrive",
+  "dur": 2.6
+ },
+ {
+  "t": 26.1,
+  "sfx": "quill",
+  "gain_db": -3,
+  "note": "V O C draw on like ink"
+ },
+ {
+  "t": 27.7,
+  "sfx": "thud",
+  "gain_db": 0,
+  "note": "VOC seal stamps behind the letters"
+ },
+ {
+  "t": 28.1,
+  "sfx": "flag",
+  "gain_db": -12,
+  "note": "mirror VOC flags rise and wave",
+  "dur": 8.5
+ },
+ {
+  "t": 31.0,
+  "sfx": "stamp",
+  "gain_db": -2,
+  "note": "crossed swords stamp down"
+ },
+ {
+  "t": 32.0,
+  "sfx": "stamp",
+  "gain_db": -3,
+  "note": "treaty seal stamps down"
+ },
+ {
+  "t": 33.2,
+  "sfx": "coins",
+  "gain_db": -2,
+  "note": "guilder coin stamps down"
+ },
+ {
+  "t": 34.2,
+  "sfx": "thud",
+  "gain_db": -2,
+  "note": "fort stamps down"
+ },
+ {
+  "t": 36.13,
+  "sfx": "stamp",
+  "gain_db": 0,
+  "note": "A BUSINESS WITH ITS OWN ARMY"
+ },
+ {
+  "t": 39.8,
+  "sfx": "paper_rustle",
+  "gain_db": -2,
+  "note": "power icons lift off"
+ },
+ {
+  "t": 39.8,
+  "sfx": "ui_whoosh_cinematic",
+  "gain_db": -4,
+  "note": "world map fades in, logo shrinks to Banda"
+ },
+ {
+  "t": 41.33,
+  "sfx": "paper_rustle",
+  "gain_db": -4,
+  "note": "relay pins lift off one by one"
+ },
+ {
+  "t": 42.28,
+  "sfx": "ui_whoosh",
+  "gain_db": -4,
+  "note": "orange line draws Banda to Amsterdam"
+ },
+ {
+  "t": 45.0,
+  "sfx": "paper_rustle",
+  "gain_db": -3,
+  "note": "orange line and logo lift off"
+ },
+ {
+  "t": 45.87,
+  "sfx": "waves",
+  "gain_db": -10,
+  "note": "navy Banda, Dutch ships anchor",
+  "dur": 10.5
+ },
+ {
+  "t": 45.87,
+  "sfx": "ship_creak",
+  "gain_db": -12,
+  "note": "Dutch ships anchor off Neira",
+  "dur": 3.0
+ },
+ {
+  "t": 47.53,
+  "sfx": "march",
+  "gain_db": -10,
+  "note": "Bandanese close in from the trees",
+  "dur": 1.2
+ },
+ {
+  "t": 50.17,
+  "sfx": "ui_impact_bass_1",
+  "gain_db": -4,
+  "note": "46 DUTCH KILLED counter card"
+ },
+ {
+  "t": 54.12,
+  "sfx": "thud",
+  "gain_db": -2,
+  "note": "VOC flag plants on Banda Neira"
+ },
+ {
+  "t": 55.3,
+  "sfx": "paper_slide",
+  "gain_db": 0,
+  "note": "Fort Nassau cutout drops in"
+ },
+ {
+  "t": 57.45,
+  "sfx": "ui_whoosh",
+  "gain_db": -5,
+  "note": "camera pans west to Ai"
+ },
+ {
+  "t": 58.8,
+  "sfx": "paper_slide",
+  "gain_db": -3,
+  "note": "Englishman and islander step in"
+ },
+ {
+  "t": 60.58,
+  "sfx": "coins",
+  "gain_db": -3,
+  "note": "coin handed over for nutmeg"
+ },
+ {
+  "t": 63.2,
+  "sfx": "ship_creak",
+  "gain_db": -12,
+  "note": "VOC ships wait off Ai",
+  "dur": 3.0
+ },
+ {
+  "t": 66.26,
+  "sfx": "waves",
+  "gain_db": -8,
+  "note": "Dutch boats land on Ai, then the strait crossing",
+  "dur": 9.0
+ },
+ {
+  "t": 68.06,
+  "sfx": "flag",
+  "gain_db": -10,
+  "note": "VOC flag replaces England's on Ai",
+  "dur": 2.0
+ },
+ {
+  "t": 68.6,
+  "sfx": "splash",
+  "gain_db": -6,
+  "note": "islanders take to the water"
+ },
+ {
+  "t": 69.56,
+  "sfx": "ui_impact_bass_2",
+  "gain_db": -4,
+  "note": "400 DROWNED counter card"
+ },
+ {
+  "t": 74.2,
+  "sfx": "ui_whoosh",
+  "gain_db": -5,
+  "note": "camera settles on Run"
+ },
+ {
+  "t": 75.5,
+  "sfx": "ui_pop",
+  "gain_db": -6,
+  "note": "RUN pin"
+ },
+ {
+  "t": 80.03,
+  "sfx": "ship_creak",
+  "gain_db": -10,
+  "note": "English ship on the western horizon",
+  "dur": 3.0
+ },
+ {
+  "t": 80.06,
+  "sfx": "flag",
+  "gain_db": -12,
+  "note": "St George flag waving on the English ship",
+  "dur": 2.9
+ }
+]

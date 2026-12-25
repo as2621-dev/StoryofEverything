@@ -1,0 +1,91 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c3-portugal" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c3/c3.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="c3-portugal"]');
+      const tl = gsap.timeline({ paused: true });
+      const T0 = 0.0, DUR = 23.1762;
+      // scene bodies are written in v4 chapter time; M() maps them onto the v5 voice; at5() takes v5 time directly
+      const TM = [[0.0, 0.0], [0.17, 1.03], [0.53, 1.43], [1.17, 1.87], [1.61, 2.11], [2.29, 3.01], [2.63, 3.41], [2.89, 3.67], [3.35, 4.13], [3.71, 4.61], [4.65, 6.31], [5.33, 6.87], [5.49, 7.01], [5.69, 7.15], [5.91, 7.35], [6.07, 7.49], [6.27, 7.61], [6.39, 7.71], [7.15, 8.15], [7.87, 8.85], [8.29, 9.19], [8.73, 9.53], [9.61, 10.31], [10.29, 10.87], [10.43, 10.97], [10.67, 11.09], [10.99, 11.37], [11.55, 11.59], [12.03, 11.97], [12.45, 12.33], [12.79, 12.61], [13.07, 12.87], [13.33, 13.07], [14.51, 14.05], [15.01, 14.41], [15.41, 14.69], [15.67, 14.83], [16.19, 15.21], [16.87, 15.75], [17.13, 15.97], [17.27, 16.13], [17.73, 16.47], [18.71, 17.25], [19.27, 17.93], [19.75, 18.33], [20.13, 18.59], [20.37, 18.95], [20.63, 19.23], [21.13, 19.69], [21.47, 20.01], [22.15, 20.75], [22.65, 21.27], [23.39, 22.09], [23.95, 22.77], [24.21, 23.03], [24.37, 23.29], [25.27, 23.65], [25.83, 24.25], [26.55, 25.23], [26.69, 26.23], [26.99, 26.57], [27.11, 26.75], [27.33, 27.03], [27.57, 27.37], [27.91, 27.75], [28.59, 28.69], [29.09, 29.03], [30.03, 30.09], [30.59, 30.77], [30.71, 30.89], [30.91, 31.15], [31.39, 31.73], [31.77, 32.23], [32.39, 33.05], [32.63, 33.55], [33.07, 34.05], [33.19, 34.23], [33.35, 34.43], [34.31, 35.47], [34.87, 36.15], [35.21, 36.55], [35.99, 37.65], [36.13, 37.81], [36.25, 37.99], [36.93, 39.23], [37.49, 39.79], [37.87, 40.01], [38.25, 40.27], [38.51, 40.41], [38.77, 40.59], [39.27, 40.99], [39.45, 41.17], [40.49, 42.27], [41.05, 42.83], [41.29, 42.99], [41.49, 43.11], [41.97, 43.39], [44.03, 45.25], [44.63, 45.81], [45.63, 46.73], [46.03, 47.59], [46.53, 48.05], [46.91, 48.33], [47.05, 48.43], [47.35, 48.65], [47.89, 48.89], [48.11, 49.09], [49.43, 50.13], [49.73, 50.69], [49.99, 50.97], [50.33, 51.35], [50.57, 51.61], [50.83, 51.91], [50.93, 52.01], [51.45, 52.53], [52.37, 53.65], [52.49, 53.77], [52.71, 53.99], [52.89, 54.25], [53.17, 54.59], [53.71, 55.21], [54.17, 55.69], [54.29, 55.83], [54.95, 56.85], [55.55, 57.41], [55.85, 57.63], [57.09, 58.79], [57.89, 59.77], [58.23, 60.05], [58.65, 60.39], [58.89, 60.57], [59.23, 60.95], [59.67, 61.35], [59.91, 61.55], [60.09, 61.67], [60.69, 62.27], [61.61, 62.75], [61.73, 63.35], [62.03, 63.53], [62.77, 63.79], [62.97, 63.95], [63.15, 64.09], [63.35, 64.27], [64.53, 65.85], [65.13, 66.37], [65.83, 67.05], [66.29, 67.59], [66.55, 67.81], [66.83, 68.09], [67.95, 69.01], [68.35, 69.53], [68.99, 69.97], [69.75, 70.69], [70.27, 70.95], [70.71, 71.35], [70.99, 71.69], [71.23, 71.97], [71.53, 72.23], [71.71, 72.39], [72.45, 75.49], [73.05, 76.01], [73.37, 76.13], [73.61, 76.29], [74.13, 76.59], [74.53, 76.83], [75.41, 77.33], [75.69, 77.93], [75.99, 78.15], [76.09, 78.23], [76.37, 78.41], [77.33, 79.41], [77.93, 79.93], [78.13, 80.05], [78.55, 80.31], [78.89, 80.55], [79.13, 80.73], [81.77, 83.8]];
+      const M = (v) => { if (v <= TM[0][0]) return TM[0][1] + v - TM[0][0]; for (let i = 1; i < TM.length; i++) { const [a, b] = TM[i - 1], [c, d] = TM[i]; if (v <= c) return c > a ? b + (v - a) * (d - b) / (c - a) : d; } const L = TM[TM.length - 1]; return L[1] + v - L[0]; };
+      const at = (g) => +(M(g) - T0).toFixed(3);
+      const at5 = (g) => +(g - T0).toFixed(3);
+      const C = Kit.C, S = C3.S;
+      const lift = (t, x, o) => Kit.exit(tl, at(t), x, Object.assign({ style: "lift" }, o || {}));
+
+      const st = Kit.stage(root, { theme: "cream", date: "1512", active: 1, disclaimer: "Routes illustrative" });
+      // v6 (owner note 3a-1): the chapter icon lights on "Chapter" (see the chapter card at the end)
+      const map = Kit.flatMap(st.svg, { projection: "equirect", fitBounds: [[96, -13], [135, 9]], land: "50m" });
+      const lane = [[102.25, 2.2], [104.6, 1.0], [107.5, -3.4], [113, -5.4], [120.5, -7.0], [126, -6.2], [129.9, -4.53]];
+      // v7 (owner note 3a-1): the ship sails in once and stays, moored just west of Banda; no return trip, no sacks
+      const out = Kit.route(st.svg, map, lane.slice(0, -1).concat([[128.0, -5.4]]), { greatCircle: false, smooth: true, color: "ink2", dash: "dotted", width: 4 });
+      const pM = Kit.pin(map, Kit.places.malacca, "Malacca", { pos: "ul" }); pM.in(tl, 0.0);
+      const pB = Kit.pin(map, Kit.places.banda, "Banda", { pos: "ur" }); pB.in(tl, 0.0);
+      const ttl = Kit.title(st, "The *company*", { kicker: "Chapter three", y: 190 }); gsap.set(ttl.el, { opacity: 0 }); // v6: replaced by the chapter card
+      // a Portuguese carrack: the kit's square-rigger, English stripes hidden, the red cross of the Order of Christ on the main sail
+      const ship = Kit.vehicle(map, "englishShip", { scale: 0.55 });
+      const art = ship.art.children; art[art.length - 1].setAttribute("opacity", 0); art[art.length - 2].setAttribute("opacity", 0);
+      C3.pieces(st, ship.art, [{ d: "M-1,-146 L9,-146 L9,-136 L19,-136 L19,-126 L9,-126 L9,-116 L-1,-116 L-1,-126 L-11,-126 L-11,-136 L-1,-136Z", fill: "red", flat: true }]);
+      const sl = C3.shipLabel(ship, "PORTUGUESE");
+      // v7: under way as the card fades, sailing on "The Portuguese" (3.04), moored on "came first" (3.67-4.06)
+      Kit.ride(ship, out, tl, at5(2.6), 1.55, "power1.inOut");
+      tl.fromTo(ship.body, { opacity: 0 }, { opacity: 1, duration: 0.25 }, at5(2.6));
+      const b = map.project(Kit.places.banda), m = map.project(Kit.places.malacca);
+      const s1512 = Kit.stamp(st, "1512", { x: b[0] - 120, y: b[1] + 175, rotate: 5 }); s1512.in(tl, at(3.7));
+      lift(5.6, s1512);
+      // (the Banda close-up covers 4.95 - 19.75; the date moves on beneath it)
+      Kit.setDate(tl, at(5.15), "1529");
+      tl.set(ship.el, { opacity: 0 }, at(7.0));
+      Kit.exit(tl, at(5.5), [out, ttl], { style: "fade" });
+      // 19.29: bought second-hand, in Malacca
+      const arrow = Kit.route(st.svg, map, lane.slice().reverse(), { greatCircle: false, smooth: true, color: "red", dash: false, width: 6, arrow: true });
+      arrow.drawOn(tl, at(19.6), 1.7, "power2.inOut");
+      const mid = Kit.pathPoint(arrow, 0.5);
+      Kit.label(st.top, [mid.x, mid.y + 54], "Bought second-hand", { anchor: "middle", size: 28, haloColor: "sea" }).in(tl, at(21.45));
+      Kit.cutout(st, "sack", { x: m[0] + 70, y: m[1] + 70, size: 70 }).place(tl, at(22.2), { from: "right", dist: 30 });
+      Kit.stamp(st, "MALACCA", { x: m[0] + 60, y: m[1] + 170, rotate: -4, size: 30 }).in(tl, at(22.7));
+
+      // ---------- v6 chapter card (owner note 3a-1). v5 times from the narration's energy: "Chapter" 0.89,
+      // "the company" 1.87-2.30, "The Portuguese" 3.05.
+      const cover = st.el.querySelector(".kit-bg").cloneNode(true);
+      st.el.insertBefore(cover, st.el.querySelector(".kit-vignette"));
+      const head = Kit.title(st, "Chapter 3", { align: "center", y: 300, size: 132 });
+      cover.appendChild(head.el);
+      const cvs = S("svg", { class: "kit-svg", viewBox: "0 0 1920 1080", width: 1920, height: 1080 }, cover);
+      const RX = 960, RY = 600;
+      const glow = S("circle", { cx: RX, cy: RY, r: 190, fill: "#E8B04A", opacity: 0 }, cvs);
+      glow.style.filter = "blur(30px)";
+      const cG = S("g", {}, cvs);
+      Kit.cutout(cG, "flagVOC", { x: RX - 4, y: RY + 96, scale: 1.75 });
+      const cLab = Kit.label(cvs, [RX, RY + 198], "The Company", { font: "serif", weight: 700, size: 54, anchor: "middle", color: "red", halo: false });
+      const chipEl = st.el.querySelector(".kit-chip");
+      head.in(tl, at5(0.82));
+      Kit.setReason(tl, at5(0.89), 2);
+      tl.fromTo(cG, { opacity: 0, scale: 0.6, svgOrigin: RX + " " + RY }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.5)", svgOrigin: RX + " " + RY, immediateRender: true }, at5(1.86));
+      tl.to(cG, { scale: 1.07, duration: 0.9, ease: "sine.inOut", svgOrigin: RX + " " + RY }, at5(2.36));
+      tl.fromTo(glow, { opacity: 0, attr: { r: 170 } }, { opacity: 0.36, attr: { r: 215 }, duration: 0.3, ease: "sine.inOut", immediateRender: true }, at5(1.92));
+      tl.to(glow, { opacity: 0.2, attr: { r: 190 }, duration: 0.25, ease: "sine.inOut", yoyo: true, repeat: 1 }, at5(2.22));
+      tl.fromTo(cLab.el, { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out", immediateRender: true }, at5(1.98));
+      tl.to(cover, { opacity: 0, duration: 0.45, ease: "power1.inOut" }, at5(2.58));
+      tl.set(cover, { display: "none" }, at5(3.05));
+      if (chipEl) tl.fromTo(chipEl, { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power1.inOut", immediateRender: true }, at5(2.58));
+
+      tl.to({}, { duration: 0.01 }, DUR - 0.01);
+      window.__timelines["c3-portugal"] = tl;
+    })();
+  </script>
+</template>

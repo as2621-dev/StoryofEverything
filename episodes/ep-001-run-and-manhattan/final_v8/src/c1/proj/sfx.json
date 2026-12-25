@@ -1,0 +1,135 @@
+[
+ {
+  "t": 0.73,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "grater and nutmeg slide in from the right"
+ },
+ {
+  "t": 3.62,
+  "sfx": "grater",
+  "gain_db": 0,
+  "note": "the seed rubs down the grater (3 strokes, 3.62-4.46; v6 owner note 1a-1)"
+ },
+ {
+  "t": 7.15,
+  "sfx": "paper_slide",
+  "gain_db": -3,
+  "note": "apothecary jar slides in at 'as medicine'"
+ },
+ {
+  "t": 8.3,
+  "sfx": "ui_whoosh_cinematic",
+  "gain_db": -4,
+  "note": "kitchen and seed lift off, night, map slides in (1600s)"
+ },
+ {
+  "t": 9.89,
+  "sfx": "sword",
+  "gain_db": -3,
+  "note": "crossed swords stamp big over Banda at 'wars were fought'"
+ },
+ {
+  "t": 13.06,
+  "sfx": "paper_slide",
+  "gain_db": -5,
+  "note": "v8: red marker opens into the Banda Islands; shore slides up with fifteen islanders"
+ },
+ {
+  "t": 20.95,
+  "sfx": "flag",
+  "dur": 7.5,
+  "gain_db": -10,
+  "note": "Grenada flag rises and waves (1974)"
+ },
+ {
+  "t": 22.45,
+  "sfx": "ui_whoosh",
+  "gain_db": -6,
+  "note": "camera pushes in on the nutmeg in the hoist"
+ },
+ {
+  "t": 26.25,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -6,
+  "note": "flag lifts, navy world map (1667), seed on Banda"
+ },
+ {
+  "t": 28.82,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "Manhattan slides in at the mouth of the Hudson"
+ },
+ {
+  "t": 29.93,
+  "sfx": "stamp",
+  "gain_db": -2,
+  "note": "SIGNED AWAY seal stamps across Manhattan"
+ },
+ {
+  "t": 30.57,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -7,
+  "note": "Manhattan slides off west, the seed on Banda glows"
+ },
+ {
+  "t": 34.04,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -6,
+  "note": "cut to cream (Today), headline"
+ },
+ {
+  "t": 35.81,
+  "sfx": "paper_slide",
+  "gain_db": -6,
+  "note": "seed pops in under the headline"
+ },
+ {
+  "t": 37.77,
+  "sfx": "paper_slide",
+  "gain_db": -6,
+  "note": "flag pops in"
+ },
+ {
+  "t": 39.78,
+  "sfx": "paper_slide",
+  "gain_db": -6,
+  "note": "Manhattan pops in"
+ },
+ {
+  "t": 44.07,
+  "sfx": "ui_click_soft",
+  "gain_db": -6,
+  "note": "icon: THE SEED (v6: on the name's word, owner note 1b-2)"
+ },
+ {
+  "t": 44.95,
+  "sfx": "ui_click_soft",
+  "gain_db": -6,
+  "note": "icon: THE ROUTE (v6: on the name's word, owner note 1b-2)"
+ },
+ {
+  "t": 45.92,
+  "sfx": "ui_click_soft",
+  "gain_db": -6,
+  "note": "icon: THE COMPANY (v6: on the name's word, owner note 1b-2)"
+ },
+ {
+  "t": 46.97,
+  "sfx": "ui_click_soft",
+  "gain_db": -6,
+  "note": "icon: THE ISLAND (v6: on the name's word, owner note 1b-2)"
+ },
+ {
+  "t": 48.17,
+  "sfx": "ui_click_soft",
+  "gain_db": -6,
+  "note": "icon: THE TREATY (v6: on the name's word, owner note 1b-2)"
+ },
+ {
+  "t": 48.89,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -7,
+  "note": "big icons shrink up into the chapter bar"
+ }
+]

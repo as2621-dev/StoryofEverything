@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"channel","type":"string","label":"Channel wordmark","default":"STORY OF EVERYTHING INTERESTING"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #E7DEC8; }
+      #root { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- Old Routes ep-001 round 5, chapter c2 (2a "The seed" + 2b "The route"). 2282 frames at 30 fps. -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="76.0500" data-width="1920" data-height="1080">
+      <div id="c2-moluccas" data-composition-id="c2-moluccas" data-composition-src="compositions/c2-moluccas.html"
+        data-start="0" data-duration="13.078" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="c2-banda" data-composition-id="c2-banda" data-composition-src="compositions/c2-banda.html"
+        data-start="11.7344" data-duration="8.0584" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 2"></div>
+      <div id="c2-fruit" data-composition-id="c2-fruit" data-composition-src="compositions/c2-fruit.html"
+        data-start="19.186" data-duration="8.9777" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 3"></div>
+      <div id="c2-world" data-composition-id="c2-world" data-composition-src="compositions/c2-world.html"
+        data-start="27.7137" data-duration="4.8332" data-track-index="4" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 4"></div>
+      <div id="c2-clock" data-composition-id="c2-clock" data-composition-src="compositions/c2-clock.html"
+        data-start="31.7475" data-duration="7.0875" data-track-index="5" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 5"></div>
+      <div id="c2-route" data-composition-id="c2-route" data-composition-src="compositions/c2-route.html"
+        data-start="38.5336" data-duration="37.5164" data-track-index="6" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 6"></div>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

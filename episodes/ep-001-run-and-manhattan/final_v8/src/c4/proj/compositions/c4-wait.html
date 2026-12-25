@@ -1,0 +1,55 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4-wait" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      // 4b, chapter 102.2–106.3: "But on Run, Courthope held on": the camera swings back to Run; the English flag still
+      // waving, English and Bandanese hands at the guns, the day counter still climbing
+      const G0 = 102.2, LEN = 4.0, L = (t) => t - G0;
+      const root = document.querySelector('[data-composition-id="c4-wait"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "navy", active: 3, date: "1619" });
+      Kit.chip(st, "Banda Islands · schematic", { x: 1128, y: 1004 });
+      st.fadeIn(tl, 0, 0.3);
+
+      // same framing as the siege
+      const isl = Kit.islands(st.svg, { center: [129.69, -4.548], scale: 20000, x: 1000, y: 540, labelSide: { run: "below", nailaka: "right" } });
+      ["run", "nailaka"].forEach(k => { const l = isl.islands[k].label; if (l) tl.set(l.el, { opacity: 1 }, 0); });
+      const R = isl.islands.run.xy;
+      const FA = [R[0] - 120, R[1] + 40], FB = [R[0] + 120, R[1] - 30];
+      [FA, FB].forEach((p, k) => {
+        C4.cut(st, C4.P.fortEN(), { x: p[0], y: p[1], size: 74 });
+        const lab = Kit.label(st.top, [p[0], p[1] + 66], k ? "Fort Defence" : "Fort Swan", { anchor: "middle", size: 18, weight: 700, haloColor: "sea" });
+        tl.set(lab.el, { opacity: 1 }, 0);
+        [[-44, -40], [44, -40], [0, 46]].forEach(([dx, dy]) => Kit.cutout(st, "canon", { x: p[0] + dx, y: p[1] + dy, size: 26 }));
+      });
+      const PX = FA[0] - 2, PY0 = FA[1] - 92;
+      C4.S("path", { d: `M${PX},${PY0 - 2} L${PX},${FA[1] - 6}`, stroke: "#C9B58E", "stroke-width": 3.5 }, st.top);
+      Kit.flag(st, "england1616", { x: PX + 1, y: PY0, w: 64, pole: 0 });
+      tl.fromTo([st.svg, st.top], { x: 260 }, { x: 0, duration: 0.7, ease: "power3.out", immediateRender: true }, 0);
+
+      // English and Bandanese figures at the guns
+      [["englishman", FA, -78, 0.35], ["bandanese", FA, 70, 0.45], ["englishman", FB, 78, 0.55], ["bandanese", FB, -70, 0.65]].forEach(([kind, p, dx, t]) => {
+        const f = Kit.figure(st, kind, { x: p[0] + dx, y: p[1] - 40, scale: 0.26 });
+        f.place(tl, t, { from: "bottom", dist: 14 });
+      });
+
+      C4.garrison(st);
+      C4.days(st, tl, G0, LEN);
+      // 103.3 "Courthope held on"
+      const held = Kit.label(st.top, [R[0] - 300, R[1] + 330], "Courthope held on", { anchor: "middle", size: 26, color: "red", haloColor: "sea", weight: 700 });
+      held.in(tl, L(103.3));
+      Kit.waveFlags(tl, 0, LEN);
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4-wait"] = C4.warp(tl, G0, LEN);
+    })();
+  </script>
+</template>

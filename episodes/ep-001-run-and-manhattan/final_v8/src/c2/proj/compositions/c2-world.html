@@ -1,0 +1,55 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c2-world" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c2/c2.js"></script>
+  <script>
+    (function () {
+      // 2a, paragraph 15: every nutmeg in the world came from these few islands. Local = chapter - 28.0.
+      const T0 = 28.0, LEN = 5.6, L = (t) => t - T0;
+      const root = document.querySelector('[data-composition-id="c2-world"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", active: 0, date: "c. 1500" });
+      st.fadeIn(tl, 0, 0.5);
+      const S = C2.S, C = Kit.C;
+      const map = Kit.flatMap(st.svg, { projection: "naturalEarth", land: "110m", fitBounds: [[-175, -56], [178, 76]], graticule: true, minArea: 4 });
+
+      // every coastline fades to grey...
+      tl.fromTo(map.gLand, { opacity: 1 }, { opacity: 0.3, duration: 0.9, ease: "power1.inOut" }, L(29.1));
+
+      // ...except the Banda group, which glows amber
+      const b = map.project(Kit.places.banda);
+      const glowG = S("g", {}, st.svg);
+      const halo = S("circle", { cx: b[0], cy: b[1], r: 34, fill: C.gold, opacity: 0.5, filter: C2.filt(st, "glow") }, glowG);
+      const ring = S("circle", { cx: b[0], cy: b[1], r: 22, fill: "none", stroke: C.gold, "stroke-width": 3 }, glowG);
+      const core = S("circle", { cx: b[0], cy: b[1], r: 9, fill: C.gold, stroke: C.ink, "stroke-width": 2, filter: C2.filt(st, "pinlift") }, glowG);
+      const so = b[0] + " " + b[1];
+      tl.fromTo(core, { scale: 0, svgOrigin: so }, { scale: 1, duration: 0.25, ease: "back.out(2)", svgOrigin: so }, L(28.45));
+      tl.fromTo(halo, { opacity: 0 }, { opacity: 0.55, duration: 0.5, ease: "power2.out" }, L(28.5));
+      tl.fromTo(ring, { scale: 0.6, opacity: 0, svgOrigin: so }, { scale: 1, opacity: 1, duration: 0.45, ease: "power2.out", svgOrigin: so }, L(28.6));
+      // one slow amber pulse as the rest goes grey
+      tl.fromTo(ring, { scale: 1, opacity: 1, svgOrigin: so }, { scale: 2.4, opacity: 0, duration: 1.4, ease: "power2.out", svgOrigin: so, immediateRender: false }, L(30.0));
+      const lab = Kit.label(st.svg, [b[0] + 26, b[1] + 44], "Banda Islands", { size: 22, color: "ink", haloColor: "sea" });
+      lab.in(tl, L(28.8));
+
+      const card = Kit.card(st, { x: 120, y: 760, w: 560, eyebrow: "Nutmeg · for centuries", big: "The world's *only* source", bigSize: 60 });
+      card.in(tl, L(30.45), "place");
+      // 33.03: the card lifts off (the tree clock comes in over the map)
+      Kit.exit(tl, L(33.3), [card.el], { style: "lift" });
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c2-world"] = C2.warp(tl, T0, LEN);
+    })();
+  </script>
+</template>

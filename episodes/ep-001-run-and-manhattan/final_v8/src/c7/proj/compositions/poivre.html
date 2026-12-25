@@ -1,0 +1,105 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+    .c7-chip { position: absolute; padding: 5px 9px 4px; font-family: "IBM Plex Mono", monospace; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; color: #4A4234; text-transform: uppercase; white-space: nowrap; }
+    .c7-chip-sheet { position: absolute; inset: 0; }
+    .c7-chip-text { position: relative; }
+    .c7-note { position: absolute; padding: 10px 16px 9px; font-family: "IBM Plex Mono", monospace; font-size: 20px; font-weight: 600; letter-spacing: 0.12em; color: #242018; white-space: nowrap; }
+  </style>
+  <div id="root" data-composition-id="poivre" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c7/c7.js"></script>
+  <script>
+    (function () {
+      // 7a part 1 (chapter 0–20.2, v5 voice): "Then it cracked"; France wants in; Pierre Poivre's idea; seedlings smuggled to Mauritius.
+      const T0 = 0, at = (t) => t - T0, LEN = 20.2;
+      const root = document.querySelector('[data-composition-id="poivre"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", date: "1760s", active: -1, disclaimer: "Routes illustrative" });
+      const map = Kit.flatMap(st.svg, { projection: "equirect", fitBounds: [[25, -42], [145, 22]], land: "50m" });
+      const P = Kit.places;
+
+      // the Dutch line, whole: Banda to the Cape and on to Amsterdam (on screen from frame 0: a hard-cut start)
+      const dutch = Kit.route(st.svg, map, Kit.routes.bandaAmsterdam, { color: "#D9772E", width: 6, dash: false, greatCircle: false, smooth: true, drawn: true });
+      Kit.label(map, map.project([88, -27]), "VOC monopoly", { size: 18, color: "#894512", tracking: "0.16em" });
+      Kit.pin(map, P.banda, "Banda", { pos: "r", size: 22 });
+      const MAUR = [57.58, -20.1];
+      const mPin = Kit.pin(map, MAUR, "Mauritius", { pos: "dr", size: 22 });
+      mPin.in(tl, at(0.15));
+      const mol = Kit.label(map, map.project([128.6, -0.6]), "Moluccas", { font: "ocean", size: 24, anchor: "middle", color: "ink2" });
+      mol.in(tl, at(10.45), "fade");
+
+      // the French royal flag rises behind the portrait as "France wanted" opens
+      const flag = Kit.flag(st.svg, "franceRoyal", { lis: true, x: 118, y: 232, w: 390, pole: 2.55 });
+      flag.place(tl, at(3.05), { from: "bottom", dist: 60, rot: 2 });
+      flag.wave(tl, at(3.05), 16.4);
+
+      // Pierre Poivre, the real engraving (B&W) with a credit chip
+      const por = Kit.portrait(st, { src: "assets/portraits/poivre_grognard_1783.jpg", name: "Pierre Poivre", role: "French intendant of Mauritius", x: 330, y: 560, w: 270, fit: "xMidYMin slice", seed: 7 });
+      C7.note(por.el, st.svg, "Engraving by Grognard, 1783. Bibliothèque nationale de France", "c7-chip", { marginTop: "8px", position: "relative" });
+      por.in(tl, at(5.95));
+
+      // "Poivre = pepper": a small mono card pinned to the frame
+      const pep = C7.note(por.el, st.svg, "POIVRE = 'PEPPER'", "c7-note", { left: "238px", top: "40px", bg: "#F4EFE2" });
+      tl.fromTo(pep, { opacity: 0, scale: 1.25, rotation: 5 }, { opacity: 1, scale: 1, rotation: 5, duration: 0.3, ease: "back.out(1.6)" }, at(11.5));
+
+      // the smuggling line, Moluccas to Mauritius; two small boats under French flags carrying potted seedlings
+      const french = Kit.route(st.svg, map, [[128.4, -2.4], [127.2, -6.8], [123, -10.4], [112, -12.8], [95, -17.6], [75, -20.6], MAUR],
+        { color: "red", dash: "dotted", width: 5, greatCircle: false, smooth: true });
+      const boats = [0, 1].map((k) => {
+        const b = Kit.vehicle(map, "prau", { scale: k ? 0.36 : 0.42 });
+        [-40, -4, 32].forEach((px) => { const g = C7.S("g", { transform: `translate(${px},-22) scale(0.42)` }, b.wob); C7.art(g, C7.P.pot()); });
+        Kit.flag(b.wob, "franceRoyal", { lis: true, x: 4, y: -186, w: 92, pole: 1.3 });
+        return b;
+      });
+      tl.fromTo(boats[0].body, { opacity: 0 }, { opacity: 1, duration: 0.3 }, at(10.65));
+      Kit.ride(boats[0], french, tl, at(10.65), 3.0, "power1.inOut");
+      tl.fromTo(boats[1].body, { opacity: 0 }, { opacity: 1, duration: 0.3 }, at(11.05));
+      Kit.ride(boats[1], french, tl, at(11.05), 2.75, "power1.inOut", { draw: false });
+
+      Kit.exit(tl, at(13.95), boats, { style: "lift", stagger: 0.08 });
+      // where the dotted line crosses the orange one: the crack
+      let best = { d: 1e9 };
+      french.lut.filter((p) => p.x < 1350).forEach((p) => dutch.lut.forEach((q) => { const dd = Math.hypot(p.x - q.x, p.y - q.y); if (dd < best.d) best = { d: dd, x: q.x, y: q.y, l: q.l }; }));
+      const cp = Kit.pathPoint(dutch, best.l / dutch.length);
+      const gCrack = C7.S("g", { transform: `translate(${cp.x},${cp.y}) rotate(${cp.angle})` }, map.gRoutes);
+      const gap = C7.S("rect", { x: -9, y: -9, width: 18, height: 18, fill: Kit.paperFill(st.svg, Kit.C.sea) }, gCrack);
+      const tearL = C7.S("g", null, gCrack), tearR = C7.S("g", null, gCrack);
+      C7.S("path", { d: "M-9,-9 L-6,-4 L-11,0 L-7,4 L-9,9", fill: "none", stroke: Kit.C.red, "stroke-width": 3, "stroke-linejoin": "round" }, tearL);
+      C7.S("path", { d: "M9,-9 L12,-4 L7,0 L11,4 L9,9", fill: "none", stroke: Kit.C.red, "stroke-width": 3, "stroke-linejoin": "round" }, tearR);
+      // a hairline from frame 0 (as left in 6b); it splits open on "cracked"
+      gsap.set(gap, { attr: { x: -1, width: 2 } }); gsap.set(tearL, { x: 8 }); gsap.set(tearR, { x: -8 });
+      tl.fromTo(gap, { attr: { x: -1, width: 2 } }, { attr: { x: -12, width: 24 }, duration: 0.3, ease: "power3.out" }, at(1.5));
+      tl.fromTo(tearL, { x: 8 }, { x: -3, duration: 0.3, ease: "power3.out" }, at(1.5));
+      tl.fromTo(tearR, { x: -8 }, { x: 3, duration: 0.3, ease: "power3.out" }, at(1.5));
+
+      // early 1770s: the nutmeg sapling in the Pamplemousses garden; the crack widens a little
+      Kit.setDate(tl, at(14.9), "Early 1770s", st);
+      const gard = C7.obj(st.top, C7.P.garden(), { x: 760, y: 905, size: 150 });
+      gard.place(tl, at(16.6), { from: "bottom" });
+      const leader = Kit.route(st.top, null, [[mPin.xy[0] + 6, mPin.xy[1] + 14], [720, 842]], { color: "ink2", width: 2, dash: [5, 6], greatCircle: false });
+      leader.drawOn(tl, at(16.85), 0.4);
+      const gl = Kit.label(st.top, [858, 905], "Pamplemousses", { size: 20, haloColor: "sea" });
+      const gl2 = Kit.label(st.top, [858, 931], "near Port Louis", { size: 15, color: "ink2", haloColor: "sea" });
+      gl.in(tl, at(17.1)); gl2.in(tl, at(17.25));
+      tl.fromTo(gap, { attr: { x: -12, width: 24 } }, { attr: { x: -18, width: 36 }, immediateRender: false, duration: 0.5, ease: "power2.inOut" }, at(17.75));
+      tl.fromTo(tearL, { x: -3 }, { immediateRender: false, x: -9, duration: 0.5, ease: "power2.inOut" }, at(17.75));
+      tl.fromTo(tearR, { x: 3 }, { immediateRender: false, x: 9, duration: 0.5, ease: "power2.inOut" }, at(17.75));
+
+      // finished: portrait, flag, garden and boats lift off
+      Kit.exit(tl, at(18.65), [por, flag, gard, gl.el, gl2.el, leader.g], { style: "lift", stagger: 0.05 });
+
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["poivre"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,192 @@
+[
+ {
+  "t": 0.8,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "'Now, back to the kitchen': 1a's mug of eggnog slides back in"
+ },
+ {
+  "t": 1.1,
+  "sfx": "paper_slide",
+  "gain_db": -7,
+  "note": "1a's grater slides back in"
+ },
+ {
+  "t": 2.1,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -9,
+  "note": "mug and grater lift off before the 1626 card"
+ },
+ {
+  "t": 2.75,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "1626 price card and the labourer slide in"
+ },
+ {
+  "t": 5.83,
+  "sfx": "quill",
+  "gain_db": -6,
+  "note": "'4 guilders' writes on"
+ },
+ {
+  "t": 8.84,
+  "sfx": "coins",
+  "gain_db": -6,
+  "note": "the week of days fills red: a week's pay"
+ },
+ {
+  "t": 12.69,
+  "sfx": "coins",
+  "gain_db": -2,
+  "note": "the $75 bar grows"
+ },
+ {
+  "t": 14.34,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "right card lands: about $6 to the farmer"
+ },
+ {
+  "t": 17.75,
+  "sfx": "coins",
+  "gain_db": -8,
+  "note": "the small $6 bar grows"
+ },
+ {
+  "t": 19.61,
+  "sfx": "ui_whoosh",
+  "gain_db": -4,
+  "note": "kitchen lifts off, navy"
+ },
+ {
+  "t": 20.09,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "Courthope silhouette and the nutmeg tree placed"
+ },
+ {
+  "t": 23.55,
+  "sfx": "tree_fall",
+  "gain_db": 0,
+  "note": "Run's nutmeg tree tips over and lands"
+ },
+ {
+  "t": 26.73,
+  "sfx": "paper_slide",
+  "gain_db": -6,
+  "note": "row of fifteen figures slides in"
+ },
+ {
+  "t": 29.88,
+  "sfx": "ui_whoosh",
+  "gain_db": -4,
+  "note": "everything lifts off; the Banda map"
+ },
+ {
+  "t": 31.41,
+  "sfx": "waves",
+  "dur": 5.2,
+  "gain_db": -8,
+  "note": "sea bed under the boat sailing east to Kei"
+ },
+ {
+  "t": 37.73,
+  "sfx": "ui_pop",
+  "gain_db": -6,
+  "note": "village pins Banda Eli, Banda Elat"
+ },
+ {
+  "t": 38.24,
+  "sfx": "paper_slide",
+  "gain_db": -3,
+  "note": "Banda language card at 'still speak'"
+ },
+ {
+  "t": 42.4,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -6,
+  "note": "back to the two-island map, cream"
+ },
+ {
+  "t": 43.05,
+  "sfx": "paper_rustle",
+  "gain_db": -8,
+  "note": "Run's trees grow back"
+ },
+ {
+  "t": 45.95,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "islands lift off; Manhattan cutout slides in (counters)"
+ },
+ {
+  "t": 49.8,
+  "sfx": "paper_slide",
+  "gain_db": -5,
+  "note": "Run and the nutmeg sack slide in"
+ },
+ {
+  "t": 52.64,
+  "sfx": "clock_tick",
+  "dur": 1.5,
+  "gain_db": -9,
+  "note": "stopwatch ticks 0 to 10, coins stack"
+ },
+ {
+  "t": 54.76,
+  "sfx": "paper_slide",
+  "gain_db": -2,
+  "note": "the balance returns"
+ },
+ {
+  "t": 55.35,
+  "sfx": "flag",
+  "dur": 10.2,
+  "gain_db": -12,
+  "note": "the two flags wave over the pans"
+ },
+ {
+  "t": 61.9,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "'Tell us in the comments' card"
+ },
+ {
+  "t": 65.57,
+  "sfx": "ui_whoosh_short",
+  "gain_db": -6,
+  "note": "the balance lifts off; dissolve to the kitchen"
+ },
+ {
+  "t": 65.99,
+  "sfx": "grater",
+  "gain_db": -2,
+  "note": "r6 7b-7: four strokes from \"grate\"",
+  "dur": 1.2
+ },
+ {
+  "t": 68.58,
+  "sfx": "ui_click_soft",
+  "gain_db": -9,
+  "note": "r6 7b-7: the seed glows on \"seed\""
+ },
+ {
+  "t": 71.06,
+  "sfx": "ui_whoosh",
+  "gain_db": -4,
+  "note": "end card: logo moves to the centre, navy"
+ },
+ {
+  "t": 77.1,
+  "sfx": "paper_slide",
+  "gain_db": -4,
+  "note": "subscribe button slides in"
+ },
+ {
+  "t": 77.6,
+  "sfx": "ui_click_soft",
+  "gain_db": -2,
+  "note": "subscribe pressed"
+ }
+]

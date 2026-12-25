@@ -1,0 +1,202 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c4-siege" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c4/c4.js"></script>
+  <script>
+    (function () {
+      // 4b, chapter 59.9–93.30: forts and guns; three Dutch ships; the Swan taken (90 minutes, 5 killed); the Defence
+      // lost to mutiny (9 men); both ships lost, but the flag goes up again; the blockade ring, sago from Seram, the day
+      // counter; relief ships lost (1618). Hard cut in from the split frame.
+      const G0 = 59.9, LEN = 36.6, L = (t) => t - G0;
+      const root = document.querySelector('[data-composition-id="c4-siege"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "navy", active: 3, date: "December 1616" });
+      Kit.chip(st, "Banda Islands · schematic", { x: 1128, y: 1004 });
+      const S = C4.S;
+
+      const isl = Kit.islands(st.svg, { center: [129.69, -4.548], scale: 20000, x: 1000, y: 540, labelSide: { run: "below", nailaka: "right" } });
+      ["run", "nailaka"].forEach(k => { const l = isl.islands[k].label; if (l) tl.set(l.el, { opacity: 1 }, 0); });
+      const R = isl.islands.run.xy;
+      C4.garrison(st); // the 39, lower left (from the split frame)
+
+      // the Swan and the Defence at anchor south-west of Run
+      const swan = C4.ship(st, { type: "englishShip", x: 0, y: 0, scale: 0.38 }), defence = C4.ship(st, { type: "englishShip", x: 0, y: 0, scale: 0.38 });
+      const SW = [R[0] - 420, R[1] + 270], DF = [R[0] - 200, R[1] + 350];
+      gsap.set(swan.g, { x: SW[0], y: SW[1] }); gsap.set(defence.g, { x: DF[0], y: DF[1] });
+      const swanL = Kit.label(swan.g, [0, 32], "Swan", { anchor: "middle", size: 20, weight: 700 });
+      const defL = Kit.label(defence.g, [0, 32], "Defence", { anchor: "middle", size: 20, weight: 700 });
+      tl.set([swanL.el, defL.el], { opacity: 1 }, 0);
+
+      // 59.95 guns rolled off the ships and hauled uphill by English and Bandanese hands; two forts, three guns each
+      const FA = [R[0] - 120, R[1] + 40], FB = [R[0] + 120, R[1] - 30];
+      const haul = [];
+      [[SW, FA, 0], [DF, FB, 0.25]].forEach(([from, to, d]) => {
+        const can = Kit.cutout(st, "canon", { x: from[0] + 40, y: from[1] - 40, size: 46 });
+        tl.fromTo(can.body, { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: true }, 0.1 + d);
+        tl.to(can.body, { x: (to[0] - from[0] - 60) / can.scale, y: (to[1] - from[1] + 60) / can.scale, duration: 1.9, ease: "power1.inOut" }, 0.35 + d);
+        const e = Kit.figure(st, "englishman", { x: from[0] + 10, y: from[1] - 70, scale: 0.3 });
+        const b = Kit.figure(st, "bandanese", { x: from[0] + 75, y: from[1] - 70, scale: 0.3 });
+        [e, b].forEach((f, j) => {
+          tl.fromTo(f.body, { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: true }, 0.1 + d + j * 0.08);
+          f.walk(tl, 0.35 + d, 1.9, { dx: to[0] - from[0] - 60, dy: to[1] - from[1] + 60 });
+        });
+        haul.push(can, e, b);
+      });
+      [[FA, "Fort Swan", 1.0], [FB, "Fort Defence", 1.4]].forEach(([p, name, t]) => {
+        const f = C4.cut(st, C4.P.fortEN(), { x: p[0], y: p[1], size: 74 });
+        Kit.place(tl, f, t, { from: "top", dist: 24 });
+        const lab = Kit.label(st.top, [p[0], p[1] + 66], name, { anchor: "middle", size: 18, weight: 700, haloColor: "sea" });
+        lab.in(tl, t + 0.3);
+        [[-44, -40], [44, -40], [0, 46]].forEach(([dx, dy], i) => {
+          const g = Kit.cutout(st, "canon", { x: p[0] + dx, y: p[1] + dy, size: 26 });
+          g.place(tl, t + 0.5 + i * 0.12, { from: "top", dist: 14 });
+        });
+      });
+      // the English flag on Run: its own pole, so it can come down and go up again
+      const PX = FA[0] - 2, PY0 = FA[1] - 92, PY1 = FA[1] - 34;
+      const pole = S("path", { d: `M${PX},${PY0 - 2} L${PX},${FA[1] - 6}`, stroke: "#C9B58E", "stroke-width": 3.5, opacity: 0 }, st.top);
+      const fortFlag = Kit.flag(st, "england1616", { x: PX + 1, y: PY0, w: 64, pole: 0 });
+      tl.to(pole, { opacity: 1, duration: 0.3 }, 1.6);
+      fortFlag.place(tl, 1.7, { from: "bottom", dist: 20 });
+
+      // 61.9 "three Dutch ships": January 1617; they anchor offshore, east, between Run and the open sea
+      Kit.setDate(tl, L(61.9), "January 1617");
+      const DU = [[1560, 380], [1680, 560], [1540, 740]];
+      const dutch = DU.map(([x, y], i) => {
+        const s = C4.ship(st, { type: "eastIndiaman", x: 0, y: 0, scale: 0.4, flip: -1 });
+        tl.fromTo(s.g, { x: x + 420, y }, { x, y, duration: 1.3, ease: "power3.out", immediateRender: true }, L(61.9) + i * 0.18);
+        return s;
+      });
+      const vl = Kit.label(st.top, [1620, 860], "Three Dutch ships", { anchor: "middle", size: 20, color: "ink2", haloColor: "sea", weight: 700 });
+      vl.in(tl, L(62.8));
+      Kit.exit(tl, L(64.6), haul, { style: "lift", stagger: 0.04 });
+
+      // 65.69 "Swan": 1617; she sails out; a Dutch ship closes; 90 minutes; five Englishmen killed; her flag becomes VOC
+      Kit.setDate(tl, L(65.69), "1617");
+      Kit.exit(tl, L(65.6), vl, { style: "fade" });
+      const FIGHT = [R[0] + 260, R[1] + 380];
+      tl.to(swan.g, { x: FIGHT[0], y: FIGHT[1], duration: 1.5, ease: "power2.inOut" }, L(65.7));
+      tl.to(dutch[2].g, { x: FIGHT[0] + 130, y: FIGHT[1] - 10, duration: 1.5, ease: "power2.inOut" }, L(65.9));
+      const clock = Kit.card(st, { x: 66, y: 170, w: 330, eyebrow: "The fight for the Swan", big: "90 minutes", bigSize: 56, bigColor: "red" });
+      clock.in(tl, L(67.6), "place");
+      const five = [0, 1, 2, 3, 4].map(i => {
+        const f = Kit.figure(st, "englishman", { x: FIGHT[0] - 120 + i * 38, y: FIGHT[1] - 100, scale: 0.26 });
+        f.place(tl, L(66.8) + i * 0.06, { from: "bottom", dist: 14 });
+        f.fall(tl, L(68.2) + i * 0.1, { dir: i % 2 ? "left" : "right" });
+        return f;
+      });
+      const killed = Kit.label(st.top, [FIGHT[0] - 44, FIGHT[1] - 168], "5 English killed", { anchor: "middle", size: 18, color: "red", haloColor: "sea", weight: 700 });
+      killed.in(tl, L(68.6));
+      swan.setFlag(tl, L(68.7), "voc");
+      Kit.exit(tl, L(69.3), five.concat([killed]), { style: "lift", stagger: 0.03 });
+      Kit.exit(tl, L(69.3), clock.el, { style: "lift" });
+      // the taken Swan is led away east
+      tl.to([swan.g, dutch[2].g], { x: "+=520", duration: 1.6, ease: "power2.in" }, L(69.4));
+
+      // 69.2 "Then nine": March 1617; nine sailors on the Defence; 71.2 the cable is cut; she sails east to the Dutch
+      Kit.setDate(tl, L(69.2), "March 1617");
+      const nine = [];
+      for (let i = 0; i < 9; i++) {
+        const f = Kit.figure(defence.g, "sailor", { x: -112 + i * 28, y: -112, scale: 0.17 });
+        f.place(tl, L(69.9) + i * 0.05, { from: "bottom", dist: 10 });
+        nine.push(f);
+      }
+      const mut = Kit.card(st, { x: 66, y: 170, w: 330, eyebrow: "The Defence", big: "9 men · *mutiny*", bigSize: 46, bigColor: "red" });
+      mut.in(tl, L(70.5), "place");
+      const cab = S("g", null, st.svg);
+      const c1 = S("path", { d: `M${DF[0] - 70},${DF[1] + 2} L${DF[0] - 110},${DF[1] + 50}`, stroke: Kit.C.burlap, "stroke-width": 4, "stroke-linecap": "round" }, cab);
+      const c2 = S("path", { d: `M${DF[0] - 110},${DF[1] + 50} L${DF[0] - 140},${DF[1] + 86}`, stroke: Kit.C.burlap, "stroke-width": 4, "stroke-linecap": "round" }, cab);
+      tl.to(c1, { opacity: 0, duration: 0.3 }, L(71.2));
+      tl.to(c2, { opacity: 0, y: 12, duration: 0.6 }, L(71.2));
+      tl.to(defL.el, { opacity: 0, duration: 0.3 }, L(72.6));
+      tl.to(defence.g, { x: R[0] + 560, y: R[1] + 220, duration: 2.0, ease: "power2.inOut" }, L(72.8));
+      defence.setFlag(tl, L(74.4), "voc");
+
+      // 75.6 "Courthope had lost both his ships": every ship leaves; the sea is empty; the flag on Run sinks
+      Kit.exit(tl, L(75.5), [mut.el], { style: "lift" });
+      tl.to(nine.map(f => f.body), { opacity: 0, duration: 0.4 }, L(75.5));
+      tl.to([defence.g, dutch[0].g, dutch[1].g], { x: "+=600", opacity: 0, duration: 1.4, ease: "power2.in", stagger: 0.1 }, L(75.6));
+      tl.to([swan.g, dutch[2].g], { opacity: 0, duration: 0.5 }, L(75.6));
+      const lost2 = Kit.card(st, { x: 66, y: 170, w: 360, eyebrow: "Courthope, 1617", big: "Both ships *lost*", bigSize: 50, bigColor: "red" });
+      lost2.in(tl, L(76.8), "place");
+      const drop = (PY1 - PY0) / fortFlag.scale;
+      tl.to(fortFlag.body, { y: drop, duration: 1.1, ease: "power1.inOut" }, L(76.5));
+      // 79 "But he didn't give up": the English flag runs up again and waves
+      tl.to(fortFlag.body, { y: 0, duration: 0.9, ease: "power2.out" }, L(79));
+      Kit.exit(tl, L(80.5), lost2.el, { style: "lift" });
+
+      // 80.91 "His plan: hold on until help came": the day counter; a ring of VOC ships at a distance
+      const days = C4.days(st, tl, G0, LEN);
+      days.in(tl, L(80.91), "place");
+      const ring = [];
+      const RX = 560, RY = 380, NR = 8, rot = { a: 0 };
+      for (let i = 0; i < NR; i++) {
+        const s = C4.ship(st, { type: "eastIndiaman", x: 0, y: 0, scale: 0.26, flag: false });
+        ring.push(s);
+        tl.fromTo(s.v.body, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out", immediateRender: true }, L(81) + i * 0.08);
+      }
+      const putRing = () => ring.forEach((s, i) => {
+        const a = (i / NR) * Math.PI * 2 + rot.a, x = R[0] + RX * Math.cos(a), y = R[1] + 10 + RY * Math.sin(a);
+        gsap.set(s.g, { x, y });
+        s.v.setPose(0, 0, 0, Math.sin(a) > 0 ? 1 : -1);
+      });
+      putRing();
+      tl.fromTo(rot, { a: 0 }, { a: -0.5, duration: LEN - L(81), ease: "none", onUpdate: putRing, immediateRender: false }, L(81));
+      const ringL = Kit.label(st.top, [R[0], R[1] - RY - 30], "The VOC blockade", { anchor: "middle", size: 20, color: "ink2", haloColor: "sea", weight: 700 });
+      ringL.in(tl, L(81.7));
+
+      // 83.9 "Small boats smuggled in sago": canoes slip in from Seram (north)
+      const canoes = [[R[0] + 250, R[1] - 90, 0], [R[0] + 70, R[1] - 120, 0.5]].map(([x, y, d]) => {
+        const g = S("g", null, st.top);
+        const p = Kit.vehicle(g, "prau", { scale: 0.32 }); p.setPose(0, 0, 0, -1);
+        C4.cut(st, C4.P.sago(), { parent: g, x: -4, y: -26, size: 46 });
+        tl.fromTo(g, { x: x + 200, y: 120, opacity: 0 }, { x, y, opacity: 1, duration: 2.8, ease: "power2.out", immediateRender: true }, L(83.9) + d);
+        return g;
+      });
+      const sagoL = Kit.label(st.top, [R[0] + 330, 206], "Sago · a palm flour", { anchor: "middle", size: 18, color: "gold", haloColor: "sea" });
+      sagoL.in(tl, L(86.2));
+      const ser = Kit.label(st.top, [R[0] + 330, 178], "↑ Seram", { anchor: "middle", size: 22, haloColor: "sea", weight: 700 });
+      ser.in(tl, L(88.1));
+      Kit.exit(tl, L(89.5), canoes.concat([ser.el, sagoL.el]), { style: "lift", stagger: 0.05 });
+
+      // 90.07 "England did send three relief ships": 1618; three English ships set out from the west and sail in;
+      // 92.80 "The Dutch captured two": surrounded, flags swap; 94.50 "the third vanished": it lifts off with a "?"
+      Kit.setDate(tl, L(90.07), "1618");
+      const RL = [[R[0] - 420, R[1] - 250], [R[0] - 470, R[1] + 10], [R[0] - 300, R[1] + 250]];
+      const relief = RL.map(([x, y], i) => {
+        const s = C4.ship(st, { type: "englishShip", x: 0, y: 0, scale: 0.3 });
+        tl.fromTo(s.g, { x: -120, y: y + 40 }, { x, y, duration: 1.6, ease: "power2.out", immediateRender: true }, L(90.1) + i * 0.2);
+        return s;
+      });
+      const rlL = Kit.label(st.top, [R[0] - 420, R[1] - 330], "Three English relief ships", { anchor: "middle", size: 20, color: "ink2", haloColor: "sea", weight: 700 });
+      rlL.in(tl, L(90.7));
+      Kit.exit(tl, L(92.6), rlL.el, { style: "fade" });
+      const surround = [];
+      [0, 1].forEach(k => {
+        [[-90, -26], [96, 20]].forEach(([dx, dy], j) => {
+          const s = C4.ship(st, { type: "eastIndiaman", x: 0, y: 0, scale: 0.26, flip: dx > 0 ? -1 : 1 });
+          tl.fromTo(s.g, { x: RL[k][0] + dx * 2.6, y: RL[k][1] + dy * 3, opacity: 0 }, { x: RL[k][0] + dx, y: RL[k][1] + dy, opacity: 1, duration: 0.9, ease: "power2.out", immediateRender: true }, L(92.6) + j * 0.12 + k * 0.15);
+          surround.push(s.g);
+        });
+        relief[k].setFlag(tl, L(93.3) + k * 0.2, "voc");
+      });
+      const q = Kit.label(relief[2].g, [10, -96], "?", { anchor: "middle", size: 44, color: "gold", weight: 700 });
+      q.in(tl, L(94.45));
+      Kit.exit(tl, L(94.75), relief[2].g, { style: "lift", dur: 0.8 });
+      const lost = Kit.card(st, { x: 66, y: 170, w: 420, eyebrow: "English relief ships, 1617–18", big: "2 captured · 1 *vanished*", bigSize: 40, bigColor: "red" });
+      lost.in(tl, L(94.75), "place");
+      // 95.70 the relief ships lift off (London lands at 96.10)
+      Kit.exit(tl, L(95.7), [relief[0].g, relief[1].g].concat(surround), { style: "lift", stagger: 0.02 });
+
+      Kit.waveFlags(tl, 0, LEN);
+      tl.to({}, { duration: 0.01 }, LEN - 0.01);
+      window.__timelines["c4-siege"] = C4.warp(tl, G0, LEN);
+    })();
+  </script>
+</template>

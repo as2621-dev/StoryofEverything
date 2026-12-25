@@ -1,0 +1,144 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c3-banda" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c3/c3.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="c3-banda"]');
+      const tl = gsap.timeline({ paused: true });
+      const T0 = 45.05, DUR = 38.7333;
+      // scene bodies are written in v4 chapter time; M() maps them onto the v5 voice; at5() takes v5 time directly
+      const TM = [[0.0, 0.0], [0.17, 1.03], [0.53, 1.43], [1.17, 1.87], [1.61, 2.11], [2.29, 3.01], [2.63, 3.41], [2.89, 3.67], [3.35, 4.13], [3.71, 4.61], [4.65, 6.31], [5.33, 6.87], [5.49, 7.01], [5.69, 7.15], [5.91, 7.35], [6.07, 7.49], [6.27, 7.61], [6.39, 7.71], [7.15, 8.15], [7.87, 8.85], [8.29, 9.19], [8.73, 9.53], [9.61, 10.31], [10.29, 10.87], [10.43, 10.97], [10.67, 11.09], [10.99, 11.37], [11.55, 11.59], [12.03, 11.97], [12.45, 12.33], [12.79, 12.61], [13.07, 12.87], [13.33, 13.07], [14.51, 14.05], [15.01, 14.41], [15.41, 14.69], [15.67, 14.83], [16.19, 15.21], [16.87, 15.75], [17.13, 15.97], [17.27, 16.13], [17.73, 16.47], [18.71, 17.25], [19.27, 17.93], [19.75, 18.33], [20.13, 18.59], [20.37, 18.95], [20.63, 19.23], [21.13, 19.69], [21.47, 20.01], [22.15, 20.75], [22.65, 21.27], [23.39, 22.09], [23.95, 22.77], [24.21, 23.03], [24.37, 23.29], [25.27, 23.65], [25.83, 24.25], [26.55, 25.23], [26.69, 26.23], [26.99, 26.57], [27.11, 26.75], [27.33, 27.03], [27.57, 27.37], [27.91, 27.75], [28.59, 28.69], [29.09, 29.03], [30.03, 30.09], [30.59, 30.77], [30.71, 30.89], [30.91, 31.15], [31.39, 31.73], [31.77, 32.23], [32.39, 33.05], [32.63, 33.55], [33.07, 34.05], [33.19, 34.23], [33.35, 34.43], [34.31, 35.47], [34.87, 36.15], [35.21, 36.55], [35.99, 37.65], [36.13, 37.81], [36.25, 37.99], [36.93, 39.23], [37.49, 39.79], [37.87, 40.01], [38.25, 40.27], [38.51, 40.41], [38.77, 40.59], [39.27, 40.99], [39.45, 41.17], [40.49, 42.27], [41.05, 42.83], [41.29, 42.99], [41.49, 43.11], [41.97, 43.39], [44.03, 45.25], [44.63, 45.81], [45.63, 46.73], [46.03, 47.59], [46.53, 48.05], [46.91, 48.33], [47.05, 48.43], [47.35, 48.65], [47.89, 48.89], [48.11, 49.09], [49.43, 50.13], [49.73, 50.69], [49.99, 50.97], [50.33, 51.35], [50.57, 51.61], [50.83, 51.91], [50.93, 52.01], [51.45, 52.53], [52.37, 53.65], [52.49, 53.77], [52.71, 53.99], [52.89, 54.25], [53.17, 54.59], [53.71, 55.21], [54.17, 55.69], [54.29, 55.83], [54.95, 56.85], [55.55, 57.41], [55.85, 57.63], [57.09, 58.79], [57.89, 59.77], [58.23, 60.05], [58.65, 60.39], [58.89, 60.57], [59.23, 60.95], [59.67, 61.35], [59.91, 61.55], [60.09, 61.67], [60.69, 62.27], [61.61, 62.75], [61.73, 63.35], [62.03, 63.53], [62.77, 63.79], [62.97, 63.95], [63.15, 64.09], [63.35, 64.27], [64.53, 65.85], [65.13, 66.37], [65.83, 67.05], [66.29, 67.59], [66.55, 67.81], [66.83, 68.09], [67.95, 69.01], [68.35, 69.53], [68.99, 69.97], [69.75, 70.69], [70.27, 70.95], [70.71, 71.35], [70.99, 71.69], [71.23, 71.97], [71.53, 72.23], [71.71, 72.39], [72.45, 75.49], [73.05, 76.01], [73.37, 76.13], [73.61, 76.29], [74.13, 76.59], [74.53, 76.83], [75.41, 77.33], [75.69, 77.93], [75.99, 78.15], [76.09, 78.23], [76.37, 78.41], [77.33, 79.41], [77.93, 79.93], [78.13, 80.05], [78.55, 80.31], [78.89, 80.55], [79.13, 80.73], [81.77, 83.8]];
+      const M = (v) => { if (v <= TM[0][0]) return TM[0][1] + v - TM[0][0]; for (let i = 1; i < TM.length; i++) { const [a, b] = TM[i - 1], [c, d] = TM[i]; if (v <= c) return c > a ? b + (v - a) * (d - b) / (c - a) : d; } const L = TM[TM.length - 1]; return L[1] + v - L[0]; };
+      const at = (g) => +(M(g) - T0).toFixed(3);
+      const at5 = (g) => +(g - T0).toFixed(3);
+      const C = Kit.C, S = C3.S;
+      const lift = (t, x, o) => Kit.exit(tl, at(t), x, Object.assign({ style: "lift" }, o || {}));
+
+      const st = Kit.stage(root, { theme: "navy", date: "1609", active: 2, disclaimer: "Banda Islands · schematic · figures not to scale" });
+      st.fadeIn(tl, 0, 0.28);
+      S("rect", { x: -20, y: -20, width: 1960, height: 1120, fill: Kit.paperFill(st.svg, C.seaNavy) }, st.svg);
+      const cam = S("g", { class: "c3-cam" }, st.svg);
+      const isl = Kit.islands(cam, { center: [129.80, -4.535], scale: 12000, x: 960, y: 600, sea: false, labelSide: { run: "left", ai: "below", neira: "below", nailaka: "above" } });
+      ["lonthor", "api", "neira", "ai", "run", "nailaka"].forEach((k) => isl.islands[k].label.in(tl, 0.05));
+      const I = (k) => C3.bbox(isl.islands[k]);
+      const ne = I("neira"), ai = I("ai"), ru = I("run");
+      const FS = 0.36; // figure scale
+      // camera: hold on Neira, pan west to Ai ("On another island" 55.6), settle on Run (73.06)
+      const views = [[880 - ne.cx, 540 - ne.cy], [1380 - ai.cx, 470 - ai.cy], [760 - ru.cx, 650 - ru.cy]];
+      const camP = { x: views[0][0], y: views[0][1] };
+      const setCam = () => cam.setAttribute("transform", "translate(" + camP.x.toFixed(2) + "," + camP.y.toFixed(2) + ")");
+      setCam();
+      tl.fromTo(camP, { x: views[0][0], y: views[0][1] }, { x: views[1][0], y: views[1][1], duration: 1.5, ease: "power3.inOut", onUpdate: setCam, immediateRender: false }, at(55.6));
+      tl.fromTo(camP, { x: views[1][0], y: views[1][1] }, { x: views[2][0], y: views[2][1], duration: 1.3, ease: "power3.inOut", onUpdate: setCam, immediateRender: false }, at5(74.2));  // lands on "Run" 75.5
+      const vflag = (v) => Kit.flag(v.body, "voc", { x: 4, y: -166, w: 64, pole: 0 });
+      // "1609" 44.7: Dutch ships anchor off Banda Neira
+      [[ne.x0 - 120, ne.y1 + 70, 0.42], [ne.x0 - 10, ne.y1 + 130, 0.38]].forEach(([x, y, s], i) => {
+        const v = Kit.vehicle(cam, "eastIndiaman", { x, y, scale: s }); vflag(v);
+        v.place(tl, at(44.7 + i * 0.15), { from: "left", dist: 60 }); });
+      // nutmeg trees, and a row of Dutchmen on the shore
+      const trees = [-70, 0, 70].map((dx, i) => { const t = Kit.cutout(cam, "nutmegTree", { x: ne.cx + dx, y: ne.y0 + 10 - (i % 2) * 14, size: 100 }); t.place(tl, at(44.85 + i * 0.05), { from: "top", dist: 16 }); return t; });
+      const dutch = [-120, -80, -40, 0, 40, 80, 120].map((dx, i) => { const f = Kit.figure(cam, "dutchman", { x: ne.cx + dx, y: ne.cy + 30 + Math.abs(dx) * 0.15, scale: FS, flagOnTop: i === 3 ? "voc" : null }); f.place(tl, at(45.1 + i * 0.06), { from: "bottom", dist: 20 }); return f; });
+      // "Bandanese" 46.0: they close in from the trees
+      const band = [[-1, 0], [-1, 1], [1, 0], [1, 1]].map(([s, k], i) => {
+        const f = Kit.figure(cam, "bandanese", { x: ne.cx + s * (220 + k * 50), y: ne.cy + 10 + k * 26, scale: FS, pose: "walk" });
+        tl.fromTo(f.body, { opacity: 0 }, { opacity: 1, duration: 0.2 }, at(46.0 + i * 0.06));
+        f.walk(tl, at(46.0 + i * 0.06), 1.0, { dx: -s * 60, fps: 7 }); return f; });
+      // "Forty" 49.4: several Dutchmen turn red and fall; counter to 46 by "Dutchmen died"
+      const fallen = [[0, 49.4, "left"], [5, 49.65, "right"], [2, 49.9, "left"], [6, 50.15, "right"]];
+      fallen.forEach(([i, t, dir]) => dutch[i].fall(tl, at(t), { dir }));
+      const kc = Kit.card(st, { x: 120, y: 760, w: 420, eyebrow: "Banda Neira · 1609", big: "0", small: "Dutch killed", bigColor: "red" });
+      kc.in(tl, at(49.4), "fadeUp");
+      Kit.counter(kc.parts.big, 0, 46, { format: "int", tl, at: at(49.5), dur: 1.0, ease: "power2.out" });
+      lift(51.4, fallen.map((f) => dutch[f[0]]), { stagger: 0.05 });
+      lift(51.8, band, { stagger: 0.04 });
+      lift(52.3, kc.el);
+      // "held on" 52.8: the VOC flag plants on Banda Neira; "built a fort" 54.0: Fort Nassau rises under it
+      const FX = ne.cx - 70, FY = ne.cy + 30;
+      const fg = Kit.flag(cam, "voc", { x: FX + 6, y: FY - 120, w: 64, pole: 1.4 }); fg.place(tl, at(52.8), { from: "bottom", dist: 30 });
+      const fort = Kit.cutout(cam, "fort", { x: FX, y: FY, size: 120 }); fort.place(tl, at(53.8), { from: "top", dist: 30 });
+      Kit.label(cam, [FX - 74, FY + 8], "Fort Nassau · 1609", { anchor: "end", size: 22, haloColor: "sea" }).in(tl, at(54.3));
+      lift(55.1, [1, 3, 4].map((i) => dutch[i]), { stagger: 0.04 });
+      // "On another island" 55.6: pan west to Ai, where English traders buy nutmeg
+      const post = C3.obj(st, cam, C3.ART.hut(), { x: ai.cx + 20, y: ai.cy - 20, size: 90 });
+      post.place(tl, at(56.6), { from: "top", dist: 24 });
+      const fx = ai.cx + 70, fy = ai.cy - 170;
+      const engFlag = Kit.flag(cam, "england1616", { x: fx, y: fy, w: 76, pole: 1.6 });
+      engFlag.place(tl, at(56.9), { from: "bottom", dist: 20 });
+      const eng = Kit.figure(cam, "englishman", { x: ai.cx - 90, y: ai.cy + 30, scale: 0.44, flagOnTop: "england1616" });
+      const isld = Kit.figure(cam, "bandanese", { x: ai.cx + 110, y: ai.cy + 30, scale: 0.44 });
+      eng.place(tl, at(57.1), { from: "left", dist: 30 }); isld.place(tl, at(57.25), { from: "right", dist: 30 });
+      const pl = Kit.label(cam, [ai.cx, ai.y1 + 70], "English traders still buy nutmeg on Ai", { anchor: "middle", size: 22, haloColor: "sea" }); pl.in(tl, at(57.9));
+      const coin = C3.obj(st, cam, C3.ART.coin(), { x: ai.cx - 64, y: ai.cy + 20, size: 30 });
+      tl.fromTo(coin.body, { opacity: 0, x: 0 }, { opacity: 1, x: 0, duration: 0.15 }, at(58.9));
+      tl.to(coin.body, { x: 150 / coin.scale, duration: 0.6, ease: "power2.inOut" }, at(59.05));
+      const sack = Kit.cutout(cam, "sack", { x: ai.cx + 84, y: ai.cy + 26, size: 40 });
+      tl.fromTo(sack.body, { opacity: 0, x: 0 }, { opacity: 1, x: 0, duration: 0.15 }, at(59.7));
+      tl.to(sack.body, { x: -140 / sack.scale, duration: 0.6, ease: "power2.inOut" }, at(59.85));
+      // "the Dutch wanted it" 61.7: VOC ships wait off Ai's east shore; 1616 (65.1): they land
+      const boats = [[ai.x1 + 60, ai.cy - 10, 0.34], [ai.x1 + 110, ai.cy + 110, 0.3]].map(([x, y, s], i) => {
+        const v = Kit.vehicle(cam, "eastIndiaman", { x: x + 320, y, scale: s }); vflag(v);
+        const r = Kit.route(cam, null, [[x + 320, y], [x, y]], { greatCircle: false });
+        tl.fromTo(v.body, { opacity: 0 }, { opacity: 1, duration: 0.4 }, at(61.7 + i * 0.2));
+        Kit.ride(v, r, tl, at(65.0 + i * 0.15), 1.3, "power2.out", { draw: false }); return v; });
+      Kit.setDate(tl, at(65.0), "1616");
+      lift(65.1, [eng, isld, coin, sack, pl], { stagger: 0.04 });
+      const dLand = [0, 1].map((i) => { const f = Kit.figure(cam, "dutchman", { x: ai.x1 - 60 - i * 60, y: ai.cy + 20 + i * 20, scale: FS, flagOnTop: i ? null : "voc" }); f.place(tl, at(66.3 + i * 0.1), { from: "right", dist: 30 }); return f; });
+      lift(66.6, engFlag);
+      const vocAi = Kit.flag(cam, "voc", { x: fx, y: fy, w: 76, pole: 1.6 }); vocAi.place(tl, at(66.8), { from: "bottom", dist: 30 });
+      // "About" 68.0: wave after wave of islanders flee west across the strait to Run; many drown
+      const xs = ai.x0 - 50, ys = ai.cy - 10, xe = ru.cx + 70, ye = ru.cy - 20, full = 3.6;
+      const WAVES = 7, PER = 5, swimmers = [];
+      const sinkSet = [[1, 3], [0, 2, 4], [1, 4], [0, 2, 3], [1, 3], [0, 2, 4], [2, 3]];
+      for (let w = 0; w < WAVES; w++) for (let k = 0; k < PER; k++) {
+        const i = w * PER + k;
+        const oy = (k - 2) * 62 + ((w % 2) ? 26 : 0), ox = (k % 2) * 26 + (w % 3) * 14;
+        const t0 = at(67.4 + w * 0.32 + k * 0.05), sink = sinkSet[w].includes(k);
+        const g = S("g", null, cam);
+        const f = Kit.figure(g, "bandanese", { x: xs + ox, y: ys + oy, scale: 0.4, pose: "swim", variant: (i % 3 === 1) ? "female" : "male" });
+        tl.fromTo(f.body, { opacity: 0 }, { opacity: 1, duration: 0.25 }, t0);
+        const dx = xe - xs, dy = ye - ys, d1 = sink ? full * (0.32 + ((i * 7) % 5) * 0.07) : full;
+        f.swim(tl, t0, d1, { dx: dx * d1 / full });
+        tl.fromTo(g, { y: 0 }, { y: dy * d1 / full, duration: d1, ease: "none" }, t0);
+        if (sink) {
+          f.fall(tl, t0 + d1, { dir: "left" });
+          tl.to(g, { y: "+=" + 22, duration: 0.7, ease: "power1.in" }, t0 + d1 + 0.4);
+          Kit.exit(tl, t0 + d1 + 0.9, f, { style: "lift" });
+        } else swimmers.push(f);
+      }
+      const dc = Kit.card(st, { x: 120, y: 760, w: 440, eyebrow: "Fleeing Ai for Run · 1616", big: "≈ 0", small: "Drowned", bigColor: "red" });
+      dc.in(tl, at(68.3), "fadeUp");
+      Kit.counter(dc.parts.big, 0, 400, { format: (v) => "≈ " + Math.round(v), tl, at: at(68.4), dur: 1.2, ease: "power2.out" });
+      // the survivors are ashore on Run; the boats, Dutch and counter lift off as the camera settles
+      lift(71.9, boats.concat(dLand, [dc.el]), { stagger: 0.04 });
+      lift(74.0, swimmers, { stagger: 0.02 });
+      // 73.06: Run, the outermost island; pin and label
+      tl.to(isl.islands.run.label.el || isl.islands.run.label, { opacity: 0, duration: 0.3 }, at5(75.3));
+      const pRun = Kit.pin(cam, [ru.cx, ru.cy], "RUN", { screen: true, pos: "l" }); pRun.in(tl, at5(75.5));
+      const farL = Kit.label(cam, [ru.cx, ru.y1 + 34], "The farthest out", { anchor: "middle", size: 24, haloColor: "sea" }); farL.in(tl, at(73.65));
+      // "English" 78.1: an English ship under a waving St George flag on the western horizon
+      const es = Kit.vehicle(st.top, "englishShip", { scale: 0.5 });
+      Kit.flag(es.body, "england1616", { x: 4, y: -192, w: 58, pole: 0 });
+      const er = Kit.route(st.top, null, [[60, 330], [300, 336]], { greatCircle: false });
+      tl.fromTo(es.body, { opacity: 0 }, { opacity: 1, duration: 0.35 }, at(78.1));
+      Kit.ride(es, er, tl, at(78.1), 1.8, "power2.out", { draw: false });
+      Kit.label(st.top, [190, 420], "English ship", { anchor: "middle", size: 22, haloColor: "sea" }).in(tl, at(78.45));
+      Kit.waveFlags(tl, 0, DUR - 0.05);
+
+      tl.to({}, { duration: 0.01 }, DUR - 0.01);
+      window.__timelines["c3-banda"] = tl;
+    })();
+  </script>
+</template>

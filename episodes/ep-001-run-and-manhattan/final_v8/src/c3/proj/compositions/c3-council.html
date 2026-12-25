@@ -1,0 +1,185 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+  </style>
+  <div id="root" data-composition-id="c3-council" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-50m.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c3/c3.js"></script>
+  <script>
+    (function () {
+      const root = document.querySelector('[data-composition-id="c3-council"]');
+      const tl = gsap.timeline({ paused: true });
+      const T0 = 6.1, DUR = 12.3326;
+      // scene bodies are written in v4 chapter time; M() maps them onto the v5 voice; at5() takes v5 time directly
+      const TM = [[0.0, 0.0], [0.17, 1.03], [0.53, 1.43], [1.17, 1.87], [1.61, 2.11], [2.29, 3.01], [2.63, 3.41], [2.89, 3.67], [3.35, 4.13], [3.71, 4.61], [4.65, 6.31], [5.33, 6.87], [5.49, 7.01], [5.69, 7.15], [5.91, 7.35], [6.07, 7.49], [6.27, 7.61], [6.39, 7.71], [7.15, 8.15], [7.87, 8.85], [8.29, 9.19], [8.73, 9.53], [9.61, 10.31], [10.29, 10.87], [10.43, 10.97], [10.67, 11.09], [10.99, 11.37], [11.55, 11.59], [12.03, 11.97], [12.45, 12.33], [12.79, 12.61], [13.07, 12.87], [13.33, 13.07], [14.51, 14.05], [15.01, 14.41], [15.41, 14.69], [15.67, 14.83], [16.19, 15.21], [16.87, 15.75], [17.13, 15.97], [17.27, 16.13], [17.73, 16.47], [18.71, 17.25], [19.27, 17.93], [19.75, 18.33], [20.13, 18.59], [20.37, 18.95], [20.63, 19.23], [21.13, 19.69], [21.47, 20.01], [22.15, 20.75], [22.65, 21.27], [23.39, 22.09], [23.95, 22.77], [24.21, 23.03], [24.37, 23.29], [25.27, 23.65], [25.83, 24.25], [26.55, 25.23], [26.69, 26.23], [26.99, 26.57], [27.11, 26.75], [27.33, 27.03], [27.57, 27.37], [27.91, 27.75], [28.59, 28.69], [29.09, 29.03], [30.03, 30.09], [30.59, 30.77], [30.71, 30.89], [30.91, 31.15], [31.39, 31.73], [31.77, 32.23], [32.39, 33.05], [32.63, 33.55], [33.07, 34.05], [33.19, 34.23], [33.35, 34.43], [34.31, 35.47], [34.87, 36.15], [35.21, 36.55], [35.99, 37.65], [36.13, 37.81], [36.25, 37.99], [36.93, 39.23], [37.49, 39.79], [37.87, 40.01], [38.25, 40.27], [38.51, 40.41], [38.77, 40.59], [39.27, 40.99], [39.45, 41.17], [40.49, 42.27], [41.05, 42.83], [41.29, 42.99], [41.49, 43.11], [41.97, 43.39], [44.03, 45.25], [44.63, 45.81], [45.63, 46.73], [46.03, 47.59], [46.53, 48.05], [46.91, 48.33], [47.05, 48.43], [47.35, 48.65], [47.89, 48.89], [48.11, 49.09], [49.43, 50.13], [49.73, 50.69], [49.99, 50.97], [50.33, 51.35], [50.57, 51.61], [50.83, 51.91], [50.93, 52.01], [51.45, 52.53], [52.37, 53.65], [52.49, 53.77], [52.71, 53.99], [52.89, 54.25], [53.17, 54.59], [53.71, 55.21], [54.17, 55.69], [54.29, 55.83], [54.95, 56.85], [55.55, 57.41], [55.85, 57.63], [57.09, 58.79], [57.89, 59.77], [58.23, 60.05], [58.65, 60.39], [58.89, 60.57], [59.23, 60.95], [59.67, 61.35], [59.91, 61.55], [60.09, 61.67], [60.69, 62.27], [61.61, 62.75], [61.73, 63.35], [62.03, 63.53], [62.77, 63.79], [62.97, 63.95], [63.15, 64.09], [63.35, 64.27], [64.53, 65.85], [65.13, 66.37], [65.83, 67.05], [66.29, 67.59], [66.55, 67.81], [66.83, 68.09], [67.95, 69.01], [68.35, 69.53], [68.99, 69.97], [69.75, 70.69], [70.27, 70.95], [70.71, 71.35], [70.99, 71.69], [71.23, 71.97], [71.53, 72.23], [71.71, 72.39], [72.45, 75.49], [73.05, 76.01], [73.37, 76.13], [73.61, 76.29], [74.13, 76.59], [74.53, 76.83], [75.41, 77.33], [75.69, 77.93], [75.99, 78.15], [76.09, 78.23], [76.37, 78.41], [77.33, 79.41], [77.93, 79.93], [78.13, 80.05], [78.55, 80.31], [78.89, 80.55], [79.13, 80.73], [81.77, 83.8]];
+      const M = (v) => { if (v <= TM[0][0]) return TM[0][1] + v - TM[0][0]; for (let i = 1; i < TM.length; i++) { const [a, b] = TM[i - 1], [c, d] = TM[i]; if (v <= c) return c > a ? b + (v - a) * (d - b) / (c - a) : d; } const L = TM[TM.length - 1]; return L[1] + v - L[0]; };
+      const at = (g) => +(M(g) - T0).toFixed(3);
+      const at5 = (g) => +(g - T0).toFixed(3);
+      const C = Kit.C, S = C3.S;
+      const lift = (t, x, o) => Kit.exit(tl, at(t), x, Object.assign({ style: "lift" }, o || {}));
+
+      const st = Kit.stage(root, { theme: "cream", date: "1529", active: 2, disclaimer: "Banda Islands · schematic · figures not to scale" });
+      st.fadeIn(tl, 0, 0.25);
+      const isl = Kit.islands(st.svg, { center: [129.825, -4.535], scale: 4700, x: 960, y: 470 });
+      ["lonthor", "api", "neira", "ai", "run", "nailaka"].forEach((k) => isl.islands[k].label.in(tl, 0.05));
+      const n = isl.islands.neira.xy;
+      // v6 (owner note 3a-2): a real fort (side view: walls, towers, gate, Portuguese flag) rises on "build a fort",
+      // the Bandanese rush it, arrows fly and stick on "attacked", it shakes, burns and falls.
+      // v5 times from the narration's energy: "build" 7.89, "fort" 8.0, "Bandanese" 8.47, "attacked" 9.04, "builders" 9.51.
+      const fx = n[0] - 6, fy = n[1] + 34;
+      const FS2 = 1.45;
+      const nLab = isl.islands.neira.label.el || isl.islands.neira.label;
+      tl.to(nLab, { opacity: 0, duration: 0.25 }, at5(7.75));
+      tl.to(nLab, { opacity: 1, duration: 0.3 }, at5(10.1));
+      const crenels = (x0, x1, y, w, h, gap) => { const out = []; for (let x = x0; x + w <= x1 + 0.1; x += w + gap) out.push({ d: `M${x},${y} L${x + w},${y} L${x + w},${y - h} L${x},${y - h}Z`, fill: "stone" }); return out; };
+      const fortG = S("g", null, st.top);
+      const wall = C3.obj(st, fortG, [
+        { d: "M-62,0 L62,0 L62,-48 L-62,-48Z", fill: "stone" },
+        ...crenels(-60, 60, -48, 10, 11, 8),
+        { d: "M-62,-16 L62,-16 M-62,-32 L62,-32", stroke: "stoneDark", sw: 2, flat: true },
+        { d: "M-15,0 L-15,-22 A15,15 0 0 1 15,-22 L15,0Z", fill: "#4A3322" }], { x: fx, y: fy, scale: FS2 });
+      const towers = C3.obj(st, fortG, [
+        { d: "M-94,0 L-58,0 L-58,-80 L-94,-80Z", fill: "stoneLight" }, ...crenels(-96, -56, -80, 9, 11, 6.5),
+        { d: "M58,0 L94,0 L94,-80 L58,-80Z", fill: "stoneLight" }, ...crenels(56, 96, -80, 9, 11, 6.5),
+        { d: "M-80,-50 L-72,-50 L-72,-36 L-80,-36Z M72,-50 L80,-50 L80,-36 L72,-36Z", fill: "#4A3322", flat: true },
+        { d: "M-94,-26 L-58,-26 M-94,-54 L-58,-54 M58,-26 L94,-26 M58,-54 L94,-54", stroke: "stoneDark", sw: 2, flat: true }], { x: fx, y: fy, scale: FS2 });
+      const flagO = C3.obj(st, fortG, [
+        { d: "M76,-91 L78,-91 L78,-138 L76,-138Z", fill: "#5E4A36" },
+        { d: "M78,-138 L116,-134 L116,-112 L78,-116Z", fill: "white" },
+        { d: "M93,-136 L100,-135.5 L100,-113 L93,-113.6Z M80,-129 L114,-125.6 L114,-119.6 L80,-123Z", fill: "red", flat: true }], { x: fx, y: fy, scale: FS2 });
+      tl.fromTo(wall.body, { scaleY: 0, opacity: 0, svgOrigin: "0 0" }, { scaleY: 1, opacity: 1, duration: 0.4, ease: "back.out(1.4)", svgOrigin: "0 0", immediateRender: true }, at5(7.88));
+      tl.fromTo(towers.body, { scaleY: 0, opacity: 0, svgOrigin: "0 0" }, { scaleY: 1, opacity: 1, duration: 0.4, ease: "back.out(1.4)", svgOrigin: "0 0", immediateRender: true }, at5(8.02));
+      tl.fromTo(flagO.body, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.25, ease: "back.out(2)", immediateRender: true }, at5(8.22));
+      const fl = Kit.label(st.top, [fx + 172, fy - 200], "Portuguese fort", { anchor: "start", size: 22, haloColor: "sea" }); fl.in(tl, at5(8.2));
+      // the builders, either side of the walls
+      const builders = [-170, 170].map((dx, i) => { const f = Kit.figure(st, "sailor", { x: fx + dx, y: fy - 34, scale: 0.34 }); f.place(tl, at5(7.2 + i * 0.1), { from: "top", dist: 20 }); return f; });
+      // the Bandanese rush in from both sides ("Bandanese" 8.47)
+      const attackers = [], ends = [];
+      [[-1, 0], [-1, 1], [-1, 2], [1, 0], [1, 1], [1, 2]].forEach(([side, k]) => {
+        const x0 = fx + side * (440 + k * 50), y0 = fy - 14 + (k - 1) * 34, dx = -side * (225 - k * 4);
+        const f = Kit.figure(st, "bandanese", { x: x0, y: y0, scale: 0.34, pose: "walk", variant: "male" });
+        tl.fromTo(f.body, { opacity: 0 }, { opacity: 1, duration: 0.2 }, at5(8.42 + k * 0.08));
+        f.walk(tl, at5(8.42 + k * 0.08), 0.62, { dx, fps: 9 });
+        attackers.push(f); ends.push([x0 + dx, y0 - 40, side]);
+      });
+      // "attacked" 9.04: arrows fly from the attackers and stick in the walls
+      const fxG = S("g", null, st.top);
+      const tgts = [[-70, -60], [-30, -40], [-80, -20], [60, -62], [24, -30], [80, -28], [-10, -70], [40, -50]];
+      tgts.forEach(([tx, ty], i) => {
+        const [sx, sy, side] = ends[i % 6], ex = fx + tx * FS2, ey = fy + ty * FS2;
+        const ang = Math.atan2(ey - sy, ex - sx) * 180 / Math.PI;
+        const ar = S("g", { opacity: 0 }, fxG);
+        S("path", { d: "M-26,0 L10,0", stroke: "#3D2A1C", "stroke-width": 3, "stroke-linecap": "round" }, ar);
+        S("path", { d: "M8,-5 L18,0 L8,5Z", fill: "#3D3B37" }, ar);
+        S("path", { d: "M-26,0 L-32,-6 M-26,0 L-32,6 M-21,0 L-27,-6 M-21,0 L-27,6", stroke: C.red, "stroke-width": 2 }, ar);
+        const t = at5(9.02 + i * 0.07);
+        tl.set(ar, { opacity: 1 }, t);
+        tl.fromTo(ar, { x: sx, y: sy, rotation: ang, svgOrigin: "0 0" }, { x: ex - Math.cos(ang * Math.PI / 180) * 12, y: ey - Math.sin(ang * Math.PI / 180) * 12, rotation: ang, duration: 0.24, ease: "power1.in", svgOrigin: "0 0", immediateRender: true }, t);
+      });
+      // impact: a flash, the walls shake, flames catch and smoke rises
+      const flash = S("circle", { cx: fx, cy: fy - 60, r: 30, fill: "#FFE9B8", opacity: 0 }, fxG);
+      flash.style.filter = "blur(10px)";
+      tl.fromTo(flash, { opacity: 0, attr: { r: 30 } }, { opacity: 0.55, attr: { r: 90 }, duration: 0.18, ease: "power2.out", immediateRender: true }, at5(9.3));
+      tl.to(flash, { opacity: 0, duration: 0.35, ease: "power1.in" }, at5(9.48));
+      tl.fromTo(fortG, { x: 0 }, { x: 5, duration: 0.05, ease: "none", yoyo: true, repeat: 7, immediateRender: true }, at5(9.3));
+      const flames = [[-72, -84, 1.0], [70, -86, 0.9], [-10, -52, 0.8]].map(([dx, dy, k], i) => {
+        const g = S("g", { transform: `translate(${(fx + dx * FS2).toFixed(1)},${(fy + dy * FS2).toFixed(1)})`, opacity: 0 }, fxG);
+        const fi = S("g", null, g);
+        S("path", { d: "M0,0 C-16,-6 -18,-30 -6,-46 C-6,-34 2,-30 4,-40 C12,-30 18,-10 0,0Z", fill: "#E0772C" }, fi);
+        S("path", { d: "M0,-2 C-8,-6 -8,-20 -2,-28 C0,-20 4,-18 6,-24 C10,-16 8,-4 0,-2Z", fill: "#F6C548" }, fi);
+        tl.set(g, { opacity: 1 }, at5(9.36 + i * 0.1));
+        tl.fromTo(fi, { scale: 0.1, svgOrigin: "0 0" }, { scale: k, duration: 0.3, ease: "back.out(2)", svgOrigin: "0 0", immediateRender: true }, at5(9.36 + i * 0.1));
+        tl.to(fi, { scaleY: k * 1.18, scaleX: k * 0.92, duration: 0.12, ease: "sine.inOut", yoyo: true, repeat: 5, svgOrigin: "0 0" }, at5(9.68 + i * 0.1));
+        return g;
+      });
+      [[-60, -96], [60, -98], [0, -70], [-20, -100]].forEach(([dx, dy], i) => {
+        const c = S("circle", { cx: fx + dx * FS2, cy: fy + dy * FS2, r: 14, fill: "#7C766B", opacity: 0 }, fxG);
+        c.style.filter = "blur(3px)";
+        tl.fromTo(c, { opacity: 0, attr: { r: 10 } }, { opacity: 0.55, attr: { r: 24 }, duration: 0.3, ease: "power1.out", immediateRender: true }, at5(9.45 + i * 0.12));
+        tl.to(c, { y: -60, opacity: 0, attr: { r: 34 }, duration: 0.8, ease: "power1.in" }, at5(9.75 + i * 0.12));
+      });
+      // the builders run for it
+      builders.forEach((f, i) => tl.to(f.body, { x: (i ? 1 : -1) * 260, opacity: 0, duration: 0.55, ease: "power2.in" }, at5(9.5 + i * 0.06)));
+      const attackLabel = Kit.label(st.top, [fx, fy + 70], "The Bandanese attack the builders", { anchor: "middle", size: 22, haloColor: "sea" }); attackLabel.in(tl, at5(9.06));
+      // the fort sags and falls, then everything lifts away
+      tl.to(towers.body, { rotation: -6, y: 8, duration: 0.3, ease: "power2.in", svgOrigin: "-60 0" }, at5(9.9));
+      tl.to(flagO.body, { rotation: 28, y: 22, opacity: 0, duration: 0.35, ease: "power2.in", svgOrigin: "77 -91" }, at5(9.85));
+      lift(9.0, [fortG, fxG, fl], { stagger: 0.05 });
+      lift(9.3, attackers, { stagger: 0.03 });
+      lift(9.3, attackLabel);
+      // 9.63: no king, only village councils of rich men
+      const cx = 900, cy = 880;
+      const mat = C3.obj(st, st.top, [
+        { ellipse: [0, 0, 330, 78], fill: "ochre" }, { ellipse: [0, 0, 300, 64], stroke: "#8E6A2E", sw: 3, flat: true },
+        { d: "M-270,-10 L270,-10 M-280,10 L280,10", stroke: "#9E7A3C", sw: 2, flat: true }], { x: cx, y: cy, scale: 1, paper: true });
+      mat.place(tl, at(9.6), { from: "bottom", dist: 20 });
+      const council = [];
+      const ring = [[-190, -58, 0.56], [-64, -72, 0.56], [64, -72, 0.56], [190, -58, 0.56], [-300, 26, 0.64], [300, 26, 0.64]];
+      ring.forEach(([dx, dy, s], i) => { const f = Kit.figure(st, "orangKaya", { x: cx + dx, y: cy + dy - 100 * s, scale: s }); f.place(tl, at(9.7 + i * 0.09), { from: "top", dist: 26 }); council.push(f); });
+      // "no king" (10.4 - 10.7)
+      const crown = C3.obj(st, st.top, C3.ART.crown(), { x: cx, y: cy - 300, size: 120 });
+      crown.place(tl, at(10.4), { from: "top", dist: 30 });
+      const strike = C3.drawStroke(st.top, "M" + (cx - 80) + "," + (cy - 240) + " L" + (cx + 80) + "," + (cy - 360), { color: C.red, width: 9 }, tl, at(10.7), 0.25);
+      const nk = Kit.label(st.top, [cx + 120, cy - 300], "No king", { anchor: "start", size: 28, haloColor: "sea", color: "red" }); nk.in(tl, at(10.75));
+      lift(13.4, [crown, strike, nk], { stagger: 0.04 });
+      // "village" 14.2: village pins on the islands
+      const vp = [];
+      [["lonthor", -60, 10], ["lonthor", 70, 70], ["lonthor", 130, -50], ["neira", 0, 0], ["ai", 0, 0], ["run", 0, 0], ["lonthor", -10, 120]].forEach(([k, dx, dy], i) => {
+        const b = C3.bbox(isl.islands[k]); const p = Kit.pin(st.svg, [b.cx + dx * 0.5, b.cy + dy * 0.4], "", { screen: true, r: 7 }); p.in(tl, at5(13.1 + i * 0.08)); vp.push(p);
+      });
+      // ---------- v6 (owner note 3a-3): the council comes alive. v5 times from the narration's energy: "There was no king" 10.86,
+      // "only village councils" 13.62, "of rich men" 14.77, "orang kaya" 15.71.
+      const extras = [];
+      const head = (i) => { const [dx, dy, s] = ring[i]; return [cx + dx, cy + dy - 100 * s - 62 * s * 1.6]; };
+      // they talk in turn: a speech bubble over the speaker, who leans in
+      [1, 3, 0, 2, 4, 5, 1, 3].forEach((i, j) => {
+        const [hx, hy] = head(i), t = at5(10.55 + j * 0.86);
+        const g = S("g", { opacity: 0 }, st.top); extras.push(g);
+        S("path", { d: `M${hx + 6},${hy - 6} l10,-14 h-14 a12,12 0 0 1 -12,-12 v-16 a12,12 0 0 1 12,-12 h44 a12,12 0 0 1 12,12 v16 a12,12 0 0 1 -12,12 h-16Z`, fill: "#FBF6EA", stroke: "#3D3B37", "stroke-width": 2 }, g);
+        [0, 1, 2].forEach((k) => S("circle", { cx: hx + 4 + k * 12, cy: hy - 40, r: 3.2, fill: "#3D3B37" }, g));
+        tl.fromTo(g, { opacity: 0, scale: 0.5, svgOrigin: `${hx + 6} ${hy - 6}` }, { opacity: 1, scale: 1, duration: 0.18, ease: "back.out(2.5)", svgOrigin: `${hx + 6} ${hy - 6}`, immediateRender: true }, t);
+        tl.to(g, { opacity: 0, duration: 0.2, ease: "power1.in" }, t + 0.62);
+        tl.to(council[i].body, { rotation: (ring[i][0] < 0 ? 4 : -4), duration: 0.22, ease: "sine.inOut", yoyo: true, repeat: 1, svgOrigin: "0 100" }, t);
+      });
+      // "only village councils": each village gets a hut, linked by a dotted line to the council table
+      const vt = S("g", null, st.svg); extras.push(vt);
+      const vLab = Kit.label(st.top, [cx, cy + 128], "Village councils", { font: "serif", weight: 700, size: 40, anchor: "middle", color: "red", haloColor: "sea" });
+      vLab.in(tl, at5(13.62)); extras.push(vLab.el);
+      [["lonthor", -60, 10], ["lonthor", 70, 70], ["lonthor", 130, -50], ["neira", 0, 0], ["ai", 0, 0], ["run", 0, 0], ["lonthor", -10, 120]].forEach(([k, dx, dy], i) => {
+        const b = C3.bbox(isl.islands[k]), px = b.cx + dx * 0.5, py = b.cy + dy * 0.4;
+        const ln = S("path", { d: `M${px.toFixed(1)},${(py + 8).toFixed(1)} L${(cx + (px - cx) * 0.15).toFixed(1)},${(cy - 80).toFixed(1)}`, stroke: C.red, "stroke-width": 2.2, "stroke-dasharray": "3 7", "stroke-linecap": "round", fill: "none", opacity: 0.7 }, vt);
+        const L = ln.getTotalLength(); ln.setAttribute("stroke-dashoffset", L); ln.style.strokeDasharray = "3 7";
+        tl.fromTo(ln, { opacity: 0 }, { opacity: 0.7, duration: 0.3, ease: "power1.out", immediateRender: true }, at5(13.7 + i * 0.07));
+        const hut = C3.obj(st, st.top, C3.ART.hut(), { x: px + 22, y: py - 4, size: 30 }); extras.push(hut.el);
+        tl.fromTo(hut.body, { opacity: 0, scale: 0.3, svgOrigin: "0 40" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)", svgOrigin: "0 40", immediateRender: true }, at5(13.64 + i * 0.07));
+      });
+      // "rich men": a gold coin pops over every head, with a glint
+      ring.forEach((r, i) => {
+        const [hx, hy] = head(i);
+        const c = C3.obj(st, st.top, C3.ART.coin(), { x: hx, y: hy - 30, size: 50 }); extras.push(c.el);
+        tl.fromTo(c.body, { opacity: 0, y: 16, scale: 0.4, svgOrigin: "0 0" }, { opacity: 1, y: 0, scale: 1, duration: 0.3, ease: "back.out(2.2)", svgOrigin: "0 0", immediateRender: true }, at5(14.76 + i * 0.05));
+        tl.to(c.body, { rotationY: 0, scaleX: 0.2, duration: 0.14, ease: "sine.inOut", yoyo: true, repeat: 1, svgOrigin: "0 0" }, at5(15.2 + i * 0.05));
+      });
+      // "known as the Orang Kaya" (17.3): the card stamps on, large
+      const card = Kit.card(st, { x: 1120, y: 580, w: 700, big: "ORANG KAYA", small: "‘Rich men’ · village councils", bigSize: 84, bigColor: "red" });
+      card.parts.small.style.fontSize = "26px";
+      tl.fromTo(card.el, { opacity: 0, scale: 1.45, rotation: -5, transformOrigin: "50% 50%" }, { opacity: 1, scale: 0.97, rotation: -2, duration: 0.16, ease: "power3.in" }, at(17.2));
+      tl.to(card.el, { scale: 1, duration: 0.16, ease: "power2.out" }, at(17.36));
+      // 19.29: the council lifts off
+      lift(19.29, council.concat([mat, card.el], vp, extras), { stagger: 0.02 });
+      st.fadeOut(tl, at(19.5), 0.3);
+
+      tl.to({}, { duration: 0.01 }, DUR - 0.01);
+      window.__timelines["c3-council"] = tl;
+    })();
+  </script>
+</template>

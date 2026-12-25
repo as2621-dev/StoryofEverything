@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #E7DEC8; }
+      #root { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="83.7833" data-width="1920" data-height="1080">
+      <div id="c3-portugal" data-composition-id="c3-portugal" data-composition-src="compositions/c3-portugal.html"
+        data-start="0.0" data-duration="23.1762" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="c3-council" data-composition-id="c3-council" data-composition-src="compositions/c3-council.html"
+        data-start="6.1" data-duration="12.3326" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 2"></div>
+      <div id="c3-voc" data-composition-id="c3-voc" data-composition-src="compositions/c3-voc.html"
+        data-start="22.345" data-duration="23.055" data-track-index="3" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 3"></div>
+      <div id="c3-banda" data-composition-id="c3-banda" data-composition-src="compositions/c3-banda.html"
+        data-start="45.05" data-duration="38.7333" data-track-index="4" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 4"></div>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

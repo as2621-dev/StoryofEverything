@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"channel","type":"string","label":"Channel wordmark","default":"STORY OF EVERYTHING INTERESTING"}]'>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #192733; }
+      #root { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- ep-001 round 5, chapter c1 (sections 1a + 1b): 1532 frames at 30 fps -> (1532 - 0.5) / 30 -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="51.0500" data-width="1920" data-height="1080">
+      <div id="c1-seed" data-composition-id="c1-seed" data-composition-src="compositions/c1-seed.html"
+        data-start="0" data-duration="34.3" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 1"></div>
+      <div id="c1-roadmap" data-composition-id="c1-roadmap" data-composition-src="compositions/c1-roadmap.html"
+        data-start="33.95" data-duration="17.1" data-track-index="2" data-track-kind="graphics" data-width="1920" data-height="1080" style="z-index: 2"></div>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

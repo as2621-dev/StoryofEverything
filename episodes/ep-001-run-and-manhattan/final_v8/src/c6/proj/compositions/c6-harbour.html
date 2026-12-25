@@ -1,0 +1,142 @@
+<template>
+  <link rel="stylesheet" href="assets/kit/kit.css" />
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Newsreader", serif; }
+    #root .kit-mono { font-family: "IBM Plex Mono", monospace; }
+    .c6-red { color: #C03F27; font-weight: 700; }
+  </style>
+  <div id="root" data-composition-id="c6-harbour" data-width="1920" data-height="1080"></div>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/d3-array.min.js"></script>
+  <script src="assets/vendor/d3-geo.min.js"></script>
+  <script src="assets/vendor/d3-geo-projection.min.js"></script>
+  <script src="assets/vendor/topojson-client.min.js"></script>
+  <script src="assets/vendor/land-110m.js"></script>
+  <script src="assets/kit/kit.js"></script>
+  <script src="assets/c6/r5.js"></script>
+  <script src="assets/c6/c6.js"></script>
+  <script>
+    (function () {
+      // 6a, host start 6.2 (chapter-local 6.2–45.85 s): the paper harbour map; Schaghen's letter; the beaver cargo and
+      // ALMOST FREE; 1664 and NEW YORK. Times below are round-3 chapter-local; round 4 is exactly +3.6 s throughout,
+      // so L(t) = t - 2.6 converts them to scene time.
+      const START = 2.6, L = (t) => t - START;
+      const root = document.querySelector('[data-composition-id="c6-harbour"]');
+      const tl = gsap.timeline({ paused: true });
+      const st = Kit.stage(root, { theme: "cream", active: 4, date: "1626", disclaimer: "Harbour map · schematic" });
+      st.fadeIn(tl, 0, 0.5);
+      const { S, D } = C6;
+
+      // ---- the paper map sheet (Hudson mouth), slightly askew on the desk (round-1 sheet)
+      const SX = 140, SY = 150, SW = 760, SH = 860, ROT = -1.2, RC = [520, 580];
+      const KX = 3086.6, KY = 3136, MX = 600, MY = 460, LON0 = -73.965, LAT0 = 40.79;
+      const P = (lon, lat) => [MX + (lon - LON0) * KX, MY - (lat - LAT0) * KY];
+      const rotP = (p) => { const a = ROT * Math.PI / 180, dx = p[0] - RC[0], dy = p[1] - RC[1]; return [RC[0] + dx * Math.cos(a) - dy * Math.sin(a), RC[1] + dx * Math.sin(a) + dy * Math.cos(a)]; };
+      const sheetG = S("g", { filter: Kit.filter(st.svg, "cut") }, st.svg);
+      const rotG = S("g", { transform: `rotate(${ROT} ${RC[0]} ${RC[1]})` }, sheetG);
+      const clipId = "c6-harbour-clip";
+      const cp = S("clipPath", { id: clipId }, S("defs", {}, rotG));
+      S("rect", { x: SX, y: SY, width: SW, height: SH, rx: 3 }, cp);
+      S("rect", { x: SX, y: SY, width: SW, height: SH, rx: 3, fill: Kit.paperFill(st.svg, Kit.C.sea) }, rotG);
+      const inner = S("g", { "clip-path": `url(#${clipId})` }, rotG);
+      const poly = (pts) => pts.map((p, i) => (i ? "L" : "M") + P(p[0], p[1]).map((v) => v.toFixed(1)).join(",")).join("") + "Z";
+      const landG = S("g", { filter: Kit.filter(st.svg, "piece") }, inner);
+      const landFill = Kit.paperFill(st.svg, Kit.C.land);
+      const NJ = [[-74.25, 40.95], [-73.94, 40.95], [-73.948, 40.88], [-73.962, 40.85], [-73.982, 40.82], [-74.0, 40.79], [-74.015, 40.77], [-74.025, 40.75], [-74.035, 40.73], [-74.04, 40.715], [-74.048, 40.70], [-74.053, 40.69], [-74.065, 40.675], [-74.07, 40.66], [-74.075, 40.652], [-74.1, 40.649], [-74.25, 40.649]];
+      const SI = [[-74.25, 40.641], [-74.082, 40.643], [-74.07, 40.635], [-74.062, 40.615], [-74.056, 40.60], [-74.06, 40.5], [-74.25, 40.5]];
+      const LI = [[-73.92, 40.95], [-73.925, 40.90], [-73.92, 40.888], [-73.908, 40.884], [-73.903, 40.876], [-73.909, 40.867], [-73.918, 40.858], [-73.924, 40.849], [-73.927, 40.836], [-73.926, 40.82], [-73.922, 40.80], [-73.92, 40.79], [-73.928, 40.775], [-73.94, 40.758], [-73.952, 40.745], [-73.957, 40.73], [-73.962, 40.715], [-73.97, 40.703], [-73.985, 40.702], [-74.0, 40.695], [-74.015, 40.685], [-74.02, 40.675], [-74.025, 40.66], [-74.035, 40.645], [-74.04, 40.63], [-74.042, 40.61], [-74.03, 40.5], [-73.5, 40.5], [-73.5, 40.95]];
+      [NJ, SI, LI].forEach((pts) => S("path", { d: poly(pts), fill: landFill, "stroke-linejoin": "round" }, landG));
+      S("rect", { x: SX + 14, y: SY + 14, width: SW - 28, height: SH - 28, fill: "none", stroke: Kit.C.ink, "stroke-width": 1.5, opacity: 0.35 }, rotG);
+      Kit.cutout(inner, "manhattanIsland", { x: MX, y: MY, scale: 2.8, water: false });
+      Kit.label(inner, [560, 330], "Hudson", { font: "ocean", size: 26, color: "ink2", haloWidth: 4 }).el.setAttribute("transform", "rotate(-62 560 330)");
+      Kit.label(inner, [606, 470], "Manhattan", { size: 22, anchor: "middle", haloColor: "land", haloWidth: 4 }).el.setAttribute("transform", "rotate(-62 606 470)");
+      const lBay = Kit.label(inner, [345, 965], "Upper Bay", { font: "ocean", size: 22, anchor: "middle", color: "ink2", haloWidth: 4 });
+
+      // ---- 3.9 (r4 7.5 "colony"): the fort on the southern tip, a plain Dutch flag (West India Company, not VOC)
+      const tip = rotP([452, 716]);
+      const fort = Kit.cutout(st, "fort", { x: tip[0], y: tip[1], size: 84 });
+      const fortArt = fort.art ? fort.art.children : [];
+      Array.prototype.slice.call(fortArt, Math.max(0, fortArt.length - 4)).forEach((e) => e.setAttribute("opacity", 0)); // the fort's own flat flag
+      const fVoc = Kit.flag(st, "prinsenvlag", { x: tip[0] + 2, y: tip[1] - 70, w: 58, pole: 1.9 });
+      const naTag = C6.sheet(st, { x: tip[0] + 50, y: tip[1] - 6, text: "NEW AMSTERDAM", size: 18, color: Kit.C.ivory, pad: "8px 12px 7px" });
+      fort.place(tl, L(3.9), { from: "top", dist: 40 });
+      fVoc.place(tl, L(4.15), { from: "bottom", dist: 30 });
+      fVoc.wave(tl, L(4.15), L(35.6) - L(4.15));
+      tl.fromTo(naTag.el, { opacity: 0, x: -14 }, { opacity: 1, x: 0, duration: 0.35, ease: "power2.out" }, L(4.4));
+
+      // ---- 6.83: Schaghen's letter on a scroll, typed with the narration
+      const LINE1 = "Amsterdam, 5 November 1626";
+      const LINE2 = "“… bought Manhattes Island from the Native People for 60 guilders worth of trade.”";
+      const sc = Kit.scrollPaper(st, { x: 990, y: 176, w: 820, h: 300, lines: [{ text: LINE1, style: "head" }, { text: LINE2, style: "body" }] });
+      sc.content.style.fontSize = "30px";
+      sc.content.querySelectorAll(".kit-scroll-body").forEach((e) => { e.style.fontSize = "33px"; e.style.lineHeight = "1.5"; });
+      const red0 = LINE1.length + LINE2.indexOf("60 guilders"), red1 = red0 + "60 guilders".length;
+      for (let i = red0; i < red1; i++) sc.chars[i].className = "c6-red";
+      sc.unroll(tl, L(6.83), 0.8);
+      const typed = { n: 0 }; let shown = -1;
+      const show = () => { const n = Math.round(typed.n); if (n === shown) return; shown = n; sc.chars.forEach((c, i) => { c.style.visibility = i < n ? "visible" : "hidden"; }); };
+      tl.fromTo(typed, { n: 0 }, { n: LINE1.length, duration: 0.8, ease: "none", onUpdate: show, immediateRender: false }, L(7.1));
+      tl.to(typed, { n: LINE1.length + LINE2.length, duration: 13.2 - 9.0, ease: "none", onUpdate: show }, L(9.0));
+      const srcTag = C6.sheet(st, { x: 1010, y: 556, text: "PIETER SCHAGHEN'S LETTER · THE ONLY RECORD · NO DEED SURVIVES", size: 16, color: "#E3DAC4", pad: "9px 14px 8px" });
+      tl.fromTo(srcTag.el, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.35, ease: "power2.out" }, L(8.3));
+      Kit.exit(tl, L(15.5), [sc, srcTag.el], { style: "lift", stagger: 0.05 });
+
+      // ---- 15.6: the same ship; its hold fills with beaver pelts; counter to 7,246
+      const ship = Kit.vehicle(st.top, "eastIndiaman", { x: 1440, y: 300, scale: 1.0 });
+      ship.place(tl, L(15.6), { from: "right", dist: 60, rot: 3 });
+      const hold = Kit.card(st, { x: 1000, y: 360, w: 840, eyebrow: "The same ship · beaver skins", big: "0", bigSize: 80 });
+      D("div", null, hold.body, { height: "240px" });
+      D("div", "kit-small", hold.body).textContent = "1 icon ≈ 100 skins";
+      hold.in(tl, L(15.9), "place");
+      Kit.counter(hold.parts.big, 0, 7246, { format: "int", tl, at: L(17.0), dur: 3.0, ease: "power2.out" });
+      const pw = C6.peltWaffle(st, st.top, 72, { x: 1060, y: 560, cols: 18, size: 34, gap: 8 });
+      pw.rows().forEach((r, i) => tl.fromTo(r, { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: 0.25, ease: "power2.out" }, L(17.0 + i * 0.7)));
+      // 20.9 "One modern estimate": the estimate card and a scale bar, 60 against ≈ 1,000×
+      Kit.exit(tl, L(20.75), [hold.el, pw.el], { style: "lift", stagger: 0.04 });
+      const est = Kit.card(st, { x: 1000, y: 380, w: 840, eyebrow: "The furs · modern estimate", big: "≈ 50,000–60,000", small: "guilders", bigSize: 76 });
+      est.in(tl, L(20.95), "place");
+      const bars = Kit.bar(st, [{ label: "The island", value: 60, text: "60" }, { label: "The furs", value: 55000, text: "≈ 1,000×" }],
+        { x: 1010, y: 720, w: 820, max: 55000, labelWidth: 210, highlight: 1 });
+      bars.grow(tl, L(23.7), 0.2);
+      // 28.5 "almost for free": a red stamp on Manhattan
+      const mxy = rotP([560, 560]);
+      const free = Kit.stamp(st, "ALMOST FREE", { x: mxy[0], y: mxy[1], rotate: -8, size: 46, color: Kit.C.red });
+      free.in(tl, L(28.5));
+      Kit.exit(tl, L(30.9), [ship, est.el, bars.el, free.el], { style: "lift", stagger: 0.04 });
+
+      Kit.setDate(tl, L(31.5), "1664");
+      // ---- 31.5: 1664. An English squadron under union flags sails in; the governor surrenders; NEW YORK.
+      const big = Kit.vehicle(st.top, "englishShip", { x: 1420, y: 640, scale: 1.5 });
+      const crew = [-60, 0, 60].map((dx, i) => Kit.figure(big.body, "englishman", { x: dx, y: -64, scale: 0.3 }));
+      const fBig = Kit.flag(big.body, "union1606", { x: 8, y: -236, w: 64, pole: 0 });
+      big.place(tl, L(33.0), { from: "right", dist: 80, rot: 2 });
+      fBig.wave(tl, L(33.0), L(42.25) - L(33.0));
+      const tracks = [[[372, 1130], [360, 1020], [378, 800]], [[402, 1160], [372, 1030], [352, 858]], [[342, 1150], [356, 1040], [322, 912]]];
+      tracks.forEach((pts, i) => {
+        const rt = Kit.route(inner, null, pts, { greatCircle: false, smooth: true, color: "red", dash: "dotted", width: 3 });
+        const v = Kit.vehicle(inner, "englishShip", { scale: 0.3 });
+        const fl = Kit.flag(v.body, "union1606", { x: -10, y: -170, w: 90, pole: 0 });
+        fl.wave(tl, L(33.0), 9);
+        tl.fromTo(v.body, { opacity: 0 }, { opacity: 1, duration: 0.25 }, L(33.0 + i * 0.3));
+        Kit.ride(v, rt, tl, L(33.0 + i * 0.3), 2.0, "power2.out", { orient: "none" });
+        Kit.dim(tl, rt.g, L(35.6), 0.35);
+      });
+      Kit.dim(tl, lBay.el, L(32.9), 0.0);
+      // 35.6 "surrendered": the Dutch flag comes down, the union flag goes up
+      Kit.exit(tl, L(35.6), fVoc, { style: "lift" });
+      const fUni = Kit.flag(st, "union1606", { x: tip[0] + 2, y: tip[1] - 70, w: 58, pole: 1.9 });
+      fUni.place(tl, L(35.95), { from: "bottom", dist: 30 });
+      fUni.wave(tl, L(35.95), L(42.25) - L(35.95));
+      const peace = Kit.stamp(st, "PEACETIME", { x: 1420, y: 860, rotate: -5, size: 40 });
+      peace.in(tl, L(36.7));
+      // 39.4 "New York": the label flips
+      const nyTag = C6.sheet(st, { x: tip[0] + 50, y: tip[1] - 6, text: "NEW YORK", size: 18, color: Kit.C.red, textColor: Kit.C.ivory, pad: "8px 12px 7px" });
+      tl.to(naTag.el, { scaleY: 0, duration: 0.14, ease: "power2.in", transformOrigin: "50% 50%" }, L(39.22));
+      tl.fromTo(nyTag.el, { opacity: 0, scaleY: 0, transformOrigin: "50% 50%" }, { opacity: 1, scaleY: 1, duration: 0.2, ease: "back.out(1.6)" }, L(39.38));
+
+      tl.to({}, { duration: 0.01 }, L(42.25) - 0.01);
+      R5.retime(tl, 6.2); // round 5: onto the one-take voice (v4 data-start 6.2)
+      window.__timelines["c6-harbour"] = tl;
+    })();
+  </script>
+</template>
