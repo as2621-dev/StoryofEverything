@@ -141,3 +141,21 @@ publish to the same artifact (≤255 files per publish; ≤512 per version; drop
 - v7 final built 2026-12-21: `final_v7/ep-001-nutmeg-v7-final.mp4` (683.1 s), on the channel Drive (`H:`, see DELIVERABLES.md). Later
   paper_slide cues use the next take in the rotation because the sack slide is gone; same timings.
 - `build_r5/` compositions are git-ignored: the shot animation sources exist only on this PC.
+
+## v7 review page 2026-12-22
+- https://claude.ai/artifact/BTj3v9hHrBwY2GMLfSLtn7 now holds v7: collection `notes-v7`, prev `notes-v6`, shot times
+  `review/clips.v7.json`. v5 clips removed, v6 kept.
+- NOT IN v7: the owner's v6 notes on this page for 1a-3 (script line "The people who grew it were massacred", Banda in
+  red; needs re-recording) and 2a-1 (Moluccas gold, cloves before nutmeg; also changes the opening of 2a-2). Only preview
+  clips exist (asset ids in the notes' `preview`); no changed source was found under build_r5 c1/c2. Carried into
+  `notes-v7` as open; they must go into v8.
+
+## v8 final and review page 2026-12-22 (notes on the v7 page, collection `notes-v7`)
+- Current cut: `final_v8/ep-001-nutmeg-v8-final.mp4` (11:22). Links in the episode's `DELIVERABLES.md`. Review page: the
+  same artifact BTj3v9hHrBwY2GMLfSLtn7, now v8; new notes land in `notes-v8`. v6 clips removed from it (kept in Drive).
+- Done: 1a-3 (new line, Banda close-up in red), 2a-1 (region coloured, cloves then nutmeg), 7b-6 ("Tell us in the
+  comments"), 7b-8 (channel name "Story of Everything Interesting", spoken and in the corner logo of all chapters).
+- Rebuild: `bash episodes/ep-001-run-and-manhattan/build_v8.sh [chapter numbers]` from the repo root (no numbers = all 8).
+- Narration patches: `audio/take_v8.py`, `audio/patch_v8.py` (take 5). `audio/narration.wav` and `timeline.json` are now
+  v8; the earlier ones are `narration.v5.wav`, `timeline.v5.json`. Chapter sources before v8: `*.r8pre*` in `build_r5/`.
+- Open: the shared `kit/assets/kit/kit.js` still has the old channel name, so other episodes show it until changed.

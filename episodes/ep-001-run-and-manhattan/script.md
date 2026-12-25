@@ -4,7 +4,7 @@ Nutmeg is a warm, sweet spice. We grate it onto pies and eggnog, and for centuri
 
 Four hundred years ago, wars were fought over this seed.
 
-An indigenous people was massacred. Of every fifteen islanders, one remained.
+The people who grew it were massacred. Of every fifteen islanders, one remained.
 
 And later, it somehow ended up on a country's flag, on the other side of the world.
 
@@ -170,8 +170,8 @@ Run's nutmeg trees have grown back.
 
 Today, Manhattan's economy makes about a trillion dollars a year. Run's whole nutmeg harvest is worth about ten seconds of that.
 
-So, was it worth it? Who got the better deal: the Dutch, with Run, or the English, with Manhattan? It's up for debate. Tell us in the comments.
+So, was it worth it? Who got the better deal: the Dutch, with Run, or the English, with Manhattan? Tell us in the comments.
 
 Next time you grate a pinch onto your eggnog, remember what that seed once cost.
 
-This is Story of Everything. We cover stories like this from around the world, three times a week. Like and subscribe for more.
+This is Story of Everything Interesting. We cover stories like this from around the world, three times a week. Like and subscribe for more.

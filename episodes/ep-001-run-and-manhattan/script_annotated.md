@@ -30,9 +30,9 @@ Nutmeg is a warm, sweet spice. We grate it onto pies and eggnog, and for centuri
 
 Four hundred years ago, wars were fought over this seed.
 
-[VISUAL @ "An indigenous people": The swords LIFT off. The camera pushes in to the Banda shore. A row of 15 bandanese figures stands along it, male and female variants. From "massacred" on, fourteen turn red and fall, one after another, slowly; each fallen figure LIFTS off. By "one remained", only ONE figure stands. NO numbers or labels on screen: only the people falling.]
+[VISUAL @ "The people who grew it": The swords LIFT off. The camera pushes in and a red marker opens into a close-up of the Banda Islands, all of them in red (v8 owner note). Then the Banda shore. A row of 15 bandanese figures stands along it, male and female variants. From "massacred" on, fourteen turn red and fall, one after another, slowly; each fallen figure LIFTS off. By "one remained", only ONE figure stands. NO numbers or labels on screen: only the people falling.]
 
-An indigenous people was massacred. Of every fifteen islanders, one remained.
+The people who grew it were massacred. Of every fifteen islanders, one remained.
 
 [PAUSE 2s]
 
@@ -64,7 +64,7 @@ Chapter one, the seed.
 
 [PAUSE 1.8s]
 
-[VISUAL: Cream. DATE: c. 1500. REASON: 0, THE SEED. A paper map of eastern Indonesia. The island groups draw on, each with its own outline and label: a bracket over all of them, THE MOLUCCAS; in the north, TERNATE and TIDORE with a clove icon; in the south, THE BANDA ISLANDS with a nutmeg icon.]
+[VISUAL: Cream. DATE: c. 1500. REASON: 0, THE SEED. A paper map of eastern Indonesia. The whole region turns gold on "the Moluccas", labelled THE MOLUCCAS, no circles or bracket (v8 owner note); in the north, TERNATE and TIDORE in dark red, then a clove icon. The Banda Islands and the nutmeg wait for the next paragraph.]
 
 Look at these island groups in eastern Indonesia, the Moluccas. Up north, Ternate and Tidore grew cloves.
 
@@ -386,14 +386,14 @@ Today, Manhattan's economy makes about a trillion dollars a year. Run's whole nu
 
 [VISUAL @ "So, was it": The paper balance from chapter five returns between the islands: Run under a waving `dutchRepublic` flag, Manhattan under a waving `union1606` flag. The pans wobble and never settle. Question card: "WHO GOT THE BETTER DEAL?".]
 
-So, was it worth it? Who got the better deal: the Dutch, with Run, or the English, with Manhattan? It's up for debate. Tell us in the comments.
+So, was it worth it? Who got the better deal: the Dutch, with Run, or the English, with Manhattan? Tell us in the comments.
 
 [VISUAL @ "Next time": NO Run-over-Manhattan move (owner note r3: removed). The balance LIFTS off and a slow dissolve goes straight to the kitchen table: the mug of eggnog, a pinch of nutmeg falling onto the foam. Hold.]
 
 Next time you grate a pinch onto your eggnog, remember what that seed once cost.
 
-[VISUAL @ "This is Story": End card: the channel logo, wordmark "STORY OF EVERYTHING", moves from bottom-right to centre; like and subscribe button cutouts slide in beneath it.]
+[VISUAL @ "This is Story": End card: the channel logo, wordmark "STORY OF EVERYTHING INTERESTING", moves from bottom-right to centre; like and subscribe button cutouts slide in beneath it.]
 
-This is Story of Everything. We cover stories like this from around the world, three times a week. Like and subscribe for more.
+This is Story of Everything Interesting. We cover stories like this from around the world, three times a week. Like and subscribe for more.
 
 [PAUSE 3s]
