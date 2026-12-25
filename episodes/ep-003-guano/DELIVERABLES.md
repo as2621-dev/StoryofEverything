@@ -38,6 +38,7 @@ reachable from the current Claude account.
 | Full cut | v11 | 2026-12-24 | `episodes/ep-003-guano/out/ep-003-guano-v11.mp4` | 361.8 MB | [open](https://drive.google.com/file/d/1ZzxrB0vQd5pKiFL2S-aW2Dh0K77duNSL/view) | channel Drive | https://claude.ai/artifact/MqsBEEMLEgWkNqgt2gHo84 |
 | Full cut, final, public copy (no sign-in needed) | v12 | 2026-12-24 | `episodes/ep-003-guano/out/ep-003-guano-v12.mp4` | 361.9 MB | [open](https://drive.google.com/file/d/13PfIaIjI2T6-d0LeZELiPoUkcQnuMzeb/view) | personal Drive (public folder) | https://claude.ai/artifact/MqsBEEMLEgWkNqgt2gHo84 |
 | Full mix, final (same sound in v11 and v12) | v11 | 2026-12-24 | `episodes/ep-003-guano/build_v11/audio/score/mix.wav` | 190.6 MB | [open](https://drive.google.com/file/d/1VJGWxr-WPUTjlqQ147m82s5vvwzRbRBM/view) | channel Drive | - |
+| Narration | v11 (v12 uses the same voice) | 2026-12-24 | `episodes/ep-003-guano/build_v11/audio/narration.wav` | 63.5 MB | [open](https://drive.google.com/file/d/1WtljgTO5M64P0XgUrYNHqzii93NcPED8/view) | channel Drive | - |
 | Review page, clips and posters | v11 | 2026-12-24 | `episodes/ep-003-guano/review/index.html`, `review/v11/` | 37.6 MB | [folder](https://drive.google.com/drive/folders/1Hp6raGau2TKxh77fgpeaEXOz1Sgp6GSB) | channel Drive | https://claude.ai/artifact/1cTz714AvTp2WtawhyNGs3 |
 | Upload kit page | v12 | 2026-12-24 | `episodes/ep-003-guano/publish/index.html` | 1.4 MB | [folder](https://drive.google.com/drive/folders/10LMDbGmb7UAJub_iKxWww-dNSyV89YaE) | channel Drive | https://claude.ai/artifact/MqsBEEMLEgWkNqgt2gHo84 |
 | Upload kit text | v12 | 2026-12-24 | `episodes/ep-003-guano/publish.md` | 4 KB | [open](https://drive.google.com/file/d/1Q7ABHq-1ctnHhvo80roRZjRpE3LVEhm4/view), [public copy](https://drive.google.com/file/d/1xlqHrBWvWUihs4XinAxyj-4g1DvDyQA3/view) | channel Drive | - |
@@ -100,5 +101,6 @@ All in [one folder](https://drive.google.com/drive/folders/14B3E2GTmYHKV0mx2zC-o
 | 6c-1 | 2026-12-22 | `episodes/ep-003-guano/review/v8-preview/ep-003-v8-preview-6c-1.mp4` | 1.8 MB | [open](https://drive.google.com/file/d/1wUjYiQnsyWtwF_9B4Aid1xQ1C72zIKHJ/view) |
 | 6c-2 | 2026-12-22 | `episodes/ep-003-guano/review/v8-preview/ep-003-v8-preview-6c-2.mp4` | 1.8 MB | [open](https://drive.google.com/file/d/1e-QguOHHAAxjXdKnfgklQ5xMl5m3We0G/view) |
 | 6c-3 | 2026-12-22 | `episodes/ep-003-guano/review/v8-preview/ep-003-v8-preview-6c-3.mp4` | 2.9 MB | [open](https://drive.google.com/file/d/1XAYY5c_XfnHmiTcdCf0NCDpnW8FLh9JX/view) |
+| Portraits (4, public domain; Humboldt, Fillmore, Webster, Harrison) | all | 2026-12-25 | `episodes/ep-003-guano/assets/portraits/` | 1.6 MB | [open](https://drive.google.com/drive/folders/1xntgwKw5b4DkU_wc7l_6vMcME2LUHib6) | channel Drive | - |
 
 Older cuts are only in the personal Drive, old channel-name folder.

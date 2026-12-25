@@ -16,5 +16,6 @@ ep-002 is listed here until it is next worked on, then it gets its own file.
 | Channel music: reel as a video with titles, public link | draft 0.1 | 2026-12-23 | in the Drive folder above | 6.5 MB | [open](https://drive.google.com/file/d/1ha3GTrZbTv60kV8vWP_nOgumJwaZIFNM/view) | personal Drive (public folder) | https://claude.ai/artifact/GNqWXvpLmCTCGAUMwkMBgM |
 | Channel branding: logo, banners, and the banner's art pieces (`art/`) | banners v1 to v6 (v6 is the file in `branding/`) | 2026-12-25 | `branding/` | folder | [open](https://drive.google.com/drive/folders/1cssShv-_8aZprvhB_VoPvdXiOCzRWivP) | channel Drive | - |
 | Style experiments and kit demos | - | 2026-11 | - | folder | [open](https://drive.google.com/drive/folders/1Jb5tKFBWTFmZ-l6pBgkdqG9tLw7-XPbd) | channel Drive | - |
+| Sound effects used by all the films (98 files; sources and licences: `assets/sfx/CREDITS.md`) | - | 2026-12-25 | `assets/sfx/` | 19.9 MB | [open](https://drive.google.com/drive/folders/1_GhC6U7AYvPWc3GkWxHgXRyMeXEl28VG) | channel Drive | - |
 
 Older cuts of ep-003 and ep-004 are only in the personal Drive, old channel-name folder.
