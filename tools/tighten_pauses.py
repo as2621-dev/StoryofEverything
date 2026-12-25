@@ -23,6 +23,10 @@ JUMP_MAX = 0.8  # a cut whose picture jump (mean abs grey-level change, 0-255) e
 
 ep, BUILD, work = pathlib.Path(sys.argv[1]), sys.argv[2], pathlib.Path(sys.argv[3])
 work.mkdir(parents=True, exist_ok=True)
+# an episode can set its own targets (episode.json "pause_targets"); they also win over the script's [PAUSE Ns] lengths
+_own = json.loads((ep / "episode.json").read_text(encoding="utf-8")).get("pause_targets", {}) if (ep / "episode.json").exists() else {}
+TARGET.update(_own)
+KEEP = json.loads((ep / "episode.json").read_text(encoding="utf-8")).get("pause_keep", []) if _own else []  # pauses (old time, s) left alone
 plan = json.loads((ep / BUILD / "plan.json").read_text())
 tl = json.loads((ep / "audio" / "timeline.json").read_text())
 chap = {x["id"]: x.get("chapter", x["id"]) for x in json.loads((ep / "sections.json").read_text())}
@@ -78,6 +82,7 @@ for line in (ep / "script_annotated.md").read_text(encoding="utf-8").splitlines(
 edits, seen_title = [], set()
 for (a0, g0), (g1, b1) in zip(segs, segs[1:]):
     gap = g1 - g0
+    if any(g0 - 0.1 <= t <= g1 + 0.1 for t in KEEP): continue
     lp, rp = para_at(g0), para_at(g1 + 0.3)
     tgt = None
     if lp["index"] in titles and lp is rp and g0 < lp["start"] + 3.5 and lp["index"] not in seen_title:
@@ -89,7 +94,7 @@ for (a0, g0), (g1, b1) in zip(segs, segs[1:]):
     elif chap[lp["section"]] != chap[rp["section"]]: kind = "chapter"
     elif lp["section"] != rp["section"]: kind = "section"
     else: kind = "paragraph"
-    if kind != "title" and lp is not rp and lp["index"] in scripted and abs(g0 - lp["end"]) < 0.8:
+    if not _own and kind != "title" and lp is not rp and lp["index"] in scripted and abs(g0 - lp["end"]) < 0.8:
         tgt = max(scripted[lp["index"]], TARGET[kind]); kind = "scripted-" + kind
     d = round(((tgt if tgt is not None else TARGET[kind]) - gap) * FPS)
     if kind != "title" and d > 0: continue          # only titles are lengthened

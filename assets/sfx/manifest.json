@@ -542,5 +542,258 @@
    "credit": "\"CHAIN & LOCK ON FENCE SOUND.wav\" by metrostock99, CC0, https://freesound.org/people/metrostock99/sounds/345070",
    "title": "CHAIN & LOCK ON FENCE SOUND.wav"
   }
+ ],
+ "crowd_angry": [
+  {
+   "file": "crowd_angry_1.mp3",
+   "duration": 8.6,
+   "license": "cc0",
+   "credit": "made here from \"Medium crowd cheering 02\" by misjoc (CC0, https://freesound.org/people/misjoc/sounds/400586) pitched down and filtered, with \"Small Crowd Walla\" by IENBA (CC0, https://freesound.org/people/IENBA/sounds/653920)",
+   "title": "Angry crowd"
+  }
+ ],
+ "glass_smash": [
+  {
+   "file": "glass_smash_1.mp3",
+   "duration": 1.15,
+   "license": "cc0",
+   "credit": "made here from \"Ice Crack 5.wav\" by ecfike, \"Glassy bits 04\" by cabled_mess and \"ice sounds5.wav\" by creeeeak (all CC0)",
+   "title": "Window smash"
+  }
+ ],
+ "wing_flap": [
+  {
+   "file": "wing_flap_1.wav",
+   "duration": 0.3,
+   "license": "own",
+   "title": "wing flap",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  },
+  {
+   "file": "wing_flap_2.wav",
+   "duration": 0.3,
+   "license": "own",
+   "title": "wing flap",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  },
+  {
+   "file": "wing_flap_3.wav",
+   "duration": 0.3,
+   "license": "own",
+   "title": "wing flap",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  },
+  {
+   "file": "wing_flap_4.wav",
+   "duration": 0.3,
+   "license": "own",
+   "title": "wing flap",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  }
+ ],
+ "wing_takeoff": [
+  {
+   "file": "wing_takeoff_1.wav",
+   "duration": 1.55,
+   "license": "own",
+   "title": "wing takeoff",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  }
+ ],
+ "telegraph_tap": [
+  {
+   "file": "telegraph_tap_1.wav",
+   "duration": 0.414,
+   "license": "own",
+   "title": "telegraph tap",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  },
+  {
+   "file": "telegraph_tap_2.wav",
+   "duration": 0.578,
+   "license": "own",
+   "title": "telegraph tap",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  }
+ ],
+ "telegraph_run": [
+  {
+   "file": "telegraph_run_1.wav",
+   "duration": 3.038,
+   "license": "own",
+   "title": "telegraph run",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  },
+  {
+   "file": "telegraph_run_2.wav",
+   "duration": 3.038,
+   "license": "own",
+   "title": "telegraph run",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  },
+  {
+   "file": "telegraph_run_3.wav",
+   "duration": 2.71,
+   "license": "own",
+   "title": "telegraph run",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  }
+ ],
+ "rumble": [
+  {
+   "file": "rumble_1.wav",
+   "duration": 5.5,
+   "license": "own",
+   "title": "rumble",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  },
+  {
+   "file": "rumble_2.wav",
+   "duration": 4.0,
+   "license": "own",
+   "title": "rumble",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  }
+ ],
+ "train": [
+  {
+   "file": "train_1.mp3",
+   "duration": 7.5,
+   "license": "cc0",
+   "title": "The Jacobite steam train",
+   "credit": "\"The Jacobite steam train - 2026-09-06.ogg\", Wikimedia Commons, CC0, https://commons.wikimedia.org/wiki/File:The_Jacobite_steam_train_-_2026-09-06.ogg"
+  },
+  {
+   "file": "train_2.mp3",
+   "duration": 7.5,
+   "license": "pd",
+   "title": "Steam engine",
+   "credit": "\"Steam engine.ogg\", Wikimedia Commons, public domain, https://commons.wikimedia.org/wiki/File:Steam_engine.ogg"
+  }
+ ],
+ "wing_slow": [
+  {
+   "file": "wing_slow_1.wav",
+   "duration": 6.5,
+   "license": "own",
+   "title": "wing slow",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  }
+ ],
+ "radio_ping": [
+  {
+   "file": "radio_ping_1.wav",
+   "duration": 1.9,
+   "license": "own",
+   "title": "radio ping",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  },
+  {
+   "file": "radio_ping_2.wav",
+   "duration": 1.9,
+   "license": "own",
+   "title": "radio ping",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  }
+ ],
+ "light_run": [
+  {
+   "file": "light_run_1.wav",
+   "duration": 2.7,
+   "license": "own",
+   "title": "light run",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  },
+  {
+   "file": "light_run_2.wav",
+   "duration": 2.3,
+   "license": "own",
+   "title": "light run",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  }
+ ],
+ "deep_sea": [
+  {
+   "file": "deep_sea_1.wav",
+   "duration": 12.0,
+   "license": "own",
+   "title": "deep sea",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  }
+ ],
+ "key_down": [
+  {
+   "file": "key_down_1.wav",
+   "duration": 0.16,
+   "license": "own",
+   "title": "key down",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  },
+  {
+   "file": "key_down_2.wav",
+   "duration": 0.16,
+   "license": "own",
+   "title": "key down",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  }
+ ],
+ "key_up": [
+  {
+   "file": "key_up_1.wav",
+   "duration": 0.16,
+   "license": "own",
+   "title": "key up",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  },
+  {
+   "file": "key_up_2.wav",
+   "duration": 0.16,
+   "license": "own",
+   "title": "key up",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  }
+ ],
+ "cable_snap": [
+  {
+   "file": "cable_snap_1.wav",
+   "duration": 1.0,
+   "license": "own",
+   "title": "cable snap",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  },
+  {
+   "file": "cable_snap_2.wav",
+   "duration": 1.0,
+   "license": "own",
+   "title": "cable snap",
+   "credit": "made for this channel with tools/synth_sfx.py"
+  }
+ ],
+ "sputnik_beep": [
+  {
+   "file": "sputnik_beep_1.wav",
+   "duration": 1.8,
+   "license": "own",
+   "title": "sputnik beep",
+   "credit": "made for this channel with episodes/ep-006-gps/build_r1/make_sfx.py"
+  }
+ ],
+ "sputnik_pass": [
+  {
+   "file": "sputnik_pass_1.wav",
+   "duration": 6.0,
+   "license": "own",
+   "title": "sputnik pass",
+   "credit": "made for this channel with episodes/ep-006-gps/build_r1/make_sfx.py"
+  }
+ ],
+ "engine_pass": [
+  {
+   "file": "engine_pass_1.wav",
+   "duration": 3.4,
+   "license": "own",
+   "title": "engine pass",
+   "credit": "made for this channel with episodes/ep-006-gps/build_r1/make_sfx.py"
+  }
  ]
 }

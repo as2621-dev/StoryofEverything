@@ -119,7 +119,9 @@ for t0, t1, mood, fi, fo in segs:
 speech = np.zeros(total_n, bool)
 for p in timeline:
     speech[int(max(0, p["start"] - 0.4) * SR):int((p["end"] + 0.25) * SR)] = True
-lvl = np.where(speech, -17.0, -8.0)
+# an episode can set its own [under speech, in gaps] levels: episode.json "music_db"
+UNDER, GAPS = json.loads(_cfg.read_text(encoding="utf-8")).get("music_db", [-17.0, -8.0]) if _cfg.exists() else (-17.0, -8.0)
+lvl = np.where(speech, float(UNDER), float(GAPS))
 for d0, d1 in dips:  # section change inside a chapter: the music steps back for the breath
     lvl[int(d0 * SR):int(d1 * SR)] += SECTION_DIP
 k = int(0.6 * SR); cs = np.concatenate([[0.0], np.cumsum(np.pad(lvl, (k // 2, k - k // 2 - 1), mode="edge"))]); lvl = (cs[k:] - cs[:-k]) / k
@@ -178,9 +180,10 @@ if not NO_SFX:
             sfx[a:a + len(y)] += y
             placed.append({"ch": ch["id"], "t_global": round(T, 3), "sfx": name, "file": fn, "note": c.get("note", "")})
     # chapter turns: one soft low impact on each new chapter's first frame (the builders keep that 0.5 s clear)
+    TURN_DB = json.loads(_cfg.read_text(encoding="utf-8")).get("turn_db", -21) if _cfg.exists() else -21
     for T in turns:
         x = trim_silence(load(SFXDIR / manifest["ui_impact_bass_2"][0]["file"]), 3e-4)
-        y = gain(gain(x, -1 - 20 * np.log10(np.abs(x).max() + 1e-9)), -21)
+        y = gain(gain(x, -1 - 20 * np.log10(np.abs(x).max() + 1e-9)), TURN_DB)
         pk = np.argmax(np.abs(y[:int(1.5 * SR)]).max(1)) / SR
         a = int(max(0, T + 1 / 30 - pk) * SR); y = y[:max(0, total_n - a)]
         sfx[a:a + len(y)] += y
