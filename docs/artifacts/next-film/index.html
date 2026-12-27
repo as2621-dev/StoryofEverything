@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Next film and topics</title>
+<meta name="claude:search" content="How an explainer channel chooses its next film. Eight things to keep in mind, a scoring matrix with 26 stories ranked from strongest to weakest, and the pick that comes out on top, with its five-chapter outline. You can change how much each thing counts and watch the ranking move, open any story to see why it scored what it did, and mark it yes, maybe or no. Also known as a topic framework, decision matrix or content plan.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e6f1f4);--soft:light-dark(#435863,#a9c0c9);
+  --line:light-dark(#d3d9d0,#2a434f);--dot:light-dark(#1459cf,#86b6ff);--tint:light-dark(#cfeaf2,#15323f);--deep:light-dark(#113f5f,#0a2c44);--on:light-dark(#fff,#0d1c24);
+  --s1:light-dark(#dcebf9,#14303f);--s2:light-dark(#a3cbf6,#17497d);--s3:light-dark(#519ced,#2370cd);--s4:light-dark(#1b64be,#6aabf1);--s5:light-dark(#0e3d7e,#cce3fd);
+  --t1:light-dark(#13242e,#e6f1f4);--t3:light-dark(#0b1d28,#fff);--t4:light-dark(#fff,#0b1d28)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Overpass,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.join{padding-top:0}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3{font-weight:800;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.2vw,50px)}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+h3{font-size:22px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:var(--dot)}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--dot);outline-offset:3px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.tint{background:var(--tint)}
+.small{font-size:15px;color:var(--soft)}.tint .small{color:var(--ink)}
+.cols{display:grid;gap:26px 44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:22px}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.cols h3{margin-bottom:8px}.cols p{margin:0 0 10px}
+.cols ul{margin:0;padding:0;list-style:none}.cols li{margin-bottom:9px}
+.steps,.rules{margin:0;padding-left:1.4em}.steps li,.rules li{margin-bottom:12px;padding-left:4px;max-width:70ch}
+
+.hero{background:var(--deep);color:#fdfdf6}
+.hero .in{display:grid;gap:30px 60px;align-items:center}
+.hero p{margin:18px 0 0;font-size:19px}.hero a{color:#a9d3ff}
+@media(min-width:900px){.hero .in{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
+.top{margin:0;padding:0;list-style:none}
+.top li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;margin-bottom:14px;font-weight:600}
+.top i{grid-column:1/3;height:14px;border-radius:0 4px 4px 0;background:#5f93b8;width:var(--w)}
+.top small{margin-left:8px;font-size:15px;font-weight:400;color:#dcebf1}
+.top li:first-child{font-size:21px;font-weight:800}.top li:first-child i{height:22px;background:#ffd84a}
+.hero .small{color:#dcebf1;margin-top:4px;font-size:16px}
+
+.eight{display:grid;gap:0 48px;margin-top:8px}
+@media(min-width:900px){.eight{grid-template-columns:1fr 1fr}}
+.eight h3{padding:18px 0 10px;border-bottom:3px solid var(--ink)}
+.thing{display:grid;gap:8px 20px;padding:18px 0;border-bottom:1px solid var(--line)}
+@media(min-width:560px){.thing{grid-template-columns:minmax(0,1fr) auto}}
+.thing b{display:block;font-size:19px;font-weight:800;line-height:1.25}
+.thing p{margin:6px 0 0;font-size:16px;line-height:1.45}
+fieldset{border:0;margin:0;padding:0}legend{padding:0;font-weight:600;font-size:15px;margin-bottom:6px}
+.count{display:flex;gap:4px}
+.count label{position:relative;display:grid;place-items:center;width:44px;height:44px;border:2px solid var(--line);border-radius:10px;font-weight:600;cursor:pointer;background:var(--bg)}
+.count input,.pick input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.count label:has(:checked){background:var(--dot);border-color:var(--dot);color:var(--on)}
+.count label:has(:focus-visible),.pick label:has(:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
+.live{margin-top:22px;padding:16px 20px;border-radius:12px;background:var(--tint);display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center}
+.live p{margin:0;flex:1 1 320px;max-width:none}
+
+.odds{margin:0;padding:0;list-style:none}
+.odds li{display:grid;grid-template-columns:92px minmax(0,1fr) 48px;gap:10px;align-items:center;padding:5px 0;margin:0;font-size:16px}
+.odds span{position:relative;height:16px;background:color-mix(in srgb,var(--ink) 10%,transparent);border-radius:0 4px 4px 0}
+.odds i{display:block;height:100%;width:var(--w);background:color-mix(in srgb,var(--dot) 45%,var(--bg));border-radius:0 4px 4px 0}
+.odds li:first-child i{background:var(--dot)}
+.odds span::after{content:"";position:absolute;left:50%;inset-block:-5px;border-left:2px solid var(--ink)}
+.odds b{font-variant-numeric:tabular-nums;font-weight:600}
+
+table{width:100%;border-collapse:separate;border-spacing:2px;table-layout:fixed;margin-top:14px}
+th{font-weight:600;font-size:15px;text-align:center;vertical-align:bottom;padding:4px 0;line-height:1.2}
+th small{display:block;font-size:14px;font-weight:400}
+th:first-child{width:23%;text-align:left}th:last-child{width:11%}
+td{padding:0;height:42px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+td[data-s]{border-radius:4px}
+td[data-s="1"]{background:var(--s1);color:var(--t1)}td[data-s="2"]{background:var(--s2);color:var(--t1)}td[data-s="3"]{background:var(--s3);color:var(--t3)}
+td[data-s="4"]{background:var(--s4);color:var(--t4)}td[data-s="5"]{background:var(--s5);color:var(--t4)}
+.open{display:grid;grid-template-columns:1.8em minmax(0,1fr);align-items:baseline;width:100%;min-height:42px;padding:9px 8px 6px 0;border:0;border-radius:4px;background:none;color:inherit;font:600 17px/1.2 Overpass,"Segoe UI",system-ui,sans-serif;text-align:left;cursor:pointer}
+.open::before{content:attr(data-n);font-weight:400;font-variant-numeric:tabular-nums}
+.open small{display:block;font-size:14px;font-weight:400}
+.open:hover span{text-decoration:underline;text-underline-offset:3px}
+tbody.first .open,tbody.first .sum{font-weight:800}
+.sum{position:relative;font-size:18px}
+.sum::after{content:"";position:absolute;left:8px;bottom:4px;height:4px;border-radius:0 2px 2px 0;width:calc((100% - 16px)*var(--w));background:var(--dot)}
+.more td{height:auto;text-align:left;font-weight:400;padding:14px 0 26px}
+.more[hidden]{display:none}
+.why{display:grid;gap:22px 44px}
+@media(min-width:900px){.why{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}}
+.why h4{margin:0 0 8px;font-size:20px;line-height:1.25}
+.why ol{margin:0;padding-left:1.3em;font-size:16px;line-height:1.45}.why li{margin-bottom:4px}
+.why dl{margin:14px 0 0;display:grid;grid-template-columns:92px minmax(0,1fr);gap:7px 12px;font-size:16px;line-height:1.45}
+.why dt{font-weight:600}.why dd{margin:0}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
+.pick label{position:relative;flex:1 1 80px;display:grid;place-items:center;min-height:46px;padding:8px 6px;border:2px solid var(--dot);border-radius:23px;font-weight:600;color:var(--dot);background:var(--bg);cursor:pointer}
+.pick label:has(:checked){background:var(--dot);color:var(--on)}
+textarea{display:block;width:100%;min-height:96px;padding:12px 14px;font:16px/1.45 Overpass,"Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:10px;resize:vertical}
+.said{min-height:1.5em;margin:6px 0 0;font-size:15px;color:var(--soft)}.tint .said{color:var(--ink)}
+button.act{font:600 17px/1.2 Overpass,"Segoe UI",system-ui,sans-serif;min-height:46px;padding:10px 22px;border:0;border-radius:23px;background:var(--dot);color:var(--on);cursor:pointer}
+@media(max-width:820px){
+  th{font-size:14px;height:96px}th span{writing-mode:vertical-rl;transform:rotate(180deg);display:inline-block}th small{font-size:13px}
+  th:first-child{width:29%}th:last-child{width:12%}
+}
+@media(max-width:560px){
+  .open{font-size:15px;padding-right:2px;grid-template-columns:1.6em minmax(0,1fr)}.open small{font-size:13px}td{font-size:15px}.sum{font-size:16px}.sum::after{left:3px;width:calc((100% - 6px)*var(--w))}
+}
+
+details{border-top:2px solid var(--line)}details:last-of-type{border-bottom:2px solid var(--line)}
+summary{padding:18px 0;font-size:22px;font-weight:800;cursor:pointer}
+details>h3{margin:34px 0 0}
+figure{margin:0 0 18px}figcaption{margin-top:12px;font-size:16px;line-height:1.45;max-width:66ch}
+.photo{position:relative;border:10px solid #fdfdf6;border-radius:4px;max-width:760px}
+.photo svg{position:absolute;inset:0;width:100%;height:100%}
+.photo .man{position:absolute;right:3%;bottom:4%;width:37%;border-radius:50%;border:4px solid #ffd84a}
+.thumb{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:10px;align-self:start;container-type:inline-size}
+.thumb img{position:absolute;width:168%;max-width:none;left:-6%;bottom:-12%}
+.thumb b{position:absolute;top:7%;right:5%;padding:.2em .4em .12em;background:#fdfdf6;color:#13242e;border-radius:.12em;font-size:9.6cqw;font-weight:800;line-height:1.05}
+.ch{display:grid;gap:12px 40px;padding-block:32px;border-top:1px solid var(--line)}
+.fig b{display:block;font-size:34px;font-weight:800;line-height:1.05;color:var(--dot)}
+.fig span{display:block;margin-top:8px;font-size:15px;line-height:1.4;color:var(--soft)}
+.time{margin:4px 0 8px;font-size:15px;color:var(--soft);font-variant-numeric:tabular-nums}
+.track{position:relative;height:8px;border-radius:4px;background:var(--line);margin-bottom:16px}
+.track i{position:absolute;inset-block:0;left:calc(var(--a)/720*100%);width:calc((var(--b) - var(--a))/720*100%);border-radius:4px;background:var(--dot)}
+.shot{align-self:start;background:var(--tint);border-radius:10px;padding:16px 18px;font-size:16px;line-height:1.5}
+.shot b,.ask b{display:block}.shot p{margin:0}.ask{margin:4px 0 0}
+@media(min-width:680px){.ch{grid-template-columns:180px minmax(0,1fr)}.shot{grid-column:2}}
+@media(min-width:1040px){.ch{grid-template-columns:200px minmax(0,1fr) 290px}.shot{grid-column:3}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <div>
+    <h1>The Photo comes first out of 26 stories.</h1>
+    <p>I scored every story we have, made or not, on the same eight things and ranked them. The best five are close, so three last checks decided it. Only The Photo passes them all.</p>
+    <p>Below: <a href="#eight">the eight things</a>, <a href="#how">how we choose</a>, <a href="#stories">the full matrix</a> and <a href="#next">what to make next</a>.</p>
+  </div>
+  <div>
+    <ol class="top" id="top" aria-label="The five highest scores among stories we have not made"></ol>
+    <p class="small">Out of 100, the best five we have not made yet. “Told already” means a big video gives the same answer.</p>
+  </div>
+</div></header>
+
+<main>
+<section class="band" id="eight"><div class="in">
+  <h2>Eight things to keep in mind</h2>
+  <p>First, the story has to fit us: one thing people know, doing one job, made possible by five inventions in time order. The Cable is the model. If it fits, it gets 1 to 5 on each of these.</p>
+  <p>Some count double or triple. <a href="#sure">A test on real videos</a> decided most of that, and you can change it here.</p>
+  <div class="eight" id="things"></div>
+  <div class="live"><p id="live" role="status"></p><button class="act" type="button" id="reset" hidden>Back to my settings</button></div>
+</div></section>
+
+<section class="band join" id="how"><div class="in">
+  <h2>How we choose, every time</h2>
+  <ol class="steps">
+    <li><b>Collect ideas.</b> Start from things people use every day and ask what one job they do. Look for the ones that are changing right now.</li>
+    <li><b>Write the card.</b> The job, the surprise, the five steps, what was wrong with each one, the number, the people, the first picture and five titles.</li>
+    <li><b>Does it fit?</b> One job, five inventions in time order. If not, change it or drop it.</li>
+    <li><b>Score the eight things.</b> One command counts the big videos and plays the new story against all the others.</li>
+    <li><b>Rank them.</b> One step on the title is worth about 5 points, so anything within 5 points of the top is a tie.</li>
+    <li><b>Do three last checks on the ones that tie.</b> Do the facts hold at their sources? Is it different from our last two films? Has no big video told it already? For that I read what they say, not only their titles.</li>
+    <li><b>Look at its lowest score.</b> That is what the script has to fix.</li>
+    <li><b>Check ourselves.</b> 28 days after a film goes out, compare its views with our usual. After five films, change what counts.</li>
+  </ol>
+</div></section>
+
+<section class="band tint" id="stories"><div class="in">
+  <h2>Every story, scored</h2>
+  <p>5 is best. Tap a story to see its five steps and why it got its scores, and to tell me yes, maybe or no.</p>
+  <table id="table"><thead><tr id="head"></tr></thead></table>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>What the ranking tells us</h2>
+  <div class="cols">
+    <div><h3>Our own films</h3>
+      <p>The Dot gets 82 and The Cable 77. I built the matrix around The Cable, so that proves little. White Gold gets 55 and Nutmeg 32: neither has a number that keeps getting better, and in Nutmeg the steps don’t fix each other either.</p></div>
+    <div><h3>The Fridge needs a new angle</h3>
+      <p>Our unfinished cold machine gets 75. Its one weak spot is pictures, 1 out of 5. But Veritasium has told most of it already: <a href="https://www.youtube.com/watch?v=6HVYHNTDOFs">the ice and the first machines</a> (12.6 million views) and <a href="https://www.youtube.com/watch?v=IV3dnLzthDA">the gas that ate the ozone layer</a> (43.7 million).</p></div>
+    <div><h3>Mauve can wait</h3>
+      <p>It has a finished script, but with 40 points it comes 25th out of 26. I would leave it.</p></div>
+  </div>
+</div></section>
+
+<section class="band tint" id="next"><div class="in">
+  <h2>Make The Photo next, then The Tap</h2>
+  <div class="cols two">
+    <div><h3>The Photo passes all three checks</h3>
+      <p>Its facts hold at their sources; only the speed of the first Kodak is still open. After sea cables and satellites it is about streets, people and cameras. And of eleven big videos on phone cameras, <a href="https://www.youtube.com/watch?v=NzE7qj20Xwo">only one</a> mentions our answer, in a sentence or two.</p></div>
+    <div><h3>The other four were told already</h3>
+      <ul>
+        <li>The Tower: <a href="https://www.youtube.com/watch?v=9DaEmvKWsEA">a film on mile-high towers</a> gives our answer, the lift rope. 4 million views.</li>
+        <li>The Light: <a href="https://www.youtube.com/watch?v=AF8d72mA41M">how the blue lamp was made</a>. 58 million.</li>
+        <li>The Crossing: <a href="https://www.youtube.com/watch?v=a_wuykzfFzE">why Concorde failed</a>. 18 million.</li>
+        <li>The Flight: <a href="https://www.youtube.com/watch?v=n1QEj09Pe6k">Why Planes Don’t Fly Faster</a>. 7.5 million.</li></ul></div>
+    <div><h3>The Tap is the second choice</h3>
+      <p>It scores 77. I found no big video that tells it; the closest ones show how a treatment plant works. It is hard to picture, and I still have to prove the word “probably” in its title.</p></div>
+    <div><h3>That last check is my own rule</h3>
+      <p>It knocked out four of the best five, so it decides more than any score, and I have not tested it. If you don’t mind taking on a big channel, The Tower is almost as strong as The Photo.</p></div>
+  </div>
+  <h3 style="margin:26px 0 8px">What we have to fix in The Photo</h3>
+  <p><b>People</b>, its lowest score: 2 out of 5. The film has to stay close to the two we have: the man having his boots cleaned, who never knew he was in the first photo of a person, and Roger Fenton in his van, under fire.</p>
+  <p><b>The title.</b> Ours wins 82% of the time, but <a href="https://www.youtube.com/watch?v=Fr3RFuPvcaM">a channel with 2 followers</a> has used it word for word since 9 December, and two more came close this month. “You Don’t Take the Photo. Your Phone Already Did” wins 68%, which gives the same score, and I found nobody using it. I would take that one.</p>
+  <p><a href="#outline">The Photo, chapter by chapter</a></p>
+</div></section>
+
+<section class="band" id="sure"><div class="in">
+  <h2>How sure is this?</h2>
+  <div class="cols two">
+    <div><h3>Why some things count more</h3>
+      <p>I took 204 pairs of real videos. Each pair is from one channel: one video did well, the other didn’t. AI judges saw only the two titles and answered one question at a time.</p>
+      <p>Picking the title more people would click was right 3 times out of 4. Nothing else was much better than tossing a coin. So the title counts three times, pictures twice, and the others once.</p>
+      <p>Links and number can’t be tested on a title. I count them twice because they are what makes The Cable work. That part is my judgement.</p></div>
+    <div><h3 style="margin-bottom:12px">How often each question found the video that did well</h3>
+      <ul class="odds" id="odds"></ul>
+      <p class="small" style="margin-top:8px">The dark line is a coin toss, 50%. Give or take about 7 points.</p></div>
+  </div>
+  <div class="cols">
+    <div><h3>First, but not far ahead</h3>
+      <p>I ran all the comparisons twice and The Photo came first both times. But the best five are within 5 points of each other. When I changed how much each thing counts at random, 2,000 times, it stayed first in half of them and in the top three in 80%.</p></div>
+    <div><h3>Its card is the best prepared</h3>
+      <p>I have worked on The Photo the longest. The other ideas are first drafts and most of their facts are not checked yet, so a better card could lift them.</p></div>
+    <div><h3>The judges are AI</h3>
+      <p>They agree with each other about 9 times out of 10. That doesn’t prove viewers would. Only our own views will show it.</p></div>
+  </div>
+</div></section>
+
+<section class="band join"><div class="in">
+  <div data-id="rules" data-name="The framework" style="max-width:720px"><label for="n-rules"><h2>Which of the eight feels wrong, or what is missing?</h2></label>
+    <textarea id="n-rules"></textarea><p class="said" role="status"></p></div>
+  <p style="margin-top:14px"><button class="act" type="button" id="copy">Copy my marks</button></p>
+  <p class="said" id="copied" role="status"></p>
+</div></section>
+
+<section class="band join"><div class="in">
+  <details id="outline"><summary>The Photo, chapter by chapter</summary>
+    <figure><div class="photo">
+      <img src="street.jpg" width="1400" height="1006" alt="An old black and white photograph of a wide Paris boulevard seen from a high window. The street looks empty.">
+      <svg viewBox="0 0 1400 1006" aria-hidden="true"><circle cx="298" cy="786" r="62" fill="none" stroke="#ffd84a" stroke-width="7"/><path d="M360 782 L852 748" stroke="#ffd84a" stroke-width="7"/></svg>
+      <img class="man" src="man.jpg" width="520" height="520" alt="Close up: a man stands with one foot raised while someone cleans his boots."></div>
+      <figcaption>Paris, a spring morning in 1838. This street is full of people and carts. The camera had to look for several minutes, so everything that moved is gone. One man stood still to have his boots cleaned.</figcaption></figure>
+    <p>About 12 minutes. No script is written yet.</p>
+    <section class="ch"><div class="fig"><b>1838</b><span>a busy street that looks empty</span></div>
+    <div><h3>Opening</h3><p class="time">0:00 to 0:50</p><div class="track"><i style="--a:0;--b:50"></i></div>
+      <p>We see the Paris street. It looks empty, except for one man having his boots cleaned. Then we say it: this was rush hour.</p>
+      <p>A camera has one job, to catch a moment. What changes is how long it has to look. The five chapters are named: the window, the mirror, the van, the roll and the phone.</p>
+      <p class="ask"><b>It leaves you asking</b>Where did everyone go?</p></div>
+    <div class="shot"><b>On screen</b><p>The real photograph, printed and pinned onto the flat paper world. Five paper labels drop into place.</p></div></section>
+
+  <section class="ch"><div class="fig"><b>Several days</b><span>in full sun, for the oldest photo we still have</span></div>
+    <div><h3>The window</h3><p class="time">0:50 to 2:50</p><div class="track"><i style="--a:50;--b:170"></i></div>
+      <p>France, about 1827. Nicéphore Niépce points a camera out of an upstairs window. Inside is a metal plate covered in a kind of tar that goes hard where light falls on it. He leaves it there for days.</p>
+      <p>He gets a blur of roofs and walls. It works only for things that never move.</p>
+      <p class="ask"><b>It leaves you asking</b>How do you catch a person?</p></div>
+    <div class="shot"><b>On screen</b><p>A paper house with a camera in the upstairs window. The sun crosses the sky again and again while the plate slowly changes. Then the real photograph.</p></div></section>
+
+  <section class="ch"><div class="fig"><b>Several minutes</b><span>on a silver plate, 1838</span></div>
+    <div><h3>The mirror</h3><p class="time">2:50 to 5:15</p><div class="track"><i style="--a:170;--b:315"></i></div>
+      <p>Paris, rush hour. Louis Daguerre points a camera out of his window. Down in the street a man stops to have his boots cleaned.</p>
+      <p>The plate is copper covered in silver, polished like a mirror. It needs several minutes, so everything that moves leaves no mark. Only the man and his shoeshiner stayed still, so only they are there. They are the first people we know of in a photograph.</p>
+      <p>And there is only ever one copy. This one went to the king of Bavaria. War damaged it, and a cleaning in the 1970s wiped it almost blank. We know the picture only because somebody photographed it in 1936.</p>
+      <p class="ask"><b>It leaves you asking</b>How do you make it faster, and make a second copy?</p></div>
+    <div class="shot"><b>On screen</b><p>The street fills with people and carts. The minutes pass and they fade, all but these two. Then the plate goes blank beside the one print that was saved.</p></div></section>
+
+  <section class="ch"><div class="fig"><b>A few seconds</b><span>of daylight on wet glass, 1851</span></div>
+    <div><h3>The van</h3><p class="time">5:15 to 7:20</p><div class="track"><i style="--a:315;--b:440"></i></div>
+      <p>1855, the Crimean War. Roger Fenton arrives in a van with “Photographic van” painted on the side. It is his darkroom. He writes that sweat starts from every pore as soon as he shuts the door. The Russians fire at it.</p>
+      <p>He needs the van because of how his pictures are made. He pours a sticky liquid onto glass, and a few seconds of daylight is enough. One sheet of glass prints as many copies as he likes. But he has about fifteen minutes to coat it, use it and develop it, while it is still wet.</p>
+      <p class="ask"><b>It leaves you asking</b>How do you take a picture without bringing the darkroom?</p></div>
+    <div class="shot"><b>On screen</b><p>The real photograph of the van stands on a paper hillside. Its side opens and we see him at work, with fifteen minutes running down.</p></div></section>
+
+  <section class="ch"><div class="fig"><b>An instant</b><span>with a Kodak in your hand, 1888</span></div>
+    <div><h3>The roll</h3><p class="time">7:20 to 9:00</p><div class="track"><i style="--a:440;--b:540"></i></div>
+      <p>Rochester, New York. George Eastman sells a box with a roll of film inside, enough for 100 pictures, for 25 dollars. “You press the button, we do the rest.”</p>
+      <p>Now anyone can take a photo. But you can’t see what you took. You post the whole camera back to the factory and wait.</p>
+      <p class="ask"><b>It leaves you asking</b>How do you see it straight away?</p></div>
+    <div class="shot"><b>On screen</b><p>The box opens and a long strip of 100 round pictures runs through it. Then the whole camera drops into a postbox.</p></div></section>
+
+  <section class="ch"><div class="fig"><b>Before you press</b><span>on iPhones and Pixel phones, in daylight</span></div>
+    <div><h3>The phone</h3><p class="time">9:00 to 10:45</p><div class="track"><i style="--a:540;--b:645"></i></div>
+      <p>December 1975, inside Kodak. A young engineer, Steve Sasson, takes a picture with no film at all. A chip catches it in a twentieth of a second. It goes onto a cassette tape and shows up on a television.</p>
+      <p>Now you can see the picture at once, and one thing is still too slow: you. By the time you see the moment and press, it has gone.</p>
+      <p>So your phone doesn’t wait. When you open the camera it starts taking pictures and keeps the last few. When you press, it uses the ones from just before. Apple calls it “a little bit of time travel”.</p>
+      <p class="ask"><b>It leaves you asking</b>What could a camera see if it never stopped looking?</p></div>
+    <div class="shot"><b>On screen</b><p>A strip of small pictures keeps sliding past behind the button. The finger comes down late, and the strip slides back to the moment before.</p></div></section>
+
+  <section class="ch"><div class="fig"><b>The spot</b><span>found this year, 188 years later</span></div>
+    <div><h3>Ending</h3><p class="time">10:45 to 12:00</p><div class="track"><i style="--a:645;--b:720"></i></div>
+      <p>The largest digital camera in the world stands on a mountain in Chile. In June 2026 it began photographing the whole southern sky, again and again, for ten years. Daguerre’s camera lost everything that moved. This one is looking for what moves.</p>
+      <p>Then back to the street. Three film makers wondered where exactly the man with the boots had stood. It took them two years to work it out, and now there is a bronze plaque in the pavement. People walk past it all day with cameras in their pockets.</p></div>
+    <div class="shot"><b>On screen</b><p>Stars, with the few dots that move picked out. Then the 1838 photograph and the same place today, full of people. Last, the logo card.</p></div></section>
+    <h3>Title and thumbnail</h3>
+    <div class="cols two">
+    <div class="thumb"><img src="street.jpg" width="1400" height="1006" alt="Rough thumbnail: the empty Paris street, with the words This street isn’t empty."><b>This street<br>isn’t empty.</b></div>
+    <div><h3>Titles, best first</h3>
+      <ol class="rules">
+        <li>Your Phone Takes the Photo Before You Press the Button</li>
+        <li>You Don’t Take the Photo. Your Phone Already Did</li>
+        <li>The First Person Ever Photographed Had No Idea</li></ol>
+      <p>The picture is only a first idea, one simple scene and a plain line that contradicts it, like “This isn’t snow.” I would draw it in our paper look.</p></div>
+  </div>
+    <h3>What the fact check changed</h3>
+    <div class="cols">
+    <p>The first photo took several days. Many websites say eight hours. I went with the museum that owns it.</p>
+    <p>The title is true in daylight. Google says it about its Pixel phones and Apple about the iPhone. I have not checked other makes. In the dark the phone shoots after you press, and the film has to say so.</p>
+    <p>Still open: how fast the first Kodak was. I found no good source for a number, so the outline only says “an instant”.</p>
+  </div>
+    <p style="height:20px"></p>
+  </details>
+  <details><summary>Where the facts come from</summary>
+    <div class="cols">
+    <ul>
+      <li><a href="https://www.paris.fr/pages/un-detail-imprevu-fait-revivre-un-cliche-historique-36437">City of Paris</a>: the 1838 photo, the lost plate, the plaque</li>
+      <li><a href="https://www.smithsonianmag.com/smart-news/where-exactly-were-the-first-humans-to-be-captured-in-a-photograph-standing-three-obsessed-filmmakers-solved-the-nearly-200-year-old-mystery-180989727/">Smithsonian Magazine</a>: how the spot was found</li>
+      <li><a href="https://www.hrc.utexas.edu/niepce-heliograph/">Harry Ransom Center</a>: the oldest photo, several days</li>
+      <li><a href="https://www.culture.gouv.fr/Thematiques/photographie/bicentenaire-de-la-photographie-2026-2027">French Ministry of Culture</a>: 200 years of photography</li>
+    </ul>
+    <ul>
+      <li><a href="https://en.wikipedia.org/wiki/Collodion_process">Wikipedia</a>: wet glass, about fifteen minutes</li>
+      <li><a href="https://spartacus-educational.com/DSphotoglass3C1.htm">Photo history of Brighton</a>: a few seconds, 1851</li>
+      <li><a href="https://sites.utexas.edu/ransomcentermagazine/2010/11/02/fighting-heat-dust-and-glare-roger-fenton-and-the-first-photographic-documentation-during-the-crimean-war">Ransom Center Magazine</a>: Fenton’s van, the heat, the Russians</li>
+      <li><a href="https://www.kodak.com/en/company/page/george-eastman-history/">Kodak</a> and <a href="https://spectrum.ieee.org/september-1888-george-eastman-patents-his-kodak-camera">IEEE Spectrum</a>: the 1888 camera and its price</li>
+    </ul>
+    <ul>
+      <li><a href="https://spectrum.ieee.org/first-digital-camera-history">IEEE Spectrum</a>: Sasson’s camera of 1975</li>
+      <li><a href="https://research.google/blog/hdr-with-bracketing-on-pixel-phones/">Google</a> and <a href="https://developer.apple.com/videos/play/wwdc2023/10105/">Apple</a>: pictures from before the press</li>
+      <li><a href="https://rubinobservatory.org/news/action-rubin-lsst-begins">Rubin Observatory</a>: the ten-year sky survey</li>
+      <li>The photograph is in the <a href="https://commons.wikimedia.org/wiki/File:Boulevard_du_Temple_by_Daguerre.jpg">public domain</a></li>
+    </ul>
+  </div>
+    <div class="cols" style="margin-bottom:26px">
+      <ul>
+        <li><a href="https://digitaltrends.com/cool-tech/kone-ultrarope-to-double-skyscraper-travel-heights">Digital Trends</a>: steel lift ropes stop at about 500 metres</li>
+        <li><a href="https://engineering.mit.edu/ask-an-engineer/why-hasnt-commercial-air-travel-gotten-any-faster-since-the-1960s">MIT</a>: airliners fly no faster than the first big jets</li></ul>
+      <ul>
+        <li>Views: YouTube, counted on 27 December 2026</li>
+        <li>What is happening now: linked inside each story in the matrix</li></ul>
+    </div>
+  </details>
+</div></section>
+</main>
+
+<script type="application/json" id="matrix">{"columns":{"title":{"weight":3,"cuts":[0.2,0.4,0.6,0.8]},"surprise":{"weight":1,"cuts":[0.2,0.4,0.6,0.8]},"subject":{"weight":1,"cuts":[2,5,10,20]},"now":{"weight":1,"cuts":[2,3,4,5]},"chain":{"weight":2,"cuts":[0.5,1.5,2.5,3.5]},"number":{"weight":2,"cuts":[0.5,1.5,2.5,3.5]},"people":{"weight":1,"cuts":[0.2,0.4,0.6,0.8]},"pictures":{"weight":2,"cuts":[0.2,0.4,0.6,0.8]}},"stories":[{"id":"photo","name":"The Photo","state":"idea","title":"Your Phone Takes the Photo Before You Press the Button","surprise":"In daylight your phone is already taking pictures before you press the button, and it uses the ones from just before.","steps":["the window","the mirror","the van","the roll","the phone"],"faults":["It needed several days of sun and showed only roofs.","It needed several minutes, so people who moved vanished, and there was only one copy.","The glass had to be used while wet, so the darkroom came along in a van.","You could not see your picture until the factory sent it back."],"number":"How long the camera has to look: several days (1827), several minutes (1838), a few seconds (1851), an instant (1888), a twentieth of a second (1975), before you press (today).","people":"A man having his boots cleaned, the first person in a photograph, who never knew. Roger Fenton, shot at in his darkroom van in a war.","first":"A real photograph of a Paris street in 1838 that looks empty, although it was rush hour.","now":{"score":5,"fact":"On 15 October 2026 Paris marked the spot where the first person in a photo stood","source":"https://www.paris.fr/pages/un-detail-imprevu-fait-revivre-un-cliche-historique-36437"},"told":{"yes":false,"note":"Of eleven big videos on phone cameras, one mentions the answer, in a sentence or two (2.7 million views)","source":"https://www.youtube.com/watch?v=NzE7qj20Xwo"},"raw":{"title":0.795,"surprise":0.8,"subject":5,"now":5,"chain":4.0,"number":4.0,"people":0.37,"pictures":0.79}},{"id":"tower","name":"The Tower","state":"idea","title":"The Real Reason Skyscrapers Can't Get Taller","surprise":"What stops a tower going higher is mostly the lift. A steel rope longer than about 500 metres is too heavy to be any use.","steps":["the stairs","the lift with a brake","the steel frame","the hollow tube","the light rope"],"faults":["Nobody wanted to climb more than five or six floors.","Brick walls had to be 6 feet thick at the bottom to hold 16 floors.","A stiff frame needed more and more steel against the wind.","The lift rope got too heavy to lift itself."],"number":"Height in floors: 5 or 6 (before 1854), 16 with brick walls (1891), 102 (1931), 110 (1973), 163 (2010).","people":"Elisha Otis, who stood on a lift and had its rope cut in front of a crowd. Servants who lived under the roof because nobody else would climb there.","first":"A man stands on a platform high above a crowd, and somebody cuts the rope.","now":{"score":5,"fact":"The Jeddah Tower passed 500 metres on 7 December 2026, on its way to 1,000","source":"https://www.mepmiddleeast.com/news/jeddah-tower-construction-125-floors"},"told":{"yes":true,"note":"A film on mile-high towers gives the same answer, the lift rope (4 million views)","source":"https://www.youtube.com/watch?v=9DaEmvKWsEA"},"raw":{"title":0.7,"surprise":0.38,"subject":19,"now":5,"chain":4.0,"number":4.0,"people":0.49,"pictures":0.75}},{"id":"light","name":"The Light","state":"idea","title":"The Color That Nobody Could Make for 30 Years","surprise":"White LED bulbs were held up for about thirty years because nobody could make blue.","steps":["the candle","the gas lamp","the glowing thread","the tungsten coil","the blue chip"],"faults":["It was dim and smoky.","Gas leaked, blackened the ceiling and started fires.","The thread burned out fast.","It still turned about nine tenths of its power into heat."],"number":"Light for each watt: 0.3 (candle), 1 to 2 (1880s gas), 1.4 (1879 bulb), 12 (1913 bulb), 100 to 150 (LED today).","people":"Shuji Nakamura, told by his company to stop, who carried on and made blue.","first":"A whole paper street goes dark, and one window lights a candle.","now":{"score":4,"fact":"The world stops making fluorescent tubes by the end of 2027","source":"https://minamataconvention.org/amendments"},"told":{"yes":true,"note":"Veritasium tells how the blue lamp was made (58 million views)","source":"https://www.youtube.com/watch?v=AF8d72mA41M"},"raw":{"title":0.85,"surprise":0.08,"subject":7,"now":4,"chain":4.0,"number":3.0,"people":0.32,"pictures":0.81}},{"id":"dot","name":"The Dot","state":"made","title":"GPS Satellites Have No Idea Where You Are","surprise":"GPS satellites do not know where you are. They only send a signal, and your phone works out the rest.","steps":["the star","the sea clock","the radio station","the first satellites","GPS"],"faults":["The stars could not tell how far east or west a ship was.","The clock still needed a clear sky to check against.","Radio stations stood on land and could not cover the whole ocean.","The first satellites passed over only about once an hour."],"number":"How wrong the position is: about 100 miles (1707), 10 miles (1764), a few miles (Second World War), 600 feet (1964), 16 feet (today).","people":"The sailors of a fleet that hit the rocks at night in 1707 because its position was wrong. John Harrison, who gave his life to one clock. Two young physicists listening to Sputnik.","first":"Somebody steps off a train in a strange city and a blue dot on their phone already knows the street.","now":{"score":5,"fact":"New low navigation satellites went up on 20 October 2026","source":"https://www.xonaspace.com/news/pulsars-first-deployment"},"raw":{"title":0.735,"surprise":0.93,"subject":6,"now":5,"chain":4.0,"number":4.0,"people":0.69,"pictures":0.21}},{"id":"crossing","name":"The Crossing","state":"idea","title":"We Used to Cross the Atlantic in 3 Hours. What Happened?","surprise":"You could cross the Atlantic faster in 1976 than you can today.","steps":["the sail","the steamship","the propeller plane","the jet","Concorde"],"faults":["A sailing ship waited for the wind and took weeks.","A steamship still had to push through water for days.","Propeller planes flew low through storms and stopped for fuel.","The jet could not pass the speed of sound."],"number":"Time to cross the Atlantic: about 30 days (1818), 15 days (1838), about 24 hours (1939), 7 hours (1958), 3 and a half hours (1976), back to 7 hours (today).","people":"Families below deck on a sailing ship for a month. The 113 people killed when a Concorde crashed in 2000.","first":"Passengers sip champagne in a plane that flies faster than a rifle bullet.","now":{"score":3,"fact":"One company aims to sell three-hour crossings again in 2029","source":"https://www.visaverge.com/news/boom-supersonic-ceo-bets-on-2029-for-new-york-to-london-in-3-hours/"},"told":{"yes":true,"note":"Vox asks the same question about Concorde (18 million views)","source":"https://www.youtube.com/watch?v=a_wuykzfFzE"},"raw":{"title":0.855,"surprise":0.33,"subject":10,"now":3,"chain":4.0,"number":4.0,"people":0.74,"pictures":0.31}},{"id":"flight","name":"The Flight","state":"idea","title":"Why Planes Haven't Gotten Faster Since 1958","surprise":"Airliners today fly no faster than they did in 1958.","steps":["the glider","the propeller","the metal skin","the jet","the big fan"],"faults":["It had no engine, so it was back on the ground in seconds.","Wood and cloth planes were slow, weak and carried two people.","A propeller loses its grip near the speed of sound.","The early jet was loud and drank fuel."],"number":"Speed in miles an hour: 20 (1894), 30 (1903), 180 (1935), 550 (1958), about 550 (today).","people":"Otto Lilienthal, who died when his glider fell. The Wright brothers.","first":"A 1958 airliner and a new one cross the sky side by side, and neither pulls ahead.","now":{"score":4,"fact":"NASA's quiet X-59 first broke the sound barrier in June 2026","source":"https://www.nasa.gov/aeronautics/x-59-first-supersonic-flight/"},"told":{"yes":true,"note":"Wendover has a film with almost the same title (7.5 million views)","source":"https://www.youtube.com/watch?v=n1QEj09Pe6k"},"raw":{"title":0.825,"surprise":0.57,"subject":34,"now":4,"chain":4.0,"number":3.0,"people":0.57,"pictures":0.39}},{"id":"tap","name":"The Tap","state":"idea","title":"Your Tap Water Was Probably Someone Else's Sewage","surprise":"Many cities drink from a river that another city has already emptied its sewage into.","steps":["the street pump","the sand bed","the bleach","the carbon","the fine skin"],"faults":["The pump gave water from under dirty streets, and it killed people.","Sand let the smallest germs through.","Bleach killed the germs but left a bad taste and chemicals.","Carbon could not take out salt or the finest poisons."],"number":"Americans killed by typhoid each year, per 100,000: about 36 (1900), 20 (1910), 5 (1925), almost none (1950 to today).","people":"Families on one London street dying in days around one pump. John Leal, who put bleach in a city's water in secret and was taken to court.","first":"Somebody fills a glass at the kitchen tap, and we follow the water back up the pipe into another city's drain.","now":{"score":5,"fact":"San Diego laid the last stretch of pipe in November 2026 for turning its sewage into drinking water","source":"https://www.sandiego.gov/sites/default/files/2026-11/2026-11-04-city-of-san-diego-marks-major-pure-water-milestone-with-pipeline-installation.pdf"},"told":{"yes":false,"note":"The closest big videos only show how a treatment plant works (3 million views)","source":"https://www.youtube.com/watch?v=FvPakzqM3h8"},"raw":{"title":0.845,"surprise":0.25,"subject":5,"now":5,"chain":4.0,"number":3.0,"people":0.92,"pictures":0.16}},{"id":"cable","name":"The Cable","state":"made","title":"Why the Internet Runs Under the Sea, Not Through Space","surprise":"Almost everything we send between continents goes through cables on the sea floor, not through satellites.","steps":["the pigeon","the telegraph","the undersea cable","the glass cable","the satellite"],"faults":["A pigeon carried one small note, one way, and could not cross an ocean.","A bare telegraph wire leaks its electricity in salt water, so it stopped at the coast.","The copper cable carried only one message at a time.","A glass cable cannot reach a ship, a plane or a cut-off island."],"number":"Time for a message to cross the Atlantic: ten days by ship (1858), sixteen hours on the first cable (1858), twelve minutes (1866), a thirtieth of a second on glass (today). No value for the pigeon or the satellite.","people":"Julius Reuter races for news with 45 pigeons. The crew of the first Atlantic cable, which died after a few weeks. William Thomson, who said how to fix it.","first":"A pigeon with a note on its leg flies over a train and beats it to the next city.","now":{"score":4,"fact":"Google's new cable from Portugal came ashore in the United States in May 2026","source":"https://thenextweb.com/news/googles-newest-data-pipeline-runs-beneath-the-atlantic-to-portugal"},"raw":{"title":0.72,"surprise":0.75,"subject":10,"now":4,"chain":4.0,"number":1.5,"people":0.25,"pictures":0.6}},{"id":"blip","name":"The Blip","state":"idea","title":"Why Don't Planes Crash Into Each Other?","surprise":"Most planes on a controller's screen are not being seen by radar. They are reporting their own position.","steps":["the flag","the radar dish","the talking box","the labelled screen","the self-report"],"faults":["A man with a flag was no use in cloud.","Every plane was the same nameless green dot.","Controllers still kept track on strips of paper.","The dish turned slowly and could not see over the ocean."],"number":"How often the controller gets a position: only when he can see it (1929), every 12 seconds (1940s), every 4 to 5 seconds (1960s), every second (today). No value for the labelled screen.","people":"The 128 people on two airliners that hit each other over the Grand Canyon in 1956.","first":"Two airliners full of people drift toward the same white cloud.","now":{"score":3,"fact":"The United States plans to replace its whole system by the end of 2028","source":"https://faa.gov/new-atcs"},"raw":{"title":0.605,"surprise":0.71,"subject":6,"now":3,"chain":4.0,"number":2.0,"people":0.66,"pictures":0.67}},{"id":"fridge","name":"The Fridge","state":"sample made","title":"Cold Doesn't Exist. Your Fridge Proves It","surprise":"A fridge does not make cold. It takes the heat out of your food and pushes it into your kitchen.","steps":["the ice pit","the pumped jar","the closed loop","the safe gas","the gas that spares the sky"],"faults":["Ice came only from winter nights, and it melted.","The jar lost its liquid to the air, so it could not keep running.","The gas inside was poison and killed people when it leaked.","The safe gas ate a hole in the ozone layer."],"number":"Share of American homes with a fridge: none (1834), about 1 percent (1920), about 8 percent (1930), about 80 percent (1950), about 99 percent (today).","people":"Families killed in their sleep by a leaking fridge in the 1920s. Thomas Midgley, who made the safe gas and never knew what it did.","first":"A hand reaches behind a fridge and finds that the back of it is hot.","now":{"score":4,"fact":"The first freezer with no gas in it was shown in January 2026","source":"https://spectrum.ieee.org/subzero-elastocaloric-cooling"},"told":{"yes":true,"note":"Veritasium tells the ice and the first machines (12.6 million views), and the gas that ate the ozone layer in another film (43.7 million)","source":"https://www.youtube.com/watch?v=6HVYHNTDOFs"},"raw":{"title":0.63,"surprise":0.82,"subject":9,"now":4,"chain":4.0,"number":3.0,"people":0.81,"pictures":0.04}},{"id":"operation","name":"The Operation","state":"idea","title":"How Did We Learn to Open a Person Without Killing Them?","surprise":"The best surgeon used to be the fastest one, because the patient was awake.","steps":["the fast knife","the sleep","the clean hand","the blood bank","the still heart"],"faults":["The patient was awake, so it had to be over in minutes.","Dirty hands carried infection into the wound.","Patients still bled to death in long operations.","Nobody could stop the heart to mend it."],"number":"Patients who died after a major operation: about half (1840s), about 45 in 100 (1860s), about 15 in 100 (1869), under 5 in 100 (1940s), about 1 or 2 in 100 even for the heart (today).","people":"Patients held down on the table, awake. Joseph Lister, laughed at for washing his hands. Charles Drew, who built the blood banks.","first":"A crowd of students watches a surgeon who asks them to time him.","now":{"score":4,"fact":"In 2026 robots steered by surgeons operated on live pigs, and a robot helped with a whole cataract operation on a person","source":"https://ophthalmologymanagement.com/news/2026/worlds-first-in-human-fully-robot-assisted-cataract-surgery-performed/"},"raw":{"title":0.665,"surprise":0.19,"subject":17,"now":4,"chain":4.0,"number":3.0,"people":0.99,"pictures":0.35}},{"id":"secret","name":"The Secret","state":"idea","title":"The Padlock in Your Browser Doesn't Mean a Site Is Safe","surprise":"The padlock in your browser does not mean a site is honest. It only means nobody can listen in.","steps":["the shifted letters","the keyword","the rotor machine","the public key","the padlock"],"faults":["You can break it by counting the letters.","The keyword repeats, and the pattern gives it away.","Both sides had to carry the same secret book.","The maths is too slow for everything you send."],"number":"Number of possible keys: 25 (50 BC), about 12 million (1586), about 158 quintillion (1939), a number 129 digits long (1977), longer still (today).","people":"Mary, Queen of Scots, beheaded because her code was broken. The codebreakers of the Second World War.","first":"A queen hides a coded letter in a beer barrel, and it costs her her head.","now":{"score":4,"fact":"By December 2026 nearly three in four web visits used codes made to survive a quantum computer","source":"https://www.pymnts.com/cybersecurity/2026/cloudflare-reports-73-percent-of-connections-are-post-quantum-encrypted/"},"raw":{"title":0.54,"surprise":0.78,"subject":17,"now":4,"chain":4.0,"number":4.0,"people":0.61,"pictures":0.1}},{"id":"card","name":"The Card","state":"idea","title":"When You Tap Your Card, No Money Moves","surprise":"When you tap your card, no money moves. The shop gets a promise, and the banks settle up later.","steps":["the cheque","the cardboard card","the stripe","the chip","the tap"],"faults":["The shop waited days to learn if the cheque was good.","A clerk had to look up bad cards in a printed book.","A thief could copy the stripe in seconds.","You still had to put the card in a slot and wait."],"number":"Time to finish a payment: 3 to 5 days (1800s), a few minutes (1950), about 30 seconds (1970s), 3 to 5 seconds (1990s), under a second (today).","people":"Frank McNamara, who is said to have forgotten his wallet at dinner.","first":"A card touches a machine, it beeps, and nothing at all moves.","now":{"score":3,"fact":"Australia stops writing cheques in June 2028","source":"https://www.commbank.com.au/banking/cheque-changes.html"},"raw":{"title":0.71,"surprise":0.61,"subject":13,"now":3,"chain":4.0,"number":4.0,"people":0.04,"pictures":0.0}},{"id":"battery","name":"The Battery","state":"idea","title":"There Is No Electricity in Your Battery","surprise":"There is no electricity stored in a battery. It holds chemicals that make electricity only when you connect them.","steps":["the stacked coins","the acid box","the dry can","the nickel cell","the lithium cell"],"faults":["It dried out in hours and could not be filled again.","It was heavy and spilled acid.","When it was empty you threw it away.","It was heavy for what it held."],"number":"Energy in one kilogram, in watt-hours: under 10 (1800), 30 to 40 (1859), 60 to 80 (1886), 50 to 80 (1899 to 1980s), 250 to 300 (today).","people":"Alessandro Volta, who proved a rival wrong with a stack of coins. Akira Yoshino, who dropped a weight on his battery to see if it would explode.","first":"A stack of coins and wet cloth makes a spark.","now":{"score":4,"fact":"Toyota says its first cars with solid batteries come in 2027 or 2028","source":"https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/"},"raw":{"title":0.54,"surprise":0.97,"subject":9,"now":4,"chain":4.0,"number":3.0,"people":0.26,"pictures":0.38}},{"id":"computer","name":"The Computer","state":"idea","title":"How Does a Rock Do Math?","surprise":"Computer used to be a job. Rooms full of people, many of them women, did the sums by hand.","steps":["the numbered rods","the brass wheels","the punched card","the glowing tube","the chip"],"faults":["A person still had to add up every row.","The wheels jammed and did one sum at a time.","The cards could count but not much more.","Tubes filled a room and kept burning out."],"number":"Sums a second: under 1 (1614), about 1 (1642), about 1 (1890), 5,000 (1945), billions (today).","people":"The women who did the sums by hand and then ran the first machines, and were left out of the photographs.","first":"A hall full of women at desks, adding, and the sign on the door says Computers.","now":{"score":4,"fact":"In July 2026 IBM said a quantum computer did a sum no normal computer can","source":"https://newsroom.ibm.com/2026-07-30-ibm-and-the-university-of-chicago-demonstrate-quantum-advantage,-establishing-trusted-quantum-computation-on-logical-circuits"},"raw":{"title":0.405,"surprise":0.18,"subject":17,"now":4,"chain":4.0,"number":2.0,"people":0.43,"pictures":0.64}},{"id":"movie","name":"The Movie","state":"idea","title":"Movies Don't Move. Your Brain Does That","surprise":"In an old cinema the screen was dark for about half of the film, and nobody noticed.","steps":["the spinning drum","the tripwire horse","the film strip","the sound track","the mirror chip"],"faults":["The drum showed the same two seconds again and again.","Twelve cameras could film one horse once.","The strip was silent.","Film scratched, faded and cost a lot to send."],"number":"Pictures a second: about 12 (1834), 12 to 24 (1878), 16 to 18 (1895), 24 (1927), 24 to 120 (today).","people":"Eadweard Muybridge, who shot his wife's lover and went back to filming horses.","first":"A horse gallops past twelve cameras and trips a wire at each one.","now":{"score":3,"fact":"Only an anniversary: 100 years of talking films, in October 2027","source":"https://nofilmschool.com/jazz-singer-ended-silent-era"},"raw":{"title":0.325,"surprise":0.78,"subject":4,"now":3,"chain":4.0,"number":3.0,"people":0.18,"pictures":0.92}},{"id":"song","name":"The Song","state":"idea","title":"Your Music Is Missing 90% of the Song","surprise":"About nine tenths of a song can be thrown away before it reaches your earphones, and you cannot hear what is missing.","steps":["the tin foil","the flat disc","the brown tape","the laser disc","the song file"],"faults":["The foil tore after a few plays and could not be copied.","A disc could not be corrected.","Tape hissed, stretched and wore out.","You still had to carry a disc."],"number":"Minutes of music in one object: 2 (1877), 3 to 4 a side (1890s), 45 a side (1963), 74 (1982), thousands of hours (today).","people":"Thomas Edison, nearly deaf, shouting a nursery rhyme into a machine.","first":"A man shouts a nursery rhyme at a sheet of tin foil, and the foil answers back.","now":{"score":3,"fact":"Only an anniversary: 150 years since the first recording, in August 2027","source":"https://www.foxnews.com/lifestyle/this-day-history-august-12-thomas-edison-invents-phonograph"},"raw":{"title":0.75,"surprise":0.57,"subject":11,"now":3,"chain":4.0,"number":3.0,"people":0.12,"pictures":0.15}},{"id":"barcode","name":"The Barcode","state":"idea","title":"What Is Actually Written in a Barcode?","surprise":"A barcode scanner reads the white gaps, not the black lines.","steps":["the bell till","the printed receipt","the lines in the sand","the laser","the radio tag"],"faults":["The till kept clerks honest but told the shopper nothing.","Every price still had to be typed.","The first round code smudged, and no laser could read it.","Every item has to be turned to the beam one by one."],"number":"Items a minute: about 4 (1870s), about 15 (1900s), about 35 (1974), over 100 in two seconds (today).","people":"Norman Woodland, who drew the first barcode in beach sand with his fingers.","first":"A man on a beach drags his fingers through the sand and has just drawn the first barcode.","now":{"score":4,"fact":"Shops aim to read square codes at every till by the end of 2027","source":"https://www.scandit.com/blog/gs1-sunrise-2027-smart-data-capture-revolution/"},"raw":{"title":0.315,"surprise":0.95,"subject":9,"now":4,"chain":4.0,"number":2.0,"people":0.0,"pictures":0.68}},{"id":"clock","name":"The Clock","state":"idea","title":"How Do We Know How Long a Second Is?","surprise":"A second is no longer set by the Earth turning. It is set by an atom, because the Earth keeps bad time.","steps":["the water clock","the gear clock","the pendulum","the crystal","the atom"],"faults":["Water froze in winter and slowed as the pipes clogged.","It drifted by a quarter of an hour a day.","A pendulum stops when you carry it.","A crystal still drifts with heat and cold."],"number":"How far it drifts in a day: 15 to 30 minutes (1088), 15 minutes (1364), 15 seconds (1656), a thousandth of a second (1927), under a billionth of a second (1955 to today).","people":"Christiaan Huygens, ill in bed, watching two clocks swing together.","first":"A wristwatch is opened, and inside is a tiny fork of crystal, shaking thousands of times a second.","now":{"score":5,"fact":"In October 2026 the world agreed to stop adding leap seconds from May 2027","source":"https://www.euronews.com/next/2026/10/16/global-timekeeping-rules-change-leap-second-scrapped-from-2027"},"raw":{"title":0.16,"surprise":0.42,"subject":11,"now":5,"chain":4.0,"number":3.0,"people":0.08,"pictures":0.69}},{"id":"can","name":"The Can","state":"idea","title":"Why Does Food in a Can Last for Years?","surprise":"Cans were sold for almost fifty years before anyone invented the can opener.","steps":["the salt barrel","the corked bottle","the tin can","the pressure cooker","the foil carton"],"faults":["Salt made the meat tough and lost its vitamins.","Glass was heavy and broke.","Some cans still went bad.","Cooking them that hard ruined milk."],"number":"How long food keeps: a day (fresh milk), 6 to 12 months (salt pork), 1 to 2 years (1810 bottle), 2 to 5 years (1874 can), 6 to 12 months (1961 carton).","people":"Sailors sick from months of salt meat. Nicolas Appert, who gave the idea away and died poor.","first":"A hungry soldier attacks a tin can with a bayonet.","now":{"score":4,"fact":"Europe is banning a chemical in can linings, with cans of fruit, vegetables and fish last, in January 2028","source":"https://foodpackagingforum.org/news/eu-bpa-ban-reaches-main-transition-deadline"},"raw":{"title":0.095,"surprise":0.26,"subject":14,"now":4,"chain":4.0,"number":1.5,"people":0.69,"pictures":0.76}},{"id":"scan","name":"The Scan","state":"idea","title":"What Is an MRI Actually Listening To?","surprise":"An MRI does not take a picture. It makes the water in your body give off a faint radio signal, and listens.","steps":["the wooden tube","the shadow ray","the sound echo","the slices","the magnet"],"faults":["Doctors could hear the heart but not see it.","X-rays showed bones but not soft parts, and burned people.","Sound could not pass through bone or air.","Slices still gave a big dose of X-rays."],"number":"Time to get a picture: 15 minutes (1895), hours (1971), almost 5 hours (1977), seconds to minutes (today). No value for the wooden tube.","people":"Anna Röntgen, who saw the bones of her own hand and said she had seen her death.","first":"A woman's hand with a wedding ring, and only the bones and the ring show.","now":{"score":4,"fact":"MRI machines that need almost no liquid helium were cleared for American hospitals in early 2026","source":"https://www.diagnosticimaging.com/view/fda-clears-1-5t-mri-platform-helium-free-technology"},"raw":{"title":0.205,"surprise":0.59,"subject":6,"now":4,"chain":4.0,"number":0.0,"people":0.19,"pictures":1.0}},{"id":"book","name":"The Book","state":"idea","title":"How Did Books Get So Cheap?","surprise":"Gutenberg did not invent printing. What he invented was a small mould that made metal letters by the thousand.","steps":["the clay letter","the metal letter","the steam press","the spinning press","the hot keyboard"],"faults":["Clay letters broke, and Chinese needed thousands of them.","One sheet at a time by hand was slow.","The flat press had to stop and turn back after every sheet.","Every letter was still picked by hand."],"number":"Pages an hour: under 1 by hand (1400), 250 (1455), 1,100 (1814), 8,000 (1847), 20,000 (1886).","people":"Gutenberg, taken to court by his own lender, who took his press.","first":"A monk copies one page while a whole day goes past his window.","now":{"score":2,"fact":"Books printed one at a time are spreading, with no date","source":"https://whattheythink.com/articles/129042-book-production-inkjet-drives-future/"},"raw":{"title":0.0,"surprise":0.52,"subject":8,"now":2,"chain":4.0,"number":3.0,"people":0.46,"pictures":0.51}},{"id":"forecast","name":"The Forecast","state":"idea","title":"How Does Your Phone Know It Will Rain Tomorrow?","surprise":"Your weather app does not watch the clouds. It works out the whole sky in advance, box by box.","steps":["the mercury tube","the storm map","the sums by hand","the computer","the satellite"],"faults":["It only told you about the air over your own roof.","The map showed the storm, but its path was a guess.","The sums took six weeks to forecast six hours, and were wrong.","The computer could not see over the oceans."],"number":"How far ahead a forecast is any use: 6 to 12 hours (1643), 1 day (1861), less than nothing by hand (1922), 1 day (1950), 3 days (1980s), 5 to 7 days (today).","people":"Robert FitzRoy, mocked for his forecasts until he took his own life. Lewis Richardson, doing the sums by hand between trips in a war ambulance.","first":"A man in a First World War ambulance unit does sums on a heap of hay.","now":{"score":4,"fact":"Europe's weather centre upgraded its AI forecaster in May 2026","source":"https://www.ecmwf.int/node/38476"},"raw":{"title":0.13,"surprise":0.39,"subject":1,"now":4,"chain":4.0,"number":3.0,"people":0.88,"pictures":0.2}},{"id":"whitegold","name":"White Gold","state":"made","title":"How Bird Droppings Bankrupted a Country","surprise":"A mountain of bird droppings made Peru rich, and thirty years later it left the country bankrupt.","steps":["farm manure","the bird islands","the desert nitrate","nitrogen from the air","Norway's oil fund"],"faults":["Manure was too weak for so many mouths.","The bird droppings ran out in about thirty years.","The desert nitrate was expected to run out too.","None: the last chapter is about how another country saved its oil money."],"number":"None that runs through the film. Separate figures: guano paid for almost 80 percent of Peru's budget; the heaps were as tall as a fifteen-storey building.","people":"Hungry crowds in England. Manuel Pardo, who warned Peru the money would end, became president, and still could not stop it.","first":"Three white rocks in the sea that look covered in snow. It is not snow.","now":{"score":4,"fact":"The first big plant to make fertiliser's ammonia with wind and sun was finished in August 2026 and starts selling in 2027","source":"https://www.fertilizerdaily.com/20260825-neom-green-hydrogen-construction-complete-commissioning-2026/md/"},"raw":{"title":0.315,"surprise":0.05,"subject":2,"now":4,"chain":3.0,"number":0.0,"people":0.45,"pictures":0.96}},{"id":"mauve","name":"Mauve","state":"script written","title":"How One Purple Dye Created the Drug Industry","surprise":"A teenager trying to make malaria medicine out of tar made a purple dye instead, and that dye grew into the drug industry.","steps":["the sludge","the colours","the blue","the stain","the giants"],"faults":["None: each chapter opens a new industry, not a repair of the one before."],"number":"None that runs through the film.","people":"William Perkin, 18, in a home laboratory. Indian farmers forced to grow indigo. Prisoners at a factory camp near Auschwitz.","first":"A boy tips black sludge out of a flask, and there is purple inside.","now":{"score":5,"fact":"Red No. 3, a dye made from petroleum, has to be out of food in the United States by January 2027","source":"https://www.uaex.uada.edu/media-resources/news/2026/december/12-22-2026-ark-nalc-food-dyes.aspx"},"raw":{"title":0.11,"surprise":0.02,"subject":3,"now":5,"chain":0.0,"number":0.0,"people":0.93,"pictures":0.56}},{"id":"nutmeg","name":"Nutmeg","state":"made","title":"Why the Dutch Chose a Tiny Island Over Manhattan","surprise":"In one deal the Dutch kept a tiny nutmeg island and gave up their claim to Manhattan.","steps":["the seed","the route","the company","the island","the treaty"],"faults":["None: each chapter is the next event, not a repair of the one before."],"number":"None that runs through the film. Separate figures: the Banda islanders fell from about 15,000 to about 1,000.","people":"The people of the Banda islands, killed or driven out in 1621. Nathaniel Courthope, who held one small island for years and died there.","first":"A pinch of nutmeg falls on a glass of eggnog.","now":{"score":3,"fact":"Only an anniversary: 400 years since the Dutch bought Manhattan in 1626","source":"https://www.ebsco.com/research-starters/history/algonquians-sell-manhattan-island"},"raw":{"title":0.175,"surprise":0.1,"subject":0,"now":3,"chain":0.0,"number":0.0,"people":0.87,"pictures":0.37}}]}</script>
+<script>
+{
+const D=JSON.parse(document.getElementById("matrix").textContent),C=D.columns,S=D.stories,K=Object.keys(C);
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=t=>String(t).replace(/'/g,"’").replace(/[&<>"]/g,c=>`&#${c.charCodeAt(0)};`),pct=x=>Math.round(x*100)+"%",cap=t=>t[0].toUpperCase()+t.slice(1);
+const NAME={title:"Title",surprise:"Surprise",subject:"Subject",now:"Now",chain:"Links",number:"Number",people:"People",pictures:"Pictures"};
+const ASK={
+title:["Would people click it?","Its best title against the title of every other story. A 5 wins 80% of the time or more, a 1 less than 20%."],
+surprise:["Does it go against what people believe?","Compared with every other story, one by one. Same scale."],
+subject:["Do many people already watch videos about it?","I count long videos with over a million views. A 5 has 20 or more, a 1 has none or one."],
+now:["Is something really happening, with a date?","A 5 is within three months, a 4 within a year, a 3 later or only an anniversary, a 1 nothing."],
+chain:["Does each step fix what was wrong with the one before?","Five steps make four links. All four hold: 5. None: 1."],
+number:["Does one number get better from step to step?","Like the time it takes a message to cross the sea. Better four times: 5. Never: 1."],
+people:["Is somebody in danger, cheated, or trying something risky?","Compared with every other story, one by one."],
+pictures:["Can you see it at once?","The first picture and the five steps, compared with every other story."]};
+const GROUPS=[["What makes people click",["title","surprise","subject","now"]],["What makes them stay",["chain","number","people","pictures"]]];
+const ODDS=[["Title",75],["Pictures",57],["Subject",54],["Surprise",53],["People",48],["Now",44]];
+const STATE={idea:"",made:"made","sample made":"unfinished","script written":"script only"};
+
+$("#things").innerHTML=GROUPS.map(([g,ks])=>`<div><h3>${g}</h3>${ks.map(k=>`<div class="thing"><div><b>${NAME[k]}: ${ASK[k][0].toLowerCase()}</b><p>${ASK[k][1]}</p></div><fieldset><legend>Counts<span class="vh"> for ${NAME[k]}</span></legend><div class="count">${[0,1,2,3].map(n=>`<label><input type="radio" name="w-${k}" id="w-${k}-${n}" value="${n}">×${n}</label>`).join("")}</div></fieldset></div>`).join("")}</div>`).join("");
+$("#odds").innerHTML=ODDS.map(([n,p])=>`<li>${n}<span><i style="--w:${p}%"></i></span><b>${p}%</b></li>`).join("");
+$("#head").innerHTML=`<th scope="col">Story</th>${K.map(k=>`<th scope="col"><span>${NAME[k]}</span><small data-w="${k}"></small></th>`).join("")}<th scope="col">Total</th>`;
+
+const score=s=>Object.fromEntries(K.map(k=>[k,1+C[k].cuts.filter(c=>s.raw[k]>=c).length]));
+const why={
+title:s=>`Beats the other titles ${pct(s.raw.title)} of the time.`,
+surprise:s=>`${esc(s.surprise)} Beats ${pct(s.raw.surprise)} of the others.`,
+subject:s=>`${s.raw.subject} long video${s.raw.subject==1?"":"s"} with over a million views.`,
+now:s=>`${esc(s.now.fact)}. ${/^https:\/\//.test(s.now.source)?`<a href="${esc(s.now.source)}">Source</a>`:""}`,
+chain:s=>`${s.raw.chain} of 4 hold.`,
+number:s=>`Gets better ${s.raw.number} times out of 4. ${esc(s.number)}`,
+people:s=>`${esc(s.people)} Beats ${pct(s.raw.people)} of the others.`,
+pictures:s=>`It opens on this: ${esc(s.first)} Beats ${pct(s.raw.pictures)} of the others.`};
+for(const s of S){
+  s.score=score(s);const b=s.row=document.createElement("tbody");b.dataset.id=s.id;b.dataset.name=s.name;
+  b.innerHTML=`<tr><td><button class="open" type="button" aria-expanded="false" aria-controls="m-${s.id}"><span>${esc(s.name)}${[STATE[s.state],s.told?.yes&&"told already"].filter(Boolean).map(t=>`<small>${t}</small>`).join("")}</span></button></td>${K.map(k=>`<td data-s="${s.score[k]}">${s.score[k]}</td>`).join("")}<td class="sum"></td></tr>
+<tr class="more" id="m-${s.id}" hidden><td colspan="${K.length+2}"><div class="why"><div><h4>${esc(s.title)}</h4><ol>${s.steps.map((t,i)=>`<li><b>${cap(esc(t))}.</b>${s.faults[i]?" "+esc(s.faults[i]):""}</li>`).join("")}</ol><dl>${K.map(k=>`<dt>${NAME[k]}</dt><dd>${why[k](s)}</dd>`).join("")}${s.told?`<dt>Told?</dt><dd>${s.told.yes?"Yes.":"No."} ${esc(s.told.note)}. <a href="${esc(s.told.source)}">Watch it</a></dd>`:""}</dl>${s.state=="idea"&&s.id!="photo"?'<p class="small" style="margin-top:12px">First draft. Most of these facts are not checked yet.</p>':""}</div>
+<div><fieldset><legend>${s.state=="made"?"Does this score feel right?":`Make ${esc(s.name)}?`}</legend><div class="pick">${["yes","maybe","no"].map(o=>`<label><input type="radio" name="v-${s.id}" id="v-${s.id}-${o}" value="${o}">${cap(o)}</label>`).join("")}</div></fieldset><textarea id="n-${s.id}" aria-label="Your comment on ${esc(s.name)}" placeholder="Why?"></textarea><p class="said" role="status"></p></div></div></td></tr>`;
+  $(".open",b).addEventListener("click",e=>{const m=$(".more",b);m.hidden=!m.hidden;e.currentTarget.setAttribute("aria-expanded",!m.hidden)});
+  $("#table").append(b);
+}
+const MINE=Object.fromEntries(K.map(k=>[k,C[k].weight]));let W={...MINE};
+function draw(){
+  const sum=K.reduce((a,k)=>a+W[k],0);
+  for(const s of S)s.total=sum?100*K.reduce((a,k)=>a+s.score[k]*W[k],0)/(5*sum):0;
+  const o=[...S].sort((a,b)=>b.total-a.total||b.raw.title-a.raw.title);
+  o.forEach((s,i)=>{$(".open",s.row).dataset.n=i+1;const t=$(".sum",s.row);t.textContent=Math.round(s.total);t.style.setProperty("--w",s.total/100);s.row.classList.toggle("first",i==0)});
+  if(o.some((s,i)=>$("#table").tBodies[i]!==s.row))$("#table").append(...o.map(s=>s.row));
+  const five=o.filter(s=>s.state!="made").slice(0,5);
+  $("#top").innerHTML=five.map(s=>`<li style="--w:${s.total}%"><span>${esc(s.name)}${s.told?.yes?" <small>told already</small>":""}</span><span>${Math.round(s.total)}</span><i></i></li>`).join("");
+  for(const k of K){$(`[data-w=${k}]`).textContent="×"+W[k];$(`#w-${k}-${W[k]}`).checked=true}
+  const same=K.every(k=>W[k]==MINE[k]);
+  $("#live").textContent=sum?(same?"With my settings: ":"With yours: ")+five.map((s,i)=>`${i+1}. ${s.name} ${Math.round(s.total)}`).join(", ")+".":"Something has to count.";
+  $("#reset").hidden=same;
+}
+draw();
+
+const boxes=Object.fromEntries($$("[data-id]").map(e=>[e.dataset.id,e]));
+const read=id=>id=="weights"?{name:"Settings",weights:W}:{name:boxes[id].dataset.name,mark:$("input:checked",boxes[id])?.value||"",note:$("textarea",boxes[id]).value.trim()};
+const say=(id,t)=>{if(boxes[id])$(".said",boxes[id]).textContent=t};
+const OFF="Not saved here. Use “Copy my marks” near the end of the page and paste it in the chat.";
+let db=null,ready=false,off=false;const busy={},again={},timer={},touched={};
+async function save(id){
+  clearTimeout(timer[id]);
+  if(off)return say(id,OFF);
+  if(!ready)return say(id,"Waiting to save…");
+  if(busy[id]){again[id]=true;return}
+  busy[id]=true;say(id,"Saving…");
+  try{await db.collection("answers").doc(id).set({...read(id),at:new Date().toISOString()});touched[id]=false;say(id,"Saved")}
+  catch{say(id,OFF)}
+  busy[id]=false;if(again[id]){again[id]=false;save(id)}
+}
+for(const id in boxes){
+  const b=boxes[id],n=$("textarea",b);
+  $$("input",b).forEach(i=>i.addEventListener("change",()=>{touched[id]=true;save(id)}));
+  n.addEventListener("input",()=>{touched[id]=true;clearTimeout(timer[id]);timer[id]=setTimeout(()=>save(id),900)});
+  n.addEventListener("change",()=>save(id));
+}
+function set(w){W={...w};draw();touched.weights=true;save("weights")}
+$("#things").addEventListener("change",e=>set({...W,[e.target.name.slice(2)]:+e.target.value}));
+$("#reset").addEventListener("click",()=>set(MINE));
+function show(snap){
+  for(const d of snap.docs){
+    if(touched[d.id])continue;
+    const v=d.data();
+    if(d.id=="weights"){if(v.weights&&K.every(k=>[0,1,2,3].includes(v.weights[k]))){W=Object.fromEntries(K.map(k=>[k,v.weights[k]]));draw()}continue}
+    const b=boxes[d.id];if(!b)continue;
+    const n=$("textarea",b);
+    $$("input",b).forEach(i=>i.checked=i.value===v.mark);
+    if(document.activeElement!==n)n.value=v.note||"";
+  }
+  if(!ready&&!snap.metadata?.fromCache){ready=true;for(const id in touched)if(touched[id])save(id)}
+}
+function fail(){if(ready)return;off=true;for(const id in touched)if(touched[id])say(id,OFF)}
+(async()=>{
+  try{db=window.claude?await window.claude.use("db"):null}catch{db=null}
+  if(!db)return fail();
+  const t=setTimeout(fail,15000);
+  db.collection("answers").onSnapshot(s=>{off=false;clearTimeout(t);show(s)},()=>{clearTimeout(t);fail()});
+})();
+$("#copy").addEventListener("click",async()=>{
+  const lines=Object.keys(boxes).map(read).filter(a=>a.mark||a.note).map(a=>`${a.name}: ${[a.mark,a.note].filter(Boolean).join(". ")}`);
+  if(K.some(k=>W[k]!=MINE[k]))lines.push("Settings: "+K.map(k=>`${NAME[k]} ×${W[k]}`).join(", "));
+  const out=$("#copied");
+  if(!lines.length)return out.textContent="Nothing marked yet.";
+  try{await navigator.clipboard.writeText(lines.join("\n"));out.textContent="Copied."}catch{out.textContent=lines.join(" / ")}
+});
+const openTo=()=>{const e=$("#outline");if(location.hash=="#outline"){e.open=true;e.scrollIntoView()}};
+addEventListener("hashchange",openTo);$('a[href="#outline"]').addEventListener("click",()=>{$("#outline").open=true});openTo();
+}
+</script>
+</body>
+</html>

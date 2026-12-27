@@ -36,6 +36,7 @@ artifact's db (`notes-vN` collections), not in this HTML.
 | Page | Live link | Version saved | File |
 |---|---|---|---|
 | The channel's music, draft 0.1: eight pieces, old and new music on the Cable, study of ten channels (notes in `notes-v1`) | https://claude.ai/artifact/GNqWXvpLmCTCGAUMwkMBgM | 1798060572-74ab | [../../score/review/index.html](../../score/review/index.html) |
+| How we choose the next film: eight things, 26 stories scored and ranked, The Photo first (v2; v1 is in the Drive folder `review-v1`; marks in the `answers` collection) | https://claude.ai/artifact/4dyX4RYSeJkPQ6zK977Zoo | 1798409494-8e23 | [next-film/index.html](next-film/index.html) |
 
 ## Style experiments (`experiments/`)
 
