@@ -96,6 +96,20 @@ Never compress when a misread is costly: security notes, irreversible-action
 confirmations, multi-step instructions. Full prose there.
 This overrides verbosity elsewhere. It does NOT override Rule 12 or Rule 13.
 
+## Project rule — music: never a track with copyright issues (owner rule 2026-12-27)
+
+**Never use a music track with copyright issues. Always generate our own music, or use the music already in the
+project.** The same rule stands in every project and in the global `CLAUDE.md`; it wins over every older note here.
+
+- **Out, even when free, paid for or legal with a credit line:** songs and recordings from the web, stock and
+  "royalty-free" libraries, Creative Commons tracks and public-domain recordings. YouTube's Content ID can claim them,
+  and a claim can block a video or take its income.
+- A track already in the project must be free of such claims too. If nobody can say where it comes from, do not use it.
+- A finished video that still has an outside track: tell the owner, and do not publish it before its music is replaced.
+- Sound effects are not music; the rules for them stay as they are.
+- **Our own music here:** the channel's score in `score/`. Once the owner approves it, only those pieces may be used
+  (`score/README.md`); until then, cues we generated ourselves.
+
 ---
 
 ## Commands
