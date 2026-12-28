@@ -1,0 +1,24 @@
+// p30, cut v3 (note of 2026-12-28), shot 44: "a fire engine goes past you". True sizes: the engine is four men long and twice as high as the man, the houses stand in the same measure.
+// He walks along; the siren's waves reach him, close together ("higher"); the engine passes him at T0, the moment the siren falls in the sound; behind it the waves are far apart ("lower")
+const sc = GPS.open(PART, { date: "", active: 3 }), st = sc.st, G0 = sc.world(-1, B + 1), pap = (c) => Kit.paperFill(st.svg, c), lift = Kit.filter(st.svg, "lift"), T0 = W(30, "past you") - 0.1, tY = W(30, "you hear"), tSa = W(30, "same thing"), V = 1330, WK = 150, BY = 612, MX = 960;
+GPS.sky(G0, "day"); const FAR = S("g", null, G0), HS = S("g", null, G0), M = S("g", null, G0), NR = S("g", null, G0); V4.strip(FAR, "city-now", { w: 1700, x: -200, y: -424, tiles: [-1, 0, 1] });
+const hs = GPS.houses(S("g", { transform: "translate(-560,0)" }, HS), BY, 290), rnd = Kit.rng("eng-3");
+S("rect", { x: -1400, y: BY, width: 5200, height: 40, fill: pap("#CFC6B2") }, HS); S("rect", { x: -1400, y: BY + 34, width: 5200, height: 12, fill: "#A59C88" }, HS);
+const trees = [-330, 395, 1690, 2380].map((x, i) => { const p = V4.pic(HS, "forest-tree", { h: 430 + 30 * (i % 2), ax: 0.5, ay: 1 }); return [p, x]; });
+S("rect", { x: -1400, y: BY + 44, width: 5200, height: 128, fill: pap("#6F6C66") }, M); { let d = ""; for (let x = -1300; x < 3700; x += 190) d += `M${x},${BY + 96} h96 `; S("path", { d, stroke: "#E9DEC0", "stroke-width": 9, opacity: 0.75 }, M); } S("rect", { x: -1400, y: BY + 166, width: 5200, height: 14, fill: "#A59C88" }, M); S("rect", { x: -1400, y: BY + 178, width: 5200, height: 400, fill: pap("#D3C9B4") }, M); { let d = ""; for (let x = -1300; x < 3700; x += 210) d += `M${x},${BY + 180} l-60,300 `; S("path", { d, stroke: "#B4AA94", "stroke-width": 4 }, M); }
+// ---- the waves of the siren, the engine, the man, a hydrant, leaves
+const q0 = GPS.squeeze(M, { n: 17, every: 0.1, c: 2150, w: 15, color: "#4A3A2C" }), q1 = GPS.squeeze(M, { n: 17, every: 0.1, c: 2150, w: 8, color: "#FFF6DC" }), sp = [0, 1, 2, 3, 4, 5, 6].map(() => S("path", { stroke: "#FFF9EA", "stroke-width": 7, "stroke-linecap": "round", fill: "none" }, M)), fe = GPS.engine(M, 1150), lv = Array.from({ length: 22 }, (_, i) => ({ x: -200 + 118 * i + 50 * rnd(), y: BY + 128 + 60 * rnd(), s: 0.7 + 0.7 * rnd(), p: 7 * rnd(), g: S("path", { d: "M0,-15 C13,-7 13,8 0,17 C-13,8 -13,-7 0,-15 Z", fill: ["#D98A3A", "#C5682F", "#B9A03E", "#8C9A4A"][i % 4] }, M) })), man = GPS.walker(M, 262);
+const hy = S("g", { transform: "translate(1500,826) scale(1.06)" }, NR); V4.draw(hy, [{ d: "M-24,0 V-70 Q-24,-96 0,-100 Q24,-96 24,-70 V0 Z", fill: "#C5392C" }, { d: V4.rr(-32, -12, 64, 14, 4), fill: "#9E2A20", flat: true }, { d: V4.rr(-30, -76, 60, 12, 4), fill: "#9E2A20", flat: true }, { d: V4.rr(-40, -56, 80, 20, 6), fill: "#D9B25C", flat: true }, { circle: [0, -46, 12], fill: "#E8C97A", flat: true }]);
+const tn = GPS.tone(G0, 1180, 200), hi = V4.txt(tn.g, "higher", { size: 58, fill: C.red }), lo = V4.txt(tn.g, "lower", { size: 58, fill: C.red }), cam = V4.cam([[FAR, 0.16], [HS, 0.86], [M, 1], [NR, 1.12]]), mx = (t) => MX + WK * (t - T0), pos = (t) => [MX + V * (t - T0), BY + 146];
+sc.on((t) => {
+  const p = pos(t), gone = clamp(t - T0, 0, 9), sh = t > T0 - 0.5 ? 5 * Math.exp(-Math.pow((t - T0) / 0.42, 2)) : 0, src = (q) => { const c = pos(q); return [c[0] + fe.light[0], c[1] + fe.light[1]]; }; q0.paint(t, src, 0.3); q1.paint(t, src, 0.95);
+  fe.paint(t, p[0], p[1], (p[0] / (62 * fe.k)) * 57.3); man.paint(mx(t), BY + 206, 1.95 * (t - A) + 0.2);
+  // speed lines behind the engine, leaves in its wind
+  sp.forEach((l, i) => { const x = p[0] - 610 - 40 * ((i * 37) % 5), y = p[1] - 60 - 62 * i, L = 150 + 60 * ((i * 53) % 4); l.setAttribute("d", `M${f2(x)},${f2(y)} h${-L}`); V4.op(l, 0.6); });
+  lv.forEach((q) => { const u = t - (T0 + (q.x + 420 - MX) / V), k = u > 0 ? 1 - Math.exp(-1.5 * u) : 0, a = u > 0 ? Math.exp(-0.9 * u) : 0; V4.xf(q.g, q.x + 560 * k * q.s, q.y - 210 * Math.sin(Math.min(1, u > 0 ? u / 1.5 : 0) * Math.PI) * q.s + 16 * a * Math.sin(9 * u + q.p), { s: q.s, r: 60 * q.p + (u > 0 ? 420 * k : 0) }); });
+  trees.forEach(([q, x]) => { const u = t - (T0 + (x + 300 - MX) / V); q.at(x, BY + 14, { r: u > 0 ? 3.4 * Math.exp(-1.6 * u) * Math.sin(9 * u) : 0.4 * Math.sin(t * 1.4 + x) }); });
+  tn.at(960, 922, { s: 0.8 }); tn.paint(0, clamp(0.5 + (t - T0) / 1.7, 0, 0.995), 11, t > T0 - 0.85 ? 1 : 0); const a = land(t, T0 - 0.62), b = land(t, T0 + 0.42); hi.at(tn.x(0.17), 48, { s: a.s, o: a.o }); lo.at(tn.x(0.84), -8, { s: b.s, o: b.o });
+  cam({ x: mx(t) + 24 + sh * Math.sin(t * 61), y: 540 + sh * Math.sin(t * 47), s: 1 + 0.02 * seg(t, T0 - 0.9, T0, E.io2) });
+}, -1, B + 1);
+GPS.lit(sc, 3); // cut v3: the chapter's own icon stays lit
+sc.done();

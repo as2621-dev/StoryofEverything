@@ -1,0 +1,272 @@
+[
+ [
+  0.0,
+  "rumble",
+  -14,
+  "the train stops"
+ ],
+ [
+  0.14,
+  "hiss",
+  -14,
+  "the doors open"
+ ],
+ [
+  1.0939999999999999,
+  "step",
+  -11,
+  "a step"
+ ],
+ [
+  1.568,
+  "step",
+  -9,
+  "a step"
+ ],
+ [
+  2.042,
+  "step",
+  -9,
+  "a step"
+ ],
+ [
+  2.516,
+  "step",
+  -9,
+  "a step"
+ ],
+ [
+  3.1,
+  "step",
+  -9,
+  "a step"
+ ],
+ [
+  3.62,
+  "paper_rustle",
+  -11,
+  "the hand in the pocket"
+ ],
+ [
+  3.98,
+  "ui_whoosh_short",
+  -13,
+  "the phone comes up"
+ ],
+ [
+  14.83,
+  "ui_whoosh",
+  -15,
+  "that dot, alone"
+ ],
+ [
+  15.56,
+  "ui_pop",
+  -12,
+  "that dot"
+ ],
+ [
+  16.86,
+  "ui_whoosh_cinematic",
+  -12,
+  "out to the satellites"
+ ],
+ [
+  17.02,
+  "glass_clink",
+  -15,
+  "a piece of the dot leaves"
+ ],
+ [
+  17.12,
+  "glass_clink",
+  -15,
+  "a piece of the dot leaves"
+ ],
+ [
+  17.22,
+  "glass_clink",
+  -15,
+  "a piece of the dot leaves"
+ ],
+ [
+  17.32,
+  "glass_clink",
+  -15,
+  "a piece of the dot leaves"
+ ],
+ [
+  18.0,
+  "ui_pop",
+  -7,
+  "the pieces are the dot"
+ ],
+ [
+  18.86,
+  "ui_whoosh_short",
+  -14,
+  "further out"
+ ],
+ [
+  19.259999999999998,
+  "clock_tick",
+  -11,
+  "the miles run"
+ ],
+ [
+  20.31,
+  "stamp",
+  -8,
+  "12,500 miles"
+ ],
+ [
+  22.84,
+  "ui_whoosh",
+  -14,
+  "the ruler lies down"
+ ],
+ [
+  23.63,
+  "ui_click_soft",
+  -10,
+  "the other side"
+ ],
+ [
+  23.689999999999998,
+  "ui_pop",
+  -15,
+  "its pin"
+ ],
+ [
+  25.490000000000002,
+  "ui_whoosh",
+  -14,
+  "back to you"
+ ],
+ [
+  25.36,
+  "ui_pop",
+  -14,
+  "you"
+ ],
+ [
+  26.78,
+  "ui_click_soft",
+  -11,
+  "the eyes open"
+ ],
+ [
+  26.92,
+  "ui_click_soft",
+  -14,
+  "the eyes open"
+ ],
+ [
+  27.080000000000002,
+  "ui_whoosh_short",
+  -15,
+  "they look at you"
+ ],
+ [
+  28.86,
+  "thud",
+  -11,
+  "the eyes shut"
+ ],
+ [
+  30.17,
+  "ui_click_soft",
+  -15,
+  "no"
+ ],
+ [
+  30.340000000000003,
+  "ui_click_soft",
+  -15,
+  "no"
+ ],
+ [
+  30.51,
+  "ui_click_soft",
+  -15,
+  "no"
+ ],
+ [
+  30.680000000000003,
+  "ui_click_soft",
+  -15,
+  "no"
+ ],
+ [
+  30.96,
+  "ui_whoosh",
+  -11,
+  "down to your phone"
+ ],
+ [
+  31.49,
+  "ui_pop",
+  -13,
+  "it is there"
+ ],
+ [
+  33.11,
+  "glass_clink",
+  -20,
+  "the satellites"
+ ],
+ [
+  33.22,
+  "glass_clink",
+  -20,
+  "the satellites"
+ ],
+ [
+  33.33,
+  "glass_clink",
+  -20,
+  "the satellites"
+ ],
+ [
+  33.44,
+  "glass_clink",
+  -20,
+  "the satellites"
+ ],
+ [
+  33.379999999999995,
+  "radio_ping",
+  -11,
+  "they send"
+ ],
+ [
+  33.7,
+  "ui_click_soft",
+  -12,
+  "only send"
+ ],
+ [
+  34.36,
+  "radio_ping",
+  -14,
+  "it arrives"
+ ],
+ [
+  35.56,
+  "ui_click_soft",
+  -12,
+  "only listens"
+ ],
+ [
+  36.04,
+  "ui_pop",
+  -8,
+  "and there is the dot"
+ ],
+ [
+  36.339999999999996,
+  "radio_ping",
+  -18,
+  "it listens"
+ ]
+]

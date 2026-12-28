@@ -28,8 +28,10 @@ artifact's db (`notes-vN` collections), not in this HTML.
 | ep-005 Mauve | Script | https://claude.ai/artifact/YRyZhk8ub9DCwa7pQgrxYw | 1795406783-1c0d | [ep-005-mauve-script.html](ep-005-mauve-script.html) |
 | ep-006 The Dot (GPS) | Outline v1 (approved except its ending, which cut v1 replaces) | https://claude.ai/artifact/NhhsFNfcYCyDjTBHa5yyG4 | 1798143082-0f55 | [../../episodes/ep-006-gps/outline.html](../../episodes/ep-006-gps/outline.html) |
 | ep-006 The Dot (GPS) | Cut v1 review (replaced by v2 on the same link; page and clips in the Drive folder `review-v1`) | https://claude.ai/artifact/Ck8ceHgw31xD149GyfZkjS | 1798156587-a8fb | - |
-| ep-006 The Dot (GPS) | Final version (v2) review (use this one; clips + notes, `notes-v2`; the ten notes on v1 are answered on the page) | https://claude.ai/artifact/Ck8ceHgw31xD149GyfZkjS | 1798176077-d6e3 | [../../episodes/ep-006-gps/review/index.html](../../episodes/ep-006-gps/review/index.html) |
+| ep-006 The Dot (GPS) | Final version (v2) review, first link (on another Claude account; page and clips in the Drive folder `review-v2`) | https://claude.ai/artifact/Ck8ceHgw31xD149GyfZkjS | 1798176077-d6e3 | - |
+| ep-006 The Dot (GPS) | Final version (v2) review (use this one; clips + notes, `notes-v2`; Revised / Original buttons show the 19 changed shots in cut v2 and cut v1; the ten notes on v1 are answered on the page) | https://claude.ai/artifact/RoexzKfuJFLp8P1qnE1mBL | 1798448081-3b82 | [../../episodes/ep-006-gps/review/index.html](../../episodes/ep-006-gps/review/index.html) |
 | ep-006 The Dot (GPS) | YouTube upload kit: title, thumbnails, description, tags, subtitles, final script | https://claude.ai/artifact/LFn2zkCjvd13VQze5rGX5a | 1798176271-ecba | [../../episodes/ep-006-gps/publish/index.html](../../episodes/ep-006-gps/publish/index.html) |
+| ep-007 The Freezer | Script v2 review, second link, for the Claude account that has White Gold's v12 page and The Dot's (note boxes, `notes-v2`; the first link, `UzGeGDzFKCMSwxFfhnYj2a`, is on another Claude account; page in the Drive folder `script-v2` as `index-2026-12-28.html`) | https://claude.ai/artifact/5twJt7wxZaNPku8L25mmt1 | 1798445895-dee3 | - |
 
 ## Channel
 
