@@ -1,6 +1,9 @@
 # ep-003 White Gold (guano): deliverables
 
 **Status:** v12 is the final cut (11:01, 1920x1080), 2026-12-24: the approved v11 with the three birds at 2:49 redrawn, as the owner asked. Not uploaded to YouTube yet.
+**v13, in progress (2026-12-27):** the changes asked for on the v12 review page, collected in `final_v13/make_v13.py`. So far one shot, 6b-1 (9:16.8): the law book
+is bigger, its title stays inside the frame, and it opens to two different pages (`final_v13/law_book.js`). Preview only: the film itself is still v12.
+**Next:** the owner's other notes on the v12 page, then the full v13.
 **Changed in v12:** only the shot at 2:49 to 2:53. The three code-drawn birds (cormorant, booby, pelican) are now cut-paper birds made from real CC0 photos
 (`final_v12/bird_art.py`, `final_v12/make_v12.py`). Only chapter 3 was rendered again; the other five chapters and the sound are v11's own files
 (`final_v12/finish.sh`). Checked: sound and the other chapters identical to v11, every frame of the shot has its birds, no flicker, all public files
@@ -27,9 +30,9 @@ number 14, comes from another full take). Script: `final_v10/build_v10/script.md
 New opening (zoom to Birmingham, the bread riot, the price of a loaf); people and food in two stacked columns; "Clearly, he was wrong";
 split-screen census; "full of nitrogen"; the contract labourers removed; the head tax in plain words; the loans and the railway cut to
 a few lines. Script: `final_v9/build_v9/script.md`; sources: `final_v9/`.
-**Review page (2026-12-24):** still v11 (its clip 3a-2 shows the old birds), 48 clips, notes in db collection `notes-v11`; built by `review/build_v11_page.py`. The live page also keeps
-v10's clips; v9 and older were taken off after their Drive copies were checked. The other v7 page, `TNWucdhdbVfrbEyh8wR9sY`, is not
-reachable from the current Claude account.
+**Review page (2026-12-27), use this one:** v12, https://claude.ai/artifact/Vc9evmpcsxz8JuvQptaZGW, 48 clips, notes in db collection `notes-v12`; built by `review/build_v12_page.py`
+from v11's clips, only 3a-2 (the three birds) cut again. It has a new link because the v11 page (`1cTz714AvTp2WtawhyNGs3`; nobody left a note on it) belongs to another Claude
+account, which the one in use on 2026-12-27 cannot open. That account also has the v7 page, `TNWucdhdbVfrbEyh8wR9sY`, with the owner's 34 notes, all done in v8.
 **Next:** upload to YouTube with the kit. The music library itself (`score/`) still needs the owner's own approval.
 
 | Deliverable | Version | Date | Local path | Size | Drive | Account | Artifact |
@@ -39,7 +42,9 @@ reachable from the current Claude account.
 | Full cut, final, public copy (no sign-in needed) | v12 | 2026-12-24 | `episodes/ep-003-guano/out/ep-003-guano-v12.mp4` | 361.9 MB | [open](https://drive.google.com/file/d/13PfIaIjI2T6-d0LeZELiPoUkcQnuMzeb/view) | personal Drive (public folder) | https://claude.ai/artifact/MqsBEEMLEgWkNqgt2gHo84 |
 | Full mix, final (same sound in v11 and v12) | v11 | 2026-12-24 | `episodes/ep-003-guano/build_v11/audio/score/mix.wav` | 190.6 MB | [open](https://drive.google.com/file/d/1VJGWxr-WPUTjlqQ147m82s5vvwzRbRBM/view) | channel Drive | - |
 | Narration | v11 (v12 uses the same voice) | 2026-12-24 | `episodes/ep-003-guano/build_v11/audio/narration.wav` | 63.5 MB | [open](https://drive.google.com/file/d/1WtljgTO5M64P0XgUrYNHqzii93NcPED8/view) | channel Drive | - |
-| Review page, clips and posters | v11 | 2026-12-24 | `episodes/ep-003-guano/review/index.html`, `review/v11/` | 37.6 MB | [folder](https://drive.google.com/drive/folders/1Hp6raGau2TKxh77fgpeaEXOz1Sgp6GSB) | channel Drive | https://claude.ai/artifact/1cTz714AvTp2WtawhyNGs3 |
+| Review page, clips and posters | v12 | 2026-12-27 | `episodes/ep-003-guano/review/index.html`, `review/v12/` | 37.6 MB | [folder](https://drive.google.com/drive/folders/1aC5willa342CPQPCaJHZDrJlDWR3EAzW): the page, 48 clips, 48 posters, clip list and shortcut, all checked | channel Drive | https://claude.ai/artifact/Vc9evmpcsxz8JuvQptaZGW |
+| Review preview: shot 6b-1 as it will be in v13 | v13 | 2026-12-27 | `episodes/ep-003-guano/review/v13/6b-1.mp4` | 390 KB | [open](https://drive.google.com/file/d/1yZ8fSGbzOzqoNMRIkQ50WIpfKyBPZ3GZ/view) | channel Drive | https://claude.ai/artifact/Vc9evmpcsxz8JuvQptaZGW (under the note on clip 43) |
+| Review page, clips and posters | v11 | 2026-12-24 | `episodes/ep-003-guano/review/v11/` (the page itself is in the Drive folder) | 37.6 MB | [folder](https://drive.google.com/drive/folders/1Hp6raGau2TKxh77fgpeaEXOz1Sgp6GSB) | channel Drive | https://claude.ai/artifact/1cTz714AvTp2WtawhyNGs3 (another Claude account) |
 | Upload kit page | v12 | 2026-12-24 | `episodes/ep-003-guano/publish/index.html` | 1.4 MB | [folder](https://drive.google.com/drive/folders/10LMDbGmb7UAJub_iKxWww-dNSyV89YaE) | channel Drive | https://claude.ai/artifact/MqsBEEMLEgWkNqgt2gHo84 |
 | Upload kit text | v12 | 2026-12-24 | `episodes/ep-003-guano/publish.md` | 4 KB | [open](https://drive.google.com/file/d/1Q7ABHq-1ctnHhvo80roRZjRpE3LVEhm4/view), [public copy](https://drive.google.com/file/d/1xlqHrBWvWUihs4XinAxyj-4g1DvDyQA3/view) | channel Drive | - |
 | Script, final (unchanged in v12) | v11 | 2026-12-24 | `episodes/ep-003-guano/script.md` | 9 KB | [open](https://drive.google.com/file/d/1DbIdEHJjDhQiwpyHvTmUfVVRvldzg7Qe/view), [public copy](https://drive.google.com/file/d/1zVIPtWapcs7kXTeXI7-Q5IPvTTHovEzB/view) | channel Drive | https://claude.ai/artifact/MqsBEEMLEgWkNqgt2gHo84 |
