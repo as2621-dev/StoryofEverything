@@ -3,3 +3,7 @@ Object.assign(window.V4_SIZES, {"quill": ["v6/quill.webp", 1130, 410]});
 Object.assign(window.V4_SIZES, {"fields-open": ["v6/fields-open.webp", 2150, 1210]});
 Object.assign(window.V4_SIZES, {"eng-sit": ["v6/eng-sit.webp", 518, 952], "eng-arm": ["v6/eng-arm.webp", 374, 275], "eng-stand": ["v6/eng-stand.webp", 250, 1061], "eng-point": ["v6/eng-point.webp", 461, 106], "eng-woman": ["v6/eng-woman.webp", 368, 1040], "lab-rack": ["v6/lab-rack.webp", 562, 877], "lab-tubes": ["v6/lab-tubes.webp", 630, 310], "bomber": ["v6/bomber.webp", 638, 194], "mit-dome": ["v6/mit-dome.webp", 2150, 704]});
 Object.assign(window.V4_SIZES, {"soviet-rocket": ["v6/soviet-rocket.webp", 341, 904], "sputnik-ball": ["v6/sputnik-ball.webp", 366, 362]});
+Object.assign(window.V4_SIZES, {"coast-home": ["v6/coast-home.webp", 2150, 1210]});
+Object.assign(window.V4_SIZES, {"captain-sky": ["v6/captain-sky.webp", 482, 1064]});
+Object.assign(window.V4_SIZES, {"tractor-wr": ["v6/tractor-wr.webp", 494, 494], "tractor-wf": ["v6/tractor-wf.webp", 352, 352], "tractor-body": ["v6/tractor-body.webp", 605, 432]});
+Object.assign(window.V4_SIZES, {"sailor-green": ["v6/sailor-green.webp", 371, 1042]});

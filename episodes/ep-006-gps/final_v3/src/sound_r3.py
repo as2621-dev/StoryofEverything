@@ -103,7 +103,7 @@ elif PART == "c4":
     NEW = [(w(27, "the satellite") + .12, "radio_ping", -17, "its signal"), (w(27, "the satellite") + .4, "glass_clink", -20, "light on the panels")]
     # shot 40: rocket, flag, first satellite, space, Sputnik. sputnik.js has the same times
     tL, tS = w(28, "put the") - .02, w(28, "into space"); NEW += [(w(28, "october"), "thud", -14, "October 1957"), (6.24, "ui_whoosh_short", -18, "the date goes to its corner"), (w(28, "soviet") - .62, "flag", -8, "the flag goes up", 1.7), tag(w(28, "soviet"), "Soviet Union", -10),
-            (tL - .3, "rumble", -11, "the rocket", 2.6), (tL - .25, "storm", -25, "its fire", 2.0), (w(28, "the first"), "ui_pop", -16, "what it carries"), (tS - .12, "ui_whoosh_cinematic", -15, "into space"), (tS + .85, "ui_pop", -13, "it comes free"), *run(w(28, "it was") + .3, 4, .07, "ui_click_soft", -14, "an antenna opens"), (w(28, "sputnik") + .1, "flag", -17, "the small flag", 1.1)]
+            (tL - .3, "rumble", -11, "the rocket", 2.6), (tL - .25, "storm", -25, "its fire", 2.0), (w(28, "the first"), "ui_pop", -16, "what it carries"), (tS - .12, "ui_whoosh_cinematic", -15, "into space"), (tS + .85, "ui_pop", -13, "it comes free"), *run(w(28, "it was") + .3, 4, .07, "ui_click_soft", -14, "an antenna opens")]
     DROP |= {"the rocket", "into space"}
     # shot 41: calendar, canteen, the dark radio room. lunch.js has the same times
     q = w(28, "next"); NEW += [*run(q - .42, 3, .2, "ui_click_soft", -14, "day by day"), (w(28, "monday") - .08, "quill", -12, "a ring round Monday", .45), tag(w(28, "monday"), "Monday", -12), (w(28, "a laboratory") - .42, "ui_whoosh", -14, "back into the canteen"), (w(28, "maryland"), "thud", -17, "the pin"),

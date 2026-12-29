@@ -1,5 +1,5 @@
-// p27, cut v3 (note of 2026-12-28), shot 40. "In October 1957": a rocket stands ready on the steppe in the evening. "the Soviet Union": its flag goes up. "put the first satellite": the rocket lifts off, a round window shows what it carries.
-// "into space": the sky turns dark and the edge of the Earth comes into view. "It was called Sputnik": the small ball flies free, its four antennas open, the name lands beside a small flag. "beeped": beep, beep
+// p27, cut v3 (notes of 2026-12-28 and 2026-12-29), shot 40. "In October 1957": a rocket stands ready on the steppe in the evening. "the Soviet Union": its flag goes up. "put the first satellite": the rocket lifts off, a round window shows what it carries.
+// "into space": the sky turns dark and the edge of the Earth comes into view. "It was called Sputnik": the small ball flies free, its four antennas open, only its name lands beside it, no flag. "beeped": beep, beep
 const sc = GPS.open(PART, { date: "", active: 3, theme: "navy" }), st = sc.st, G0 = sc.world(-1, B + 1), pap = (c) => Kit.paperFill(st.svg, c), lift = Kit.filter(st.svg, "lift"), D2 = Math.PI / 180;
 const tO = W(28, "october"), tU = W(28, "soviet"), tP = W(28, "put the"), tF = W(28, "the first"), tS = W(28, "into space"), tI = W(28, "it was"), tN = W(28, "sputnik"), tB = W(28, "beeped"), tL = tP - 0.02, tC = tS + 0.85;
 // ---- the sky: the evening, then space
@@ -20,7 +20,7 @@ const tear = (w, L) => `M${f2(-w)},0 C${f2(-w * 1.15)},${f2(L * 0.42)} ${f2(-w *
 // ---- the window with the first satellite
 const ln = S("path", { fill: "none", stroke: "#F4EFE2", "stroke-width": 6, "stroke-linecap": "round", "stroke-dasharray": "2 14" }, G0), WD = S("g", null, G0); V4.draw(WD, [{ circle: [0, 0, 142], fill: "#FBF6EA" }]); S("circle", { r: 126, fill: pap("#28506B") }, WD); const wb = GPS.sputnik(S("g", { transform: "translate(8,-26) rotate(24)" }, WD), 52); wb.open(0.44); const t1 = V4.tag(G0, "the first satellite", { size: 50 });
 // ---- Sputnik, its name and its beep
-const pu = [0, 1, 2, 3, 4, 5].map(() => S("circle", { fill: "none", stroke: C.tealLight, "stroke-width": 9 }, G0)), sp = GPS.sputnik(G0, 78), tg = V4.tag(G0, "Sputnik", { size: 88 }), f2g = S("g", null, G0), fs = GPS.flag(f2g, 128, 150, { kind: "soviet" }), bp = V4.txt(G0, "beep!", { size: 132, fill: "#BFF3E3", halo: "#17303F", hw: 16 }), dtx = V4.txt(G0, "October 1957", { size: 156, fill: "#FFF7E6", halo: "#3A3148", hw: 18 });
+const pu = [0, 1, 2, 3, 4, 5].map(() => S("circle", { fill: "none", stroke: C.tealLight, "stroke-width": 9 }, G0)), sp = GPS.sputnik(G0, 78), tg = V4.tag(G0, "Sputnik", { size: 88 }), bp = V4.txt(G0, "beep!", { size: 132, fill: "#BFF3E3", halo: "#17303F", hw: 16 }), dtx = V4.txt(G0, "October 1957", { size: 156, fill: "#FFF7E6", halo: "#3A3148", hw: 18 });
 sc.date(6.78, "October 1957");
 const alt = (t) => t > tL ? 600 * Math.pow(t - tL, 2.4) : 0;
 sc.on((t) => {
@@ -43,7 +43,7 @@ sc.on((t) => {
   // Sputnik flies free, opens its antennas, goes on round the Earth
   const a = track(t, [[tC, -0.4], [tN - 0.1, 0.9, E.out2], [B + 0.6, 2.7, E.lin]]), p = pos(a), z = seg(t, tC + 0.02, tN - 0.12, E.io2), un = seg(t, tI + 0.2, tN - 0.02, E.back); sp.at(p[0], p[1], { s: mix(0.2, 1, z), r: 90 + a, o: seg(t, tC, tC + 0.08) }); sp.open(mix(0.12, 1, un));
   let d = ""; for (let i = -30; i <= a; i += 0.4) { const v = pos(i); d += (d ? " L" : "M") + f2(v[0]) + "," + f2(v[1]); } orb.setAttribute("d", d); V4.op(orb, 0.75 * seg(t, tC - 0.1, tC + 0.3));
-  const n = land(t, tN); tg.at(1196, 168, { s: n.s, o: n.o }); V4.xf(f2g, 862, 236, { s: Math.max(0.01, n.s), o: seg(t, tN - 0.02, tN + 0.12) }); fs.paint(t, seg(t, tN, tN + 0.35, E.out2));
+  const n = land(t, tN); tg.at(1196, 168, { s: n.s, o: n.o });
   // the beep
   pu.forEach((c, i) => { const t0 = tB + [0, 0.11, 0.22, 0.6, 0.71, 0.82][i], // the tone of the sound: 0.3 s on, 0.3 s off
       u = clamp((t - t0) / 1.0, 0, 1), v = pos(track(t0, [[tC, -0.4], [tN - 0.1, 0.9, E.out2], [B + 0.6, 2.7, E.lin]])); c.setAttribute("cx", f2(v[0])); c.setAttribute("cy", f2(v[1])); c.setAttribute("r", f2(84 + 560 * E.out2(u))); V4.op(c, u > 0 && u < 1 ? 0.95 * (1 - u) : 0); });
