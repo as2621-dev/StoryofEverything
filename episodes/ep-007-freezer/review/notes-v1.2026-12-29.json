@@ -1,0 +1,425 @@
+{
+ "v1-0-1": {
+  "n": 1,
+  "shot": "v1-0-1",
+  "status": "open",
+  "tc": "0:00.0",
+  "text": "Let's move Chinese space station. Let's just call it space station. ",
+  "updatedAt": "2026-12-29T19:17:08.027Z",
+  "version": 1
+ },
+ "v1-0-3": {
+  "n": 3,
+  "shot": "v1-0-3",
+  "status": "open",
+  "tc": "0:19.3",
+  "text": "Do not say, \"Only the cloud was cold, not the cabinet.\" Remove the line and just say that it was the coldest thing ever measured, and remove \"people made it\"",
+  "updatedAt": "2026-12-29T19:17:49.245Z",
+  "version": 3
+ },
+ "v1-0-5": {
+  "n": 5,
+  "shot": "v1-0-5",
+  "status": "open",
+  "tc": "0:44.2",
+  "text": "I think we need to have an introduction, like music or a theme of StoryofEverything, interesting. We should have a little animation, right? After that animation we can begin this short 5. Think creatively about what kind of introductory animation we should have. Launch separate research agents for this, watch similar channels, and figure out how we should do that. \n\nHere I don't like the animation of the atom flying ahead of 10, one single atom. Maybe we need to do something else. Think about it: what we can do and how it will be a good way to demonstrate this. ",
+  "updatedAt": "2026-12-29T19:19:28.352Z",
+  "version": 3
+ },
+ "v1-0-7": {
+  "n": 7,
+  "shot": "v1-0-7",
+  "status": "open",
+  "tc": "1:07.5",
+  "text": "Here maybe we start from room temperature and then get wise. In the first chapter also, he'll be moving down a little bit, right? He's not just standing at the top. So maybe the starting point should be the normal room temperature and then it's a freezing temperature, like melting ice, and then just keeps going down. ",
+  "updatedAt": "2026-12-29T19:30:23.640Z",
+  "version": 2
+ },
+ "v1-1-1": {
+  "n": 9,
+  "shot": "v1-1-1",
+  "status": "open",
+  "tc": "1:28.5",
+  "text": "I think we need to have better animation of people walking, the horse moving, and the wheels of the cart rolling. ",
+  "updatedAt": "2026-12-29T19:21:07.491Z",
+  "version": 1
+ },
+ "v1-1-14": {
+  "n": 22,
+  "shot": "v1-1-14",
+  "status": "open",
+  "tc": "3:16.0",
+  "text": "We need to say that he didn't give up. ",
+  "updatedAt": "2026-12-29T19:25:45.619Z",
+  "version": 1
+ },
+ "v1-1-15": {
+  "n": 23,
+  "shot": "v1-1-15",
+  "status": "open",
+  "tc": "3:24.0",
+  "text": "Make a better animation here also, like a horse moving, a person moving, and cutting. ",
+  "updatedAt": "2026-12-29T19:26:22.569Z",
+  "version": 1
+ },
+ "v1-1-19": {
+  "n": 27,
+  "shot": "v1-1-19",
+  "status": "open",
+  "tc": "4:03.9",
+  "text": "We need a better animation here. We need to show the sun moving and the winter arriving and then he's waiting all the time. ",
+  "updatedAt": "2026-12-29T19:28:54.994Z",
+  "version": 1
+ },
+ "v1-1-2": {
+  "n": 10,
+  "shot": "v1-1-2",
+  "status": "open",
+  "tc": "1:33.5",
+  "text": "Spend more time refining this. People should actually be moving and they should be cutting with their saw up and down and pulling it out. It should look more real. ",
+  "updatedAt": "2026-12-29T19:23:58.001Z",
+  "version": 1
+ },
+ "v1-1-5": {
+  "n": 13,
+  "shot": "v1-1-5",
+  "status": "open",
+  "tc": "2:01.3",
+  "text": "I think we need to have a better ice house image. Is it inside the house or how was it? ",
+  "updatedAt": "2026-12-29T19:20:55.915Z",
+  "version": 1
+ },
+ "v1-1-7": {
+  "n": 15,
+  "shot": "v1-1-7",
+  "status": "open",
+  "tc": "2:14.9",
+  "text": "Maybe we need to show an animation that there was a lot of ice and then it kept shrinking and shrinking and shrinking. By the time it arrived at the island, there was still half a bit left. ",
+  "updatedAt": "2026-12-29T19:24:46.831Z",
+  "version": 1
+ },
+ "v1-2-15": {
+  "n": 42,
+  "shot": "v1-2-15",
+  "status": "open",
+  "tc": "6:13.9",
+  "text": "I think the story is a little convoluted here, right? Let's mention the iceberg lettuce in Chapter 1. Chapter 1: just talk about how, because of ice, our world changed. Now we are able to... The whole supply chain developed because of this. And then once we had these refrigerated systems, we were able to go farther, over more distances, because now we don't have to stop, right? Now the trucks can cross the whole US while being refrigerated or the ships can travel all the way from New Zealand to the UK while keeping everything frozen. ",
+  "updatedAt": "2026-12-29T19:35:58.131Z",
+  "version": 2
+ },
+ "v1-2-16": {
+  "n": 43,
+  "shot": "v1-2-16",
+  "status": "open",
+  "tc": "6:24.8",
+  "text": "We need better animation. Maybe a person is lying there in the hospital bed and the blood transfusion is going on. He needs blood so somebody just comes in, gives blood, and then that blood is directly given. ",
+  "updatedAt": "2026-12-29T19:36:47.988Z",
+  "version": 1
+ },
+ "v1-2-18": {
+  "n": 45,
+  "shot": "v1-2-18",
+  "status": "open",
+  "tc": "6:42.0",
+  "text": "The blood should be in the blood bags not like bottles like this. ",
+  "updatedAt": "2026-12-29T19:36:27.262Z",
+  "version": 1
+ },
+ "v1-2-2": {
+  "n": 29,
+  "shot": "v1-2-2",
+  "status": "open",
+  "tc": "4:23.5",
+  "text": "I think we can just remove this. No need to mention that Australia used to take like 4 months to receive. ",
+  "updatedAt": "2026-12-29T19:31:12.562Z",
+  "version": 3
+ },
+ "v1-2-21": {
+  "n": 48,
+  "shot": "v1-2-21",
+  "status": "open",
+  "tc": "6:59.8",
+  "text": "Yeah I think I like this. It's just that we need to have a bigger view that things are getting much colder now, right? We need also to mention that the same principle is used in air conditioning, right? Now people are able to live in really hot places because of air conditioning and that was a game changer. And this person shouldn't be in the middle of the staircase in the scene. He should be standing at one end of the stair, right? The temperature scale should be there and we should be able to clearly see where we are from the ground. ",
+  "updatedAt": "2026-12-29T19:38:14.751Z",
+  "version": 2
+ },
+ "v1-2-7": {
+  "n": 34,
+  "shot": "v1-2-7",
+  "status": "open",
+  "tc": "5:12.1",
+  "text": "We need to spend some more time here to explain this better. ",
+  "updatedAt": "2026-12-29T19:32:06.674Z",
+  "version": 1
+ },
+ "v1-3-12": {
+  "n": 60,
+  "shot": "v1-3-12",
+  "status": "open",
+  "tc": "8:53.3",
+  "text": "I like the animation of the heat exchanger but maybe we need to elaborate this a little bit more on how it actually worked. We need to showcase that the temperature keeps falling for the overall layer and this has to be a closed loop, right? ",
+  "updatedAt": "2026-12-29T19:42:28.183Z",
+  "version": 3
+ },
+ "v1-3-17": {
+  "n": 65,
+  "shot": "v1-3-17",
+  "status": "open",
+  "tc": "9:48.6",
+  "text": "remove this. ",
+  "updatedAt": "2026-12-29T19:47:36.811Z",
+  "version": 1
+ },
+ "v1-3-2": {
+  "n": 50,
+  "shot": "v1-3-2",
+  "status": "open",
+  "tc": "7:18.1",
+  "text": "I think first we need to tell about air and we need a different animation for this. That air is made up of different gases. Every gas is very useful, right? Nitrogen is used for something and oxygen is used for something else. Until now it was really difficult to extract different gases out of air. And for oxygen we literally have to bake this chemical and then when we heat this, oxygen breaks away. Then we have to collect it and it was super expensive. ",
+  "updatedAt": "2026-12-29T19:39:39.681Z",
+  "version": 2
+ },
+ "v1-3-21": {
+  "n": 69,
+  "shot": "v1-3-21",
+  "status": "open",
+  "tc": "10:18.5",
+  "text": "I think here we need to showcase an animation of a person actually walking down the staircase and we need to clearly see what the temperature is. ",
+  "updatedAt": "2026-12-29T19:47:57.733Z",
+  "version": 1
+ },
+ "v1-3-22": {
+  "n": 70,
+  "shot": "v1-3-22",
+  "status": "open",
+  "tc": "10:23.6",
+  "text": "I don't like this animation. I think we need to showcase what the temperature of liquid air is, how it can cool hydrogen, and why helium has a lower cooling temperature than hydrogen. I don't understand that. Yeah we need to showcase how liquid air was used to turn hydrogen into liquid and hydrogen is used to turn helium. Then every tank temperature is going lower and lower, right? What temperature are we at right now? We need a scale on the left-hand side. ",
+  "updatedAt": "2026-12-29T19:49:39.491Z",
+  "version": 2
+ },
+ "v1-3-24": {
+  "n": 72,
+  "shot": "v1-3-24",
+  "status": "open",
+  "tc": "10:42.6",
+  "text": "Remove this section",
+  "updatedAt": "2026-12-29T19:50:00.830Z",
+  "version": 3
+ },
+ "v1-3-25": {
+  "n": 73,
+  "shot": "v1-3-25",
+  "status": "open",
+  "tc": "10:51.9",
+  "text": "Can show this, like a person walking down the stairs, and where are we in the whole staircase, right? What's the temperature, clearly? Maybe every stair should have the temperature written on it and maybe there should be a scale somewhere. We need to make this much clearer. ",
+  "updatedAt": "2026-12-29T19:50:19.659Z",
+  "version": 1
+ },
+ "v1-3-30": {
+  "n": 78,
+  "shot": "v1-3-30",
+  "status": "open",
+  "tc": "11:21.0",
+  "text": "Are you sure about the steps? Because helium liquefies at 4.2 K, maybe like 3 K, right, so there are three steps remaining. We need to simplify this. If helium is the last gas that can be liquefied, then how do you get colder than that? And maybe we need to say that it just looks so easy that there are only like three steps remaining. You can just take them but it's so, so difficult. It's not that easy. ",
+  "updatedAt": "2026-12-29T19:52:10.593Z",
+  "version": 3
+ },
+ "v1-3-5": {
+  "n": 53,
+  "shot": "v1-3-5",
+  "status": "open",
+  "tc": "7:47.5",
+  "text": "Yeah explain this a little bit more, like how different gases are extracted. Explain this: each and every liquid has a different boiling point. ",
+  "updatedAt": "2026-12-29T19:40:33.765Z",
+  "version": 1
+ },
+ "v1-3-6": {
+  "n": 54,
+  "shot": "v1-3-6",
+  "status": "open",
+  "tc": "7:59.5",
+  "text": "And then explain that he has this problem. State the problem clearly: if he goes down below that level, then everything will be frozen. ",
+  "updatedAt": "2026-12-29T19:41:05.450Z",
+  "version": 1
+ },
+ "v1-3-7": {
+  "n": 55,
+  "shot": "v1-3-7",
+  "status": "open",
+  "tc": "8:10.1",
+  "text": "And then if they are running like a loop, then it has to be connected. Need just a better animation here. ",
+  "updatedAt": "2026-12-29T19:41:16.651Z",
+  "version": 1
+ },
+ "v1-4-3": {
+  "n": 81,
+  "shot": "v1-4-3",
+  "status": "open",
+  "tc": "11:44.1",
+  "text": "We need to have a nice explanation here, right, about how these particles are actually being cooled down.",
+  "updatedAt": "2026-12-29T19:58:11.683Z",
+  "version": 2
+ },
+ "v1-4-4": {
+  "n": 82,
+  "shot": "v1-4-4",
+  "status": "open",
+  "tc": "11:51.7",
+  "text": "We need to simplify this. ",
+  "updatedAt": "2026-12-29T19:58:20.576Z",
+  "version": 1
+ },
+ "v1-4-5": {
+  "n": 83,
+  "shot": "v1-4-5",
+  "status": "open",
+  "tc": "12:04.0",
+  "text": "remove this. ",
+  "updatedAt": "2026-12-29T19:52:56.966Z",
+  "version": 1
+ },
+ "v1-4-6": {
+  "n": 84,
+  "shot": "v1-4-6",
+  "status": "open",
+  "tc": "12:15.6",
+  "text": "Talk about more practical use cases and how it actually works. Maybe just describe one use case but make it really nice. ",
+  "updatedAt": "2026-12-29T19:58:34.735Z",
+  "version": 1
+ },
+ "v1-4-7": {
+  "n": 85,
+  "shot": "v1-4-7",
+  "status": "open",
+  "tc": "12:25.1",
+  "text": "Okay let's just describe one use case but make it really nice, how it actually works. ",
+  "updatedAt": "2026-12-29T19:58:43.417Z",
+  "version": 1
+ },
+ "v1-4-8": {
+  "n": 86,
+  "shot": "v1-4-8",
+  "status": "open",
+  "tc": "12:38.0",
+  "text": "I don't think we need to simplify this. ",
+  "updatedAt": "2026-12-29T19:58:50.319Z",
+  "version": 1
+ },
+ "v1-5-10": {
+  "n": 103,
+  "shot": "v1-5-10",
+  "status": "open",
+  "tc": "14:40.5",
+  "text": "Remove stuff about China. ",
+  "updatedAt": "2026-12-29T20:01:09.727Z",
+  "version": 1
+ },
+ "v1-5-12": {
+  "n": 105,
+  "shot": "v1-5-12",
+  "status": "open",
+  "tc": "15:11.2",
+  "text": "Remove this part. ",
+  "updatedAt": "2026-12-29T20:10:01.855Z",
+  "version": 1
+ },
+ "v1-5-13": {
+  "n": 106,
+  "shot": "v1-5-13",
+  "status": "open",
+  "tc": "15:21.0",
+  "text": "Remove this part. ",
+  "updatedAt": "2026-12-29T20:10:06.957Z",
+  "version": 1
+ },
+ "v1-5-14": {
+  "n": 107,
+  "shot": "v1-5-14",
+  "status": "open",
+  "tc": "15:28.6",
+  "text": "Just say that the temperature of the cloud was this many Kelvin and it was 0.00002 away from absolute zero. Nobody can reach absolute zero but nobody knows how lower can you go. ",
+  "updatedAt": "2026-12-29T20:10:39.697Z",
+  "version": 4
+ },
+ "v1-5-15": {
+  "n": 108,
+  "shot": "v1-5-15",
+  "status": "open",
+  "tc": "15:33.1",
+  "text": "remove",
+  "updatedAt": "2026-12-29T20:10:49.195Z",
+  "version": 1
+ },
+ "v1-5-4": {
+  "n": 97,
+  "shot": "v1-5-4",
+  "status": "open",
+  "tc": "14:01.9",
+  "text": "remove it ",
+  "updatedAt": "2026-12-29T20:08:43.368Z",
+  "version": 1
+ },
+ "v1-5-5": {
+  "n": 98,
+  "shot": "v1-5-5",
+  "status": "open",
+  "tc": "14:10.8",
+  "text": "remove it",
+  "updatedAt": "2026-12-29T20:08:55.413Z",
+  "version": 1
+ },
+ "v1-5-6": {
+  "n": 99,
+  "shot": "v1-5-6",
+  "status": "open",
+  "tc": "14:16.0",
+  "text": "remove it ",
+  "updatedAt": "2026-12-29T20:09:00.843Z",
+  "version": 1
+ },
+ "v1-5-7": {
+  "n": 100,
+  "shot": "v1-5-7",
+  "status": "open",
+  "tc": "14:20.1",
+  "text": "remove it",
+  "updatedAt": "2026-12-29T20:09:09.652Z",
+  "version": 2
+ },
+ "v1-6-3": {
+  "n": 112,
+  "shot": "v1-6-3",
+  "status": "open",
+  "tc": "16:02.2",
+  "text": "remove it. Just talk about how this gold matter is like finding water or just allowing us to study dark matter. ",
+  "updatedAt": "2026-12-29T20:11:32.766Z",
+  "version": 2
+ },
+ "v1-6-5": {
+  "n": 114,
+  "shot": "v1-6-5",
+  "status": "open",
+  "tc": "16:17.5",
+  "text": "Make a better animation here. I think we can do a better job. Like the content but we just need better animations. And change the script a little bit also to just make it simple. ",
+  "updatedAt": "2026-12-29T20:11:49.427Z",
+  "version": 3
+ },
+ "v1-6-6": {
+  "n": 115,
+  "shot": "v1-6-6",
+  "status": "open",
+  "tc": "16:32.9",
+  "text": "Can we rewrite this? Can we say, \"On a hot day you open the freezer and want an ice cream\"? Don't say that you are standing at step number 32. Say something else, something more interesting here. Maybe something along the lines that it's just part of a small thing or it's just technological innovation or something. I don't know, think about it. ",
+  "updatedAt": "2026-12-29T20:12:44.607Z",
+  "version": 2
+ },
+ "v1-6-7": {
+  "n": 116,
+  "shot": "v1-6-7",
+  "status": "open",
+  "tc": "16:44.1",
+  "text": "In the end we need a better animation because we're just showing a ship here, eyes, and some atoms. We need more things here so think: what else can we show here? Take inspiration from our banner. ",
+  "updatedAt": "2026-12-29T20:13:06.177Z",
+  "version": 1
+ }
+}

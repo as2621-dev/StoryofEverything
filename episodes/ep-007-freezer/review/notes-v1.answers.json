@@ -1,0 +1,425 @@
+[
+ {
+  "id": "v1-0-1",
+  "at": 0.0,
+  "sec": "0a",
+  "state": "done",
+  "clip": null,
+  "said": "Let's move Chinese space station. Let's just call it space station. ",
+  "reply": "Now it just says \"On a space station\"."
+ },
+ {
+  "id": "v1-0-3",
+  "at": 19.2,
+  "sec": "0a",
+  "state": "done",
+  "clip": null,
+  "said": "Do not say, \"Only the cloud was cold, not the cabinet.\" Remove the line and just say that it was the coldest thing ever measured, and remove \"people made it\"",
+  "reply": "Line removed. It now ends with \"It was the coldest thing ever measured.\""
+ },
+ {
+  "id": "v1-0-5",
+  "at": 44.2,
+  "sec": "0b",
+  "state": "done",
+  "clip": 1,
+  "said": "I think we need to have an introduction, like music or a theme of StoryofEverything, interesting. We should have a little animation, right? After that animation we can begin this short 5. Think creatively about what kind of introductory animation we should have. Launch separate research agents for this, watch similar channels, and figure out how we should do that. \n\nHere I don't like the animation of the atom flying ahead of 10, one single atom. Maybe we need to do something else. Think about it: what we can do and how it will be a good way to demonstrate this. ",
+  "reply": "New channel intro, 4.4 seconds, right after the opening question. The single flying atom is gone: hot chocolate, water and ice now show fast and slow atoms."
+ },
+ {
+  "id": "v1-0-7",
+  "at": 67.5,
+  "sec": "0b",
+  "state": "done",
+  "clip": 2,
+  "said": "Here maybe we start from room temperature and then get wise. In the first chapter also, he'll be moving down a little bit, right? He's not just standing at the top. So maybe the starting point should be the normal room temperature and then it's a freezing temperature, like melting ice, and then just keeps going down. ",
+  "reply": "The stairs now start in a warm room at 70 °F, pass melting ice and your freezer, and go down to absolute zero."
+ },
+ {
+  "id": "v1-1-1",
+  "at": 88.5,
+  "sec": "1a",
+  "state": "done",
+  "clip": 3,
+  "said": "I think we need to have better animation of people walking, the horse moving, and the wheels of the cart rolling. ",
+  "reply": "The men walk, the horse steps and the wheels roll."
+ },
+ {
+  "id": "v1-1-2",
+  "at": 93.5,
+  "sec": "1a",
+  "state": "done",
+  "clip": 3,
+  "said": "Spend more time refining this. People should actually be moving and they should be cutting with their saw up and down and pulling it out. It should look more real. ",
+  "reply": "They saw up and down and pull the blocks out with tongs."
+ },
+ {
+  "id": "v1-1-5",
+  "at": 121.3,
+  "sec": "1a",
+  "state": "done",
+  "clip": 4,
+  "said": "I think we need to have a better ice house image. Is it inside the house or how was it? ",
+  "reply": "It was a small building of its own, often over a pit. The words now say so, and we see it from outside and then cut open."
+ },
+ {
+  "id": "v1-1-7",
+  "at": 134.9,
+  "sec": "1a",
+  "state": "done",
+  "clip": 5,
+  "said": "Maybe we need to show an animation that there was a lot of ice and then it kept shrinking and shrinking and shrinking. By the time it arrived at the island, there was still half a bit left. ",
+  "reply": "The pile now shrinks day by day on the ship. No record says how much was left, so the words say \"plenty left to sell\", not half."
+ },
+ {
+  "id": "v1-1-14",
+  "at": 196.0,
+  "sec": "1b",
+  "state": "done",
+  "clip": null,
+  "said": "We need to say that he didn't give up. ",
+  "reply": "The part now starts with \"But he did not give up.\""
+ },
+ {
+  "id": "v1-1-15",
+  "at": 204.0,
+  "sec": "1b",
+  "state": "done",
+  "clip": 6,
+  "said": "Make a better animation here also, like a horse moving, a person moving, and cutting. ",
+  "reply": "The horse walks, a man follows the cutter, and two men push the blocks along."
+ },
+ {
+  "id": "v1-1-19",
+  "at": 243.9,
+  "sec": "1b",
+  "state": "done",
+  "clip": 7,
+  "said": "We need a better animation here. We need to show the sun moving and the winter arriving and then he's waiting all the time. ",
+  "reply": "Sun and moon pass, leaves fall, the pond freezes, and Tudor walks up and down, waiting."
+ },
+ {
+  "id": "v1-2-2",
+  "at": 263.5,
+  "sec": "2a",
+  "state": "done",
+  "clip": null,
+  "said": "I think we can just remove this. No need to mention that Australia used to take like 4 months to receive. ",
+  "reply": "Removed."
+ },
+ {
+  "id": "v1-2-7",
+  "at": 312.1,
+  "sec": "2a",
+  "state": "voice",
+  "clip": null,
+  "said": "We need to spend some more time here to explain this better. ",
+  "reply": "More time for it: we follow the liquid once around the loop, one short step after the other."
+ },
+ {
+  "id": "v1-2-15",
+  "at": 373.9,
+  "sec": "2b",
+  "state": "done",
+  "clip": null,
+  "said": "I think the story is a little convoluted here, right? Let's mention the iceberg lettuce in Chapter 1. Chapter 1: just talk about how, because of ice, our world changed. Now we are able to... The whole supply chain developed because of this. And then once we had these refrigerated systems, we were able to go farther, over more distances, because now we don't have to stop, right? Now the trucks can cross the whole US while being refrigerated or the ships can travel all the way from New Zealand to the UK while keeping everything frozen. ",
+  "reply": "Lettuce and the ice trains moved to chapter 1. Chapter 2 now says: ice melts, a machine keeps cooling, so cold can travel without stopping."
+ },
+ {
+  "id": "v1-2-16",
+  "at": 384.8,
+  "sec": "2b",
+  "state": "voice",
+  "clip": null,
+  "said": "We need better animation. Maybe a person is lying there in the hospital bed and the blood transfusion is going on. He needs blood so somebody just comes in, gives blood, and then that blood is directly given. ",
+  "reply": "Told your way: somebody rushes in, lies down next to the patient and gives blood right away."
+ },
+ {
+  "id": "v1-2-18",
+  "at": 402.0,
+  "sec": "2b",
+  "state": "voice",
+  "clip": null,
+  "said": "The blood should be in the blood bags not like bottles like this. ",
+  "reply": "Bags in the picture of today. The first blood bank in 1937 really used glass bottles; bags came in 1950."
+ },
+ {
+  "id": "v1-2-21",
+  "at": 419.8,
+  "sec": "2b",
+  "state": "voice",
+  "clip": null,
+  "said": "Yeah I think I like this. It's just that we need to have a bigger view that things are getting much colder now, right? We need also to mention that the same principle is used in air conditioning, right? Now people are able to live in really hot places because of air conditioning and that was a game changer. And this person shouldn't be in the middle of the staircase in the scene. He should be standing at one end of the stair, right? The temperature scale should be there and we should be able to clearly see where we are from the ground. ",
+  "reply": "Air conditioning is in, with Texas and Florida. The child stands at one end of the stairs beside the temperature scale, and we see the whole staircase."
+ },
+ {
+  "id": "v1-3-2",
+  "at": 438.1,
+  "sec": "3a",
+  "state": "voice",
+  "clip": null,
+  "said": "I think first we need to tell about air and we need a different animation for this. That air is made up of different gases. Every gas is very useful, right? Nitrogen is used for something and oxygen is used for something else. Until now it was really difficult to extract different gases out of air. And for oxygen we literally have to bake this chemical and then when we heat this, oxygen breaks away. Then we have to collect it and it was super expensive. ",
+  "reply": "New start: air is a mix of gases, each one is useful, and oxygen had to be baked out of a powder, which was very expensive."
+ },
+ {
+  "id": "v1-3-5",
+  "at": 467.5,
+  "sec": "3a",
+  "state": "voice",
+  "clip": null,
+  "said": "Yeah explain this a little bit more, like how different gases are extracted. Explain this: each and every liquid has a different boiling point. ",
+  "reply": "New: every liquid boils at its own temperature, so the gases boil off one after another."
+ },
+ {
+  "id": "v1-3-6",
+  "at": 479.5,
+  "sec": "3a",
+  "state": "voice",
+  "clip": null,
+  "said": "And then explain that he has this problem. State the problem clearly: if he goes down below that level, then everything will be frozen. ",
+  "reply": "The problem is now said clearly: at 108 below zero, the liquid in his machines freezes solid, and everything stops."
+ },
+ {
+  "id": "v1-3-7",
+  "at": 490.1,
+  "sec": "3a",
+  "state": "voice",
+  "clip": null,
+  "said": "And then if they are running like a loop, then it has to be connected. Need just a better animation here. ",
+  "reply": "Each machine is now a loop of its own, and each one cools the next."
+ },
+ {
+  "id": "v1-3-12",
+  "at": 533.3,
+  "sec": "3a",
+  "state": "voice",
+  "clip": null,
+  "said": "I like the animation of the heat exchanger but maybe we need to elaborate this a little bit more on how it actually worked. We need to showcase that the temperature keeps falling for the overall layer and this has to be a closed loop, right? ",
+  "reply": "The air now goes around in a closed loop, and every round starts colder than the one before."
+ },
+ {
+  "id": "v1-3-17",
+  "at": 588.6,
+  "sec": "3b",
+  "state": "done",
+  "clip": null,
+  "said": "remove this. ",
+  "reply": "Removed."
+ },
+ {
+  "id": "v1-3-21",
+  "at": 618.5,
+  "sec": "3c",
+  "state": "voice",
+  "clip": null,
+  "said": "I think here we need to showcase an animation of a person actually walking down the staircase and we need to clearly see what the temperature is. ",
+  "reply": "The child walks down, and you read the temperature on every stair, as in clip 2."
+ },
+ {
+  "id": "v1-3-22",
+  "at": 623.6,
+  "sec": "3c",
+  "state": "voice",
+  "clip": null,
+  "said": "I don't like this animation. I think we need to showcase what the temperature of liquid air is, how it can cool hydrogen, and why helium has a lower cooling temperature than hydrogen. I don't understand that. Yeah we need to showcase how liquid air was used to turn hydrogen into liquid and hydrogen is used to turn helium. Then every tank temperature is going lower and lower, right? What temperature are we at right now? We need a scale on the left-hand side. ",
+  "reply": "New: why helium needs the most cold, and how liquid air cooled hydrogen and hydrogen cooled helium. Three tanks, each one lower, with the scale on the left."
+ },
+ {
+  "id": "v1-3-24",
+  "at": 642.6,
+  "sec": "3c",
+  "state": "done",
+  "clip": null,
+  "said": "Remove this section",
+  "reply": "Removed."
+ },
+ {
+  "id": "v1-3-25",
+  "at": 651.9,
+  "sec": "3c",
+  "state": "voice",
+  "clip": null,
+  "said": "Can show this, like a person walking down the stairs, and where are we in the whole staircase, right? What's the temperature, clearly? Maybe every stair should have the temperature written on it and maybe there should be a scale somewhere. We need to make this much clearer. ",
+  "reply": "Every stair has its temperature on it, and the scale on the left shows where we are, as in clip 2."
+ },
+ {
+  "id": "v1-3-30",
+  "at": 681.0,
+  "sec": "3c",
+  "state": "done",
+  "clip": null,
+  "said": "Are you sure about the steps? Because helium liquefies at 4.2 K, maybe like 3 K, right, so there are three steps remaining. We need to simplify this. If helium is the last gas that can be liquefied, then how do you get colder than that? And maybe we need to say that it just looks so easy that there are only like three steps remaining. You can just take them but it's so, so difficult. It's not that easy. ",
+  "reply": "I checked: 4.2 kelvin is 7.6 °F above the bottom, so it is eight Fahrenheit steps, or about four in kelvin. The words now say why they look easy and are the hardest."
+ },
+ {
+  "id": "v1-4-3",
+  "at": 704.1,
+  "sec": "4a",
+  "state": "voice",
+  "clip": null,
+  "said": "We need to have a nice explanation here, right, about how these particles are actually being cooled down.",
+  "reply": "New explanation: ping-pong balls slow down a bowling ball, and light does the same to an atom."
+ },
+ {
+  "id": "v1-4-4",
+  "at": 711.7,
+  "sec": "4a",
+  "state": "voice",
+  "clip": null,
+  "said": "We need to simplify this. ",
+  "reply": "Simpler: whichever way the atom goes, the light pushes it back."
+ },
+ {
+  "id": "v1-4-5",
+  "at": 724.0,
+  "sec": "4a",
+  "state": "done",
+  "clip": null,
+  "said": "remove this. ",
+  "reply": "Removed."
+ },
+ {
+  "id": "v1-4-6",
+  "at": 735.6,
+  "sec": "4b",
+  "state": "voice",
+  "clip": null,
+  "said": "Talk about more practical use cases and how it actually works. Maybe just describe one use case but make it really nice. ",
+  "reply": "One use, told properly: how falling atoms found a tunnel."
+ },
+ {
+  "id": "v1-4-7",
+  "at": 745.1,
+  "sec": "4b",
+  "state": "voice",
+  "clip": null,
+  "said": "Okay let's just describe one use case but make it really nice, how it actually works. ",
+  "reply": "The same: only the tunnel is left, told step by step."
+ },
+ {
+  "id": "v1-4-8",
+  "at": 758.0,
+  "sec": "4b",
+  "state": "kept",
+  "clip": null,
+  "said": "I don't think we need to simplify this. ",
+  "reply": "You wrote \"I don't think we need to simplify this\", so the line stays as it is. Tell me if you meant the opposite."
+ },
+ {
+  "id": "v1-5-4",
+  "at": 841.9,
+  "sec": "5a",
+  "state": "done",
+  "clip": null,
+  "said": "remove it ",
+  "reply": "Removed."
+ },
+ {
+  "id": "v1-5-5",
+  "at": 850.8,
+  "sec": "5a",
+  "state": "done",
+  "clip": null,
+  "said": "remove it",
+  "reply": "Removed."
+ },
+ {
+  "id": "v1-5-6",
+  "at": 856.0,
+  "sec": "5a",
+  "state": "done",
+  "clip": null,
+  "said": "remove it ",
+  "reply": "Removed."
+ },
+ {
+  "id": "v1-5-7",
+  "at": 860.1,
+  "sec": "5a",
+  "state": "done",
+  "clip": null,
+  "said": "remove it",
+  "reply": "Removed."
+ },
+ {
+  "id": "v1-5-10",
+  "at": 880.5,
+  "sec": "5a",
+  "state": "done",
+  "clip": null,
+  "said": "Remove stuff about China. ",
+  "reply": "Removed. The script does not name China any more."
+ },
+ {
+  "id": "v1-5-12",
+  "at": 911.2,
+  "sec": "5b",
+  "state": "done",
+  "clip": null,
+  "said": "Remove this part. ",
+  "reply": "Removed."
+ },
+ {
+  "id": "v1-5-13",
+  "at": 921.0,
+  "sec": "5b",
+  "state": "done",
+  "clip": null,
+  "said": "Remove this part. ",
+  "reply": "Removed."
+ },
+ {
+  "id": "v1-5-14",
+  "at": 928.6,
+  "sec": "5b",
+  "state": "done",
+  "clip": null,
+  "said": "Just say that the temperature of the cloud was this many Kelvin and it was 0.00002 away from absolute zero. Nobody can reach absolute zero but nobody knows how lower can you go. ",
+  "reply": "It now says how cold in kelvin: zero point, eleven zeros, then a nine and a seven. Nobody can reach absolute zero, and nobody knows how close you can get."
+ },
+ {
+  "id": "v1-5-15",
+  "at": 933.1,
+  "sec": "5b",
+  "state": "done",
+  "clip": null,
+  "said": "remove",
+  "reply": "Removed."
+ },
+ {
+  "id": "v1-6-3",
+  "at": 962.2,
+  "sec": "6a",
+  "state": "done",
+  "clip": null,
+  "said": "remove it. Just talk about how this gold matter is like finding water or just allowing us to study dark matter. ",
+  "reply": "The shaft near Chicago is gone. It just says that cold atoms could help us find out what dark matter is."
+ },
+ {
+  "id": "v1-6-5",
+  "at": 977.5,
+  "sec": "6a",
+  "state": "voice",
+  "clip": null,
+  "said": "Make a better animation here. I think we can do a better job. Like the content but we just need better animations. And change the script a little bit also to just make it simple. ",
+  "reply": "Shorter and simpler. The picture climbs back up past everything we have seen."
+ },
+ {
+  "id": "v1-6-6",
+  "at": 992.9,
+  "sec": "6b",
+  "state": "done",
+  "clip": null,
+  "said": "Can we rewrite this? Can we say, \"On a hot day you open the freezer and want an ice cream\"? Don't say that you are standing at step number 32. Say something else, something more interesting here. Maybe something along the lines that it's just part of a small thing or it's just technological innovation or something. I don't know, think about it. ",
+  "reply": "No step number any more. For an ice cream, Tudor needed a pond, a ship and three weeks at sea. You just open a door."
+ },
+ {
+  "id": "v1-6-7",
+  "at": 1004.1,
+  "sec": "6c",
+  "state": "done",
+  "clip": 8,
+  "said": "In the end we need a better animation because we're just showing a ship here, eyes, and some atoms. We need more things here so think: what else can we show here? Take inspiration from our banner. ",
+  "reply": "The whole world of our banner comes alive, with the pelican, the train and a rocket."
+ }
+]

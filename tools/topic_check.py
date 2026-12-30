@@ -4,8 +4,8 @@
       The matrix, best story first. Every score and total is worked out afresh.
 
   python tools/topic_check.py score "The Story"
-      For a story whose card is in the JSON file (fill in its "now" yourself): counts its big videos, plays it against every
-      other story, checks its links and its number, saves what came back, prints the matrix. About 35 questions to agy, 9 minutes.
+      For a story whose card is in the JSON file (fill in its "now" yourself): counts its big videos, plays it against the
+      first 26 stories, checks its links and its number, saves what came back, prints the matrix. About 35 questions to agy, 9 minutes.
 
   python tools/topic_check.py titles "The Story" "Title one" "Title two" ...
       Which title is strongest? Each one takes the story's place in full rounds of its own.
@@ -80,6 +80,12 @@ def find(data, name):
     return next((s for s in data["stories"] if s["name"].lower() == name.lower()), None) or sys.exit(f"No card called {name}.")
 
 
+def yardstick(data, story):
+    """The first 26 stories in the file. Every story plays the same ones, so that a score still means the same when the matrix
+    grows: with eight strong new stories in the deck, one old title fell from 80% to 54%."""
+    return [s for s in data["stories"][:26] if s is not story]
+
+
 def scores(data, story):
     """1 to 5 in each column: one, plus one for every cut the result has reached."""
     return {c: 1 + sum(story["raw"][c] >= cut for cut in col["cuts"]) for c, col in data["columns"].items()}
@@ -149,7 +155,7 @@ def views(phrases):
 
 
 def score(data, story):
-    others = [s for s in data["stories"] if s is not story and "raw" in s]
+    others = yardstick(data, story)
     raw = {"now": story["now"]["score"]}
     for column, show in SHOW.items():
         mine = show(story)
@@ -173,7 +179,7 @@ def score(data, story):
 
 
 def page(data):
-    keep = ("id", "name", "state", "title", "surprise", "steps", "faults", "number", "people", "first", "now", "told", "raw")
+    keep = ("id", "name", "state", "title", "surprise", "steps", "faults", "number", "people", "first", "now", "told", "raw", "owner", "future")
     stories = [{k: s[k] for k in keep if k in s} for s in data["stories"] if "raw" in s]
     columns = {c: {"weight": col["weight"], "cuts": col["cuts"]} for c, col in data["columns"].items()}
     text = json.dumps({"columns": columns, "stories": stories}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
@@ -196,7 +202,7 @@ if __name__ == "__main__":
     elif command == "titles" and len(args) > 1:
         data = load()
         story = find(data, args[0])
-        others = [s["title"] for s in data["stories"] if s is not story and "raw" in s]
+        others = [s["title"] for s in yardstick(data, story)]
         won = {title: duels("title", [title] + others, 2)[title] for title in args[1:]}
         for title in sorted(args[1:], key=lambda t: -won[t]):
             print(f"{won[title]:5.0%}  {title}  ({len(title)} characters)")

@@ -1,0 +1,9 @@
+// p7: winter 1806: the map opens at Boston into a frozen pond; Frederic Tudor sends men with axes and saws onto the ice
+const sc = COLD.open(PART), M = sc.world(-1, B + 1), MW = S("g", null, M), mp = V4.map(MW, { center: [-70, 41.4], scale: 3600, r: [1700, 1100], k: 18, edge: 4 }), bo = mp.P([-71.06, 42.36]), G0 = sc.world(-1, B + 1), CAM = S("g", null, G0), tF = W(7, "frederic"), tM = W(7, "sent men"), tO = W(7, "out onto"); COLD.pond(CAM, { y: 600 });
+const tb = V4.tag(M, "Boston", { size: 84, point: "down" }), pin = S("circle", { r: 17, fill: C.red, stroke: "#FFFDF4", "stroke-width": 7 }, M), sn = PANELS.snow(S("g", { transform: "translate(960,0)" }, G0), 90, "bo"), men = ["iceman-axe", "iceman-saw", "iceman-cut"].map((n) => V4.pic(CAM, n, { h: 600, ax: 0.5, ay: 0.985 })), tu = V4.pic(CAM, "tudor", { h: 830, ax: 0.5, ay: 0.985 }), tt = V4.tag(G0, "Frederic Tudor", { size: 78 }); sc.date(W(7, "in the winter"), "Winter 1806");
+const X = 960 + bo[0], Y = 560 + bo[1]; V4.iris(sc, G0, tF - 0.75, 0.75, X, Y);
+sc.on((t) => {
+  sn(t); const z = 1 + 0.12 * seg(t, A, tF, E.sine); MW.setAttribute("transform", `translate(${f2(X)},${f2(Y)}) scale(${f2(z * 1000) / 1000}) translate(${f2(-bo[0])},${f2(-bo[1])})`); pin.setAttribute("cx", f2(X)); pin.setAttribute("cy", f2(Y)); const l = land(t, A + 0.55), m = land(t, tF + 0.1); tb.at(X, Y - 96, { s: l.s, o: l.o }); tu.at(330, 1062); tt.at(620, 180, { s: m.s, o: m.o });
+  men.forEach((q, i) => { const u = seg(t, tM - 0.2 + (2 - i) * 0.35, tO + 1.6 + (2 - i) * 0.2, E.sine), go = u > 0 && u < 1 ? 1 : 0, x = mix(-420 - 60 * i, 790 + i * 370, u); q.at(x, 968 - i * 14 - 9 * go * Math.abs(Math.sin(t * 6.4 + i)), { r: 1.4 * go * Math.sin(t * 6.4 + i) }); }); const c = 1 + 0.03 * seg(t, tF, B); CAM.setAttribute("transform", `translate(960,700) scale(${f2(c * 1000) / 1000}) translate(-960,-700)`);
+}, -1, B + 1);
+sc.done();

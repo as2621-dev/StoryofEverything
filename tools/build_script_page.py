@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Render an episode's script_annotated.md as a reading page for the owner's script review.
 
-  python tools/build_script_page.py episodes/ep-003-guano "White Gold" out.html [--note "..."]
+  python tools/build_script_page.py episodes/ep-003-guano "White Gold" out.html --lede "The film's question" [--note "..."] [--collection notes-v1]
 
 Narration is the main text; [VISUAL] cues sit under each paragraph (toggle); [PAUSE] lines show as marks.
-Timecodes are estimates at the section wpm (148) plus marked pauses and 0.8 s paragraph gaps.
+Under each section is a note box; notes are saved in the artifact's db (declare the capability {db: {}} after publishing).
+Timecodes are estimates: 165 words a minute, marked pauses and 0.8 s paragraph gaps (within 3% of ep-004 and ep-006).
 """
 import html
 import json
@@ -13,7 +14,10 @@ import re
 import sys
 
 ep = pathlib.Path(sys.argv[1]); title = sys.argv[2]; out = pathlib.Path(sys.argv[3])
-note = sys.argv[sys.argv.index("--note") + 1] if "--note" in sys.argv else ""
+def option(name, default=""):
+    return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
+
+note, lede, collection = option("--note"), option("--lede"), option("--collection", "notes-v1")
 src = (ep / "script_annotated.md").read_text(encoding="utf-8")
 chapters = {}
 cfg = ep / "episode.json"
@@ -22,7 +26,7 @@ if cfg.exists():
         for s in c["sections"]:
             chapters[s] = c.get("title", c["id"])
 
-WPM = 148
+WPM = 165
 sections = []
 for chunk in re.split(r"^## ", src[src.index("\n## ") + 1:], flags=re.M):
     if not chunk.strip():
@@ -67,10 +71,16 @@ for s in sections:
             t += words / WPM * 60 + 0.8
     if pending:
         body.append('<ul class="cues tail">' + "".join(f'<li>{html.escape(v)}</li>' for v in pending) + "</ul>")
-    body.append("</section>")
+    body.append(f'<label class="own" for="n-{s["id"]}">Your note on {s["id"]}<textarea id="n-{s["id"]}" data-id="{s["id"]}" rows="3"></textarea>'
+                f'<span class="said" role="status"></span></label></section>')
 
-page = f"""<title>{html.escape(title)} Script</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+page = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{html.escape(title)} Script</title>
+<meta name="claude:search" content="Script of the film “{html.escape(title)}” for review: the whole narration by chapter, with the pictures planned for each line and a note box under every section. One reading column in a book typeface.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* Layout: one reading column; narration in a book serif, visual cues as small ledger notes beneath each line. */
@@ -109,14 +119,21 @@ h2.chapter {{ font-family: var(--f-mono); font-weight: 500; font-size: .85rem; l
 .pause {{ font-family: var(--f-mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--gold);
   margin: 0 0 0 3.6rem; }}
 body.hide-cues .cues {{ display: none; }}
-@media (max-width: 480px) {{ .para {{ grid-template-columns: minmax(0, 1fr); }} .ptc {{ padding: 0; }} .cues, .cues.tail, .pause {{ grid-column: 1; margin-left: 0; }} }}
+.own {{ display: grid; gap: .35rem; margin-left: 3.6rem; font-size: .82rem; color: var(--muted); }}
+.own textarea {{ font: inherit; font-size: 1rem; line-height: 1.5; color: var(--ink); background: var(--paper); border: 1px solid var(--rule);
+  border-radius: 6px; padding: .6rem .75rem; resize: vertical; width: 100%; box-sizing: border-box; }}
+.own textarea:focus-visible {{ outline: 2px solid var(--gold); outline-offset: 1px; }}
+.said {{ min-height: 1.2em; }}
+@media (max-width: 480px) {{ .para {{ grid-template-columns: minmax(0, 1fr); }} .ptc {{ padding: 0; }} .cues, .cues.tail, .pause {{ grid-column: 1; margin-left: 0; }} .own {{ margin-left: 0; }} }}
 </style>
+</head>
+<body>
 <main>
   <div class="top">
     <span class="eyebrow">Story of Everything · {html.escape(ep.name)} · script for review</span>
     <h1>{html.escape(title)}</h1>
-    <p class="lede">What was piled on three pale rocks off Peru, and how did the treasure that helped the world's farms bankrupt the country that owned it?</p>
-    <div class="stats"><span><b>{total_words:,}</b> words</span><span>about <b>{fmt(t)}</b></span><span>estimate at {WPM} wpm with pauses</span></div>
+    {f'<p class="lede">{html.escape(lede)}</p>' if lede else ''}
+    <div class="stats"><span><b>{total_words:,}</b> words</span><span>about <b>{fmt(t)}</b></span><span>length is an estimate</span></div>
   </div>
   {f'<div class="note">{note}</div>' if note else ''}
   <label class="toggle"><input type="checkbox" id="showcues" checked> Show visual cues</label>
@@ -127,7 +144,39 @@ const cb = document.getElementById("showcues");
 try {{ if (localStorage.getItem("cues") === "0") cb.checked = false; }} catch (e) {{}}
 const apply = () => {{ document.body.classList.toggle("hide-cues", !cb.checked); try {{ localStorage.setItem("cues", cb.checked ? "1" : "0"); }} catch (e) {{}} }};
 cb.addEventListener("change", apply); apply();
+
+// notes: one document per section in the artifact's db
+const boxes = [...document.querySelectorAll("textarea[data-id]")], timer = {{}}, touched = {{}}, busy = {{}};
+const say = (b, text) => b.parentElement.querySelector(".said").textContent = text;
+const OFF = "Not saved here. Please paste your note in the chat.";
+let db = null, state = "waiting";
+async function save(b) {{
+  clearTimeout(timer[b.id]);
+  if (state !== "ready") return say(b, state === "off" ? OFF : "Waiting to save…");
+  if (busy[b.id]) return;  // the running save looks again when it is done
+  const note = b.value.trim();
+  busy[b.id] = true; say(b, "Saving…");
+  try {{ await db.collection("{collection}").doc(b.dataset.id).set({{ note, at: new Date().toISOString() }}); }}
+  catch {{ busy[b.id] = false; return say(b, OFF); }}
+  busy[b.id] = false;
+  if (b.value.trim() !== note) return save(b);
+  touched[b.id] = false; say(b, "Saved");
+}}
+for (const b of boxes) b.addEventListener("input", () => {{ touched[b.id] = true; clearTimeout(timer[b.id]); timer[b.id] = setTimeout(() => save(b), 900); }});
+const off = () => {{ if (state === "ready") return; state = "off"; boxes.filter(b => touched[b.id]).forEach(b => say(b, OFF)); }};
+(async () => {{
+  try {{ db = window.claude ? await window.claude.use("db") : null; }} catch {{ db = null; }}
+  if (!db) return off();
+  const t = setTimeout(off, 15000);
+  db.collection("{collection}").onSnapshot(snap => {{
+    clearTimeout(t);
+    for (const d of snap.docs) {{ const b = boxes.find(x => x.dataset.id === d.id); if (b && !touched[b.id] && document.activeElement !== b) b.value = d.data().note || ""; }}
+    if (state !== "ready" && !snap.metadata?.fromCache) {{ state = "ready"; boxes.filter(b => touched[b.id]).forEach(save); }}
+  }}, () => {{ clearTimeout(t); off(); }});
+}})();
 </script>
+</body>
+</html>
 """
 out.write_text(page, encoding="utf-8")
 print(f"{out}: {len(sections)} sections, {total_words} words, ~{fmt(t)}")

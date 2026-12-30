@@ -1,0 +1,4 @@
+// p15: and the island has no ice house
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), t1 = W(15, "no ice house"); GPS.sky(G0, "day"); const cl = V4.clouds(G0, [[1, 200, 190, 460, 8], [3, 1350, 240, 420, 9]]); V4.pic(G0, "island-town", { w: 2100, ax: 0.5, ay: 1 }).at(960, 850); S("path", { d: "M-200,830 Q500,800 1100,822 T2200,812 V1300 H-200 Z", fill: Kit.paperFill(st.svg, "#E3CB9C") }, G0); const h = COLD.iceHouse(G0, 460, 300, { gap: 0, wall: 26 }), pi = COLD.pile(h.in, { w: 108, h: 74, cols: 4, rows: 3, rough: true, seed: "nih" }), cr = GPS.cross(G0, 230);
+sc.on((t) => { cl(t); const l = land(t, A + 0.35, 0.5); h.at(960, 990, { s: l.s * 1.15, o: 0.62 * l.o }); pi.at(0, -8).paint(1); cr.at(960, 760, { u: seg(t, t1 - 0.05, t1 + 0.55, E.lin) }); }, -1, B + 1);
+sc.done();

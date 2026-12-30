@@ -1,0 +1,282 @@
+[
+ {
+  "name": "1-intro",
+  "part": "t0",
+  "seconds": 30.93,
+  "original": [
+   36.75,
+   67.4
+  ],
+  "lines": [
+   [
+    0.38,
+    3.85,
+    "So how did we get from that to this?",
+    "voice"
+   ],
+   [
+    4.32,
+    6.31,
+    "And what is all that cold good for?",
+    "voice"
+   ],
+   [
+    10.86,
+    16.24,
+    "Everything around you is made of tiny bits, called atoms, and they never stop moving.",
+    "voice"
+   ],
+   [
+    16.47,
+    19.484,
+    "In hot chocolate, they race around.",
+    "new"
+   ],
+   [
+    19.584,
+    22.339,
+    "In cold water, they are slower.",
+    "new"
+   ],
+   [
+    22.439,
+    26.42,
+    "In an ice cube, they only tremble in their places.",
+    "new"
+   ],
+   [
+    26.6,
+    28.088,
+    "Hot means fast.",
+    "new"
+   ],
+   [
+    28.188,
+    29.74,
+    "Cold means slow.",
+    "new"
+   ]
+  ]
+ },
+ {
+  "name": "2-staircase",
+  "part": "t8",
+  "seconds": 22.83,
+  "original": [
+   67.5,
+   78.8
+  ],
+  "lines": [
+   [
+    0.48,
+    4.53,
+    "So let's build a staircase, one step for every degree,",
+    "voice"
+   ],
+   [
+    4.76,
+    8.354,
+    "We start in a warm room, at seventy degrees.",
+    "new"
+   ],
+   [
+    8.454,
+    11.468,
+    "Thirty-eight steps down, ice melts.",
+    "new"
+   ],
+   [
+    11.568,
+    16.001,
+    "Seventy steps down, there is the freezer in your kitchen.",
+    "new"
+   ],
+   [
+    16.101,
+    21.543,
+    "And the bottom, absolute zero, is five hundred and thirty steps down.",
+    "new"
+   ]
+  ]
+ },
+ {
+  "name": "3-pond",
+  "part": "s1",
+  "seconds": 21.93,
+  "original": [
+   88.533,
+   110.463
+  ],
+  "lines": [
+   [
+    1.077,
+    3.037,
+    "Chapter one, the ice.",
+    "voice"
+   ],
+   [
+    5.597,
+    12.467,
+    "In the winter of 1806, Frederic Tudor sent men with axes and saws out onto a frozen pond near Boston.",
+    "voice"
+   ],
+   [
+    12.887,
+    16.927,
+    "The ice had to be more than a foot thick, strong enough for men and horses.",
+    "voice"
+   ],
+   [
+    17.587,
+    19.427,
+    "The men cut it into rough blocks.",
+    "voice"
+   ],
+   [
+    20.037,
+    21.93,
+    "Horses pulled the blocks to the harbor:",
+    "voice"
+   ]
+  ]
+ },
+ {
+  "name": "4-ice-house",
+  "part": "t4",
+  "seconds": 10.57,
+  "original": [
+   121.3,
+   126.05
+  ],
+  "lines": [
+   [
+    0.43,
+    1.89,
+    "His family had an ice house,",
+    "voice"
+   ],
+   [
+    1.91,
+    6.688,
+    "a small building where the winter's ice was kept until the summer.",
+    "new"
+   ],
+   [
+    6.928,
+    9.258,
+    "so as a boy, he had eaten ice cream in summer.",
+    "voice"
+   ]
+  ]
+ },
+ {
+  "name": "5-voyage",
+  "part": "t5",
+  "seconds": 19.17,
+  "original": [
+   134.95,
+   147.35
+  ],
+  "lines": [
+   [
+    0.39,
+    4.0,
+    "The ship sailed south for three weeks, to the island of Martinique.",
+    "voice"
+   ],
+   [
+    4.23,
+    10.683,
+    "Day after day, it got warmer, and the pile of ice got smaller and smaller.",
+    "new"
+   ],
+   [
+    11.113,
+    12.863,
+    "Was there anything left but water?",
+    "voice"
+   ],
+   [
+    13.593,
+    14.343,
+    "There was.",
+    "voice"
+   ],
+   [
+    14.963,
+    18.283,
+    "Part of the ice had melted, but there was plenty left to sell.",
+    "voice"
+   ]
+  ]
+ },
+ {
+  "name": "6-cutter",
+  "part": "s2",
+  "seconds": 4.57,
+  "original": [
+   203.133,
+   207.713
+  ],
+  "lines": [
+   [
+    0.957,
+    4.407,
+    "Years later, horses pulled a cutter across the ponds.",
+    "voice"
+   ]
+  ]
+ },
+ {
+  "name": "7-waiting",
+  "part": "t7",
+  "seconds": 11.07,
+  "original": [
+   243.9,
+   249.3
+  ],
+  "lines": [
+   [
+    0.43,
+    4.798,
+    "And in Tudor's day, the ice had to come from the winter.",
+    "new"
+   ],
+   [
+    4.898,
+    7.676,
+    "And nobody can order a cold winter.",
+    "new"
+   ],
+   [
+    7.776,
+    9.974,
+    "You can only wait for one.",
+    "new"
+   ]
+  ]
+ },
+ {
+  "name": "8-closing",
+  "part": "t9",
+  "seconds": 17.4,
+  "original": [
+   1004.1,
+   1020.86
+  ],
+  "lines": [
+   [
+    0.88,
+    3.42,
+    "This is Story of Everything Interesting.",
+    "voice"
+   ],
+   [
+    3.87,
+    8.56,
+    "We tell stories like this twice a week, so please follow us and subscribe for more.",
+    "voice"
+   ]
+  ]
+ }
+]

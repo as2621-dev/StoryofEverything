@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story of Everything, Episode 8: The Helicopter outline</title>
+<meta name="claude:search" content="Outline for a five-chapter explainer video on the helicopter, from a spinning toy to drones on Everest, a helicopter on Mars and one for Titan. It opens with Mount Everest drawn to scale beside a ruler; buttons send each machine up to the height it reached. Then each chapter's story, timing, uses and pictures, with a note box under each. Also known as a video treatment, beat sheet or script plan.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+/* The page climbs with the film: snow, a lamp-lit room, grass, sky, thin air, then red Mars and orange Titan. */
+:root{--bg:#f7fbfd;--ink:#10243a;--soft:#42566b;--link:#14578f;--tint:#e3f1f8;--paper:#fffdf6;--red:#d8371f;
+  --sky:#93d2ee;--f0:#e4f2f9;--f1:#fbe6ac;--f2:#cde4ab;--f3:#93d2ee;--f4:#123a63;--f5:#9f3a20;--f6:#f3ab3e;--pale:#fff7ee;
+  --cloud:#d9f0fa;--far:#7fb3d3;--rock:#5b6b89;--shade:#414f6b;--snow:#fff;--snow2:#d5e4f0;--grass:#8fb85c;--lo:#d3ecf7;--hi:#6fadd4}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1824;--ink:#e8f1f7;--soft:#a6bac9;--link:#8cc6f2;--tint:#132534;--paper:#1a2430;--red:#f05a3e;
+  --sky:#143c56;--f0:#1d3443;--f1:#3b3213;--f2:#26381b;--f3:#143c56;--f4:#0b2542;--f5:#5b2212;--f6:#6d450f;
+  --cloud:#25506b;--far:#2a5673;--rock:#66779a;--shade:#4a597a;--snow:#eaf3fa;--snow2:#b4c8da;--grass:#567a35;--lo:#9cc3d8;--hi:#4d88b0;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1824;--ink:#e8f1f7;--soft:#a6bac9;--link:#8cc6f2;--tint:#132534;--paper:#1a2430;--red:#f05a3e;
+  --sky:#143c56;--f0:#1d3443;--f1:#3b3213;--f2:#26381b;--f3:#143c56;--f4:#0b2542;--f5:#5b2212;--f6:#6d450f;
+  --cloud:#25506b;--far:#2a5673;--rock:#66779a;--shade:#4a597a;--snow:#eaf3fa;--snow2:#b4c8da;--grass:#567a35;--lo:#9cc3d8;--hi:#4d88b0;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.band,.floor{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3{font-weight:800;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(31px,4vw,50px)}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+h3{font-size:24px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:var(--link)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+.hero{background:var(--sky)}
+.hero .in{display:grid;gap:26px 52px;grid-template:"head" "pic" "need"/minmax(0,1fr)}
+.head{grid-area:head}.head p{margin:16px 0 0;font-size:19px}.head .ep{margin:0 0 10px;font-size:16px;font-weight:500}
+.need{grid-area:need;align-self:start;background:var(--paper);border-radius:12px;padding:22px 24px 12px}.need h2{font-size:24px}
+.need ol{margin:0;padding-left:1.3em;max-width:62ch}.need li{margin-bottom:10px;padding-left:4px}
+.climb{grid-area:pic;margin:0 auto;width:100%;max-width:520px}
+.climb svg{display:block;width:100%}
+.climb text{font-size:14px;fill:var(--ink)}.climb .b{font-weight:800}
+.cloud{fill:var(--cloud)}.far{fill:var(--far)}.rock{fill:var(--rock)}.shade{fill:var(--shade)}.snow{fill:var(--snow)}.snow2{fill:var(--snow2)}.grass{fill:var(--grass)}
+.ruler{fill:#fffdf6}.fill{fill:var(--red);transform-origin:0 470px;transition:transform 1.3s cubic-bezier(.45,0,.2,1)}.tick{stroke:#10243a;stroke-width:1.4}
+.top{stroke:var(--ink);stroke-width:1.6;stroke-dasharray:5 5;fill:none}.lead{stroke:var(--ink);stroke-width:1.4;fill:none}
+.body{fill:var(--c,var(--red))}.glass{fill:#dff3fb}.metal{fill:none;stroke:#10243a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#10243a;stroke-width:1.2}
+.disc{fill:#10243a;fill-opacity:.32}.dark{fill:#10243a}.wood{stroke:#7a4a24;stroke-width:3;stroke-linecap:round;fill:none}.blade{fill:var(--red)}.cream{fill:#fff3d6;stroke:#10243a;stroke-width:1}
+.box{fill:#ffb52e;stroke:#10243a;stroke-width:1.2}.skin{fill:#e3b188}.coat{fill:#2f6ea3}.plane{fill:#fffdf6;stroke:#10243a;stroke-width:1.2}.tent{fill:#ff9d2e}
+:root[data-theme=dark] .climb .metal,:root[data-theme=dark] .climb .thin{stroke:#e8f1f7}:root[data-theme=dark] .climb .disc{fill:#e8f1f7}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .climb .metal,:root:not([data-theme=light]) .climb .thin{stroke:#e8f1f7}:root:not([data-theme=light]) .climb .disc{fill:#e8f1f7}}
+#craft{transition:transform 1.3s cubic-bezier(.45,0,.2,1)}#craft>g{display:none}#craft>.on{display:inline}
+@media(prefers-reduced-motion:reduce){#craft,.fill{transition:none}}
+.pick{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:14px}
+.pick button{font:600 15px/1.2 Rubik,"Segoe UI",system-ui,sans-serif;min-height:48px;padding:6px 2px;border:2px solid var(--ink);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--ink);color:var(--sky)}
+.say{margin-top:14px;min-height:14.4em}.say .left{font-size:21px;font-weight:800;margin-bottom:8px}
+.say dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px}.say dt{font-weight:700}.say dd{margin:0}
+.climb figcaption{font-size:15px;line-height:1.45;margin-top:12px}
+@media(max-width:420px){.pick button{font-size:13px}}
+@media(min-width:940px){.hero .in{grid-template:"head pic" auto "need pic" 1fr/minmax(0,1fr) minmax(0,1fr)}.say{min-height:11em}}
+
+.three{display:grid;gap:26px 34px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));margin-top:22px}
+.three figure{margin:0}.three svg{display:block;width:100%;max-width:370px;border-radius:10px;margin-bottom:14px}
+.three h3{font-size:21px;margin-bottom:8px}.three p{font-size:16px;margin-bottom:8px}
+.three text{font-size:13px;font-weight:500;fill:#10243a}
+.lo{fill:var(--lo)}.hi{fill:var(--hi)}.air{fill:#fff;stroke:#10243a;stroke-width:1.2}.wake{stroke:#10243a;stroke-width:1.4;stroke-opacity:.55}
+.flame{fill:#f2662b}.flame2{fill:#ffd23f}.mask{fill:#fffdf6;stroke:#10243a;stroke-width:1.6}.hair{fill:#3a2618}.mouth{fill:none;stroke:#10243a;stroke-width:2;stroke-linecap:round}
+
+.floor{background:var(--fl);color:var(--fi,var(--ink))}
+.f0{--fl:var(--f0)}.f1{--fl:var(--f1)}.f2{--fl:var(--f2)}.f3{--fl:var(--f3)}.f4{--fl:var(--f4)}.f5{--fl:var(--f5)}.f6{--fl:var(--f6)}
+.f4,.f5{--fi:var(--pale)}
+.ch{display:grid;gap:14px 40px}
+.fig b{display:block;font-size:50px;font-weight:800;line-height:1}
+.fig.word b{font-size:29px;line-height:1.1}
+.fig span{display:block;margin-top:8px;font-size:15px;line-height:1.4}
+.time{margin:4px 0 8px;font-size:15px;font-variant-numeric:tabular-nums}
+.track{position:relative;height:8px;border-radius:4px;background:color-mix(in srgb,currentColor 20%,transparent);margin-bottom:16px}
+.track i{position:absolute;inset-block:0;left:calc(var(--a)/750*100%);width:calc((var(--b) - var(--a))/750*100%);border-radius:4px;background:currentColor}
+.side{align-self:start;display:grid;gap:14px;font-size:16px;line-height:1.5}.side b{display:block}.side p{margin:0}
+.side .good{background:var(--paper);color:var(--ink);border-radius:10px;padding:14px 16px}
+.own{display:block;font-size:15px;font-weight:500}
+.own textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:17px;font-weight:400;line-height:1.5;color:var(--ink);background:var(--paper);border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:8px;padding:10px 12px;resize:vertical}
+.said{display:block;min-height:1.5em;font-weight:400}
+@media(min-width:700px){.ch{grid-template-columns:196px minmax(0,1fr)}.side,.own{grid-column:2}}
+@media(min-width:1060px){.ch{grid-template-columns:200px minmax(0,1fr) 300px}.side{grid-column:3;grid-row:1/span 2}.own{grid-column:2}}
+
+.tint{background:var(--tint)}
+.cols{display:grid;gap:26px 44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:22px}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.cols h3{font-size:20px;margin-bottom:8px}.cols p{margin:0}
+.cols ul{margin:0;padding:0;list-style:none;font-size:16px}.cols li{margin-bottom:9px}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <div class="head">
+    <p class="ep">Story of Everything · Episode 8 · The Helicopter, outline 1</p>
+    <h1>Why Can’t We Just Take a Helicopter to the Top of Everest?</h1>
+    <p>One did land there, in 2005. The film uses that to tell the whole story of the helicopter: how it began, how it works, what each step is good for, and how far it can go, out to Mars and to a moon of Saturn.</p>
+    <p>Five chapters, about 12 and a half minutes, made so children can follow it. No script is written yet.</p>
+  </div>
+  <figure class="climb">
+      <svg viewBox="-8 0 408 480" role="img" aria-label="Mount Everest beside a ruler, drawn to scale. The top is at 29,032 feet, with the helicopter of 2005 on it. The highest helicopter rescue was at 25,590 feet, the normal limit for that helicopter is 23,000 feet, and airliners fly at about 35,000. The chosen machine goes up the ruler to the height it reached.">
+        <path d="M66 470V412L92 374L108 388L132 346L152 370L172 342L204 402V470ZM296 470L316 354L340 330L356 348L378 316L400 338V470Z" class="far"/>
+        <path d="M116 306a13 13 0 0 1 21-10a18 18 0 0 1 33 1a11 11 0 0 1 11 9ZM322 304a11 11 0 0 1 18-9a16 16 0 0 1 29 1a10 10 0 0 1 10 8Z" class="cloud"/>
+        <path d="M118 470L140 440L152 418L166 402L176 372L190 352L198 322L211 300L217 268L229 240L235 208L245 179.7L254 200L262 214L271 226L280 240L289 268L305 292L314 318L332 338L344 372L362 396L376 430L400 452V470Z" class="rock"/>
+        <path d="M245 179.7L254 200L262 214L271 226L280 240L289 268L305 292L314 318L332 338L344 372L362 396L376 430L400 452V470H268L276 420L262 380L268 330L252 290L257 246L246 214Z" class="shade"/>
+        <path d="M245 179.7L235 208L229 240L217 268L211 300L221 288L228 307L238 279L244 297L252 290L257 246L246 214ZM190 352L198 322L207 341L198 366ZM176 372L186 396L172 418L166 402Z" class="snow"/>
+        <path d="M245 179.7L246 214L257 246L252 290L262 270L268 287L276 262L283 276L289 268L280 240L271 226L262 214L254 200ZM305 292L314 318L304 336L298 312ZM344 372L352 384L340 404L334 384Z" class="snow2"/>
+        <path d="M-8 470H80C130 470 150 452 214 456S330 446 400 452V480H-8Z" class="grass"/>
+        <rect x="52" y="44.0" width="14" height="426" class="ruler"/><rect id="fill" transform="translate(0 235.9) scale(1 0.4981)" x="52" y="44.0" width="14" height="426" class="fill"/>
+        <path d="M52 470.0h9M52 460.0h5M52 450.0h5M52 440.0h5M52 430.0h5M52 420.0h9M52 410.0h5M52 400.0h5M52 390.0h5M52 380.0h5M52 370.0h9M52 360.0h5M52 350.0h5M52 340.0h5M52 330.0h5M52 320.0h9M52 310.0h5M52 300.0h5M52 290.0h5M52 280.0h5M52 270.0h9M52 260.0h5M52 250.0h5M52 240.0h5M52 230.0h5M52 220.0h9M52 210.0h5M52 200.0h5M52 190.0h5M52 180.0h5M52 170.0h9M52 160.0h5M52 150.0h5M52 140.0h5M52 130.0h5M52 120.0h9M52 110.0h5M52 100.0h5M52 90.0h5M52 80.0h5M52 70.0h9M52 60.0h5M52 50.0h5M52 44.0H66V470H52Z" class="tick" fill="none"/><text x="46" y="375.0" text-anchor="end">10,000</text><text x="46" y="275.0" text-anchor="end">20,000</text><text x="46" y="175.0" text-anchor="end">30,000</text><text x="46" y="75.0" text-anchor="end">40,000</text>
+        <path d="M68 179.7H222" class="top"/><text x="207" y="157" text-anchor="end">The top</text><text x="207" y="173" text-anchor="end" class="b">29,032 ft</text>
+        <text x="246" y="147" text-anchor="middle" class="b">2005</text><g transform="translate(245 179.7) scale(.75)"><path d="M-4-17L-34-21V-18L-4-11Z" class="body"/><path d="M-8-20C-4-26 10-26 16-18C20-12 18-6 12-6H-4C-10-6-11-13-8-20Z" class="body"/><path d="M4-22C10-22 15-18 16-13H4Z" class="glass"/><circle cx="-35" cy="-20" r="6.5" class="disc"/><path d="M-35-27V-13M-32-31H36" class="thin"/><ellipse cx="2" cy="-31" rx="34" ry="2.8" class="disc"/><path d="M2-24V-31M-5-6L-7 0M10-6L12 0M-13 0H18" class="metal"/></g>
+        <path d="M264 214.1H277M282 240.0H293" class="lead"/><text x="281" y="209">Highest rescue</text><text x="281" y="225" class="b">25,590 ft</text><text x="297" y="246">Normal limit</text><text x="297" y="262" class="b">23,000 ft</text>
+        <path d="M301 115L294 104H302L311 115ZM296 120C296 116 300 115 306 115H338C345 115 349 118 349 120C349 123 345 125 338 125H304C299 125 296 124 296 120ZM317 121L306 135H313L330 121Z" class="plane"/><text x="296" y="80">Airliners, about</text><text x="296" y="96" class="b">35,000 ft</text>
+        <g id="craft" transform="translate(113 257.8)"><g><path d="M-15 0v-8M-9 0v-8M-8-20L4-25" class="metal"/><path d="M-19-7L-16-24H-8L-5-7Z" class="coat"/><circle cx="-12" cy="-29" r="5.5" class="skin"/><path d="M-18-30a6 6 0 0 1 12 0z" class="dark"/><path d="M6-20V-45" class="wood"/><path d="M6-45C-2-51-18-51-24-47C-18-42-4-42 6-45C14-51 30-51 36-47C30-42 16-42 6-45Z" class="blade"/><path d="M-22-54q28-8 56 0" class="thin"/></g><g><path d="M-28-6H28M-28-12H28M-28-6V0M28-6V0M-28-12L-14-6L0-12L14-6L28-12M-22-12V-28M22-12V-28" class="wood" style="stroke-width:2"/><ellipse cx="-22" cy="-22" rx="14" ry="2.4" class="cream"/><ellipse cx="-22" cy="-29" rx="14" ry="2.4" class="cream"/><ellipse cx="22" cy="-22" rx="14" ry="2.4" class="cream"/><ellipse cx="22" cy="-29" rx="14" ry="2.4" class="cream"/><path d="M-5-9L-4-20H4L5-9Z" class="coat"/><circle cy="-24" r="4.6" class="skin"/><path d="M-5-25a5 5 0 0 1 10 0z" class="dark"/></g><g class="on"><g style="--c:#2f6ea3"><path d="M-4-17L-34-21V-18L-4-11Z" class="body"/><path d="M-8-20C-4-26 10-26 16-18C20-12 18-6 12-6H-4C-10-6-11-13-8-20Z" class="body"/><path d="M4-22C10-22 15-18 16-13H4Z" class="glass"/><circle cx="-35" cy="-20" r="6.5" class="disc"/><path d="M-35-27V-13M-32-31H36" class="thin"/><ellipse cx="2" cy="-31" rx="34" ry="2.8" class="disc"/><path d="M2-24V-31M-5-6L-7 0M10-6L12 0M-13 0H18" class="metal"/></g></g><g><g style="--c:#ffb52e"><path d="M-6-18L-34-21M-6-9L-34-18M-6-18L-13-11L-20-19L-27-15L-34-21" class="metal" style="stroke-width:1.5"/><path d="M-8-20C-4-26 10-26 16-18C20-12 18-6 12-6H-4C-10-6-11-13-8-20Z" class="body"/><path d="M2-23C10-23 15-18 16-13H2Z" class="glass"/><rect x="-17" y="-28" width="15" height="7" rx="3" class="dark"/><path d="M-17-27L-22-28.500V-20.500L-17-22Z" class="flame"/><circle cx="-35" cy="-20" r="6.500" class="disc"/><path d="M-35-27V-13M-32-32H36" class="thin"/><ellipse cx="2" cy="-32" rx="34" ry="2.8" class="disc"/><path d="M2-24V-32M-5-6L-7 0M10-6L12 0M-13 0H18" class="metal"/></g></g><g><path d="M-9-16L-25-20M9-16L25-20M-6-18L-13-24M6-18L13-24M0-11V-8" class="metal"/><ellipse cx="-13" cy="-26" rx="9" ry="1.8" class="disc"/><ellipse cx="13" cy="-26" rx="9" ry="1.8" class="disc"/><ellipse cx="-25" cy="-22" rx="12" ry="2.4" class="disc"/><ellipse cx="25" cy="-22" rx="12" ry="2.4" class="disc"/><rect x="-10" y="-19" width="20" height="8" rx="3" class="body"/><rect x="-7" y="-9" width="14" height="9" class="box"/></g></g>
+      </svg>
+    <div class="pick" role="group" aria-label="Pick a machine"><button type="button" aria-pressed="false">Toy</button><button type="button" aria-pressed="false">Hop</button><button type="button" aria-pressed="true">Small rotor</button><button type="button" aria-pressed="false">Jet engine</button><button type="button" aria-pressed="false">Drone</button></div>
+    <div class="say" aria-live="polite">
+      <p class="left" id="left">21,220 feet, almost 8,000 below the top</p>
+      <dl><dt>How</dt><dd id="how">A small rotor on the tail pushes sideways and stops the spin.</dd><dt>Good for</dt><dd id="good">Getting people out of places nobody else can reach.</dd><dt>Stops</dt><dd id="stop">The engine is heavy, and in thin air it gets weak.</dd></dl>
+    </div>
+    <figcaption>The heights are to scale, the machines are not. In the film every machine goes up this ruler and stops where it stopped in real life.</figcaption>
+  </figure>
+  <div class="need">
+    <h2>What I need from you</h2>
+    <ol>
+      <li>The story: say go, or write what to change. There is a note box under every chapter, and it saves as you type. A line in the chat is just as good.</li>
+      <li>The person we follow. Igor Sikorsky makes a small helicopter at 12, fails with two big ones, flies at 50, and is 83 when one goes far above Everest. I’d like him to hold the film together. Is he right for you?</li>
+      <li>The order at the end. You wrote the very efficient helicopter first and then the drones. I turned it round, because the drones are flying today and the efficient helicopter is still to come. It also leads straight back to Everest and on to Titan.</li>
+    </ol>
+  </div>
+</div></header>
+
+<main>
+<section class="band"><div class="in">
+  <h2>Three things up there need air</h2>
+  <p>This is the answer to the title, and the film comes back to it three times. The dots are air. At the top of Everest there is only a third as much.</p>
+  <div class="three"><figure><svg viewBox="0 0 240 150" role="img" aria-label="A helicopter at home pushes twelve dots of air down. At the top it has only four to push."><rect width="120" height="150" class="lo"/><rect x="120" width="120" height="150" class="hi"/><text x="10" y="20">at home</text><text x="130" y="20">at the top</text><g transform="translate(60 74) scale(1.05)" style="--c:#2f6ea3"><path d="M-14-12C-10-18 8-18 13-11C16-6 14-1 8-1H-8C-15-1-17-6-14-12Z" class="body"/><path d="M0-16V-23" class="metal"/><ellipse cy="-24" rx="44" ry="3.6" class="disc"/></g><g transform="translate(180 74) scale(1.05)" style="--c:#2f6ea3"><path d="M-14-12C-10-18 8-18 13-11C16-6 14-1 8-1H-8C-15-1-17-6-14-12Z" class="body"/><path d="M0-16V-23" class="metal"/><ellipse cy="-24" rx="44" ry="3.6" class="disc"/></g><path d="M21 82v9" class="wake"/><circle cx="21" cy="98" r="4.5" class="air"/><path d="M47 82v9" class="wake"/><circle cx="47" cy="98" r="4.5" class="air"/><path d="M73 82v9" class="wake"/><circle cx="73" cy="98" r="4.5" class="air"/><path d="M99 82v9" class="wake"/><circle cx="99" cy="98" r="4.5" class="air"/><path d="M21 102v9" class="wake"/><circle cx="21" cy="118" r="4.5" class="air"/><path d="M47 102v9" class="wake"/><circle cx="47" cy="118" r="4.5" class="air"/><path d="M73 102v9" class="wake"/><circle cx="73" cy="118" r="4.5" class="air"/><path d="M99 102v9" class="wake"/><circle cx="99" cy="118" r="4.5" class="air"/><path d="M21 122v9" class="wake"/><circle cx="21" cy="138" r="4.5" class="air"/><path d="M47 122v9" class="wake"/><circle cx="47" cy="138" r="4.5" class="air"/><path d="M73 122v9" class="wake"/><circle cx="73" cy="138" r="4.5" class="air"/><path d="M99 122v9" class="wake"/><circle cx="99" cy="138" r="4.5" class="air"/><path d="M150 88v9" class="wake"/><circle cx="150" cy="104" r="4.5" class="air"/><path d="M196 100v9" class="wake"/><circle cx="196" cy="116" r="4.5" class="air"/><path d="M166 118v9" class="wake"/><circle cx="166" cy="134" r="4.5" class="air"/><path d="M212 122v9" class="wake"/><circle cx="212" cy="138" r="4.5" class="air"/></svg><figcaption><h3>The blades</h3><p>They push the air down, and up there they have less of it to push.</p><p><b>What helps:</b> Blades that spin faster, as on Mars. Bigger and slower ones, as on the helicopter with pedals. Or thicker air, as on Titan.</p></figcaption></figure><figure><svg viewBox="0 0 240 150" role="img" aria-label="A big flame among twelve dots of air, and a small one among four."><rect width="120" height="150" class="lo"/><rect x="120" width="120" height="150" class="hi"/><text x="10" y="20">at home</text><text x="130" y="20">at the top</text><g transform="translate(60 118.5) scale(0.95)"><path d="M0 0C-26 0-30-26-14-42C-13-30-4-32-6-60C18-46 32-20 22-7C17-1 8 0 0 0Z" class="flame"/><path d="M0 0C-12 0-14-12-6-20C-4-14 2-16 2-28C14-18 14-2 0 0Z" class="flame2"/></g><g transform="translate(180 105.0) scale(0.5)"><path d="M0 0C-26 0-30-26-14-42C-13-30-4-32-6-60C18-46 32-20 22-7C17-1 8 0 0 0Z" class="flame"/><path d="M0 0C-12 0-14-12-6-20C-4-14 2-16 2-28C14-18 14-2 0 0Z" class="flame2"/></g><circle cx="104" cy="101" r="4.5" class="air"/><circle cx="93" cy="121" r="4.5" class="air"/><circle cx="72" cy="132" r="4.5" class="air"/><circle cx="48" cy="133" r="4.5" class="air"/><circle cx="28" cy="121" r="4.5" class="air"/><circle cx="16" cy="101" r="4.5" class="air"/><circle cx="16" cy="79" r="4.5" class="air"/><circle cx="27" cy="59" r="4.5" class="air"/><circle cx="48" cy="48" r="4.5" class="air"/><circle cx="72" cy="47" r="4.5" class="air"/><circle cx="92" cy="59" r="4.5" class="air"/><circle cx="104" cy="79" r="4.5" class="air"/><circle cx="213" cy="110" r="4.5" class="air"/><circle cx="157" cy="120" r="4.5" class="air"/><circle cx="147" cy="70" r="4.5" class="air"/><circle cx="203" cy="60" r="4.5" class="air"/></svg><figcaption><h3>The engine</h3><p>It burns fuel, and fire needs air. In thin air it gets weak.</p><p><b>What helps:</b> First a light jet engine that is strong enough anyway. Then electric motors, which need no air.</p></figcaption></figure><figure><svg viewBox="0 0 240 150" role="img" aria-label="A child smiles among twelve dots of air. At the top, with four dots, the child wears a mask."><rect width="120" height="150" class="lo"/><rect x="120" width="120" height="150" class="hi"/><text x="10" y="20">at home</text><text x="130" y="20">at the top</text><path d="M37 92C33 62 87 62 83 92Z" class="hair"/><circle cx="60" cy="94" r="21" class="skin"/><path d="M39 90C44 72 76 72 81 90C68 82 52 82 39 90Z" class="hair"/><circle cx="52" cy="93" r="2.4" class="dark"/><circle cx="68" cy="93" r="2.4" class="dark"/><path d="M54 103q6 5 12 0" class="mouth"/><path d="M157 92C153 62 207 62 203 92Z" class="hair"/><circle cx="180" cy="94" r="21" class="skin"/><path d="M159 90C164 72 196 72 201 90C188 82 172 82 159 90Z" class="hair"/><circle cx="172" cy="93" r="2.4" class="dark"/><circle cx="188" cy="93" r="2.4" class="dark"/><path d="M167 99C172 95 188 95 193 99C193 110 188 115 180 115S167 110 167 99Z" class="mask"/><path d="M193 104C206 108 204 124 218 150" class="metal" style="stroke:#10243a"/><circle cx="104" cy="101" r="4.5" class="air"/><circle cx="93" cy="120" r="4.5" class="air"/><circle cx="72" cy="131" r="4.5" class="air"/><circle cx="48" cy="131" r="4.5" class="air"/><circle cx="28" cy="120" r="4.5" class="air"/><circle cx="16" cy="101" r="4.5" class="air"/><circle cx="16" cy="79" r="4.5" class="air"/><circle cx="27" cy="60" r="4.5" class="air"/><circle cx="48" cy="49" r="4.5" class="air"/><circle cx="72" cy="49" r="4.5" class="air"/><circle cx="92" cy="60" r="4.5" class="air"/><circle cx="104" cy="79" r="4.5" class="air"/><circle cx="146" cy="62" r="4.5" class="air"/><circle cx="214" cy="60" r="4.5" class="air"/><circle cx="140" cy="118" r="4.5" class="air"/><circle cx="216" cy="100" r="4.5" class="air"/></svg><figcaption><h3>You</h3><p>Without a mask you couldn’t think straight any more after about two minutes.</p><p><b>What helps:</b> A mask, weeks of getting used to it, or a drone with nobody on board.</p></figcaption></figure></div>
+</div></section>
+
+  <section class="floor f0" id="opening"><div class="in ch">
+    <div class="fig"><b>29,032</b><span>feet. The top of Everest</span></div>
+    <div class="txt"><h3>Opening: the top</h3><p class="time">0:00 to 1:10</p><div class="track" style="--a:0;--b:70"><i></i></div>
+      <p>14 May 2005. A helicopter comes down on the very top of Mount Everest. It is 31 degrees below zero, much colder than your freezer. The pilot, Didier Delsalle, wears an oxygen mask, and his windows are open, because his breath would freeze on the glass. The wind is strong enough to throw him off the mountain, so he can’t just park. He pushes the helicopter against the snow and holds it there. After 3 minutes and 50 seconds he leaves. “It was very easy to take off,” he says later.</p><p>Back on the ground, his computer shows no recording of the flight. So the next day he goes up and does it again.</p><p>Climbers need weeks to get up there. So why can’t we just take a helicopter?</p><p>An airplane has to rush forward, because its wings only carry it when air rushes over them. A helicopter moves only the wings. They go round and round, so it can stand still in the air. To find the answer, we go up in five steps: the toy, the hop, the small rotor, the jet engine, the drone.</p>
+    </div>
+    <div class="side"><div><b>On screen</b><p>The helicopter on the white tip, blades turning. Then a ruler beside the mountain, with five empty places on it.</p></div></div>
+    <label class="own" for="n-opening">Your note on the opening<textarea id="n-opening" data-id="opening" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+  <section class="floor f1" id="toy"><div class="in ch">
+    <div class="fig word"><b>As high as a house</b><span>China, about 1,700 years ago</span></div>
+    <div class="txt"><h3>1. The toy</h3><p class="time">1:10 to 2:40</p><div class="track" style="--a:70;--b:160"><i></i></div>
+      <p>A child spins a stick with blades on top between the hands and lets go. Up it goes. A Chinese book from about 1,700 years ago seems to describe a toy like this.</p><p>Stand under a ceiling fan and you feel the air come down. The blades push the air down, and the air pushes the blades up. The fan is heavy and turns slowly, so it stays where it is. The toy is light and turns fast, so it flies.</p><p>Centuries later the toy turns up in Europe, and then in America. In 1878 a father in Iowa brings one home, with a rubber band to spin it. His two boys play with it until it breaks, and then they build their own. The boys are Wilbur and Orville Wright. Later they say that this is where their interest in flying began.</p><p>And in Kyiv a mother tells her son Igor about Leonardo da Vinci, who drew a flying screw 400 years before and never built it. By the time Igor Sikorsky is 12, he has made a small helicopter that flies with a rubber band. He is the one we follow. We meet him again at 20, at 50 and at 83.</p><p>But a toy can’t lift a person.</p>
+    </div>
+    <div class="side"><div class="good"><b>What it gave us</b><p>The spinning wing. It still lifts every helicopter and every drone. And it got two boys started who later built the first airplane.</p></div><div><b>It leaves you asking</b><p>What if you build a big one, with an engine?</p></div><div><b>On screen</b><p>The toy flies from hand to hand, from China to Iowa to Kyiv. Igor catches it.</p></div></div>
+    <label class="own" for="n-toy">Your note on the toy<textarea id="n-toy" data-id="toy" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+  <section class="floor f2" id="hop"><div class="in ch">
+    <div class="fig"><b>2</b><span>feet. France, 1907</span></div>
+    <div class="txt"><h3>2. The hop</h3><p class="time">2:40 to 4:05</p><div class="track" style="--a:160;--b:245"><i></i></div>
+      <p>France, 1907. An engine roars, and a machine lifts itself and a man two feet off the ground. Nobody can steer it, so four men hold it steady.</p><p>Kyiv, 1909. Igor is 20, and he has built a real helicopter. The engine runs, the blades turn, and it stays on the ground. It can lift 357 pounds, and it weighs 457. That is 100 pounds too much, as much as a very big dog. The next year he builds another one. It can lift itself, but not Igor. So he gives up, builds airplanes and gets famous for them. Then revolution and war drive him from his home, and in 1919 he starts again in New York.</p><p>There is one more problem, and you can see it on a swivel chair. Somebody lifts their feet and swings their arms to the left, and the chair turns to the right. A helicopter does the same: the blades go one way, and the body wants to go the other way. So it is too heavy, nobody can steer it, and it wants to spin.</p>
+    </div>
+    <div class="side"><div class="good"><b>What it gave us</b><p>For the first time, an engine lifts a person straight up.</p></div><div><b>It leaves you asking</b><p>How do you stop the spin?</p></div><div><b>On screen</b><p>The man goes up the ruler and stops at two feet. Then Igor on his chair, turning slowly.</p></div></div>
+    <label class="own" for="n-hop">Your note on the hop<textarea id="n-hop" data-id="hop" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+  <section class="floor f3" id="rotor"><div class="in ch">
+    <div class="fig"><b>21,220</b><span>feet, in 1949. Almost 8,000 below the top</span></div>
+    <div class="txt"><h3>3. The small rotor on the tail</h3><p class="time">4:05 to 6:25</p><div class="track" style="--a:245;--b:385"><i></i></div>
+      <p>Connecticut, 14 September 1939. Others have stopped the spin with two big rotors that turn opposite ways. Igor does it with one big rotor over his head and a small one on the tail that pushes sideways. He is 50 now. This is his third helicopter, and it is tied to the ground with cables, just in case. He gives it power, and it lifts off.</p><p>It takes him two more years until he can steer it well. The spinning blades lean a little, and the helicopter goes that way: forward, backward or sideways. Most helicopters still work like this.</p><p>November 1945. A storm is breaking a barge apart on a reef, a mile from the beach. Two men are on it, and no boat can get to them. The police call Igor’s factory, which is close by. His pilot, Jimmy Viner, flies out, but there is no place to land. So he flies back and takes a helicopter with something new on it: a winch with a line. He holds it still in the storm, and the first man comes up. With the second man the winch jams, and he hangs 30 feet below the helicopter. Viner flies him to the beach like that. Both men are safe. Nobody had ever been rescued on a line like this before.</p><p>In 1949 one of Igor’s helicopters climbs to 21,220 feet. The higher you go, the thinner the air is. An engine burns fuel, and fire needs air, so up there the engine gets weak. The top of Everest is still almost 8,000 feet higher.</p>
+    </div>
+    <div class="side"><div class="good"><b>What it gave us</b><p>A way to get people out of places nobody else can reach: ships in a storm, roofs in a flood, roads after a crash.</p></div><div><b>It leaves you asking</b><p>Which engine is still strong enough up there?</p></div><div><b>On screen</b><p>The storm, the barge, the man on the line. Then the ruler, and the gap that is left to the top.</p></div></div>
+    <label class="own" for="n-rotor">Your note on the small rotor<textarea id="n-rotor" data-id="rotor" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+  <section class="floor f4" id="jet"><div class="in ch">
+    <div class="fig"><b>40,820</b><span>feet, in 1972. Far above the top</span></div>
+    <div class="txt"><h3>4. The jet engine</h3><p class="time">6:25 to 8:50</p><div class="track" style="--a:385;--b:530"><i></i></div>
+      <p>July 1956, Mont Blanc, the highest mountain in the Alps. Bad weather has trapped five climbers in a hut at 14,300 feet. Guides are climbing up to them, but one of the five can’t go any further. Jean Boulet takes off in a new French helicopter with a small jet engine. The jet doesn’t push it forward, it turns the blades. Thin air makes this engine weaker too, but it is so light and strong that enough is left. The wind throws him back. He tries again and lands beside the hut, and a few minutes later the climber is safe in the valley.</p><p>1972. Jean Boulet again. He has taken everything out of his helicopter that he doesn’t need, and he climbs to 40,820 feet, as high as the airplanes that take you on vacation. It is still the official record. Then his engine goes out in the cold. You would think it drops like a stone. But a pilot can set the blades almost flat, and then the air that rushes up from below keeps them turning, like a maple seed. That slows the fall. His window is full of ice, so he uses the bright spot of the Sun to tell which way is up. He lands safely. In Connecticut, Igor Sikorsky is 83 that summer. He has lived to see a helicopter fly far above the highest mountain on Earth.</p><p>Then why can’t we just take one? At the top of Everest there is only a third of our air, and three things need air: the blades, the engine and you. The blades have less of it to push. The engine gets weak. And without a mask you couldn’t think straight any more after about two minutes. Climbers take weeks, so that their bodies get used to it.</p><p>Then there is the wind. On one side of the top it lifts a helicopter up. On the other side it pushes it down, harder than full power can push up.</p><p>So the helicopter of 2005 is only allowed up to 23,000 feet. Rescue pilots have gone a little higher to get an injured climber, but never to the top. The pilot of 2005 was testing how much more it can do. He took out the seats, went on a diet and wore a mask. A helicopter also costs a fortune, and up there the pilot risks his life.</p>
+    </div>
+    <div class="side"><div class="good"><b>What it gave us</b><p>Rescue in the mountains, water on forest fires, and help for villages without a road.</p></div><div><b>It leaves you asking</b><p>What if the engine needed no air, and nobody had to be in it?</p></div><div><b>On screen</b><p>The hut in the storm, and the helicopter that comes back a second time. Then the ruler, and for the first time in the film a machine is above the mountain. When the engine goes out, the sound goes too, and only the wind is left. Then three things light up one after another: blades, engine, you.</p></div></div>
+    <label class="own" for="n-jet">Your note on the jet engine<textarea id="n-jet" data-id="jet" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+  <section class="floor f5" id="drone"><div class="in ch">
+    <div class="fig"><b>30,300</b><span>feet, in 2022, starting from the top</span></div>
+    <div class="txt"><h3>5. The drone</h3><p class="time">8:50 to 10:45</p><div class="track" style="--a:530;--b:645"><i></i></div>
+      <p>Everest, spring 2026. Drones fly over one of the most dangerous parts of the way up, a field of ice blocks that moves. They take oxygen up and trash down. Before that, guides carried all of it through the ice on their backs, six or seven hours for one trip. The drone needs about ten minutes. Lakpa Ringi Sherpa is 22 and works there as a guide. Other years he carried loads through the ice eight to ten times. This spring it was four. “Every time we carried loads through the icefall, we prayed,” he says. “Now the drone does most of that work.”</p><p>A drone has four small rotors or more. The ones next to each other turn opposite ways, so it doesn’t spin and needs no tail. A small computer makes each one faster or slower, many times a second, and that keeps it level. Its electric motors need no air, and nobody is on board who has to breathe. Of the three things that need air, only the blades are left. In 2022 a film crew carried a small drone to the top of Everest and let it go, and it flew 1,200 feet higher.</p><p>And a helicopter without a pilot flew on Mars. The air there is about a hundred times thinner than ours, so its blades have to spin very fast, 40 times every second. It weighs four pounds. It was built for 5 flights and made 72, and it looked for a safe way for the robot car that had brought it there.</p><p>What holds them all back is the battery. It is heavy and soon empty.</p>
+    </div>
+    <div class="side"><div class="good"><b>What it gave us</b><p>Lost people are found: in July 2026 a drone in Florida found a man lost in the woods at night, by the warmth of his body, and he waved at it. Hospital samples fly over the traffic to the lab. And Everest gets cleaner: in one spring, drones brought down as much trash as two cars weigh.</p></div><div><b>It leaves you asking</b><p>What if flying took much less power?</p></div><div><b>On screen</b><p>Drones over the blue ice. Then the same picture in red: the little helicopter on Mars.</p></div></div>
+    <label class="own" for="n-drone">Your note on the drone<textarea id="n-drone" data-id="drone" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+  <section class="floor f6" id="end"><div class="in ch">
+    <div class="fig word"><b>What comes next</b><span>Back to Everest, then out to a moon of Saturn</span></div>
+    <div class="txt"><h3>End: a child on Titan</h3><p class="time">10:45 to 12:30</p><div class="track" style="--a:645;--b:750"><i></i></div>
+      <p>Put on swim fins, and with slow kicks you move a lot of water. You get further with the same legs. Big, slow blades do that with air. In 2013 a team from Canada tries out a helicopter with pedals. One of its engineers, who is also a very fast cyclist, sits under four giant rotors that together reach across half a football field. He pedals, and he goes up, 11 feet high, for a little over a minute, with nothing but his legs. The prize for it was named after Igor Sikorsky, and nobody had won it for 33 years.</p><p>What if helicopters got that good at it? Then a battery would go a long way. Electric flying taxis are already being tested. One day one like that may take you to the top of Everest. Its motors won’t need air, and its blades will be big enough. Only you will still need a mask.</p><p>The easiest place to fly that we know of is Titan, a moon of Saturn. The air there is four times thicker than ours, and if you weigh 70 pounds here, you would weigh 10 there. Some people have worked out that with big wings on your arms you could fly there yourself. In 2034 Dragonfly is to land there, a helicopter as big as a small car.</p><p>The last picture: a child in a space suit on Titan spins the stick with the blades from the first chapter between the hands and lets go. It goes up, and up, and up.</p>
+    </div>
+    <div class="side"><div><b>On screen</b><p>The pedal helicopter, slow and huge. The white tip from the opening again, with a big quiet helicopter and a child with a mask at its window. Then the orange sky of Titan and the toy. Last, the logo card.</p></div></div>
+    <label class="own" for="n-end">Your note on the end<textarea id="n-end" data-id="end" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+</main>
+
+<section class="band tint"><div class="in">
+  <h2>What I decided, and why</h2>
+  <div class="cols two">
+    <div><h3>I told you something wrong in the chat</h3><p>I wrote that the helicopter of 2005 only just made it, and that this is why we can’t take one. The pilot says the opposite: taking off again was “very easy”. The real reasons are the thin air, the wind and the rules, and the film now says so.</p></div>
+    <div><h3>Igor was not the first</h3><p>A German helicopter with two big rotors flew three years before his. So the film never calls his the first. It says that most helicopters are still built like his, and that is true.</p></div>
+    <div><h3>What makes it right for children</h3><p>Everybody in it gets home: both men from the barge, the climber on Mont Blanc, and the pilot whose engine goes out. The film says the ice on Everest is dangerous and shows no accident. Helicopters in wars are left out. On the swivel chair, Igor stays seated and turns slowly.</p></div>
+    <div><h3>What we can’t be sure of</h3><p>The old Chinese book only seems to mean this toy, so the film says “seems to”. Another pilot says that he flew even higher than Jean Boulet, in 2002, but the record office doesn’t count it, so the film says “official record”. Flying on Titan with wings on your arms comes from a book and a student paper, not from NASA. And the last picture is an idea: nothing has flown on Titan yet.</p></div>
+    <div><h3>Igor’s home town</h3><p>He was born in Kyiv, which is in Ukraine today and belonged to Russia then. The film says Kyiv and leaves it at that.</p></div>
+    <div><h3>Left out</h3><p>How many lives helicopters have saved, because nobody has counted. That the storm of 1945 was on Thanksgiving Day: Igor’s company says so, but that year the day was a week earlier. The three helicopters NASA wants to send to Mars in 2028. And more about flying taxis: the first ones began to fly in Dubai this month, still without paying passengers, so I check that again before the script.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Where the facts come from</h2>
+  <p>A script looked for 94 facts and quotes on these pages and found every one, on 28 December 2026. How a fan, a maple seed and a drone work is common knowledge, and the comparisons with a dog, two cars and half a football field are my own sums.</p>
+  <div class="cols"><div><h3>The top of Everest</h3><ul><li><a href="https://verticalmag.com/features/landing-everest-didier-delsalle-recalls-record-flight/">Vertical magazine: the pilot tells it himself</a></li><li><a href="https://en.wikipedia.org/wiki/Didier_Delsalle">Wikipedia: Didier Delsalle</a></li></ul></div><div><h3>The toy</h3><ul><li><a href="https://en.wikipedia.org/wiki/Bamboo-copter">Wikipedia: the toy from China</a></li><li><a href="https://en.wikipedia.org/wiki/Wright_brothers">Wikipedia: the Wright brothers</a></li><li><a href="https://en.wikipedia.org/wiki/Igor_Sikorsky">Wikipedia: Igor Sikorsky</a></li></ul></div><div><h3>The hop</h3><ul><li><a href="https://en.wikipedia.org/wiki/Breguet-Richet_Gyroplane">Wikipedia: France, 1907</a></li><li><a href="https://en.wikipedia.org/wiki/Igor_Sikorsky">Wikipedia: Igor’s first two</a></li></ul></div><div><h3>The small rotor</h3><ul><li><a href="https://en.wikipedia.org/wiki/Vought-Sikorsky_VS-300">Wikipedia: Igor’s third helicopter</a></li><li><a href="https://en.wikipedia.org/wiki/Focke-Wulf_Fw_61">Wikipedia: the German one, 1936</a></li><li><a href="https://www.thisdayinaviation.com/29-november-1945/">This Day in Aviation: the barge</a></li><li><a href="https://lockheedmartin.com/en-us/news/features/2026/the-rescue-that-changed-search-and-rescue-forever.html">Lockheed Martin: the storm</a></li><li><a href="https://www.presidency.ucsb.edu/documents/proclamation-2673-thanksgiving-day-1945">The President: Thanksgiving in 1945</a></li><li><a href="https://en.wikipedia.org/wiki/Sikorsky_S-52">Wikipedia: 21,220 feet</a></li><li><a href="https://cia.fai.org/record/2181">The record office: 21 May 1949</a></li></ul></div><div><h3>The jet engine</h3><ul><li><a href="https://www.helico-fascination.com/videos/breve/evacuation-en-alouette-ii-a-l-observatoire-vallot-le-3-juillet-1956">Helico-Fascination: Mont Blanc, 1956 (in French)</a></li><li><a href="https://www.thisdayinaviation.com/21-june-1972/">This Day in Aviation: 40,820 feet</a></li><li><a href="https://historynet.com/helicopter-altitude-records/">HistoryNet: ice on the window</a></li><li><a href="https://www.avbuyer.com/articles/ga-buyer-europe/the-highest-ever-flight-in-a-helicopter-42-500ft-113278">AvBuyer: the flight of 2002</a></li><li><a href="https://en.wikipedia.org/wiki/Mount_Everest">Wikipedia: a third of the air</a></li><li><a href="https://en.wikipedia.org/wiki/Time_of_useful_consciousness">Wikipedia: how long you can think straight</a></li><li><a href="https://verticalmag.com/press-releases/maurizio-folini-named-pilot-of-highest-helicopter-rescue-on/">Vertical magazine: the highest rescue</a></li></ul></div><div><h3>The drone</h3><ul><li><a href="https://kathmandupost.com/money/2026/06/04/on-everest-drones-are-saving-lives-not-stealing-jobs">Kathmandu Post: the drones on Everest</a></li><li><a href="https://petapixel.com/2022/08/23/film-crew-launches-a-dji-mavic-3-off-the-summit-of-everest">PetaPixel: from the top, 2022</a></li><li><a href="https://en.wikipedia.org/wiki/Ingenuity_(helicopter)">Wikipedia: the helicopter on Mars</a></li><li><a href="https://dronexl.co/2026/07/05/skydio-x10-drone-lost-man-at-3-am-florida/">DroneXL: the man in the woods</a></li><li><a href="https://www.upi.com/Top_News/US/2019/04/24/NC-hospital-delivering-blood-with-drones-in-pioneering-medical-program/9951555887212/">UPI: hospital samples by drone</a></li></ul></div><div><h3>What comes next</h3><ul><li><a href="https://en.wikipedia.org/wiki/AeroVelo_Atlas">Wikipedia: the helicopter with pedals</a></li><li><a href="https://utoronto.ca/news/u-t-engineering-grads-make-aeronautical-history">University of Toronto: the engineer who pedalled</a></li><li><a href="https://en.wikipedia.org/wiki/Igor_I._Sikorsky_Human_Powered_Helicopter_Competition">Wikipedia: the prize</a></li><li><a href="https://www.ainonline.com/aviation-news/futureflight/2026-12-14/joby-flies-first-evtol-route-between-dubai-vertiports">AIN: flying taxi in Dubai</a></li><li><a href="https://en.wikipedia.org/wiki/Dragonfly_(Titan_space_probe)">Wikipedia: Dragonfly</a></li><li><a href="https://www.planetary.org/articles/what-would-it-be-like-to-stand-on-the-surface-of-titan">Planetary Society: wings on your arms</a></li><li><a href="https://journals.le.ac.uk/index.php/pst/article/view/997">Students in Leicester: the sums for the wings</a></li></ul></div></div>
+</div></section>
+
+<script>
+{
+  const $ = i => document.getElementById(i), steps = [{"n": "Toy", "feet": 0, "left": "About as high as a house", "how": "The blades push the air down, and the air pushes them up.", "good": "The spinning wing, and two boys who later built the first airplane.", "stop": "It can’t lift a person.", "x": 113, "y": 470.0, "part": 0.0014}, {"n": "Hop", "feet": 2, "left": "2 feet", "how": "An engine turns big blades.", "good": "For the first time, an engine lifts a person straight up.", "stop": "It is too heavy, nobody can steer it, and it wants to spin.", "x": 113, "y": 467.0, "part": 0.0014}, {"n": "Small rotor", "feet": 21220, "left": "21,220 feet, almost 8,000 below the top", "how": "A small rotor on the tail pushes sideways and stops the spin.", "good": "Getting people out of places nobody else can reach.", "stop": "The engine is heavy, and in thin air it gets weak.", "x": 113, "y": 257.8, "part": 0.4981}, {"n": "Jet engine", "feet": 40820, "left": "40,820 feet, as high as airliners fly", "how": "A small jet engine turns the blades. It is light and strong.", "good": "Rescue in the mountains, and water on forest fires.", "stop": "It costs a fortune, and up there the pilot risks his life.", "x": 113, "y": 61.8, "part": 0.9582}, {"n": "Drone", "feet": 30289, "left": "30,300 feet, starting from the top", "how": "Its electric motors need no air, and nobody is on board.", "good": "Lost people are found, and Everest gets cleaner.", "stop": "The battery is heavy and soon empty.", "x": 113, "y": 167.1, "part": 0.711}], pick = [...document.querySelectorAll(".pick button")], crafts = [...$("craft").children];
+  const show = i => {
+    pick.forEach((o, n) => o.setAttribute("aria-pressed", n === i));
+    crafts.forEach((g, n) => g.classList.toggle("on", n === i));
+    $("craft").style.transform = `translate(${steps[i].x}px,${steps[i].y}px)`;
+    $("fill").style.transform = `scaleY(${steps[i].part})`;
+    for (const k of ["left", "how", "good", "stop"]) $(k).textContent = steps[i][k];
+  };
+  pick.forEach((b, i) => b.addEventListener("click", () => show(i)));
+  $("craft").removeAttribute("transform"); $("fill").removeAttribute("transform");
+  show(2);
+}
+
+// notes: one document per chapter in the artifact's db
+const boxes = [...document.querySelectorAll("textarea[data-id]")], timer = {}, touched = {}, busy = {};
+const say = (b, text) => b.parentElement.querySelector(".said").textContent = text;
+const OFF = "Not saved here. Please paste your note in the chat.";
+let db = null, state = "waiting";
+async function save(b) {
+  clearTimeout(timer[b.id]);
+  if (state !== "ready") return say(b, state === "off" ? OFF : "Waiting to save…");
+  if (busy[b.id]) return;  // the running save looks again when it is done
+  const note = b.value.trim();
+  busy[b.id] = true; say(b, "Saving…");
+  try { await db.collection("outline-v1").doc(b.dataset.id).set({ note, at: new Date().toISOString() }); }
+  catch { busy[b.id] = false; return say(b, OFF); }
+  busy[b.id] = false;
+  if (b.value.trim() !== note) return save(b);
+  touched[b.id] = false; say(b, "Saved");
+}
+for (const b of boxes) b.addEventListener("input", () => { touched[b.id] = true; clearTimeout(timer[b.id]); timer[b.id] = setTimeout(() => save(b), 900); });
+const off = () => { if (state === "ready") return; state = "off"; boxes.filter(b => touched[b.id]).forEach(b => say(b, OFF)); };
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) return off();
+  const t = setTimeout(off, 15000);
+  db.collection("outline-v1").onSnapshot(snap => {
+    clearTimeout(t);
+    for (const d of snap.docs) { const b = boxes.find(x => x.dataset.id === d.id); if (b && !touched[b.id] && document.activeElement !== b) b.value = d.data().note || ""; }
+    if (state !== "ready" && !snap.metadata?.fromCache) { state = "ready"; boxes.filter(b => touched[b.id]).forEach(save); }
+  }, () => { clearTimeout(t); off(); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Cold outline</title>
+<meta name="claude:search" content="Outline for a five-chapter explainer video on how people made things colder and colder, from pond ice and the fridge to liquid air, liquid helium and the Bose-Einstein condensate. It opens with a staircase drawn to scale, one step per degree, then lists each chapter's story, timing, uses and pictures, with a note box under each. Also known as a video treatment, beat sheet or script plan.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+/* The page goes down the same staircase as the film: a summer day on top, every chapter one floor colder and darker. */
+:root{--bg:#f6fafb;--ink:#13242e;--soft:#43576a;--link:#14578f;--line:#c9d8df;--tint:#e4eff4;
+  --sun:#ffd45e;--sunink:#1b2733;--paper:#fffdf4;
+  --f0:#ffebb0;--f1:#e9f5f9;--f2:#c8e5ef;--f3:#9ed0e5;--f4:#1d5a8b;--f5:#0f2f55;--f6:#081a30;--dark:#f1f8fb;
+  --s2:#eaf6fa;--s3:#a9d5e8;--s4:#2f75a8;--s5:#0b2340;--warm:#d8431f;--cold:#1d5f93;--beam:#b87400;--pale:#dcebf2}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1820;--ink:#e6f0f4;--soft:#a5bac6;--link:#8cc6f2;--line:#2b414f;--tint:#142630;
+  --sun:#443711;--sunink:#fff2cb;--paper:#1a1f1e;--f0:#352d15;--f1:#24414d;--f2:#1c394a;--f3:#17334a;--f4:#133453;--f5:#0d2440;--f6:#071424;
+  --warm:#ff7a55;--cold:#6db3e6;--beam:#ffd45e;--pale:#23394a;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0e1820;--ink:#e6f0f4;--soft:#a5bac6;--link:#8cc6f2;--line:#2b414f;--tint:#142630;
+  --sun:#443711;--sunink:#fff2cb;--paper:#1a1f1e;--f0:#352d15;--f1:#24414d;--f2:#1c394a;--f3:#17334a;--f4:#133453;--f5:#0d2440;--f6:#071424;
+  --warm:#ff7a55;--cold:#6db3e6;--beam:#ffd45e;--pale:#23394a;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.band,.floor{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3{font-weight:800;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(31px,4vw,48px)}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+h3{font-size:24px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:var(--link)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+.hero{background:var(--sun);color:var(--sunink)}
+.hero .in{display:grid;gap:26px 52px;grid-template:"head" "pic" "need"/minmax(0,1fr)}
+.head{grid-area:head}.head p{margin:16px 0 0;font-size:19px}
+.need{grid-area:need;align-self:start;background:var(--paper);border-radius:12px;padding:22px 24px 12px}.need h2{font-size:24px}
+.need ol{margin:0;padding-left:1.3em;max-width:62ch}.need li{margin-bottom:10px;padding-left:4px}
+.shaft{grid-area:pic;margin:0 auto;width:100%;max-width:470px}
+.shaft svg{display:block;width:100%}
+.shaft text{font-size:14px;fill:var(--sunink)}.shaft .b{font-weight:800}.shaft text.iw{fill:#f1f8fb}.shaft text.on{fill:#ffd45e}
+.ln{stroke:var(--sunink);fill:none;stroke-width:1.5}.thick{stroke-width:2.5}.st{fill:none;stroke:#13242e;stroke-width:1.4;stroke-opacity:.6}.st.pale{stroke:#fff;stroke-opacity:.55}
+.s2{fill:var(--s2)}.s3{fill:var(--s3)}.s4{fill:var(--s4)}.s5{fill:var(--s5)}.zoom{fill:var(--sunink);fill-opacity:.16}
+.sun{fill:#fff8df}.dot{fill:#ffd45e}
+.glow{fill:#fff3b0;fill-opacity:.7}.leg,.arm{stroke:#13242e;stroke-width:2.5;fill:none}.coat{fill:#d8431f}.face{fill:#9c6644}.hat{fill:#13242e}.lamp{fill:#ffd45e;stroke:#13242e;stroke-width:1.5}
+#kid{transition:transform .9s cubic-bezier(.5,0,.3,1)}
+@media(prefers-reduced-motion:reduce){#kid{transition:none}}
+.pick{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:14px}
+.pick button{font:600 15px/1.2 Rubik,"Segoe UI",system-ui,sans-serif;min-height:44px;padding:8px 2px;border:2px solid var(--sunink);border-radius:8px;background:transparent;color:var(--sunink);cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--sunink);color:var(--sun)}
+.say{margin-top:14px;min-height:14.4em}.say .left{font-size:21px;font-weight:800;margin-bottom:8px}
+.say dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px}.say dt{font-weight:700}.say dd{margin:0}
+.shaft figcaption{font-size:15px;line-height:1.45;margin-top:12px}
+@media(min-width:940px){.hero .in{grid-template:"head pic" auto "need pic" 1fr/minmax(0,1fr) minmax(0,1fr)}.say{min-height:11em}}
+
+.tricks{display:grid;gap:26px 34px;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));margin-top:22px}
+.tricks figure{margin:0}.tricks svg{display:block;width:100%;max-width:300px;background:var(--tint);border-radius:10px;margin-bottom:14px}
+.tricks h3{font-size:19px;margin-bottom:8px}.tricks p{font-size:16px;margin-bottom:8px}.tricks .back{font-size:15px;color:var(--soft)}
+.tricks text{font-size:13px;fill:#13242e;font-weight:500}
+.warm{fill:var(--warm)}.cold{fill:var(--cold)}.water{fill:var(--s3)}.tail{stroke:var(--warm);stroke-width:2;stroke-opacity:.55;fill:none}
+.wall,.arrow{stroke:var(--ink);stroke-width:2.5;fill:none}.hx .wall,.hx .arrow{stroke:#13242e}.beam{stroke:var(--beam);stroke-width:4;fill:none}
+.h1{fill:#f3a27f}.h2{fill:#f0dcc0}.h3{fill:#9ccbe2}.h4{fill:#62a9d1}
+
+.floor{background:var(--fl);color:var(--fi,var(--ink))}
+.f0{--fl:var(--f0)}.f1{--fl:var(--f1)}.f2{--fl:var(--f2)}.f3{--fl:var(--f3)}.f4{--fl:var(--f4)}.f5{--fl:var(--f5)}.f6{--fl:var(--f6)}
+.f4,.f5,.f6{--fi:var(--dark)}
+.ch{display:grid;gap:14px 40px}
+.fig b{display:block;font-size:56px;font-weight:800;line-height:1}
+.fig.word b{font-size:29px;line-height:1.1}.fig.long b{font-size:22px;line-height:1.1}
+.fig span{display:block;margin-top:8px;font-size:15px;line-height:1.4}
+.time{margin:4px 0 8px;font-size:15px;font-variant-numeric:tabular-nums}
+.track{position:relative;height:8px;border-radius:4px;background:color-mix(in srgb,currentColor 20%,transparent);margin-bottom:16px}
+.track i{position:absolute;inset-block:0;left:calc(var(--a)/{{RUN}}*100%);width:calc((var(--b) - var(--a))/{{RUN}}*100%);border-radius:4px;background:currentColor}
+.side{align-self:start;display:grid;gap:14px;font-size:16px;line-height:1.5}.side b{display:block}.side p{margin:0}
+.side .good{background:var(--paper);color:var(--sunink);border-radius:10px;padding:14px 16px}
+.own{display:block;font-size:15px;font-weight:500}
+.own textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:17px;font-weight:400;line-height:1.5;color:var(--sunink);background:var(--paper);border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:8px;padding:10px 12px;resize:vertical}
+.said{display:block;min-height:1.5em;font-weight:400}
+@media(min-width:700px){.ch{grid-template-columns:196px minmax(0,1fr)}.side,.own{grid-column:2}}
+@media(min-width:1060px){.ch{grid-template-columns:200px minmax(0,1fr) 300px}.side{grid-column:3;grid-row:1/span 2}.own{grid-column:2}}
+
+.tint{background:var(--tint)}
+.cols{display:grid;gap:26px 44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:22px}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.cols h3{font-size:20px;margin-bottom:8px}.cols p{margin:0}
+.cols ul{margin:0;padding:0;list-style:none;font-size:16px}.cols li{margin-bottom:9px}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <div class="head">
+    <h1>The coldest thing ever measured was in a box on a space station. People made it.</h1>
+    <p>This is the new story for the freezer film. It has one job, making things colder. It starts with ice from a pond, goes down past your fridge, liquid nitrogen and liquid helium, and ends at the Bose-Einstein condensate and what comes after it.</p>
+    <p>Five chapters, about 12 and a half minutes, made so children can follow it. No script is written yet.</p>
+  </div>
+  <figure class="shaft">
+      {{SHAFT}}
+    <div class="pick" role="group" aria-label="Pick a floor">{{BUTTONS}}</div>
+    <div class="say" aria-live="polite">
+      <p class="left" id="left">{{LEFT}}</p>
+      <dl><dt>How</dt><dd id="how">{{HOW}}</dd><dt>Good for</dt><dd id="good">{{GOOD}}</dd><dt>Stops</dt><dd id="stop">{{STOP}}</dd></dl>
+    </div>
+    <figcaption>Drawn to scale, one step for every degree Fahrenheit. The film would use this staircase, and a child with a lamp who walks down it with us.</figcaption>
+  </figure>
+  <div class="need">
+    <h2>What I need from you</h2>
+    <ol>
+      <li>The story: say go, or write what to change. There is a note box under every chapter, and it saves as you type.</li>
+      <li>The title. I’d pick “Nothing in the Known Universe Is Colder Than This Box”. Of the titles that are strictly true, it did best in our blind title test (the judges are AI, not viewers). It is the atoms in the box that are cold, not the box, and the film says so in the first minute. The plainer choice is “What Is the Coldest Place in the Universe?”</li>
+      <li>Our five-minute fridge sample, “The Machine That Doesn’t Make Cold”. This film tells the same part of the story, so I’d let it take that one’s place.</li>
+    </ol>
+  </div>
+</div></header>
+
+<main>
+<section class="band"><div class="in">
+  <h2>Three tricks and one helper do all of it</h2>
+  <p>You asked how we get to colder and colder temperatures. These are the ways, and two of the tricks come back later in the film. In the drawings, red is fast and warm, blue is slow and cold.</p>
+  <div class="tricks">{{TRICKS}}</div>
+</div></section>
+
+  {{CHAPTERS}}
+</main>
+
+<section class="band tint"><div class="in">
+  <h2>What I decided, and why</h2>
+  <div class="cols two">
+    <div><h3>Liquid nitrogen and the heat exchanger are one step</h3><p>You named them as two ways to get cold. The heat exchanger is how you make liquid nitrogen, so both are in chapter three.</p></div>
+    <div><h3>What makes it right for children</h3><p>No embryos, no kidneys, no tanks with people in them. Nobody gets hurt: the captain is very cold, and then he is fine. The frozen meat stays in its sacks. Nothing in it is dangerous to copy, which is why trick two is a bicycle pump and not a spray can.</p></div>
+    <div><h3>Veritasium has told part of this</h3><p>One film on ice and the fridge (12.6 million views) and one on the way to liquid helium (26.5 million). So people want this story, and ours has to be different. It is 12 minutes long, says at every step what the cold is good for, and goes on to light, the condensate and this November’s record, which those two don’t show.</p></div>
+    <div><h3>The record is one team’s result</h3><p>It came out on 5 November 2026, and nobody has repeated it yet. So the film says “as far as anyone knows”.</p></div>
+    <div><h3>Two stories I had to soften</h3><p>Harrison’s icy letters may be a legend: the State Library of Victoria tells it, but I found no record from his own time. And Linde was not the first to make liquid air, only the first to make it by the bucket.</p></div>
+    <div><h3>Left out to keep it short</h3><p>Two more ways to get cold, with magnets and with a mix of two kinds of helium. Quantum computers. And ships that find their way without GPS, using cold atoms, which could go into the last part if you’d like more about the future.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Where the facts come from</h2>
+  <p>A script looked for 97 quotes on the pages they come from and found every one, six of them in copies saved the same evening. The steps on the staircase are my own sums from those temperatures.</p>
+  <div class="cols">{{SOURCES}}</div>
+</div></section>
+
+<script>
+{
+  const $ = i => document.getElementById(i), floors = {{FLOORS}}, stops = {{STOPS}}, pick = [...document.querySelectorAll(".pick button")];
+  pick.forEach((b, i) => b.addEventListener("click", () => {
+    pick.forEach((o, n) => o.setAttribute("aria-pressed", n === i));
+    $("kid").setAttribute("transform", `translate(${stops[i]})`);
+    $("kid").style.transform = `translate(${stops[i][0]}px,${stops[i][1]}px)`;
+    for (const k of ["left", "how", "good", "stop"]) $(k).textContent = floors[i][k];
+    $("in3").classList.toggle("on", i === 3); $("in4").classList.toggle("on", i === 4);
+  }));
+  $("kid").style.transform = `translate(${stops[0][0]}px,${stops[0][1]}px)`;
+}
+
+// notes: one document per chapter in the artifact's db
+const boxes = [...document.querySelectorAll("textarea[data-id]")], timer = {}, touched = {}, busy = {};
+const say = (b, text) => b.parentElement.querySelector(".said").textContent = text;
+const OFF = "Not saved here. Please paste your note in the chat.";
+let db = null, state = "waiting";
+async function save(b) {
+  clearTimeout(timer[b.id]);
+  if (state !== "ready") return say(b, state === "off" ? OFF : "Waiting to save…");
+  if (busy[b.id]) return;  // the running save looks again when it is done
+  const note = b.value.trim();
+  busy[b.id] = true; say(b, "Saving…");
+  try { await db.collection("outline-v1").doc(b.dataset.id).set({ note, at: new Date().toISOString() }); }
+  catch { busy[b.id] = false; return say(b, OFF); }
+  busy[b.id] = false;
+  if (b.value.trim() !== note) return save(b);
+  touched[b.id] = false; say(b, "Saved");
+}
+for (const b of boxes) b.addEventListener("input", () => { touched[b.id] = true; clearTimeout(timer[b.id]); timer[b.id] = setTimeout(() => save(b), 900); });
+const off = () => { if (state === "ready") return; state = "off"; boxes.filter(b => touched[b.id]).forEach(b => say(b, OFF)); };
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) return off();
+  const t = setTimeout(off, 15000);
+  db.collection("outline-v1").onSnapshot(snap => {
+    clearTimeout(t);
+    for (const d of snap.docs) { const b = boxes.find(x => x.dataset.id === d.id); if (b && !touched[b.id] && document.activeElement !== b) b.value = d.data().note || ""; }
+    if (state !== "ready" && !snap.metadata?.fromCache) { state = "ready"; boxes.filter(b => touched[b.id]).forEach(save); }
+  }, () => { clearTimeout(t); off(); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+{
+ "id": "t5",
+ "frames": 575,
+ "voice": [
+  [
+   0.44,
+   135.31,
+   3.3
+  ],
+  [
+   11.173,
+   139.44,
+   1.43
+  ],
+  [
+   13.653,
+   142.25,
+   4.37
+  ]
+ ],
+ "captions": [
+  [
+   0.39,
+   4.0,
+   "The ship sailed south for three weeks, to the island of Martinique.",
+   "voice"
+  ],
+  [
+   4.23,
+   10.683,
+   "Day after day, it got warmer, and the pile of ice got smaller and smaller.",
+   "new"
+  ],
+  [
+   11.113,
+   12.863,
+   "Was there anything left but water?",
+   "voice"
+  ],
+  [
+   13.593,
+   14.343,
+   "There was.",
+   "voice"
+  ],
+  [
+   14.963,
+   18.283,
+   "Part of the ice had melted, but there was plenty left to sell.",
+   "voice"
+  ]
+ ],
+ "music": [
+  [
+   0,
+   134.7,
+   19.18333333333333,
+   0,
+   0.4,
+   1.0
+  ]
+ ]
+}

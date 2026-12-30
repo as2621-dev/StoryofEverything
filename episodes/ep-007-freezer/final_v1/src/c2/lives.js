@@ -1,0 +1,4 @@
+// p30: a hundred and fifty-four million lives in fifty years
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), t0 = W(30, "they have saved"), t1 = W(30, "a hundred"); GPS.sky(G0, "day"); const cl = V4.clouds(G0, [[1, 60, 240, 440, 8], [3, 1380, 300, 420, 9]]); COLD.hills(G0, 850, { color: "#A9B587", amp: 20, seed: 3 }); COLD.hills(G0, 950, { color: "#8FA067", amp: 9, seed: 1 }); const PE = V4.pic(G0, "ages", { w: 1800, ax: 0.5, ay: 0.985 }), nb = V4.txt(G0, "", { size: 196, fill: C.red, halo: "#FBF6EA", hw: 20 }), nt = V4.tag(G0, "LIVES SAVED IN 50 YEARS", { size: 48, font: "mono" });
+sc.on((t) => { cl(t); PE.at(960, 1052 + 900 * (1 - seg(t, t0 - 0.9, t0 + 0.2, E.out3))); const n = seg(t, t0 + 0.35, t1 + 0.7, E.out2), l = land(t, t0 + 0.3); nb.at(960, 282, { s: l.s, o: l.o }).set(Math.round(154 * n) + ",000,000"); const k = land(t, t0 + 0.65); nt.at(960, 354, { s: k.s, o: k.o }); }, -1, B + 1);
+sc.done();

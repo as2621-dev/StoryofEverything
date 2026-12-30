@@ -1,0 +1,46 @@
+{
+ "id": "t4",
+ "frames": 317,
+ "voice": [
+  [
+   0.49,
+   121.6,
+   1.36
+  ],
+  [
+   6.978,
+   123.44,
+   2.02
+  ]
+ ],
+ "captions": [
+  [
+   0.43,
+   1.89,
+   "His family had an ice house,",
+   "voice"
+  ],
+  [
+   1.91,
+   6.688,
+   "a small building where the winter's ice was kept until the summer.",
+   "new"
+  ],
+  [
+   6.928,
+   9.258,
+   "so as a boy, he had eaten ice cream in summer.",
+   "voice"
+  ]
+ ],
+ "music": [
+  [
+   0,
+   121.0,
+   10.558064516129027,
+   0,
+   0.4,
+   1.0
+  ]
+ ]
+}

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story of Everything, Episode 8: The Helicopter outline</title>
+<meta name="claude:search" content="Outline for a five-chapter explainer video on the helicopter, from a spinning toy to drones on Everest, a helicopter on Mars and one for Titan. It opens with Mount Everest drawn to scale beside a ruler; buttons send each machine up to the height it reached. Then each chapter's story, timing, uses and pictures, with a note box under each. Also known as a video treatment, beat sheet or script plan.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+/* The page climbs with the film: snow, a lamp-lit room, grass, sky, thin air, then red Mars and orange Titan. */
+:root{--bg:#f7fbfd;--ink:#10243a;--soft:#42566b;--link:#14578f;--tint:#e3f1f8;--paper:#fffdf6;--red:#d8371f;
+  --sky:#93d2ee;--f0:#e4f2f9;--f1:#fbe6ac;--f2:#cde4ab;--f3:#93d2ee;--f4:#123a63;--f5:#9f3a20;--f6:#f3ab3e;--pale:#fff7ee;
+  --cloud:#d9f0fa;--far:#7fb3d3;--rock:#5b6b89;--shade:#414f6b;--snow:#fff;--snow2:#d5e4f0;--grass:#8fb85c;--lo:#d3ecf7;--hi:#6fadd4}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1824;--ink:#e8f1f7;--soft:#a6bac9;--link:#8cc6f2;--tint:#132534;--paper:#1a2430;--red:#f05a3e;
+  --sky:#143c56;--f0:#1d3443;--f1:#3b3213;--f2:#26381b;--f3:#143c56;--f4:#0b2542;--f5:#5b2212;--f6:#6d450f;
+  --cloud:#25506b;--far:#2a5673;--rock:#66779a;--shade:#4a597a;--snow:#eaf3fa;--snow2:#b4c8da;--grass:#567a35;--lo:#9cc3d8;--hi:#4d88b0;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1824;--ink:#e8f1f7;--soft:#a6bac9;--link:#8cc6f2;--tint:#132534;--paper:#1a2430;--red:#f05a3e;
+  --sky:#143c56;--f0:#1d3443;--f1:#3b3213;--f2:#26381b;--f3:#143c56;--f4:#0b2542;--f5:#5b2212;--f6:#6d450f;
+  --cloud:#25506b;--far:#2a5673;--rock:#66779a;--shade:#4a597a;--snow:#eaf3fa;--snow2:#b4c8da;--grass:#567a35;--lo:#9cc3d8;--hi:#4d88b0;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.band,.floor{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3{font-weight:800;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(31px,4vw,50px)}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+h3{font-size:24px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:var(--link)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+.hero{background:var(--sky)}
+.hero .in{display:grid;gap:26px 52px;grid-template:"head" "pic" "need"/minmax(0,1fr)}
+.head{grid-area:head}.head p{margin:16px 0 0;font-size:19px}.head .ep{margin:0 0 10px;font-size:16px;font-weight:500}
+.need{grid-area:need;align-self:start;background:var(--paper);border-radius:12px;padding:22px 24px 12px}.need h2{font-size:24px}
+.need ol{margin:0;padding-left:1.3em;max-width:62ch}.need li{margin-bottom:10px;padding-left:4px}
+.climb{grid-area:pic;margin:0 auto;width:100%;max-width:520px}
+.climb svg{display:block;width:100%}
+.climb text{font-size:14px;fill:var(--ink)}.climb .b{font-weight:800}
+.cloud{fill:var(--cloud)}.far{fill:var(--far)}.rock{fill:var(--rock)}.shade{fill:var(--shade)}.snow{fill:var(--snow)}.snow2{fill:var(--snow2)}.grass{fill:var(--grass)}
+.ruler{fill:#fffdf6}.fill{fill:var(--red);transform-origin:0 470px;transition:transform 1.3s cubic-bezier(.45,0,.2,1)}.tick{stroke:#10243a;stroke-width:1.4}
+.top{stroke:var(--ink);stroke-width:1.6;stroke-dasharray:5 5;fill:none}.lead{stroke:var(--ink);stroke-width:1.4;fill:none}
+.body{fill:var(--c,var(--red))}.glass{fill:#dff3fb}.metal{fill:none;stroke:#10243a;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#10243a;stroke-width:1.2}
+.disc{fill:#10243a;fill-opacity:.32}.dark{fill:#10243a}.wood{stroke:#7a4a24;stroke-width:3;stroke-linecap:round;fill:none}.blade{fill:var(--red)}.cream{fill:#fff3d6;stroke:#10243a;stroke-width:1}
+.box{fill:#ffb52e;stroke:#10243a;stroke-width:1.2}.skin{fill:#e3b188}.coat{fill:#2f6ea3}.plane{fill:#fffdf6;stroke:#10243a;stroke-width:1.2}.tent{fill:#ff9d2e}
+:root[data-theme=dark] .climb .metal,:root[data-theme=dark] .climb .thin{stroke:#e8f1f7}:root[data-theme=dark] .climb .disc{fill:#e8f1f7}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .climb .metal,:root:not([data-theme=light]) .climb .thin{stroke:#e8f1f7}:root:not([data-theme=light]) .climb .disc{fill:#e8f1f7}}
+#craft{transition:transform 1.3s cubic-bezier(.45,0,.2,1)}#craft>g{display:none}#craft>.on{display:inline}
+@media(prefers-reduced-motion:reduce){#craft,.fill{transition:none}}
+.pick{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:14px}
+.pick button{font:600 15px/1.2 Rubik,"Segoe UI",system-ui,sans-serif;min-height:48px;padding:6px 2px;border:2px solid var(--ink);border-radius:8px;background:transparent;color:var(--ink);cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--ink);color:var(--sky)}
+.say{margin-top:14px;min-height:14.4em}.say .left{font-size:21px;font-weight:800;margin-bottom:8px}
+.say dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px}.say dt{font-weight:700}.say dd{margin:0}
+.climb figcaption{font-size:15px;line-height:1.45;margin-top:12px}
+@media(max-width:420px){.pick button{font-size:13px}}
+@media(min-width:940px){.hero .in{grid-template:"head pic" auto "need pic" 1fr/minmax(0,1fr) minmax(0,1fr)}.say{min-height:11em}}
+
+.three{display:grid;gap:26px 34px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));margin-top:22px}
+.three figure{margin:0}.three svg{display:block;width:100%;max-width:370px;border-radius:10px;margin-bottom:14px}
+.three h3{font-size:21px;margin-bottom:8px}.three p{font-size:16px;margin-bottom:8px}
+.three text{font-size:13px;font-weight:500;fill:#10243a}
+.lo{fill:var(--lo)}.hi{fill:var(--hi)}.air{fill:#fff;stroke:#10243a;stroke-width:1.2}.wake{stroke:#10243a;stroke-width:1.4;stroke-opacity:.55}
+.flame{fill:#f2662b}.flame2{fill:#ffd23f}.mask{fill:#fffdf6;stroke:#10243a;stroke-width:1.6}.hair{fill:#3a2618}.mouth{fill:none;stroke:#10243a;stroke-width:2;stroke-linecap:round}
+
+.floor{background:var(--fl);color:var(--fi,var(--ink))}
+.f0{--fl:var(--f0)}.f1{--fl:var(--f1)}.f2{--fl:var(--f2)}.f3{--fl:var(--f3)}.f4{--fl:var(--f4)}.f5{--fl:var(--f5)}.f6{--fl:var(--f6)}
+.f4,.f5{--fi:var(--pale)}
+.ch{display:grid;gap:14px 40px}
+.fig b{display:block;font-size:50px;font-weight:800;line-height:1}
+.fig.word b{font-size:29px;line-height:1.1}
+.fig span{display:block;margin-top:8px;font-size:15px;line-height:1.4}
+.time{margin:4px 0 8px;font-size:15px;font-variant-numeric:tabular-nums}
+.track{position:relative;height:8px;border-radius:4px;background:color-mix(in srgb,currentColor 20%,transparent);margin-bottom:16px}
+.track i{position:absolute;inset-block:0;left:calc(var(--a)/{{RUN}}*100%);width:calc((var(--b) - var(--a))/{{RUN}}*100%);border-radius:4px;background:currentColor}
+.side{align-self:start;display:grid;gap:14px;font-size:16px;line-height:1.5}.side b{display:block}.side p{margin:0}
+.side .good{background:var(--paper);color:var(--ink);border-radius:10px;padding:14px 16px}
+.own{display:block;font-size:15px;font-weight:500}
+.own textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:17px;font-weight:400;line-height:1.5;color:var(--ink);background:var(--paper);border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:8px;padding:10px 12px;resize:vertical}
+.said{display:block;min-height:1.5em;font-weight:400}
+@media(min-width:700px){.ch{grid-template-columns:196px minmax(0,1fr)}.side,.own{grid-column:2}}
+@media(min-width:1060px){.ch{grid-template-columns:200px minmax(0,1fr) 300px}.side{grid-column:3;grid-row:1/span 2}.own{grid-column:2}}
+
+.tint{background:var(--tint)}
+.cols{display:grid;gap:26px 44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:22px}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.cols h3{font-size:20px;margin-bottom:8px}.cols p{margin:0}
+.cols ul{margin:0;padding:0;list-style:none;font-size:16px}.cols li{margin-bottom:9px}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <div class="head">
+    <p class="ep">Story of Everything · Episode 8 · The Helicopter, outline 1</p>
+    <h1>Why Can’t We Just Take a Helicopter to the Top of Everest?</h1>
+    <p>One did land there, in 2005. The film uses that to tell the whole story of the helicopter: how it began, how it works, what each step is good for, and how far it can go, out to Mars and to a moon of Saturn.</p>
+    <p>Five chapters, about 12 and a half minutes, made so children can follow it. No script is written yet.</p>
+  </div>
+  <figure class="climb">
+      {{CLIMB}}
+    <div class="pick" role="group" aria-label="Pick a machine">{{BUTTONS}}</div>
+    <div class="say" aria-live="polite">
+      <p class="left" id="left">{{LEFT}}</p>
+      <dl><dt>How</dt><dd id="how">{{HOW}}</dd><dt>Good for</dt><dd id="good">{{GOOD}}</dd><dt>Stops</dt><dd id="stop">{{STOP}}</dd></dl>
+    </div>
+    <figcaption>The heights are to scale, the machines are not. In the film every machine goes up this ruler and stops where it stopped in real life.</figcaption>
+  </figure>
+  <div class="need">
+    <h2>What I need from you</h2>
+    <ol>
+      <li>The story: say go, or write what to change. There is a note box under every chapter, and it saves as you type. A line in the chat is just as good.</li>
+      <li>The person we follow. Igor Sikorsky makes a small helicopter at 12, fails with two big ones, flies at 50, and is 83 when one goes far above Everest. I’d like him to hold the film together. Is he right for you?</li>
+      <li>The order at the end. You wrote the very efficient helicopter first and then the drones. I turned it round, because the drones are flying today and the efficient helicopter is still to come. It also leads straight back to Everest and on to Titan.</li>
+    </ol>
+  </div>
+</div></header>
+
+<main>
+<section class="band"><div class="in">
+  <h2>Three things up there need air</h2>
+  <p>This is the answer to the title, and the film comes back to it three times. The dots are air. At the top of Everest there is only a third as much.</p>
+  <div class="three">{{THREE}}</div>
+</div></section>
+
+  {{CHAPTERS}}
+</main>
+
+<section class="band tint"><div class="in">
+  <h2>What I decided, and why</h2>
+  <div class="cols two">
+    <div><h3>I told you something wrong in the chat</h3><p>I wrote that the helicopter of 2005 only just made it, and that this is why we can’t take one. The pilot says the opposite: taking off again was “very easy”. The real reasons are the thin air, the wind and the rules, and the film now says so.</p></div>
+    <div><h3>Igor was not the first</h3><p>A German helicopter with two big rotors flew three years before his. So the film never calls his the first. It says that most helicopters are still built like his, and that is true.</p></div>
+    <div><h3>What makes it right for children</h3><p>Everybody in it gets home: both men from the barge, the climber on Mont Blanc, and the pilot whose engine goes out. The film says the ice on Everest is dangerous and shows no accident. Helicopters in wars are left out. On the swivel chair, Igor stays seated and turns slowly.</p></div>
+    <div><h3>What we can’t be sure of</h3><p>The old Chinese book only seems to mean this toy, so the film says “seems to”. Another pilot says that he flew even higher than Jean Boulet, in 2002, but the record office doesn’t count it, so the film says “official record”. Flying on Titan with wings on your arms comes from a book and a student paper, not from NASA. And the last picture is an idea: nothing has flown on Titan yet.</p></div>
+    <div><h3>Igor’s home town</h3><p>He was born in Kyiv, which is in Ukraine today and belonged to Russia then. The film says Kyiv and leaves it at that.</p></div>
+    <div><h3>Left out</h3><p>How many lives helicopters have saved, because nobody has counted. That the storm of 1945 was on Thanksgiving Day: Igor’s company says so, but that year the day was a week earlier. The three helicopters NASA wants to send to Mars in 2028. And more about flying taxis: the first ones began to fly in Dubai this month, still without paying passengers, so I check that again before the script.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Where the facts come from</h2>
+  <p>{{CHECKED}}</p>
+  <div class="cols">{{SOURCES}}</div>
+</div></section>
+
+<script>
+{
+  const $ = i => document.getElementById(i), steps = {{STEPS}}, pick = [...document.querySelectorAll(".pick button")], crafts = [...$("craft").children];
+  const show = i => {
+    pick.forEach((o, n) => o.setAttribute("aria-pressed", n === i));
+    crafts.forEach((g, n) => g.classList.toggle("on", n === i));
+    $("craft").style.transform = `translate(${steps[i].x}px,${steps[i].y}px)`;
+    $("fill").style.transform = `scaleY(${steps[i].part})`;
+    for (const k of ["left", "how", "good", "stop"]) $(k).textContent = steps[i][k];
+  };
+  pick.forEach((b, i) => b.addEventListener("click", () => show(i)));
+  $("craft").removeAttribute("transform"); $("fill").removeAttribute("transform");
+  show({{START}});
+}
+
+// notes: one document per chapter in the artifact's db
+const boxes = [...document.querySelectorAll("textarea[data-id]")], timer = {}, touched = {}, busy = {};
+const say = (b, text) => b.parentElement.querySelector(".said").textContent = text;
+const OFF = "Not saved here. Please paste your note in the chat.";
+let db = null, state = "waiting";
+async function save(b) {
+  clearTimeout(timer[b.id]);
+  if (state !== "ready") return say(b, state === "off" ? OFF : "Waiting to save…");
+  if (busy[b.id]) return;  // the running save looks again when it is done
+  const note = b.value.trim();
+  busy[b.id] = true; say(b, "Saving…");
+  try { await db.collection("outline-v1").doc(b.dataset.id).set({ note, at: new Date().toISOString() }); }
+  catch { busy[b.id] = false; return say(b, OFF); }
+  busy[b.id] = false;
+  if (b.value.trim() !== note) return save(b);
+  touched[b.id] = false; say(b, "Saved");
+}
+for (const b of boxes) b.addEventListener("input", () => { touched[b.id] = true; clearTimeout(timer[b.id]); timer[b.id] = setTimeout(() => save(b), 900); });
+const off = () => { if (state === "ready") return; state = "off"; boxes.filter(b => touched[b.id]).forEach(b => say(b, OFF)); };
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) return off();
+  const t = setTimeout(off, 15000);
+  db.collection("outline-v1").onSnapshot(snap => {
+    clearTimeout(t);
+    for (const d of snap.docs) { const b = boxes.find(x => x.dataset.id === d.id); if (b && !touched[b.id] && document.activeElement !== b) b.value = d.data().note || ""; }
+    if (state !== "ready" && !snap.metadata?.fromCache) { state = "ready"; boxes.filter(b => touched[b.id]).forEach(save); }
+  }, () => { clearTimeout(t); off(); });
+})();
+</script>
+</body>
+</html>

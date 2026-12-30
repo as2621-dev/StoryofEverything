@@ -1,0 +1,1660 @@
+[
+ {
+  "t": 0.32,
+  "sfx": "paper_slide",
+  "note": "chapter card",
+  "gain_db": -8
+ },
+ {
+  "t": 0.91,
+  "sfx": "ui_click_soft",
+  "note": "chapter",
+  "gain_db": -12
+ },
+ {
+  "t": 1.99,
+  "sfx": "stamp",
+  "note": "the air",
+  "gain_db": -10
+ },
+ {
+  "t": 4.29,
+  "sfx": "hiss",
+  "note": "a breath",
+  "gain_db": -10
+ },
+ {
+  "t": 7.19,
+  "sfx": "ui_pop",
+  "note": "a mix of gases",
+  "gain_db": -16
+ },
+ {
+  "t": 7.29,
+  "sfx": "ui_pop",
+  "note": "a mix of gases",
+  "gain_db": -17
+ },
+ {
+  "t": 7.39,
+  "sfx": "ui_pop",
+  "note": "a mix of gases",
+  "gain_db": -18
+ },
+ {
+  "t": 7.49,
+  "sfx": "ui_pop",
+  "note": "a mix of gases",
+  "gain_db": -16
+ },
+ {
+  "t": 7.59,
+  "sfx": "ui_pop",
+  "note": "a mix of gases",
+  "gain_db": -17
+ },
+ {
+  "t": 7.69,
+  "sfx": "ui_pop",
+  "note": "a mix of gases",
+  "gain_db": -18
+ },
+ {
+  "t": 9.0,
+  "sfx": "stamp",
+  "note": "one in five",
+  "gain_db": -10
+ },
+ {
+  "t": 9.98,
+  "sfx": "ui_click_soft",
+  "note": "oxygen",
+  "gain_db": -12
+ },
+ {
+  "t": 11.34,
+  "sfx": "ui_whoosh_short",
+  "note": "breathed in",
+  "gain_db": -13
+ },
+ {
+  "t": 12.9,
+  "sfx": "paper_slide",
+  "note": "a workshop",
+  "gain_db": -11
+ },
+ {
+  "t": 13.15,
+  "sfx": "hiss",
+  "note": "pure oxygen",
+  "gain_db": -8,
+  "dur": 1.4
+ },
+ {
+  "t": 14.35,
+  "sfx": "fire",
+  "note": "the flame",
+  "gain_db": -8,
+  "dur": 2.6
+ },
+ {
+  "t": 16.02,
+  "sfx": "spark",
+  "note": "it cuts steel",
+  "gain_db": -6
+ },
+ {
+  "t": 16.74,
+  "sfx": "thud",
+  "note": "the piece falls",
+  "gain_db": -7
+ },
+ {
+  "t": 17.46,
+  "sfx": "paper_slide",
+  "note": "the hot ovens",
+  "gain_db": -10
+ },
+ {
+  "t": 17.51,
+  "sfx": "fire",
+  "note": "the hot ovens",
+  "gain_db": -12,
+  "dur": 7.6
+ },
+ {
+  "t": 18.05,
+  "sfx": "ui_click_soft",
+  "note": "the 1890s",
+  "gain_db": -12
+ },
+ {
+  "t": 20.59,
+  "sfx": "ui_pop",
+  "note": "a little oxygen",
+  "gain_db": -15
+ },
+ {
+  "t": 21.01,
+  "sfx": "ui_pop",
+  "note": "a little oxygen",
+  "gain_db": -16
+ },
+ {
+  "t": 21.43,
+  "sfx": "ui_pop",
+  "note": "a little oxygen",
+  "gain_db": -17
+ },
+ {
+  "t": 21.85,
+  "sfx": "ui_pop",
+  "note": "a little oxygen",
+  "gain_db": -15
+ },
+ {
+  "t": 22.27,
+  "sfx": "ui_pop",
+  "note": "a little oxygen",
+  "gain_db": -16
+ },
+ {
+  "t": 24.11,
+  "sfx": "coins",
+  "note": "expensive",
+  "gain_db": -7
+ },
+ {
+  "t": 25.87,
+  "sfx": "paper_slide",
+  "note": "a blackboard",
+  "gain_db": -10
+ },
+ {
+  "t": 26.07,
+  "sfx": "quill",
+  "note": "chalk",
+  "gain_db": -13,
+  "dur": 1.7
+ },
+ {
+  "t": 26.27,
+  "sfx": "ui_click_soft",
+  "note": "Carl Linde",
+  "gain_db": -12
+ },
+ {
+  "t": 29.82,
+  "sfx": "paper_slide",
+  "note": "the map",
+  "gain_db": -11
+ },
+ {
+  "t": 30.02,
+  "sfx": "ui_pop",
+  "note": "a factory",
+  "gain_db": -13
+ },
+ {
+  "t": 30.11,
+  "sfx": "ui_pop",
+  "note": "a factory",
+  "gain_db": -14
+ },
+ {
+  "t": 30.2,
+  "sfx": "ui_pop",
+  "note": "a factory",
+  "gain_db": -15
+ },
+ {
+  "t": 30.29,
+  "sfx": "ui_pop",
+  "note": "a factory",
+  "gain_db": -13
+ },
+ {
+  "t": 30.38,
+  "sfx": "ui_pop",
+  "note": "a factory",
+  "gain_db": -14
+ },
+ {
+  "t": 30.47,
+  "sfx": "ui_pop",
+  "note": "a factory",
+  "gain_db": -15
+ },
+ {
+  "t": 30.56,
+  "sfx": "ui_pop",
+  "note": "a factory",
+  "gain_db": -13
+ },
+ {
+  "t": 30.65,
+  "sfx": "ui_pop",
+  "note": "a factory",
+  "gain_db": -14
+ },
+ {
+  "t": 30.74,
+  "sfx": "ui_pop",
+  "note": "a factory",
+  "gain_db": -15
+ },
+ {
+  "t": 31.63,
+  "sfx": "ui_click_soft",
+  "note": "cooling machines",
+  "gain_db": -14
+ },
+ {
+  "t": 31.71,
+  "sfx": "ui_click_soft",
+  "note": "cooling machines",
+  "gain_db": -15
+ },
+ {
+  "t": 31.79,
+  "sfx": "ui_click_soft",
+  "note": "cooling machines",
+  "gain_db": -16
+ },
+ {
+  "t": 31.87,
+  "sfx": "ui_click_soft",
+  "note": "cooling machines",
+  "gain_db": -14
+ },
+ {
+  "t": 31.95,
+  "sfx": "ui_click_soft",
+  "note": "cooling machines",
+  "gain_db": -15
+ },
+ {
+  "t": 33.03,
+  "sfx": "paper_slide",
+  "note": "his plan",
+  "gain_db": -10
+ },
+ {
+  "t": 34.33,
+  "sfx": "paper_slide",
+  "note": "a sheet of paper",
+  "gain_db": -9
+ },
+ {
+  "t": 34.83,
+  "sfx": "quill",
+  "note": "underlined",
+  "gain_db": -14,
+  "dur": 1.1
+ },
+ {
+  "t": 37.08,
+  "sfx": "ui_whoosh_short",
+  "note": "the sheet goes up",
+  "gain_db": -12
+ },
+ {
+  "t": 38.66,
+  "sfx": "quill",
+  "note": "chalk",
+  "gain_db": -12,
+  "dur": 2.6
+ },
+ {
+  "t": 42.02,
+  "sfx": "quill",
+  "note": "chalk",
+  "gain_db": -14,
+  "dur": 1.3
+ },
+ {
+  "t": 43.33,
+  "sfx": "ui_pop",
+  "note": "one gas",
+  "gain_db": -10
+ },
+ {
+  "t": 43.7,
+  "sfx": "ui_pop",
+  "note": "after another",
+  "gain_db": -10
+ },
+ {
+  "t": 44.1,
+  "sfx": "ui_pop",
+  "note": "after another",
+  "gain_db": -11
+ },
+ {
+  "t": 45.22,
+  "sfx": "paper_slide",
+  "note": "a box of air",
+  "gain_db": -11
+ },
+ {
+  "t": 47.46,
+  "sfx": "ice_crack",
+  "note": "colder and colder",
+  "gain_db": -12
+ },
+ {
+  "t": 49.26,
+  "sfx": "stamp",
+  "note": "300 below zero",
+  "gain_db": -9
+ },
+ {
+  "t": 51.32,
+  "sfx": "thud",
+  "note": "his machine",
+  "gain_db": -11
+ },
+ {
+  "t": 51.42,
+  "sfx": "fridge_hum",
+  "note": "it runs",
+  "gain_db": -12,
+  "dur": 2.6
+ },
+ {
+  "t": 53.56,
+  "sfx": "ice_crack",
+  "note": "frozen solid",
+  "gain_db": -5
+ },
+ {
+  "t": 53.91,
+  "sfx": "ui_click_soft",
+  "note": "much too early",
+  "gain_db": -12
+ },
+ {
+  "t": 56.96,
+  "sfx": "thud",
+  "note": "a bath of cold liquid",
+  "gain_db": -12
+ },
+ {
+  "t": 57.51,
+  "sfx": "thud",
+  "note": "a bath of cold liquid",
+  "gain_db": -12
+ },
+ {
+  "t": 58.06,
+  "sfx": "thud",
+  "note": "a bath of cold liquid",
+  "gain_db": -12
+ },
+ {
+  "t": 59.46,
+  "sfx": "drip",
+  "note": "it cools the next",
+  "gain_db": -12
+ },
+ {
+  "t": 60.28,
+  "sfx": "drip",
+  "note": "it cools the next",
+  "gain_db": -13
+ },
+ {
+  "t": 62.08,
+  "sfx": "chain",
+  "note": "pipes and wheels",
+  "gain_db": -9
+ },
+ {
+  "t": 63.16,
+  "sfx": "coins",
+  "note": "expensive",
+  "gain_db": -7
+ },
+ {
+  "t": 64.25,
+  "sfx": "paper_slide",
+  "note": "one pipe",
+  "gain_db": -11
+ },
+ {
+  "t": 65.12,
+  "sfx": "ui_whoosh_short",
+  "note": "one pipe",
+  "gain_db": -12
+ },
+ {
+  "t": 67.5,
+  "sfx": "ice_crack",
+  "note": "the air cools itself",
+  "gain_db": -12
+ },
+ {
+  "t": 69.96,
+  "sfx": "stamp",
+  "note": "trick two",
+  "gain_db": -6
+ },
+ {
+  "t": 73.08,
+  "sfx": "ui_whoosh_short",
+  "note": "a bicycle pump",
+  "gain_db": -14
+ },
+ {
+  "t": 73.88,
+  "sfx": "hiss",
+  "note": "he pumps",
+  "gain_db": -10
+ },
+ {
+  "t": 74.72,
+  "sfx": "hiss",
+  "note": "he pumps",
+  "gain_db": -11
+ },
+ {
+  "t": 75.1,
+  "sfx": "ui_pop",
+  "note": "warm",
+  "gain_db": -10
+ },
+ {
+  "t": 75.56,
+  "sfx": "hiss",
+  "note": "he pumps",
+  "gain_db": -12
+ },
+ {
+  "t": 76.07,
+  "sfx": "ui_whoosh_short",
+  "note": "the pump leaves",
+  "gain_db": -15
+ },
+ {
+  "t": 76.52,
+  "sfx": "hiss",
+  "note": "the air comes out",
+  "gain_db": -7
+ },
+ {
+  "t": 77.72,
+  "sfx": "ice_crack",
+  "note": "cool",
+  "gain_db": -14
+ },
+ {
+  "t": 78.78,
+  "sfx": "paper_slide",
+  "note": "his machine",
+  "gain_db": -10
+ },
+ {
+  "t": 79.38,
+  "sfx": "thud",
+  "note": "squeezed",
+  "gain_db": -7
+ },
+ {
+  "t": 79.48,
+  "sfx": "fridge_hum",
+  "note": "the machine",
+  "gain_db": -11,
+  "dur": 9.6
+ },
+ {
+  "t": 80.92,
+  "sfx": "clock_tick",
+  "note": "he waits",
+  "gain_db": -7,
+  "dur": 1.8
+ },
+ {
+  "t": 81.02,
+  "sfx": "ui_whoosh_short",
+  "note": "the warmth goes",
+  "gain_db": -13
+ },
+ {
+  "t": 83.09,
+  "sfx": "hiss",
+  "note": "he lets it out",
+  "gain_db": -4
+ },
+ {
+  "t": 85.1,
+  "sfx": "stamp",
+  "note": "18 degrees colder",
+  "gain_db": -8
+ },
+ {
+  "t": 87.68,
+  "sfx": "ui_click_soft",
+  "note": "twenty times",
+  "gain_db": -13
+ },
+ {
+  "t": 87.78,
+  "sfx": "ui_click_soft",
+  "note": "twenty times",
+  "gain_db": -14
+ },
+ {
+  "t": 87.88,
+  "sfx": "ui_click_soft",
+  "note": "twenty times",
+  "gain_db": -15
+ },
+ {
+  "t": 87.98,
+  "sfx": "ui_click_soft",
+  "note": "twenty times",
+  "gain_db": -13
+ },
+ {
+  "t": 87.98,
+  "sfx": "stamp",
+  "note": "20 times",
+  "gain_db": -9
+ },
+ {
+  "t": 88.08,
+  "sfx": "ui_click_soft",
+  "note": "twenty times",
+  "gain_db": -14
+ },
+ {
+  "t": 88.18,
+  "sfx": "ui_click_soft",
+  "note": "twenty times",
+  "gain_db": -15
+ },
+ {
+  "t": 88.28,
+  "sfx": "ui_click_soft",
+  "note": "twenty times",
+  "gain_db": -13
+ },
+ {
+  "t": 88.38,
+  "sfx": "ui_click_soft",
+  "note": "twenty times",
+  "gain_db": -14
+ },
+ {
+  "t": 88.48,
+  "sfx": "ui_click_soft",
+  "note": "twenty times",
+  "gain_db": -15
+ },
+ {
+  "t": 88.58,
+  "sfx": "ui_click_soft",
+  "note": "twenty times",
+  "gain_db": -13
+ },
+ {
+  "t": 90.44,
+  "sfx": "ui_whoosh_short",
+  "note": "one pipe",
+  "gain_db": -12
+ },
+ {
+  "t": 91.02,
+  "sfx": "thud",
+  "note": "one pipe",
+  "gain_db": -9
+ },
+ {
+  "t": 91.51,
+  "sfx": "ui_whoosh_short",
+  "note": "another round it",
+  "gain_db": -12
+ },
+ {
+  "t": 92.13,
+  "sfx": "chain",
+  "note": "inside another",
+  "gain_db": -12
+ },
+ {
+  "t": 93.36,
+  "sfx": "hiss",
+  "note": "cold air out",
+  "gain_db": -10
+ },
+ {
+  "t": 93.84,
+  "sfx": "ui_click_soft",
+  "note": "out",
+  "gain_db": -12
+ },
+ {
+  "t": 95.54,
+  "sfx": "hiss",
+  "note": "new air in",
+  "gain_db": -11
+ },
+ {
+  "t": 96.65,
+  "sfx": "ui_click_soft",
+  "note": "in",
+  "gain_db": -12
+ },
+ {
+  "t": 97.73,
+  "sfx": "ice_crack",
+  "note": "it cools the new air",
+  "gain_db": -13
+ },
+ {
+  "t": 98.85,
+  "sfx": "ui_pop",
+  "note": "round 1",
+  "gain_db": -10
+ },
+ {
+  "t": 99.76,
+  "sfx": "ui_pop",
+  "note": "round 2",
+  "gain_db": -8
+ },
+ {
+  "t": 99.96,
+  "sfx": "ice_crack",
+  "note": "colder",
+  "gain_db": -11
+ },
+ {
+  "t": 102.28,
+  "sfx": "ui_pop",
+  "note": "round 3",
+  "gain_db": -7
+ },
+ {
+  "t": 102.48,
+  "sfx": "ice_crack",
+  "note": "colder still",
+  "gain_db": -8
+ },
+ {
+  "t": 104.17,
+  "sfx": "stamp",
+  "note": "a heat exchanger",
+  "gain_db": -6
+ },
+ {
+  "t": 106.2,
+  "sfx": "paper_slide",
+  "note": "May 1895",
+  "gain_db": -10
+ },
+ {
+  "t": 108.97,
+  "sfx": "thud",
+  "note": "the machine starts",
+  "gain_db": -8
+ },
+ {
+  "t": 109.02,
+  "sfx": "rumble",
+  "note": "the machine runs",
+  "gain_db": -13,
+  "dur": 3.32
+ },
+ {
+  "t": 109.22,
+  "sfx": "chain",
+  "note": "the machine starts",
+  "gain_db": -14
+ },
+ {
+  "t": 110.84,
+  "sfx": "ui_click_soft",
+  "note": "day 1",
+  "gain_db": -12
+ },
+ {
+  "t": 112.14,
+  "sfx": "ui_whoosh",
+  "note": "it gets dark",
+  "gain_db": -13
+ },
+ {
+  "t": 112.44,
+  "sfx": "ui_click_soft",
+  "note": "night",
+  "gain_db": -13
+ },
+ {
+  "t": 113.68,
+  "sfx": "ui_whoosh_short",
+  "note": "some of the cold is lost",
+  "gain_db": -13
+ },
+ {
+  "t": 114.96,
+  "sfx": "paper_slide",
+  "note": "the third day",
+  "gain_db": -10
+ },
+ {
+  "t": 115.01,
+  "sfx": "rumble",
+  "note": "the machine runs",
+  "gain_db": -15,
+  "dur": 5.2
+ },
+ {
+  "t": 115.44,
+  "sfx": "stamp",
+  "note": "day 3",
+  "gain_db": -8
+ },
+ {
+  "t": 116.52,
+  "sfx": "drip",
+  "note": "the first drops",
+  "gain_db": -11
+ },
+ {
+  "t": 117.17,
+  "sfx": "drip",
+  "note": "the first drops",
+  "gain_db": -12
+ },
+ {
+  "t": 119.8,
+  "sfx": "hiss",
+  "note": "rising clouds",
+  "gain_db": -7,
+  "dur": 2.6
+ },
+ {
+  "t": 121.58,
+  "sfx": "splash",
+  "note": "it pours",
+  "gain_db": -12
+ },
+ {
+  "t": 121.68,
+  "sfx": "boil",
+  "note": "into the bucket",
+  "gain_db": -11,
+  "dur": 4.44
+ },
+ {
+  "t": 126.07,
+  "sfx": "stamp",
+  "note": "It was air.",
+  "gain_db": -6
+ },
+ {
+  "t": 127.5,
+  "sfx": "paper_slide",
+  "note": "the bucket",
+  "gain_db": -11
+ },
+ {
+  "t": 130.94,
+  "sfx": "ui_pop",
+  "note": "the oxygen in it",
+  "gain_db": -10
+ },
+ {
+  "t": 135.02,
+  "sfx": "boil",
+  "note": "it warms up",
+  "gain_db": -17,
+  "dur": 14.0
+ },
+ {
+  "t": 136.02,
+  "sfx": "glass_clink",
+  "note": "a jar",
+  "gain_db": -9
+ },
+ {
+  "t": 136.2,
+  "sfx": "glass_clink",
+  "note": "a jar",
+  "gain_db": -9
+ },
+ {
+  "t": 136.38,
+  "sfx": "glass_clink",
+  "note": "a jar",
+  "gain_db": -9
+ },
+ {
+  "t": 137.04,
+  "sfx": "ui_click_soft",
+  "note": "a temperature each",
+  "gain_db": -12
+ },
+ {
+  "t": 137.26,
+  "sfx": "ui_click_soft",
+  "note": "a temperature each",
+  "gain_db": -13
+ },
+ {
+  "t": 137.48,
+  "sfx": "ui_click_soft",
+  "note": "a temperature each",
+  "gain_db": -14
+ },
+ {
+  "t": 139.28,
+  "sfx": "ui_pop",
+  "note": "320 below",
+  "gain_db": -11
+ },
+ {
+  "t": 141.46,
+  "sfx": "hiss",
+  "note": "nitrogen flies off",
+  "gain_db": -6
+ },
+ {
+  "t": 143.06,
+  "sfx": "ui_pop",
+  "note": "the cork",
+  "gain_db": -8
+ },
+ {
+  "t": 144.22,
+  "sfx": "ui_pop",
+  "note": "303 below",
+  "gain_db": -11
+ },
+ {
+  "t": 145.48,
+  "sfx": "hiss",
+  "note": "argon",
+  "gain_db": -7
+ },
+ {
+  "t": 147.08,
+  "sfx": "ui_pop",
+  "note": "the cork",
+  "gain_db": -8
+ },
+ {
+  "t": 148.74,
+  "sfx": "ui_pop",
+  "note": "297 below",
+  "gain_db": -11
+ },
+ {
+  "t": 150.36,
+  "sfx": "hiss",
+  "note": "oxygen",
+  "gain_db": -6
+ },
+ {
+  "t": 151.96,
+  "sfx": "ui_pop",
+  "note": "the cork",
+  "gain_db": -8
+ },
+ {
+  "t": 152.29,
+  "sfx": "glass_clink",
+  "note": "nitrogen",
+  "gain_db": -7
+ },
+ {
+  "t": 152.74,
+  "sfx": "glass_clink",
+  "note": "argon",
+  "gain_db": -7
+ },
+ {
+  "t": 153.19,
+  "sfx": "glass_clink",
+  "note": "oxygen",
+  "gain_db": -7
+ },
+ {
+  "t": 154.41,
+  "sfx": "paper_slide",
+  "note": "the ovens again",
+  "gain_db": -10
+ },
+ {
+  "t": 154.56,
+  "sfx": "glass_clink",
+  "note": "a jar of oxygen",
+  "gain_db": -10
+ },
+ {
+  "t": 155.83,
+  "sfx": "coins",
+  "note": "the price falls",
+  "gain_db": -8
+ },
+ {
+  "t": 156.63,
+  "sfx": "ui_pop",
+  "note": "much cheaper",
+  "gain_db": -9
+ },
+ {
+  "t": 159.05,
+  "sfx": "hiss",
+  "note": "the ovens go out",
+  "gain_db": -6
+ },
+ {
+  "t": 159.73,
+  "sfx": "thud",
+  "note": "liquid air instead",
+  "gain_db": -9
+ },
+ {
+  "t": 160.45,
+  "sfx": "paper_slide",
+  "note": "a hospital",
+  "gain_db": -11
+ },
+ {
+  "t": 161.54,
+  "sfx": "hiss",
+  "note": "oxygen",
+  "gain_db": -13,
+  "dur": 1.8
+ },
+ {
+  "t": 163.13,
+  "sfx": "ui_pop",
+  "note": "she breathes",
+  "gain_db": -13
+ },
+ {
+  "t": 164.29,
+  "sfx": "rumble",
+  "note": "a rocket",
+  "gain_db": -8,
+  "dur": 5.0
+ },
+ {
+  "t": 164.44,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "up into space",
+  "gain_db": -9
+ },
+ {
+  "t": 165.41,
+  "sfx": "ui_click_soft",
+  "note": "oxygen",
+  "gain_db": -12
+ },
+ {
+  "t": 169.37,
+  "sfx": "paper_slide",
+  "note": "a bag of chips",
+  "gain_db": -11
+ },
+ {
+  "t": 169.52,
+  "sfx": "glass_clink",
+  "note": "a jar of nitrogen",
+  "gain_db": -10
+ },
+ {
+  "t": 169.97,
+  "sfx": "hiss",
+  "note": "nitrogen goes in",
+  "gain_db": -8,
+  "dur": 1.2
+ },
+ {
+  "t": 170.57,
+  "sfx": "paper_rustle",
+  "note": "the bag fills",
+  "gain_db": -1
+ },
+ {
+  "t": 172.11,
+  "sfx": "paper_rustle",
+  "note": "crisp",
+  "gain_db": 0
+ },
+ {
+  "t": 173.62,
+  "sfx": "paper_slide",
+  "note": "a kitchen",
+  "gain_db": -12
+ },
+ {
+  "t": 173.98,
+  "sfx": "boil",
+  "note": "liquid nitrogen",
+  "gain_db": -11,
+  "dur": 2.6
+ },
+ {
+  "t": 175.5,
+  "sfx": "ice_crack",
+  "note": "it freezes the ice cream",
+  "gain_db": -9
+ },
+ {
+  "t": 176.29,
+  "sfx": "ui_pop",
+  "note": "a little dot",
+  "gain_db": -13
+ },
+ {
+  "t": 176.38,
+  "sfx": "ui_pop",
+  "note": "a little dot",
+  "gain_db": -14
+ },
+ {
+  "t": 176.47,
+  "sfx": "ui_pop",
+  "note": "a little dot",
+  "gain_db": -15
+ },
+ {
+  "t": 176.56,
+  "sfx": "ui_pop",
+  "note": "a little dot",
+  "gain_db": -13
+ },
+ {
+  "t": 176.65,
+  "sfx": "ui_pop",
+  "note": "a little dot",
+  "gain_db": -14
+ },
+ {
+  "t": 176.74,
+  "sfx": "ui_pop",
+  "note": "a little dot",
+  "gain_db": -15
+ },
+ {
+  "t": 176.83,
+  "sfx": "ui_pop",
+  "note": "a little dot",
+  "gain_db": -13
+ },
+ {
+  "t": 176.92,
+  "sfx": "ui_pop",
+  "note": "a little dot",
+  "gain_db": -14
+ },
+ {
+  "t": 177.01,
+  "sfx": "ui_pop",
+  "note": "a little dot",
+  "gain_db": -15
+ },
+ {
+  "t": 178.02,
+  "sfx": "paper_slide",
+  "note": "a window",
+  "gain_db": -11
+ },
+ {
+  "t": 178.37,
+  "sfx": "ui_click_soft",
+  "note": "argon",
+  "gain_db": -12
+ },
+ {
+  "t": 179.17,
+  "sfx": "glass_clink",
+  "note": "one pane",
+  "gain_db": -6
+ },
+ {
+  "t": 179.44,
+  "sfx": "glass_clink",
+  "note": "two panes",
+  "gain_db": -7
+ },
+ {
+  "t": 181.63,
+  "sfx": "ui_whoosh_short",
+  "note": "the warmth",
+  "gain_db": -13
+ },
+ {
+  "t": 182.13,
+  "sfx": "ui_whoosh_short",
+  "note": "it stays in",
+  "gain_db": -14
+ },
+ {
+  "t": 184.24,
+  "sfx": "ui_whoosh",
+  "note": "back to the stairs",
+  "gain_db": -12
+ },
+ {
+  "t": 184.75,
+  "sfx": "ui_click_soft",
+  "note": "−320 °F",
+  "gain_db": -12
+ },
+ {
+  "t": 186.55,
+  "sfx": "ui_click_soft",
+  "note": "the number falls",
+  "gain_db": -14
+ },
+ {
+  "t": 186.73,
+  "sfx": "ui_click_soft",
+  "note": "the number falls",
+  "gain_db": -15
+ },
+ {
+  "t": 186.91,
+  "sfx": "ui_click_soft",
+  "note": "the number falls",
+  "gain_db": -16
+ },
+ {
+  "t": 187.09,
+  "sfx": "ui_click_soft",
+  "note": "the number falls",
+  "gain_db": -14
+ },
+ {
+  "t": 187.27,
+  "sfx": "ui_click_soft",
+  "note": "the number falls",
+  "gain_db": -15
+ },
+ {
+  "t": 187.29,
+  "sfx": "stamp",
+  "note": "139 steps to go",
+  "gain_db": -9
+ },
+ {
+  "t": 187.45,
+  "sfx": "ui_click_soft",
+  "note": "the number falls",
+  "gain_db": -16
+ },
+ {
+  "t": 187.63,
+  "sfx": "ui_click_soft",
+  "note": "the number falls",
+  "gain_db": -14
+ },
+ {
+  "t": 187.81,
+  "sfx": "ui_click_soft",
+  "note": "the number falls",
+  "gain_db": -15
+ },
+ {
+  "t": 189.31,
+  "sfx": "paper_slide",
+  "note": "a race track",
+  "gain_db": -10
+ },
+ {
+  "t": 189.51,
+  "sfx": "thud",
+  "note": "liquid air",
+  "gain_db": -13
+ },
+ {
+  "t": 190.83,
+  "sfx": "thud",
+  "note": "hydrogen",
+  "gain_db": -13
+ },
+ {
+  "t": 191.15,
+  "sfx": "thud",
+  "note": "helium",
+  "gain_db": -13
+ },
+ {
+  "t": 194.31,
+  "sfx": "ui_click_soft",
+  "note": "hydrogen",
+  "gain_db": -12
+ },
+ {
+  "t": 196.12,
+  "sfx": "ui_pop",
+  "note": "trick two",
+  "gain_db": -9
+ },
+ {
+  "t": 200.07,
+  "sfx": "march",
+  "note": "liquid air runs",
+  "gain_db": -4,
+  "dur": 1.5
+ },
+ {
+  "t": 201.03,
+  "sfx": "stamp",
+  "note": "it hands over",
+  "gain_db": -11
+ },
+ {
+  "t": 201.33,
+  "sfx": "ice_crack",
+  "note": "hydrogen turns cold",
+  "gain_db": -11
+ },
+ {
+  "t": 203.45,
+  "sfx": "march",
+  "note": "hydrogen runs",
+  "gain_db": -4,
+  "dur": 1.7
+ },
+ {
+  "t": 204.97,
+  "sfx": "ui_pop",
+  "note": "trick two again",
+  "gain_db": -9
+ },
+ {
+  "t": 205.16,
+  "sfx": "stamp",
+  "note": "it hands over",
+  "gain_db": -11
+ },
+ {
+  "t": 205.51,
+  "sfx": "ice_crack",
+  "note": "helium turns cold",
+  "gain_db": -10
+ },
+ {
+  "t": 205.61,
+  "sfx": "ui_whoosh_short",
+  "note": "party balloons",
+  "gain_db": -12
+ },
+ {
+  "t": 208.4,
+  "sfx": "paper_slide",
+  "note": "the Netherlands, 1908",
+  "gain_db": -10
+ },
+ {
+  "t": 208.45,
+  "sfx": "rumble",
+  "note": "the machines",
+  "gain_db": -16,
+  "dur": 8.4
+ },
+ {
+  "t": 211.49,
+  "sfx": "ui_click_soft",
+  "note": "Heike Kamerlingh Onnes",
+  "gain_db": -12
+ },
+ {
+  "t": 212.93,
+  "sfx": "boil",
+  "note": "the first liquid helium",
+  "gain_db": -15,
+  "dur": 2.0
+ },
+ {
+  "t": 213.47,
+  "sfx": "glass_clink",
+  "note": "liquid helium",
+  "gain_db": -7
+ },
+ {
+  "t": 215.94,
+  "sfx": "glass_clink",
+  "note": "a teacup",
+  "gain_db": -4
+ },
+ {
+  "t": 217.6,
+  "sfx": "ui_whoosh",
+  "note": "back to the stairs",
+  "gain_db": -13
+ },
+ {
+  "t": 217.9,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -5
+ },
+ {
+  "t": 218.1,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -6
+ },
+ {
+  "t": 218.3,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -7
+ },
+ {
+  "t": 218.31,
+  "sfx": "stamp",
+  "note": "8 steps left",
+  "gain_db": -8
+ },
+ {
+  "t": 218.5,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -5
+ },
+ {
+  "t": 218.7,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -6
+ },
+ {
+  "t": 218.9,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -7
+ },
+ {
+  "t": 219.1,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -5
+ },
+ {
+  "t": 222.56,
+  "sfx": "paper_slide",
+  "note": "inside a wire",
+  "gain_db": -11
+ },
+ {
+  "t": 222.61,
+  "sfx": "spark",
+  "note": "electricity",
+  "gain_db": -11
+ },
+ {
+  "t": 224.23,
+  "sfx": "glass_clink",
+  "note": "cold",
+  "gain_db": -13
+ },
+ {
+  "t": 224.3,
+  "sfx": "glass_clink",
+  "note": "cold",
+  "gain_db": -14
+ },
+ {
+  "t": 224.37,
+  "sfx": "glass_clink",
+  "note": "cold",
+  "gain_db": -15
+ },
+ {
+  "t": 224.44,
+  "sfx": "glass_clink",
+  "note": "cold",
+  "gain_db": -13
+ },
+ {
+  "t": 224.48,
+  "sfx": "ui_click_soft",
+  "note": "−452 °F",
+  "gain_db": -12
+ },
+ {
+  "t": 225.56,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "nothing slows it down",
+  "gain_db": -8
+ },
+ {
+  "t": 228.48,
+  "sfx": "paper_slide",
+  "note": "a magnet",
+  "gain_db": -11
+ },
+ {
+  "t": 228.58,
+  "sfx": "key_down",
+  "note": "wire round and round",
+  "gain_db": -5
+ },
+ {
+  "t": 228.71,
+  "sfx": "key_down",
+  "note": "wire round and round",
+  "gain_db": -6
+ },
+ {
+  "t": 228.84,
+  "sfx": "key_down",
+  "note": "wire round and round",
+  "gain_db": -7
+ },
+ {
+  "t": 228.97,
+  "sfx": "key_down",
+  "note": "wire round and round",
+  "gain_db": -5
+ },
+ {
+  "t": 229.1,
+  "sfx": "key_down",
+  "note": "wire round and round",
+  "gain_db": -6
+ },
+ {
+  "t": 229.23,
+  "sfx": "key_down",
+  "note": "wire round and round",
+  "gain_db": -7
+ },
+ {
+  "t": 229.36,
+  "sfx": "key_down",
+  "note": "wire round and round",
+  "gain_db": -5
+ },
+ {
+  "t": 229.49,
+  "sfx": "key_down",
+  "note": "wire round and round",
+  "gain_db": -6
+ },
+ {
+  "t": 230.62,
+  "sfx": "ui_whoosh",
+  "note": "the pull",
+  "gain_db": -11
+ },
+ {
+  "t": 231.56,
+  "sfx": "thud",
+  "note": "it sticks",
+  "gain_db": -5
+ },
+ {
+  "t": 231.73,
+  "sfx": "glass_clink",
+  "note": "a nail",
+  "gain_db": -7
+ },
+ {
+  "t": 232.66,
+  "sfx": "paper_slide",
+  "note": "a hospital scanner",
+  "gain_db": -13
+ },
+ {
+  "t": 232.76,
+  "sfx": "mri",
+  "note": "the scanner knocks",
+  "gain_db": -9
+ },
+ {
+  "t": 233.56,
+  "sfx": "ui_whoosh_short",
+  "note": "a look inside",
+  "gain_db": -14
+ },
+ {
+  "t": 235.7,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "the train",
+  "gain_db": -5
+ },
+ {
+  "t": 235.7,
+  "sfx": "rumble",
+  "note": "the train",
+  "gain_db": -14,
+  "dur": 4.6
+ },
+ {
+  "t": 236.02,
+  "sfx": "ui_click_soft",
+  "note": "Japan",
+  "gain_db": -12
+ },
+ {
+  "t": 238.68,
+  "sfx": "ui_pop",
+  "note": "just above its track",
+  "gain_db": -10
+ },
+ {
+  "t": 240.19,
+  "sfx": "ui_whoosh",
+  "note": "back to the stairs",
+  "gain_db": -13
+ },
+ {
+  "t": 240.44,
+  "sfx": "ui_click_soft",
+  "note": "8 steps left",
+  "gain_db": -12
+ },
+ {
+  "t": 241.27,
+  "sfx": "ui_pop",
+  "note": "helium",
+  "gain_db": -10
+ },
+ {
+  "t": 244.0,
+  "sfx": "ice_crack",
+  "note": "frozen solid",
+  "gain_db": -10
+ },
+ {
+  "t": 244.5,
+  "sfx": "ice_crack",
+  "note": "frozen solid",
+  "gain_db": -11
+ },
+ {
+  "t": 245.0,
+  "sfx": "ice_crack",
+  "note": "frozen solid",
+  "gain_db": -12
+ },
+ {
+  "t": 246.8,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -4
+ },
+ {
+  "t": 247.216,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -5
+ },
+ {
+  "t": 247.631,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -6
+ },
+ {
+  "t": 248.047,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -4
+ },
+ {
+  "t": 248.463,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -5
+ },
+ {
+  "t": 248.879,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -6
+ },
+ {
+  "t": 249.294,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -4
+ },
+ {
+  "t": 249.81,
+  "sfx": "stamp",
+  "note": "the last step",
+  "gain_db": -9
+ },
+ {
+  "t": 252.2,
+  "sfx": "ui_whoosh_short",
+  "note": "a finger comes",
+  "gain_db": -13
+ },
+ {
+  "t": 252.4,
+  "sfx": "deep_sea",
+  "note": "it is dark down here",
+  "gain_db": -16,
+  "dur": 9.0
+ },
+ {
+  "t": 254.96,
+  "sfx": "boil",
+  "note": "it warms up",
+  "gain_db": -12,
+  "dur": 2.4
+ },
+ {
+  "t": 255.71,
+  "sfx": "ui_pop",
+  "note": "warm",
+  "gain_db": -10
+ },
+ {
+  "t": 257.36,
+  "sfx": "ui_whoosh_short",
+  "note": "the finger goes",
+  "gain_db": -13
+ }
+]

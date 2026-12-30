@@ -1,0 +1,394 @@
+[
+ {
+  "t": 0.1,
+  "sfx": "paper_slide",
+  "note": "two clouds",
+  "gain_db": -12
+ },
+ {
+  "t": 0.2,
+  "sfx": "deep_sea",
+  "note": "slow and quiet",
+  "gain_db": -16,
+  "dur": 9.4
+ },
+ {
+  "t": 3.01,
+  "sfx": "ui_whoosh_short",
+  "note": "one is colder",
+  "gain_db": -13
+ },
+ {
+  "t": 5.95,
+  "sfx": "ui_whoosh_short",
+  "note": "the warm one is soon gone",
+  "gain_db": -14
+ },
+ {
+  "t": 7.76,
+  "sfx": "ui_click_soft",
+  "note": "its name",
+  "gain_db": -14
+ },
+ {
+  "t": 7.86,
+  "sfx": "rumble",
+  "note": "a small stone",
+  "gain_db": -16,
+  "dur": 1.2
+ },
+ {
+  "t": 8.77,
+  "sfx": "ui_pop",
+  "note": "it feels the stone",
+  "gain_db": -10
+ },
+ {
+  "t": 10.17,
+  "sfx": "ui_whoosh",
+  "note": "out into space",
+  "gain_db": -11
+ },
+ {
+  "t": 11.38,
+  "sfx": "ui_click_soft",
+  "note": "being built",
+  "gain_db": -12
+ },
+ {
+  "t": 12.56,
+  "sfx": "ui_whoosh_short",
+  "note": "it feels a pull",
+  "gain_db": -14
+ },
+ {
+  "t": 13.0,
+  "sfx": "splash",
+  "note": "water",
+  "gain_db": -13
+ },
+ {
+  "t": 13.1,
+  "sfx": "waves",
+  "note": "under the ground",
+  "gain_db": -12,
+  "dur": 2.4
+ },
+ {
+  "t": 15.91,
+  "sfx": "paper_slide",
+  "note": "an old shaft",
+  "gain_db": -11
+ },
+ {
+  "t": 16.32,
+  "sfx": "ui_click_soft",
+  "note": "near Chicago",
+  "gain_db": -12
+ },
+ {
+  "t": 17.76,
+  "sfx": "thud",
+  "note": "a piece of pipe",
+  "gain_db": -13
+ },
+ {
+  "t": 18.04,
+  "sfx": "thud",
+  "note": "a piece of pipe",
+  "gain_db": -14
+ },
+ {
+  "t": 18.32,
+  "sfx": "thud",
+  "note": "a piece of pipe",
+  "gain_db": -15
+ },
+ {
+  "t": 18.6,
+  "sfx": "thud",
+  "note": "a piece of pipe",
+  "gain_db": -13
+ },
+ {
+  "t": 18.88,
+  "sfx": "thud",
+  "note": "a piece of pipe",
+  "gain_db": -14
+ },
+ {
+  "t": 18.96,
+  "sfx": "stamp",
+  "note": "330 feet",
+  "gain_db": -10
+ },
+ {
+  "t": 20.33,
+  "sfx": "ui_whoosh_short",
+  "note": "a cloud falls",
+  "gain_db": -13
+ },
+ {
+  "t": 20.8,
+  "sfx": "ui_click_soft",
+  "note": "colder than space",
+  "gain_db": -12
+ },
+ {
+  "t": 21.28,
+  "sfx": "ui_whoosh_short",
+  "note": "a cloud falls",
+  "gain_db": -14
+ },
+ {
+  "t": 22.23,
+  "sfx": "ui_whoosh_short",
+  "note": "a cloud falls",
+  "gain_db": -13
+ },
+ {
+  "t": 22.31,
+  "sfx": "ice_crack",
+  "note": "colder than space",
+  "gain_db": -13
+ },
+ {
+  "t": 23.18,
+  "sfx": "ui_whoosh_short",
+  "note": "a cloud falls",
+  "gain_db": -14
+ },
+ {
+  "t": 23.69,
+  "sfx": "deep_sea",
+  "note": "dark matter",
+  "gain_db": -11,
+  "dur": 7.2
+ },
+ {
+  "t": 26.1,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "most of what there is",
+  "gain_db": -12
+ },
+ {
+  "t": 29.06,
+  "sfx": "ui_pop",
+  "note": "nobody has seen it",
+  "gain_db": -10
+ },
+ {
+  "t": 31.09,
+  "sfx": "paper_slide",
+  "note": "back to the stairs",
+  "gain_db": -13
+ },
+ {
+  "t": 31.44,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -6
+ },
+ {
+  "t": 31.7,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -7
+ },
+ {
+  "t": 31.96,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -8
+ },
+ {
+  "t": 32.22,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -6
+ },
+ {
+  "t": 32.48,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -7
+ },
+ {
+  "t": 36.51,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "the whole staircase",
+  "gain_db": -8
+ },
+ {
+  "t": 36.98,
+  "sfx": "ui_pop",
+  "note": "a floor we passed",
+  "gain_db": -11
+ },
+ {
+  "t": 37.28,
+  "sfx": "ui_pop",
+  "note": "a floor we passed",
+  "gain_db": -12
+ },
+ {
+  "t": 37.58,
+  "sfx": "ui_pop",
+  "note": "a floor we passed",
+  "gain_db": -13
+ },
+ {
+  "t": 37.88,
+  "sfx": "ui_pop",
+  "note": "a floor we passed",
+  "gain_db": -11
+ },
+ {
+  "t": 39.48,
+  "sfx": "ship_creak",
+  "note": "the ice ship",
+  "gain_db": -10
+ },
+ {
+  "t": 40.78,
+  "sfx": "ui_whoosh_short",
+  "note": "to the rocket",
+  "gain_db": -12
+ },
+ {
+  "t": 41.48,
+  "sfx": "rumble",
+  "note": "the rocket",
+  "gain_db": -14,
+  "dur": 1.8
+ },
+ {
+  "t": 43.06,
+  "sfx": "hiss",
+  "note": "liquid air",
+  "gain_db": -11
+ },
+ {
+  "t": 44.7,
+  "sfx": "ui_whoosh_short",
+  "note": "to the scanner",
+  "gain_db": -12
+ },
+ {
+  "t": 45.2,
+  "sfx": "mri",
+  "note": "the scanner",
+  "gain_db": -14
+ },
+ {
+  "t": 46.44,
+  "sfx": "paper_slide",
+  "note": "a hot summer day",
+  "gain_db": -12
+ },
+ {
+  "t": 48.66,
+  "sfx": "fridge_door",
+  "note": "the freezer opens",
+  "gain_db": -7
+ },
+ {
+  "t": 48.76,
+  "sfx": "fridge_hum",
+  "note": "the freezer",
+  "gain_db": -14,
+  "dur": 4.6
+ },
+ {
+  "t": 49.38,
+  "sfx": "glass_clink",
+  "note": "an ice cream",
+  "gain_db": -7
+ },
+ {
+  "t": 50.67,
+  "sfx": "ui_whoosh_short",
+  "note": "the floor turns clear",
+  "gain_db": -13
+ },
+ {
+  "t": 51.32,
+  "sfx": "ui_click_soft",
+  "note": "step 32",
+  "gain_db": -12
+ },
+ {
+  "t": 53.28,
+  "sfx": "stamp",
+  "note": "460 more",
+  "gain_db": -8
+ },
+ {
+  "t": 53.7,
+  "sfx": "rumble",
+  "note": "all the way down",
+  "gain_db": -13,
+  "dur": 2.7
+ },
+ {
+  "t": 53.95,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "all the way down",
+  "gain_db": -4
+ },
+ {
+  "t": 57.73,
+  "sfx": "glass_clink",
+  "note": "a small blue light",
+  "gain_db": -10
+ },
+ {
+  "t": 57.78,
+  "sfx": "waves",
+  "note": "the paper sea",
+  "gain_db": -13,
+  "dur": 16.55
+ },
+ {
+  "t": 58.08,
+  "sfx": "ui_whoosh_short",
+  "note": "it rises",
+  "gain_db": -13
+ },
+ {
+  "t": 58.74,
+  "sfx": "ui_pop",
+  "note": "it opens",
+  "gain_db": -9
+ },
+ {
+  "t": 58.84,
+  "sfx": "paper_slide",
+  "note": "the logo",
+  "gain_db": -11
+ },
+ {
+  "t": 59.54,
+  "sfx": "ui_click_soft",
+  "note": "the name",
+  "gain_db": -11
+ },
+ {
+  "t": 61.82,
+  "sfx": "ui_click_soft",
+  "note": "twice a week",
+  "gain_db": -13
+ },
+ {
+  "t": 63.4,
+  "sfx": "ui_click_soft",
+  "note": "the button",
+  "gain_db": -11
+ },
+ {
+  "t": 64.54,
+  "sfx": "key_down",
+  "note": "subscribe",
+  "gain_db": -3
+ }
+]

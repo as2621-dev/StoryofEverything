@@ -1,0 +1,4 @@
+// p53: one morning in June 1995, in Colorado
+const sc = COLD.open(PART), G0 = sc.world(-1, B + 1), CAM = S("g", null, G0), mp = V4.map(CAM, { center: [-97, 38.5], scale: 1650, r: [1700, 900], k: 13, edge: 3.5 }), co = mp.P([-105.27, 40.01]), rg = V4.rings(G0, C.red, 3), pn = S("circle", { r: 18, fill: C.red, stroke: "#FFFDF4", "stroke-width": 7 }, G0), tg = V4.tag(G0, "5 June 1995", { size: 96, sub: "COLORADO" }), t1 = W(53, "in june"), t2 = W(53, "in colorado");
+sc.on((t) => { const u = seg(t, A, t2 + 0.5, E.io2), z = mix(0.86, 1.35, u), X = 960, Y = 560; CAM.setAttribute("transform", `translate(${X},${Y}) scale(${Math.round(z * 1e4) / 1e4}) translate(${f2(-co[0] * u)},${f2(-co[1] * u)})`); const px = X + co[0] * (1 - u) * z, py = Y + co[1] * (1 - u) * z, l = land(t, t1 - 0.05); V4.xf(pn, px, py, { s: l.s, o: l.o }); rg(t, t2 - 0.05, px, py, 170); tg.at(px, py - 172, { s: l.s, o: l.o }); }, -1, B + 1);
+sc.done();

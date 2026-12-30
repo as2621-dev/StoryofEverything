@@ -1,0 +1,4 @@
+// p59: five seconds is not much time to cool a cloud and watch it
+const sc = COLD.open(PART, { theme: "navy" }), G0 = sc.world(-1, B + 1), w = (s) => W(59, s), t1 = w("five seconds"), t2 = w("not much"), t3 = w("to cool"), t4 = w("watch it"); COLD.deep(G0); const sw = COLD.stopwatch(G0, 290), cl = COLD.cloud(G0, { n: 58, r: 15, seed: "sh" }), bw = COLD.bowl(G0, 520, 290);
+sc.on((t) => { const u = seg(t, t1 - 0.1, t4 - 0.15, E.lin), k = seg(t, t4 - 0.15, t4 + 0.45, E.lin); const l = land(t, A + 0.1), p = 0.035 * win(t, t4 - 0.2, t4 + 0.4, 0.08, 0.3); sw.at(560, 600, { s: l.s + p, o: l.o }).set(4.7 * u, (4.7 * u).toFixed(1) + " s"); V4.op(bw.g, 1 - seg(t, t4 - 0.15, t4)); bw.at(1330, 690); cl.paint(t, 1330, 545 + 900 * k * k, mix(150, 118, u), mix(0.86, 0.5, u), { glow: 0.3 }); t2; t3; }, -1, B + 1);
+sc.done();

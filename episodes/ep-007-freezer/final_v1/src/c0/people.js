@@ -1,0 +1,4 @@
+// p1: people made it: the scientists in front of their screen
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), CAM = S("g", null, G0); COLD.room(CAM, { wall: "#C9CFC9", floor: "#8C9296", y: 960 }); const tm = V4.pic(CAM, "team", { w: 1990, ax: 0.5, ay: 1 }), SC = S("g", null, CAM); S("path", { d: V4.rr(-690, -196, 1380, 392, 12), fill: Kit.paperFill(st.svg, "#122135") }, SC); const s1 = V4.stars(SC, "pe", 70, [-670, -180, 670, 180]), cl = COLD.cloud(SC, { n: 64, r: 8.5, seed: "people" }); GPS;
+sc.on((t) => { const z = 1 + 0.045 * seg(t, A, B, E.sine); CAM.setAttribute("transform", `translate(960,560) scale(${f2(z * 1000) / 1000}) translate(-960,-560)`); tm.at(960, 1094); SC.setAttribute("transform", "translate(958,272)"); s1(t); cl.paint(t, 0, 0, 104 * (1 + 0.05 * Math.sin(t * 1.7)), 0.04, { glow: 0.85 }); }, -1, B + 1);
+sc.done();

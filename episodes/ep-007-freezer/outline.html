@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Cold outline</title>
+<meta name="claude:search" content="Outline for a five-chapter explainer video on how people made things colder and colder, from pond ice and the fridge to liquid air, liquid helium and the Bose-Einstein condensate. It opens with a staircase drawn to scale, one step per degree, then lists each chapter's story, timing, uses and pictures, with a note box under each. Also known as a video treatment, beat sheet or script plan.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+/* The page goes down the same staircase as the film: a summer day on top, every chapter one floor colder and darker. */
+:root{--bg:#f6fafb;--ink:#13242e;--soft:#43576a;--link:#14578f;--line:#c9d8df;--tint:#e4eff4;
+  --sun:#ffd45e;--sunink:#1b2733;--paper:#fffdf4;
+  --f0:#ffebb0;--f1:#e9f5f9;--f2:#c8e5ef;--f3:#9ed0e5;--f4:#1d5a8b;--f5:#0f2f55;--f6:#081a30;--dark:#f1f8fb;
+  --s2:#eaf6fa;--s3:#a9d5e8;--s4:#2f75a8;--s5:#0b2340;--warm:#d8431f;--cold:#1d5f93;--beam:#b87400;--pale:#dcebf2}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1820;--ink:#e6f0f4;--soft:#a5bac6;--link:#8cc6f2;--line:#2b414f;--tint:#142630;
+  --sun:#443711;--sunink:#fff2cb;--paper:#1a1f1e;--f0:#352d15;--f1:#24414d;--f2:#1c394a;--f3:#17334a;--f4:#133453;--f5:#0d2440;--f6:#071424;
+  --warm:#ff7a55;--cold:#6db3e6;--beam:#ffd45e;--pale:#23394a;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0e1820;--ink:#e6f0f4;--soft:#a5bac6;--link:#8cc6f2;--line:#2b414f;--tint:#142630;
+  --sun:#443711;--sunink:#fff2cb;--paper:#1a1f1e;--f0:#352d15;--f1:#24414d;--f2:#1c394a;--f3:#17334a;--f4:#133453;--f5:#0d2440;--f6:#071424;
+  --warm:#ff7a55;--cold:#6db3e6;--beam:#ffd45e;--pale:#23394a;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.band,.floor{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3{font-weight:800;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(31px,4vw,48px)}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+h3{font-size:24px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:var(--link)}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+.hero{background:var(--sun);color:var(--sunink)}
+.hero .in{display:grid;gap:26px 52px;grid-template:"head" "pic" "need"/minmax(0,1fr)}
+.head{grid-area:head}.head p{margin:16px 0 0;font-size:19px}
+.need{grid-area:need;align-self:start;background:var(--paper);border-radius:12px;padding:22px 24px 12px}.need h2{font-size:24px}
+.need ol{margin:0;padding-left:1.3em;max-width:62ch}.need li{margin-bottom:10px;padding-left:4px}
+.shaft{grid-area:pic;margin:0 auto;width:100%;max-width:470px}
+.shaft svg{display:block;width:100%}
+.shaft text{font-size:14px;fill:var(--sunink)}.shaft .b{font-weight:800}.shaft text.iw{fill:#f1f8fb}.shaft text.on{fill:#ffd45e}
+.ln{stroke:var(--sunink);fill:none;stroke-width:1.5}.thick{stroke-width:2.5}.st{fill:none;stroke:#13242e;stroke-width:1.4;stroke-opacity:.6}.st.pale{stroke:#fff;stroke-opacity:.55}
+.s2{fill:var(--s2)}.s3{fill:var(--s3)}.s4{fill:var(--s4)}.s5{fill:var(--s5)}.zoom{fill:var(--sunink);fill-opacity:.16}
+.sun{fill:#fff8df}.dot{fill:#ffd45e}
+.glow{fill:#fff3b0;fill-opacity:.7}.leg,.arm{stroke:#13242e;stroke-width:2.5;fill:none}.coat{fill:#d8431f}.face{fill:#9c6644}.hat{fill:#13242e}.lamp{fill:#ffd45e;stroke:#13242e;stroke-width:1.5}
+#kid{transition:transform .9s cubic-bezier(.5,0,.3,1)}
+@media(prefers-reduced-motion:reduce){#kid{transition:none}}
+.pick{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:14px}
+.pick button{font:600 15px/1.2 Rubik,"Segoe UI",system-ui,sans-serif;min-height:44px;padding:8px 2px;border:2px solid var(--sunink);border-radius:8px;background:transparent;color:var(--sunink);cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--sunink);color:var(--sun)}
+.say{margin-top:14px;min-height:14.4em}.say .left{font-size:21px;font-weight:800;margin-bottom:8px}
+.say dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px}.say dt{font-weight:700}.say dd{margin:0}
+.shaft figcaption{font-size:15px;line-height:1.45;margin-top:12px}
+@media(min-width:940px){.hero .in{grid-template:"head pic" auto "need pic" 1fr/minmax(0,1fr) minmax(0,1fr)}.say{min-height:11em}}
+
+.tricks{display:grid;gap:26px 34px;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));margin-top:22px}
+.tricks figure{margin:0}.tricks svg{display:block;width:100%;max-width:300px;background:var(--tint);border-radius:10px;margin-bottom:14px}
+.tricks h3{font-size:19px;margin-bottom:8px}.tricks p{font-size:16px;margin-bottom:8px}.tricks .back{font-size:15px;color:var(--soft)}
+.tricks text{font-size:13px;fill:#13242e;font-weight:500}
+.warm{fill:var(--warm)}.cold{fill:var(--cold)}.water{fill:var(--s3)}.tail{stroke:var(--warm);stroke-width:2;stroke-opacity:.55;fill:none}
+.wall,.arrow{stroke:var(--ink);stroke-width:2.5;fill:none}.hx .wall,.hx .arrow{stroke:#13242e}.beam{stroke:var(--beam);stroke-width:4;fill:none}
+.h1{fill:#f3a27f}.h2{fill:#f0dcc0}.h3{fill:#9ccbe2}.h4{fill:#62a9d1}
+
+.floor{background:var(--fl);color:var(--fi,var(--ink))}
+.f0{--fl:var(--f0)}.f1{--fl:var(--f1)}.f2{--fl:var(--f2)}.f3{--fl:var(--f3)}.f4{--fl:var(--f4)}.f5{--fl:var(--f5)}.f6{--fl:var(--f6)}
+.f4,.f5,.f6{--fi:var(--dark)}
+.ch{display:grid;gap:14px 40px}
+.fig b{display:block;font-size:56px;font-weight:800;line-height:1}
+.fig.word b{font-size:29px;line-height:1.1}.fig.long b{font-size:22px;line-height:1.1}
+.fig span{display:block;margin-top:8px;font-size:15px;line-height:1.4}
+.time{margin:4px 0 8px;font-size:15px;font-variant-numeric:tabular-nums}
+.track{position:relative;height:8px;border-radius:4px;background:color-mix(in srgb,currentColor 20%,transparent);margin-bottom:16px}
+.track i{position:absolute;inset-block:0;left:calc(var(--a)/760*100%);width:calc((var(--b) - var(--a))/760*100%);border-radius:4px;background:currentColor}
+.side{align-self:start;display:grid;gap:14px;font-size:16px;line-height:1.5}.side b{display:block}.side p{margin:0}
+.side .good{background:var(--paper);color:var(--sunink);border-radius:10px;padding:14px 16px}
+.own{display:block;font-size:15px;font-weight:500}
+.own textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:17px;font-weight:400;line-height:1.5;color:var(--sunink);background:var(--paper);border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:8px;padding:10px 12px;resize:vertical}
+.said{display:block;min-height:1.5em;font-weight:400}
+@media(min-width:700px){.ch{grid-template-columns:196px minmax(0,1fr)}.side,.own{grid-column:2}}
+@media(min-width:1060px){.ch{grid-template-columns:200px minmax(0,1fr) 300px}.side{grid-column:3;grid-row:1/span 2}.own{grid-column:2}}
+
+.tint{background:var(--tint)}
+.cols{display:grid;gap:26px 44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:22px}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.cols h3{font-size:20px;margin-bottom:8px}.cols p{margin:0}
+.cols ul{margin:0;padding:0;list-style:none;font-size:16px}.cols li{margin-bottom:9px}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <div class="head">
+    <h1>The coldest thing ever measured was in a box on a space station. People made it.</h1>
+    <p>This is the new story for the freezer film. It has one job, making things colder. It starts with ice from a pond, goes down past your fridge, liquid nitrogen and liquid helium, and ends at the Bose-Einstein condensate and what comes after it.</p>
+    <p>Five chapters, about 12 and a half minutes, made so children can follow it. No script is written yet.</p>
+  </div>
+  <figure class="shaft">
+      <svg viewBox="0 0 400 470" role="img" aria-label="A shaft with a staircase, drawn to scale, one step for each degree Fahrenheit. Ice is at the top with 492 steps left, a home freezer at 460, liquid nitrogen at 139, Pluto at 73, a crater on the Moon at 45. A magnified view of the last ten steps shows liquid helium at 8, empty space at 5, the coldest nebula at 2 and the atoms of 2026 almost at the bottom.">
+        <circle cx="350" cy="26" r="17" class="sun"/>
+        <path d="M0 52H400" class="ln thick"/>
+        <rect x="150" y="52" width="86" height="25.6" class="s2"/><rect x="150" y="77.6" width="86" height="256.8" class="s3"/>
+        <rect x="150" y="334.4" width="86" height="104.8" class="s4"/><rect x="150" y="439.2" width="86" height="6.4" class="s5"/>
+        <path d="M150 52H160.8V56.1H171.5V60.2H182.2V64.3H193.0V68.4H203.8V72.5H214.5V76.6H225.2V80.7H236.0V84.8H225.2V88.9H214.5V93.0H203.8V97.1H193.0V101.2H182.2V105.3H171.5V109.4H160.8V113.5H150.0V117.6H160.8V121.7H171.5V125.8H182.2V129.9H193.0V134.0H203.8V138.1H214.5V142.2H225.2V146.3H236.0V150.4H225.2V154.5H214.5V158.6H203.8V162.7H193.0V166.8H182.2V170.9H171.5V175.0H160.8V179.1H150.0V183.2H160.8V187.3H171.5V191.4H182.2V195.5H193.0V199.6H203.8V203.7H214.5V207.8H225.2V211.9H236.0V216.0H225.2V220.1H214.5V224.2H203.8V228.3H193.0V232.4H182.2V236.5H171.5V240.6H160.8V244.7H150.0V248.8H160.8V252.9H171.5V257.0H182.2V261.1H193.0V265.2H203.8V269.3H214.5V273.4H225.2V277.5H236.0V281.6H225.2V285.7H214.5V289.8H203.8V293.9H193.0V298.0H182.2V302.1H171.5V306.2H160.8V310.3H150.0V314.4H160.8V318.5H171.5V322.6H182.2V326.7H193.0V330.8" class="st"/><path d="M193.0 330.8H203.8V334.9H214.5V339.0H225.2V343.1H236.0V347.2H225.2V351.3H214.5V355.4H203.8V359.5H193.0V363.6H182.2V367.7H171.5V371.8H160.8V375.9H150.0V380.0H160.8V384.1H171.5V388.2H182.2V392.3H193.0V396.4H203.8V400.5H214.5V404.6H225.2V408.7H236.0V412.8H225.2V416.9H214.5V421.0H203.8V425.1H193.0V429.2H182.2V433.3H171.5V437.4H160.8V441.5H150.0V445.6" class="st pale"/>
+        <path d="M150 52V445.6H236V52" class="ln thick"/>
+        <path d="M236 437.6L264 226V446L236 445.6Z" class="zoom"/>
+        <rect x="264" y="226" width="132" height="44" class="s4"/><rect x="264" y="270" width="132" height="176" class="s5"/>
+        <path d="M264 424h132M264 402h132M264 380h132M264 358h132M264 336h132M264 314h132M264 292h132M264 270h132M264 248h132" class="st pale"/>
+        <text x="264" y="217" class="b">Last ten steps</text>
+        <text x="274" y="264" class="iw" id="in3">Liquid helium <tspan class="b">8</tspan></text><text x="274" y="330" class="iw">Empty space <tspan class="b">5</tspan></text><text x="274" y="396" class="iw">Coldest nebula <tspan class="b">2</tspan></text><text x="274" y="440" class="iw" id="in4">Atoms, 2026</text>
+        <circle cx="382" cy="438" r="4.5" class="dot"/>
+        <text x="137" y="43" text-anchor="end">Ice <tspan class="b">492</tspan></text><path d="M142 77.6h8" class="ln"/><text x="137" y="82.6" text-anchor="end">Your freezer <tspan class="b">460</tspan></text><path d="M142 334.4h8" class="ln"/><text x="137" y="339.4" text-anchor="end">Liquid nitrogen <tspan class="b">139</tspan></text><path d="M142 387.2h8" class="ln"/><text x="137" y="392.2" text-anchor="end">Pluto <tspan class="b">73</tspan></text><path d="M142 409.6h8" class="ln"/><text x="137" y="414.6" text-anchor="end">Moon crater <tspan class="b">45</tspan></text>
+        <g id="kid" transform="translate(163 52.0)"><circle cx="11" cy="-10" r="15" class="glow"/><path d="M-3 0v-7M3 0v-7" class="leg"/><path d="M-7-5L-4-18H4L7-5Z" class="coat"/><circle cy="-22" r="5" class="face"/><path d="M-6-22a6 6 0 0 1 12 0z" class="hat"/><path d="M4-14l6 1" class="arm"/><rect x="8" y="-13" width="6" height="8" rx="2" class="lamp"/></g>
+      </svg>
+    <div class="pick" role="group" aria-label="Pick a floor"><button type="button" aria-pressed="true">Ice</button><button type="button" aria-pressed="false">Fridge</button><button type="button" aria-pressed="false">Air</button><button type="button" aria-pressed="false">Helium</button><button type="button" aria-pressed="false">Light</button></div>
+    <div class="say" aria-live="polite">
+      <p class="left" id="left">492 steps left</p>
+      <dl><dt>How</dt><dd id="how">Cut it from a pond in winter, then keep the warm out.</dd><dt>Good for</dt><dd id="good">Cold drinks, ice cream, fresh food in summer.</dd><dt>Stops</dt><dd id="stop">It needs a cold winter, and it melts.</dd></dl>
+    </div>
+    <figcaption>Drawn to scale, one step for every degree Fahrenheit. The film would use this staircase, and a child with a lamp who walks down it with us.</figcaption>
+  </figure>
+  <div class="need">
+    <h2>What I need from you</h2>
+    <ol>
+      <li>The story: say go, or write what to change. There is a note box under every chapter, and it saves as you type.</li>
+      <li>The title. I’d pick “Nothing in the Known Universe Is Colder Than This Box”. Of the titles that are strictly true, it did best in our blind title test (the judges are AI, not viewers). It is the atoms in the box that are cold, not the box, and the film says so in the first minute. The plainer choice is “What Is the Coldest Place in the Universe?”</li>
+      <li>Our five-minute fridge sample, “The Machine That Doesn’t Make Cold”. This film tells the same part of the story, so I’d let it take that one’s place.</li>
+    </ol>
+  </div>
+</div></header>
+
+<main>
+<section class="band"><div class="in">
+  <h2>Three tricks and one helper do all of it</h2>
+  <p>You asked how we get to colder and colder temperatures. These are the ways, and two of the tricks come back later in the film. In the drawings, red is fast and warm, blue is slow and cold.</p>
+  <div class="tricks"><figure><svg viewBox="0 0 220 120" role="img" aria-label="Fast bits fly up out of a puddle, slow bits stay in it."><ellipse cx="106" cy="96" rx="84" ry="17" class="water"/><path d="M66 78l6-18M104 74l3-30M140 78l9-22M168 82l14-40" class="tail"/><circle cx="74" cy="53" r="5" class="warm"/><circle cx="108" cy="37" r="5" class="warm"/><circle cx="152" cy="49" r="5" class="warm"/><circle cx="185" cy="34" r="5" class="warm"/><circle cx="48" cy="95" r="5" class="cold"/><circle cx="74" cy="101" r="5" class="cold"/><circle cx="100" cy="94" r="5" class="cold"/><circle cx="126" cy="102" r="5" class="cold"/><circle cx="152" cy="95" r="5" class="cold"/></svg><figcaption><h3>Trick one: let it dry</h3><p>The fastest bits fly off, the slow ones stay, and slow means cold. You know it from getting out of a pool in the wind.</p><p class="back"><b>Where it’s used:</b> In your fridge, and in the step that makes the Bose-Einstein condensate.</p></figcaption></figure><figure><svg viewBox="0 0 220 120" role="img" aria-label="Bits crowded into a small space on the left rush through a narrow opening and spread out on the right."><path d="M12 28H82V52H102L122 14H210M12 92H82V68H102L122 106H210M12 28V92" class="wall"/><circle cx="24" cy="40" r="5" class="warm"/><circle cx="38" cy="44" r="5" class="warm"/><circle cx="53" cy="39" r="5" class="warm"/><circle cx="69" cy="43" r="5" class="warm"/><circle cx="25" cy="55" r="5" class="warm"/><circle cx="41" cy="60" r="5" class="warm"/><circle cx="56" cy="55" r="5" class="warm"/><circle cx="71" cy="60" r="5" class="warm"/><circle cx="24" cy="72" r="5" class="warm"/><circle cx="39" cy="78" r="5" class="warm"/><circle cx="55" cy="73" r="5" class="warm"/><circle cx="70" cy="79" r="5" class="warm"/><circle cx="132" cy="38" r="5" class="cold"/><circle cx="168" cy="28" r="5" class="cold"/><circle cx="200" cy="50" r="5" class="cold"/><circle cx="146" cy="64" r="5" class="cold"/><circle cx="182" cy="76" r="5" class="cold"/><circle cx="134" cy="90" r="5" class="cold"/><circle cx="206" cy="96" r="5" class="cold"/><path d="M88 60h18m-6-5l7 5l-7 5" class="arrow"/></svg><figcaption><h3>Trick two: squeeze and let go</h3><p>Squeeze air and it gets warm. Let the warmth go, then let the air out, and it comes out colder than before. You know both halves from a bicycle pump and a tire.</p><p class="back"><b>Where it’s used:</b> Liquid air, liquid helium, and the record on the space station.</p></figcaption></figure><figure><svg viewBox="0 0 220 120" class="hx" role="img" aria-label="New warm air flows in through an outer pipe and gets colder along the way. Cold air flows out the other way through the inner pipe."><rect x="10" y="18" width="67" height="84" class="h1"/><rect x="77" y="18" width="67" height="84" class="h2"/><rect x="144" y="18" width="66" height="84" class="h3"/><rect x="10" y="45" width="67" height="30" class="h2"/><rect x="77" y="45" width="67" height="30" class="h3"/><rect x="144" y="45" width="66" height="30" class="h4"/><path d="M10 45H210M10 75H210M10 18H210M10 102H210" class="wall"/><text x="20" y="36">new air in</text><path d="M104 32h40m-7-5l8 5l-8 5" class="arrow"/><text x="203" y="65" text-anchor="end">cold air out</text><path d="M112 60H72m7-5l-8 5l8 5" class="arrow"/></svg><figcaption><h3>The helper: a heat exchanger</h3><p>A pipe inside a pipe. The cold air going out cools the new air coming in, so every round starts colder than the one before.</p><p class="back"><b>Where it’s used:</b> It turns trick two from 18 degrees colder into 380.</p></figcaption></figure><figure><svg viewBox="0 0 220 120" role="img" aria-label="Six beams of light point at one atom from all sides."><path d="M18 60L86 60m-9-6l10 6l-10 6" class="beam"/><path d="M202 60L134 60m9-6l-10 6l10 6" class="beam"/><path d="M110 2L110 36m-6-9l6 10l6-10" class="beam"/><path d="M110 118L110 84m-6 9l6-10l6 10" class="beam"/><path d="M44 104L91 74m-11 0l12-1l-6 10" class="beam"/><path d="M176 16L129 46m11 0l-12 1l6-10" class="beam"/><circle cx="110" cy="60" r="14" class="cold"/></svg><figcaption><h3>Trick three: push back with light</h3><p>Light gives an atom a tiny push. With beams from all sides, whichever way the atom goes, it runs into one and slows down.</p><p class="back"><b>Where it’s used:</b> Only needed for the last eight steps.</p></figcaption></figure></div>
+</div></section>
+
+  <section class="floor f0" id="opening"><div class="in ch">
+    <div class="fig word"><b>The question</b><span>How did we get from a block of pond ice to the coldest thing anyone has measured, and what is all that cold good for?</span></div>
+    <div class="txt"><h3>Opening: the box</h3><p class="time">0:00 to 1:10</p><div class="track" style="--a:0;--b:70"><i></i></div>
+      <p>On a space station above the Earth there is a cabinet the size of a fridge. In November 2026, scientists told the world what had happened inside. For seven seconds, a tiny cloud of atoms was colder than Pluto and colder than the empty space outside the window. As far as anyone knows, nothing colder has ever been measured. And people made it.</p><p>What is cold? Everything is made of tiny bits that never stop moving. In the air around you, they go about 1,000 miles an hour. The slower they move, the colder it is. So cold has a bottom, almost 460 degrees below zero, where they could not go any slower.</p><p>Two hundred years ago, the coldest thing you could buy was a block of ice from a pond. From there to the bottom is 492 degrees, so we draw a staircase with 492 steps. Then the five chapter names come up.</p>
+    </div>
+    <div class="side"><div><b>On screen</b><p>The station, the cabinet, a glowing dot. Then the staircase, cut open like a dollhouse. A child picks up a lamp and starts down.</p></div></div>
+    <label class="own" for="n-opening">Your note on the opening<textarea id="n-opening" data-id="opening" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+  <section class="floor f1" id="ice"><div class="in ch">
+    <div class="fig"><b>492</b><span>steps left. Ice from a pond, 32 degrees</span></div>
+    <div class="txt"><h3>1. The ice</h3><p class="time">1:10 to 2:50</p><div class="track" style="--a:70;--b:170"><i></i></div>
+      <p>In 1833 a ship leaves Boston for India with 180 tons of pond ice. It will be four months at sea and cross the equator twice, and there is no machine on board.</p><p>The plan is to keep the warm out: a wall of planks and tree bark, hay on top, and the blocks packed so tightly that they make one big block. The warm air can only get at the outside. In Calcutta, nearly 100 tons are still ice.</p><p>But somebody has to wait for a cold winter, and ice melts at 32 degrees.</p>
+    </div>
+    <div class="side"><div class="good"><b>What it gave us</b><p>Cold drinks, ice cream, and food that stays fresh in summer.</p></div><div><b>It leaves you asking</b><p>Can you make cold without a winter?</p></div><div><b>On screen</b><p>The ship cut open. Hot sun on deck, a white block inside a thick brown wall below.</p></div></div>
+    <label class="own" for="n-ice">Your note on the ice<textarea id="n-ice" data-id="ice" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+  <section class="floor f2" id="fridge"><div class="in ch">
+    <div class="fig"><b>460</b><span>steps left. A freezer at home, 0 degrees</span></div>
+    <div class="txt"><h3>2. The fridge</h3><p class="time">2:50 to 4:55</p><div class="track" style="--a:170;--b:295"><i></i></div>
+      <p>Australia, the 1850s. Ice comes by ship from Boston, more than four months away. The story goes that James Harrison, who printed a newspaper, was cleaning his metal letters with a liquid that dries very fast, and they turned icy cold. That is trick one.</p><p>He put it in a loop of pipe. Inside the box, the liquid turns into a gas and takes the warmth along. Outside, a pump squeezes the gas back into a liquid, and the warmth comes out. Your fridge does the same, and that is why its back is warm.</p><p>In 1882 a sailing ship takes frozen meat from New Zealand to London, 98 days, right through the tropics. The cold air is supposed to go round the hold, and one day it stops. The captain ties on a rope, climbs in and saws new air holes. He nearly freezes, the crew pull him out, and the meat gets there frozen.</p><p>But a fridge needs something that turns back into a liquid when you squeeze it. Air in a warm room doesn’t, however hard you squeeze. Its bits are too fast to stick together.</p>
+    </div>
+    <div class="side"><div class="good"><b>What it gave us</b><p>Food from the other side of the world, medicine that keeps, and ice rinks in July.</p></div><div><b>It leaves you asking</b><p>How do you make the air itself cold enough?</p></div><div><b>On screen</b><p>A kitchen fridge cut open, with the loop. Then the ship, and the captain on his rope.</p></div></div>
+    <label class="own" for="n-fridge">Your note on the fridge<textarea id="n-fridge" data-id="fridge" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+  <section class="floor f3" id="air"><div class="in ch">
+    <div class="fig"><b>139</b><span>steps left. Liquid nitrogen, 320 degrees below zero</span></div>
+    <div class="txt"><h3>3. The air</h3><p class="time">4:55 to 6:55</p><div class="track" style="--a:295;--b:415"><i></i></div>
+      <p>Munich, 1895. Carl Linde builds cooling machines for dairies and ice rinks. Now he wants to turn air into a liquid, with trick two. He squeezes the air, waits for the warmth to go, and lets it out. It gets about 18 degrees colder. He needs about twenty times that.</p><p>So he adds the heat exchanger, a pipe inside a pipe, and every round starts colder than the one before. A duck’s legs work like that too: the warm blood going down warms the cold blood coming up, so the duck can stand on ice.</p><p>On the third day it runs. “Amid rising clouds,” he wrote, “we let the beautiful bluish liquid pour into a large tin bucket.”</p><p>But 26 steps further down, nitrogen freezes solid. And two gases have still not turned liquid: hydrogen and helium.</p>
+    </div>
+    <div class="side"><div class="good"><b>What it gave us</b><p>As liquid air warms up, its gases leave one after another, so you can catch each one. Oxygen for hospitals and rockets, neon for bright signs, and liquid nitrogen, which freezes ice cream into little dots.</p></div><div><b>It leaves you asking</b><p>How do you get to the last gas of all?</p></div><div><b>On screen</b><p>The pipe in a pipe, with the air going round and getting bluer. Then the bucket in a white cloud.</p></div></div>
+    <label class="own" for="n-air">Your note on the air<textarea id="n-air" data-id="air" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+  <section class="floor f4" id="helium"><div class="in ch">
+    <div class="fig"><b>8</b><span>steps left. Liquid helium, 452 degrees below zero</span></div>
+    <div class="txt"><h3>4. The helium</h3><p class="time">6:55 to 8:55</p><div class="track" style="--a:415;--b:535"><i></i></div>
+      <p>Leiden, in the Netherlands, the summer of 1908. Heike Kamerlingh Onnes is up before dawn. Helium is still too warm for trick two to work on it. So his plan is a relay race. Liquid air cools hydrogen until trick two can make it liquid. Then liquid hydrogen cools helium until trick two can do it once more.</p><p>Evening comes. The helium has gone round twenty times, he is on his last flask of hydrogen, and there is nothing to see in the glass. Then a visitor looks at the thermometer and says it seems to be standing in liquid. Onnes holds up a lamp. There it is, a little teacup full. The same evening, he gets it colder than empty space.</p><p>But helium is the last gas to turn liquid. It can take you a few steps further, and after that, whatever touches the atoms warms them up. The first 484 steps took 75 years. The last eight have taken 118 so far.</p>
+    </div>
+    <div class="side"><div class="good"><b>What it gave us</b><p>Electricity that doesn’t run down. In an ordinary wire something always slows it. In some metals this cold, nothing does. In 1932 a ring with a current going round in it went from Leiden to London in liquid helium, with no battery, and it was still going when it got there. Such a ring is a strong magnet. Today they let doctors look inside you without a cut, and lift a train that has reached 375 miles an hour.</p></div><div><b>It leaves you asking</b><p>How do you cool something without touching it?</p></div><div><b>On screen</b><p>The lamp, the glass, and the thin line of liquid that suddenly shows. Then the ring, still running, and the train.</p></div></div>
+    <label class="own" for="n-helium">Your note on the helium<textarea id="n-helium" data-id="helium" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+  <section class="floor f5" id="light"><div class="in ch">
+    <div class="fig long"><b>0.00000000002</b><span>steps left. If each step were as high as a stair at home, that is far less than the width of an atom.</span></div>
+    <div class="txt"><h3>5. The light</h3><p class="time">8:55 to 11:05</p><div class="track" style="--a:535;--b:665"><i></i></div>
+      <p>With light. In 1985 a team at Bell Labs in New Jersey points six laser beams at a cloud of atoms. The light is tuned so that an atom only catches the beam it is running into. That is trick three. Carl Wieman, who used it ten years later: “It’s like running in a hail storm so that no matter what direction you run the hail is always hitting you in the face. So you stop.”</p><p>But light alone gets stuck, because every push is also a little kick. So trick one comes back. The fastest atoms fly off, like steam from hot chocolate, and the rest get colder. One morning in June 1995, in Colorado, 2,000 atoms stop being a crowd and start to march in step, like one big atom. That is a Bose-Einstein condensate, named after two men who had worked out seventy years earlier that it would happen. The other atoms around it creep along at three feet an hour. A snail is faster.</p><p>Then the ground gets in the way. The cloud drops, and a twentieth of a second later there is nothing left to watch. So they take it to a place where nothing drops, a space station, and trick two comes back. They hold the cloud tight with light, let go, and for seven seconds it spreads out and gets colder still. That is the box from the opening.</p><p>Nobody can ever reach the bottom. But nobody has found a limit to how close you can get.</p>
+    </div>
+    <div class="side"><div class="good"><b>What it gave us</b><p>The right time: clocks that toss up a ball of cold atoms, like a fountain, help keep the time your phone shows. A sensor that found a tunnel under the ground, because atoms fall a tiny bit differently above a hole. And the condensate does something stranger. In one, light was slowed from 186,000 miles a second to 38 miles an hour.</p></div><div><b>It leaves you asking</b><p>What could we do with even more cold?</p></div><div><b>On screen</b><p>An atom as a paper ball in a storm of light, slower and slower. Then a crowd of 2,000 that turns into one shape.</p></div></div>
+    <label class="own" for="n-light">Your note on the light<textarea id="n-light" data-id="light" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+  <section class="floor f6" id="end"><div class="in ch">
+    <div class="fig word"><b>Even colder</b><span>What would we get if we could go as cold as we like?</span></div>
+    <div class="txt"><h3>End: a few dark steps</h3><p class="time">11:05 to 12:40</p><div class="track" style="--a:665;--b:760"><i></i></div>
+      <p>The slower an atom is, the longer you can watch it fall, and then even a tiny pull shows.</p><p><b>Being built.</b> Near Chicago there is an old shaft, 330 feet deep, a little deeper than our staircase would be. Scientists are going to let clouds of atoms fall down it, colder than outer space. They are looking for dark matter, which nobody has ever seen. And NASA is building a sensor that will feel water under the ground from orbit.</p><p><b>Hoped for.</b> A wire that loses no electricity, even in a warm room. Power from the desert could reach a city across the country. How to make one is too hard for the biggest computers to work out. So scientists let very cold atoms act out what the electricity does, like a play in slow motion, and watch. In 2025 a team got their atoms five times colder than before. To make something that works warm, they first have to go colder.</p><p><b>And as cold as we like?</b> Nobody knows. But nobody knew on the floors above, either. The people who shipped ice were not thinking of rockets. The people who made liquid air were not thinking of hospital scanners.</p>
+    </div>
+    <div class="side"><div><b>On screen</b><p>The whole staircase lit up, with a few dark steps below the lamp. Then a kitchen on a hot day. The child opens the freezer and takes out an ice cream.</p></div></div>
+    <label class="own" for="n-end">Your note on the end<textarea id="n-end" data-id="end" rows="2"></textarea><span class="said" role="status"></span></label>
+  </div></section>
+</main>
+
+<section class="band tint"><div class="in">
+  <h2>What I decided, and why</h2>
+  <div class="cols two">
+    <div><h3>Liquid nitrogen and the heat exchanger are one step</h3><p>You named them as two ways to get cold. The heat exchanger is how you make liquid nitrogen, so both are in chapter three.</p></div>
+    <div><h3>What makes it right for children</h3><p>No embryos, no kidneys, no tanks with people in them. Nobody gets hurt: the captain is very cold, and then he is fine. The frozen meat stays in its sacks. Nothing in it is dangerous to copy, which is why trick two is a bicycle pump and not a spray can.</p></div>
+    <div><h3>Veritasium has told part of this</h3><p>One film on ice and the fridge (12.6 million views) and one on the way to liquid helium (26.5 million). So people want this story, and ours has to be different. It is 12 minutes long, says at every step what the cold is good for, and goes on to light, the condensate and this November’s record, which those two don’t show.</p></div>
+    <div><h3>The record is one team’s result</h3><p>It came out on 5 November 2026, and nobody has repeated it yet. So the film says “as far as anyone knows”.</p></div>
+    <div><h3>Two stories I had to soften</h3><p>Harrison’s icy letters may be a legend: the State Library of Victoria tells it, but I found no record from his own time. And Linde was not the first to make liquid air, only the first to make it by the bucket.</p></div>
+    <div><h3>Left out to keep it short</h3><p>Two more ways to get cold, with magnets and with a mix of two kinds of helium. Quantum computers. And ships that find their way without GPS, using cold atoms, which could go into the last part if you’d like more about the future.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Where the facts come from</h2>
+  <p>A script looked for 97 quotes on the pages they come from and found every one, six of them in copies saved the same evening. The steps on the staircase are my own sums from those temperatures.</p>
+  <div class="cols"><div><h3>The opening</h3><ul><li><a href="https://www.science.org/doi/10.1126/science.aea5324">Science: the record, 5 November 2026</a></li><li><a href="https://www.sciencenews.org/article/lowest-temperature-china-space-station">Science News: the record, explained</a></li><li><a href="https://www.discovermagazine.com/china-s-space-station-cools-atoms-to-a-record-low-9-7-trillionths-of-a-degree-above-absolute-zero-49926">Discover: how big the cabinet is</a></li><li><a href="https://www.nasa.gov/missions/station/iss-research/cold-atom-laboratory/the-coolest-experiment-in-the-universe/">NASA: hummingbirds and snails</a></li><li><a href="https://www.nist.gov/blogs/taking-measure/how-low-can-temperature-go-lord-kelvin-and-science-absolute-zero">NIST: why cold has a bottom</a></li><li><a href="https://www.almaobservatory.org/en/press-releases/alma-reveals-ghostly-shape-of-coldest-place-in-the-universe/">ALMA: the coldest nebula</a></li></ul></div><div><h3>The ice</h3><ul><li><a href="https://todayinsci.com/T/Tudor_Frederic/IceTradeAmericaToIndia.htm">The report from Calcutta, 1833</a></li><li><a href="https://www.wired.com/2010/09/0913calcutta-ice-ship/">Wired: how much ice was left</a></li><li><a href="https://www.americanheritage.com/cold-mine?page=show">American Heritage: ice cream and iceboxes</a></li></ul></div><div><h3>The fridge</h3><ul><li><a href="https://epress.lib.uts.edu.au/journals/index.php/sydney_journal/article/download/2368/2585">Sydney Journal: ice from Boston</a></li><li><a href="https://blogs.slv.vic.gov.au/our-stories/victorian-patents-a-window-on-the-past/">State Library Victoria: Harrison’s machine</a></li><li><a href="https://hec.lrfoundation.org.uk/whats-on/blogs/first-and-famous-dunedin">Lloyd’s Register Foundation: the captain and the rope</a></li><li><a href="https://www.nzherald.co.nz/the-country/news/pastures-past-new-zealands-first-frozen-meat-shipment-in-1882/MGWJDDCAFNGTXJHC7S36BDFICQ">NZ Herald: 98 days to London</a></li></ul></div><div><h3>The air</h3><ul><li><a href="https://www.vhkk.org/page/firmenschr/pdf/Unterlagen/Linde-Chronik.pdf">Linde’s own chronicle, in German</a></li><li><a href="https://assets.linde.com/-/media/global/engineering/engineering/home/products-and-services/process-plants/air-separation-plants/air-separation-plants-history-and-technological-progress-2019.pdf">Linde: how the 1895 machine worked</a></li><li><a href="https://www.audubon.org/magazine/how-birds-keep-their-feet-freezing-frigid-temperatures">Audubon: ducks on ice</a></li><li><a href="https://www.sciencehistory.org/education/scientific-biographies/carl-von-linde/">Science History Institute: oxygen</a></li><li><a href="https://www.sciencehistory.org/stories/magazine/a-blaze-of-crimson-light-the-story-of-neon/">Science History Institute: neon signs</a></li><li><a href="https://www.smithsonianmag.com/legacy_blog/is-dippin-dots-still-the-ice-cream-of-the-future/">Smithsonian: ice cream in dots</a></li></ul></div><div><h3>The helium</h3><ul><li><a href="https://physicstoday.aip.org/features/little-cup-of-helium-big-science">Physics Today: that day in Leiden</a></li><li><a href="https://inference-review.com/article/high-temperature-superconductivity">Inference: the ring that went to London</a></li><li><a href="https://www.siemens-healthineers.com/perspectives/mso-helium-and-mri-technology">Siemens: helium in scanners</a></li><li><a href="https://www.energy.gov/articles/how-maglev-works">US Energy Department: floating trains</a></li><li><a href="https://www.guinnessworldrecords.com/world-records/fastest-maglev-train">Guinness: 375 miles an hour</a></li></ul></div><div><h3>The light</h3><ul><li><a href="https://www.nobelprize.org/prizes/physics/1997/press-release/">Nobel Prize 1997: cooling with light</a></li><li><a href="https://www.nist.gov/news-events/news/1995/07/physicists-create-new-state-matter-record-low-temperature">NIST, July 1995: the hail storm</a></li><li><a href="https://www.nobelprize.org/prizes/physics/2001/press-release/">Nobel Prize 2001: Bose and Einstein</a></li><li><a href="https://www.nist.gov/atomic-clocks/bringing-atomic-clock-back-life">NIST: the clocks behind phone time</a></li><li><a href="https://www.birmingham.ac.uk/news-archive/2022/sensor-breakthrough-paves-way-for-groundbreaking-map-of-world-under-earth-surface">Birmingham: the tunnel</a></li><li><a href="https://news.harvard.edu/gazette/story/1999/02/physicists-slow-speed-of-light/">Harvard: light at 38 miles an hour</a></li></ul></div><div><h3>Even colder</h3><ul><li><a href="https://news.fnal.gov/?p=336830">Fermilab: the shaft near Chicago</a></li><li><a href="https://science.nasa.gov/earth-and-climate/nasa-aims-to-fly-first-quantum-sensor-for-gravity-measurements/">NASA: feeling water from orbit</a></li><li><a href="https://www.simonsfoundation.org/2025/06/17/physicists-cool-quantum-simulator-to-record-breaking-low-temperatures/">Simons Foundation: the copy made of cold atoms</a></li></ul></div></div>
+</div></section>
+
+<script>
+{
+  const $ = i => document.getElementById(i), floors = [{"n": "Ice", "left": "492 steps left", "how": "Cut it from a pond in winter, then keep the warm out.", "good": "Cold drinks, ice cream, fresh food in summer.", "stop": "It needs a cold winter, and it melts."}, {"n": "Fridge", "left": "460 steps left", "how": "Trick one, let it dry, in a loop of pipe.", "good": "Food from the other side of the world, medicine that keeps.", "stop": "It needs a gas that turns liquid when you squeeze it. Air in a warm room doesn’t."}, {"n": "Air", "left": "139 steps left", "how": "Trick two, squeeze and let go, with a heat exchanger.", "good": "Oxygen for hospitals and rockets, neon signs, liquid nitrogen.", "stop": "Nitrogen freezes solid 26 steps further down."}, {"n": "Helium", "left": "8 steps left", "how": "Trick two again, as a relay: each cold liquid cools the next gas.", "good": "Hospital scanners and floating trains.", "stop": "Helium is the last gas. After it, whatever touches the atoms warms them up."}, {"n": "Light", "left": "0.00000000002 steps left", "how": "Trick three, push back with light. Then tricks one and two once more.", "good": "The time on your phone, and finding tunnels under the ground.", "stop": "Nobody can reach the bottom, only get closer."}], stops = [[163, 52.0], [217.1, 77.6], [202.4, 334.4], [166.8, 439.2], [163, 445.6]], pick = [...document.querySelectorAll(".pick button")];
+  pick.forEach((b, i) => b.addEventListener("click", () => {
+    pick.forEach((o, n) => o.setAttribute("aria-pressed", n === i));
+    $("kid").setAttribute("transform", `translate(${stops[i]})`);
+    $("kid").style.transform = `translate(${stops[i][0]}px,${stops[i][1]}px)`;
+    for (const k of ["left", "how", "good", "stop"]) $(k).textContent = floors[i][k];
+    $("in3").classList.toggle("on", i === 3); $("in4").classList.toggle("on", i === 4);
+  }));
+  $("kid").style.transform = `translate(${stops[0][0]}px,${stops[0][1]}px)`;
+}
+
+// notes: one document per chapter in the artifact's db
+const boxes = [...document.querySelectorAll("textarea[data-id]")], timer = {}, touched = {}, busy = {};
+const say = (b, text) => b.parentElement.querySelector(".said").textContent = text;
+const OFF = "Not saved here. Please paste your note in the chat.";
+let db = null, state = "waiting";
+async function save(b) {
+  clearTimeout(timer[b.id]);
+  if (state !== "ready") return say(b, state === "off" ? OFF : "Waiting to save…");
+  if (busy[b.id]) return;  // the running save looks again when it is done
+  const note = b.value.trim();
+  busy[b.id] = true; say(b, "Saving…");
+  try { await db.collection("outline-v1").doc(b.dataset.id).set({ note, at: new Date().toISOString() }); }
+  catch { busy[b.id] = false; return say(b, OFF); }
+  busy[b.id] = false;
+  if (b.value.trim() !== note) return save(b);
+  touched[b.id] = false; say(b, "Saved");
+}
+for (const b of boxes) b.addEventListener("input", () => { touched[b.id] = true; clearTimeout(timer[b.id]); timer[b.id] = setTimeout(() => save(b), 900); });
+const off = () => { if (state === "ready") return; state = "off"; boxes.filter(b => touched[b.id]).forEach(b => say(b, OFF)); };
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) return off();
+  const t = setTimeout(off, 15000);
+  db.collection("outline-v1").onSnapshot(snap => {
+    clearTimeout(t);
+    for (const d of snap.docs) { const b = boxes.find(x => x.dataset.id === d.id); if (b && !touched[b.id] && document.activeElement !== b) b.value = d.data().note || ""; }
+    if (state !== "ready" && !snap.metadata?.fromCache) { state = "ready"; boxes.filter(b => touched[b.id]).forEach(save); }
+  }, () => { clearTimeout(t); off(); });
+})();
+</script>
+</body>
+</html>

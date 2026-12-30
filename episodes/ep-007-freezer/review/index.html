@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story of Everything, Episode 7: The Freezer, cut v1 review</title>
+<meta name="claude:search" content="Story of Everything, Episode 7. Clip-by-clip video review page for The Freezer, cut v1. Each of 116 shots plays beside its script line, with a large box for change notes, file attachments and a Send to Claude button. Also called a video review page or cutting list.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an editor's cutting list. Each shot is a row: clip on the left, a large note pad on the right. */
+:root {
+  --bg: #eceeed; --panel: #f8f9f8; --ink: #17191a; --muted: #5d6366; --line: #cfd4d3;
+  --red: #b3261e; --red-soft: #f6dcd9; --ok: #2f6b3f; --ok-soft: #dcebdf;
+  --f-head: "Archivo Narrow", "Arial Narrow", system-ui, sans-serif;
+  --f-text: "Source Serif 4", Georgia, serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-head); }
+.wrap { max-width: 1320px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 80px; }
+header.top { display: grid; gap: 10px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
+h1 { font-size: clamp(26px, 4vw, 40px); margin: 0; letter-spacing: .01em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--red); }
+.proj { margin: 0; font-size: 19px; font-weight: 700; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; color: var(--muted); font-size: 15px; }
+.meta a { color: var(--red); font-weight: 700; }
+.tools { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding-block: 12px; border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.count { font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.count b { color: var(--red); font-weight: 500; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: 600 14px var(--f-head); padding: 6px 12px; background: var(--panel); color: var(--ink); border: 0; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+label.chk { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; cursor: pointer; }
+.status { margin-left: auto; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.status.bad { color: var(--red); }
+h2.sec { font-size: 20px; margin: 34px 0 6px; display: flex; gap: 10px; align-items: baseline; }
+h2.sec span { font-family: var(--f-mono); font-size: 13px; color: var(--red); font-weight: 500; }
+.shot { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding: 18px 0;
+  border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+.shot.playing .clip video { outline: 3px solid var(--red); outline-offset: 2px; }
+.clip { display: grid; gap: 8px; min-width: 0; }
+.clip video { width: 100%; max-width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; }
+.tag { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.tag .id { color: var(--ink); font-weight: 500; font-size: 15px; }
+.tag .tc { color: var(--red); }
+.line { font-family: var(--f-text); font-size: 16px; line-height: 1.5; margin: 0; max-width: 65ch; }
+.note { display: grid; gap: 8px; align-content: start; min-width: 0; }
+textarea { width: 100%; box-sizing: border-box; min-height: 190px; resize: vertical; padding: 12px 14px;
+  font: 16px/1.5 var(--f-text); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: transparent; }
+textarea:disabled { opacity: .6; }
+.foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.pill { padding: 2px 8px; border-radius: 99px; font-weight: 500; }
+.pill.open { background: var(--red-soft); color: var(--red); }
+.pill.done { background: var(--ok-soft); color: var(--ok); }
+.reply { font-family: var(--f-text); font-size: 15px; line-height: 1.45; background: var(--ok-soft); color: var(--ink);
+  border-radius: 6px; padding: 8px 12px; margin: 0; }
+.reply b { font-family: var(--f-head); color: var(--ok); }
+.mic { font: 600 13px var(--f-head); padding: 5px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.mic.rec { background: var(--red); color: #fff; border-color: var(--red); }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.acts button { font: 600 14px var(--f-head); min-height: 40px; padding: 6px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.acts .send { background: var(--red); color: #fff; border-color: var(--red); }
+.acts button:disabled { opacity: .5; cursor: default; }
+.acts .sent { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.files { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.files li { display: flex; gap: 10px; align-items: center; font-family: var(--f-mono); font-size: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; min-width: 0; }
+.files img, .files video { width: 72px; height: 48px; object-fit: cover; border-radius: 3px; background: #000; flex: none; }
+.files a { color: var(--ink); overflow-wrap: anywhere; flex: 1; }
+.files .x { font: 600 12px var(--f-head); border: 0; background: none; color: var(--red); cursor: pointer; padding: 4px 6px; }
+.pill.working { background: #fdf0c8; color: #7a5600; }
+.ver { justify-self: start; }
+[hidden] { display: none !important; }
+.fresh { margin: 0; font-family: var(--f-mono); font-size: 13px; color: var(--ok); }
+.hint { margin: 0; font-size: 15px; color: var(--muted); max-width: 80ch; }
+.partial { font-family: var(--f-mono); font-size: 12px; color: var(--muted); margin: 0; }
+.hist { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.hist summary { cursor: pointer; padding: 4px 0; list-style: none; }
+.hist summary::-webkit-details-marker { display: none; }
+.hist summary::before { content: "▸ "; }
+.hist[open] summary::before { content: "▾ "; }
+.hist .h { display: grid; gap: 4px; padding: 8px 0 4px; border-top: 1px dashed var(--line); }
+.hist .q { font-family: var(--f-text); font-size: 15px; line-height: 1.45; margin: 0; color: var(--ink); }
+.hist .q b, .hist .reply b { font-family: var(--f-head); font-weight: 700; }
+.hist .reply { margin: 0; }
+button:focus-visible, a:focus-visible, video:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 760px) { .shot { grid-template-columns: minmax(0, 1fr); } textarea { min-height: 140px; } .status { margin-left: 0; width: 100%; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <p class="proj">Story of Everything · Episode 7</p>
+    <h1 id="h1"></h1>
+    <div class="meta" id="meta"></div>
+    <p class="hint">Type what you want changed beside any clip: the words, a picture, a movement, a sound. In the next cut, every changed shot gets two buttons under its clip: Revised and Original.</p>
+  </header>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Show">
+      <button id="f-all" aria-pressed="true">All shots</button>
+      <button id="f-changed" aria-pressed="false" hidden>Changed shots</button>
+      <button id="f-noted" aria-pressed="false">With notes</button>
+      <button id="f-open" aria-pressed="false">Open notes</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="auto" checked> Play next clip automatically</label>
+    <span class="count" id="count"></span>
+    <span class="status" id="status">Connecting to the notes store…</span>
+  </div>
+  <main id="list"></main>
+</div>
+
+<script>
+const DATA = {"title": "The Freezer, cut v1", "drive": "", "total": 1020.9, "shots": [{"id": "v1-0-1", "n": 1, "sec": "c0", "secTitle": "Intro: the coldest box", "start": 0.0, "dur": 14.8, "kind": "China's space station above the night side of the Earth; a cabinet as big as a big fridge; through its window, the tiny cloud", "line": "On China's space station, high above the Earth, there is a cabinet the size of a big fridge. In November 2026, scientists told the world what they had made inside it: a tiny cloud of atoms,", "clip": "v1/clips/v1-0-1.mp4", "poster": "v1/posters/v1-0-1.jpg"}, {"id": "v1-0-2", "n": 2, "sec": "c0", "secTitle": "Intro: the coldest box", "start": 14.8, "dur": 4.45, "kind": "The scale from warm to cold: Pluto, empty space, and the cloud below both", "line": "colder than Pluto, and colder than the empty space outside.", "clip": "v1/clips/v1-0-2.mp4", "poster": "v1/posters/v1-0-2.jpg"}, {"id": "v1-0-3", "n": 3, "sec": "c0", "secTitle": "Intro: the coldest box", "start": 19.25, "dur": 10.62, "kind": "Only the cloud is cold. Nothing colder has ever been measured, and people made it", "line": "Only the cloud was cold, not the cabinet. But as far as anyone knows, nothing colder has ever been measured. And people made it.", "clip": "v1/clips/v1-0-3.mp4", "poster": "v1/posters/v1-0-3.jpg"}, {"id": "v1-0-4", "n": 4, "sec": "c0", "secTitle": "Intro: the coldest box", "start": 29.87, "dur": 14.37, "kind": "Two hundred years ago: a block of ice from a frozen pond. From that to this", "line": "Two hundred years ago, if you wanted something cold, you bought a block of ice from a frozen pond. So how did we get from that to this? And what is all that cold good for?", "clip": "v1/clips/v1-0-4.mp4", "poster": "v1/posters/v1-0-4.jpg"}, {"id": "v1-0-5", "n": 5, "sec": "c0", "secTitle": "Intro: the coldest box", "start": 44.24, "dur": 11.5, "kind": "Everything is made of atoms that never stop moving; in the air they are faster than a passenger jet", "line": "Everything around you is made of tiny bits, called atoms, and they never stop moving. In the air, they fly at about a thousand miles an hour, faster than a passenger jet.", "clip": "v1/clips/v1-0-5.mp4", "poster": "v1/posters/v1-0-5.jpg"}, {"id": "v1-0-6", "n": 6, "sec": "c0", "secTitle": "Intro: the coldest box", "start": 55.74, "dur": 11.74, "kind": "The slower they move, the colder it is, down to absolute zero", "line": "The slower they move, the colder it is. At almost four hundred and sixty degrees below zero, they could not move any slower. That is called absolute zero.", "clip": "v1/clips/v1-0-6.mp4", "poster": "v1/posters/v1-0-6.jpg"}, {"id": "v1-0-7", "n": 7, "sec": "c0", "secTitle": "Intro: the coldest box", "start": 67.48, "dur": 11.33, "kind": "The ground opens: 492 degrees, one step for each, and a child with a lamp at the top", "line": "From melting ice down to there, it is four hundred and ninety-two degrees. So let's build a staircase, one step for every degree, and walk down.", "clip": "v1/clips/v1-0-7.mp4", "poster": "v1/posters/v1-0-7.jpg"}, {"id": "v1-0-8", "n": 8, "sec": "c0", "secTitle": "Intro: the coldest box", "start": 78.81, "dur": 9.72, "kind": "Five covers; each one opens on its word", "line": "The story has five chapters. The ice. The fridge. The air. The light. And space.", "clip": "v1/clips/v1-0-8.mp4", "poster": "v1/posters/v1-0-8.jpg"}, {"id": "v1-1-1", "n": 9, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 88.53, "dur": 5.02, "kind": "Card 1 opens to the full picture", "line": "Chapter one, the ice.", "clip": "v1/clips/v1-1-1.mp4", "poster": "v1/posters/v1-1-1.jpg"}, {"id": "v1-1-2", "n": 10, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 93.55, "dur": 12.29, "kind": "Winter 1806: Frederic Tudor's men on the pond near Boston, and how thick the ice has to be", "line": "In the winter of 1806, Frederic Tudor sent men with axes and saws out onto a frozen pond near Boston. The ice had to be more than a foot thick, strong enough for men and horses.", "clip": "v1/clips/v1-1-2.mp4", "poster": "v1/posters/v1-1-2.jpg"}, {"id": "v1-1-3", "n": 11, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 105.84, "dur": 9.17, "kind": "Rough blocks; 130 tons weigh as much as twenty elephants", "line": "The men cut it into rough blocks. Horses pulled the blocks to the harbor: a hundred and thirty tons, as heavy as twenty elephants.", "clip": "v1/clips/v1-1-3.mp4", "poster": "v1/posters/v1-1-3.jpg"}, {"id": "v1-1-4", "n": 12, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 115.01, "dur": 6.27, "kind": "Tudor is 22 and wants to sell the ice where it is hot all year", "line": "Tudor was twenty-two, and he wanted to sell the ice in the Caribbean, where it is hot all year.", "clip": "v1/clips/v1-1-4.mp4", "poster": "v1/posters/v1-1-4.jpg"}, {"id": "v1-1-5", "n": 13, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 121.28, "dur": 4.78, "kind": "The family's ice house, and ice cream in summer", "line": "His family had an ice house, so as a boy, he had eaten ice cream in summer.", "clip": "v1/clips/v1-1-5.mp4", "poster": "v1/posters/v1-1-5.jpg"}, {"id": "v1-1-6", "n": 14, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 126.06, "dur": 8.87, "kind": "Nobody wants ice on their ship, so he buys his own. The newspaper: \"No joke.\"", "line": "But nobody wanted ice on their ship. So he bought his own. A Boston newspaper started its story with two words: \"No joke.\"", "clip": "v1/clips/v1-1-6.mp4", "poster": "v1/posters/v1-1-6.jpg"}, {"id": "v1-1-7", "n": 15, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 134.93, "dur": 12.44, "kind": "Three weeks to Martinique. The hatch opens: part has melted, plenty is left", "line": "The ship sailed south for three weeks, to the island of Martinique. Was there anything left but water? There was. Part of the ice had melted, but there was plenty left to sell.", "clip": "v1/clips/v1-1-7.mp4", "poster": "v1/posters/v1-1-7.jpg"}, {"id": "v1-1-8", "n": 16, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 147.37, "dur": 7.13, "kind": "The café owner says that ice cream is impossible here", "line": "The owner of a garden café told Tudor that nobody could make ice cream on the island.", "clip": "v1/clips/v1-1-8.mp4", "poster": "v1/posters/v1-1-8.jpg"}, {"id": "v1-1-9", "n": 17, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 154.5, "dur": 10.76, "kind": "Tudor makes it the next morning; that first night the café sells 300 dollars' worth", "line": "The next morning, Tudor came and made it for him, probably the first ice cream ever eaten there. That first night, the café sold three hundred dollars' worth of it.", "clip": "v1/clips/v1-1-9.mp4", "poster": "v1/posters/v1-1-9.jpg"}, {"id": "v1-1-10", "n": 18, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 165.26, "dur": 7.66, "kind": "People take ice home; wrapped in wool, the warmth stays out", "line": "Other people bought ice to take home. Tudor told them to wrap it in wool, to keep the warmth out.", "clip": "v1/clips/v1-1-10.mp4", "poster": "v1/posters/v1-1-10.jpg"}, {"id": "v1-1-11", "n": 19, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 172.92, "dur": 6.65, "kind": "On a plate in the midday sun", "line": "But ice was new to them. One put it on a plate in the midday sun, and then complained that it was melting.", "clip": "v1/clips/v1-1-11.mp4", "poster": "v1/posters/v1-1-11.jpg"}, {"id": "v1-1-12", "n": 20, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 179.57, "dur": 6.01, "kind": "In a tub of water: ice melts faster in water than in air", "line": "Another put it in a tub of water, but ice melts faster in water than in air.", "clip": "v1/clips/v1-1-12.mp4", "poster": "v1/posters/v1-1-12.jpg"}, {"id": "v1-1-13", "n": 21, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 185.58, "dur": 10.44, "kind": "No ice house: the rest melts, and he goes home thousands of dollars poorer", "line": "And the island had no ice house. The rest of the ice melted faster than Tudor could sell it, and he went home thousands of dollars poorer.", "clip": "v1/clips/v1-1-13.mp4", "poster": "v1/posters/v1-1-13.jpg"}, {"id": "v1-1-14", "n": 22, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 196.02, "dur": 7.98, "kind": "He learns: double walls and sawdust", "line": "Tudor kept trying, and he learned. He built ice houses with double walls and packed the ice in sawdust.", "clip": "v1/clips/v1-1-14.mp4", "poster": "v1/posters/v1-1-14.jpg"}, {"id": "v1-1-15", "n": 23, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 204.0, "dur": 9.26, "kind": "A cutter behind the horses makes square blocks that fit without gaps", "line": "Years later, horses pulled a cutter across the ponds. It made square blocks instead of rough ones, and they fit together without gaps.", "clip": "v1/clips/v1-1-15.mp4", "poster": "v1/posters/v1-1-15.jpg"}, {"id": "v1-1-16", "n": 24, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 213.26, "dur": 12.05, "kind": "Together they are one big block, like one big ice cube in lemonade", "line": "Packed together, square blocks make one big block, and the warmth can only get in from the outside. One big ice cube in your lemonade lasts much longer than crushed ice.", "clip": "v1/clips/v1-1-16.mp4", "poster": "v1/posters/v1-1-16.jpg"}, {"id": "v1-1-17", "n": 25, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 225.31, "dur": 12.53, "kind": "1833: four months to India, and more than half is left", "line": "Packed like that, his ice could go much farther. In 1833, a ship took it from Boston all the way to India. After four months at sea, more than half of the ice was left.", "clip": "v1/clips/v1-1-17.mp4", "poster": "v1/posters/v1-1-17.jpg"}, {"id": "v1-1-18", "n": 26, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 237.84, "dur": 6.04, "kind": "Cold drinks in hot places, and an icebox", "line": "Now people in hot places could have cold drinks, and an icebox kept their food fresh.", "clip": "v1/clips/v1-1-18.mp4", "poster": "v1/posters/v1-1-18.jpg"}, {"id": "v1-1-19", "n": 27, "sec": "c1", "secTitle": "Chapter 1: The Ice", "start": 243.88, "dur": 15.65, "kind": "But ice melts, and he cannot make it: still on the top step", "line": "But Tudor had to wait for a cold winter, and in the end, ice melts. He could keep ice, but he could not make it. So we are still on the top step. Can you make cold without a winter?", "clip": "v1/clips/v1-1-19.mp4", "poster": "v1/posters/v1-1-19.jpg"}, {"id": "v1-2-1", "n": 28, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 259.53, "dur": 3.97, "kind": "Card 2 opens to the full picture", "line": "Chapter two, the fridge.", "clip": "v1/clips/v1-2-1.mp4", "poster": "v1/posters/v1-2-1.jpg"}, {"id": "v1-2-2", "n": 29, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 263.5, "dur": 6.85, "kind": "Australia gets its ice from Boston, more than four months away", "line": "In the middle of the 1800s, Australia got its ice by ship from Boston, more than four months away.", "clip": "v1/clips/v1-2-2.mp4", "poster": "v1/posters/v1-2-2.jpg"}, {"id": "v1-2-3", "n": 30, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 270.35, "dur": 13.12, "kind": "James Harrison cleans his metal letters with a liquid that dries fast. Trick one: let it dry", "line": "The story goes that James Harrison, who printed a newspaper there, was cleaning his metal letters with a liquid that dries very fast, and they turned icy cold. That is trick one: let it dry.", "clip": "v1/clips/v1-2-3.mp4", "poster": "v1/posters/v1-2-3.jpg"}, {"id": "v1-2-4", "n": 31, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 283.47, "dur": 6.98, "kind": "You know it from the swimming pool", "line": "You know it from the swimming pool. You climb out, the wind blows, and you shiver, even on a hot day.", "clip": "v1/clips/v1-2-4.mp4", "poster": "v1/posters/v1-2-4.jpg"}, {"id": "v1-2-5", "n": 32, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 290.45, "dur": 8.28, "kind": "The fastest bits fly off, the slow ones stay, and slow means cold", "line": "The fastest bits of the water fly off into the air. The slow ones stay on your skin. And slow means cold.", "clip": "v1/clips/v1-2-5.mp4", "poster": "v1/posters/v1-2-5.jpg"}, {"id": "v1-2-6", "n": 33, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 298.73, "dur": 13.37, "kind": "Once it has dried, it is gone. So he puts it into a loop: inside the box it takes the warmth with it", "line": "But once the liquid has dried, it is gone. So Harrison put it into a loop of pipe. Inside a box, the liquid dries. It turns into a gas and takes the warmth with it.", "clip": "v1/clips/v1-2-6.mp4", "poster": "v1/posters/v1-2-6.jpg"}, {"id": "v1-2-7", "n": 34, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 312.1, "dur": 6.15, "kind": "Outside, a pump squeezes it back into a liquid, and the warmth comes out", "line": "Outside, a pump squeezes the gas back into a liquid, and the warmth comes out.", "clip": "v1/clips/v1-2-7.mp4", "poster": "v1/posters/v1-2-7.jpg"}, {"id": "v1-2-8", "n": 35, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 318.25, "dur": 5.7, "kind": "By 1854 his machine makes ice, without any winter", "line": "By 1854, his machine was making ice, without any winter.", "clip": "v1/clips/v1-2-8.mp4", "poster": "v1/posters/v1-2-8.jpg"}, {"id": "v1-2-9", "n": 36, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 323.95, "dur": 10.28, "kind": "The fridge in your kitchen carries the warmth out", "line": "The fridge in your kitchen works the same way. It does not make cold. It carries the warmth out. That is why its back is warm.", "clip": "v1/clips/v1-2-9.mp4", "poster": "v1/posters/v1-2-9.jpg"}, {"id": "v1-2-10", "n": 37, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 334.23, "dur": 12.09, "kind": "1882: frozen meat sails from New Zealand to London", "line": "With a cooling machine on board, food could travel much farther. In 1882, a sailing ship took frozen meat from New Zealand to London, on the other side of the world.", "clip": "v1/clips/v1-2-10.mp4", "poster": "v1/posters/v1-2-10.jpg"}, {"id": "v1-2-11", "n": 38, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 346.32, "dur": 4.18, "kind": "After 98 days the meat is as hard as a stone", "line": "After ninety-eight days, the meat was still frozen.", "clip": "v1/clips/v1-2-11.mp4", "poster": "v1/posters/v1-2-11.jpg"}, {"id": "v1-2-12", "n": 39, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 350.5, "dur": 10.14, "kind": "Trains full of lettuce stop again and again for new ice", "line": "On land, food still traveled with ice. Trains full of iceberg lettuce crossed America, and had to stop again and again for new ice.", "clip": "v1/clips/v1-2-12.mp4", "poster": "v1/posters/v1-2-12.jpg"}, {"id": "v1-2-13", "n": 40, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 360.64, "dur": 7.75, "kind": "1937: Frederick Jones's cooling machine for trucks", "line": "Then, in 1937, Frederick Jones had an idea: a small cooling machine for trucks.", "clip": "v1/clips/v1-2-13.mp4", "poster": "v1/posters/v1-2-13.jpg"}, {"id": "v1-2-14", "n": 41, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 368.39, "dur": 5.47, "kind": "Self-taught, and built partly from junk", "line": "He had taught himself how machines work, and he built his first one partly from junk.", "clip": "v1/clips/v1-2-14.mp4", "poster": "v1/posters/v1-2-14.jpg"}, {"id": "v1-2-15", "n": 42, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 373.86, "dur": 10.93, "kind": "Fresh food all year round, and whole cold ships with kiwi fruit", "line": "Now fresh food can go anywhere, all year round. Whole ships are cold inside, and bring kiwi fruit from New Zealand to Europe and America.", "clip": "v1/clips/v1-2-15.mp4", "poster": "v1/posters/v1-2-15.jpg"}, {"id": "v1-2-16", "n": 43, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 384.79, "dur": 9.22, "kind": "Before the fridge, somebody had to rush to the hospital to give blood", "line": "The fridge changed medicine, too. Until then, when a patient needed blood, somebody had to rush to the hospital and give it right away.", "clip": "v1/clips/v1-2-16.mp4", "poster": "v1/posters/v1-2-16.jpg"}, {"id": "v1-2-17", "n": 44, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 394.01, "dur": 8.03, "kind": "1937: the first blood bank in Chicago. Now blood can wait", "line": "In 1937, a doctor in Chicago opened a blood bank. Now blood could wait in a fridge until it was needed.", "clip": "v1/clips/v1-2-17.mp4", "poster": "v1/posters/v1-2-17.jpg"}, {"id": "v1-2-18", "n": 45, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 402.04, "dur": 6.67, "kind": "Vaccines stop working when they get too warm", "line": "Vaccines, the shots that help keep you from getting sick, stop working if they get too warm.", "clip": "v1/clips/v1-2-18.mp4", "poster": "v1/posters/v1-2-18.jpg"}, {"id": "v1-2-19", "n": 46, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 408.71, "dur": 6.34, "kind": "So they travel in cold boxes: planes, trucks, boats, a camel", "line": "So they travel in cold boxes, on planes, trucks, boats, and sometimes on a camel.", "clip": "v1/clips/v1-2-19.mp4", "poster": "v1/posters/v1-2-19.jpg"}, {"id": "v1-2-20", "n": 47, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 415.05, "dur": 4.74, "kind": "154 million lives in fifty years", "line": "In fifty years, they have saved about a hundred and fifty-four million lives.", "clip": "v1/clips/v1-2-20.mp4", "poster": "v1/posters/v1-2-20.jpg"}, {"id": "v1-2-21", "n": 48, "sec": "c2", "secTitle": "Chapter 2: The Fridge", "start": 419.79, "dur": 14.51, "kind": "The freezer at home is step 32. Why go any colder?", "line": "A freezer at home is at zero degrees, thirty-two steps down. That leaves four hundred and sixty. For food and most medicine, that is cold enough. So why go any colder?", "clip": "v1/clips/v1-2-21.mp4", "poster": "v1/posters/v1-2-21.jpg"}, {"id": "v1-3-1", "n": 49, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 434.3, "dur": 3.84, "kind": "Card 3 opens to the full picture", "line": "Chapter three, the air.", "clip": "v1/clips/v1-3-1.mp4", "poster": "v1/posters/v1-3-1.jpg"}, {"id": "v1-3-2", "n": 50, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 438.14, "dur": 9.01, "kind": "What is in the air: about one part in five is oxygen", "line": "Because of what is in the air. Air is a mix of gases, and about a fifth of it is oxygen, the part your body needs.", "clip": "v1/clips/v1-3-2.mp4", "poster": "v1/posters/v1-3-2.jpg"}, {"id": "v1-3-3", "n": 51, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 447.15, "dur": 12.76, "kind": "What pure oxygen is good for: a flame that cuts steel. In the 1890s it had to be baked out of a powder", "line": "Pure oxygen makes a flame so hot that it cuts steel. But in the 1890s, it had to be baked out of a powder in hot ovens, and that was expensive.", "clip": "v1/clips/v1-3-3.mp4", "poster": "v1/posters/v1-3-3.jpg"}, {"id": "v1-3-4", "n": 52, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 459.91, "dur": 7.61, "kind": "Carl Linde of Munich, and the factories that used his machines", "line": "Carl Linde was a professor in Munich, in Germany, and hundreds of factories used his cooling machines.", "clip": "v1/clips/v1-3-4.mp4", "poster": "v1/posters/v1-3-4.jpg"}, {"id": "v1-3-5", "n": 53, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 467.52, "dur": 11.95, "kind": "His plan: turn the air into a liquid, then take it apart", "line": "Now he wanted to take oxygen straight out of the air. His plan was to turn the air into a liquid first. Then he could take it apart, one gas after another.", "clip": "v1/clips/v1-3-5.mp4", "poster": "v1/posters/v1-3-5.jpg"}, {"id": "v1-3-6", "n": 54, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 479.47, "dur": 10.62, "kind": "Air has to be 300 degrees below zero; the liquid in his own machines would freeze long before", "line": "But for that, air has to be more than three hundred degrees below zero. The liquid in the pipes of his own machines would freeze solid long before.", "clip": "v1/clips/v1-3-6.mp4", "poster": "v1/posters/v1-3-6.jpg"}, {"id": "v1-3-7", "n": 55, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 490.09, "dur": 8.41, "kind": "A chain of cold liquids: complicated and expensive", "line": "Others had used a whole chain of cold liquids, each one cooling the next, but that was complicated and expensive.", "clip": "v1/clips/v1-3-7.mp4", "poster": "v1/posters/v1-3-7.jpg"}, {"id": "v1-3-8", "n": 56, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 498.5, "dur": 5.11, "kind": "Something simpler: the air cools itself", "line": "So Linde tried something simpler: he let the air cool itself.", "clip": "v1/clips/v1-3-8.mp4", "poster": "v1/posters/v1-3-8.jpg"}, {"id": "v1-3-9", "n": 57, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 503.61, "dur": 9.42, "kind": "Trick two: squeeze and let go. The bicycle pump and the tire", "line": "He used trick two: squeeze and let go. Pump up a bicycle tire, and the pump gets warm. Let the air out again, and it feels cool.", "clip": "v1/clips/v1-3-9.mp4", "poster": "v1/posters/v1-3-9.jpg"}, {"id": "v1-3-10", "n": 58, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 513.03, "dur": 11.29, "kind": "One time through his machine: 18 degrees colder. He needs twenty times that", "line": "So Linde squeezed air, waited until the warmth was gone, and let the air out. It came out about eighteen degrees colder. He needed about twenty times that.", "clip": "v1/clips/v1-3-10.mp4", "poster": "v1/posters/v1-3-10.jpg"}, {"id": "v1-3-11", "n": 59, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 524.32, "dur": 9.02, "kind": "One pipe inside another: the cold air on its way out cools the new air on its way in", "line": "So he put one pipe inside another. The cold air on its way out flowed past the new air on its way in, and cooled it.", "clip": "v1/clips/v1-3-11.mp4", "poster": "v1/posters/v1-3-11.jpg"}, {"id": "v1-3-12", "n": 60, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 533.34, "dur": 7.09, "kind": "Every round starts colder than the one before: a heat exchanger", "line": "So the next round started colder, and the one after that, colder still. That is called a heat exchanger.", "clip": "v1/clips/v1-3-12.mp4", "poster": "v1/posters/v1-3-12.jpg"}, {"id": "v1-3-13", "n": 61, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 540.43, "dur": 8.79, "kind": "May 1895: one day is not enough, and at night some of the cold is lost", "line": "In May 1895, Linde and his son started the machine. One day was not enough, and at night, some of the cold was lost again.", "clip": "v1/clips/v1-3-13.mp4", "poster": "v1/posters/v1-3-13.jpg"}, {"id": "v1-3-14", "n": 62, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 549.22, "dur": 12.53, "kind": "The third day: the bluish liquid pours into a tin bucket. It is air", "line": "But on the third day, it worked. Years later, Linde wrote: \"Amid rising clouds we let the beautiful bluish liquid pour into a large tin bucket.\" It was air.", "clip": "v1/clips/v1-3-14.mp4", "poster": "v1/posters/v1-3-14.jpg"}, {"id": "v1-3-15", "n": 63, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 561.75, "dur": 11.3, "kind": "He wants the oxygen in it, so he lets the liquid warm up very slowly", "line": "But Linde did not want a bucket of air. He wanted the oxygen in it. So he let the liquid warm up again, very slowly, because each gas leaves at its own temperature.", "clip": "v1/clips/v1-3-15.mp4", "poster": "v1/posters/v1-3-15.jpg"}, {"id": "v1-3-16", "n": 64, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 573.05, "dur": 15.57, "kind": "Nitrogen flies off first, then argon, then oxygen: one by one", "line": "At three hundred and twenty degrees below zero, the nitrogen flies off. A little warmer, at three hundred and three, a gas called argon. And a little warmer still, at two hundred and ninety-seven, the oxygen. That way, you can catch them one by one.", "clip": "v1/clips/v1-3-16.mp4", "poster": "v1/posters/v1-3-16.jpg"}, {"id": "v1-3-17", "n": 65, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 588.62, "dur": 6.08, "kind": "Oxygen gets much cheaper", "line": "Oxygen made this way was so much cheaper that even a company with those hot ovens switched to liquid air.", "clip": "v1/clips/v1-3-17.mp4", "poster": "v1/posters/v1-3-17.jpg"}, {"id": "v1-3-18", "n": 66, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 594.7, "dur": 8.88, "kind": "What each gas is good for: oxygen in hospitals and in rockets", "line": "Today, the oxygen helps people in hospitals to breathe, and it flies along in rockets, because there is no air in space.", "clip": "v1/clips/v1-3-18.mp4", "poster": "v1/posters/v1-3-18.jpg"}, {"id": "v1-3-19", "n": 67, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 603.58, "dur": 8.68, "kind": "Nitrogen in bags of chips, and as a liquid for ice cream dots", "line": "The nitrogen fills bags of chips, so they stay crisp, and as a liquid, it freezes ice cream into little dots.", "clip": "v1/clips/v1-3-19.mp4", "poster": "v1/posters/v1-3-19.jpg"}, {"id": "v1-3-20", "n": 68, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 612.26, "dur": 6.23, "kind": "Argon between the panes of a window", "line": "The argon sits between the two panes of a window and helps to keep the warmth in.", "clip": "v1/clips/v1-3-20.mp4", "poster": "v1/posters/v1-3-20.jpg"}, {"id": "v1-3-21", "n": 69, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 618.49, "dur": 5.12, "kind": "From liquid nitrogen there are still 139 steps to go", "line": "From liquid nitrogen, there are still a hundred and thirty-nine steps to go.", "clip": "v1/clips/v1-3-21.mp4", "poster": "v1/posters/v1-3-21.jpg"}, {"id": "v1-3-22", "n": 70, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 623.61, "dur": 13.53, "kind": "From gas to gas, like a relay race: liquid air cools hydrogen", "line": "To get further down, scientists went from gas to gas. The next one was hydrogen. Trick two only works on hydrogen that is already very cold, so they cooled it with liquid air first.", "clip": "v1/clips/v1-3-22.mp4", "poster": "v1/posters/v1-3-22.jpg"}, {"id": "v1-3-23", "n": 71, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 637.14, "dur": 5.51, "kind": "Liquid hydrogen cools helium", "line": "And with liquid hydrogen, they did the same with helium, the gas in party balloons.", "clip": "v1/clips/v1-3-23.mp4", "poster": "v1/posters/v1-3-23.jpg"}, {"id": "v1-3-24", "n": 72, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 642.65, "dur": 9.2, "kind": "1908: the first liquid helium, enough for a teacup", "line": "In 1908, in the Netherlands, Heike Kamerlingh Onnes made the first liquid helium. It was just enough to fill a little teacup.", "clip": "v1/clips/v1-3-24.mp4", "poster": "v1/posters/v1-3-24.jpg"}, {"id": "v1-3-25", "n": 73, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 651.85, "dur": 5.08, "kind": "Eight steps are left", "line": "That leaves eight steps. So what can you do with that much cold?", "clip": "v1/clips/v1-3-25.mp4", "poster": "v1/posters/v1-3-25.jpg"}, {"id": "v1-3-26", "n": 74, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 656.93, "dur": 5.8, "kind": "What that much cold is good for: electricity that nothing slows down", "line": "In some metals, when they are this cold, nothing slows the electricity down at all.", "clip": "v1/clips/v1-3-26.mp4", "poster": "v1/posters/v1-3-26.jpg"}, {"id": "v1-3-27", "n": 75, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 662.73, "dur": 7.46, "kind": "Strong magnets help doctors look inside you", "line": "With wires like that, you can build very strong magnets. They help doctors look inside you without a cut,", "clip": "v1/clips/v1-3-27.mp4", "poster": "v1/posters/v1-3-27.jpg"}, {"id": "v1-3-28", "n": 76, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 670.19, "dur": 4.28, "kind": "Japan's train above its track", "line": "and in Japan, they carry a whole train just above its track.", "clip": "v1/clips/v1-3-28.mp4", "poster": "v1/posters/v1-3-28.jpg"}, {"id": "v1-3-29", "n": 77, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 674.47, "dur": 6.54, "kind": "Helium is the last gas; everything else is frozen solid", "line": "But helium is the last gas. Down here, everything else has long been frozen solid.", "clip": "v1/clips/v1-3-29.mp4", "poster": "v1/posters/v1-3-29.jpg"}, {"id": "v1-3-30", "n": 78, "sec": "c3", "secTitle": "Chapter 3: The Air", "start": 681.01, "dur": 15.22, "kind": "From here on, nothing may touch the atoms", "line": "Pushed to its limit, helium can take you onto the last step. To go on from there, nothing may touch the atoms, because whatever touches them warms them up. So how do you cool something without touching it?", "clip": "v1/clips/v1-3-30.mp4", "poster": "v1/posters/v1-3-30.jpg"}, {"id": "v1-4-1", "n": 79, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 696.23, "dur": 4.04, "kind": "Card 4 opens to the full picture", "line": "Chapter four, the light.", "clip": "v1/clips/v1-4-1.mp4", "poster": "v1/posters/v1-4-1.jpg"}, {"id": "v1-4-2", "n": 80, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 700.27, "dur": 3.88, "kind": "Light makes things warm", "line": "Light makes things warm. You feel it in the sun.", "clip": "v1/clips/v1-4-2.mp4", "poster": "v1/posters/v1-4-2.jpg"}, {"id": "v1-4-3", "n": 81, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 704.15, "dur": 7.55, "kind": "But at Bell Labs in New Jersey, light makes something cold", "line": "But around 1985, scientists at Bell Labs, in New Jersey, used light to make something cold.", "clip": "v1/clips/v1-4-3.mp4", "poster": "v1/posters/v1-4-3.jpg"}, {"id": "v1-4-4", "n": 82, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 711.7, "dur": 12.28, "kind": "A tiny push. Trick three: push back with light, from all sides", "line": "Light also gives an atom a tiny push. So they pointed six laser beams at a little cloud of atoms, from all sides. That is trick three: push back with light.", "clip": "v1/clips/v1-4-4.mp4", "poster": "v1/posters/v1-4-4.jpg"}, {"id": "v1-4-5", "n": 83, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 723.98, "dur": 11.62, "kind": "Carl Wieman's picture for it: running in a hail storm", "line": "Carl Wieman, who used it later, said: \"It's like running in a hail storm so that no matter what direction you run the hail is always hitting you in the face. So you stop.\"", "clip": "v1/clips/v1-4-5.mp4", "poster": "v1/posters/v1-4-5.jpg"}, {"id": "v1-4-6", "n": 84, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 735.6, "dur": 9.54, "kind": "What slow atoms are good for: clocks that toss up a ball of them", "line": "So what can you do with slow atoms? Clocks that toss up a ball of them, like a fountain, help to keep the time your phone shows.", "clip": "v1/clips/v1-4-6.mp4", "poster": "v1/posters/v1-4-6.jpg"}, {"id": "v1-4-7", "n": 85, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 745.14, "dur": 12.89, "kind": "And finding a tunnel under the ground in England", "line": "And slow atoms can feel a pull that is far too small for you to notice. Above a hole, there is a little less ground to pull you down. That is how a sensor in England found a tunnel, three feet under the ground.", "clip": "v1/clips/v1-4-7.mp4", "poster": "v1/posters/v1-4-7.jpg"}, {"id": "v1-4-8", "n": 86, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 758.03, "dur": 8.17, "kind": "With light alone, you get stuck", "line": "But each time light hits an atom, the atom also jumps a little. With light alone, you get stuck.", "clip": "v1/clips/v1-4-8.mp4", "poster": "v1/posters/v1-4-8.jpg"}, {"id": "v1-4-9", "n": 87, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 766.2, "dur": 11.26, "kind": "Back to trick one, the way steam leaves hot chocolate", "line": "So scientists went back to trick one. They let the fastest atoms fly off, the way steam leaves a cup of hot chocolate, and the rest got colder and colder.", "clip": "v1/clips/v1-4-9.mp4", "poster": "v1/posters/v1-4-9.jpg"}, {"id": "v1-4-10", "n": 88, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 777.46, "dur": 13.85, "kind": "June 1995, Colorado: two thousand atoms march in step, as one big atom", "line": "One morning in June 1995, in Colorado, about two thousand atoms stopped being a crowd. They began to march in step, as if they were one big atom. That is called a Bose-Einstein condensate,", "clip": "v1/clips/v1-4-10.mp4", "poster": "v1/posters/v1-4-10.jpg"}, {"id": "v1-4-11", "n": 89, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 791.31, "dur": 3.44, "kind": "Named after the two men who had predicted it", "line": "after the two men who had predicted it seventy years earlier.", "clip": "v1/clips/v1-4-11.mp4", "poster": "v1/posters/v1-4-11.jpg"}, {"id": "v1-4-12", "n": 90, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 794.75, "dur": 10.0, "kind": "Everything is slow down here; a snail is faster", "line": "Everything is slow down here. Even the atoms that did not join in moved only about three feet in an hour. A snail is faster.", "clip": "v1/clips/v1-4-12.mp4", "poster": "v1/posters/v1-4-12.jpg"}, {"id": "v1-4-13", "n": 91, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 804.75, "dur": 5.32, "kind": "Atoms this slow feel even smaller pulls", "line": "Atoms this slow can feel even smaller pulls, as long as you can watch them.", "clip": "v1/clips/v1-4-13.mp4", "poster": "v1/posters/v1-4-13.jpg"}, {"id": "v1-4-14", "n": 92, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 810.07, "dur": 7.89, "kind": "But on Earth the cloud falls: gone in less than a blink", "line": "But on Earth, once you let go of a cloud like that, it falls. In less time than a blink, there is nothing left to watch.", "clip": "v1/clips/v1-4-14.mp4", "poster": "v1/posters/v1-4-14.jpg"}, {"id": "v1-4-15", "n": 93, "sec": "c4", "secTitle": "Chapter 4: The Light", "start": 817.96, "dur": 4.71, "kind": "How do you stop a cloud from falling?", "line": "So how do you stop a cloud from falling?", "clip": "v1/clips/v1-4-15.mp4", "poster": "v1/posters/v1-4-15.jpg"}, {"id": "v1-5-1", "n": 94, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 822.67, "dur": 4.11, "kind": "Card 5 opens to the full picture", "line": "Chapter five, space.", "clip": "v1/clips/v1-5-1.mp4", "poster": "v1/posters/v1-5-1.jpg"}, {"id": "v1-5-2", "n": 95, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 826.78, "dur": 7.52, "kind": "You don't, you fall with it: the ride at the amusement park", "line": "You don't. You fall with it. At some amusement parks, there is a ride that drops down a tall tower.", "clip": "v1/clips/v1-5-2.mp4", "poster": "v1/posters/v1-5-2.jpg"}, {"id": "v1-5-3", "n": 96, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 834.3, "dur": 7.64, "kind": "Trick four: you and your seat fall equally fast, so you float", "line": "You and your seat fall equally fast, so for a moment, you float. That is trick four: fall with it.", "clip": "v1/clips/v1-5-3.mp4", "poster": "v1/posters/v1-5-3.jpg"}, {"id": "v1-5-4", "n": 97, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 841.94, "dur": 8.83, "kind": "Bremen's tower, just for experiments; a whole lab in a capsule", "line": "In Bremen, in Germany, scientists have a tower like that, just for experiments. They packed a whole lab into a capsule as tall as a person,", "clip": "v1/clips/v1-5-4.mp4", "poster": "v1/posters/v1-5-4.jpg"}, {"id": "v1-5-5", "n": 98, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 850.77, "dur": 5.23, "kind": "They let it drop: almost five seconds of floating", "line": "and let it drop. For almost five seconds, everything inside it floated.", "clip": "v1/clips/v1-5-5.mp4", "poster": "v1/posters/v1-5-5.jpg"}, {"id": "v1-5-6", "n": 99, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 856.0, "dur": 4.15, "kind": "Five seconds is not much time", "line": "But five seconds is not much time to cool a cloud and watch it.", "clip": "v1/clips/v1-5-6.mp4", "poster": "v1/posters/v1-5-6.jpg"}, {"id": "v1-5-7", "n": 100, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 860.15, "dur": 9.22, "kind": "2017: a rocket takes a lab like that up into space and back: six minutes", "line": "So in 2017, they put a lab like that on a rocket. It flew up into space and fell back to Earth. That gave them six minutes.", "clip": "v1/clips/v1-5-7.mp4", "poster": "v1/posters/v1-5-7.jpg"}, {"id": "v1-5-8", "n": 101, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 869.37, "dur": 4.69, "kind": "The best place for falling: a space station falls all the time", "line": "The best place for falling is a space station. It falls all the time.", "clip": "v1/clips/v1-5-8.mp4", "poster": "v1/posters/v1-5-8.jpg"}, {"id": "v1-5-9", "n": 102, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 874.06, "dur": 6.39, "kind": "It flies forward so fast that it never hits the ground", "line": "It also flies forward so fast that it never hits the ground. So it falls around the Earth,", "clip": "v1/clips/v1-5-9.mp4", "poster": "v1/posters/v1-5-9.jpg"}, {"id": "v1-5-10", "n": 103, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 880.45, "dur": 13.6, "kind": "Everything inside floats. 2018: NASA's cold lab. 2022: China's, the box from the beginning", "line": "and everything inside it floats. In 2018, NASA sent a cold lab to one. In 2022, China sent one to its own station: the box from the beginning.", "clip": "v1/clips/v1-5-10.mp4", "poster": "v1/posters/v1-5-10.jpg"}, {"id": "v1-5-11", "n": 104, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 894.05, "dur": 17.13, "kind": "All four tricks together in that box", "line": "In that box, all four tricks came together. Light slowed a cloud of atoms down. The fastest atoms flew off. The cloud floated. And then they let it spread out slowly, like the air from a tire, and it got colder still.", "clip": "v1/clips/v1-5-11.mp4", "poster": "v1/posters/v1-5-11.jpg"}, {"id": "v1-5-12", "n": 105, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 911.18, "dur": 9.8, "kind": "How cold? A thermometer would have warmed it up, so they watch how fast it spreads", "line": "How cold was it? A thermometer would have warmed it up. So they let it go, and watched for seven seconds how fast it spread.", "clip": "v1/clips/v1-5-12.mp4", "poster": "v1/posters/v1-5-12.jpg"}, {"id": "v1-5-13", "n": 106, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 920.98, "dur": 7.66, "kind": "On Earth it would have fallen 800 feet; the slower it spreads, the colder it is", "line": "On Earth, it would have fallen about eight hundred feet in that time. The slower a cloud spreads, the colder it is.", "clip": "v1/clips/v1-5-13.mp4", "poster": "v1/posters/v1-5-13.jpg"}, {"id": "v1-5-14", "n": 107, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 928.64, "dur": 4.5, "kind": "How many steps does that leave? Not even one", "line": "How many steps does that leave? Not even one.", "clip": "v1/clips/v1-5-14.mp4", "poster": "v1/posters/v1-5-14.jpg"}, {"id": "v1-5-15", "n": 108, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 933.14, "dur": 5.81, "kind": "Less than the width of one atom above the bottom", "line": "On a real staircase, that cloud would hang less than the width of one atom above the bottom.", "clip": "v1/clips/v1-5-15.mp4", "poster": "v1/posters/v1-5-15.jpg"}, {"id": "v1-5-16", "n": 109, "sec": "c5", "secTitle": "Chapter 5: Space", "start": 938.95, "dur": 7.55, "kind": "Nobody can reach the bottom, but nobody has found a limit to how close you can get", "line": "Nobody can ever reach the bottom itself. But nobody has found a limit to how close you can get.", "clip": "v1/clips/v1-5-16.mp4", "poster": "v1/posters/v1-5-16.jpg"}, {"id": "v1-6-1", "n": 110, "sec": "c6", "secTitle": "The end: what comes next", "start": 946.5, "dur": 10.12, "kind": "What even colder atoms would be good for", "line": "So what would we get if we could go even colder? The slower the atoms, the longer you can watch them, and the smaller the pull they can feel.", "clip": "v1/clips/v1-6-1.mp4", "poster": "v1/posters/v1-6-1.jpg"}, {"id": "v1-6-2", "n": 111, "sec": "c6", "secTitle": "The end: what comes next", "start": 956.62, "dur": 5.57, "kind": "NASA's sensor, being built: it will feel water under the ground from orbit", "line": "NASA is building a sensor that will feel water under the ground, from orbit.", "clip": "v1/clips/v1-6-2.mp4", "poster": "v1/posters/v1-6-2.jpg"}, {"id": "v1-6-3", "n": 112, "sec": "c6", "secTitle": "The end: what comes next", "start": 962.19, "dur": 7.95, "kind": "An old shaft near Chicago, being made ready", "line": "And near Chicago, scientists are getting an old shaft ready. Clouds of atoms will fall down it, colder than outer space,", "clip": "v1/clips/v1-6-3.mp4", "poster": "v1/posters/v1-6-3.jpg"}, {"id": "v1-6-4", "n": 113, "sec": "c6", "secTitle": "The end: what comes next", "start": 970.14, "dur": 7.4, "kind": "To look for dark matter", "line": "to look for dark matter. It makes up most of the matter in the universe, and nobody has ever seen it.", "clip": "v1/clips/v1-6-4.mp4", "poster": "v1/posters/v1-6-4.jpg"}, {"id": "v1-6-5", "n": 114, "sec": "c6", "secTitle": "The end: what comes next", "start": 977.54, "dur": 15.35, "kind": "Nobody knows what is down there; but nobody knew on the floors above, either", "line": "And if we could go as cold as we like? Nobody knows what we would find. But nobody knew on the floors above, either. The people who shipped ice were not thinking of rockets. The people who made liquid air were not thinking of hospital scanners.", "clip": "v1/clips/v1-6-5.mp4", "poster": "v1/posters/v1-6-5.jpg"}, {"id": "v1-6-6", "n": 115, "sec": "c6", "secTitle": "The end: what comes next", "start": 992.89, "dur": 11.19, "kind": "Step 32 again, and 460 more below you", "line": "So on the next hot day, when you open the freezer for an ice cream, you are standing on step thirty-two. There are four hundred and sixty more below you.", "clip": "v1/clips/v1-6-6.mp4", "poster": "v1/posters/v1-6-6.jpg"}, {"id": "v1-6-7", "n": 116, "sec": "c6", "secTitle": "The end: what comes next", "start": 1004.08, "dur": 16.79, "kind": "The small blue light opens into our logo. Twice a week, follow, subscribe", "line": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more.", "clip": "v1/clips/v1-6-7.mp4", "poster": "v1/posters/v1-6-7.jpg"}], "collection": "notes-v1", "prev": ""};
+const prevBy = {};       // this version's shot id -> earlier notes that point at it
+const $ = (s, el = document) => el.querySelector(s);
+const tc = t => { const m = Math.floor(t / 60), s = t - m * 60; return m + ":" + s.toFixed(1).padStart(4, "0"); };
+const docs = {};          // shot id -> stored doc body
+const rowsById = {};
+let db = null, canWrite = true, filter = "all", dictating = false;
+function pauseAll() { document.querySelectorAll("video").forEach(v => v.pause()); }
+
+document.title = "Story of Everything, Episode 7: " + DATA.title + " review";
+$("#h1").innerHTML = "";
+$("#h1").append(DATA.title + " ", Object.assign(document.createElement("em"), { textContent: "clip review" }));
+const meta = $("#meta");
+meta.append(`${DATA.shots.length} shots · ${tc(DATA.total)} · type a note beside any clip; it saves by itself`);
+[["drive", "Full video, cut v1"], ["driveOld", "Full video, original (v1)"]].forEach(([k, label]) => { if (!DATA[k]) return; const a = document.createElement("a"); a.href = DATA[k]; a.target = "_blank"; a.rel = "noopener"; a.textContent = label; meta.append(a); });
+
+function status(msg, bad) { const s = $("#status"); s.textContent = msg; s.classList.toggle("bad", !!bad); }
+
+let lastSec = null;
+const list = $("#list");
+DATA.shots.forEach((s, i) => {
+  if (s.sec !== lastSec) {
+    lastSec = s.sec;
+    const h = document.createElement("h2"); h.className = "sec";
+    h.append(s.secTitle);
+    list.append(h);
+  }
+  const row = document.createElement("article"); row.className = "shot"; row.id = s.id;
+  row.innerHTML = `
+    <div class="clip">
+      <video controls preload="none" playsinline poster="${s.poster}" src="${s.clip}"></video>
+      <div class="seg ver" role="group" aria-label="Clip version" hidden><button type="button" class="v-new" aria-pressed="true">Revised</button><button type="button" class="v-old" aria-pressed="false">Original</button></div>
+      <p class="fresh" hidden>New shot: cut v1 had nothing here.</p>
+      <div class="tag"><span class="id"></span><span class="tc"></span><span class="kind"></span></div>
+      <p class="line"></p>
+    </div>
+    <div class="note">
+      <textarea id="note-${s.id}" placeholder="What should change in this shot? Script, image, marks, motion, sound, timing…"></textarea>
+      <div class="foot"><span class="saved"></span><span class="state"></span><button type="button" class="mic" hidden>Dictate</button></div>
+      <p class="partial" hidden></p>
+      <ul class="files"></ul>
+      <div class="acts">
+        <button type="button" class="att" hidden>Attach files</button>
+        <input type="file" class="pick" multiple hidden>
+        <button type="button" class="send">Send to Claude</button>
+        <span class="sent"></span>
+      </div>
+      <p class="reply" hidden></p>
+      <details class="hist" hidden><summary></summary><div class="hlist"></div></details>
+    </div>`;
+  $(".id", row).textContent = "Shot " + s.n + " · " + s.id;
+  $(".tc", row).textContent = tc(s.start) + " – " + tc(s.start + s.dur);
+  showVersion(s, row, true);
+  const ta = $("textarea", row);
+  let timer = null;
+  ta.addEventListener("focus", pauseAll);
+  ta.addEventListener("input", () => { $(".saved", row).textContent = "typing…"; clearTimeout(timer); timer = setTimeout(() => save(s, row), 1200); });
+  ta.addEventListener("blur", () => { if (timer) { clearTimeout(timer); timer = null; save(s, row); } });
+  $(".att", row).addEventListener("click", () => $(".pick", row).click());
+  $(".pick", row).addEventListener("change", e => { attach(s, row, [...e.target.files]); e.target.value = ""; });
+  $(".send", row).addEventListener("click", () => { clearTimeout(timer); timer = null; send(s, row); });
+  $(".v-new", row).addEventListener("click", () => showVersion(s, row, true, true));
+  $(".v-old", row).addEventListener("click", () => showVersion(s, row, false, true));
+  const v = $("video", row);
+  v.addEventListener("play", () => { document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); }); document.querySelectorAll(".shot.playing").forEach(r => r.classList.remove("playing")); row.classList.add("playing"); });
+  v.addEventListener("ended", () => {
+    row.classList.remove("playing");
+    if (row.dataset.version === "old") return;   // comparing: stay on this shot
+    // Reason: never move on while a note is being typed or dictated.
+    if (!$("#auto").checked || (document.activeElement && document.activeElement.tagName === "TEXTAREA") || dictating) return;
+    let j = i + 1; while (j < DATA.shots.length && rowsById[DATA.shots[j].id].hidden) j++;
+    if (j >= DATA.shots.length) return;
+    const next = rowsById[DATA.shots[j].id];
+    next.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    $("video", next).play().catch(() => {});
+  });
+  rowsById[s.id] = row;
+  list.append(row);
+});
+
+
+const pending = {}, inflight = {};
+async function save(s, row) {
+  if (!db || !canWrite) { $(".saved", row).textContent = db ? "read-only" : "not saved: notes store unavailable"; return; }
+  const body = { shot: s.id, n: s.n, tc: tc(s.start), text: $("textarea", row).value };
+  const old = docs[s.id];
+  if (old && old.text === body.text) { $(".saved", row).textContent = old.updatedAt ? "saved" : ""; return; }
+  if (inflight[s.id]) { pending[s.id] = true; return; }
+  inflight[s.id] = true;
+  body.updatedAt = new Date().toISOString();
+  body.status = (body.text.trim() || (old && old.files && old.files.length)) ? (old && old.status === "done" && old.text === body.text ? "done" : "open") : "empty";
+  $(".saved", row).textContent = "saving…";
+  try {
+    const ref = db.collection(DATA.collection || "notes").doc(s.id);
+    if (old) await ref.update(body); else await ref.set(body);
+    docs[s.id] = { ...(old || {}), ...body };
+    $(".saved", row).textContent = "saved " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    paint(s.id);
+  } catch (e) {
+    if (e && e.code === "invalid_argument" && !old) { canWrite = false; status("You can read these notes but not write them.", true); }
+    $(".saved", row).textContent = "not saved (" + (e && e.code || "error") + ")";
+  } finally {
+    inflight[s.id] = false;
+    if (pending[s.id]) { pending[s.id] = false; save(s, row); }
+  }
+}
+
+// Write some fields of a shot's note (attachments, the sent mark) without touching the rest.
+async function patch(s, fields) {
+  const old = docs[s.id];
+  const ref = db.collection(DATA.collection || "notes").doc(s.id);
+  const body = { ...fields, updatedAt: new Date().toISOString() };
+  if (old) await ref.update(body); else await ref.set({ shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open", ...body });
+  docs[s.id] = { ...(old || {}), ...(old ? {} : { shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open" }), ...body };
+  paint(s.id);
+}
+
+// ---- Attachments: reference images, videos or other files, stored with the artifact, listed on the note ----
+let assets = null;
+async function attach(s, row, files) {
+  if (!assets || !db || !canWrite || !files.length) return;
+  const sent = $(".sent", row);
+  const list = [...((docs[s.id] && docs[s.id].files) || [])];
+  for (const f of files) {
+    sent.textContent = "uploading " + f.name + "…";
+    try {
+      const a = await assets.upload(f);
+      list.push({ id: a.id, name: f.name, type: a.contentType || f.type || "", size: a.sizeBytes || f.size });
+    } catch (e) {
+      sent.textContent = f.name + ": not uploaded (" + ((e && e.message) || (e && e.code) || "error") + ")";
+      continue;
+    }
+    try { await patch(s, { files: list }); sent.textContent = "attached " + f.name; }
+    catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; }
+  }
+}
+async function detach(s, fileId) {
+  const list = ((docs[s.id] && docs[s.id].files) || []).filter(f => f.id !== fileId);
+  try { await patch(s, { files: list }); } catch {}
+}
+function paintFiles(id) {
+  const row = rowsById[id], ul = $(".files", row), fs = (docs[id] && docs[id].files) || [];
+  ul.innerHTML = "";
+  fs.forEach(f => {
+    const li = document.createElement("li"), url = "/_blob/" + encodeURIComponent(f.id);
+    if (/^image\//.test(f.type)) li.append(Object.assign(document.createElement("img"), { src: url, alt: "" }));
+    else if (/^video\//.test(f.type)) li.append(Object.assign(document.createElement("video"), { src: url, muted: true, preload: "metadata" }));
+    const a = Object.assign(document.createElement("a"), { href: url, target: "_blank", rel: "noopener", textContent: f.name || f.id });
+    const x = Object.assign(document.createElement("button"), { type: "button", className: "x", textContent: "Remove" });
+    x.setAttribute("aria-label", "Remove " + (f.name || "file"));
+    x.addEventListener("click", () => detach(DATA.shots.find(s => s.id === id), f.id));
+    li.append(a, x); ul.append(li);
+  });
+}
+
+// ---- Send to Claude: saves the note, marks it sent, and pings the Claude session through the comment channel ----
+let comments = null;
+async function send(s, row) {
+  const sent = $(".sent", row), btn = $(".send", row);
+  const text = $("textarea", row).value.trim(), fs = (docs[s.id] && docs[s.id].files) || [];
+  if (!text && !fs.length) { sent.textContent = "write a note or attach a file first"; return; }
+  if (!db || !canWrite) { sent.textContent = "not sent: notes store unavailable"; return; }
+  btn.disabled = true; sent.textContent = "sending…";
+  try {
+    await save(s, row);
+    await patch(s, { sentAt: new Date().toISOString(), status: "open" });
+  } catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; btn.disabled = false; return; }
+  let pinged = false;
+  try {
+    if (comments && (await comments.canSendToClaude()) === "available") {
+      const msg = "Review note for shot " + s.n + " (" + s.id + ", " + tc(s.start) + "), saved in " + (DATA.collection || "notes") + "/" + s.id +
+        (fs.length ? " with " + fs.length + " attachment" + (fs.length > 1 ? "s" : "") : "") + ":\n" + text.slice(0, 3000);
+      await comments.sendToClaude({ anchor: await comments.anchorFor(row), text: msg });
+      pinged = true;
+    }
+  } catch {}
+  sent.textContent = pinged ? "sent: Claude is starting on it" : "saved as sent; Claude will pick it up at the next check";
+  btn.disabled = false;
+}
+
+// The two versions of a shot, newest first, or null when it has only one. The newest is a clip Claude made after a note on
+// this cut (an asset id in `preview`), else this cut's own clip; the one before it is this cut's clip, else the earlier cut's (`s.old`).
+function pair(s) {
+  const p = (docs[s.id] || {}).preview;
+  return p ? [{ clip: "/_blob/" + encodeURIComponent(p) }, s] : s.old ? [s, s.old] : null;
+}
+// Revised and Original play in the same player; the description and the script line are those of the version on screen.
+function showVersion(s, row, revised, play) {
+  const two = pair(s), c = two ? two[revised ? 0 : 1] : s, words = c.line ? c : s, v = $("video", row);
+  if (v.getAttribute("src") !== c.clip) { if (c.poster) v.poster = c.poster; else v.removeAttribute("poster"); v.preload = c.poster ? "none" : "metadata"; v.src = c.clip; }
+  $(".kind", row).textContent = words.kind; $(".line", row).textContent = words.line;
+  $(".ver", row).hidden = !two; $(".fresh", row).hidden = !s.fresh || !!two;
+  $(".v-new", row).setAttribute("aria-pressed", String(!!revised)); $(".v-old", row).setAttribute("aria-pressed", String(!revised));
+  row.dataset.version = two && !revised ? "old" : "";
+  if (play) v.play().catch(() => {});
+}
+
+function paint(id) {
+  const row = rowsById[id], d = docs[id];
+  if (!row) return;
+  const ta = $("textarea", row);
+  if (d && document.activeElement !== ta && !inflight[id]) {
+    ta.value = d.text || "";
+  }
+  const st = $(".state", row);
+  st.textContent = ""; st.className = "state";
+  if (d && hasNote(id) && (d.status === "open" || d.status === "done" || d.status === "working")) {
+    st.textContent = d.status === "done" ? "done" : d.status === "working" ? "Claude working" : d.sentAt ? "sent" : "open";
+    st.className = "state pill " + d.status;
+  }
+  paintFiles(id);
+  const rep = $(".reply", row);
+  if (d && d.reply) { rep.hidden = false; rep.innerHTML = ""; rep.append(Object.assign(document.createElement("b"), { textContent: "Claude: " }), d.reply); } else rep.hidden = true;
+  // a shot changed after a note on this cut (an asset id in `preview`) gets the new clip as Revised, without republishing the page
+  const preview = (d && d.preview) || "";
+  if ((row.dataset.preview || "") !== preview) { row.dataset.preview = preview; showVersion(DATA.shots.find(s => s.id === id), row, true); }
+  applyFilter();
+}
+
+function hasNote(id) { const d = docs[id]; return d && ((d.text || "").trim() || (d.files && d.files.length)); }
+function applyFilter() {
+  let noted = 0, open = 0, changed = 0;
+  DATA.shots.forEach(s => {
+    const n = hasNote(s.id), o = n && docs[s.id].status !== "done";
+    const c = !!(s.fresh || pair(s));
+    if (n) noted++; if (o) open++; if (c) changed++;
+    rowsById[s.id].hidden = filter === "changed" ? !c : filter === "noted" ? !n : filter === "open" ? !o : false;
+  });
+  document.querySelectorAll("h2.sec").forEach(h => {
+    let el = h.nextElementSibling, any = false;
+    while (el && el.tagName !== "H2") { if (!el.hidden) any = true; el = el.nextElementSibling; }
+    h.hidden = !any;
+  });
+  $("#f-changed").textContent = "Changed shots (" + changed + ")";
+  $("#count").innerHTML = "";
+  $("#count").append("Notes: ", Object.assign(document.createElement("b"), { textContent: open + " open" }), " · " + (noted - open) + " done");
+}
+["all", "changed", "noted", "open"].forEach(f => $("#f-" + f).addEventListener("click", () => {
+  filter = f; ["all", "changed", "noted", "open"].forEach(g => $("#f-" + g).setAttribute("aria-pressed", g === f ? "true" : "false")); applyFilter();
+}));
+applyFilter();
+
+// ---- Dictate button on every box: Claude's own speech-to-text, a fallback for outside dictation tools ----
+(async () => {
+  let dict = null;
+  try { dict = window.claude ? await window.claude.use("dictation") : null; } catch { dict = null; }
+  if (!dict) return;
+  let target = null;   // the row being dictated into
+  document.querySelectorAll(".mic").forEach(b => b.hidden = false);
+  dict.onPartial(({ text }) => { if (!target) return; const p = $(".partial", target); p.hidden = !text; p.textContent = text; });
+  dict.onFinal(({ text }) => {
+    if (!text || !target) return;
+    const ta = $("textarea", target), sep = ta.value && !/\s$/.test(ta.value) ? " " : "";
+    ta.value = ta.value + sep + text.trim();
+    ta.dispatchEvent(new Event("input"));
+    $(".partial", target).hidden = true;
+  });
+  dict.onState(({ state, reason }) => {
+    dictating = state !== "idle";
+    document.querySelectorAll(".mic").forEach(b => { const on = dictating && target && b.closest(".shot") === target; b.textContent = on ? "Stop" : "Dictate"; b.classList.toggle("rec", on); });
+    if (state === "idle") {
+      if (target) { $(".partial", target).hidden = true; $("textarea", target).dispatchEvent(new Event("blur")); }
+      target = null;
+      if (reason === "not_granted" || reason === "unavailable") document.querySelectorAll(".mic").forEach(b => b.hidden = true);
+    }
+  });
+  document.querySelectorAll(".mic").forEach(b => b.addEventListener("click", () => {
+    if (dictating) { dict.stop().catch(() => {}); return; }
+    pauseAll(); target = b.closest(".shot");
+    dict.start().catch(() => {});
+  }));
+})();
+
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) { status("Notes store unavailable here: open this page on claude.ai, signed in, to save notes.", true); return; }
+  const loading = setTimeout(() => status("Notes store not answering yet; notes typed now may not save.", true), 10000);
+  db.collection(DATA.collection || "notes").onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(loading); status("Notes save automatically"); }
+    snap.docChanges().forEach(ch => {
+      if (ch.type === "removed") delete docs[ch.doc.id]; else docs[ch.doc.id] = ch.doc.data();
+      paint(ch.doc.id);
+    });
+  }, e => { clearTimeout(loading); status("Notes store stopped (" + e.code + "). Reload the page.", true); });
+  // Earlier round's notes sit under the shot they now belong to, folded: a note's `next` lists this version's shot ids.
+  const paintPrev = notes => {
+    Object.keys(prevBy).forEach(k => delete prevBy[k]);
+    notes.filter(d => (d.text || "").trim()).forEach(d => {
+      (Array.isArray(d.next) && d.next.length ? d.next : [d.shot]).forEach(id => { if (rowsById[id]) (prevBy[id] = prevBy[id] || []).push(d); });
+    });
+    DATA.shots.forEach(s => {
+      const box = $(".hist", rowsById[s.id]), ps = prevBy[s.id] || [];
+      box.hidden = ps.length === 0;
+      if (!ps.length) return;
+      const done = ps.filter(d => d.status === "done").length;
+      $("summary", box).textContent = "Last round: " + ps.length + (ps.length === 1 ? " note" : " notes") + " · " + (done === ps.length ? "all changed" : (ps.length - done) + " still open");
+      const hl = $(".hlist", box); hl.innerHTML = "";
+      ps.sort((x, y) => (x.n || 0) - (y.n || 0)).forEach(d => {
+        const w = document.createElement("div"); w.className = "h";
+        const q = document.createElement("p"); q.className = "q";
+        q.append(Object.assign(document.createElement("b"), { textContent: "You said" + (d.n ? " (old shot " + d.n + ")" : "") + ": " }), d.text);
+        const r = document.createElement("p"); r.className = "reply";
+        r.append(Object.assign(document.createElement("b"), { textContent: "What changed: " }), d.reply || "Not changed yet.");
+        w.append(q, r); hl.append(w);
+      });
+    });
+  };
+  if (DATA.prevNotes) paintPrev(DATA.prevNotes);
+  else if (DATA.prev) db.collection(DATA.prev).onSnapshot(snap => paintPrev(snap.docs.map(d => d.data())), () => {});
+  try {
+    const user = window.claude ? await window.claude.use("user") : null;
+    const w = user && user.can ? await user.can("data.write") : null;
+    if (w === false) { canWrite = false; document.querySelectorAll("textarea, .acts button").forEach(t => t.disabled = true); status("You can read these notes but not write them."); }
+  } catch {}
+  try { assets = window.claude ? await window.claude.use("assets") : null; } catch { assets = null; }
+  if (assets && canWrite) document.querySelectorAll(".att").forEach(b => b.hidden = false);
+  try { comments = window.claude ? await window.claude.use("comments") : null; } catch { comments = null; }
+})();
+</script>
+</body>
+</html>

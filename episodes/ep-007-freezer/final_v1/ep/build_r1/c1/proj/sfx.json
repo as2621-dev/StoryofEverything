@@ -1,0 +1,1025 @@
+[
+ {
+  "t": 0.32,
+  "sfx": "paper_slide",
+  "note": "chapter card",
+  "gain_db": -8
+ },
+ {
+  "t": 1.197,
+  "sfx": "ui_click_soft",
+  "note": "chapter",
+  "gain_db": -12
+ },
+ {
+  "t": 2.367,
+  "sfx": "stamp",
+  "note": "the ice",
+  "gain_db": -10
+ },
+ {
+  "t": 5.067,
+  "sfx": "ui_whoosh",
+  "note": "to Boston",
+  "gain_db": -12
+ },
+ {
+  "t": 5.117,
+  "sfx": "storm",
+  "note": "winter wind",
+  "gain_db": -8.5,
+  "dur": 7.5
+ },
+ {
+  "t": 5.717,
+  "sfx": "ui_click_soft",
+  "note": "the winter of 1806",
+  "gain_db": -12
+ },
+ {
+  "t": 7.757,
+  "sfx": "ui_click_soft",
+  "note": "Frederic Tudor",
+  "gain_db": -12
+ },
+ {
+  "t": 8.227,
+  "sfx": "march",
+  "note": "the men walk onto the ice",
+  "gain_db": -6,
+  "dur": 3.0
+ },
+ {
+  "t": 12.657,
+  "sfx": "paper_slide",
+  "note": "the ice from the side",
+  "gain_db": -10
+ },
+ {
+  "t": 13.507,
+  "sfx": "ui_whoosh_short",
+  "note": "from top to bottom",
+  "gain_db": -14
+ },
+ {
+  "t": 13.757,
+  "sfx": "stamp",
+  "note": "more than a foot",
+  "gain_db": -8
+ },
+ {
+  "t": 15.277,
+  "sfx": "thud",
+  "note": "it holds the men",
+  "gain_db": -12
+ },
+ {
+  "t": 15.807,
+  "sfx": "hoofs",
+  "note": "and the horse",
+  "gain_db": -9
+ },
+ {
+  "t": 17.357,
+  "sfx": "ice_saw",
+  "note": "the men cut",
+  "gain_db": -9,
+  "dur": 1.7
+ },
+ {
+  "t": 18.167,
+  "sfx": "thud",
+  "note": "a rough block",
+  "gain_db": -11
+ },
+ {
+  "t": 18.387,
+  "sfx": "thud",
+  "note": "a rough block",
+  "gain_db": -12
+ },
+ {
+  "t": 18.567,
+  "sfx": "ice_crack",
+  "note": "rough blocks",
+  "gain_db": -15
+ },
+ {
+  "t": 18.607,
+  "sfx": "thud",
+  "note": "a rough block",
+  "gain_db": -13
+ },
+ {
+  "t": 19.957,
+  "sfx": "hoofs",
+  "note": "the horse pulls them",
+  "gain_db": -8
+ },
+ {
+  "t": 22.217,
+  "sfx": "paper_slide",
+  "note": "the scales",
+  "gain_db": -10
+ },
+ {
+  "t": 22.667,
+  "sfx": "thud",
+  "note": "a heavy pile of ice",
+  "gain_db": -10
+ },
+ {
+  "t": 23.017,
+  "sfx": "stamp",
+  "note": "130 tons",
+  "gain_db": -8
+ },
+ {
+  "t": 24.777,
+  "sfx": "thud",
+  "note": "elephants land",
+  "gain_db": -13
+ },
+ {
+  "t": 24.977,
+  "sfx": "thud",
+  "note": "elephants land",
+  "gain_db": -14
+ },
+ {
+  "t": 25.177,
+  "sfx": "thud",
+  "note": "elephants land",
+  "gain_db": -15
+ },
+ {
+  "t": 25.187,
+  "sfx": "ui_click_soft",
+  "note": "20 elephants",
+  "gain_db": -12
+ },
+ {
+  "t": 25.377,
+  "sfx": "thud",
+  "note": "elephants land",
+  "gain_db": -13
+ },
+ {
+  "t": 25.577,
+  "sfx": "thud",
+  "note": "elephants land",
+  "gain_db": -14
+ },
+ {
+  "t": 25.777,
+  "sfx": "thud",
+  "note": "elephants land",
+  "gain_db": -15
+ },
+ {
+  "t": 25.977,
+  "sfx": "thud",
+  "note": "elephants land",
+  "gain_db": -13
+ },
+ {
+  "t": 26.527,
+  "sfx": "paper_slide",
+  "note": "the map",
+  "gain_db": -10
+ },
+ {
+  "t": 27.257,
+  "sfx": "ui_click_soft",
+  "note": "22 years old",
+  "gain_db": -12
+ },
+ {
+  "t": 29.067,
+  "sfx": "ui_whoosh_short",
+  "note": "to the south",
+  "gain_db": -12
+ },
+ {
+  "t": 29.817,
+  "sfx": "ui_pop",
+  "note": "the Caribbean",
+  "gain_db": -8
+ },
+ {
+  "t": 30.987,
+  "sfx": "ui_pop",
+  "note": "hot all year",
+  "gain_db": -11
+ },
+ {
+  "t": 32.777,
+  "sfx": "paper_slide",
+  "note": "the family's garden",
+  "gain_db": -10
+ },
+ {
+  "t": 33.507,
+  "sfx": "thud",
+  "note": "the ice house",
+  "gain_db": -11
+ },
+ {
+  "t": 34.927,
+  "sfx": "ui_pop",
+  "note": "the boy",
+  "gain_db": -10
+ },
+ {
+  "t": 35.867,
+  "sfx": "glass_clink",
+  "note": "ice cream in summer",
+  "gain_db": -9
+ },
+ {
+  "t": 37.577,
+  "sfx": "paper_slide",
+  "note": "at the harbor",
+  "gain_db": -11
+ },
+ {
+  "t": 37.627,
+  "sfx": "waves",
+  "note": "the harbor",
+  "gain_db": -12,
+  "dur": 2.5
+ },
+ {
+  "t": 37.977,
+  "sfx": "ui_pop",
+  "note": "ice?",
+  "gain_db": -11
+ },
+ {
+  "t": 38.037,
+  "sfx": "ui_click_soft",
+  "note": "no",
+  "gain_db": -9
+ },
+ {
+  "t": 38.437,
+  "sfx": "ui_click_soft",
+  "note": "no",
+  "gain_db": -9
+ },
+ {
+  "t": 40.037,
+  "sfx": "ship_creak",
+  "note": "his own ship",
+  "gain_db": -8
+ },
+ {
+  "t": 40.087,
+  "sfx": "waves",
+  "note": "the harbor",
+  "gain_db": -10,
+  "dur": 1.9
+ },
+ {
+  "t": 40.387,
+  "sfx": "stamp",
+  "note": "his own ship",
+  "gain_db": -10
+ },
+ {
+  "t": 41.757,
+  "sfx": "paper_slide",
+  "note": "the newspaper",
+  "gain_db": -8
+ },
+ {
+  "t": 43.607,
+  "sfx": "ui_click_soft",
+  "note": "the story starts",
+  "gain_db": -14
+ },
+ {
+  "t": 43.727,
+  "sfx": "ui_click_soft",
+  "note": "the story starts",
+  "gain_db": -15
+ },
+ {
+  "t": 43.847,
+  "sfx": "ui_click_soft",
+  "note": "the story starts",
+  "gain_db": -16
+ },
+ {
+  "t": 43.967,
+  "sfx": "ui_click_soft",
+  "note": "the story starts",
+  "gain_db": -14
+ },
+ {
+  "t": 44.087,
+  "sfx": "ui_click_soft",
+  "note": "the story starts",
+  "gain_db": -15
+ },
+ {
+  "t": 45.287,
+  "sfx": "stamp",
+  "note": "No joke.",
+  "gain_db": -6
+ },
+ {
+  "t": 46.447,
+  "sfx": "paper_slide",
+  "note": "the map",
+  "gain_db": -10
+ },
+ {
+  "t": 46.837,
+  "sfx": "waves",
+  "note": "three weeks at sea",
+  "gain_db": -9,
+  "dur": 3.4
+ },
+ {
+  "t": 47.817,
+  "sfx": "ui_click_soft",
+  "note": "3 weeks",
+  "gain_db": -12
+ },
+ {
+  "t": 49.497,
+  "sfx": "ui_pop",
+  "note": "Martinique",
+  "gain_db": -8
+ },
+ {
+  "t": 50.617,
+  "sfx": "waves",
+  "note": "the ship",
+  "gain_db": -13,
+  "dur": 8.4
+ },
+ {
+  "t": 50.867,
+  "sfx": "ship_creak",
+  "note": "the closed hatch",
+  "gain_db": -8
+ },
+ {
+  "t": 53.677,
+  "sfx": "thud",
+  "note": "the hatch opens",
+  "gain_db": -7
+ },
+ {
+  "t": 53.927,
+  "sfx": "ship_creak",
+  "note": "the hatch opens",
+  "gain_db": -9
+ },
+ {
+  "t": 55.387,
+  "sfx": "drip",
+  "note": "part of it melted",
+  "gain_db": -9
+ },
+ {
+  "t": 55.937,
+  "sfx": "drip",
+  "note": "part of it melted",
+  "gain_db": -11
+ },
+ {
+  "t": 57.107,
+  "sfx": "glass_clink",
+  "note": "plenty is left",
+  "gain_db": -7
+ },
+ {
+  "t": 59.387,
+  "sfx": "paper_slide",
+  "note": "the garden café",
+  "gain_db": -10
+ },
+ {
+  "t": 59.837,
+  "sfx": "ui_click_soft",
+  "note": "Martinique",
+  "gain_db": -12
+ },
+ {
+  "t": 61.227,
+  "sfx": "ui_pop",
+  "note": "ice cream?",
+  "gain_db": -10
+ },
+ {
+  "t": 63.167,
+  "sfx": "ui_click_soft",
+  "note": "impossible",
+  "gain_db": -8
+ },
+ {
+  "t": 65.737,
+  "sfx": "paper_slide",
+  "note": "the next morning",
+  "gain_db": -10
+ },
+ {
+  "t": 65.987,
+  "sfx": "grater",
+  "note": "he turns the pot in the ice",
+  "gain_db": -13,
+  "dur": 3.6
+ },
+ {
+  "t": 67.277,
+  "sfx": "ui_click_soft",
+  "note": "how he made it",
+  "gain_db": -12
+ },
+ {
+  "t": 69.437,
+  "sfx": "ui_whoosh_short",
+  "note": "a glass bowl",
+  "gain_db": -14
+ },
+ {
+  "t": 69.967,
+  "sfx": "glass_clink",
+  "note": "the first ice cream",
+  "gain_db": -6
+ },
+ {
+  "t": 72.367,
+  "sfx": "crowd_cheer",
+  "note": "a full café",
+  "gain_db": -18,
+  "dur": 4.4
+ },
+ {
+  "t": 72.817,
+  "sfx": "glass_clink",
+  "note": "a full café",
+  "gain_db": -12
+ },
+ {
+  "t": 73.517,
+  "sfx": "glass_clink",
+  "note": "a full café",
+  "gain_db": -14
+ },
+ {
+  "t": 74.827,
+  "sfx": "coins",
+  "note": "three hundred dollars",
+  "gain_db": -8
+ },
+ {
+  "t": 74.927,
+  "sfx": "stamp",
+  "note": "$300",
+  "gain_db": -10
+ },
+ {
+  "t": 77.147,
+  "sfx": "paper_slide",
+  "note": "they take ice home",
+  "gain_db": -11
+ },
+ {
+  "t": 77.297,
+  "sfx": "march",
+  "note": "they walk",
+  "gain_db": -9,
+  "dur": 2.4
+ },
+ {
+  "t": 77.697,
+  "sfx": "drip",
+  "note": "it drips",
+  "gain_db": -13
+ },
+ {
+  "t": 78.297,
+  "sfx": "drip",
+  "note": "it drips",
+  "gain_db": -14
+ },
+ {
+  "t": 78.897,
+  "sfx": "drip",
+  "note": "it drips",
+  "gain_db": -15
+ },
+ {
+  "t": 80.757,
+  "sfx": "paper_rustle",
+  "note": "the wool",
+  "gain_db": -1
+ },
+ {
+  "t": 81.297,
+  "sfx": "ui_click_soft",
+  "note": "wool",
+  "gain_db": -12
+ },
+ {
+  "t": 82.367,
+  "sfx": "ui_whoosh_short",
+  "note": "the warmth stays out",
+  "gain_db": -12
+ },
+ {
+  "t": 84.217,
+  "sfx": "paper_slide",
+  "note": "a plate in the sun",
+  "gain_db": -11
+ },
+ {
+  "t": 84.767,
+  "sfx": "glass_clink",
+  "note": "a plate",
+  "gain_db": -12
+ },
+ {
+  "t": 87.827,
+  "sfx": "ui_pop",
+  "note": "the midday sun",
+  "gain_db": -11
+ },
+ {
+  "t": 88.327,
+  "sfx": "drip",
+  "note": "it melts",
+  "gain_db": -14
+ },
+ {
+  "t": 88.847,
+  "sfx": "ui_whoosh_short",
+  "note": "he complains",
+  "gain_db": -12
+ },
+ {
+  "t": 88.947,
+  "sfx": "drip",
+  "note": "it melts",
+  "gain_db": -15
+ },
+ {
+  "t": 89.567,
+  "sfx": "drip",
+  "note": "it melts",
+  "gain_db": -14
+ },
+ {
+  "t": 90.187,
+  "sfx": "drip",
+  "note": "it melts",
+  "gain_db": -15
+ },
+ {
+  "t": 92.107,
+  "sfx": "splash",
+  "note": "into the water",
+  "gain_db": -9
+ },
+ {
+  "t": 93.707,
+  "sfx": "thud",
+  "note": "the other block",
+  "gain_db": -13
+ },
+ {
+  "t": 94.057,
+  "sfx": "ui_click_soft",
+  "note": "their names",
+  "gain_db": -14
+ },
+ {
+  "t": 94.357,
+  "sfx": "ui_click_soft",
+  "note": "their names",
+  "gain_db": -15
+ },
+ {
+  "t": 94.787,
+  "sfx": "ui_pop",
+  "note": "in water",
+  "gain_db": -10
+ },
+ {
+  "t": 95.487,
+  "sfx": "drip",
+  "note": "it hardly melts",
+  "gain_db": -13
+ },
+ {
+  "t": 95.987,
+  "sfx": "ui_pop",
+  "note": "in air",
+  "gain_db": -11
+ },
+ {
+  "t": 97.097,
+  "sfx": "paper_slide",
+  "note": "the island",
+  "gain_db": -10
+ },
+ {
+  "t": 97.397,
+  "sfx": "ui_pop",
+  "note": "an ice house",
+  "gain_db": -13
+ },
+ {
+  "t": 98.317,
+  "sfx": "ui_click_soft",
+  "note": "there is none",
+  "gain_db": -8
+ },
+ {
+  "t": 98.617,
+  "sfx": "ui_click_soft",
+  "note": "there is none",
+  "gain_db": -8
+ },
+ {
+  "t": 99.777,
+  "sfx": "waves",
+  "note": "on the ship",
+  "gain_db": -11,
+  "dur": 7.2
+ },
+ {
+  "t": 100.327,
+  "sfx": "drip",
+  "note": "the rest melts",
+  "gain_db": -10
+ },
+ {
+  "t": 100.827,
+  "sfx": "drip",
+  "note": "the rest melts",
+  "gain_db": -11
+ },
+ {
+  "t": 101.327,
+  "sfx": "drip",
+  "note": "the rest melts",
+  "gain_db": -12
+ },
+ {
+  "t": 101.827,
+  "sfx": "drip",
+  "note": "the rest melts",
+  "gain_db": -10
+ },
+ {
+  "t": 102.327,
+  "sfx": "drip",
+  "note": "the rest melts",
+  "gain_db": -11
+ },
+ {
+  "t": 102.827,
+  "sfx": "drip",
+  "note": "the rest melts",
+  "gain_db": -12
+ },
+ {
+  "t": 103.597,
+  "sfx": "ship_creak",
+  "note": "he goes home",
+  "gain_db": -9
+ },
+ {
+  "t": 104.977,
+  "sfx": "stamp",
+  "note": "thousands of dollars",
+  "gain_db": -9
+ },
+ {
+  "t": 107.537,
+  "sfx": "paper_slide",
+  "note": "he keeps trying",
+  "gain_db": -10
+ },
+ {
+  "t": 112.057,
+  "sfx": "thud",
+  "note": "double walls",
+  "gain_db": -10
+ },
+ {
+  "t": 112.307,
+  "sfx": "thud",
+  "note": "double walls",
+  "gain_db": -11
+ },
+ {
+  "t": 113.397,
+  "sfx": "paper_rustle",
+  "note": "sawdust",
+  "gain_db": -2
+ },
+ {
+  "t": 114.297,
+  "sfx": "paper_rustle",
+  "note": "sawdust",
+  "gain_db": -4
+ },
+ {
+  "t": 115.377,
+  "sfx": "storm",
+  "note": "the winter pond",
+  "gain_db": -11.5,
+  "dur": 3.6
+ },
+ {
+  "t": 115.677,
+  "sfx": "hoofs",
+  "note": "the horse pulls",
+  "gain_db": -8
+ },
+ {
+  "t": 116.077,
+  "sfx": "ice_saw",
+  "note": "the cutter",
+  "gain_db": -11,
+  "dur": 2.4
+ },
+ {
+  "t": 119.207,
+  "sfx": "paper_slide",
+  "note": "rough or square",
+  "gain_db": -11
+ },
+ {
+  "t": 119.527,
+  "sfx": "thud",
+  "note": "a square block",
+  "gain_db": -14
+ },
+ {
+  "t": 119.627,
+  "sfx": "thud",
+  "note": "a square block",
+  "gain_db": -15
+ },
+ {
+  "t": 119.727,
+  "sfx": "thud",
+  "note": "a square block",
+  "gain_db": -16
+ },
+ {
+  "t": 119.827,
+  "sfx": "thud",
+  "note": "a square block",
+  "gain_db": -14
+ },
+ {
+  "t": 119.827,
+  "sfx": "ui_click_soft",
+  "note": "square",
+  "gain_db": -12
+ },
+ {
+  "t": 119.927,
+  "sfx": "thud",
+  "note": "a square block",
+  "gain_db": -15
+ },
+ {
+  "t": 120.027,
+  "sfx": "thud",
+  "note": "a square block",
+  "gain_db": -16
+ },
+ {
+  "t": 121.407,
+  "sfx": "ui_click_soft",
+  "note": "rough",
+  "gain_db": -12
+ },
+ {
+  "t": 122.427,
+  "sfx": "ui_whoosh_short",
+  "note": "they move together",
+  "gain_db": -12
+ },
+ {
+  "t": 123.347,
+  "sfx": "thud",
+  "note": "no gaps",
+  "gain_db": -9
+ },
+ {
+  "t": 124.777,
+  "sfx": "ui_whoosh_short",
+  "note": "closer together",
+  "gain_db": -13
+ },
+ {
+  "t": 127.107,
+  "sfx": "thud",
+  "note": "one big block",
+  "gain_db": -8
+ },
+ {
+  "t": 128.857,
+  "sfx": "ui_whoosh_short",
+  "note": "the warmth comes",
+  "gain_db": -12
+ },
+ {
+  "t": 130.307,
+  "sfx": "ui_click_soft",
+  "note": "only from the outside",
+  "gain_db": -12
+ },
+ {
+  "t": 130.807,
+  "sfx": "drip",
+  "note": "it drips on the outside",
+  "gain_db": -13
+ },
+ {
+  "t": 131.677,
+  "sfx": "paper_slide",
+  "note": "two glasses",
+  "gain_db": -11
+ },
+ {
+  "t": 132.077,
+  "sfx": "glass_clink",
+  "note": "one big ice cube",
+  "gain_db": -6
+ },
+ {
+  "t": 132.677,
+  "sfx": "glass_clink",
+  "note": "crushed ice",
+  "gain_db": -12
+ },
+ {
+  "t": 132.847,
+  "sfx": "glass_clink",
+  "note": "crushed ice",
+  "gain_db": -13
+ },
+ {
+  "t": 133.017,
+  "sfx": "glass_clink",
+  "note": "crushed ice",
+  "gain_db": -14
+ },
+ {
+  "t": 135.557,
+  "sfx": "ui_click_soft",
+  "note": "crushed ice",
+  "gain_db": -12
+ },
+ {
+  "t": 136.827,
+  "sfx": "paper_slide",
+  "note": "the map",
+  "gain_db": -10
+ },
+ {
+  "t": 138.967,
+  "sfx": "ui_pop",
+  "note": "farther",
+  "gain_db": -12
+ },
+ {
+  "t": 140.657,
+  "sfx": "ui_click_soft",
+  "note": "1833",
+  "gain_db": -12
+ },
+ {
+  "t": 140.757,
+  "sfx": "waves",
+  "note": "four months at sea",
+  "gain_db": -9,
+  "dur": 3.8
+ },
+ {
+  "t": 143.207,
+  "sfx": "ui_pop",
+  "note": "India",
+  "gain_db": -8
+ },
+ {
+  "t": 144.977,
+  "sfx": "ship_creak",
+  "note": "the hatch opens",
+  "gain_db": -7
+ },
+ {
+  "t": 145.397,
+  "sfx": "ui_click_soft",
+  "note": "after 4 months",
+  "gain_db": -12
+ },
+ {
+  "t": 147.287,
+  "sfx": "stamp",
+  "note": "more than half",
+  "gain_db": -8
+ },
+ {
+  "t": 147.887,
+  "sfx": "drip",
+  "note": "it drips",
+  "gain_db": -13
+ },
+ {
+  "t": 149.357,
+  "sfx": "paper_slide",
+  "note": "cold drinks",
+  "gain_db": -10
+ },
+ {
+  "t": 149.707,
+  "sfx": "glass_clink",
+  "note": "a cold drink",
+  "gain_db": -7
+ },
+ {
+  "t": 151.647,
+  "sfx": "glass_clink",
+  "note": "a cold drink",
+  "gain_db": -8
+ },
+ {
+  "t": 152.967,
+  "sfx": "fridge_door",
+  "note": "an icebox",
+  "gain_db": -10
+ },
+ {
+  "t": 155.417,
+  "sfx": "paper_slide",
+  "note": "summer",
+  "gain_db": -10
+ },
+ {
+  "t": 158.327,
+  "sfx": "drip",
+  "note": "the ice melts",
+  "gain_db": -13
+ },
+ {
+  "t": 158.747,
+  "sfx": "drip",
+  "note": "the ice melts",
+  "gain_db": -14
+ },
+ {
+  "t": 159.167,
+  "sfx": "drip",
+  "note": "the ice melts",
+  "gain_db": -15
+ },
+ {
+  "t": 159.587,
+  "sfx": "drip",
+  "note": "the ice melts",
+  "gain_db": -13
+ },
+ {
+  "t": 160.007,
+  "sfx": "drip",
+  "note": "the ice melts",
+  "gain_db": -14
+ },
+ {
+  "t": 160.807,
+  "sfx": "ui_whoosh",
+  "note": "back to the stairs",
+  "gain_db": -12
+ },
+ {
+  "t": 161.257,
+  "sfx": "ui_click_soft",
+  "note": "492",
+  "gain_db": -12
+ },
+ {
+  "t": 164.087,
+  "sfx": "ui_pop",
+  "note": "the top step",
+  "gain_db": -9
+ },
+ {
+  "t": 166.457,
+  "sfx": "deep_sea",
+  "note": "it is dark down there",
+  "gain_db": -16,
+  "dur": 4.943
+ }
+]

@@ -1,0 +1,641 @@
+[
+ {
+  "t": 0.05,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "over the night side of the earth",
+  "gain_db": -10
+ },
+ {
+  "t": 0.05,
+  "sfx": "fridge_hum",
+  "note": "the station",
+  "gain_db": -17,
+  "dur": 3.3
+ },
+ {
+  "t": 0.4,
+  "sfx": "ui_click_soft",
+  "note": "the station's name",
+  "gain_db": -12
+ },
+ {
+  "t": 3.63,
+  "sfx": "paper_slide",
+  "note": "inside the station",
+  "gain_db": -10
+ },
+ {
+  "t": 3.68,
+  "sfx": "fridge_hum",
+  "note": "the cabinet hums",
+  "gain_db": -11,
+  "dur": 11.4
+ },
+ {
+  "t": 4.85,
+  "sfx": "ui_whoosh_short",
+  "note": "a big fridge beside it",
+  "gain_db": -12
+ },
+ {
+  "t": 5.5,
+  "sfx": "ui_click_soft",
+  "note": "the same height",
+  "gain_db": -12
+ },
+ {
+  "t": 6.87,
+  "sfx": "ui_whoosh_short",
+  "note": "the fridge leaves",
+  "gain_db": -14
+ },
+ {
+  "t": 7.17,
+  "sfx": "ui_click_soft",
+  "note": "November 2026",
+  "gain_db": -12
+ },
+ {
+  "t": 10.39,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "in through its window",
+  "gain_db": -11
+ },
+ {
+  "t": 12.68,
+  "sfx": "glass_clink",
+  "note": "the tiny cloud",
+  "gain_db": -10
+ },
+ {
+  "t": 14.73,
+  "sfx": "ui_whoosh_short",
+  "note": "the scale",
+  "gain_db": -12
+ },
+ {
+  "t": 15.47,
+  "sfx": "ui_pop",
+  "note": "Pluto",
+  "gain_db": -8
+ },
+ {
+  "t": 17.37,
+  "sfx": "ui_pop",
+  "note": "empty space",
+  "gain_db": -8
+ },
+ {
+  "t": 18.08,
+  "sfx": "glass_clink",
+  "note": "the cloud, below both",
+  "gain_db": -14
+ },
+ {
+  "t": 19.29,
+  "sfx": "paper_slide",
+  "note": "back to the cabinet",
+  "gain_db": -11
+ },
+ {
+  "t": 19.34,
+  "sfx": "fridge_hum",
+  "note": "the cabinet hums",
+  "gain_db": -12,
+  "dur": 3.7
+ },
+ {
+  "t": 19.69,
+  "sfx": "ui_click_soft",
+  "note": "cold",
+  "gain_db": -12
+ },
+ {
+  "t": 21.78,
+  "sfx": "ui_pop",
+  "note": "not cold",
+  "gain_db": -8
+ },
+ {
+  "t": 21.9,
+  "sfx": "ui_pop",
+  "note": "warm air round it",
+  "gain_db": -18
+ },
+ {
+  "t": 22.03,
+  "sfx": "ui_pop",
+  "note": "warm air round it",
+  "gain_db": -19
+ },
+ {
+  "t": 22.16,
+  "sfx": "ui_pop",
+  "note": "warm air round it",
+  "gain_db": -20
+ },
+ {
+  "t": 22.29,
+  "sfx": "ui_pop",
+  "note": "warm air round it",
+  "gain_db": -18
+ },
+ {
+  "t": 22.42,
+  "sfx": "ui_pop",
+  "note": "warm air round it",
+  "gain_db": -19
+ },
+ {
+  "t": 23.26,
+  "sfx": "ui_whoosh_short",
+  "note": "the scale again",
+  "gain_db": -13
+ },
+ {
+  "t": 25.06,
+  "sfx": "glass_clink",
+  "note": "nothing lower",
+  "gain_db": -9
+ },
+ {
+  "t": 25.56,
+  "sfx": "stamp",
+  "note": "the coldest ever measured",
+  "gain_db": -10
+ },
+ {
+  "t": 27.46,
+  "sfx": "paper_slide",
+  "note": "the people who made it",
+  "gain_db": -10
+ },
+ {
+  "t": 30.4,
+  "sfx": "ui_whoosh",
+  "note": "two hundred years back",
+  "gain_db": -11
+ },
+ {
+  "t": 30.45,
+  "sfx": "storm",
+  "note": "winter wind",
+  "gain_db": -8.5,
+  "dur": 6.6
+ },
+ {
+  "t": 30.75,
+  "sfx": "ui_click_soft",
+  "note": "200 years ago",
+  "gain_db": -12
+ },
+ {
+  "t": 31.97,
+  "sfx": "ice_saw",
+  "note": "a saw in the ice",
+  "gain_db": -11,
+  "dur": 1.7
+ },
+ {
+  "t": 34.23,
+  "sfx": "splash",
+  "note": "the block comes up",
+  "gain_db": -13
+ },
+ {
+  "t": 34.86,
+  "sfx": "hoofs",
+  "note": "the horse",
+  "gain_db": -10
+ },
+ {
+  "t": 36.86,
+  "sfx": "paper_slide",
+  "note": "from that to this",
+  "gain_db": -10
+ },
+ {
+  "t": 38.6,
+  "sfx": "ice_crack",
+  "note": "that",
+  "gain_db": -11
+ },
+ {
+  "t": 39.92,
+  "sfx": "fridge_door",
+  "note": "this",
+  "gain_db": -9
+ },
+ {
+  "t": 41.2,
+  "sfx": "ui_pop",
+  "note": "what is it good for?",
+  "gain_db": -10
+ },
+ {
+  "t": 44.55,
+  "sfx": "paper_slide",
+  "note": "a kitchen",
+  "gain_db": -10
+ },
+ {
+  "t": 45.86,
+  "sfx": "ui_pop",
+  "note": "tiny bits",
+  "gain_db": -15
+ },
+ {
+  "t": 45.95,
+  "sfx": "ui_pop",
+  "note": "tiny bits",
+  "gain_db": -16
+ },
+ {
+  "t": 46.04,
+  "sfx": "ui_pop",
+  "note": "tiny bits",
+  "gain_db": -17
+ },
+ {
+  "t": 46.13,
+  "sfx": "ui_pop",
+  "note": "tiny bits",
+  "gain_db": -15
+ },
+ {
+  "t": 46.22,
+  "sfx": "ui_pop",
+  "note": "tiny bits",
+  "gain_db": -16
+ },
+ {
+  "t": 46.31,
+  "sfx": "ui_pop",
+  "note": "tiny bits",
+  "gain_db": -17
+ },
+ {
+  "t": 46.4,
+  "sfx": "ui_pop",
+  "note": "tiny bits",
+  "gain_db": -15
+ },
+ {
+  "t": 46.49,
+  "sfx": "ui_pop",
+  "note": "tiny bits",
+  "gain_db": -16
+ },
+ {
+  "t": 46.58,
+  "sfx": "ui_pop",
+  "note": "tiny bits",
+  "gain_db": -17
+ },
+ {
+  "t": 47.48,
+  "sfx": "stamp",
+  "note": "atoms",
+  "gain_db": -10
+ },
+ {
+  "t": 48.9,
+  "sfx": "ui_click_soft",
+  "note": "they never stop",
+  "gain_db": -15
+ },
+ {
+  "t": 49.01,
+  "sfx": "ui_click_soft",
+  "note": "they never stop",
+  "gain_db": -16
+ },
+ {
+  "t": 49.12,
+  "sfx": "ui_click_soft",
+  "note": "they never stop",
+  "gain_db": -17
+ },
+ {
+  "t": 49.23,
+  "sfx": "ui_click_soft",
+  "note": "they never stop",
+  "gain_db": -15
+ },
+ {
+  "t": 49.34,
+  "sfx": "ui_click_soft",
+  "note": "they never stop",
+  "gain_db": -16
+ },
+ {
+  "t": 49.45,
+  "sfx": "ui_click_soft",
+  "note": "they never stop",
+  "gain_db": -17
+ },
+ {
+  "t": 49.56,
+  "sfx": "ui_click_soft",
+  "note": "they never stop",
+  "gain_db": -15
+ },
+ {
+  "t": 49.67,
+  "sfx": "ui_click_soft",
+  "note": "they never stop",
+  "gain_db": -16
+ },
+ {
+  "t": 50.66,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "a passenger jet",
+  "gain_db": -9
+ },
+ {
+  "t": 50.66,
+  "sfx": "rumble",
+  "note": "the jet",
+  "gain_db": -16,
+  "dur": 4.6
+ },
+ {
+  "t": 52.14,
+  "sfx": "stamp",
+  "note": "1,000 miles an hour",
+  "gain_db": -8
+ },
+ {
+  "t": 54.65,
+  "sfx": "ui_whoosh",
+  "note": "the atom goes past the jet",
+  "gain_db": -9
+ },
+ {
+  "t": 55.74,
+  "sfx": "paper_slide",
+  "note": "a box of atoms",
+  "gain_db": -10
+ },
+ {
+  "t": 56.09,
+  "sfx": "ui_pop",
+  "note": "fast atoms",
+  "gain_db": -16
+ },
+ {
+  "t": 56.09,
+  "sfx": "ui_whoosh_short",
+  "note": "slower",
+  "gain_db": -12
+ },
+ {
+  "t": 56.26,
+  "sfx": "ui_pop",
+  "note": "fast atoms",
+  "gain_db": -17
+ },
+ {
+  "t": 56.43,
+  "sfx": "ui_pop",
+  "note": "fast atoms",
+  "gain_db": -18
+ },
+ {
+  "t": 56.6,
+  "sfx": "ui_pop",
+  "note": "fast atoms",
+  "gain_db": -16
+ },
+ {
+  "t": 56.77,
+  "sfx": "ui_pop",
+  "note": "fast atoms",
+  "gain_db": -17
+ },
+ {
+  "t": 57.9,
+  "sfx": "ui_whoosh_short",
+  "note": "colder",
+  "gain_db": -13
+ },
+ {
+  "t": 59.54,
+  "sfx": "ice_crack",
+  "note": "colder and colder",
+  "gain_db": -13
+ },
+ {
+  "t": 60.923,
+  "sfx": "ui_click_soft",
+  "note": "minus 459.67",
+  "gain_db": -12
+ },
+ {
+  "t": 63.0,
+  "sfx": "deep_sea",
+  "note": "almost still",
+  "gain_db": -12,
+  "dur": 6.0
+ },
+ {
+  "t": 65.3,
+  "sfx": "stamp",
+  "note": "absolute zero",
+  "gain_db": -8
+ },
+ {
+  "t": 67.61,
+  "sfx": "paper_slide",
+  "note": "melting ice",
+  "gain_db": -10
+ },
+ {
+  "t": 68.36,
+  "sfx": "drip",
+  "note": "melting ice",
+  "gain_db": -10
+ },
+ {
+  "t": 68.9,
+  "sfx": "rumble",
+  "note": "the ground opens",
+  "gain_db": -8,
+  "dur": 3.2
+ },
+ {
+  "t": 68.96,
+  "sfx": "drip",
+  "note": "melting ice",
+  "gain_db": -12
+ },
+ {
+  "t": 69.3,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "all the way down",
+  "gain_db": -9
+ },
+ {
+  "t": 70.25,
+  "sfx": "ui_click_soft",
+  "note": "absolute zero",
+  "gain_db": -12
+ },
+ {
+  "t": 71.15,
+  "sfx": "stamp",
+  "note": "492 degrees",
+  "gain_db": -6
+ },
+ {
+  "t": 73.87,
+  "sfx": "ui_whoosh",
+  "note": "back to the top",
+  "gain_db": -12
+ },
+ {
+  "t": 74.87,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -4
+ },
+ {
+  "t": 75.0,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -5
+ },
+ {
+  "t": 75.13,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -6
+ },
+ {
+  "t": 75.26,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -4
+ },
+ {
+  "t": 75.39,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -5
+ },
+ {
+  "t": 75.52,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -6
+ },
+ {
+  "t": 75.65,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -4
+ },
+ {
+  "t": 75.78,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -5
+ },
+ {
+  "t": 75.91,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -6
+ },
+ {
+  "t": 75.95,
+  "sfx": "ui_click_soft",
+  "note": "492 steps",
+  "gain_db": -12
+ },
+ {
+  "t": 76.04,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -4
+ },
+ {
+  "t": 76.17,
+  "sfx": "key_down",
+  "note": "a step",
+  "gain_db": -5
+ },
+ {
+  "t": 77.05,
+  "sfx": "march",
+  "note": "the child comes",
+  "gain_db": -6,
+  "dur": 1.2
+ },
+ {
+  "t": 78.93,
+  "sfx": "paper_slide",
+  "note": "five covers",
+  "gain_db": -14
+ },
+ {
+  "t": 79.02,
+  "sfx": "paper_slide",
+  "note": "five covers",
+  "gain_db": -15
+ },
+ {
+  "t": 79.11,
+  "sfx": "paper_slide",
+  "note": "five covers",
+  "gain_db": -16
+ },
+ {
+  "t": 79.2,
+  "sfx": "paper_slide",
+  "note": "five covers",
+  "gain_db": -14
+ },
+ {
+  "t": 79.29,
+  "sfx": "paper_slide",
+  "note": "five covers",
+  "gain_db": -15
+ },
+ {
+  "t": 79.62,
+  "sfx": "ui_click_soft",
+  "note": "Five chapters",
+  "gain_db": -12
+ },
+ {
+  "t": 81.3,
+  "sfx": "ice_crack",
+  "note": "chapter one, the ice",
+  "gain_db": -10
+ },
+ {
+  "t": 82.62,
+  "sfx": "fridge_door",
+  "note": "chapter two, the fridge",
+  "gain_db": -9
+ },
+ {
+  "t": 83.81,
+  "sfx": "hiss",
+  "note": "chapter three, the air",
+  "gain_db": -8
+ },
+ {
+  "t": 85.05,
+  "sfx": "glass_clink",
+  "note": "chapter four, the light",
+  "gain_db": -8
+ },
+ {
+  "t": 86.51,
+  "sfx": "ui_whoosh_cinematic",
+  "note": "chapter five, space",
+  "gain_db": -9
+ }
+]

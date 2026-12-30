@@ -1,0 +1,464 @@
+[
+ {
+  "section": "0a",
+  "para": 0,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Today. A flat map of the United States. The camera drops to the desert in Arizona, to a plain, low building with a parking lot. At \"inside\", the front wall slides away: a row of steel tanks, each one taller than a man. At \"two hundred and seventy\", a tag: ABOUT 270 PEOPLE. At \"below zero\", the thermometer falls from 70 °F to −320 °F. At \"South Pole\", a hut with a flag stands beside it at −117 °F, and the line has gone far past it. At \"two hundred and twenty thousand\", a bill: WHOLE BODY, $220,000."
+ },
+ {
+  "section": "0a",
+  "para": 1,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The tag and the bill fade out. The tanks stand still. Nothing moves."
+ },
+ {
+  "section": "0a",
+  "para": 2,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.5s"
+ },
+ {
+  "section": "0a",
+  "para": 2,
+  "kind": "visual",
+  "anchor": null,
+  "text": "July 2025. The map slides east to Ohio: a crib by a window, seen from behind. At \"just as cold\", the thermometer falls to −320 °F again. At \"thirty years\", a calendar runs back to 1994. At \"a few cells\", a magnifying glass shows a small ball of cells, and beside it a much bigger grain of salt. At \"his sister\", a second ball next to the first one becomes a girl, in a picture of her own. At \"thirty years before him\", two dates: BORN 1995 under her, BORN 2025 under the crib."
+ },
+ {
+  "section": "0a",
+  "para": 3,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Split screen: a closed tank on the left, the crib on the right, one thermometer between them, both at −320 °F. At \"not for them\", a question mark over the tank."
+ },
+ {
+  "section": "0a",
+  "para": 3,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 1.5s"
+ },
+ {
+  "section": "0b",
+  "para": 4,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The long steel shelf, empty. At \"bring them back\", shadows slide onto it, one after another: a dot, a small ball, a strip, a little kidney, a big kidney. At \"something bigger\", the last shadow is as tall as a person."
+ },
+ {
+  "section": "0b",
+  "para": 5,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The road map. \"5 Chapters\". Each card lands on its own word, then all five shrink into the bar at the top right."
+ },
+ {
+  "section": "1a",
+  "para": 6,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the cell."
+ },
+ {
+  "section": "1a",
+  "para": 7,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s"
+ },
+ {
+  "section": "1a",
+  "para": 7,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Map: London, late 1940s. A laboratory with a wooden bench, flasks, and a rooster in a crate. At \"Christopher Polge\", a young man in a white coat, his name under him. At \"a farmer\", split screen: the rooster on one farm, chicks on another farm far away, and a small flask travels between them. At \"no egg\", a row of eggs that stay closed, and a red cross."
+ },
+ {
+  "section": "1a",
+  "para": 8,
+  "kind": "visual",
+  "anchor": null,
+  "text": "One cell, like a balloon full of water. The thermometer falls past 32 °F. At \"crystals\", ice needles grow inside it; at \"tear the cell open\", they go through its skin and the water runs out. At \"strawberry\", a kitchen: a firm strawberry goes into the freezer and comes out white with frost. At \"soft and wet\", it lies flat in its own juice."
+ },
+ {
+  "section": "1a",
+  "para": 9,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The bench. Polge takes a bottle with the label SUGAR and lets a few drops fall on the cells. At \"did not work\", a red cross. At \"for months\", calendar pages turn. At \"old bottle\", he takes the bottle from a shelf in the cold room. At \"it worked\", the cells under the microscope begin to swim."
+ },
+ {
+  "section": "1a",
+  "para": 10,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The bottle, close, with a question mark on it. At \"damp\", water runs down a whole row of bottles and their labels curl off. At \"the wrong ones\", a hand sticks them back on, crosswise. At \"egg white\", the right label lands on our bottle: EGG WHITE + GLYCERIN."
+ },
+ {
+  "section": "1a",
+  "para": 11,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Thick, honey-yellow drops run off a spoon. At \"into the cell\", they go through the skin of the cell and spread between the drops of water. The cold comes. At \"less of the water\", only a few small needles grow, and the skin holds. At \"a car\", an open hood in the snow, with green antifreeze in the tank."
+ },
+ {
+  "section": "1a",
+  "para": 12,
+  "kind": "visual",
+  "anchor": null,
+  "text": "An egg cracks and a wet chick looks out, then four more. At \"a single cell\", the first place on the shelf: one cell, tag ONE CELL. At \"a whole animal\", a shadow with round ears stands beside it."
+ },
+ {
+  "section": "1b",
+  "para": 13,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The same laboratory, 1950s. A golden hamster lies curled up on ice chips, with a heart line under it. At \"stopped\", the line goes flat. At \"just below freezing\", the thermometer stands a little under 32 °F. At \"so stiff\", it lies across two small blocks of ice, the neck on one and the tail on the other, and does not bend. At \"warmed it up\", a warm lamp; at \"began to beat\", the line jumps. At \"woke up\", the hamster sits up and cleans its whiskers. At \"more than a year\", it runs in its wheel."
+ },
+ {
+  "section": "1b",
+  "para": 14,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The outline of a hamster, filled like a glass. Ice rises in it toward a line: HALF. At \"more than half\", the ice goes over the line. The heart line jumps again, but the eyes stay closed. At \"more than an hour\", a clock runs past the hour, and in a row of hamsters one after another stays asleep, until only a few are awake."
+ },
+ {
+  "section": "1b",
+  "para": 15,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The thermometer, as tall as the picture. The hamster's mark sits just under 32 °F, near the top. At \"much colder\", the line falls and falls, down to the mark of the tanks: −320 °F."
+ },
+ {
+  "section": "2a",
+  "para": 16,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the embryo."
+ },
+ {
+  "section": "2a",
+  "para": 17,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s"
+ },
+ {
+  "section": "2a",
+  "para": 17,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The globe turns to Australia: Melbourne, 1983. Under a microscope lies a tiny ball of a few cells. At \"liquid nitrogen\", it goes into a steaming flask, and the thermometer falls to the mark of the tanks in Arizona: −320 °F. At \"two months\", two calendar pages fall. At \"alive\", one cell of the ball divides, then another. At \"Zoe\", the foot of a newborn with a name band: ZOE, MARCH 1984."
+ },
+ {
+  "section": "2a",
+  "para": 18,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Inside a cell it is as busy as a small town. The cold comes down, and at \"stands still\", everything stops. At \"Two months or thirty years\", the calendar runs from 2 MONTHS to 30 YEARS, and nothing in the picture changes. At \"the way down\", the thermometer becomes a staircase with a red zone in the middle, and an arrow goes down through it. At \"back up\", an arrow comes up through the same red zone."
+ },
+ {
+  "section": "2a",
+  "para": 19,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Yellow drops go into the cells. The thermometer goes down one small step at a time. The cells lie in a drop of water with white grains of salt in it. At \"froze first\", needles grow at the edge of the drop, outside the cells. At \"leaves the salt behind\", the ice pushes the white grains toward the cells. At \"saltier and saltier\", the grains crowd around them."
+ },
+ {
+  "section": "2a",
+  "para": 20,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"cucumber\", a kitchen: salt falls on a slice of cucumber, and drops of water come out of it. At \"shrank\", back to the cells: water runs out of them in the same way, and they get small and wrinkled. At \"hardly any water left\", the needles stand all around them and find nothing inside."
+ },
+ {
+  "section": "2b",
+  "para": 21,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The shelf, second place: the small ball of cells, whole, with ice all around it. Tag: A FEW CELLS. At \"no harm\", a green check. At \"a kidney\", a kidney slides in beside it and opens like a map: cells like the bricks of a wall, with thin red pipes between them. At \"ice grows there\", needles push the bricks apart. At \"tears them apart\", a pipe splits."
+ },
+ {
+  "section": "2b",
+  "para": 22,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The kidney, whole again. At \"a thin piece\", one very thin slice lifts off it and comes toward the camera."
+ },
+ {
+  "section": "3a",
+  "para": 23,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the strip."
+ },
+ {
+  "section": "3a",
+  "para": 24,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s"
+ },
+ {
+  "section": "3a",
+  "para": 24,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Map: Brussels, 1997. A young woman at a hospital window, seen from behind, her name under her: OUARDA TOUIRAT, 25. At \"take away\", a cradle beside the window goes pale. At \"five small strips\", a plain drawing of an ovary, the eggs as dots; five strips lift off it. At \"half an inch\", a ruler. At \"as thin as a coin\", a dime stands on its edge beside a strip. At \"froze them\", the strips go into the flask: −320 °F."
+ },
+ {
+  "section": "3a",
+  "para": 25,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The calendar runs from 1997 to 2003. At \"seemed to have stopped\", the drawing of the ovaries goes gray. At \"put them back\", the pieces come out of the flask and lie down in the drawing, and it gets its color back. At \"Five months later\", a calendar page with a ring around one day. At \"a healthy daughter\", September 2004: a newborn in her arms, seen over her shoulder."
+ },
+ {
+  "section": "3a",
+  "para": 26,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The drawing again: the piece of the strip on the left, her own ovary on the right. At \"the egg\", an egg between them with a question mark, and a dotted line to each of the two. At \"Israel\", the map moves to Israel, 2005: the same drawing, but here the own ovaries stay gray. At \"hundreds of babies\", small cradles light up all over a map of the world."
+ },
+ {
+  "section": "3a",
+  "para": 27,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The strip from the side, as thin as a line. At \"both sides\", yellow soaks in from above and from below and meets in the middle. At \"new blood vessels\", red threads grow into it like roots: ABOUT ONE WEEK. The shelf, third place: HALF AN INCH."
+ },
+ {
+  "section": "3a",
+  "para": 28,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The strip beside a kidney, at the same scale: a thin line next to a fist. A ruler: MORE THAN 1 INCH. At \"soak into the middle\", yellow creeps in from the edge and stops; the middle stays blue. At \"get it there\", a question mark in the middle."
+ },
+ {
+  "section": "4a",
+  "para": 29,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the rat's kidney."
+ },
+ {
+  "section": "4a",
+  "para": 30,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s"
+ },
+ {
+  "section": "4a",
+  "para": 30,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Map: Minnesota, 2023. A kidney as small as a bean, in a clear bag, goes into a freezer. At \"below zero\", the thermometer falls to −240 °F, and a little lower stands the mark of the tanks in Arizona. At \"a hundred days\", a counter on the door: DAY 100. At \"other rats\", a white rat looks around the corner of the freezer."
+ },
+ {
+  "section": "4a",
+  "para": 31,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Two people at a bench: JOHN BISCHOF, ENGINEER, and ERIK FINGER, SURGEON. At \"pipes\", the kidney turns clear and its blood vessels light up red, like a tree. At \"pumped\", yellow flows in through the trunk and fills every branch. At \"tiny grains\", small dark grains travel with it."
+ },
+ {
+  "section": "4a",
+  "para": 32,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"need time\", ice needles grow in a drop of water, slowly. At \"enough antifreeze\", a second drop, honey-yellow. At \"cools fast\", the thermometer plunges, and no needle has time to grow. At \"glass\", the whole kidney turns to clear amber. At \"lollipop\", a kitchen: hot red syrup runs off a spoon, slower and slower. At \"stands still\", the last drop hangs in the air: a lollipop. At \"not one crystal\", a magnifying glass goes over the lollipop, then over the kidney: smooth."
+ },
+ {
+  "section": "4a",
+  "para": 33,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The amber kidney; the thermometer starts to climb. At \"too slowly\", a small flame, and white needles run through the amber. At \"from the outside\", a ring of heat around it: the edge is warm, the middle still blue. At \"it cracks\", a crack jumps through it. At \"a cold glass\", hot water falls into a cold glass, and it breaks."
+ },
+ {
+  "section": "4a",
+  "para": 34,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The dark grains in the amber, close. At \"a coil of wire\", the kidney goes into a coil of copper. At \"flips back and forth\", an arrow over the coil points up, down, up, faster and faster. At \"heats the grains\", every grain glows orange. At \"everywhere at once\", the whole kidney gets warm in the same moment. A clock: ABOUT 2 MINUTES."
+ },
+ {
+  "section": "4a",
+  "para": 35,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"washed everything out\", the yellow and the grains run out of the kidney. At \"five rats\", five white rats in a row, seen like an X-ray: one kidney in each, and next to it a dashed, empty shape where the other one was. At \"A month later\", DAY 30: all five run off in different directions. The shelf, fourth place: 1 GRAM."
+ },
+ {
+  "section": "4b",
+  "para": 36,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A pair of scales: the rat's kidney on the left, a dollar bill on the right, level. At \"Yours\", a human kidney lands on the right and the scales tip over. At \"from the outside in\", both kidneys cut open: the small one is blue at once, the big one only at its edge. At \"it turns to ice\", needles in the middle of the big one. At \"a poison\", more and more yellow runs in, it gets dark, and the cells go gray."
+ },
+ {
+  "section": "4b",
+  "para": 37,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The outline of a person. One kidney lights up in it: the big one from the scales."
+ },
+ {
+  "section": "5a",
+  "para": 38,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the pig's kidney."
+ },
+ {
+  "section": "5a",
+  "para": 39,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s"
+ },
+ {
+  "section": "5a",
+  "para": 39,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A pig's kidney and a human kidney side by side, the same size. At \"the old antifreeze\", yellow runs into the pig's kidney, but needles grow in the middle: red cross. At \"three years\", a row of flasks, one after another crossed out: 3 YEARS. One flask is left."
+ },
+ {
+  "section": "5a",
+  "para": 40,
+  "kind": "visual",
+  "anchor": null,
+  "text": "October 2026. A freezer door opens: DAY 366. At \"warmed it up\", the kidney goes into a much bigger coil, and the grains glow. At \"a machine\", it lies in a clear bowl; a pump beats like a heart, and red runs in. At \"at once\", the first drop falls into a glass cup."
+ },
+ {
+  "section": "5a",
+  "para": 41,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.5s"
+ },
+ {
+  "section": "5a",
+  "para": 41,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Green cloths under a bright lamp, hands in gloves; the pig itself is not seen. At \"The blood ran in\", a clamp opens and the pale kidney turns pink from one end to the other. Quote card: \"THEY PINK RIGHT UP.\" ERIK FINGER. At \"a minute\", a clock, and the first drops fall."
+ },
+ {
+  "section": "5a",
+  "para": 42,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A sheet of paper. Four lines land on it, each on its own words. At \"two hours\": WATCHED FOR 2 HOURS. At \"less urine\": LESS URINE THAN A FRESH ONE. At \"hurt them\": HURT BY THE ANTIFREEZE. At \"not checked\": NOT CHECKED YET."
+ },
+ {
+  "section": "5a",
+  "para": 43,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The shelf: 1 GRAM. At \"a hundred times\", the big kidney lands beside it, and the shelf shakes: 100 GRAMS. At \"a whole person\", the camera moves on to the last place. It is as tall as a person, and it is empty."
+ },
+ {
+  "section": "6a",
+  "para": 44,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The outline of a person stands in the last place on the shelf. At \"eight hundred times\", scales: the person on the left, a mountain of kidneys on the right. At \"the cold\", blue creeps in from the skin and stops long before the middle."
+ },
+ {
+  "section": "6a",
+  "para": 45,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The same outline. At \"a heart\", \"a liver\", \"two lungs\" and \"a brain\", each organ lights up on its own word. At \"at the same time\", all of them glow together. At \"a mouse\", a small mouse stands in the empty place instead. At \"Germany\", 2026: three little brains in a row turn to amber and back. At \"thin slices\", a slice of one of them sparks for a moment, then goes dark."
+ },
+ {
+  "section": "6a",
+  "para": 46,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The tanks, closed. The thermometer climbs all the way back, from −320 °F to 98.6 °F. At \"still be dead\", nothing has moved."
+ },
+ {
+  "section": "6a",
+  "para": 47,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The plain building in Arizona from outside, in the evening. Quote card: \"I DON'T KNOW IF THIS WILL EVER WORK.\" JAMES ARROWOOD, PRESIDENT OF ALCOR."
+ },
+ {
+  "section": "6a",
+  "para": 48,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The split screen from the beginning: the tank on the left, the crib on the right. At \"a few cells\", the small ball of cells over the crib. At \"they were alive\", it divides. At \"far too big\", the outline of a person over the tank, blue only at the edge. At \"already dead\", a flat heart line beside it."
+ },
+ {
+  "section": "6a",
+  "para": 48,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 2s"
+ },
+ {
+  "section": "6b",
+  "para": 49,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A map of the United States at night, full of dots. On one side a white cooler with the word ORGAN on it and a clock on its lid. At \"a day\", 24 HOURS; at \"a day and a half\", 36 HOURS. The clock runs. At \"find the patient\", one dot lights up. At \"day or night\", a phone rings beside it. At \"get the kidney there\", the cooler flies to the dot in a small plane."
+ },
+ {
+  "section": "6b",
+  "para": 50,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"three out of ten\", ten kidneys in a row, and three go gray. At \"three thousand seven hundred\", a long list; line after line fades out of it: MORE THAN 3,700 PEOPLE IN 2024. At \"ten people a day\", a calendar page with ten lines on it: ABOUT 10 A DAY."
+ },
+ {
+  "section": "6b",
+  "para": 51,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The cooler turns into a freezer, and at \"hurry\", its clock stops. At \"fits best\", the map again: the kidney tries one dot after another, like a key, and one fits. At \"weeks ahead\", a calendar with a ring around one day. At \"Instead\", quote card: \"IT'S THE ORGANS THAT ARE WAITING FOR THE PATIENTS.\" ERIK FINGER."
+ },
+ {
+  "section": "6b",
+  "para": 52,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A road with three signs. At \"a pig\", the first: PIGS, FOR A LONG TIME. At \"human kidneys\", the second: HUMAN KIDNEYS. At \"the first patient\", the third: THE FIRST PATIENT, and under it a question mark instead of a year."
+ },
+ {
+  "section": "6c",
+  "para": 53,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Night. The tanks in Arizona, closed and dark. At \"another kind of tank\", the picture changes to a hospital, full of light: one open tank with white mist over it, and in it a rack of kidneys, clear as amber. At \"a label\", the labels turn to the camera, one after another. At \"warmed up\", a gloved hand, the coil, the orange glow. At \"put into a patient\", red runs in and the kidney turns pink. At \"a hospital bed\", morning light on somebody asleep. At \"wakes up\", they open their eyes and sit up. Hold."
+ },
+ {
+  "section": "6c",
+  "para": 53,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 3s"
+ },
+ {
+  "section": "6d",
+  "para": 54,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The morning light fills the picture and becomes the sky of the closing card. The channel's logo, the compass, lands in the middle. At \"Story of Everything Interesting\", the name lands under it. At \"twice a week\", a line under the name; at \"subscribe\", the button. Calm hold with free sky on both sides for YouTube's own end cards."
+ },
+ {
+  "section": "6d",
+  "para": 54,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 9s"
+ }
+]

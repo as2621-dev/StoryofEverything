@@ -1,0 +1,22 @@
+You are the science researcher for a 15-minute film for a general YouTube audience with many children in it (channel: Story of Everything Interesting, flat paper-cut animation). It tells how people learned to make things colder and colder: pond ice, the fridge, liquid air, liquid helium, cooling with light, a cloud of atoms in space. Today is 29 December 2026. Use web search and READ the pages.
+
+For EVERY item give: (1) the safest true wording in one or two plain sentences that a ten-year-old understands and a physicist accepts, (2) confidence: solid (two good independent sources) / weak / disputed, (3) one short verbatim quote (under 30 words) from each source you rely on, (4) the full address of each source page, never a "vertexaisearch" redirect link. If you cannot find a source, write NOT FOUND. Never guess, never fill in from memory. Temperatures in Fahrenheit with kelvin in brackets. Prefer national labs, universities, the Nobel Prize site and original papers over blogs. Do the work yourself in this one run, do not split it into subagents, and do not write any files. Be brief.
+
+A. WHY HELIUM IS THE LAST GAS. Hydrogen becomes liquid at about -423 F (20 K), helium only at -452 F (4.2 K). Why does helium need more cold than hydrogen, although a helium atom is heavier than a hydrogen molecule? The plainest correct reason (how strongly the atoms stick to each other).
+B. THE CHAIN. Liquid air cools hydrogen, liquid hydrogen cools helium. Confirm for the experiment in Leiden on 10 July 1908: the temperature of each stage, that each gas was squeezed, cooled by the liquid before it, and then let out again and again, and that the loops were closed.
+C. BELOW LIQUID HELIUM. How do you get colder than 4.2 K? Pumping the vapor away (how low does that go), helium-3, mixtures of the two (how low). When does cooling by touching end and why? One correct plain sentence for "only a few degrees are left, but these are the hardest of all". A good quote by a physicist on why each further step gets harder.
+D. HOW LIGHT COOLS ATOMS (Steven Chu, Bell Labs, 1985).
+D1. Step by step, simply and correctly: why an atom flying towards a laser beam catches its light and an atom flying away does not; what one push does (how much slower, for sodium or rubidium); how many pushes a second; from which speed to which speed; how long it takes; what the atom does with the light it caught.
+D2. The speeds: atoms at room temperature, at -454 F, at the end of laser cooling. The Nobel Prize press release of 1997 gives some in kilometers an hour; quote it.
+D3. Two everyday pictures that physicists themselves use for it (many ping-pong balls against a bowling ball, honey, and so on), with who said it.
+E. ONE USE THAT EVERYBODY UNDERSTANDS: the gravity sensor with falling cold atoms.
+E1. How it works, simply and correctly: a cloud of cold atoms is let go and falls; lasers time the fall; more mass below pulls a little harder. Why the atoms must be cold for it. Why the best ones drop two clouds, one above the other.
+E2. Mount Etna, Sicily: a quantum gravimeter with cold rubidium atoms has been running near the summit since 2020. Where exactly, who runs it, what it has shown (gas or magma moving underground), how small a change it feels, whether it helps to warn people. Read the paper (Antoni-Micollier and others, 2022, Geophysical Research Letters) and any newer results up to 2026.
+E3. The hidden tunnel in Birmingham (2022): how deep, how big, how long the measurement took, what it is good for (pipes, sinkholes, old mine shafts).
+E4. Has such a sensor been used outside a test in 2023 to 2026: water under the ground, construction, volcanoes, aircraft, ships? The best one or two examples with dates.
+E5. Which one of these would you show to a ten-year-old, and why? Two sentences.
+F. WHAT EVEN COLDER ATOMS COULD BRING.
+F1. NASA's gravity sensor for orbit that is to feel water under the ground: latest status and launch date.
+F2. Dark matter: why slower, colder atoms help to look for it, in one plain sentence. That scientists plan to do it in space (AEDGE, CARIOQA, STE-QUEST and the like), with status.
+F3. Has any physicist called ultracold atoms a new tool like the telescope or the microscope, a new window, or "a new kind of ruler"? Exact quote and who.
+G. THE RECORD of 5 November 2026 (Science, doi 10.1126/science.aea5324): about 9.7 trillionths of a degree above absolute zero. Write the number in kelvin with all its zeros and count the zeros. Has anyone questioned the result or beaten it since then?

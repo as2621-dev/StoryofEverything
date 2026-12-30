@@ -1,0 +1,4 @@
+// p16: years later horses pull a cutter across the ponds: straight lines
+const sc = COLD.open(PART), G0 = sc.world(-1, B + 1), CAM = S("g", null, G0); COLD.pond(CAM, { y: 520 }); const L = [690, 770, 860].map((y, i) => [S("path", { fill: "none", stroke: "#5E8FA6", "stroke-width": 7 + i * 2 }, CAM), S("path", { fill: "none", stroke: "#F8FDFE", "stroke-width": 4, transform: `translate(0,${7 + i})` }, CAM), y]), ho = V4.pic(CAM, "horse-cutter", { w: 1300, ax: 0.5, ay: 0.975 }), sn = PANELS.snow(S("g", { transform: "translate(960,0)" }, G0), 70, "ct"); sc.date(W(16, "years later"), "1825");
+sc.on((t) => { sn(t); const u = seg(t, A, B + 0.3, E.lin), x = mix(420, 1330, u); L.forEach((q, i) => { const e = x - [410, 370, 330][i]; q[0].setAttribute("d", `M-60,${q[2]} H${f2(e)}`); q[1].setAttribute("d", `M-60,${q[2]} H${f2(e)}`); }); ho.at(x, 868 - 4 * Math.abs(Math.sin(t * 7)), {}); }, -1, B + 1);
+sc.done();

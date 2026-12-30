@@ -1,0 +1,38 @@
+{
+ "id": "s1",
+ "frames": 658,
+ "video": "c1/span_a.mp4",
+ "film": 88.533,
+ "captions": [
+  [
+   1.077,
+   3.037,
+   "Chapter one, the ice.",
+   "voice"
+  ],
+  [
+   5.597,
+   12.467,
+   "In the winter of 1806, Frederic Tudor sent men with axes and saws out onto a frozen pond near Boston.",
+   "voice"
+  ],
+  [
+   12.887,
+   16.927,
+   "The ice had to be more than a foot thick, strong enough for men and horses.",
+   "voice"
+  ],
+  [
+   17.587,
+   19.427,
+   "The men cut it into rough blocks.",
+   "voice"
+  ],
+  [
+   20.037,
+   21.93,
+   "Horses pulled the blocks to the harbor:",
+   "voice"
+  ]
+ ]
+}

@@ -1,0 +1,385 @@
+[
+ {
+  "part": "Leonardo’s page",
+  "links": [
+   {
+    "url": "https://archive.org/download/noteboo00leon_202308/noteboo00leon_djvu.txt",
+    "name": "His notebooks in English: the ruler, the paper screw",
+    "find": [
+     "wide and thin ruler whirled very rapidly",
+     "small model of pasteboard",
+     "it will rise high"
+    ]
+   },
+   {
+    "url": "https://leonardo-online.mpiwg-berlin.mpg.de/en/div-classleo_title_authorleonardo-da-vincidivdiv-classleo_title_titlep-classtedesco_catalogo_titolo_dluftschraubepdivdiv-classleo_title_dateplacep-classtedesco_catalogo_dati_tec_d14871490-pdiv",
+    "name": "Max Planck Institute: 1487 to 1490",
+    "find": [
+     "1487"
+    ]
+   },
+   {
+    "url": "https://museoleonardiano.it/en/opera/aerial-screw/",
+    "name": "Museum in Vinci: people push it round",
+    "find": [
+     "pushing the horizontal bars"
+    ]
+   },
+   {
+    "url": "https://theconversation.com/leonardo-da-vincis-helicopter-15th-century-flight-of-fancy-led-to-modern-aeronautics-116241",
+    "name": "The Conversation: why it spins the wrong way",
+    "find": [
+     "would act to rotate their platform"
+    ]
+   },
+   {
+    "url": "https://www.thehenryford.org/collections/explore/articles/detail/articles/2026/04/09/from-sketch-to-sky--how-leonardo-da-vinci-thought-like-an-inventor",
+    "name": "Henry Ford museum: hardly anybody knew his notes",
+    "find": [
+     "probably did not directly influence"
+    ]
+   },
+   {
+    "url": "https://natuurtijdschriften.nl/pub/562852/ADN1882031001022.pdf",
+    "name": "A report of 1882: the page turns up again (in Dutch, PDF)",
+    "find": []
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Leonardo%27s_aerial_screw",
+    "name": "Wikipedia: was it meant for the theater?",
+    "find": [
+     "devised for a theatrical spectacle",
+     "1487 to 1490"
+    ]
+   }
+  ]
+ },
+ {
+  "part": "The toy",
+  "links": [
+   {
+    "url": "https://www.gutenberg.org/cache/epub/25420/pg25420.txt",
+    "name": "The Wright brothers tell it themselves, 1908",
+    "find": [
+     "it flew across the room,? till it struck the ceiling",
+     "two screws, driven in opposite directions by rubber bands",
+     "the larger the .{0,3}bat.{0,3} the less it flew",
+     "eight times the power"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bamboo-copter",
+    "name": "Wikipedia: the toy from China",
+    "find": [
+     "around 320 AD",
+     "was introduced into Europe"
+    ]
+   },
+   {
+    "url": "https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/igor-ivanovich-sikorsky",
+    "name": "Encyclopedia.com: what Igor’s mother told him",
+    "find": [
+     "his mother described Leonardo da Vinci"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Igor_Sikorsky",
+    "name": "Wikipedia: Igor, the boy",
+    "find": [
+     "rubber.band",
+     "May 25, 1889"
+    ]
+   }
+  ]
+ },
+ {
+  "part": "The engine",
+  "links": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Breguet-Richet_Gyroplane",
+    "name": "Wikipedia: France, 1907",
+    "find": [
+     "0\\.6 metres \\(2\\.0 ft\\)",
+     "four men"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Igor_Sikorsky",
+    "name": "Wikipedia: Igor’s first two",
+    "find": [
+     "357 pounds",
+     "457 pounds",
+     "400.pound",
+     "March 30, 1919",
+     "would not be able to produce a successful helicopter"
+    ]
+   }
+  ]
+ },
+ {
+  "part": "The tail",
+  "links": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Vought-Sikorsky_VS-300",
+    "name": "Wikipedia: Igor’s third helicopter",
+    "find": [
+     "14 September 1939, tethered by cables",
+     "modified over a two-year period"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Focke-Wulf_Fw_61",
+    "name": "Wikipedia: the German one, 1936",
+    "find": [
+     "26 June 1936"
+    ]
+   },
+   {
+    "url": "https://www.thisdayinaviation.com/29-november-1945/",
+    "name": "This Day in Aviation: the barge",
+    "find": [
+     "Penfield Reef, approximately one mile",
+     "called the nearby Sikorsky Aircraft Corporation factory",
+     "hoist it jammed",
+     "suspended 30 feet",
+     "first time it had been used during an actual emergency"
+    ]
+   },
+   {
+    "url": "https://lockheedmartin.com/en-us/news/features/2026/the-rescue-that-changed-search-and-rescue-forever.html",
+    "name": "Lockheed Martin: the storm",
+    "find": [
+     "Rescue boats could not reach them",
+     "breaking apart in the rough seas"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Sikorsky_S-52",
+    "name": "Wikipedia: 21,220 feet",
+    "find": [
+     "21,220 ft"
+    ]
+   },
+   {
+    "url": "https://cia.fai.org/record/2181",
+    "name": "The record office: 21 May 1949",
+    "find": []
+   }
+  ]
+ },
+ {
+  "part": "The jet",
+  "links": [
+   {
+    "url": "https://www.helico-fascination.com/videos/breve/evacuation-en-alouette-ii-a-l-observatoire-vallot-le-3-juillet-1956",
+    "name": "Helico-Fascination: Mont Blanc, 1956 (in French)",
+    "find": [
+     "Mardi 3 juillet",
+     "cordée de cinq alpinistes",
+     "refuge Vallot \\(4\\.362 m",
+     "Les guides de Chamonix partirent le matin",
+     "épuisement extrême",
+     "Après une tentative infructueuse",
+     "se poser sur la crête à proximité du refuge",
+     "après quelques minutes de vol",
+     "hélicoptère à turbine"
+    ]
+   },
+   {
+    "url": "https://www.thisdayinaviation.com/21-june-1972/",
+    "name": "This Day in Aviation: 40,820 feet",
+    "find": [
+     "flamed out",
+     "still stands"
+    ]
+   },
+   {
+    "url": "https://historynet.com/helicopter-altitude-records/",
+    "name": "HistoryNet: down without an engine",
+    "find": [
+     "stripped of all unnecessary equipment",
+     "forced to autorotate",
+     "stunning altitude of 40,820 feet"
+    ]
+   },
+   {
+    "url": "https://www.avbuyer.com/articles/ga-buyer-europe/the-highest-ever-flight-in-a-helicopter-42-500ft-113278",
+    "name": "AvBuyer: the flight of 2002",
+    "find": [
+     "12,954m \\(42,500ft\\)",
+     "Jean Boulet, the owner of the world record certified by the International Federation"
+    ]
+   },
+   {
+    "url": "https://verticalmag.com/features/landing-everest-didier-delsalle-recalls-record-flight/",
+    "name": "Vertical magazine: the top of Everest, 2005",
+    "find": [
+     "3 minutes and 50 seconds",
+     "with an oxygen mask",
+     "enough force to throw you away",
+     "full power was not powerful enough",
+     "maximum operating altitude of 23,000 feet"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Didier_Delsalle",
+    "name": "Wikipedia: the pilot of 2005",
+    "find": [
+     "such as passenger seats"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mount_Everest",
+    "name": "Wikipedia: a third of the air",
+    "find": [
+     "about a third|one.third",
+     "8,848\\.86 met(re|er)s \\(29,031\\.7 ft\\)"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Time_of_useful_consciousness",
+    "name": "Wikipedia: how long you can think straight",
+    "find": [
+     "2.5 to 3 min",
+     "1 to 2 min"
+    ]
+   }
+  ]
+ },
+ {
+  "part": "The drone",
+  "links": [
+   {
+    "url": "https://www.smithsonianmag.com/science-nature/nasas-helicopter-ingenuity-will-attempt-first-flight-mars-180976958/",
+    "name": "Smithsonian: the crash in the chamber, 2014",
+    "find": [
+     "In December 2014, the team sucked almost all the air out",
+     "joystick-controlled helicopter bobbled and bounced",
+     "sending pieces of its blades flying",
+     "The lift was there but the control was not"
+    ]
+   },
+   {
+    "url": "https://www.astronomy.com/science/inside-ingenuity-the-thrill-of-engineering-mars-first-helicopter/",
+    "name": "Astronomy: MiMi Aung",
+    "find": [
+     "Aung grew up in Burma",
+     "we moved to Malaysia",
+     "I was 16|at 16|age 16|16 years"
+    ]
+   },
+   {
+    "url": "https://www.nationalgeographic.com/science/article/nasa-mars-helicopter-makes-history-as-first-vehicle-to-fly-on-another-planet",
+    "name": "National Geographic: “not possible”",
+    "find": [
+     "A lot of people thought it was not possible to fly at Mars",
+     "delay of about 15 minutes"
+    ]
+   },
+   {
+    "url": "https://spectrum.ieee.org/automaton/aerospace/robotic-exploration/nasa-designed-perseverance-helicopter-rover-fly-autonomously-mars",
+    "name": "IEEE Spectrum: the computer like in a phone",
+    "find": [
+     "running at 500 Hz",
+     "a cell phone class processor"
+    ]
+   },
+   {
+    "url": "https://www.pbs.org/wgbh/nova/article/nasa-ingenuity-mars-helicopter-first-flight",
+    "name": "PBS: how fast the blades spin",
+    "find": [
+     "around 450 to 500 revolutions per minute",
+     "will move at 2,400 rpm"
+    ]
+   },
+   {
+    "url": "https://www.nasa.gov/news-release/nasas-ingenuity-mars-helicopter-succeeds-in-historic-first-flight/",
+    "name": "NASA: the first flight",
+    "find": [
+     "first aircraft in history to make a powered, controlled flight on another planet",
+     "39\\.1 seconds",
+     "3:34 a\\.m\\. EDT",
+     "6:46 a\\.m\\. EDT"
+    ]
+   },
+   {
+    "url": "https://gpb.org/node/588051",
+    "name": "NPR: the shadow and the torn speech",
+    "find": [
+     "showing its own shadow",
+     "dramatically ripped up"
+    ]
+   },
+   {
+    "url": "https://science.nasa.gov/photojournal/swatch-of-wright-brothers-flyer-1-attached-to-mars-helicopter/",
+    "name": "NASA: the piece of cloth from 1903",
+    "find": [
+     "Swatch of Wright Brothers Flyer 1"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)",
+    "name": "Wikipedia: the helicopter on Mars",
+    "find": [
+     "4.0 lb",
+     "100 that of Earth's at sea level"
+    ]
+   },
+   {
+    "url": "https://kathmandupost.com/money/2026/06/04/on-everest-drones-are-saving-lives-not-stealing-jobs",
+    "name": "Kathmandu Post: the drones on Everest",
+    "find": [
+     "oxygen",
+     "Now the drone does most of that work"
+    ]
+   },
+   {
+    "url": "https://dronexl.co/2026/07/05/skydio-x10-drone-lost-man-at-3-am-florida/",
+    "name": "DroneXL: the man in the woods",
+    "find": [
+     "body heat",
+     "waving up at the aircraft"
+    ]
+   }
+  ]
+ },
+ {
+  "part": "What comes next",
+  "links": [
+   {
+    "url": "https://today.umd.edu/the-da-vinci-drone",
+    "name": "University of Maryland: Leonardo’s screw flies",
+    "find": [
+     "four, whirring spiral-shaped blades",
+     "That first successful flight was an incredible moment"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/AeroVelo_Atlas",
+    "name": "Wikipedia: the helicopter with pedals",
+    "find": [
+     "rotor span of 154 ft",
+     "64.11 seconds",
+     "3.3 m \\(11 ft\\)"
+    ]
+   },
+   {
+    "url": "https://www.planetary.org/articles/what-would-it-be-like-to-stand-on-the-surface-of-titan",
+    "name": "Planetary Society: the easiest place to fly",
+    "find": [
+     "Titan is the easiest place in the Solar System for flying"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Dragonfly_(Titan_space_probe)",
+    "name": "Wikipedia: Dragonfly",
+    "find": [
+     "about 4 times the density of Earth",
+     "only 13.8% of Earth",
+     "launch in July 2028",
+     "arriving by 2034"
+    ]
+   }
+  ]
+ }
+]

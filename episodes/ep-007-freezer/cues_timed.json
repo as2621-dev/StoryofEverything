@@ -1,0 +1,822 @@
+[
+ {
+  "section": "0a",
+  "para": 0,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The night side of the Earth, with the lights of its cities. The picture rises to the station: TIANGONG, CHINA'S SPACE STATION. At \"a cabinet\", its wall slides open, and the cabinet stands beside a kitchen fridge of the same size. At \"November 2026\", the date, top left. At \"a tiny cloud\", a tiny blue cloud glows in the middle of the cabinet. At \"Pluto\", a tall scale from warm to cold: PLUTO −387 °F. At \"empty space\", EMPTY SPACE −455 °F, and the cloud's mark below both.",
+  "t": 0.0,
+  "para_start": 0.0,
+  "para_end": 19.36
+ },
+ {
+  "section": "0a",
+  "para": 1,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"not the cabinet\", the cabinet turns a warm brown, and only the cloud in it stays blue. At \"nothing colder\", the scale again: the cloud's mark is the lowest of all. At \"people made it\", a room on the ground, where a team of scientists looks at a screen with the blue cloud on it.",
+  "t": 19.81,
+  "para_start": 19.81,
+  "para_end": 29.91
+ },
+ {
+  "section": "0a",
+  "para": 2,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.5s",
+  "t": 44.41,
+  "para_start": 31.41,
+  "para_end": 44.41
+ },
+ {
+  "section": "0a",
+  "para": 2,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A frozen pond, two hundred years ago. Men saw blocks out of the ice. At \"bought a block of ice\", a horse pulls a sled, and a block goes into a kitchen. At \"from that to this\", split screen: the block of ice on the left, the cabinet on the right. It stands still.",
+  "t": 31.41,
+  "para_start": 31.41,
+  "para_end": 44.41
+ },
+ {
+  "section": "0a",
+  "para": 2,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 1.5s",
+  "t": 44.41,
+  "para_start": 31.41,
+  "para_end": 44.41
+ },
+ {
+  "section": "0b",
+  "para": 3,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A child at a kitchen table. At \"tiny bits\", the air around the child fills with flying red dots. At \"a passenger jet\", one dot overtakes a jet. At \"The slower they move\", the dots slow down and turn from red to blue. At \"any slower\", they only tremble. At \"absolute zero\", ABSOLUTE ZERO, −459.67 °F, and small beside it −273.15 °C.",
+  "t": 46.01,
+  "para_start": 46.01,
+  "para_end": 68.59
+ },
+ {
+  "section": "0b",
+  "para": 4,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A block of ice on the ground, 32 °F, with the first drops running down. At \"build a staircase\", the ground opens like a dollhouse: a deep shaft, with stairs that go down into the dark. On the left a counter: STEPS LEFT 492. At \"walk down\", a child with a lamp sets a foot on the first step.",
+  "t": 69.42,
+  "para_start": 69.42,
+  "para_end": 80.24
+ },
+ {
+  "section": "0b",
+  "para": 5,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The stairs, going down into the dark. At \"five chapters\", five empty circles, top right. Then every icon lands on its own words: at \"The ice\" an ice block, at \"The fridge\" a fridge, at \"The air\" a tin bucket, at \"The light\" a star of six beams, at \"space\" a space station.",
+  "t": 81.24,
+  "para_start": 81.24,
+  "para_end": 89.32
+ },
+ {
+  "section": "1a",
+  "para": 6,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the ice. The ice block, big.",
+  "t": 92.52,
+  "para_start": 92.52,
+  "para_end": 95.7
+ },
+ {
+  "section": "1a",
+  "para": 7,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 109.25,
+  "para_start": 97.5,
+  "para_end": 109.25
+ },
+ {
+  "section": "1a",
+  "para": 7,
+  "kind": "visual",
+  "anchor": null,
+  "text": "WINTER 1806. Map: the picture drops to a snowy pond near BOSTON. At \"Frederic Tudor\", a young man in a long coat on the shore: FREDERIC TUDOR. At \"axes and saws\", grown men walk past him onto the ice. At \"The ice had to be\", the pond is cut open like a dollhouse: a thick white layer of ice with a ruler beside it, MORE THAN 1 FOOT, and dark water below.",
+  "t": 97.5,
+  "para_start": 97.5,
+  "para_end": 109.25
+ },
+ {
+  "section": "1a",
+  "para": 8,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The men saw crooked blocks out of the thick ice and load them onto a wagon, and at \"pulled the blocks\", a horse pulls it away. At \"a hundred and thirty tons\", a big scale: the ice on one side, 20 elephants on the other.",
+  "t": 109.95,
+  "para_start": 109.95,
+  "para_end": 118.67
+ },
+ {
+  "section": "1a",
+  "para": 9,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Tudor beside the pile of ice: 22 YEARS OLD. At \"the Caribbean\", a map: a row of islands, far south of Boston, under a hot sun: THE CARIBBEAN. At \"an ice house\", a small house in summer grass, cut open and full of blocks. At \"as a boy\", a boy sits in front of it with ice cream: TUDOR AS A BOY.",
+  "t": 119.48,
+  "para_start": 119.48,
+  "para_end": 129.99
+ },
+ {
+  "section": "1a",
+  "para": 10,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The harbor. At \"nobody wanted ice\", two captains shake their heads. At \"bought his own\", Tudor steps onto a sailing ship with two masts, full of ice. At \"A Boston newspaper\", a page of the BOSTON GAZETTE, and at \"No joke\", these two words get very big.",
+  "t": 130.44,
+  "para_start": 130.44,
+  "para_end": 139.07
+ },
+ {
+  "section": "1a",
+  "para": 11,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Map: at \"The ship sailed south\", a dotted line starts in Boston and runs to an island, 3 WEEKS. At \"Martinique\", its name: MARTINIQUE. At \"Was there anything\", the closed hatch of the ship, very close. Nothing moves.",
+  "t": 139.89,
+  "para_start": 139.89,
+  "para_end": 145.66
+ },
+ {
+  "section": "1a",
+  "para": 12,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.5s",
+  "t": 152.0,
+  "para_start": 147.16,
+  "para_end": 152.0
+ },
+ {
+  "section": "1a",
+  "para": 12,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"There was\", the hatch opens: a big pile of blocks shines in the hold, and water runs off it. The picture stays on the pile.",
+  "t": 147.16,
+  "para_start": 147.16,
+  "para_end": 152.0
+ },
+ {
+  "section": "1a",
+  "para": 13,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"garden café\", empty tables under palm trees, and the owner shakes his head. At \"The next morning\", Tudor turns a metal pot in a bucket of ice and salt. At \"the first ice cream\", a child takes a spoonful, and its eyes open wide. At \"That first night\", lanterns burn, and every table is full of people with ice cream.",
+  "t": 152.56,
+  "para_start": 152.56,
+  "para_end": 171.49
+ },
+ {
+  "section": "1a",
+  "para": 14,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"to take home\", people walk away from the ship, each with a lump of ice. At \"in wool\", Tudor wraps a lump in a thick wool blanket, and red dots bounce off it. At \"on a plate\", a lump on a plate in the sun, and a man points at the puddle under it. At \"a tub of water\", a lump in a tub: it gets smaller and is gone.",
+  "t": 171.94,
+  "para_start": 171.94,
+  "para_end": 192.29
+ },
+ {
+  "section": "1a",
+  "para": 15,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"no ice house\", the town by the sea, and over it a small ice house, crossed out. At \"melted faster\", the pile in the hold shrinks. At \"he went home\", Tudor stands on deck and turns an empty purse upside down. It stands still.",
+  "t": 192.94,
+  "para_start": 192.94,
+  "para_end": 202.12
+ },
+ {
+  "section": "1b",
+  "para": 16,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Tudor in front of a new ice house. At \"double walls\", it is cut open: a wall inside a wall, and red dots bounce off the outer one. At \"in sawdust\", sawdust falls all around the pile of blocks. At \"horses pulled a cutter\", a horse pulls a cutter over a frozen pond, and straight lines stay behind it. At \"square blocks\", the blocks slide together.",
+  "t": 203.72,
+  "para_start": 203.72,
+  "para_end": 220.49
+ },
+ {
+  "section": "1b",
+  "para": 17,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"one big block\", the blocks stand together as one, with thin lines where they meet, and red dots bounce off the outside. At \"One big ice cube\", two glasses of lemonade in the sun, one with a big cube and one with crushed ice. Both melt, and the crushed ice is gone first. The picture stays on the two glasses.",
+  "t": 221.32,
+  "para_start": 221.32,
+  "para_end": 233.01
+ },
+ {
+  "section": "1b",
+  "para": 18,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Map: at \"In 1833\", a dotted line starts in Boston and runs around Africa to INDIA, with CALCUTTA in small letters under it. At \"After four months\", the hatch opens again: the hold is a little more than half full of shining blocks.",
+  "t": 233.75,
+  "para_start": 233.75,
+  "para_end": 245.4
+ },
+ {
+  "section": "1b",
+  "para": 19,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"Now people\", a table in the shade of a palm tree: a glass with a chunk of ice in it, and beside it an open wooden box, ICEBOX, with a block of ice on top and milk, butter and fruit below.",
+  "t": 246.35,
+  "para_start": 246.35,
+  "para_end": 251.56
+ },
+ {
+  "section": "1b",
+  "para": 20,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"a cold winter\", a pond in summer, green, without ice. At \"ice melts\", a block of ice shrinks to a puddle. At \"the top step\", the staircase: the child still stands at the very top, STEPS LEFT 492. It stands still.",
+  "t": 252.03,
+  "para_start": 252.03,
+  "para_end": 265.76
+ },
+ {
+  "section": "2a",
+  "para": 21,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the fridge. The fridge, big.",
+  "t": 268.96,
+  "para_start": 268.96,
+  "para_end": 270.81
+ },
+ {
+  "section": "2a",
+  "para": 22,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 288.95,
+  "para_start": 272.61,
+  "para_end": 288.95
+ },
+ {
+  "section": "2a",
+  "para": 22,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Map: the ship's line now runs from Boston all the way to Australia. At \"James Harrison\", a printing shop: JAMES HARRISON, GEELONG, AUSTRALIA, beside his press. At \"cleaning his metal letters\", he wipes rows of metal letters with a cloth. At \"icy cold\", the letters turn blue, and he pulls his fingers away.",
+  "t": 272.61,
+  "para_start": 272.61,
+  "para_end": 288.95
+ },
+ {
+  "section": "2a",
+  "para": 23,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"let it dry\", the first badge: TRICK 1, LET IT DRY, with a drop. At \"climb out\", a child climbs out of a swimming pool; at \"you shiver\", the wind blows and the child shivers. At \"fastest bits\", a drop of water on the arm, very close: red dots fly off it. At \"slow ones stay\", the blue ones stay. At \"slow means cold\", the whole drop is blue.",
+  "t": 289.73,
+  "para_start": 289.73,
+  "para_end": 307.76
+ },
+ {
+  "section": "2a",
+  "para": 24,
+  "kind": "visual",
+  "anchor": null,
+  "text": "1854. At \"a loop of pipe\", a closed loop of pipe runs through the wall of a box. At \"Inside a box\", red waves go from the air in the box into the pipe. At \"Outside\", a pump squeezes. At \"the warmth comes out\", red waves leave the pipe. At \"making ice\", a block of ice drops out, while the sun shines.",
+  "t": 308.21,
+  "para_start": 308.21,
+  "para_end": 333.31
+ },
+ {
+  "section": "2a",
+  "para": 25,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A kitchen, cut open, with a fridge that has the same loop of pipe. At \"carries the warmth out\", red waves leave the milk and the apples, run through the loop, and come out at the back. At \"its back is warm\", a cat sleeps against the back of the fridge. It stands still.",
+  "t": 333.76,
+  "para_start": 333.76,
+  "para_end": 343.65
+ },
+ {
+  "section": "2b",
+  "para": 26,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"a cooling machine\", a machine with a wheel and pipes slides into the hold of a sailing ship, cut open, and blue air flows around closed sacks. At \"In 1882\", a globe: the ship leaves NEW ZEALAND. At \"the other side of the world\", a dotted line runs around the globe to LONDON: DAY 98. At \"still frozen\", a closed sack lands on a table, as hard as a stone.",
+  "t": 345.25,
+  "para_start": 345.25,
+  "para_end": 360.96
+ },
+ {
+  "section": "2b",
+  "para": 27,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A map of America. At \"iceberg lettuce\", a long train starts in CALIFORNIA, every car cut open: green heads between blocks of ice. At \"stop again and again\", it stops at a platform, men drop new blocks in through the roof, it rolls on, and stops again. At \"Frederick Jones\", 1937, a workshop at night: FREDERICK JONES, with a pencil and a plan. At \"for trucks\", his machine sits on a truck, and blue air blows over the boxes in it. At \"partly from junk\", the machine comes apart into old parts, and each one flies back to a heap of scrap.",
+  "t": 361.9,
+  "para_start": 361.9,
+  "para_end": 384.81
+ },
+ {
+  "section": "2b",
+  "para": 28,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"all year round\", a kitchen with snow outside the window, and a green salad on the table. At \"cold inside\", a big ship of today, cut open: one huge fridge, full of boxes. At \"kiwi fruit\", one box opens: KIWI FRUIT. At \"to Europe and America\", two dotted lines run from New Zealand, one to each.",
+  "t": 385.33,
+  "para_start": 385.33,
+  "para_end": 395.78
+ },
+ {
+  "section": "2b",
+  "para": 29,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"rush to the hospital\", a man runs through a rainy street to a lit door: HOSPITAL. At \"a blood bank\", the map drops to CHICAGO, 1937, and a tall white fridge: BLOOD BANK. At \"wait in a fridge\", its door opens: rows of closed bottles, each with a red heart on the label. At \"it was needed\", a nurse takes one bottle out, and the door closes.",
+  "t": 396.56,
+  "para_start": 396.56,
+  "para_end": 413.21
+ },
+ {
+  "section": "2b",
+  "para": 30,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"Vaccines\", a small bottle with a blue cap, and a child with a round bandage on the arm and a grin. At \"too warm\", red dots come close to the bottle, and it turns gray. At \"cold boxes\", a new bottle goes into a blue box, and the box sets off. It rides on one after the other: at \"planes\", at \"trucks\", at \"boats\", and at \"a camel\", a camel walks over a dune with the box on its back. At \"million lives\", 154,000,000, and people of all ages walk in until the picture is full.",
+  "t": 413.88,
+  "para_start": 413.88,
+  "para_end": 431.12
+ },
+ {
+  "section": "2b",
+  "para": 31,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The staircase. At \"zero degrees\", the child stands beside a kitchen freezer: 0 °F. At \"four hundred and sixty\", STEPS LEFT 460. At \"cold enough\", the freezer door falls shut. At \"any colder\", the child holds the lamp over the edge: the stairs go on, down into the dark. It stands still.",
+  "t": 432.12,
+  "para_start": 432.12,
+  "para_end": 444.21
+ },
+ {
+  "section": "3a",
+  "para": 32,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the air. The tin bucket, big.",
+  "t": 447.41,
+  "para_start": 447.41,
+  "para_end": 449.11
+ },
+ {
+  "section": "3a",
+  "para": 33,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 471.74,
+  "para_start": 450.91,
+  "para_end": 471.74
+ },
+ {
+  "section": "3a",
+  "para": 33,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The child on the stairs breathes out, and the breath hangs in the light of the lamp. At \"a mix of gases\", it turns into dots of different colors. At \"a fifth of it\", every fifth one lights up: OXYGEN. At \"cuts steel\", a grown-up with a mask and thick gloves cuts a steel plate. At \"in hot ovens\", the 1890s: a glowing oven, a tray of gray powder in it, and a few dots of oxygen that come out of the powder. At \"expensive\", one small bottle with a very big price tag.",
+  "t": 450.91,
+  "para_start": 450.91,
+  "para_end": 471.74
+ },
+ {
+  "section": "3a",
+  "para": 34,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Map: the picture drops to MUNICH. At \"a professor\", CARL LINDE in front of a blackboard, with chalk in his hand. At \"hundreds of factories\", factories pop up all over the map behind him, each with one of his machines. At \"straight out of the air\", the first page of his patent, 1895, with one line lit up: SEPARATING OXYGEN FROM ATMOSPHERIC AIR. At \"His plan\", he draws a cloud on the blackboard; at \"into a liquid\", a bucket under it; at \"one gas after another\", three bottles beside the bucket.",
+  "t": 472.59,
+  "para_start": 472.59,
+  "para_end": 491.82
+ },
+ {
+  "section": "3a",
+  "para": 35,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"three hundred degrees below zero\", a thermometer falls past −300 °F, and on. At \"freeze solid\", one of his machines beside it: at −108 °F the liquid in its pipe turns white and hard, and the wheel stops. At \"a whole chain\", four bowls in a row, each a deeper blue than the one before, with pumps and pipes between them. At \"complicated and expensive\", at the very end of the chain a few drops fall into a thin glass. At \"cool itself\", all of that folds away, and only one pipe is left, with air in it.",
+  "t": 492.66,
+  "para_start": 492.66,
+  "para_end": 516.12
+ },
+ {
+  "section": "3a",
+  "para": 36,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"squeeze and let go\", the badge TRICK 2, SQUEEZE AND LET GO, with a tire pump. At \"the pump gets warm\", a bicycle pump turns red. At \"feels cool\", blue air from the tire blows over a hand. At \"Linde squeezed air\", his machine does the same, step by step. At \"eighteen degrees colder\", 18 °F COLDER. At \"twenty times\", a tall bar with twenty rungs, and only the top one is blue.",
+  "t": 516.97,
+  "para_start": 516.97,
+  "para_end": 536.55
+ },
+ {
+  "section": "3a",
+  "para": 37,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"one pipe inside another\", a pipe inside a pipe, cut open. At \"flowed past the new air\", blue air flows out, red air flows in, and the red turns blue on the way. At \"colder still\", round after round, the thermometer goes lower. At \"a heat exchanger\", the badge of the helper: HEAT EXCHANGER, with two arrows that pass each other.",
+  "t": 537.4,
+  "para_start": 537.4,
+  "para_end": 552.78
+ },
+ {
+  "section": "3a",
+  "para": 38,
+  "kind": "visual",
+  "anchor": null,
+  "text": "MAY 1895. At \"his son\", father and son at the big machine: DAY 1. The thermometer falls, but not far enough. At \"at night\", the window is dark, nobody is there, and the thermometer climbs back a little. At \"the third day\", DAY 3, 29 MAY 1895. At \"rising clouds\", white clouds fill the room. At \"beautiful bluish liquid\", a pale blue stream runs into a big tin bucket. At \"It was air\", the clouds part: LIQUID AIR. It stands still.",
+  "t": 553.68,
+  "para_start": 553.68,
+  "para_end": 574.17
+ },
+ {
+  "section": "3a",
+  "para": 38,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 1.5s",
+  "t": 574.17,
+  "para_start": 553.68,
+  "para_end": 574.17
+ },
+ {
+  "section": "3b",
+  "para": 39,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The bucket stands on our stairs. At \"the oxygen in it\", a few of the dots in the blue light up. At \"warm up again\", one small red wave goes in, and the thermometer beside it climbs very slowly. At \"the nitrogen\", −320 °F: the first dots climb out, get off at their own step and slip into a bottle: NITROGEN. At \"argon\", −303 °F, some steps higher: a small bottle, ARGON. At \"the oxygen\", −297 °F: OXYGEN. At \"one by one\", the three bottles stand on three steps, and the bucket is empty.",
+  "t": 575.77,
+  "para_start": 575.77,
+  "para_end": 601.64
+ },
+ {
+  "section": "3b",
+  "para": 40,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The calendar runs from 1895 to 1902, and Linde's machine grows into a tall tower of pipes. At \"so much cheaper\", the price tag from before shrinks. At \"switched to liquid air\", in the hall with the ovens the last fire goes out, and a tower of pipes is rolled in.",
+  "t": 602.26,
+  "para_start": 602.26,
+  "para_end": 608.09
+ },
+ {
+  "section": "3b",
+  "para": 41,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The three bottles. At \"people in hospitals\", a patient in a bed breathes calmly through a soft mask. At \"rockets\", a rocket climbs, with a blue tank inside it. At \"bags of chips\", a bag blows up like a pillow, and a child bites into a chip. At \"ice cream\", a grown-up with thick gloves pours a white mist over a bowl, and ice cream rolls out in little dots. At \"a window\", a window, cut open, with ARGON between its two panes: snow outside, a cat asleep inside.",
+  "t": 608.66,
+  "para_start": 608.66,
+  "para_end": 632.73
+ },
+ {
+  "section": "3c",
+  "para": 42,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"liquid nitrogen\", its bottle on its step: −320 °F. At \"thirty-nine steps\", STEPS LEFT 139. At \"gas to gas\", a running track with three runners at their places: LIQUID AIR, HYDROGEN, HELIUM. At \"The next one\", a light falls on HYDROGEN, and it is still red. At \"already very cold\", the badge TRICK 2 beside it stays gray. At \"with liquid air first\", the first runner hands over a blue baton, HYDROGEN turns blue, and the badge lights up. At \"the same with helium\", the baton goes on to the last runner, and the badge lights up again. At \"party balloons\", a balloon on a string rises beside the track.",
+  "t": 634.33,
+  "para_start": 634.33,
+  "para_end": 658.51
+ },
+ {
+  "section": "3c",
+  "para": 43,
+  "kind": "visual",
+  "anchor": null,
+  "text": "10 JULY 1908. Map: the picture drops to LEIDEN, IN THE NETHERLANDS. At \"Heike Kamerlingh Onnes\", a wall opens: HEIKE KAMERLINGH ONNES in a room full of pipes and pumps. He holds a lamp behind a glass that looks empty, and there is a line in it, as sharp as the edge of a knife. At \"a little teacup\", a teacup beside the glass, drawn with a dotted line: the same amount.",
+  "t": 659.44,
+  "para_start": 659.44,
+  "para_end": 667.9
+ },
+ {
+  "section": "3c",
+  "para": 44,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The child walks down the stairs, a long way, past a sign on the rock: PLUTO. At \"eight steps\", −452 °F, STEPS LEFT 8. At \"nothing slows\", a wire, cut open, with frost on it: yellow dots glide through it without a single bump. At \"very strong magnets\", the wire winds into a ring, curved lines grow around it, and a paper clip flies to it. At \"look inside you\", a grown-up lies in a hospital scanner, and on the screen is a drawing of a knee. At \"a whole train\", a train floats above its track: JAPAN, 375 MPH.",
+  "t": 668.9,
+  "para_start": 668.9,
+  "para_end": 691.33
+ },
+ {
+  "section": "3c",
+  "para": 45,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"the last gas\", the child on the stairs, STEPS LEFT 8. At \"frozen solid\", bottles of white ice on the steps above: AIR, HYDROGEN. At \"the last step\", the child has walked down to it: STEPS LEFT 1, and in the dark in front of the lamp hang a few blue dots. At \"warms them up\", a warm fingertip comes near, and they turn red. At \"without touching it\", the finger pulls back. It stands still.",
+  "t": 692.12,
+  "para_start": 692.12,
+  "para_end": 711.86
+ },
+ {
+  "section": "4a",
+  "para": 46,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: the light. The star of six beams, big.",
+  "t": 715.06,
+  "para_start": 715.06,
+  "para_end": 716.96
+ },
+ {
+  "section": "4a",
+  "para": 47,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 729.57,
+  "para_start": 718.76,
+  "para_end": 729.57
+ },
+ {
+  "section": "4a",
+  "para": 47,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"in the sun\", a child sits on a warm stone wall in the sun, with a cat. At \"Bell Labs\", the map drops to NEW JERSEY, ABOUT 1985: a dark laboratory, with scientists in safety glasses around a table. At \"something cold\", a closed glass chamber on the table, and in it a cloud of atoms, as big as a pea.",
+  "t": 718.76,
+  "para_start": 718.76,
+  "para_end": 729.57
+ },
+ {
+  "section": "4a",
+  "para": 48,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"a tiny push\", light meets one atom, a small ball, and nudges it. At \"six laser beams\", six beams meet at the ball. At \"from all sides\", it rolls to the right: the right beam lights up and pushes it back. It rolls to the left: now the left beam does it. At \"push back with light\", the badge TRICK 3, PUSH BACK WITH LIGHT.",
+  "t": 730.38,
+  "para_start": 730.38,
+  "para_end": 742.48
+ },
+ {
+  "section": "4a",
+  "para": 49,
+  "kind": "visual",
+  "anchor": null,
+  "text": "CARL WIEMAN. At \"in a hail storm\", a little figure with an umbrella runs to the left, and the hail flies into its face. At \"what direction\", it turns and runs to the right, and now the hail comes from there. At \"So you stop\", it stands still.",
+  "t": 743.23,
+  "para_start": 743.23,
+  "para_end": 753.49
+ },
+ {
+  "section": "4b",
+  "para": 50,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"toss up a ball\", a ball of blue atoms flies up and falls back, and at \"the time your phone shows\", a phone beside it shows the time. At \"Above a hole\", the ground, cut open, with a hole in it, and a scientist rolls a sensor over the grass. At \"found a tunnel\", the outline of the tunnel lights up: ENGLAND, 3 FEET DOWN.",
+  "t": 755.09,
+  "para_start": 755.09,
+  "para_end": 777.51
+ },
+ {
+  "section": "4b",
+  "para": 51,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"light hits an atom\", a beam hits the ball. At \"jumps a little\", it hops to the side, again and again. At \"you get stuck\", a thermometer stops a little above the bottom and trembles. It stands still.",
+  "t": 777.96,
+  "para_start": 777.96,
+  "para_end": 785.1
+ },
+ {
+  "section": "4c",
+  "para": 52,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"trick one\", the badge LET IT DRY comes back. At \"hot chocolate\", a cup of hot chocolate: red dots leave with the steam. At \"colder and colder\", a bowl with the cloud of atoms beside it: the red dots jump over the rim, and the blue ones stay.",
+  "t": 786.7,
+  "para_start": 786.7,
+  "para_end": 797.06
+ },
+ {
+  "section": "4c",
+  "para": 53,
+  "kind": "visual",
+  "anchor": null,
+  "text": "5 JUNE 1995. Map: the picture drops to COLORADO. Blue dots run in all directions, like people in a train station. At \"march in step\", they fall into line like a marching band. At \"one big atom\", they melt into one smooth wave. At \"Bose-Einstein condensate\", the name under it. At \"the two men\", BOSE and EINSTEIN, two figures with a letter between them.",
+  "t": 797.97,
+  "para_start": 797.97,
+  "para_end": 814.33
+ },
+ {
+  "section": "4c",
+  "para": 54,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"did not join in\", the big smooth wave, and around it a few blue dots, each on its own. At \"three feet in an hour\", a ruler, three feet long, and a clock: one of these dots and a snail start together, and the clock runs through one hour. At \"A snail is faster\", the snail has long been over the line when the atom gets there.",
+  "t": 815.18,
+  "para_start": 815.18,
+  "para_end": 823.93
+ },
+ {
+  "section": "4c",
+  "para": 55,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.5s",
+  "t": 841.09,
+  "para_start": 825.43,
+  "para_end": 841.09
+ },
+ {
+  "section": "4c",
+  "para": 55,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"even smaller pulls\", a pebble lies beside a blue cloud, and the cloud bends toward it, just a little. At \"let go\", the bowl of light under the cloud goes out, and at \"it falls\", the cloud drops in its glass box. At \"a blink\", an eye closes; before it opens again, the box is empty: 0.05 SECONDS. At \"stop a cloud from falling\", a hand reaches under the next cloud, the blue dots turn red at the edge, and the hand pulls back. It stands still.",
+  "t": 825.43,
+  "para_start": 825.43,
+  "para_end": 841.09
+ },
+ {
+  "section": "5a",
+  "para": 56,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Chapter card: space. The space station, big.",
+  "t": 844.29,
+  "para_start": 844.29,
+  "para_end": 846.24
+ },
+ {
+  "section": "5a",
+  "para": 57,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.8s",
+  "t": 862.34,
+  "para_start": 848.04,
+  "para_end": 862.34
+ },
+ {
+  "section": "5a",
+  "para": 57,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"You fall with it\", the glass box with the cloud, and the floor under it opens. At \"a ride\", an amusement park: a tall tower with a ring of seats, full of people, all strapped in. At \"drops down\", the seats fall. At \"equally fast\", the picture falls with them: a girl and her seat stand still in the middle, and the tower behind them races upward. At \"you float\", her hair and her feet rise, and there is a small gap between her and the seat. At \"trick four\", the badge TRICK 4, FALL WITH IT, with a falling box.",
+  "t": 848.04,
+  "para_start": 848.04,
+  "para_end": 862.34
+ },
+ {
+  "section": "5a",
+  "para": 58,
+  "kind": "visual",
+  "anchor": null,
+  "text": "2007. The child on the last step looks up. Map: the picture drops to BREMEN: a thin white tower, 480 FEET. At \"just for experiments\", it is cut open: an empty tube from top to bottom. At \"a capsule\", a round capsule, as tall as the scientist beside it, with a small lab inside. At \"let it drop\", it falls. At \"floated\", the picture falls with it: the blue cloud hangs still in the middle, and a clock runs to 4.7 SECONDS. Then the capsule lands in a deep pile of small white foam balls, and they fly up.",
+  "t": 863.13,
+  "para_start": 863.13,
+  "para_end": 876.31
+ },
+ {
+  "section": "5a",
+  "para": 59,
+  "kind": "visual",
+  "anchor": null,
+  "text": "23 JANUARY 2017. At \"on a rocket\", a thin rocket stands in the snow: SWEDEN, and the lab sits in its tip. At \"into space\", a tall curve goes up from the Earth. At \"fell back\", the curve bends down again. At \"six minutes\", in the tip, the blue cloud hangs still, and the clock grows from 4.7 SECONDS to 6 MINUTES.",
+  "t": 877.17,
+  "para_start": 877.17,
+  "para_end": 889.78
+ },
+ {
+  "section": "5a",
+  "para": 60,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"It falls all the time\", a space station, with an arrow from it straight down to the Earth. At \"flies forward\", a second arrow, 17,500 MPH. At \"never hits the ground\", its path bends down, and always just misses the edge of the Earth. At \"around the Earth\", the path closes into a ring around the globe. At \"everything inside it floats\", an astronaut, a pen and a drop of water float in the station, and the clock says ALL THE TIME. At \"In 2018\", a box as big as a small fridge moves in: NASA'S COLD LAB. At \"its own station\", a second station, TIANGONG, and at \"the box from the beginning\", its wall slides open: the cabinet.",
+  "t": 890.58,
+  "para_start": 890.58,
+  "para_end": 914.0
+ },
+ {
+  "section": "5b",
+  "para": 61,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The cabinet, cut open, and above it the four badges, still gray. At \"Light slowed\", six beams meet at a red cloud, it turns blue, and TRICK 3 lights up. At \"The fastest atoms\", red dots jump over the rim of a bowl of light: TRICK 1. At \"The cloud floated\", it hangs in the middle of the cabinet: TRICK 4. At \"spread out slowly\", the bowl of light gets fainter, the cloud grows wider and turns a deeper blue: TRICK 2.",
+  "t": 915.6,
+  "para_start": 915.6,
+  "para_end": 932.24
+ },
+ {
+  "section": "5b",
+  "para": 62,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"A thermometer\", a thermometer comes near, the blue dots at the edge turn red, and it pulls back. At \"let it go\", the bowl of light goes out, and only the cloud is left. At \"seven seconds\", a stopwatch runs to 7.0. At \"how fast it spread\", thin rings show how far the cloud has come. At \"eight hundred feet\", ON EARTH: a cloud falls past a skyscraper, from the roof down to the street. At \"The slower a cloud spreads\", split screen: a red cloud that has spread far, and a blue one that has hardly spread.",
+  "t": 932.89,
+  "para_start": 932.89,
+  "para_end": 949.88
+ },
+ {
+  "section": "5b",
+  "para": 63,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"How many steps\", the child on the last step, beside the counter: STEPS LEFT 1. It runs down, and at \"Not even one\" it stops: STEPS LEFT 0.00000000002.",
+  "t": 950.51,
+  "para_start": 950.51,
+  "para_end": 953.76
+ },
+ {
+  "section": "5b",
+  "para": 64,
+  "kind": "pause",
+  "anchor": null,
+  "text": "1.5s",
+  "t": 966.91,
+  "para_start": 955.26,
+  "para_end": 966.91
+ },
+ {
+  "section": "5b",
+  "para": 64,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"a real staircase\", a wooden staircase, and the cloud just above the floor. At \"the width of one atom\", the picture dives into the gap under it, deeper and deeper, until one atom is as big as a ball, and the gap is much thinner than the ball. At \"the bottom itself\", the name of the floor: ABSOLUTE ZERO. At \"how close you can get\", an arrow comes closer and closer, and never touches it.",
+  "t": 955.26,
+  "para_start": 955.26,
+  "para_end": 966.91
+ },
+ {
+  "section": "6a",
+  "para": 65,
+  "kind": "visual",
+  "anchor": null,
+  "text": "Two clouds of atoms fall side by side. At \"The slower the atoms\", the red one spreads and is gone, and the blue one stays together. At \"the longer you can watch\", it falls on and on. At \"the smaller the pull\", a small stone lies beside its way, and the cloud bends toward it, just a little.",
+  "t": 970.11,
+  "para_start": 970.11,
+  "para_end": 978.98
+ },
+ {
+  "section": "6a",
+  "para": 66,
+  "kind": "visual",
+  "anchor": null,
+  "text": "At \"NASA\", a satellite over the Earth: BEING BUILT. At \"water under the ground\", layers of wet ground light up blue under the land below it. At \"near Chicago\", an old shaft, 330 FEET, and at \"getting an old shaft ready\", new pipes go down into it: BEING BUILT. At \"Clouds of atoms\", small blue clouds fall down the shaft. At \"dark matter\", a galaxy, with a huge dark cloud around it and a question mark.",
+  "t": 979.71,
+  "para_start": 979.71,
+  "para_end": 999.39
+ },
+ {
+  "section": "6b",
+  "para": 67,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The whole staircase in one picture. At \"the floors above\", one room after another lights up. At \"rockets\", a thin line runs from the ice ship down to a rocket. At \"hospital scanners\", a second line runs from the tin bucket down to a scanner. Below the last room, it is dark.",
+  "t": 1000.99,
+  "para_start": 1000.99,
+  "para_end": 1015.65
+ },
+ {
+  "section": "6b",
+  "para": 68,
+  "kind": "visual",
+  "anchor": null,
+  "text": "A hot summer day, a kitchen. At \"open the freezer\", the child opens it and takes out an ice cream. At \"step thirty-two\", the kitchen floor turns clear: the child stands on the staircase. At \"more below you\", it goes down and down, step after step, to a small blue light at the bottom. The picture stands still.",
+  "t": 1016.39,
+  "para_start": 1016.39,
+  "para_end": 1025.4
+ },
+ {
+  "section": "6b",
+  "para": 68,
+  "kind": "pause",
+  "anchor": null,
+  "text": "PAUSE 2.5s",
+  "t": 1025.4,
+  "para_start": 1016.39,
+  "para_end": 1025.4
+ },
+ {
+  "section": "6c",
+  "para": 69,
+  "kind": "visual",
+  "anchor": null,
+  "text": "The closing card. At \"Story of Everything Interesting\", the small blue light opens into the logo, with the full name of the channel. At \"twice a week\", NEW STORIES TWICE A WEEK. At \"subscribe for more\", the Subscribe button. The channel's own theme.",
+  "t": 1027.9,
+  "para_start": 1027.9,
+  "para_end": 1035.79
+ }
+]

@@ -1,0 +1,4 @@
+// p60: the best place for falling is a space station: it falls all the time
+const sc = COLD.open(PART, { theme: "navy" }), G0 = sc.world(-1, B + 1), w = (s) => W(60, s), t1 = w("a space station"), t2 = w("it falls"), t3 = w("all the time"); const sk = COLD.orbitSky(G0, 880, { seed: "bst" }), hl = COLD.halo(G0, "#6FB2EE", 520), ar = GPS.arrow(G0, 300, { w: 52, color: C.red }), ss = V4.pic(G0, "iss", { w: 900, ax: 0.5, ay: 0.5, shadow: true }), tg = V4.tag(G0, "it falls all the time", { size: 70 });
+sc.on((t) => { sk.paint(t); const u = seg(t, A - 0.2, t1 + 0.3, E.out3), dn = 26 * seg(t, t2, B, E.lin); const y = mix(180, 360, u) + dn; hl.at(830, y, 0.35, 1); ss.at(830, y, { r: -1 + 0.4 * (t - A), o: 1 }); const l = land(t, t2 - 0.1), k = 26 * Math.abs(Math.sin((t - t2) * 3.4)) * (t > t2 ? 1 : 0); V4.xf(ar.g, 830, y + 150 + k, { r: 90, sx: l.s, sy: l.s, o: l.o }); const m = land(t, t2 + 0.05); t3; tg.at(1310, y + 375, { s: m.s, o: m.o }); }, -1, B + 1);
+sc.done();

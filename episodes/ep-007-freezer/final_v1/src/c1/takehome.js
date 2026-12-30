@@ -1,0 +1,4 @@
+// p14: other people buy ice to take home
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), CAM = S("g", null, G0); GPS.sky(CAM, "day"); const cl = V4.clouds(CAM, [[1, 300, 190, 460, 8], [3, 1300, 240, 420, 9]]); V4.pic(CAM, "island-town", { w: 2100, ax: 0.5, ay: 1 }).at(960, 900); S("path", { d: "M-200,880 Q500,850 1100,872 T2200,860 V1300 H-200 Z", fill: Kit.paperFill(st.svg, "#E3CB9C") }, CAM); const a = V4.pic(CAM, "island-man", { h: 740, ax: 0.5, ay: 0.985 }), b = V4.pic(CAM, "island-woman", { h: 730, ax: 0.5, ay: 0.985 }), dr = COLD.drops(CAM, 5, { s: 1.6 });
+sc.on((t) => { cl(t); const u = (t - A) * 120, w = (k) => 8 * Math.abs(Math.sin(t * 5.4 + k)), xa = 470 + u, xb = 1010 + u; a.at(xa, 1048 - w(0), { r: 0.8 * Math.sin(t * 5.4) }); b.at(xb, 1052 - w(1.5), { r: 0.8 * Math.sin(t * 5.4 + 1.5) }); dr.paint(t, 1, [[xa + 8, 756, 230], [xb + 100, 600, 380], [xa - 20, 760, 240]]); }, -1, B + 1);
+sc.done();

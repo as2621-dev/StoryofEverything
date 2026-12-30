@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story of Everything, Episode 8: The Helicopter outline</title>
+<meta name="claude:search" content="Outline for a five-chapter explainer video on the helicopter: from Leonardo da Vinci's flying screw of about 1489 to the helicopter that flew on Mars in 2021. First the opening in four pictures, then the trajectory in five steps (toy, engine, tail, jet, drone) and the structure, one sheet of paper with five red circles. Below, each chapter's story and timing with a note box, then decisions and sources. Also known as a video treatment, beat sheet or script plan.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+/* The page climbs with the film: paper, a lamp-lit room, grass, sky, thin air, then red Mars and orange Titan. */
+:root{--bg:#f7fbfd;--ink:#10243a;--soft:#42566b;--link:#14578f;--tint:#e3f1f8;--paper:#fffdf6;--red:#d8371f;
+  --sky:#93d2ee;--f0:#ecd8a8;--f1:#fbe6ac;--f2:#cde4ab;--f3:#93d2ee;--f4:#123a63;--f5:#8f3219;--f6:#f3ab3e;--pale:#fff7ee}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1824;--ink:#e8f1f7;--soft:#a6bac9;--link:#8cc6f2;--tint:#132534;--paper:#1a2430;--red:#f05a3e;
+  --sky:#143c56;--f0:#3f3320;--f1:#3b3213;--f2:#26381b;--f3:#143c56;--f4:#0b2542;--f5:#5b2212;--f6:#6d450f;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1824;--ink:#e8f1f7;--soft:#a6bac9;--link:#8cc6f2;--tint:#132534;--paper:#1a2430;--red:#f05a3e;
+  --sky:#143c56;--f0:#3f3320;--f1:#3b3213;--f2:#26381b;--f3:#143c56;--f4:#0b2542;--f5:#5b2212;--f6:#6d450f;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.band,.floor{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3{font-weight:800;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,3.7vw,46px);max-width:24ch}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+h3{font-size:24px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:var(--link)}
+svg{display:block;width:100%;height:auto}
+figure{margin:0}figcaption{font-size:16px;line-height:1.4;margin-top:10px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.n{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#d8371f;color:#fff;font:800 16px/1 Rubik,"Segoe UI",system-ui,sans-serif;flex:none}
+
+.hero{background:var(--sky)}
+.hero .ep{margin:0 0 10px;font-size:16px;font-weight:500}.hero .lede{margin:14px 0 0;font-size:19px}
+.leap{display:grid;gap:22px 26px;margin-top:26px;max-width:1010px}
+.leap figcaption{font-size:18px;font-weight:700}
+@media(min-width:720px){.leap{grid-template-columns:1fr 1fr}}
+
+.strip{display:grid;gap:18px 16px;grid-template-columns:1fr 1fr;margin:20px 0 30px}
+.strip svg,.steps svg,.last svg{border-radius:10px}
+@media(min-width:900px){.strip{grid-template-columns:repeat(4,1fr)}}
+
+.steps{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:26px}
+.steps li{display:grid;gap:6px 18px;align-items:start}
+.steps p{margin:0 0 8px;font-size:16px;line-height:1.5}
+.steps .circle{display:flex;gap:9px;align-items:center;font-weight:700;line-height:1.25;margin:2px 0 10px}
+.steps h3{font-size:22px}.steps .when{font-size:15px;margin:3px 0 8px}
+.steps .far{font-weight:500}.steps .far b{font-weight:800}
+@media(min-width:560px){.steps li{grid-template-columns:minmax(0,250px) minmax(0,1fr)}}
+@media(min-width:1080px){.steps{grid-template-columns:repeat(5,1fr);gap:20px}.steps li{grid-template-columns:none;margin-top:calc((4 - var(--i))*24px)}.steps .circle{margin-top:12px}}
+
+.frame{display:grid;gap:26px 48px;align-items:start}
+@media(min-width:940px){.frame{grid-template-columns:minmax(0,1fr) minmax(0,480px)}}
+.way{margin:18px 0 0;display:grid;gap:12px}.frame .own{margin-top:22px}
+.way h3{font-size:20px}
+.way dl{margin:0;display:grid;gap:9px}.way dt{font-weight:700}.way dd{margin:0}
+@media(min-width:560px){.way dl{grid-template-columns:auto minmax(0,1fr);gap:9px 20px}}
+.wide{margin-top:24px}
+.talk{display:grid;gap:14px 48px}
+@media(min-width:940px){.talk{grid-template-columns:minmax(0,1fr) minmax(0,380px)}.talk textarea{min-height:15em}}
+
+.need{background:var(--sky)}
+.need .card{background:var(--paper);border-radius:12px;padding:24px 26px 14px;max-width:900px}
+.need ol{margin:0;padding-left:1.3em;max-width:70ch}.need li{margin-bottom:12px;padding-left:4px}
+
+.floor{background:var(--fl);color:var(--fi,var(--ink))}
+.f0{--fl:var(--f0)}.f1{--fl:var(--f1)}.f2{--fl:var(--f2)}.f3{--fl:var(--f3)}.f4{--fl:var(--f4)}.f5{--fl:var(--f5)}.f6{--fl:var(--f6)}
+.f4,.f5{--fi:var(--pale)}
+.ch{display:grid;gap:14px 40px}
+.fig b{display:block;font-size:28px;font-weight:800;line-height:1.1;margin-top:10px}
+.fig span{display:block;margin-top:8px;font-size:15px;line-height:1.4}
+.f5 .n{box-shadow:0 0 0 2px var(--pale)}
+.last{max-width:360px}
+.time{margin:4px 0 8px;font-size:15px;font-variant-numeric:tabular-nums}
+.track{position:relative;height:8px;border-radius:4px;background:color-mix(in srgb,currentColor 20%,transparent);margin-bottom:16px;max-width:66ch}
+.track i{position:absolute;inset-block:0;left:calc(var(--a)/{{RUN}}*100%);width:calc((var(--b) - var(--a))/{{RUN}}*100%);border-radius:4px;background:currentColor}
+.side{align-self:start;display:grid;gap:14px;font-size:16px;line-height:1.5}.side b{display:block}.side p{margin:0}
+.side .good{background:var(--paper);color:var(--ink);border-radius:10px;padding:14px 16px}
+.own{display:block;font-size:15px;font-weight:500;max-width:66ch}
+.own textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:17px;font-weight:400;line-height:1.5;color:var(--ink);background:var(--paper);border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:8px;padding:10px 12px;resize:vertical}
+.said{display:block;min-height:1.5em;font-weight:400}
+@media(min-width:700px){.ch{grid-template-columns:196px minmax(0,1fr)}.side,.ch .own{grid-column:2}}
+@media(min-width:1060px){.ch{grid-template-columns:200px minmax(0,1fr) 300px}.side{grid-column:3;grid-row:1/span 2}}
+
+.tint{background:var(--tint)}
+.cols{display:grid;gap:26px 44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:22px}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.cols h3{font-size:20px;margin-bottom:8px}.cols p{margin:0}
+.cols ul{margin:0;padding:0;list-style:none;font-size:16px}.cols li{margin-bottom:9px}
+
+{{PICTURES}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <p class="ep">Story of Everything · Episode 8 · The Helicopter, outline 2</p>
+  <h1>How do we get from this sheet of paper to a helicopter on Mars?</h1>
+  <p class="lede">Five things stand between Leonardo da Vinci’s drawing and Mars. The film crosses them off, one by one. It takes about 13 and a half minutes and is made so that children can follow it. No script is written yet.</p>
+  <div class="leap">
+    <figure>{{PAGE}}<figcaption>Milan, about 1489</figcaption></figure>
+    <figure>{{MARS}}<figcaption>Mars, 19 April 2021</figcaption></figure>
+  </div>
+</div></header>
+
+<main>
+<section class="floor f0" id="opening"><div class="in">
+  <h2>The opening</h2>
+  <p>Leonardo tries out his idea. A hand twists the wire of a small paper screw and lets go, and we are on Mars.</p>
+  <div class="strip">{{STRIP}}</div>
+  <div class="talk"><div>{{OPENING}}</div>{{NOTE_OPENING}}</div>
+</div></section>
+
+<section class="band" id="trajectory"><div class="in">
+  <h2>The trajectory: five steps from the page to Mars</h2>
+  <p>Every step takes care of one red circle, and then runs into the next one.</p>
+  <ol class="steps">{{STEPS}}</ol>
+</div></section>
+
+<section class="band tint" id="structure"><div class="in">
+  <div class="frame">
+    <div>
+      <h2>The structure: one sheet of paper</h2>
+      <p>Leonardo’s page opens the film, comes back after every chapter and closes it. Each time one circle is crossed off, and the machine that did it is drawn beside it. So you always see how far we have come, and what is still missing.</p>
+      <div class="way">
+        <h3>Every chapter goes the same way, for example the engine</h3>
+        <dl>
+          <dt>A circle lights up</dt><dd>Too heavy for arms.</dd>
+          <dt>Somebody tries</dt><dd>Igor Sikorsky is 20. The engine runs, the blades turn, and his helicopter stays on the ground.</dd>
+          <dt>A thing from home shows why</dt><dd>Eight building blocks. In the other chapters it is a ceiling fan, a swivel chair, a candle and a broom.</dd>
+          <dt>What it gave us</dt><dd>For the first time, an engine lifts a person.</dd>
+          <dt>Back to the page</dt><dd>The circle is crossed off, and the next one lights up.</dd>
+        </dl>
+      </div>
+      <p class="wide"><b>The film opens and closes with the same movement.</b> A hand twists the wire of a small paper screw and lets go. The first time we land on Mars. The last time it is a child on Titan, a moon of Saturn.</p>
+      <p><b>Three people to remember.</b> Leonardo draws the page. Igor Sikorsky hears about Leonardo from his mother and builds the kind of helicopter we still fly. MiMi Aung and her team get one to fly on Mars.</p>
+    </div>
+    <div><figure>{{PAGE_END}}<figcaption>The page at the end of the film.</figcaption></figure>{{NOTE_STRUCTURE}}</div>
+  </div>
+</div></section>
+
+<section class="band need" id="need"><div class="in"><div class="card">
+  <h2>What I need from you</h2>
+  <ol>
+    <li>Is this the way you want it to go? Say go in the chat, and I write the script. Or write what to change. There is a box under every chapter, and it saves as you type.</li>
+    <li>The title. You liked “Why Can’t We Just Take a Helicopter to the Top of Everest?”, but the film now opens with Leonardo and Mars. I’d join the two: <b>“A Helicopter Flew on Mars. Why Can’t One Take You Up Everest?”</b> I had an AI compare ten titles blind. This one came close to the old one, and both were far ahead of every title without Everest. The opening then gets one more line: “And if a helicopter can fly on Mars, why can’t one take you up Everest?” The jet chapter answers it. The price: the opening then asks two things instead of one. Is that all right?</li>
+  </ol>
+</div></div></section>
+
+  {{CHAPTERS}}
+</main>
+
+<section class="band tint"><div class="in">
+  <h2>What I decided, and why</h2>
+  <div class="cols two">
+    <div><h3>A bit more than 500 years, not 700</h3><p>Leonardo drew the page about 1489, and the helicopter flew on Mars in 2021. That is about 530 years. The film says “more than 500 years”.</p></div>
+    <div><h3>What Leonardo really did</h3><p>The tilted ruler and the small paper screw are his own words, on the same page as the drawing. He never built the big one, and nobody knows if he tried the small one. The film says so at the end, and that is why the child on Titan does it for him. The two men in the picture are ours: his drawing shows the bars, but nobody who pushes them.</p></div>
+    <div><h3>His page did not lead to the toy</h3><p>For almost 400 years hardly anybody knew the page, and flying toys from China are much older. So the film never says that others copied him. The real link is Igor: his mother told him about Leonardo’s flying machines.</p></div>
+    <div><h3>Drones first, then the very efficient helicopter</h3><p>You had them the other way round. But the way to Mars goes through the drone, so it has to be the fifth step. The efficient helicopter comes after it, because it is still to come, and it leads on to Everest and Titan.</p></div>
+    <div><h3>What happened to outline 1</h3><p>It opened on the top of Everest and measured every machine on a ruler beside the mountain. Now the page does that job. Everest is still in the film, as the place where the air gets too thin. Igor and the rescue in the storm are still there too.</p></div>
+    <div><h3>Igor was not the first</h3><p>A German helicopter with two big rotors flew three years before his. The film says that most helicopters still work like his, and that is true.</p></div>
+    <div><h3>What makes it right for children</h3><p>Everybody gets home: both men from the boat, the climber on Mont Blanc, and the pilot whose engine goes out. Nobody is inside the helicopter that crashes in California. The candle is in a teacher’s hands. Helicopters in wars are left out.</p></div>
+    <div><h3>What we can’t be sure of</h3><p>One of Leonardo’s biographers thinks that the screw was meant for the theater. But Leonardo himself writes that it “will rise high”, so the film takes him at his word. A pilot says that he flew even higher than 40,820 feet in 2002, but the record office doesn’t count it, so the film says “official record”. And the last picture is an idea: nothing has flown on Titan yet.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Where the facts come from</h2>
+  <p>{{CHECKED}}</p>
+  <div class="cols">{{SOURCES}}</div>
+</div></section>
+
+<script>
+// notes: one document per box in the artifact's db
+const boxes = [...document.querySelectorAll("textarea[data-id]")], timer = {}, touched = {}, busy = {};
+const say = (b, text) => b.parentElement.querySelector(".said").textContent = text;
+const OFF = "Not saved here. Please paste your note in the chat.";
+let db = null, state = "waiting";
+async function save(b) {
+  clearTimeout(timer[b.id]);
+  if (state !== "ready") return say(b, state === "off" ? OFF : "Waiting to save…");
+  if (busy[b.id]) return;  // the running save looks again when it is done
+  const note = b.value.trim();
+  busy[b.id] = true; say(b, "Saving…");
+  try { await db.collection("outline-v2").doc(b.dataset.id).set({ note, at: new Date().toISOString() }); }
+  catch { busy[b.id] = false; return say(b, OFF); }
+  busy[b.id] = false;
+  if (b.value.trim() !== note) return save(b);
+  touched[b.id] = false; say(b, "Saved");
+}
+for (const b of boxes) b.addEventListener("input", () => { touched[b.id] = true; clearTimeout(timer[b.id]); timer[b.id] = setTimeout(() => save(b), 900); });
+const off = () => { if (state === "ready") return; state = "off"; boxes.filter(b => touched[b.id]).forEach(b => say(b, OFF)); };
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) return off();
+  const t = setTimeout(off, 15000);
+  db.collection("outline-v2").onSnapshot(snap => {
+    clearTimeout(t);
+    for (const d of snap.docs) { const b = boxes.find(x => x.dataset.id === d.id); if (b && !touched[b.id] && document.activeElement !== b) b.value = d.data().note || ""; }
+    if (state !== "ready" && !snap.metadata?.fromCache) { state = "ready"; boxes.filter(b => touched[b.id]).forEach(save); }
+  }, () => { clearTimeout(t); off(); });
+})();
+</script>
+</body>
+</html>

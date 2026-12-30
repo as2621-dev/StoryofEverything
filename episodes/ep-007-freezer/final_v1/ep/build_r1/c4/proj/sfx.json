@@ -1,0 +1,945 @@
+[
+ {
+  "t": 0.32,
+  "sfx": "paper_slide",
+  "note": "chapter card",
+  "gain_db": -8
+ },
+ {
+  "t": 0.857,
+  "sfx": "ui_click_soft",
+  "note": "chapter",
+  "gain_db": -12
+ },
+ {
+  "t": 2.197,
+  "sfx": "stamp",
+  "note": "the light",
+  "gain_db": -10
+ },
+ {
+  "t": 4.357,
+  "sfx": "ui_whoosh_short",
+  "note": "the light of the sun",
+  "gain_db": -13
+ },
+ {
+  "t": 6.807,
+  "sfx": "ui_pop",
+  "note": "warm",
+  "gain_db": -11
+ },
+ {
+  "t": 7.967,
+  "sfx": "ui_whoosh",
+  "note": "the map",
+  "gain_db": -12
+ },
+ {
+  "t": 8.297,
+  "sfx": "ui_pop",
+  "note": "New Jersey",
+  "gain_db": -8
+ },
+ {
+  "t": 10.037,
+  "sfx": "paper_slide",
+  "note": "the laboratory",
+  "gain_db": -11
+ },
+ {
+  "t": 10.827,
+  "sfx": "ui_click_soft",
+  "note": "Bell Labs",
+  "gain_db": -12
+ },
+ {
+  "t": 13.077,
+  "sfx": "ui_click_soft",
+  "note": "a laser",
+  "gain_db": -12
+ },
+ {
+  "t": 13.197,
+  "sfx": "ui_click_soft",
+  "note": "a laser",
+  "gain_db": -13
+ },
+ {
+  "t": 13.317,
+  "sfx": "ui_click_soft",
+  "note": "a laser",
+  "gain_db": -14
+ },
+ {
+  "t": 13.437,
+  "sfx": "ui_click_soft",
+  "note": "a laser",
+  "gain_db": -12
+ },
+ {
+  "t": 13.557,
+  "sfx": "ui_click_soft",
+  "note": "a laser",
+  "gain_db": -13
+ },
+ {
+  "t": 13.677,
+  "sfx": "ui_click_soft",
+  "note": "a laser",
+  "gain_db": -14
+ },
+ {
+  "t": 14.047,
+  "sfx": "ice_crack",
+  "note": "cold",
+  "gain_db": -11
+ },
+ {
+  "t": 14.247,
+  "sfx": "glass_clink",
+  "note": "cold",
+  "gain_db": -8
+ },
+ {
+  "t": 15.517,
+  "sfx": "paper_slide",
+  "note": "one atom",
+  "gain_db": -12
+ },
+ {
+  "t": 16.217,
+  "sfx": "ui_whoosh_short",
+  "note": "light comes",
+  "gain_db": -12
+ },
+ {
+  "t": 17.417,
+  "sfx": "ui_pop",
+  "note": "a tiny push",
+  "gain_db": -7
+ },
+ {
+  "t": 17.967,
+  "sfx": "ui_pop",
+  "note": "a tiny push",
+  "gain_db": -9
+ },
+ {
+  "t": 18.677,
+  "sfx": "paper_slide",
+  "note": "a cloud of atoms",
+  "gain_db": -12
+ },
+ {
+  "t": 19.567,
+  "sfx": "ui_whoosh_short",
+  "note": "a laser beam",
+  "gain_db": -13
+ },
+ {
+  "t": 19.737,
+  "sfx": "ui_whoosh_short",
+  "note": "a laser beam",
+  "gain_db": -14
+ },
+ {
+  "t": 19.907,
+  "sfx": "ui_whoosh_short",
+  "note": "a laser beam",
+  "gain_db": -15
+ },
+ {
+  "t": 20.077,
+  "sfx": "ui_whoosh_short",
+  "note": "a laser beam",
+  "gain_db": -13
+ },
+ {
+  "t": 20.247,
+  "sfx": "ui_whoosh_short",
+  "note": "a laser beam",
+  "gain_db": -14
+ },
+ {
+  "t": 20.417,
+  "sfx": "ui_whoosh_short",
+  "note": "a laser beam",
+  "gain_db": -15
+ },
+ {
+  "t": 22.977,
+  "sfx": "ui_pop",
+  "note": "pushed back",
+  "gain_db": -7
+ },
+ {
+  "t": 23.977,
+  "sfx": "ui_pop",
+  "note": "pushed back",
+  "gain_db": -7
+ },
+ {
+  "t": 24.577,
+  "sfx": "stamp",
+  "note": "trick three",
+  "gain_db": -6
+ },
+ {
+  "t": 27.797,
+  "sfx": "storm",
+  "note": "a hail storm",
+  "gain_db": -4.5,
+  "dur": 11.52
+ },
+ {
+  "t": 28.147,
+  "sfx": "ui_click_soft",
+  "note": "Carl Wieman",
+  "gain_db": -12
+ },
+ {
+  "t": 28.247,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -17
+ },
+ {
+  "t": 28.697,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -18
+ },
+ {
+  "t": 29.147,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -19
+ },
+ {
+  "t": 29.247,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -20
+ },
+ {
+  "t": 29.697,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -17
+ },
+ {
+  "t": 29.797,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -18
+ },
+ {
+  "t": 30.247,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -19
+ },
+ {
+  "t": 30.427,
+  "sfx": "march",
+  "note": "he runs",
+  "gain_db": -6,
+  "dur": 3.9
+ },
+ {
+  "t": 30.697,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -20
+ },
+ {
+  "t": 30.797,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -17
+ },
+ {
+  "t": 31.247,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -18
+ },
+ {
+  "t": 31.347,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -19
+ },
+ {
+  "t": 31.797,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -20
+ },
+ {
+  "t": 32.247,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -17
+ },
+ {
+  "t": 32.347,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -18
+ },
+ {
+  "t": 32.797,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -19
+ },
+ {
+  "t": 32.897,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -20
+ },
+ {
+  "t": 33.347,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -17
+ },
+ {
+  "t": 33.797,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -18
+ },
+ {
+  "t": 33.827,
+  "sfx": "march",
+  "note": "he runs",
+  "gain_db": -6,
+  "dur": 3.6
+ },
+ {
+  "t": 33.897,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -19
+ },
+ {
+  "t": 34.347,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -20
+ },
+ {
+  "t": 34.447,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -17
+ },
+ {
+  "t": 34.897,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -18
+ },
+ {
+  "t": 35.347,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -19
+ },
+ {
+  "t": 35.447,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -20
+ },
+ {
+  "t": 35.897,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -17
+ },
+ {
+  "t": 35.997,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -18
+ },
+ {
+  "t": 36.447,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -19
+ },
+ {
+  "t": 36.897,
+  "sfx": "ui_click_soft",
+  "note": "hail",
+  "gain_db": -20
+ },
+ {
+  "t": 37.577,
+  "sfx": "thud",
+  "note": "he stops",
+  "gain_db": -9
+ },
+ {
+  "t": 39.417,
+  "sfx": "paper_slide",
+  "note": "a clock",
+  "gain_db": -10
+ },
+ {
+  "t": 42.617,
+  "sfx": "clock_tick",
+  "note": "the clock",
+  "gain_db": -5,
+  "dur": 5.8
+ },
+ {
+  "t": 42.667,
+  "sfx": "ui_click_soft",
+  "note": "the time",
+  "gain_db": -12
+ },
+ {
+  "t": 42.997,
+  "sfx": "ui_whoosh_short",
+  "note": "up it goes",
+  "gain_db": -12
+ },
+ {
+  "t": 45.047,
+  "sfx": "ui_whoosh_short",
+  "note": "up it goes",
+  "gain_db": -13
+ },
+ {
+  "t": 46.627,
+  "sfx": "ui_click_soft",
+  "note": "the time",
+  "gain_db": -12
+ },
+ {
+  "t": 46.827,
+  "sfx": "ui_pop",
+  "note": "your phone",
+  "gain_db": -8
+ },
+ {
+  "t": 47.097,
+  "sfx": "ui_whoosh_short",
+  "note": "up it goes",
+  "gain_db": -14
+ },
+ {
+  "t": 48.617,
+  "sfx": "paper_slide",
+  "note": "a field",
+  "gain_db": -11
+ },
+ {
+  "t": 50.137,
+  "sfx": "ui_pop",
+  "note": "a tiny pull",
+  "gain_db": -12
+ },
+ {
+  "t": 53.547,
+  "sfx": "ui_whoosh_short",
+  "note": "above a hole",
+  "gain_db": -13
+ },
+ {
+  "t": 54.557,
+  "sfx": "ui_click_soft",
+  "note": "a little less",
+  "gain_db": -12
+ },
+ {
+  "t": 57.427,
+  "sfx": "march",
+  "note": "she carries the sensor",
+  "gain_db": -8,
+  "dur": 1.69
+ },
+ {
+  "t": 59.117,
+  "sfx": "rumble",
+  "note": "a tunnel",
+  "gain_db": -12,
+  "dur": 1.6
+ },
+ {
+  "t": 59.317,
+  "sfx": "stamp",
+  "note": "a tunnel",
+  "gain_db": -9
+ },
+ {
+  "t": 60.067,
+  "sfx": "ui_click_soft",
+  "note": "3 feet",
+  "gain_db": -12
+ },
+ {
+  "t": 61.907,
+  "sfx": "paper_slide",
+  "note": "one atom",
+  "gain_db": -12
+ },
+ {
+  "t": 63.017,
+  "sfx": "ui_pop",
+  "note": "light hits it",
+  "gain_db": -7
+ },
+ {
+  "t": 65.007,
+  "sfx": "ui_pop",
+  "note": "it jumps",
+  "gain_db": -9
+ },
+ {
+  "t": 65.707,
+  "sfx": "ui_pop",
+  "note": "it jumps",
+  "gain_db": -10
+ },
+ {
+  "t": 66.407,
+  "sfx": "ui_pop",
+  "note": "it jumps",
+  "gain_db": -9
+ },
+ {
+  "t": 67.107,
+  "sfx": "ui_pop",
+  "note": "it jumps",
+  "gain_db": -10
+ },
+ {
+  "t": 67.807,
+  "sfx": "ui_pop",
+  "note": "it jumps",
+  "gain_db": -9
+ },
+ {
+  "t": 68.247,
+  "sfx": "stamp",
+  "note": "stuck here",
+  "gain_db": -7
+ },
+ {
+  "t": 68.507,
+  "sfx": "ui_pop",
+  "note": "it jumps",
+  "gain_db": -10
+ },
+ {
+  "t": 70.017,
+  "sfx": "paper_slide",
+  "note": "back to trick one",
+  "gain_db": -11
+ },
+ {
+  "t": 71.927,
+  "sfx": "stamp",
+  "note": "trick one",
+  "gain_db": -7
+ },
+ {
+  "t": 74.307,
+  "sfx": "ui_pop",
+  "note": "a fast one flies off",
+  "gain_db": -13
+ },
+ {
+  "t": 74.407,
+  "sfx": "ui_pop",
+  "note": "a fast one flies off",
+  "gain_db": -14
+ },
+ {
+  "t": 74.507,
+  "sfx": "ui_pop",
+  "note": "a fast one flies off",
+  "gain_db": -15
+ },
+ {
+  "t": 74.607,
+  "sfx": "ui_pop",
+  "note": "a fast one flies off",
+  "gain_db": -13
+ },
+ {
+  "t": 74.707,
+  "sfx": "ui_pop",
+  "note": "a fast one flies off",
+  "gain_db": -14
+ },
+ {
+  "t": 74.807,
+  "sfx": "ui_pop",
+  "note": "a fast one flies off",
+  "gain_db": -15
+ },
+ {
+  "t": 74.907,
+  "sfx": "ui_pop",
+  "note": "a fast one flies off",
+  "gain_db": -13
+ },
+ {
+  "t": 75.007,
+  "sfx": "ui_pop",
+  "note": "a fast one flies off",
+  "gain_db": -14
+ },
+ {
+  "t": 75.107,
+  "sfx": "ui_pop",
+  "note": "a fast one flies off",
+  "gain_db": -15
+ },
+ {
+  "t": 75.807,
+  "sfx": "hiss",
+  "note": "steam",
+  "gain_db": -13,
+  "dur": 1.8
+ },
+ {
+  "t": 76.747,
+  "sfx": "glass_clink",
+  "note": "a cup of hot chocolate",
+  "gain_db": -9
+ },
+ {
+  "t": 78.927,
+  "sfx": "ice_crack",
+  "note": "colder",
+  "gain_db": -12
+ },
+ {
+  "t": 80.157,
+  "sfx": "ice_crack",
+  "note": "and colder",
+  "gain_db": -9
+ },
+ {
+  "t": 81.277,
+  "sfx": "ui_whoosh",
+  "note": "the map",
+  "gain_db": -12
+ },
+ {
+  "t": 81.947,
+  "sfx": "ui_click_soft",
+  "note": "June 1995",
+  "gain_db": -12
+ },
+ {
+  "t": 83.097,
+  "sfx": "ui_pop",
+  "note": "Colorado",
+  "gain_db": -8
+ },
+ {
+  "t": 84.307,
+  "sfx": "paper_slide",
+  "note": "two thousand atoms",
+  "gain_db": -12
+ },
+ {
+  "t": 84.557,
+  "sfx": "ui_pop",
+  "note": "a crowd",
+  "gain_db": -16
+ },
+ {
+  "t": 84.707,
+  "sfx": "ui_pop",
+  "note": "a crowd",
+  "gain_db": -17
+ },
+ {
+  "t": 84.857,
+  "sfx": "ui_pop",
+  "note": "a crowd",
+  "gain_db": -18
+ },
+ {
+  "t": 85.007,
+  "sfx": "ui_pop",
+  "note": "a crowd",
+  "gain_db": -16
+ },
+ {
+  "t": 85.157,
+  "sfx": "ui_pop",
+  "note": "a crowd",
+  "gain_db": -17
+ },
+ {
+  "t": 85.307,
+  "sfx": "ui_pop",
+  "note": "a crowd",
+  "gain_db": -18
+ },
+ {
+  "t": 85.457,
+  "sfx": "ui_pop",
+  "note": "a crowd",
+  "gain_db": -16
+ },
+ {
+  "t": 88.277,
+  "sfx": "march",
+  "note": "they march in step",
+  "gain_db": -3,
+  "dur": 2.04
+ },
+ {
+  "t": 90.717,
+  "sfx": "ui_whoosh",
+  "note": "they become one",
+  "gain_db": -10
+ },
+ {
+  "t": 91.217,
+  "sfx": "thud",
+  "note": "one big atom",
+  "gain_db": -8
+ },
+ {
+  "t": 92.797,
+  "sfx": "stamp",
+  "note": "a Bose-Einstein condensate",
+  "gain_db": -7
+ },
+ {
+  "t": 94.827,
+  "sfx": "paper_slide",
+  "note": "the two men",
+  "gain_db": -10
+ },
+ {
+  "t": 95.177,
+  "sfx": "ui_click_soft",
+  "note": "Bose",
+  "gain_db": -12
+ },
+ {
+  "t": 95.377,
+  "sfx": "ui_click_soft",
+  "note": "Einstein",
+  "gain_db": -12
+ },
+ {
+  "t": 96.067,
+  "sfx": "stamp",
+  "note": "70 years earlier",
+  "gain_db": -9
+ },
+ {
+  "t": 98.567,
+  "sfx": "deep_sea",
+  "note": "slow and quiet",
+  "gain_db": -13,
+  "dur": 6.2
+ },
+ {
+  "t": 101.277,
+  "sfx": "ui_click_soft",
+  "note": "the ones that did not join in",
+  "gain_db": -14
+ },
+ {
+  "t": 101.407,
+  "sfx": "ui_click_soft",
+  "note": "the ones that did not join in",
+  "gain_db": -15
+ },
+ {
+  "t": 101.537,
+  "sfx": "ui_click_soft",
+  "note": "the ones that did not join in",
+  "gain_db": -16
+ },
+ {
+  "t": 101.667,
+  "sfx": "ui_click_soft",
+  "note": "the ones that did not join in",
+  "gain_db": -14
+ },
+ {
+  "t": 101.797,
+  "sfx": "ui_click_soft",
+  "note": "the ones that did not join in",
+  "gain_db": -15
+ },
+ {
+  "t": 101.927,
+  "sfx": "ui_click_soft",
+  "note": "the ones that did not join in",
+  "gain_db": -16
+ },
+ {
+  "t": 102.817,
+  "sfx": "paper_slide",
+  "note": "a ruler",
+  "gain_db": -11
+ },
+ {
+  "t": 103.267,
+  "sfx": "clock_tick",
+  "note": "an hour goes by",
+  "gain_db": -5,
+  "dur": 2.07
+ },
+ {
+  "t": 104.167,
+  "sfx": "ui_click_soft",
+  "note": "about 3 feet",
+  "gain_db": -12
+ },
+ {
+  "t": 105.947,
+  "sfx": "grater",
+  "note": "a snail",
+  "gain_db": -17,
+  "dur": 1.8
+ },
+ {
+  "t": 106.937,
+  "sfx": "ui_pop",
+  "note": "faster",
+  "gain_db": -9
+ },
+ {
+  "t": 108.567,
+  "sfx": "paper_slide",
+  "note": "a small stone",
+  "gain_db": -12
+ },
+ {
+  "t": 109.447,
+  "sfx": "rumble",
+  "note": "it rolls",
+  "gain_db": -14,
+  "dur": 1.0
+ },
+ {
+  "t": 110.047,
+  "sfx": "ui_click_soft",
+  "note": "its name",
+  "gain_db": -14
+ },
+ {
+  "t": 110.247,
+  "sfx": "ui_whoosh_short",
+  "note": "a tiny pull",
+  "gain_db": -14
+ },
+ {
+  "t": 110.397,
+  "sfx": "thud",
+  "note": "a small stone",
+  "gain_db": -10
+ },
+ {
+  "t": 111.917,
+  "sfx": "ui_click_soft",
+  "note": "the eye opens",
+  "gain_db": -12
+ },
+ {
+  "t": 112.567,
+  "sfx": "ui_click_soft",
+  "note": "it watches",
+  "gain_db": -12
+ },
+ {
+  "t": 113.657,
+  "sfx": "paper_slide",
+  "note": "on Earth",
+  "gain_db": -12
+ },
+ {
+  "t": 115.337,
+  "sfx": "ui_click_soft",
+  "note": "let go",
+  "gain_db": -12
+ },
+ {
+  "t": 117.507,
+  "sfx": "ui_whoosh",
+  "note": "it falls",
+  "gain_db": -8
+ },
+ {
+  "t": 117.927,
+  "sfx": "thud",
+  "note": "it hits the bottom",
+  "gain_db": -7
+ },
+ {
+  "t": 118.887,
+  "sfx": "stamp",
+  "note": "less than a blink",
+  "gain_db": -9
+ },
+ {
+  "t": 119.397,
+  "sfx": "ui_click_soft",
+  "note": "a blink",
+  "gain_db": -9
+ },
+ {
+  "t": 119.947,
+  "sfx": "ui_click_soft",
+  "note": "a blink",
+  "gain_db": -11
+ },
+ {
+  "t": 121.777,
+  "sfx": "paper_slide",
+  "note": "the cloud falls",
+  "gain_db": -13
+ },
+ {
+  "t": 122.127,
+  "sfx": "ui_whoosh_short",
+  "note": "a hand comes",
+  "gain_db": -12
+ },
+ {
+  "t": 122.477,
+  "sfx": "ui_click_soft",
+  "note": "too warm",
+  "gain_db": -11
+ },
+ {
+  "t": 122.577,
+  "sfx": "boil",
+  "note": "it warms the cloud",
+  "gain_db": -13,
+  "dur": 1.8
+ },
+ {
+  "t": 124.307,
+  "sfx": "ui_whoosh_short",
+  "note": "the hand goes",
+  "gain_db": -13
+ },
+ {
+  "t": 124.807,
+  "sfx": "ui_whoosh",
+  "note": "it falls",
+  "gain_db": -12
+ }
+]
