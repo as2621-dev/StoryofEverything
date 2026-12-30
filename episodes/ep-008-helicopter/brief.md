@@ -1,9 +1,13 @@
 # ep-008 The Helicopter: brief
 
-**Status, 29 December 2026, late evening:** outline 2 is online. The owner has answered it, and **outline 3 is the job now**. It
-has a session of its own since then. No script yet.
+**Status, 29 December 2026, night:** outline 3 is finished (`outline.html`, Drive: https://drive.google.com/drive/folders/19nZJ3YA2gAATUBrGjkQDdcXANfoPy5lp), but **not on the artifact link yet**: this session
+had no tool to publish. The link still shows outline 2. Next: publish `outline.html` to slug `06d590a1-93c0-48cb-8832-95cc3c04a55c` (base version
+`1798579480-d740`), check that notes save in `outline-v3`, then the owner's answer. No script yet.
 
-## The job now: outline 3
+**What differs from the plan below:** Everest 2005 and the thin air moved from the builder to the drone, the tower in Toronto is out, the lost man and
+the whale are one sentence, the students of 2022 are out.
+
+## The job of outline 3
 
 The owner, in the chat, 29 December 2026:
 
