@@ -1,0 +1,18 @@
+// p1: THE CLAY fills the frame and the reed draws it: the river, Babylon, the ring of salt sea, the triangles, the words beside one of them. Then there is only the table round it
+const sc = COLD.open(PART, { theme: "navy" }), G = sc.world(-1, B + 1), w = S("g", null, G); M.table(w); const cl = M.clay(w), dk = S("g", null, w), R = M.RIN, R2 = M.RING, a = (s, n) => W(1, s, n), z = (s, n) => WE(1, s, n);
+const RV = a("a river") + 0.05, BX = a("the great city"), SE = a("a ring of salt sea"), TR = a("a few triangles") - 0.1, NX = a("where the sun"), EN = a("the map ends"), half = COLD.halo(dk, "#1A2338", 330), sun = GPS.sun(dk, 26);
+// where the tip of the reed is: [from, to, point(u)]
+const box = V4.path([[-108, -134], [108, -134], [108, -70], [-108, -70], [-108, -134]]), arc = (r) => (u) => [r * Math.sin(u * 2 * Math.PI), -r * Math.cos(u * 2 * Math.PI)], line = (p, q) => (u) => [mix(p[0], q[0], u), mix(p[1], q[1], u)], SEA = 2.3, TT = Math.max(0.42, (a("lands that people") + 0.7 - TR) / 5), WR = 1.5;
+const tri = (i) => { const c = cl.corners(i), p = V4.path([c[0], c[1], c[2], c[0]]); return (u) => { const k = u * 3, j = Math.min(2, Math.floor(k)), q = [c[0], c[1], c[2], c[0]]; return [mix(q[j][0], q[j + 1][0], k - j), mix(q[j][1], q[j + 1][1], k - j)]; }; };
+const PATH = [[RV, RV + 0.6, line([-21, -186], [-27, 170])], [RV + 0.68, RV + 1.25, line([21, -186], [17, 170])], [BX, BX + 0.95, (u) => { const q = [[-108, -134], [108, -134], [108, -70], [-108, -70], [-108, -134]], L = [216, 64, 216, 64], T = 560; let s = u * T, j = 0; while (j < 3 && s > L[j]) s -= L[j++]; const k = clamp(s / L[j], 0, 1); return [mix(q[j][0], q[j + 1][0], k), mix(q[j][1], q[j + 1][1], k)]; }], [SE, SE + SEA * 0.5, arc(R)], [SE + SEA * 0.55, SE + SEA, arc(R2)], ...[0, 1, 2, 3, 4].map((i) => [TR + i * TT, TR + i * TT + TT * 0.82, tri(i)]), [NX, NX + WR, (u) => [mix(-556, -240, (u * 4) % 1), -408 + 41 * Math.min(3, Math.floor(u * 4))]]];
+const hd = M.who(w, "hand-reed", { h: 900, w: 820, ax: 0.004, ay: 0.003 }), pos = (t) => { let p = [760, -420], last = null; for (const [t0, t1, f] of PATH) { if (t < t0) { const q = f(0), l = last || [t0 - 0.9, [820, -460]], k = seg(t, Math.max(l[0], t0 - 0.55), t0, E.io2); return [mix(l[1][0], q[0], k), mix(l[1][1], q[1], k), 1 - Math.sin(Math.PI * k) * 0.0, k > 0 && k < 1 ? Math.sin(Math.PI * k) : 0]; } if (t <= t1) return [...f((t - t0) / (t1 - t0)), 1, 0]; last = [t1, f(1)]; } const k = seg(t, last[0], last[0] + 0.8, E.io2); return [mix(last[1][0], 1300, k), mix(last[1][1], -760, k), 1, k]; };
+sc.on((t) => {
+  const pull = seg(t, EN - 1.1, EN + 0.9, E.io2), s = mix(1.08 + 0.05 * seg(t, A, EN, E.sine), 0.82, pull), X = 960, Y = mix(590, 575, pull); w.setAttribute("transform", `translate(${f2(X)},${f2(Y)}) scale(${s.toFixed(4)}) translate(-960,-575)`);
+  cl.at(960, 575).cunei(seg(t, NX, NX + WR)).river(0).box(seg(t, BX, BX + 0.95)).name(seg(t, BX + 0.75, BX + 1.1)).sea(seg(t, SE, SE + SEA), t, seg(t, SE + SEA - 0.4, SE + SEA + 0.5)).towns(seg(t, z("near the middle") - 0.6, SE - 0.1)); cl.river(seg(t, RV, RV + 1.25));
+  const st5 = a("only from stories"); for (let i = 0; i < 5; i++) cl.tri(i, { line: seg(t, TR + i * TT, TR + i * TT + TT * 0.82), glow: i === 0 ? 0 : 0, t });
+  // beside the top triangle the sun goes down
+  const n = seg(t, NX + 0.3, NX + 1.5, E.io2) * (1 - 0.35 * seg(t, EN, EN + 1)); half.at(960, 575 - 360, 0.75 * n, 1); sun.at(960 - 250 + 60 * n, 575 - 300 + 90 * n, { t }); op2(sun.g, n > 0 ? clamp(1 - n * 1.15, 0, 1) * seg(t, NX, NX + 0.3) : 0);
+  const p = pos(t); hd.at(960 + p[0], 575 + p[1] - 34 * p[3], {});
+});
+function op2(g, v) { V4.op(g, v); }
+sc.done();

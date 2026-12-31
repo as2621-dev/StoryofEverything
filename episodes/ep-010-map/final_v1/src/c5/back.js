@@ -1,0 +1,4 @@
+// p44: back to 1837: the years run back over a small observatory on a hill, one star shines
+const sc = COLD.open(PART, { theme: "navy" }), Z = B + 1, G = sc.world(-1, Z), BA = W(44, "back to"), YR = W(44, "1837"), w = S("g", null, G), bg = M.bg(w, "b-hillspring"), hg = COLD.halo(w, "#FFE9A8", 170), st = GPS.star(w, 36), ob = M.who(w, "observatory", { h: 430, w: 420, ax: 0.5, ay: 1 }), yr = COLD.panel(G, { size: 150, w: 470 });
+sc.on((t) => { const z = mix(1.12, 1, seg(t, A - 0.3, B, E.out2)); w.setAttribute("transform", `translate(${f2(960 * (1 - z))},${f2(600 * (1 - z))}) scale(${z.toFixed(4)})`); bg.at(960, 540, 1); ob.at(1000, 672); st.at(1420, 190, { t }); hg.at(1420, 190, 0.7); const l = V4.land(t, W(44, "we have") - 0.1, 0.45), u = seg(t, W(44, "to go") - 0.1, YR + 0.35, E.io2); yr.set(String(Math.round(mix(2026, 1837, u)))); yr.at(600, 226, { s: l.s, o: l.o }); }, -1, Z);
+sc.done();

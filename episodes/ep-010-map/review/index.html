@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story of Everything, Episode 10: The Map, cut v1 review</title>
+<meta name="claude:search" content="Story of Everything, Episode 10. Clip-by-clip video review page for The Map, cut v1. Each of 111 shots plays beside its script line, with a large box for change notes, file attachments and a Send to Claude button. Also called a video review page or cutting list.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an editor's cutting list. Each shot is a row: clip on the left, a large note pad on the right. */
+:root {
+  --bg: #eceeed; --panel: #f8f9f8; --ink: #17191a; --muted: #5d6366; --line: #cfd4d3;
+  --red: #b3261e; --red-soft: #f6dcd9; --ok: #2f6b3f; --ok-soft: #dcebdf;
+  --f-head: "Archivo Narrow", "Arial Narrow", system-ui, sans-serif;
+  --f-text: "Source Serif 4", Georgia, serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-head); }
+.wrap { max-width: 1320px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 80px; }
+header.top { display: grid; gap: 10px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
+h1 { font-size: clamp(26px, 4vw, 40px); margin: 0; letter-spacing: .01em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--red); }
+.proj { margin: 0; font-size: 19px; font-weight: 700; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; color: var(--muted); font-size: 15px; }
+.meta a { color: var(--red); font-weight: 700; }
+.tools { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding-block: 12px; border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.count { font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.count b { color: var(--red); font-weight: 500; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: 600 14px var(--f-head); padding: 6px 12px; background: var(--panel); color: var(--ink); border: 0; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+label.chk { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; cursor: pointer; }
+.status { margin-left: auto; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.status.bad { color: var(--red); }
+h2.sec { font-size: 20px; margin: 34px 0 6px; display: flex; gap: 10px; align-items: baseline; }
+h2.sec span { font-family: var(--f-mono); font-size: 13px; color: var(--red); font-weight: 500; }
+.shot { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding: 18px 0;
+  border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+.shot.playing .clip video { outline: 3px solid var(--red); outline-offset: 2px; }
+.clip { display: grid; gap: 8px; min-width: 0; }
+.clip video { width: 100%; max-width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; }
+.tag { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.tag .id { color: var(--ink); font-weight: 500; font-size: 15px; }
+.tag .tc { color: var(--red); }
+.line { font-family: var(--f-text); font-size: 16px; line-height: 1.5; margin: 0; max-width: 65ch; }
+.note { display: grid; gap: 8px; align-content: start; min-width: 0; }
+textarea { width: 100%; box-sizing: border-box; min-height: 190px; resize: vertical; padding: 12px 14px;
+  font: 16px/1.5 var(--f-text); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: transparent; }
+textarea:disabled { opacity: .6; }
+.foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.pill { padding: 2px 8px; border-radius: 99px; font-weight: 500; }
+.pill.open { background: var(--red-soft); color: var(--red); }
+.pill.done { background: var(--ok-soft); color: var(--ok); }
+.reply { font-family: var(--f-text); font-size: 15px; line-height: 1.45; background: var(--ok-soft); color: var(--ink);
+  border-radius: 6px; padding: 8px 12px; margin: 0; }
+.reply b { font-family: var(--f-head); color: var(--ok); }
+.mic { font: 600 13px var(--f-head); padding: 5px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.mic.rec { background: var(--red); color: #fff; border-color: var(--red); }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.acts button { font: 600 14px var(--f-head); min-height: 40px; padding: 6px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.acts .send { background: var(--red); color: #fff; border-color: var(--red); }
+.acts button:disabled { opacity: .5; cursor: default; }
+.acts .sent { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.files { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.files li { display: flex; gap: 10px; align-items: center; font-family: var(--f-mono); font-size: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; min-width: 0; }
+.files img, .files video { width: 72px; height: 48px; object-fit: cover; border-radius: 3px; background: #000; flex: none; }
+.files a { color: var(--ink); overflow-wrap: anywhere; flex: 1; }
+.files .x { font: 600 12px var(--f-head); border: 0; background: none; color: var(--red); cursor: pointer; padding: 4px 6px; }
+.pill.working { background: #fdf0c8; color: #7a5600; }
+.ver { justify-self: start; }
+[hidden] { display: none !important; }
+.fresh { margin: 0; font-family: var(--f-mono); font-size: 13px; color: var(--ok); }
+.hint { margin: 0; font-size: 15px; color: var(--muted); max-width: 80ch; }
+.partial { font-family: var(--f-mono); font-size: 12px; color: var(--muted); margin: 0; }
+.hist { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.hist summary { cursor: pointer; padding: 4px 0; list-style: none; }
+.hist summary::-webkit-details-marker { display: none; }
+.hist summary::before { content: "▸ "; }
+.hist[open] summary::before { content: "▾ "; }
+.hist .h { display: grid; gap: 4px; padding: 8px 0 4px; border-top: 1px dashed var(--line); }
+.hist .q { font-family: var(--f-text); font-size: 15px; line-height: 1.45; margin: 0; color: var(--ink); }
+.hist .q b, .hist .reply b { font-family: var(--f-head); font-weight: 700; }
+.hist .reply { margin: 0; }
+button:focus-visible, a:focus-visible, video:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 760px) { .shot { grid-template-columns: minmax(0, 1fr); } textarea { min-height: 140px; } .status { margin-left: 0; width: 100%; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <p class="proj">Story of Everything · Episode 10</p>
+    <h1 id="h1"></h1>
+    <div class="meta" id="meta"></div>
+    <p class="hint">Type what you want changed beside any clip: the words, a picture, a movement, a sound. In the next cut, every changed shot gets two buttons under its clip: Revised and Original.</p>
+  </header>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Show">
+      <button id="f-all" aria-pressed="true">All shots</button>
+      <button id="f-changed" aria-pressed="false" hidden>Changed shots</button>
+      <button id="f-noted" aria-pressed="false">With notes</button>
+      <button id="f-open" aria-pressed="false">Open notes</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="auto" checked> Play next clip automatically</label>
+    <span class="count" id="count"></span>
+    <span class="status" id="status">Connecting to the notes store…</span>
+  </div>
+  <main id="list"></main>
+</div>
+
+<script>
+const DATA = {"title": "The Map, cut v1", "drive": "https://drive.google.com/file/d/1JQ3KucZo1y-pcprLW8O_eM8lnCrYvNxT/view", "total": 880.1, "shots": [{"id": "v1-0-1", "n": 1, "sec": "c0", "secTitle": "Intro: the clay and the stars", "start": 0.0, "dur": 11.61, "kind": "A yard by the river at Babylon, about 2,600 years ago. A piece of wet clay lies in one hand, and a reed presses the first lines", "line": "About twenty-six hundred years ago, in what is now Iraq, somebody took a piece of wet clay that fit in one hand, and pressed the whole world into it.", "clip": "v1/clips/v1-0-1.mp4", "poster": "v1/posters/v1-0-1.jpg"}, {"id": "v1-0-2", "n": 2, "sec": "c0", "secTitle": "Intro: the clay and the stars", "start": 11.61, "dur": 8.2, "kind": "The clay map is drawn: the river, Babylon near the middle, the ring of salt sea", "line": "A river. The great city of Babylon, near the middle. Around it all, a ring of salt sea.", "clip": "v1/clips/v1-0-2.mp4", "poster": "v1/posters/v1-0-2.jpg"}, {"id": "v1-0-3", "n": 3, "sec": "c0", "secTitle": "Intro: the clay and the stars", "start": 19.81, "dur": 13.96, "kind": "Outside the ring, the triangles: lands known only from stories. Beyond the edge there is only the table", "line": "And outside the ring, a few triangles: lands that people knew only from stories. Next to one of them it says: \"where the sun is not seen.\" And there the map ends.", "clip": "v1/clips/v1-0-3.mp4", "poster": "v1/posters/v1-0-3.jpg"}, {"id": "v1-0-4", "n": 4, "sec": "c0", "secTitle": "Intro: the clay and the stars", "start": 33.77, "dur": 10.15, "kind": "The ring of sea turns into the round map of the stars: two billion of them", "line": "In December 2026, a new map of our galaxy came out. The dots on it are stars, about two billion of them.", "clip": "v1/clips/v1-0-4.mp4", "poster": "v1/posters/v1-0-4.jpg"}, {"id": "v1-0-5", "n": 5, "sec": "c0", "secTitle": "Intro: the clay and the stars", "start": 43.92, "dur": 10.46, "kind": "A child on a roof counts the stars and grows old. Nobody has ever been to a single one", "line": "Count one every second, day and night, and you will need more than sixty years. And nobody has ever been to a single one.", "clip": "v1/clips/v1-0-5.mp4", "poster": "v1/posters/v1-0-5.jpg"}, {"id": "v1-0-6", "n": 6, "sec": "c0", "secTitle": "Intro: the clay and the stars", "start": 54.38, "dur": 8.15, "kind": "Clay and star map side by side, the same size. Then five question marks: the places where nobody can go", "line": "How did we get from the clay to this? And how do you draw a map of a place where nobody can go?", "clip": "v1/clips/v1-0-6.mp4", "poster": "v1/posters/v1-0-6.jpg"}, {"id": "v1-0-7", "n": 7, "sec": "c0", "secTitle": "Intro: the clay and the stars", "start": 62.53, "dur": 4.4, "kind": "The channel intro, on our own six notes: the world of the banner, with a small clay map on a cord", "line": "(no words: the channel intro)", "clip": "v1/clips/v1-0-7.mp4", "poster": "v1/posters/v1-0-7.jpg"}, {"id": "v1-0-8", "n": 8, "sec": "c0", "secTitle": "Intro: the clay and the stars", "start": 66.93, "dur": 15.69, "kind": "Old maps with holes in them; then five lines go out from the ring of sea to the five triangles, one by one", "line": "Ever since, maps have had triangles like these, places where nobody could go. But five times, somebody found a way to measure one of them from far away. So let's fill the triangles, one by one.", "clip": "v1/clips/v1-0-8.mp4", "poster": "v1/posters/v1-0-8.jpg"}, {"id": "v1-0-9", "n": 9, "sec": "c0", "secTitle": "Intro: the clay and the stars", "start": 82.62, "dur": 12.68, "kind": "The five chapters: each one opens in its triangle on its word", "line": "The story has five chapters. The shadow. The orange. The triangle. The echo. And the blink.", "clip": "v1/clips/v1-0-9.mp4", "poster": "v1/posters/v1-0-9.jpg"}, {"id": "v1-1-1", "n": 10, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 95.3, "dur": 3.87, "kind": "Into the first triangle", "line": "Chapter one, the shadow.", "clip": "v1/clips/v1-1-1.mp4", "poster": "v1/posters/v1-1-1.jpg"}, {"id": "v1-1-2", "n": 11, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 99.17, "dur": 12.86, "kind": "The great library of Alexandria. Eratosthenes wants to draw the whole world", "line": "About twenty-two hundred years ago, Eratosthenes ran the great library of Alexandria, in Egypt. He wanted to draw a map of the whole world. He knew that it was round.", "clip": "v1/clips/v1-1-2.mp4", "poster": "v1/posters/v1-1-2.jpg"}, {"id": "v1-1-3", "n": 12, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 112.03, "dur": 7.16, "kind": "The world is a ball. Somebody walks around it, until the water comes", "line": "But how big was it? You could not just walk around it and count your steps, because most of the way is water.", "clip": "v1/clips/v1-1-3.mp4", "poster": "v1/posters/v1-1-3.jpg"}, {"id": "v1-1-4", "n": 13, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 119.19, "dur": 4.79, "kind": "News from the south: a man with a donkey tells of a town called Syene", "line": "Then he heard about a town far in the south, called Syene.", "clip": "v1/clips/v1-1-4.mp4", "poster": "v1/posters/v1-1-4.jpg"}, {"id": "v1-1-5", "n": 14, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 123.98, "dur": 10.22, "kind": "Noon on the longest day: the sun shines right down to the bottom of the well, and a stick has no shadow", "line": "At noon on the longest day of the year, people said, the sun shone right down to the bottom of a deep well there. A stick in the ground had no shadow at all.", "clip": "v1/clips/v1-1-5.mp4", "poster": "v1/posters/v1-1-5.jpg"}, {"id": "v1-1-6", "n": 15, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 134.2, "dur": 7.59, "kind": "The same day at noon: no shadow in Syene, a short one in Alexandria", "line": "In Alexandria, on the same day at noon, a stick did have a shadow. A short one. Why?", "clip": "v1/clips/v1-1-6.mp4", "poster": "v1/posters/v1-1-6.jpg"}, {"id": "v1-1-7", "n": 16, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 141.79, "dur": 12.75, "kind": "Two toothpicks in an orange, held in the sun", "line": "Push two toothpicks into an orange, a little apart. Hold it in the sun, so that one of them points straight at the sun. That one has no shadow. The other one does.", "clip": "v1/clips/v1-1-7.mp4", "poster": "v1/posters/v1-1-7.jpg"}, {"id": "v1-1-8", "n": 17, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 154.54, "dur": 7.74, "kind": "The second one leans away from the sun; moved all the way around, it makes one full turn", "line": "It leans away, because the orange is round. If you moved it all the way around the orange, it would make one full turn.", "clip": "v1/clips/v1-1-8.mp4", "poster": "v1/posters/v1-1-8.jpg"}, {"id": "v1-1-9", "n": 18, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 162.28, "dur": 15.43, "kind": "The same on the Earth: the longer the shadow, the more the stick leans", "line": "It is the same on the Earth. The longer the shadow, the more a stick leans away from the sun. He measured his shadow, and worked out that his stick leaned by one fiftieth of a full turn.", "clip": "v1/clips/v1-1-9.mp4", "poster": "v1/posters/v1-1-9.jpg"}, {"id": "v1-1-10", "n": 19, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 177.71, "dur": 8.5, "kind": "One fiftieth of a full turn, so the road is one fiftieth of the way around: a slice of a pie", "line": "So the road between the two towns was about one fiftieth of the way around, like one slice of a pie cut into fifty.", "clip": "v1/clips/v1-1-10.mp4", "poster": "v1/posters/v1-1-10.jpg"}, {"id": "v1-1-11", "n": 20, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 186.21, "dur": 11.53, "kind": "The slice up close: men who count their steps, five hundred miles, three weeks on foot", "line": "And how long is that slice? The road had been measured already, probably by men who counted their steps. It was about five hundred miles, three weeks on foot.", "clip": "v1/clips/v1-1-11.mp4", "poster": "v1/posters/v1-1-11.jpg"}, {"id": "v1-1-12", "n": 21, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 197.74, "dur": 7.94, "kind": "Fifty slices make the whole Earth: 25,000 miles", "line": "Fifty times that is twenty-five thousand miles, almost three years on foot. And he was about right.", "clip": "v1/clips/v1-1-12.mp4", "poster": "v1/posters/v1-1-12.jpg"}, {"id": "v1-1-13", "n": 22, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 205.68, "dur": 6.78, "kind": "He stands on the Earth he has measured, and the first triangle fills", "line": "He had measured the whole Earth with a stick and a shadow. That filled the first triangle.", "clip": "v1/clips/v1-1-13.mp4", "poster": "v1/posters/v1-1-13.jpg"}, {"id": "v1-1-14", "n": 23, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 212.46, "dur": 7.02, "kind": "The ball is almost all white: people around him knew only a small part", "line": "And now he could see how much was missing. People around him knew only a small part of that ball.", "clip": "v1/clips/v1-1-14.mp4", "poster": "v1/posters/v1-1-14.jpg"}, {"id": "v1-1-15", "n": 24, "sec": "c1", "secTitle": "Chapter 1: The Shadow", "start": 219.48, "dur": 10.39, "kind": "A ship sails into the white, with a map that lies flat on a table. How do you make a ball flat?", "line": "To fill the rest of the map, somebody had to sail there, with a map that lies flat on a table. So how do you make a ball flat?", "clip": "v1/clips/v1-1-15.mp4", "poster": "v1/posters/v1-1-15.jpg"}, {"id": "v1-2-1", "n": 25, "sec": "c2", "secTitle": "Chapter 2: The Orange", "start": 229.87, "dur": 3.96, "kind": "Into the second triangle", "line": "Chapter two, the orange.", "clip": "v1/clips/v1-2-1.mp4", "poster": "v1/posters/v1-2-1.jpg"}, {"id": "v1-2-2", "n": 26, "sec": "c2", "secTitle": "Chapter 2: The Orange", "start": 233.83, "dur": 9.46, "kind": "The 1500s: a captain lays a ruler on his flat map and draws a straight line to a port", "line": "Eighteen hundred years later, captains crossed the oceans with flat maps. Say one of them draws a straight line to a port on the other side.", "clip": "v1/clips/v1-2-2.mp4", "poster": "v1/posters/v1-2-2.jpg"}, {"id": "v1-2-3", "n": 27, "sec": "c2", "secTitle": "Chapter 2: The Orange", "start": 243.29, "dur": 6.34, "kind": "He keeps to that direction for weeks. Land, but no port", "line": "He sails in that direction for weeks. At last, he sees land. But there is no port.", "clip": "v1/clips/v1-2-3.mp4", "poster": "v1/posters/v1-2-3.jpg"}, {"id": "v1-2-4", "n": 28, "sec": "c2", "secTitle": "Chapter 2: The Orange", "start": 249.63, "dur": 4.95, "kind": "He did everything right. On the round Earth, that direction leads somewhere else: the map was wrong", "line": "He did everything right. The map was wrong. Why?", "clip": "v1/clips/v1-2-4.mp4", "poster": "v1/posters/v1-2-4.jpg"}, {"id": "v1-2-5", "n": 29, "sec": "c2", "secTitle": "Chapter 2: The Orange", "start": 254.58, "dur": 15.3, "kind": "The peel of the orange, in strips: the gaps close only when it is stretched. It is the same with the Earth", "line": "Peel the orange, and press the peel flat on the table. It tears. You can close the gaps only by stretching the peel. It is the same with the Earth. Every flat map of the world is wrong somewhere.", "clip": "v1/clips/v1-2-5.mp4", "poster": "v1/posters/v1-2-5.jpg"}, {"id": "v1-2-6", "n": 30, "sec": "c2", "secTitle": "Chapter 2: The Orange", "start": 269.88, "dur": 16.95, "kind": "Gerard Mercator in his workshop. The sizes may be wrong, but not the directions", "line": "Gerard Mercator, a shoemaker's son, made maps and globes in Duisburg, in Germany. He wanted to make a map that would bring that captain to his port. It had to be wrong somewhere, so he chose where. The sizes could be wrong, but not the directions.", "clip": "v1/clips/v1-2-6.mp4", "poster": "v1/posters/v1-2-6.jpg"}, {"id": "v1-2-7", "n": 31, "sec": "c2", "secTitle": "Chapter 2: The Orange", "start": 286.83, "dur": 9.38, "kind": "The strips of the Earth's skin: pulled sideways, the gaps close, but the captain's line tips over", "line": "The gaps in the peel close when you stretch it sideways, most of all near the top and the bottom. But that turns the captain's line the wrong way.", "clip": "v1/clips/v1-2-7.mp4", "poster": "v1/posters/v1-2-7.jpg"}, {"id": "v1-2-8", "n": 32, "sec": "c2", "secTitle": "Chapter 2: The Orange", "start": 296.21, "dur": 8.47, "kind": "Pulled up by just as much, the line points the right way again. Only the land gets too big", "line": "Stretch the map up by just as much, and the line points the right way again. Only the land gets too big. That is what Mercator did.", "clip": "v1/clips/v1-2-8.mp4", "poster": "v1/posters/v1-2-8.jpg"}, {"id": "v1-2-9", "n": 33, "sec": "c2", "secTitle": "Chapter 2: The Orange", "start": 304.68, "dur": 10.03, "kind": "1569: the map unrolls, and there is the port. The second triangle fills", "line": "In 1569, his map was ready. Draw the captain's line on this one, follow the compass, and there is the port. That was the second triangle.", "clip": "v1/clips/v1-2-9.mp4", "poster": "v1/posters/v1-2-9.jpg"}, {"id": "v1-2-10", "n": 34, "sec": "c2", "secTitle": "Chapter 2: The Orange", "start": 314.71, "dur": 12.27, "kind": "Greenland slides down to Africa and shrinks to its true size: fourteen of them fit", "line": "But up near the top, Greenland looks as big as Africa. Slide it down to Africa, and it shrinks. Africa is fourteen times bigger.", "clip": "v1/clips/v1-2-10.mp4", "poster": "v1/posters/v1-2-10.jpg"}, {"id": "v1-2-11", "n": 35, "sec": "c2", "secTitle": "Chapter 2: The Orange", "start": 326.98, "dur": 3.27, "kind": "Many maps on your phone are still made this way", "line": "And many maps on your phone are still made this way.", "clip": "v1/clips/v1-2-11.mp4", "poster": "v1/posters/v1-2-11.jpg"}, {"id": "v1-2-12", "n": 36, "sec": "c2", "secTitle": "Chapter 2: The Orange", "start": 330.25, "dur": 14.29, "kind": "Nobody had been to the North Pole, so he draws it from old stories: four big islands that do not exist", "line": "But the top of the world was a guess. Nobody had ever been to the North Pole, so he drew it from old stories, with four big islands. They look as real as everything else on the map. None of them exist.", "clip": "v1/clips/v1-2-12.mp4", "poster": "v1/posters/v1-2-12.jpg"}, {"id": "v1-2-13", "n": 37, "sec": "c2", "secTitle": "Chapter 2: The Orange", "start": 344.54, "dur": 10.99, "kind": "What else was only a guess? How do you measure a whole country?", "line": "What else on the maps was only a guess? To find out, you have to measure. But how do you measure a whole country?", "clip": "v1/clips/v1-2-13.mp4", "poster": "v1/posters/v1-2-13.jpg"}, {"id": "v1-3-1", "n": 38, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 355.53, "dur": 4.01, "kind": "Into the third triangle", "line": "Chapter three, the triangle.", "clip": "v1/clips/v1-3-1.mp4", "poster": "v1/posters/v1-3-1.jpg"}, {"id": "v1-3-2", "n": 39, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 359.54, "dur": 6.54, "kind": "France, around 1660: the way to the next town in days on a horse", "line": "A hundred years later, people in France still counted the way to the next town in days on a horse.", "clip": "v1/clips/v1-3-2.mp4", "poster": "v1/posters/v1-3-2.jpg"}, {"id": "v1-3-3", "n": 40, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 366.08, "dur": 8.67, "kind": "1747: Cassini shows the king a map of the land around them", "line": "In 1747, the king was away with his army when a mapmaker named Cassini showed him a map of the land around them.", "clip": "v1/clips/v1-3-3.mp4", "poster": "v1/posters/v1-3-3.jpg"}, {"id": "v1-3-4", "n": 41, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 374.75, "dur": 4.58, "kind": "His father and grandfather measured parts of France before him", "line": "Cassini's father and grandfather had measured parts of France before him.", "clip": "v1/clips/v1-3-4.mp4", "poster": "v1/posters/v1-3-4.jpg"}, {"id": "v1-3-5", "n": 42, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 379.33, "dur": 6.93, "kind": "Now the king wants a map like that of his whole kingdom", "line": "Now the king wanted a map like that of his whole kingdom. \"I put you in charge of it,\" he said.", "clip": "v1/clips/v1-3-5.mp4", "poster": "v1/posters/v1-3-5.jpg"}, {"id": "v1-3-6", "n": 43, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 386.26, "dur": 8.93, "kind": "You cannot lay a ruler over mountains, forests and rivers. But you can measure one straight line", "line": "You cannot lay a ruler over mountains, forests and rivers. But measure one straight line, and you can work out the rest.", "clip": "v1/clips/v1-3-6.mp4", "poster": "v1/posters/v1-3-6.jpg"}, {"id": "v1-3-7", "n": 44, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 395.19, "dur": 13.71, "kind": "To try at home: the field with the real line, and the paper with a small copy of it. The first line toward the church tower", "line": "Draw a small copy of that line on paper. Stand at one end of the real line, and lay the paper so that both lines point the same way. Then draw a line straight toward a church tower far away.", "clip": "v1/clips/v1-3-7.mp4", "poster": "v1/posters/v1-3-7.jpg"}, {"id": "v1-3-8", "n": 45, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 408.9, "dur": 2.63, "kind": "The same from the other end of the line", "line": "Walk to the other end, and do the same from there.", "clip": "v1/clips/v1-3-8.mp4", "poster": "v1/posters/v1-3-8.jpg"}, {"id": "v1-3-9", "n": 46, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 411.53, "dur": 10.67, "kind": "Where the two lines cross, there is the tower. Nobody had to walk to it", "line": "Where the two new lines cross, there is the tower. Measure it on the paper, and you can work out how far away it really is. Nobody had to walk to it.", "clip": "v1/clips/v1-3-9.mp4", "poster": "v1/posters/v1-3-9.jpg"}, {"id": "v1-3-10", "n": 47, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 422.2, "dur": 8.08, "kind": "The line and the tower make a triangle, and each side can start the next one", "line": "The line and the tower make a triangle. Now you know how long its sides are, and each side can start the next triangle.", "clip": "v1/clips/v1-3-10.mp4", "poster": "v1/posters/v1-3-10.jpg"}, {"id": "v1-3-11", "n": 48, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 430.28, "dur": 5.42, "kind": "From tower to tower across the whole country", "line": "Cassini's men went on like that, from tower to tower, across the whole country.", "clip": "v1/clips/v1-3-11.mp4", "poster": "v1/posters/v1-3-11.jpg"}, {"id": "v1-3-12", "n": 49, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 435.7, "dur": 7.53, "kind": "He promised the map in about twenty years. Rain, and priests who say no", "line": "He promised the king the map in about twenty years. But some priests would not let his men up the church tower.", "clip": "v1/clips/v1-3-12.mp4", "poster": "v1/posters/v1-3-12.jpg"}, {"id": "v1-3-13", "n": 50, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 443.23, "dur": 9.71, "kind": "The king stops paying, other people pay, the son goes on: more than sixty years", "line": "Then the king stopped paying, and Cassini had to find other people who would. When he died, his son went on. It took more than sixty years.", "clip": "v1/clips/v1-3-13.mp4", "poster": "v1/posters/v1-3-13.jpg"}, {"id": "v1-3-14", "n": 51, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 452.94, "dur": 5.98, "kind": "The old map on a picture from space (drawn): the roads still fit", "line": "But lay the map on top of a photo from space today, and its roads still fit very well.", "clip": "v1/clips/v1-3-14.mp4", "poster": "v1/posters/v1-3-14.jpg"}, {"id": "v1-3-15", "n": 52, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 458.92, "dur": 5.07, "kind": "A whole country is on paper, and three triangles are full", "line": "A whole country was on paper, and three triangles were full.", "clip": "v1/clips/v1-3-15.mp4", "poster": "v1/posters/v1-3-15.jpg"}, {"id": "v1-3-16", "n": 53, "sec": "c3", "secTitle": "Chapter 3: The Triangle", "start": 463.99, "dur": 11.34, "kind": "At the beach the map ends. How do you measure the bottom of the sea?", "line": "But at the beach, the map ended. Out in the water, there was no church tower. So how do you measure the bottom of the sea?", "clip": "v1/clips/v1-3-16.mp4", "poster": "v1/posters/v1-3-16.jpg"}, {"id": "v1-4-1", "n": 54, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 475.33, "dur": 3.83, "kind": "Into the fourth triangle", "line": "Chapter four, the echo.", "clip": "v1/clips/v1-4-1.mp4", "poster": "v1/posters/v1-4-1.jpg"}, {"id": "v1-4-2", "n": 55, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 479.16, "dur": 7.3, "kind": "1952, near New York: Marie Tharp begins to draw the bottom of the sea", "line": "In 1952, near New York, Marie Tharp sat at a desk and began to draw the bottom of the sea.", "clip": "v1/clips/v1-4-2.mp4", "poster": "v1/posters/v1-4-2.jpg"}, {"id": "v1-4-3", "n": 56, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 486.46, "dur": 6.97, "kind": "On maps the sea is only blue, and three men think that the bottom is flat and boring", "line": "On maps, the sea was just blue. Many scientists thought that the ground below it was flat and boring.", "clip": "v1/clips/v1-4-3.mp4", "poster": "v1/posters/v1-4-3.jpg"}, {"id": "v1-4-4", "n": 57, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 493.43, "dur": 7.27, "kind": "Her father made maps of the soil. His pen line runs on into hers", "line": "Her father had made maps of the soil for farmers. \"I guess I had map-making in my blood,\" she wrote later.", "clip": "v1/clips/v1-4-4.mp4", "poster": "v1/posters/v1-4-4.jpg"}, {"id": "v1-4-5", "n": 58, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 500.7, "dur": 8.06, "kind": "The ship takes the men, Marie has to stay. Its echoes fly back to her like gulls", "line": "But women were not allowed to work on the ship. So the ship sailed without her, and brought her its echoes.", "clip": "v1/clips/v1-4-5.mp4", "poster": "v1/posters/v1-4-5.jpg"}, {"id": "v1-4-6", "n": 59, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 508.76, "dur": 7.27, "kind": "Try it: a wall close by answers at once, a wall far away lets you wait", "line": "Shout at a wall far away, and wait. The longer the echo takes, the farther away the wall is.", "clip": "v1/clips/v1-4-6.mp4", "poster": "v1/posters/v1-4-6.jpg"}, {"id": "v1-4-7", "n": 60, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 516.03, "dur": 8.95, "kind": "The ship sends a ping down. The longer the echo takes, the lower the needle burns its mark", "line": "The ship sent a loud ping down into the water. The longer the echo took, the lower a needle burned its mark on a strip of paper.", "clip": "v1/clips/v1-4-7.mp4", "poster": "v1/posters/v1-4-7.jpg"}, {"id": "v1-4-8", "n": 61, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 524.98, "dur": 7.8, "kind": "Ping after ping, the marks become a line with mountains and valleys", "line": "Ping after ping, the marks became a line, with mountains and valleys that nobody had ever seen.", "clip": "v1/clips/v1-4-8.mp4", "poster": "v1/posters/v1-4-8.jpg"}, {"id": "v1-4-9", "n": 62, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 532.78, "dur": 13.03, "kind": "Six lines across the Atlantic: in the middle of the mountains, the same deep valley every time", "line": "Marie drew six of those lines across the Atlantic. In the middle, there were always mountains. People knew about those. But in the middle of the mountains, she found the same deep valley every time.", "clip": "v1/clips/v1-4-9.mp4", "poster": "v1/posters/v1-4-9.jpg"}, {"id": "v1-4-10", "n": 63, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 545.81, "dur": 7.4, "kind": "Her partner groans: it looks too much like continental drift", "line": "Her partner groaned. \"It cannot be,\" he said. \"It looks too much like continental drift.\"", "clip": "v1/clips/v1-4-10.mp4", "poster": "v1/posters/v1-4-10.jpg"}, {"id": "v1-4-11", "n": 64, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 553.21, "dur": 7.84, "kind": "As if the bottom of the sea were coming apart, and the continents were moving", "line": "The valley looked like a crack, as if the bottom of the sea were coming apart and the continents on both sides were moving.", "clip": "v1/clips/v1-4-11.mp4", "poster": "v1/posters/v1-4-11.jpg"}, {"id": "v1-4-12", "n": 65, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 561.05, "dur": 3.56, "kind": "Almost every scientist around them thought that was impossible", "line": "Almost every scientist around them thought that was impossible.", "clip": "v1/clips/v1-4-12.mp4", "poster": "v1/posters/v1-4-12.jpg"}, {"id": "v1-4-13", "n": 66, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 564.61, "dur": 3.92, "kind": "\"Girl talk.\" She goes on drawing", "line": "He called it \"girl talk,\" Marie wrote many years later.", "clip": "v1/clips/v1-4-13.mp4", "poster": "v1/posters/v1-4-13.jpg"}, {"id": "v1-4-14", "n": 67, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 568.53, "dur": 9.12, "kind": "At the next table, a man marks earthquakes, dot after dot, by hand", "line": "Was she right? At the next table, a man was marking earthquakes on a map of the same size, tens of thousands of them, by hand.", "clip": "v1/clips/v1-4-14.mp4", "poster": "v1/posters/v1-4-14.jpg"}, {"id": "v1-4-15", "n": 68, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 577.65, "dur": 6.74, "kind": "One map on top of the other, and a light below", "line": "So they laid one map on top of the other, and switched on a light below.", "clip": "v1/clips/v1-4-15.mp4", "poster": "v1/posters/v1-4-15.jpg"}, {"id": "v1-4-16", "n": 69, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 584.39, "dur": 6.24, "kind": "The earthquakes run right down Marie's valley", "line": "The earthquakes ran right down Marie's valley. The ground was shaking right where it came apart.", "clip": "v1/clips/v1-4-16.mp4", "poster": "v1/posters/v1-4-16.jpg"}, {"id": "v1-4-17", "n": 70, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 590.63, "dur": 4.51, "kind": "It took her partner eight months, and then he believed her too", "line": "It took her partner eight months, and then he believed her too.", "clip": "v1/clips/v1-4-17.mp4", "poster": "v1/posters/v1-4-17.jpg"}, {"id": "v1-4-18", "n": 71, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 595.14, "dur": 7.79, "kind": "A famous diver tows a camera behind his ship, close to the bottom", "line": "But a famous diver did not. He towed a camera behind his ship, close to the bottom, to see for himself.", "clip": "v1/clips/v1-4-18.mp4", "poster": "v1/posters/v1-4-18.jpg"}, {"id": "v1-4-19", "n": 72, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 602.93, "dur": 6.65, "kind": "Big black cliffs in blue water, right where Marie had drawn them", "line": "And there it was, right where Marie had drawn it: big black cliffs in blue water.", "clip": "v1/clips/v1-4-19.mp4", "poster": "v1/posters/v1-4-19.jpg"}, {"id": "v1-4-20", "n": 73, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 609.58, "dur": 5.42, "kind": "The continents move about as fast as your fingernails grow", "line": "The continents do move, about as fast as your fingernails grow.", "clip": "v1/clips/v1-4-20.mp4", "poster": "v1/posters/v1-4-20.jpg"}, {"id": "v1-4-21", "n": 74, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 615.0, "dur": 3.22, "kind": "Marie draws all the oceans", "line": "Marie went on and drew all the oceans.", "clip": "v1/clips/v1-4-21.mp4", "poster": "v1/posters/v1-4-21.jpg"}, {"id": "v1-4-22", "n": 75, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 618.22, "dur": 10.49, "kind": "The mountains in the middle run all the way around the world", "line": "The mountains in the middle run all the way around the world. \"You can't find anything bigger than that,\" she wrote, \"at least on this planet.\"", "clip": "v1/clips/v1-4-22.mp4", "poster": "v1/posters/v1-4-22.jpg"}, {"id": "v1-4-23", "n": 76, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 628.71, "dur": 5.36, "kind": "Four triangles are full, one is left", "line": "Now the bottom of the sea was on the map, too. One triangle is left,", "clip": "v1/clips/v1-4-23.mp4", "poster": "v1/posters/v1-4-23.jpg"}, {"id": "v1-4-24", "n": 77, "sec": "c4", "secTitle": "Chapter 4: The Echo", "start": 634.07, "dur": 10.86, "kind": "A shout flies up to a star, and no echo comes back. How far away is it?", "line": "and it is not on this planet. From a star, no echo comes back. So how do you measure how far away it is?", "clip": "v1/clips/v1-4-24.mp4", "poster": "v1/posters/v1-4-24.jpg"}, {"id": "v1-5-1", "n": 78, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 644.93, "dur": 3.99, "kind": "Into the fifth triangle", "line": "Chapter five, the blink.", "clip": "v1/clips/v1-5-1.mp4", "poster": "v1/posters/v1-5-1.jpg"}, {"id": "v1-5-2", "n": 79, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 648.92, "dur": 3.74, "kind": "Back to 1837: a small observatory on a hill", "line": "For the stars, we have to go back to 1837.", "clip": "v1/clips/v1-5-2.mp4", "poster": "v1/posters/v1-5-2.jpg"}, {"id": "v1-5-3", "n": 80, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 652.66, "dur": 4.9, "kind": "Friedrich Bessel leaves school at fourteen and works in a trading house by the ships", "line": "Friedrich Bessel had left school at fourteen. He wanted to go to sea,", "clip": "v1/clips/v1-5-3.mp4", "poster": "v1/posters/v1-5-3.jpg"}, {"id": "v1-5-4", "n": 81, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 657.56, "dur": 6.77, "kind": "He teaches himself how sailors find their way by the stars, and stays with the stars", "line": "so he taught himself how sailors find their way by the stars. And he stayed with the stars.", "clip": "v1/clips/v1-5-4.mp4", "poster": "v1/posters/v1-5-4.jpg"}, {"id": "v1-5-5", "n": 82, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 664.33, "dur": 3.46, "kind": "Now he wants to know how far away one of them is", "line": "Now he wanted to know how far away one of them was.", "clip": "v1/clips/v1-5-5.mp4", "poster": "v1/posters/v1-5-5.jpg"}, {"id": "v1-5-6", "n": 83, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 667.79, "dur": 7.1, "kind": "Hold up a finger, close one eye, then the other: the finger jumps", "line": "Hold up a finger and close one eye. Now the other eye. The finger jumps.", "clip": "v1/clips/v1-5-6.mp4", "poster": "v1/posters/v1-5-6.jpg"}, {"id": "v1-5-7", "n": 84, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 674.89, "dur": 3.09, "kind": "The farther away it is, the less it jumps", "line": "The farther away it is, the less it jumps.", "clip": "v1/clips/v1-5-7.mp4", "poster": "v1/posters/v1-5-7.jpg"}, {"id": "v1-5-8", "n": 85, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 677.98, "dur": 5.97, "kind": "Two eyes and a finger make a triangle, just like Cassini's line and the tower", "line": "Your two eyes and your finger make a triangle, just like Cassini's line and the tower.", "clip": "v1/clips/v1-5-8.mp4", "poster": "v1/posters/v1-5-8.jpg"}, {"id": "v1-5-9", "n": 86, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 683.95, "dur": 4.01, "kind": "For a star, your eyes are much too close together", "line": "For a star, your eyes are much too close together.", "clip": "v1/clips/v1-5-9.mp4", "poster": "v1/posters/v1-5-9.jpg"}, {"id": "v1-5-10", "n": 87, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 687.96, "dur": 12.25, "kind": "Half a year later, the Earth is on the other side of the Sun: one look now, one look then", "line": "But in half a year, the Earth carries you to the other side of the Sun. Look at the star now, and look again then. It is as if you had one eye on each side of the Sun.", "clip": "v1/clips/v1-5-10.mp4", "poster": "v1/posters/v1-5-10.jpg"}, {"id": "v1-5-11", "n": 88, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 700.21, "dur": 9.03, "kind": "Next to his star are two faint ones that hardly move. If his star jumps, the gap changes", "line": "Next to Bessel's star were two faint ones, so far away that they hardly moved at all. If his star jumped, the gap would change.", "clip": "v1/clips/v1-5-11.mp4", "poster": "v1/posters/v1-5-11.jpg"}, {"id": "v1-5-12", "n": 89, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 709.24, "dur": 6.01, "kind": "For more than a year, usually sixteen times a night", "line": "For more than a year, he measured that gap, usually sixteen times a night.", "clip": "v1/clips/v1-5-12.mp4", "poster": "v1/posters/v1-5-12.jpg"}, {"id": "v1-5-13", "n": 90, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 715.25, "dur": 3.78, "kind": "And the star jumped", "line": "And the star jumped. The jump was tiny,", "clip": "v1/clips/v1-5-13.mp4", "poster": "v1/posters/v1-5-13.jpg"}, {"id": "v1-5-14", "n": 91, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 719.03, "dur": 3.47, "kind": "As tiny as a small coin almost four miles away", "line": "like a small coin almost four miles away.", "clip": "v1/clips/v1-5-14.mp4", "poster": "v1/posters/v1-5-14.jpg"}, {"id": "v1-5-15", "n": 92, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 722.5, "dur": 7.01, "kind": "Now he has his triangle: the light of the star needs more than ten years to get here", "line": "But now he had his triangle. The star was so far away that its light takes more than ten years to get here.", "clip": "v1/clips/v1-5-15.mp4", "poster": "v1/posters/v1-5-15.jpg"}, {"id": "v1-5-16", "n": 93, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 729.51, "dur": 6.22, "kind": "The light that reaches an eleven-year-old tonight set out around the time they were born", "line": "If you are eleven, the light that gets here tonight set out around the time you were born.", "clip": "v1/clips/v1-5-16.mp4", "poster": "v1/posters/v1-5-16.jpg"}, {"id": "v1-5-17", "n": 94, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 735.73, "dur": 5.24, "kind": "By 1900 there are about sixty measured stars", "line": "That was one star. By 1900, people had measured about sixty.", "clip": "v1/clips/v1-5-17.mp4", "poster": "v1/posters/v1-5-17.jpg"}, {"id": "v1-5-18", "n": 95, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 740.97, "dur": 4.53, "kind": "At that speed, two billion stars would take two billion years", "line": "At that speed, two billion stars would take two billion years.", "clip": "v1/clips/v1-5-18.mp4", "poster": "v1/posters/v1-5-18.jpg"}, {"id": "v1-5-19", "n": 96, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 745.5, "dur": 4.78, "kind": "December 2013: the telescope Gaia flies into space", "line": "So in December 2013, a telescope named Gaia flew into space.", "clip": "v1/clips/v1-5-19.mp4", "poster": "v1/posters/v1-5-19.jpg"}, {"id": "v1-5-20", "n": 97, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 750.28, "dur": 5.15, "kind": "It does what Bessel did, again and again, all around the sky", "line": "It did what Bessel had done, again and again, all around the sky.", "clip": "v1/clips/v1-5-20.mp4", "poster": "v1/posters/v1-5-20.jpg"}, {"id": "v1-5-21", "n": 98, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 755.43, "dur": 4.98, "kind": "It could have measured a cookie on the Moon", "line": "It looked so closely that it could have measured a cookie on the Moon.", "clip": "v1/clips/v1-5-21.mp4", "poster": "v1/posters/v1-5-21.jpg"}, {"id": "v1-5-22", "n": 99, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 760.41, "dur": 11.63, "kind": "December 2026: star after star flies into the new map. It is not flat: the stars rise like in a pop-up book", "line": "In December 2026, the new map came out. And this map is not flat. Because we now know how far away so many of the stars are,", "clip": "v1/clips/v1-5-22.mp4", "poster": "v1/posters/v1-5-22.jpg"}, {"id": "v1-5-23", "n": 100, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 772.04, "dur": 4.64, "kind": "We fly right through it", "line": "we can fly right through it.", "clip": "v1/clips/v1-5-23.mp4", "poster": "v1/posters/v1-5-23.jpg"}, {"id": "v1-5-24", "n": 101, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 776.68, "dur": 6.42, "kind": "The map from the beginning; the clay comes back around it, and all five triangles are full", "line": "That is the map from the beginning. Now all five triangles are full.", "clip": "v1/clips/v1-5-24.mp4", "poster": "v1/posters/v1-5-24.jpg"}, {"id": "v1-5-25", "n": 102, "sec": "c5", "secTitle": "Chapter 5: The Blink", "start": 783.1, "dur": 5.27, "kind": "But most of our galaxy is still missing", "line": "But most of our galaxy is still missing.", "clip": "v1/clips/v1-5-25.mp4", "poster": "v1/posters/v1-5-25.jpg"}, {"id": "v1-6-1", "n": 103, "sec": "c6", "secTitle": "The end: what comes next", "start": 788.37, "dur": 4.96, "kind": "Two billion stars are about one percent of our galaxy", "line": "Two billion stars are only about one percent of our galaxy.", "clip": "v1/clips/v1-6-1.mp4", "poster": "v1/posters/v1-6-1.jpg"}, {"id": "v1-6-2", "n": 104, "sec": "c6", "secTitle": "The end: what comes next", "start": 793.33, "dur": 5.23, "kind": "Nobody has ever seen the whole galaxy from the outside, not even with a camera", "line": "And nobody has ever seen the whole galaxy from the outside, not even with a camera.", "clip": "v1/clips/v1-6-2.mp4", "poster": "v1/posters/v1-6-2.jpg"}, {"id": "v1-6-3", "n": 105, "sec": "c6", "secTitle": "The end: what comes next", "start": 798.56, "dur": 9.24, "kind": "So who drew the map? People who have never left it, star after star, from the inside", "line": "So who drew the map? People who have never left it. They measured star after star from the inside, and worked out the shape.", "clip": "v1/clips/v1-6-3.mp4", "poster": "v1/posters/v1-6-3.jpg"}, {"id": "v1-6-4", "n": 106, "sec": "c6", "secTitle": "The end: what comes next", "start": 807.8, "dur": 5.19, "kind": "Like drawing the outside of your house without ever going out of the door", "line": "It is like drawing the outside of your house without ever going out of the door.", "clip": "v1/clips/v1-6-4.mp4", "poster": "v1/posters/v1-6-4.jpg"}, {"id": "v1-6-5", "n": 107, "sec": "c6", "secTitle": "The end: what comes next", "start": 812.99, "dur": 13.82, "kind": "One map goes much farther: 47 million dots, and every dot is a whole galaxy", "line": "But one map goes much farther. It has more than forty-seven million dots, and every dot stands for a whole galaxy. Ours is in the middle, but only because we look out from here,", "clip": "v1/clips/v1-6-5.mp4", "poster": "v1/posters/v1-6-5.jpg"}, {"id": "v1-6-6", "n": 108, "sec": "c6", "secTitle": "The end: what comes next", "start": 826.81, "dur": 11.5, "kind": "Like the person with the clay: Babylon near the middle, the sea, and the lands from stories", "line": "like the person with the clay. Babylon near the middle. Around it, the sea. And beyond that, the lands they knew only from stories.", "clip": "v1/clips/v1-6-6.mp4", "poster": "v1/posters/v1-6-6.jpg"}, {"id": "v1-6-7", "n": 109, "sec": "c6", "secTitle": "The end: what comes next", "start": 838.31, "dur": 12.0, "kind": "The next map is for people who are not there yet: ice under the ground of Mars", "line": "The next map is for people who are not there yet. On Mars, they will need water, so NASA is mapping the ice under the ground. In some places, you could dig it up with a shovel.", "clip": "v1/clips/v1-6-7.mp4", "poster": "v1/posters/v1-6-7.jpg"}, {"id": "v1-6-8", "n": 110, "sec": "c6", "secTitle": "The end: what comes next", "start": 850.31, "dur": 12.32, "kind": "One day somebody on Mars will draw a map too: red clay pressed flat, their own town near the middle, and a triangle with nothing in it yet", "line": "And one day, somebody on Mars will draw a map too. Their own town will be near the middle. And at the edge, there will be a triangle with nothing in it yet.", "clip": "v1/clips/v1-6-8.mp4", "poster": "v1/posters/v1-6-8.jpg"}, {"id": "v1-6-9", "n": 111, "sec": "c6", "secTitle": "The end: what comes next", "start": 862.63, "dur": 17.5, "kind": "The closing card: the world of our banner. Twice a week, follow, subscribe", "line": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more.", "clip": "v1/clips/v1-6-9.mp4", "poster": "v1/posters/v1-6-9.jpg"}], "collection": "notes-v1", "prev": ""};
+const prevBy = {};       // this version's shot id -> earlier notes that point at it
+const $ = (s, el = document) => el.querySelector(s);
+const tc = t => { const m = Math.floor(t / 60), s = t - m * 60; return m + ":" + s.toFixed(1).padStart(4, "0"); };
+const docs = {};          // shot id -> stored doc body
+const rowsById = {};
+let db = null, canWrite = true, filter = "all", dictating = false;
+function pauseAll() { document.querySelectorAll("video").forEach(v => v.pause()); }
+
+document.title = "Story of Everything, Episode 10: " + DATA.title + " review";
+$("#h1").innerHTML = "";
+$("#h1").append(DATA.title + " ", Object.assign(document.createElement("em"), { textContent: "clip review" }));
+const meta = $("#meta");
+meta.append(`${DATA.shots.length} shots · ${tc(DATA.total)} · type a note beside any clip; it saves by itself`);
+[["drive", "Full video, cut v1"], ["driveOld", "Full video, original (v1)"]].forEach(([k, label]) => { if (!DATA[k]) return; const a = document.createElement("a"); a.href = DATA[k]; a.target = "_blank"; a.rel = "noopener"; a.textContent = label; meta.append(a); });
+
+function status(msg, bad) { const s = $("#status"); s.textContent = msg; s.classList.toggle("bad", !!bad); }
+
+let lastSec = null;
+const list = $("#list");
+DATA.shots.forEach((s, i) => {
+  if (s.sec !== lastSec) {
+    lastSec = s.sec;
+    const h = document.createElement("h2"); h.className = "sec";
+    h.append(s.secTitle);
+    list.append(h);
+  }
+  const row = document.createElement("article"); row.className = "shot"; row.id = s.id;
+  row.innerHTML = `
+    <div class="clip">
+      <video controls preload="none" playsinline poster="${s.poster}" src="${s.clip}"></video>
+      <div class="seg ver" role="group" aria-label="Clip version" hidden><button type="button" class="v-new" aria-pressed="true">Revised</button><button type="button" class="v-old" aria-pressed="false">Original</button></div>
+      <p class="fresh" hidden>New shot: cut v1 had nothing here.</p>
+      <div class="tag"><span class="id"></span><span class="tc"></span><span class="kind"></span></div>
+      <p class="line"></p>
+    </div>
+    <div class="note">
+      <textarea id="note-${s.id}" placeholder="What should change in this shot? Script, image, marks, motion, sound, timing…"></textarea>
+      <div class="foot"><span class="saved"></span><span class="state"></span><button type="button" class="mic" hidden>Dictate</button></div>
+      <p class="partial" hidden></p>
+      <ul class="files"></ul>
+      <div class="acts">
+        <button type="button" class="att" hidden>Attach files</button>
+        <input type="file" class="pick" multiple hidden>
+        <button type="button" class="send">Send to Claude</button>
+        <span class="sent"></span>
+      </div>
+      <p class="reply" hidden></p>
+      <details class="hist" hidden><summary></summary><div class="hlist"></div></details>
+    </div>`;
+  $(".id", row).textContent = "Shot " + s.n + " · " + s.id;
+  $(".tc", row).textContent = tc(s.start) + " – " + tc(s.start + s.dur);
+  showVersion(s, row, true);
+  const ta = $("textarea", row);
+  let timer = null;
+  ta.addEventListener("focus", pauseAll);
+  ta.addEventListener("input", () => { $(".saved", row).textContent = "typing…"; clearTimeout(timer); timer = setTimeout(() => save(s, row), 1200); });
+  ta.addEventListener("blur", () => { if (timer) { clearTimeout(timer); timer = null; save(s, row); } });
+  $(".att", row).addEventListener("click", () => $(".pick", row).click());
+  $(".pick", row).addEventListener("change", e => { attach(s, row, [...e.target.files]); e.target.value = ""; });
+  $(".send", row).addEventListener("click", () => { clearTimeout(timer); timer = null; send(s, row); });
+  $(".v-new", row).addEventListener("click", () => showVersion(s, row, true, true));
+  $(".v-old", row).addEventListener("click", () => showVersion(s, row, false, true));
+  const v = $("video", row);
+  v.addEventListener("play", () => { document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); }); document.querySelectorAll(".shot.playing").forEach(r => r.classList.remove("playing")); row.classList.add("playing"); });
+  v.addEventListener("ended", () => {
+    row.classList.remove("playing");
+    if (row.dataset.version === "old") return;   // comparing: stay on this shot
+    // Reason: never move on while a note is being typed or dictated.
+    if (!$("#auto").checked || (document.activeElement && document.activeElement.tagName === "TEXTAREA") || dictating) return;
+    let j = i + 1; while (j < DATA.shots.length && rowsById[DATA.shots[j].id].hidden) j++;
+    if (j >= DATA.shots.length) return;
+    const next = rowsById[DATA.shots[j].id];
+    next.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    $("video", next).play().catch(() => {});
+  });
+  rowsById[s.id] = row;
+  list.append(row);
+});
+
+
+const pending = {}, inflight = {};
+async function save(s, row) {
+  if (!db || !canWrite) { $(".saved", row).textContent = db ? "read-only" : "not saved: notes store unavailable"; return; }
+  const body = { shot: s.id, n: s.n, tc: tc(s.start), text: $("textarea", row).value };
+  const old = docs[s.id];
+  if (old && old.text === body.text) { $(".saved", row).textContent = old.updatedAt ? "saved" : ""; return; }
+  if (inflight[s.id]) { pending[s.id] = true; return; }
+  inflight[s.id] = true;
+  body.updatedAt = new Date().toISOString();
+  body.status = (body.text.trim() || (old && old.files && old.files.length)) ? (old && old.status === "done" && old.text === body.text ? "done" : "open") : "empty";
+  $(".saved", row).textContent = "saving…";
+  try {
+    const ref = db.collection(DATA.collection || "notes").doc(s.id);
+    if (old) await ref.update(body); else await ref.set(body);
+    docs[s.id] = { ...(old || {}), ...body };
+    $(".saved", row).textContent = "saved " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    paint(s.id);
+  } catch (e) {
+    if (e && e.code === "invalid_argument" && !old) { canWrite = false; status("You can read these notes but not write them.", true); }
+    $(".saved", row).textContent = "not saved (" + (e && e.code || "error") + ")";
+  } finally {
+    inflight[s.id] = false;
+    if (pending[s.id]) { pending[s.id] = false; save(s, row); }
+  }
+}
+
+// Write some fields of a shot's note (attachments, the sent mark) without touching the rest.
+async function patch(s, fields) {
+  const old = docs[s.id];
+  const ref = db.collection(DATA.collection || "notes").doc(s.id);
+  const body = { ...fields, updatedAt: new Date().toISOString() };
+  if (old) await ref.update(body); else await ref.set({ shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open", ...body });
+  docs[s.id] = { ...(old || {}), ...(old ? {} : { shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open" }), ...body };
+  paint(s.id);
+}
+
+// ---- Attachments: reference images, videos or other files, stored with the artifact, listed on the note ----
+let assets = null;
+async function attach(s, row, files) {
+  if (!assets || !db || !canWrite || !files.length) return;
+  const sent = $(".sent", row);
+  const list = [...((docs[s.id] && docs[s.id].files) || [])];
+  for (const f of files) {
+    sent.textContent = "uploading " + f.name + "…";
+    try {
+      const a = await assets.upload(f);
+      list.push({ id: a.id, name: f.name, type: a.contentType || f.type || "", size: a.sizeBytes || f.size });
+    } catch (e) {
+      sent.textContent = f.name + ": not uploaded (" + ((e && e.message) || (e && e.code) || "error") + ")";
+      continue;
+    }
+    try { await patch(s, { files: list }); sent.textContent = "attached " + f.name; }
+    catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; }
+  }
+}
+async function detach(s, fileId) {
+  const list = ((docs[s.id] && docs[s.id].files) || []).filter(f => f.id !== fileId);
+  try { await patch(s, { files: list }); } catch {}
+}
+function paintFiles(id) {
+  const row = rowsById[id], ul = $(".files", row), fs = (docs[id] && docs[id].files) || [];
+  ul.innerHTML = "";
+  fs.forEach(f => {
+    const li = document.createElement("li"), url = "/_blob/" + encodeURIComponent(f.id);
+    if (/^image\//.test(f.type)) li.append(Object.assign(document.createElement("img"), { src: url, alt: "" }));
+    else if (/^video\//.test(f.type)) li.append(Object.assign(document.createElement("video"), { src: url, muted: true, preload: "metadata" }));
+    const a = Object.assign(document.createElement("a"), { href: url, target: "_blank", rel: "noopener", textContent: f.name || f.id });
+    const x = Object.assign(document.createElement("button"), { type: "button", className: "x", textContent: "Remove" });
+    x.setAttribute("aria-label", "Remove " + (f.name || "file"));
+    x.addEventListener("click", () => detach(DATA.shots.find(s => s.id === id), f.id));
+    li.append(a, x); ul.append(li);
+  });
+}
+
+// ---- Send to Claude: saves the note, marks it sent, and pings the Claude session through the comment channel ----
+let comments = null;
+async function send(s, row) {
+  const sent = $(".sent", row), btn = $(".send", row);
+  const text = $("textarea", row).value.trim(), fs = (docs[s.id] && docs[s.id].files) || [];
+  if (!text && !fs.length) { sent.textContent = "write a note or attach a file first"; return; }
+  if (!db || !canWrite) { sent.textContent = "not sent: notes store unavailable"; return; }
+  btn.disabled = true; sent.textContent = "sending…";
+  try {
+    await save(s, row);
+    await patch(s, { sentAt: new Date().toISOString(), status: "open" });
+  } catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; btn.disabled = false; return; }
+  let pinged = false;
+  try {
+    if (comments && (await comments.canSendToClaude()) === "available") {
+      const msg = "Review note for shot " + s.n + " (" + s.id + ", " + tc(s.start) + "), saved in " + (DATA.collection || "notes") + "/" + s.id +
+        (fs.length ? " with " + fs.length + " attachment" + (fs.length > 1 ? "s" : "") : "") + ":\n" + text.slice(0, 3000);
+      await comments.sendToClaude({ anchor: await comments.anchorFor(row), text: msg });
+      pinged = true;
+    }
+  } catch {}
+  sent.textContent = pinged ? "sent: Claude is starting on it" : "saved as sent; Claude will pick it up at the next check";
+  btn.disabled = false;
+}
+
+// The two versions of a shot, newest first, or null when it has only one. The newest is a clip Claude made after a note on
+// this cut (an asset id in `preview`), else this cut's own clip; the one before it is this cut's clip, else the earlier cut's (`s.old`).
+function pair(s) {
+  const p = (docs[s.id] || {}).preview;
+  return p ? [{ clip: "/_blob/" + encodeURIComponent(p) }, s] : s.old ? [s, s.old] : null;
+}
+// Revised and Original play in the same player; the description and the script line are those of the version on screen.
+function showVersion(s, row, revised, play) {
+  const two = pair(s), c = two ? two[revised ? 0 : 1] : s, words = c.line ? c : s, v = $("video", row);
+  if (v.getAttribute("src") !== c.clip) { if (c.poster) v.poster = c.poster; else v.removeAttribute("poster"); v.preload = c.poster ? "none" : "metadata"; v.src = c.clip; }
+  $(".kind", row).textContent = words.kind; $(".line", row).textContent = words.line;
+  $(".ver", row).hidden = !two; $(".fresh", row).hidden = !s.fresh || !!two;
+  $(".v-new", row).setAttribute("aria-pressed", String(!!revised)); $(".v-old", row).setAttribute("aria-pressed", String(!revised));
+  row.dataset.version = two && !revised ? "old" : "";
+  if (play) v.play().catch(() => {});
+}
+
+function paint(id) {
+  const row = rowsById[id], d = docs[id];
+  if (!row) return;
+  const ta = $("textarea", row);
+  if (d && document.activeElement !== ta && !inflight[id]) {
+    ta.value = d.text || "";
+  }
+  const st = $(".state", row);
+  st.textContent = ""; st.className = "state";
+  if (d && hasNote(id) && (d.status === "open" || d.status === "done" || d.status === "working")) {
+    st.textContent = d.status === "done" ? "done" : d.status === "working" ? "Claude working" : d.sentAt ? "sent" : "open";
+    st.className = "state pill " + d.status;
+  }
+  paintFiles(id);
+  const rep = $(".reply", row);
+  if (d && d.reply) { rep.hidden = false; rep.innerHTML = ""; rep.append(Object.assign(document.createElement("b"), { textContent: "Claude: " }), d.reply); } else rep.hidden = true;
+  // a shot changed after a note on this cut (an asset id in `preview`) gets the new clip as Revised, without republishing the page
+  const preview = (d && d.preview) || "";
+  if ((row.dataset.preview || "") !== preview) { row.dataset.preview = preview; showVersion(DATA.shots.find(s => s.id === id), row, true); }
+  applyFilter();
+}
+
+function hasNote(id) { const d = docs[id]; return d && ((d.text || "").trim() || (d.files && d.files.length)); }
+function applyFilter() {
+  let noted = 0, open = 0, changed = 0;
+  DATA.shots.forEach(s => {
+    const n = hasNote(s.id), o = n && docs[s.id].status !== "done";
+    const c = !!(s.fresh || pair(s));
+    if (n) noted++; if (o) open++; if (c) changed++;
+    rowsById[s.id].hidden = filter === "changed" ? !c : filter === "noted" ? !n : filter === "open" ? !o : false;
+  });
+  document.querySelectorAll("h2.sec").forEach(h => {
+    let el = h.nextElementSibling, any = false;
+    while (el && el.tagName !== "H2") { if (!el.hidden) any = true; el = el.nextElementSibling; }
+    h.hidden = !any;
+  });
+  $("#f-changed").textContent = "Changed shots (" + changed + ")";
+  $("#count").innerHTML = "";
+  $("#count").append("Notes: ", Object.assign(document.createElement("b"), { textContent: open + " open" }), " · " + (noted - open) + " done");
+}
+["all", "changed", "noted", "open"].forEach(f => $("#f-" + f).addEventListener("click", () => {
+  filter = f; ["all", "changed", "noted", "open"].forEach(g => $("#f-" + g).setAttribute("aria-pressed", g === f ? "true" : "false")); applyFilter();
+}));
+applyFilter();
+
+// ---- Dictate button on every box: Claude's own speech-to-text, a fallback for outside dictation tools ----
+(async () => {
+  let dict = null;
+  try { dict = window.claude ? await window.claude.use("dictation") : null; } catch { dict = null; }
+  if (!dict) return;
+  let target = null;   // the row being dictated into
+  document.querySelectorAll(".mic").forEach(b => b.hidden = false);
+  dict.onPartial(({ text }) => { if (!target) return; const p = $(".partial", target); p.hidden = !text; p.textContent = text; });
+  dict.onFinal(({ text }) => {
+    if (!text || !target) return;
+    const ta = $("textarea", target), sep = ta.value && !/\s$/.test(ta.value) ? " " : "";
+    ta.value = ta.value + sep + text.trim();
+    ta.dispatchEvent(new Event("input"));
+    $(".partial", target).hidden = true;
+  });
+  dict.onState(({ state, reason }) => {
+    dictating = state !== "idle";
+    document.querySelectorAll(".mic").forEach(b => { const on = dictating && target && b.closest(".shot") === target; b.textContent = on ? "Stop" : "Dictate"; b.classList.toggle("rec", on); });
+    if (state === "idle") {
+      if (target) { $(".partial", target).hidden = true; $("textarea", target).dispatchEvent(new Event("blur")); }
+      target = null;
+      if (reason === "not_granted" || reason === "unavailable") document.querySelectorAll(".mic").forEach(b => b.hidden = true);
+    }
+  });
+  document.querySelectorAll(".mic").forEach(b => b.addEventListener("click", () => {
+    if (dictating) { dict.stop().catch(() => {}); return; }
+    pauseAll(); target = b.closest(".shot");
+    dict.start().catch(() => {});
+  }));
+})();
+
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) { status("Notes store unavailable here: open this page on claude.ai, signed in, to save notes.", true); return; }
+  const loading = setTimeout(() => status("Notes store not answering yet; notes typed now may not save.", true), 10000);
+  db.collection(DATA.collection || "notes").onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(loading); status("Notes save automatically"); }
+    snap.docChanges().forEach(ch => {
+      if (ch.type === "removed") delete docs[ch.doc.id]; else docs[ch.doc.id] = ch.doc.data();
+      paint(ch.doc.id);
+    });
+  }, e => { clearTimeout(loading); status("Notes store stopped (" + e.code + "). Reload the page.", true); });
+  // Earlier round's notes sit under the shot they now belong to, folded: a note's `next` lists this version's shot ids.
+  const paintPrev = notes => {
+    Object.keys(prevBy).forEach(k => delete prevBy[k]);
+    notes.filter(d => (d.text || "").trim()).forEach(d => {
+      (Array.isArray(d.next) && d.next.length ? d.next : [d.shot]).forEach(id => { if (rowsById[id]) (prevBy[id] = prevBy[id] || []).push(d); });
+    });
+    DATA.shots.forEach(s => {
+      const box = $(".hist", rowsById[s.id]), ps = prevBy[s.id] || [];
+      box.hidden = ps.length === 0;
+      if (!ps.length) return;
+      const done = ps.filter(d => d.status === "done").length;
+      $("summary", box).textContent = "Last round: " + ps.length + (ps.length === 1 ? " note" : " notes") + " · " + (done === ps.length ? "all changed" : (ps.length - done) + " still open");
+      const hl = $(".hlist", box); hl.innerHTML = "";
+      ps.sort((x, y) => (x.n || 0) - (y.n || 0)).forEach(d => {
+        const w = document.createElement("div"); w.className = "h";
+        const q = document.createElement("p"); q.className = "q";
+        q.append(Object.assign(document.createElement("b"), { textContent: "You said" + (d.n ? " (old shot " + d.n + ")" : "") + ": " }), d.text);
+        const r = document.createElement("p"); r.className = "reply";
+        r.append(Object.assign(document.createElement("b"), { textContent: "What changed: " }), d.reply || "Not changed yet.");
+        w.append(q, r); hl.append(w);
+      });
+    });
+  };
+  if (DATA.prevNotes) paintPrev(DATA.prevNotes);
+  else if (DATA.prev) db.collection(DATA.prev).onSnapshot(snap => paintPrev(snap.docs.map(d => d.data())), () => {});
+  try {
+    const user = window.claude ? await window.claude.use("user") : null;
+    const w = user && user.can ? await user.can("data.write") : null;
+    if (w === false) { canWrite = false; document.querySelectorAll("textarea, .acts button").forEach(t => t.disabled = true); status("You can read these notes but not write them."); }
+  } catch {}
+  try { assets = window.claude ? await window.claude.use("assets") : null; } catch { assets = null; }
+  if (assets && canWrite) document.querySelectorAll(".att").forEach(b => b.hidden = false);
+  try { comments = window.claude ? await window.claude.use("comments") : null; } catch { comments = null; }
+})();
+</script>
+</body>
+</html>

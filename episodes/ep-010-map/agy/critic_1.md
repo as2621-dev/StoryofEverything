@@ -1,0 +1,155 @@
+You are the story critic for the OUTLINE of a YouTube film of about 13 minutes (channel: Story of Everything Interesting, flat 2D paper animation, many viewers are children of 8 to 13). No script exists yet. Fixed, do not take points off for it: the opening (the first try, a cut to the furthest point today, the question how we got from there to here), that the opening names the chapters, that every chapter says what the invention gave us, and that the film ends far in the future.
+
+Read guide_part10_copy.md in this folder (the 20-item storytelling checklist). The outline is below.
+
+1. Score the 20 items 0, 1 or 2 for this outline, each with one short line of evidence, and the total out of 40. For items that can only be judged in a finished script, judge what the outline promises.
+2. The opening as a viewer: does any sentence slow it down? Which one, and what to do.
+3. Does every chapter clearly lead to the next one? Name the weakest link and fix it in one sentence.
+4. Put the five chapter pictures side by side in your head: could two of them be swapped? Which chapter is the weakest, and why?
+5. Is the structure (the clay map with five triangles, and the ring at the end) one clear idea for a child?
+6. Sentences that a child of 9 would not understand, or that sound like an AI wrote them. Quote each and give a plainer one.
+7. The three changes that would raise the score most.
+Be blunt and brief.
+
+THE OUTLINE
+
+Story of Everything · Episode 10 · The Map, outline 1
+How do we get from this piece of clay to a map of two billion stars?
+With five tricks for places that nobody could go to or measure by hand. The film takes about 13 minutes and is made so that children can follow it. No script is written yet.
+Babylonia, about 2,600 years ago. The questions on it are ours.
+The newest map of the stars, 2 December 2026
+The opening
+Somebody presses the whole world into clay. Then the clay turns into stars.
+A reed goes into wet clay. The tablet fits in one hand.
+Babylon near the middle, a few cities, and a ring of salt sea.
+Past the sea is a land “where the sun is not seen”.
+Cut to the stars. The ring is still there for a moment, in the same place. For two seconds nobody speaks.
+0:00 to 1:20
+Babylonia, about 2,600 years ago. Somebody takes a piece of wet clay that fits in one hand, and presses the whole world into it. A river. The city of Babylon, near the middle. A few other cities. Around them runs a ring of salt sea.
+Past the sea there are triangles. Those are lands far away. About one of them the clay says: “where the sun is not seen”. And there the map ends.
+This map came out on 2 December 2026. Every speck is a star, and there are about two billion of them.
+How do we get from this piece of clay to a map of two billion stars?
+Nobody could walk around the Earth, or stand on the bottom of the sea, or fly to a star. So people needed tricks. Five of them will take us there: the shadow, the orange, the triangle, the echo and the blink.
+What we see With each name, one triangle on the clay lights up.
+Your note on the opening
+The five chapters, side by side
+Every chapter answers one question with one trick, and you can try the trick at home. Then it runs into the next question.
+1 How big is the world?
+The shadow
+Egypt, about 240 BC
+A librarian measures the whole Earth with the shadow of a stick. But most of that ball is still empty.
+At home: a ball and two toothpicks
+2 How does a ball go flat?
+The orange
+Flanders, 1569
+Mercator makes a flat map that sailors can follow. But Greenland gets far too big, and the North Pole is a guess.
+At home: the peel of an orange
+3 How far is it, exactly?
+The triangle
+France, from 1747
+A family measures a whole country from its church towers. But at the coast the towers end.
+At home: two lines that cross
+4 What is under the sea?
+The echo
+Near New York, 1952
+Marie Tharp draws the bottom of the Atlantic, finds a valley, and nobody believes her. Then only one way is left: up.
+At home: a shout and a wall
+5 How far are the stars?
+The blink
+1838 to December 2026
+Look at a star from two sides of the Sun, and it jumps a tiny bit. That tells you how far away it is.
+At home: your finger and your two eyes
+The structure: the clay map
+On the real clay map, the triangles outside the ring are the lands far away. In our film, five of them are the five things nobody knows yet. After every chapter the clay comes back, one triangle fills with color, and the next one lights up.
+Every chapter goes the same way, for example the echo
+A triangle lights up
+What is under the sea?
+Somebody can’t go there
+Marie Tharp is not allowed to work on the ship.
+A trick you can try at home
+Shout at a wall and wait for the echo.
+What it gave us
+We know that the continents move.
+Back to the clay
+The triangle fills with mountains under the sea.
+The film closes with the same ring. The largest map there is, 47 million galaxies, lands exactly on the ring of clay. The clay has its own city near the middle, and the largest map has us.
+The clay map at the end of the film.
+Your note on the five chapters and the structure
+What I need from you
+Is this the way you want it to go? Say go in the chat, and I write the script. Or write what to change. There is a box under every chapter.
+The title. TITLE-TEXT
+1 How big is the world? Egypt, about 240 BC
+The shadow
+1:20 to 3:20
+Egypt, about 240 BC. Eratosthenes runs the great library of Alexandria. People tease him. They call him Beta, number two, because he is good at everything and the best at nothing. He wants to draw a map of the world. But how big is the world?
+People who study the sky already know that it is round. Nobody has ever been around it.
+He knows about a well in Syene, a town far in the south. At noon on the longest day of the year, the sun shines straight down to the bottom of that well, and a stick there has no shadow. In Alexandria, on the same day at noon, a stick does have one. Why?
+Take a ball and put two toothpicks in it. Hold it under a lamp so that one of them points straight at the light. It has no shadow. The other one leans away, and it does. The farther apart they are, the longer the shadow gets.
+So he measures the shadow. It tells him that the way from Syene to Alexandria is one fiftieth of the way around the Earth, like one slice of a pie that is cut into fifty. How long is that slice? People whose job is to count their steps have measured the way. It is about 500 miles. Fifty times 500 is 25,000 miles, and that is about right.
+He has measured the whole Earth with a shadow. Now he can draw his map. But the world that people know covers only about a quarter of the ball. The rest is empty.
+What it gave us The size of the Earth. And the word geography, which he made up.
+Back to the clay The first triangle fills with yellow and a sun. The second one lights up.
+What we see The sun climbs over both towns at once, side by side. One shadow shrinks to nothing, the other one stays.
+Your note on the shadow
+2 How does a ball go flat? Flanders, 1569
+The orange
+3:20 to 5:35
+Eighteen hundred years later, ships have sailed all the way around the Earth, and the empty part is filling up. But a captain can’t draw his way on a ball. He needs a flat map.
+Peel an orange and press the peel flat on the table. It tears. You can only close the gaps if you stretch it. It’s the same with the Earth. That’s why every flat map of the world is wrong somewhere.
+In Flanders lives a shoemaker’s son who makes globes and maps, Gerard Mercator. He doesn’t travel much. The world comes to him, in books and in letters from merchants and sailors. In 1544 he is accused of believing the wrong things about God, and they lock him up in a castle. After seven months they have found no proof, and he can go home. He keeps on drawing.
+In 1569 his map of the world is ready, more than six feet wide. He has stretched it on purpose. The farther north you go, the more he stretches it, and always the same amount up as sideways. Why? Now a captain can draw a straight line from one port to another, read the direction, and keep his compass on it until he gets there.
+The price is size. On this map Greenland looks as big as Africa. Lift it off, carry it down to Africa, and it shrinks. Africa is 14 times bigger. And the map on your phone still uses his trick.
+But Mercator had to guess a lot. At the North Pole he draws four big islands around a black rock. Nobody had been there. None of them exist.
+What it gave us A map that ships could follow. It took about thirty years until somebody explained it so well that others could make such maps too.
+Back to the clay The second triangle fills with an orange. The third one lights up.
+What we see Greenland is cut out with scissors and slides down the map. It gets smaller with every inch. Then one ship follows one line, day by day.
+Your note on the orange
+3 How far is it, exactly? France, from 1747
+The triangle
+5:35 to 7:40
+July 1747. The king of France is in the field with his army, and a man shows him a map of the land around them. The king wants one like that of his whole kingdom. “I put you in charge of it,” he says.
+The man is César-François Cassini. His father and his grandfather measured France before him. When the coast was put in the right place, France turned out smaller than on the old maps. The king of that time is said to have joked that his astronomers had cost him more land than his enemies.
+But how do you measure a whole country? You can’t lay a ruler over mountains and rivers.
+Cassini measures one line on the ground, very carefully. Then he climbs a church tower at one end of it and looks at another tower, far away. He writes down the angle. He does the same at the other end. Now he draws both lines on paper, and they cross in just one place. That’s where the far tower is. He knows how far away it is, and nobody had to walk there. From that tower he makes the next triangle, and then the next, until they cover all of France.
+He tells the king that it will take 20 years. After nine years there is a war, and the king stops paying. So Cassini finds fifty people who pay for it together. One of them is the king. When Cassini dies, the map still isn’t finished. His son has to do the rest. It takes the family more than 60 years. But lay its roads over a picture from space today, and they fit very well.
+Then they stand on the beach. Out there is no church tower.
+What it gave us You can know how far away something is without going there. We will need that again, for the stars.
+Back to the clay The third triangle fills with a church tower. The fourth one lights up.
+What we see Triangle after triangle runs over the hills, from tower to tower. The man on the tower gets old, and his son takes his place.
+Your note on the triangle
+4 What is under the sea? Near New York, 1952
+The echo
+7:40 to 10:10
+Near New York, 1952. The sea covers more than two thirds of the Earth, and on every map it’s just blue. Many scientists think the bottom is flat and boring.
+Marie Tharp grew up on the road with a father who made maps of the soil. Now she draws maps too, in a laboratory that studies the sea. Women are not allowed to work on its ship. So Bruce Heezen, who works with her, goes out to sea, and Marie stays at her desk.
+How do you measure something that you can’t see? Shout at a wall far away and wait for the echo. The longer it takes, the farther away the wall is. The ship sends a ping down to the bottom, and when the echo comes back, a needle marks the depth on a strip of paper.
+Marie gets endless rows of numbers, and she turns them into a drawing. Mountains rise in the middle of the Atlantic. And in the middle of the mountains, again and again, she finds the same deep valley. As if the bottom of the sea were splitting open.
+Bruce groans. “It cannot be,” he says. If she is right, then the continents are moving, and hardly anybody there believes that. He calls it “girl talk”.
+At the table next to hers sits Howard Foster. He marks every earthquake under the sea, tens of thousands, by hand. They put his map and hers on top of each other and switch on a light below. The earthquakes run right down Marie’s valley. Now Bruce believes her too.
+The famous diver Jacques Cousteau doesn’t. He pulls a camera across the ocean, close to the bottom, to see for himself, and films the valley. It’s real. The continents do move, about as fast as your fingernails grow.
+In the 1960s Marie finally goes to sea herself. In 1977 the map of the whole ocean floor is printed. Now land and sea are both on the map. The only way left is up.
+What it gave us We know that the continents move, and where the sea floor splits open.
+Back to the clay The fourth triangle fills with the mountains under the sea. The last one lights up.
+What we see The water drains out of the Atlantic, and the mountains stand there. Later one sheet of paper slides over the other, and a light goes on.
+Your note on the echo
+5 How far are the stars? 1838 to December 2026
+The blink
+10:10 to 12:00
+1838, a town on the Baltic Sea. Friedrich Bessel looks at the same small star again and again. At 14 he left school to work for merchants, and he learned about the stars by himself. Now he wants to know something that people have tried to find out for a very long time. How far away is a star?
+Hold up a finger and close one eye. Now the other one. The finger jumps. The closer it is, the more it jumps. Your two eyes and your finger make a triangle, just like the church towers.
+For a star, your eyes are much too close together. So Bessel uses two places that are 186 million miles apart. He looks at the star, waits half a year until the Earth is on the other side of the Sun, and looks again. And the star has jumped. Only a tiny bit, as wide as a small coin that is almost four miles away. Now he can work it out: its light takes more than ten years to get to us.
+That was one star. In December 2013 a space telescope takes off. Its name is Gaia. It does what Bessel did, for the whole sky, for more than ten years. It looks so closely that from here it could measure a cookie on the Moon.
+On 2 December 2026 the new map comes out. About two billion stars, and before Gaia, nobody knew exactly how far away almost any of them were. Now we can fly between them. It’s the map from the beginning.
+What it gave us A map of the stars you can fly through. It also shows that our galaxy swallowed another one, about ten billion years ago.
+Back to the clay The last triangle fills with stars. All five are full.
+What we see The finger jumps from side to side. Then the same jump again, with a star instead of the finger. At the end the flat star map opens, and we fly into it.
+Your note on the blink
+The last picture: every dot is a galaxy
+What comes next
+12:00 to 13:20
+So is everything on the map now? No. Two billion stars are only about one percent of our galaxy. Nobody has ever seen it from outside. Every picture of the whole galaxy was drawn from the inside, as if you drew your house without ever going out of the door.
+The bottom of our own sea? Less than a third is mapped really well. And on Mars, the first people will need a map of the places where the ice is so close under the ground that you can dig it up with a shovel. NASA has started on it.
+And the largest map? In April 2026 a telescope in Arizona finishes a map of 47 million galaxies. Every dot in it is a whole galaxy. And look who is in the middle. We are. Not because we are special, but because we look out from here.
+Just like the person with the clay. One day somebody will press the first map on Mars. And their own town will be near the middle.
+What we see The camera pulls back from the galaxy until every dot is a galaxy. The largest map stops in the same place and at the same size as the ring of clay. The clay map fades in over it, and they fit. Outside the ring a new, empty triangle appears. Last, the logo card.
+Your note on the ending

@@ -1,0 +1,36 @@
+[
+ {
+  "name": "th-scribe",
+  "refs": [
+   "E:/Youtube/Story of Everything/episodes/ep-007-freezer/publish/thumb_art/iceman-1920.png"
+  ],
+  "w": 1792,
+  "h": 1008,
+  "n": 5,
+  "seed": 11,
+  "prompt": "Paint a new picture in exactly the same illustration style as the first reference picture: the same painted storybook look with firm dark outlines and rich warm light, the same deep navy night sky of textured paper with fine small stars, the same composition with one HUGE person who fills the right half of the picture from the bottom edge almost to the top edge, and a calm, empty, dark left half. But the person and the thing in their hands are different. The person is a scribe of ancient Babylon, 2,600 years ago, an invented man of about forty-five with light brown skin, a long, dark, neatly curled beard in rows of small curls, dark curly hair down to the shoulders held by a plain cloth band, and a cream wool robe with a dark red fringed shawl over one shoulder. In front of his chest he holds, with both bare hands, ONE thick, square tablet of light brown clay with rounded corners, as wide as his chest, turned towards us. A big circle is pressed into the clay, and inside the circle glows a bright spiral galaxy seen from above: a warm white-gold middle and curved blue-white arms made of thousands of tiny stars. Its light shines on the clay, on his hands, on his beard and on his face from below. He looks down at it with wide, astonished eyes, raised eyebrows and a slightly open mouth. Natural human proportions, two hands with five fingers each. The whole left half of the picture stays empty dark sky with small stars. No text, no letters, no numbers, no logo, no frame, no ice, no space station, no flat cap."
+ },
+ {
+  "name": "th-kid",
+  "refs": [
+   "E:/Youtube/Story of Everything/episodes/ep-007-freezer/publish/thumb_art/iceman-1920.png",
+   "raw/f-kid-face.png"
+  ],
+  "w": 1792,
+  "h": 1008,
+  "n": 5,
+  "seed": 21,
+  "prompt": "Paint a new picture in exactly the same illustration style as the first reference picture: the same painted storybook look with firm dark outlines and rich warm light, the same deep navy night sky of textured paper with fine small stars, the same composition with one HUGE person who fills the right half of the picture from the bottom edge almost to the top edge, and a dark left half. But the person is different: the child of the second reference picture, about eleven years old, with brown skin, short dark curly hair and a yellow hooded jacket. The child is huge, seen from the chest up in the right half of the picture, turned a little to the left, and looks up to the left with wide, amazed eyes and an open smile. In the upper left half of the sky hangs ONE big, bright spiral galaxy seen from above, a little tilted: a warm white-gold middle and curved blue-white arms made of thousands of tiny stars. With the outstretched left arm the child sticks ONE big, shiny red map pin with a round head into one arm of the galaxy. The galaxy's light shines on the child's face. Natural human proportions, hands with five fingers. The lower left part of the picture stays empty dark sky with small stars. No text, no letters, no numbers, no logo, no frame, no ice, no space station, no cap."
+ },
+ {
+  "name": "th-captain",
+  "refs": [
+   "E:/Youtube/Story of Everything/episodes/ep-007-freezer/publish/thumb_art/iceman-1920.png"
+  ],
+  "w": 1792,
+  "h": 1008,
+  "n": 5,
+  "seed": 31,
+  "prompt": "Paint a new picture in exactly the same illustration style as the first reference picture: the same painted storybook look with firm dark outlines and rich warm light, the same deep navy night sky of textured paper with fine small stars, the same composition with one HUGE person who fills the right half of the picture from the bottom edge almost to the top edge, and a calm, empty, dark left half. But the person and the thing in their hands are different. The person is a sea captain of the 1500s, an invented man of about fifty with a weathered face, a grey-brown pointed beard, a dark blue velvet coat with a white ruff collar and a black velvet hat with one white feather. In front of his chest he holds, with both bare hands, ONE huge orange, as wide as his chest. The skin of the orange is a map of the Earth: green and yellow continents on blue sea. A wide strip of this map skin is peeled off and hangs down in a long curl, and under it we see the bright, juicy orange fruit. He looks down at it, puzzled and worried, with raised eyebrows. Warm light from the left. Natural human proportions, two hands with five fingers each. The whole left half of the picture stays empty dark sky with small stars. No text, no letters, no numbers, no logo, no frame, no ice, no space station, no flat cap."
+ }
+]

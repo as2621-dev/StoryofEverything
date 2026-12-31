@@ -1,0 +1,37 @@
+[
+ {
+  "name": "th2-scribe-a",
+  "refs": [
+   "raw/th-scribe-5.png",
+   "raw/f-scribe.png"
+  ],
+  "prompt": "Edit the first reference picture. Keep everything in it exactly as it is: the composition with one huge person in the right half and the empty dark blue starry sky in the left half, the pose, the face with its expression, both hands with five fingers each, the thick clay tablet with the glowing spiral galaxy in a round hollow, the warm light and the painted storybook style with firm dark outlines. Change only who the man is and what he wears: he becomes the man of the second reference picture, a scribe of ancient Babylon, seen from the front. He has thick black curly hair with one plain red cloth band around the forehead, light brown skin, and a long, full, black beard down to his chest, laid in neat rows of small tight curls; his moustache is short, black and plain and does not turn up at the ends. He wears the robe of the second reference picture: cream wool, open in a V at the neck so that we see his bare neck and collarbone, with a broad dark red woven border along the neck and wide, loose half-long sleeves; his forearms are bare. There is no shirt, no shirt collar, no button, no rolled-up sleeve, no apron, no scarf and nothing modern. The clay tablet stays as in the first picture. No text, no letters, no logo, no frame.",
+  "w": 1792,
+  "h": 1008,
+  "seed": 41,
+  "n": 4
+ },
+ {
+  "name": "th2-scribe-b",
+  "refs": [
+   "raw/th-scribe.png",
+   "raw/f-scribe.png"
+  ],
+  "prompt": "Edit the first reference picture. Keep everything in it exactly as it is: the composition with one huge person in the right half and the empty dark blue starry sky in the left half, the pose, the face with its expression, both hands with five fingers each, the thick clay tablet with the glowing spiral galaxy in a round hollow, the warm light and the painted storybook style with firm dark outlines. Change only who the man is and what he wears: he becomes the man of the second reference picture, a scribe of ancient Babylon, seen from the front. He has thick black curly hair with one plain red cloth band around the forehead, light brown skin, and a long, full, black beard down to his chest, laid in neat rows of small tight curls; his moustache is short, black and plain and does not turn up at the ends. He wears the robe of the second reference picture: cream wool, open in a V at the neck so that we see his bare neck and collarbone, with a broad dark red woven border along the neck and wide, loose half-long sleeves; his forearms are bare. There is no shirt, no shirt collar, no button, no rolled-up sleeve, no apron, no scarf and nothing modern. The clay tablet stays as in the first picture. No text, no letters, no logo, no frame.",
+  "w": 1792,
+  "h": 1008,
+  "seed": 51,
+  "n": 4
+ },
+ {
+  "name": "th2-captain",
+  "refs": [
+   "raw/th-captain-5.png"
+  ],
+  "prompt": "Edit the first reference picture. Keep everything in it exactly as it is: the composition with one huge person in the right half and the empty dark blue starry sky in the left half, the pose, the face with its expression, both hands with five fingers each, the big orange with the map of the Earth on its skin and the hanging strip of peel, the black velvet hat with the white feather, the warm light and the painted storybook style with firm dark outlines. Change only his clothes. Around his neck he wears a wide, round, white pleated ruff of the 1500s, like in portraits of that time, and small white pleated ruffs at both wrists. His coat is a dark blue velvet doublet of the 1500s, closed up to the ruff, with one row of small round golden buttons down the front and slightly padded shoulders. There is no shirt collar, no lapel, no button on the cuffs and nothing modern. No text, no letters, no logo, no frame.",
+  "w": 1792,
+  "h": 1008,
+  "seed": 61,
+  "n": 4
+ }
+]

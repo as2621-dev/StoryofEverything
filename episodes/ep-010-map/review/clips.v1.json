@@ -1,0 +1,1001 @@
+[
+ {
+  "id": "v1-0-1",
+  "ch": "c0",
+  "start": 0.0,
+  "kind": "A yard by the river at Babylon, about 2,600 years ago. A piece of wet clay lies in one hand, and a reed presses the first lines",
+  "scene": "yard",
+  "end": 11.61,
+  "line": "About twenty-six hundred years ago, in what is now Iraq, somebody took a piece of wet clay that fit in one hand, and pressed the whole world into it."
+ },
+ {
+  "id": "v1-0-2",
+  "ch": "c0",
+  "start": 11.61,
+  "kind": "The clay map is drawn: the river, Babylon near the middle, the ring of salt sea",
+  "scene": "clay",
+  "end": 19.81,
+  "line": "A river. The great city of Babylon, near the middle. Around it all, a ring of salt sea."
+ },
+ {
+  "id": "v1-0-3",
+  "ch": "c0",
+  "start": 19.81,
+  "kind": "Outside the ring, the triangles: lands known only from stories. Beyond the edge there is only the table",
+  "scene": "",
+  "end": 33.77,
+  "line": "And outside the ring, a few triangles: lands that people knew only from stories. Next to one of them it says: \"where the sun is not seen.\" And there the map ends."
+ },
+ {
+  "id": "v1-0-4",
+  "ch": "c0",
+  "start": 33.77,
+  "kind": "The ring of sea turns into the round map of the stars: two billion of them",
+  "scene": "stars",
+  "end": 43.92,
+  "line": "In December 2026, a new map of our galaxy came out. The dots on it are stars, about two billion of them."
+ },
+ {
+  "id": "v1-0-5",
+  "ch": "c0",
+  "start": 43.92,
+  "kind": "A child on a roof counts the stars and grows old. Nobody has ever been to a single one",
+  "scene": "",
+  "end": 54.38,
+  "line": "Count one every second, day and night, and you will need more than sixty years. And nobody has ever been to a single one."
+ },
+ {
+  "id": "v1-0-6",
+  "ch": "c0",
+  "start": 54.38,
+  "kind": "Clay and star map side by side, the same size. Then five question marks: the places where nobody can go",
+  "scene": "ask",
+  "end": 62.53,
+  "line": "How did we get from the clay to this? And how do you draw a map of a place where nobody can go?"
+ },
+ {
+  "id": "v1-0-7",
+  "ch": "c0",
+  "start": 62.53,
+  "kind": "The channel intro, on our own six notes: the world of the banner, with a small clay map on a cord",
+  "scene": "intro",
+  "end": 66.93,
+  "line": "(no words: the channel intro)"
+ },
+ {
+  "id": "v1-0-8",
+  "ch": "c0",
+  "start": 66.93,
+  "kind": "Old maps with holes in them; then five lines go out from the ring of sea to the five triangles, one by one",
+  "scene": "since",
+  "end": 82.62,
+  "line": "Ever since, maps have had triangles like these, places where nobody could go. But five times, somebody found a way to measure one of them from far away. So let's fill the triangles, one by one."
+ },
+ {
+  "id": "v1-0-9",
+  "ch": "c0",
+  "start": 82.62,
+  "kind": "The five chapters: each one opens in its triangle on its word",
+  "scene": "roadmap",
+  "end": 95.3,
+  "line": "The story has five chapters. The shadow. The orange. The triangle. The echo. And the blink."
+ },
+ {
+  "id": "v1-1-1",
+  "ch": "c1",
+  "start": 95.3,
+  "kind": "Into the first triangle",
+  "scene": "card1",
+  "end": 99.17,
+  "line": "Chapter one, the shadow."
+ },
+ {
+  "id": "v1-1-2",
+  "ch": "c1",
+  "start": 99.17,
+  "kind": "The great library of Alexandria. Eratosthenes wants to draw the whole world",
+  "scene": "library",
+  "end": 112.03,
+  "line": "About twenty-two hundred years ago, Eratosthenes ran the great library of Alexandria, in Egypt. He wanted to draw a map of the whole world. He knew that it was round."
+ },
+ {
+  "id": "v1-1-3",
+  "ch": "c1",
+  "start": 112.03,
+  "kind": "The world is a ball. Somebody walks around it, until the water comes",
+  "scene": "",
+  "end": 119.19,
+  "line": "But how big was it? You could not just walk around it and count your steps, because most of the way is water."
+ },
+ {
+  "id": "v1-1-4",
+  "ch": "c1",
+  "start": 119.19,
+  "kind": "News from the south: a man with a donkey tells of a town called Syene",
+  "scene": "syene",
+  "end": 123.98,
+  "line": "Then he heard about a town far in the south, called Syene."
+ },
+ {
+  "id": "v1-1-5",
+  "ch": "c1",
+  "start": 123.98,
+  "kind": "Noon on the longest day: the sun shines right down to the bottom of the well, and a stick has no shadow",
+  "scene": "",
+  "end": 134.2,
+  "line": "At noon on the longest day of the year, people said, the sun shone right down to the bottom of a deep well there. A stick in the ground had no shadow at all."
+ },
+ {
+  "id": "v1-1-6",
+  "ch": "c1",
+  "start": 134.2,
+  "kind": "The same day at noon: no shadow in Syene, a short one in Alexandria",
+  "scene": "two",
+  "end": 141.79,
+  "line": "In Alexandria, on the same day at noon, a stick did have a shadow. A short one. Why?"
+ },
+ {
+  "id": "v1-1-7",
+  "ch": "c1",
+  "start": 141.79,
+  "kind": "Two toothpicks in an orange, held in the sun",
+  "scene": "picks",
+  "end": 154.54,
+  "line": "Push two toothpicks into an orange, a little apart. Hold it in the sun, so that one of them points straight at the sun. That one has no shadow. The other one does."
+ },
+ {
+  "id": "v1-1-8",
+  "ch": "c1",
+  "start": 154.54,
+  "kind": "The second one leans away from the sun; moved all the way around, it makes one full turn",
+  "scene": "",
+  "end": 162.28,
+  "line": "It leans away, because the orange is round. If you moved it all the way around the orange, it would make one full turn."
+ },
+ {
+  "id": "v1-1-9",
+  "ch": "c1",
+  "start": 162.28,
+  "kind": "The same on the Earth: the longer the shadow, the more the stick leans",
+  "scene": "earth",
+  "end": 177.71,
+  "line": "It is the same on the Earth. The longer the shadow, the more a stick leans away from the sun. He measured his shadow, and worked out that his stick leaned by one fiftieth of a full turn."
+ },
+ {
+  "id": "v1-1-10",
+  "ch": "c1",
+  "start": 177.71,
+  "kind": "One fiftieth of a full turn, so the road is one fiftieth of the way around: a slice of a pie",
+  "scene": "",
+  "end": 186.21,
+  "line": "So the road between the two towns was about one fiftieth of the way around, like one slice of a pie cut into fifty."
+ },
+ {
+  "id": "v1-1-11",
+  "ch": "c1",
+  "start": 186.21,
+  "kind": "The slice up close: men who count their steps, five hundred miles, three weeks on foot",
+  "scene": "slice",
+  "end": 197.74,
+  "line": "And how long is that slice? The road had been measured already, probably by men who counted their steps. It was about five hundred miles, three weeks on foot."
+ },
+ {
+  "id": "v1-1-12",
+  "ch": "c1",
+  "start": 197.74,
+  "kind": "Fifty slices make the whole Earth: 25,000 miles",
+  "scene": "",
+  "end": 205.68,
+  "line": "Fifty times that is twenty-five thousand miles, almost three years on foot. And he was about right."
+ },
+ {
+  "id": "v1-1-13",
+  "ch": "c1",
+  "start": 205.68,
+  "kind": "He stands on the Earth he has measured, and the first triangle fills",
+  "scene": "first",
+  "end": 212.46,
+  "line": "He had measured the whole Earth with a stick and a shadow. That filled the first triangle."
+ },
+ {
+  "id": "v1-1-14",
+  "ch": "c1",
+  "start": 212.46,
+  "kind": "The ball is almost all white: people around him knew only a small part",
+  "scene": "missing",
+  "end": 219.48,
+  "line": "And now he could see how much was missing. People around him knew only a small part of that ball."
+ },
+ {
+  "id": "v1-1-15",
+  "ch": "c1",
+  "start": 219.48,
+  "kind": "A ship sails into the white, with a map that lies flat on a table. How do you make a ball flat?",
+  "scene": "",
+  "end": 229.867,
+  "line": "To fill the rest of the map, somebody had to sail there, with a map that lies flat on a table. So how do you make a ball flat?"
+ },
+ {
+  "id": "v1-2-1",
+  "ch": "c2",
+  "start": 229.867,
+  "kind": "Into the second triangle",
+  "scene": "card2",
+  "end": 233.83,
+  "line": "Chapter two, the orange."
+ },
+ {
+  "id": "v1-2-2",
+  "ch": "c2",
+  "start": 233.83,
+  "kind": "The 1500s: a captain lays a ruler on his flat map and draws a straight line to a port",
+  "scene": "captain",
+  "end": 243.29,
+  "line": "Eighteen hundred years later, captains crossed the oceans with flat maps. Say one of them draws a straight line to a port on the other side."
+ },
+ {
+  "id": "v1-2-3",
+  "ch": "c2",
+  "start": 243.29,
+  "kind": "He keeps to that direction for weeks. Land, but no port",
+  "scene": "voyage",
+  "end": 249.63,
+  "line": "He sails in that direction for weeks. At last, he sees land. But there is no port."
+ },
+ {
+  "id": "v1-2-4",
+  "ch": "c2",
+  "start": 249.63,
+  "kind": "He did everything right. On the round Earth, that direction leads somewhere else: the map was wrong",
+  "scene": "wrong",
+  "end": 254.58,
+  "line": "He did everything right. The map was wrong. Why?"
+ },
+ {
+  "id": "v1-2-5",
+  "ch": "c2",
+  "start": 254.58,
+  "kind": "The peel of the orange, in strips: the gaps close only when it is stretched. It is the same with the Earth",
+  "scene": "peel",
+  "end": 269.88,
+  "line": "Peel the orange, and press the peel flat on the table. It tears. You can close the gaps only by stretching the peel. It is the same with the Earth. Every flat map of the world is wrong somewhere."
+ },
+ {
+  "id": "v1-2-6",
+  "ch": "c2",
+  "start": 269.88,
+  "kind": "Gerard Mercator in his workshop. The sizes may be wrong, but not the directions",
+  "scene": "mercator",
+  "end": 286.83,
+  "line": "Gerard Mercator, a shoemaker's son, made maps and globes in Duisburg, in Germany. He wanted to make a map that would bring that captain to his port. It had to be wrong somewhere, so he chose where. The sizes could be wrong, but not the directions."
+ },
+ {
+  "id": "v1-2-7",
+  "ch": "c2",
+  "start": 286.83,
+  "kind": "The strips of the Earth's skin: pulled sideways, the gaps close, but the captain's line tips over",
+  "scene": "stretch",
+  "end": 296.21,
+  "line": "The gaps in the peel close when you stretch it sideways, most of all near the top and the bottom. But that turns the captain's line the wrong way."
+ },
+ {
+  "id": "v1-2-8",
+  "ch": "c2",
+  "start": 296.21,
+  "kind": "Pulled up by just as much, the line points the right way again. Only the land gets too big",
+  "scene": "",
+  "end": 304.68,
+  "line": "Stretch the map up by just as much, and the line points the right way again. Only the land gets too big. That is what Mercator did."
+ },
+ {
+  "id": "v1-2-9",
+  "ch": "c2",
+  "start": 304.68,
+  "kind": "1569: the map unrolls, and there is the port. The second triangle fills",
+  "scene": "map1569",
+  "end": 314.71,
+  "line": "In 1569, his map was ready. Draw the captain's line on this one, follow the compass, and there is the port. That was the second triangle."
+ },
+ {
+  "id": "v1-2-10",
+  "ch": "c2",
+  "start": 314.71,
+  "kind": "Greenland slides down to Africa and shrinks to its true size: fourteen of them fit",
+  "scene": "greenland",
+  "end": 326.98,
+  "line": "But up near the top, Greenland looks as big as Africa. Slide it down to Africa, and it shrinks. Africa is fourteen times bigger."
+ },
+ {
+  "id": "v1-2-11",
+  "ch": "c2",
+  "start": 326.98,
+  "kind": "Many maps on your phone are still made this way",
+  "scene": "phone",
+  "end": 330.25,
+  "line": "And many maps on your phone are still made this way."
+ },
+ {
+  "id": "v1-2-12",
+  "ch": "c2",
+  "start": 330.25,
+  "kind": "Nobody had been to the North Pole, so he draws it from old stories: four big islands that do not exist",
+  "scene": "pole",
+  "end": 344.54,
+  "line": "But the top of the world was a guess. Nobody had ever been to the North Pole, so he drew it from old stories, with four big islands. They look as real as everything else on the map. None of them exist."
+ },
+ {
+  "id": "v1-2-13",
+  "ch": "c2",
+  "start": 344.54,
+  "kind": "What else was only a guess? How do you measure a whole country?",
+  "scene": "guess",
+  "end": 355.533,
+  "line": "What else on the maps was only a guess? To find out, you have to measure. But how do you measure a whole country?"
+ },
+ {
+  "id": "v1-3-1",
+  "ch": "c3",
+  "start": 355.533,
+  "kind": "Into the third triangle",
+  "scene": "card3",
+  "end": 359.54,
+  "line": "Chapter three, the triangle."
+ },
+ {
+  "id": "v1-3-2",
+  "ch": "c3",
+  "start": 359.54,
+  "kind": "France, around 1660: the way to the next town in days on a horse",
+  "scene": "horse",
+  "end": 366.08,
+  "line": "A hundred years later, people in France still counted the way to the next town in days on a horse."
+ },
+ {
+  "id": "v1-3-3",
+  "ch": "c3",
+  "start": 366.08,
+  "kind": "1747: Cassini shows the king a map of the land around them",
+  "scene": "camp",
+  "end": 374.75,
+  "line": "In 1747, the king was away with his army when a mapmaker named Cassini showed him a map of the land around them."
+ },
+ {
+  "id": "v1-3-4",
+  "ch": "c3",
+  "start": 374.75,
+  "kind": "His father and grandfather measured parts of France before him",
+  "scene": "family",
+  "end": 379.33,
+  "line": "Cassini's father and grandfather had measured parts of France before him."
+ },
+ {
+  "id": "v1-3-5",
+  "ch": "c3",
+  "start": 379.33,
+  "kind": "Now the king wants a map like that of his whole kingdom",
+  "scene": "kingdom",
+  "end": 386.26,
+  "line": "Now the king wanted a map like that of his whole kingdom. \"I put you in charge of it,\" he said."
+ },
+ {
+  "id": "v1-3-6",
+  "ch": "c3",
+  "start": 386.26,
+  "kind": "You cannot lay a ruler over mountains, forests and rivers. But you can measure one straight line",
+  "scene": "ruler",
+  "end": 395.19,
+  "line": "You cannot lay a ruler over mountains, forests and rivers. But measure one straight line, and you can work out the rest."
+ },
+ {
+  "id": "v1-3-7",
+  "ch": "c3",
+  "start": 395.19,
+  "kind": "To try at home: the field with the real line, and the paper with a small copy of it. The first line toward the church tower",
+  "scene": "board",
+  "end": 408.9,
+  "line": "Draw a small copy of that line on paper. Stand at one end of the real line, and lay the paper so that both lines point the same way. Then draw a line straight toward a church tower far away."
+ },
+ {
+  "id": "v1-3-8",
+  "ch": "c3",
+  "start": 408.9,
+  "kind": "The same from the other end of the line",
+  "scene": "",
+  "end": 411.53,
+  "line": "Walk to the other end, and do the same from there."
+ },
+ {
+  "id": "v1-3-9",
+  "ch": "c3",
+  "start": 411.53,
+  "kind": "Where the two lines cross, there is the tower. Nobody had to walk to it",
+  "scene": "",
+  "end": 422.2,
+  "line": "Where the two new lines cross, there is the tower. Measure it on the paper, and you can work out how far away it really is. Nobody had to walk to it."
+ },
+ {
+  "id": "v1-3-10",
+  "ch": "c3",
+  "start": 422.2,
+  "kind": "The line and the tower make a triangle, and each side can start the next one",
+  "scene": "net",
+  "end": 430.28,
+  "line": "The line and the tower make a triangle. Now you know how long its sides are, and each side can start the next triangle."
+ },
+ {
+  "id": "v1-3-11",
+  "ch": "c3",
+  "start": 430.28,
+  "kind": "From tower to tower across the whole country",
+  "scene": "spread",
+  "end": 435.7,
+  "line": "Cassini's men went on like that, from tower to tower, across the whole country."
+ },
+ {
+  "id": "v1-3-12",
+  "ch": "c3",
+  "start": 435.7,
+  "kind": "He promised the map in about twenty years. Rain, and priests who say no",
+  "scene": "troubles",
+  "end": 443.23,
+  "line": "He promised the king the map in about twenty years. But some priests would not let his men up the church tower."
+ },
+ {
+  "id": "v1-3-13",
+  "ch": "c3",
+  "start": 443.23,
+  "kind": "The king stops paying, other people pay, the son goes on: more than sixty years",
+  "scene": "",
+  "end": 452.94,
+  "line": "Then the king stopped paying, and Cassini had to find other people who would. When he died, his son went on. It took more than sixty years."
+ },
+ {
+  "id": "v1-3-14",
+  "ch": "c3",
+  "start": 452.94,
+  "kind": "The old map on a picture from space (drawn): the roads still fit",
+  "scene": "space",
+  "end": 458.92,
+  "line": "But lay the map on top of a photo from space today, and its roads still fit very well."
+ },
+ {
+  "id": "v1-3-15",
+  "ch": "c3",
+  "start": 458.92,
+  "kind": "A whole country is on paper, and three triangles are full",
+  "scene": "three",
+  "end": 463.99,
+  "line": "A whole country was on paper, and three triangles were full."
+ },
+ {
+  "id": "v1-3-16",
+  "ch": "c3",
+  "start": 463.99,
+  "kind": "At the beach the map ends. How do you measure the bottom of the sea?",
+  "scene": "beach",
+  "end": 475.333,
+  "line": "But at the beach, the map ended. Out in the water, there was no church tower. So how do you measure the bottom of the sea?"
+ },
+ {
+  "id": "v1-4-1",
+  "ch": "c4",
+  "start": 475.333,
+  "kind": "Into the fourth triangle",
+  "scene": "card4",
+  "end": 479.16,
+  "line": "Chapter four, the echo."
+ },
+ {
+  "id": "v1-4-2",
+  "ch": "c4",
+  "start": 479.16,
+  "kind": "1952, near New York: Marie Tharp begins to draw the bottom of the sea",
+  "scene": "marie",
+  "end": 486.46,
+  "line": "In 1952, near New York, Marie Tharp sat at a desk and began to draw the bottom of the sea."
+ },
+ {
+  "id": "v1-4-3",
+  "ch": "c4",
+  "start": 486.46,
+  "kind": "On maps the sea is only blue, and three men think that the bottom is flat and boring",
+  "scene": "blue",
+  "end": 493.43,
+  "line": "On maps, the sea was just blue. Many scientists thought that the ground below it was flat and boring."
+ },
+ {
+  "id": "v1-4-4",
+  "ch": "c4",
+  "start": 493.43,
+  "kind": "Her father made maps of the soil. His pen line runs on into hers",
+  "scene": "father",
+  "end": 500.7,
+  "line": "Her father had made maps of the soil for farmers. \"I guess I had map-making in my blood,\" she wrote later."
+ },
+ {
+  "id": "v1-4-5",
+  "ch": "c4",
+  "start": 500.7,
+  "kind": "The ship takes the men, Marie has to stay. Its echoes fly back to her like gulls",
+  "scene": "dock",
+  "end": 508.76,
+  "line": "But women were not allowed to work on the ship. So the ship sailed without her, and brought her its echoes."
+ },
+ {
+  "id": "v1-4-6",
+  "ch": "c4",
+  "start": 508.76,
+  "kind": "Try it: a wall close by answers at once, a wall far away lets you wait",
+  "scene": "wall",
+  "end": 516.03,
+  "line": "Shout at a wall far away, and wait. The longer the echo takes, the farther away the wall is."
+ },
+ {
+  "id": "v1-4-7",
+  "ch": "c4",
+  "start": 516.03,
+  "kind": "The ship sends a ping down. The longer the echo takes, the lower the needle burns its mark",
+  "scene": "ping",
+  "end": 524.98,
+  "line": "The ship sent a loud ping down into the water. The longer the echo took, the lower a needle burned its mark on a strip of paper."
+ },
+ {
+  "id": "v1-4-8",
+  "ch": "c4",
+  "start": 524.98,
+  "kind": "Ping after ping, the marks become a line with mountains and valleys",
+  "scene": "profile",
+  "end": 532.78,
+  "line": "Ping after ping, the marks became a line, with mountains and valleys that nobody had ever seen."
+ },
+ {
+  "id": "v1-4-9",
+  "ch": "c4",
+  "start": 532.78,
+  "kind": "Six lines across the Atlantic: in the middle of the mountains, the same deep valley every time",
+  "scene": "six",
+  "end": 545.81,
+  "line": "Marie drew six of those lines across the Atlantic. In the middle, there were always mountains. People knew about those. But in the middle of the mountains, she found the same deep valley every time."
+ },
+ {
+  "id": "v1-4-10",
+  "ch": "c4",
+  "start": 545.81,
+  "kind": "Her partner groans: it looks too much like continental drift",
+  "scene": "groan",
+  "end": 553.21,
+  "line": "Her partner groaned. \"It cannot be,\" he said. \"It looks too much like continental drift.\""
+ },
+ {
+  "id": "v1-4-11",
+  "ch": "c4",
+  "start": 553.21,
+  "kind": "As if the bottom of the sea were coming apart, and the continents were moving",
+  "scene": "crack",
+  "end": 561.05,
+  "line": "The valley looked like a crack, as if the bottom of the sea were coming apart and the continents on both sides were moving."
+ },
+ {
+  "id": "v1-4-12",
+  "ch": "c4",
+  "start": 561.05,
+  "kind": "Almost every scientist around them thought that was impossible",
+  "scene": "nosay",
+  "end": 564.61,
+  "line": "Almost every scientist around them thought that was impossible."
+ },
+ {
+  "id": "v1-4-13",
+  "ch": "c4",
+  "start": 564.61,
+  "kind": "\"Girl talk.\" She goes on drawing",
+  "scene": "talk",
+  "end": 568.53,
+  "line": "He called it \"girl talk,\" Marie wrote many years later."
+ },
+ {
+  "id": "v1-4-14",
+  "ch": "c4",
+  "start": 568.53,
+  "kind": "At the next table, a man marks earthquakes, dot after dot, by hand",
+  "scene": "dots",
+  "end": 577.65,
+  "line": "Was she right? At the next table, a man was marking earthquakes on a map of the same size, tens of thousands of them, by hand."
+ },
+ {
+  "id": "v1-4-15",
+  "ch": "c4",
+  "start": 577.65,
+  "kind": "One map on top of the other, and a light below",
+  "scene": "light",
+  "end": 584.39,
+  "line": "So they laid one map on top of the other, and switched on a light below."
+ },
+ {
+  "id": "v1-4-16",
+  "ch": "c4",
+  "start": 584.39,
+  "kind": "The earthquakes run right down Marie's valley",
+  "scene": "",
+  "end": 590.63,
+  "line": "The earthquakes ran right down Marie's valley. The ground was shaking right where it came apart."
+ },
+ {
+  "id": "v1-4-17",
+  "ch": "c4",
+  "start": 590.63,
+  "kind": "It took her partner eight months, and then he believed her too",
+  "scene": "eight",
+  "end": 595.14,
+  "line": "It took her partner eight months, and then he believed her too."
+ },
+ {
+  "id": "v1-4-18",
+  "ch": "c4",
+  "start": 595.14,
+  "kind": "A famous diver tows a camera behind his ship, close to the bottom",
+  "scene": "diver",
+  "end": 602.93,
+  "line": "But a famous diver did not. He towed a camera behind his ship, close to the bottom, to see for himself."
+ },
+ {
+  "id": "v1-4-19",
+  "ch": "c4",
+  "start": 602.93,
+  "kind": "Big black cliffs in blue water, right where Marie had drawn them",
+  "scene": "cliffs",
+  "end": 609.58,
+  "line": "And there it was, right where Marie had drawn it: big black cliffs in blue water."
+ },
+ {
+  "id": "v1-4-20",
+  "ch": "c4",
+  "start": 609.58,
+  "kind": "The continents move about as fast as your fingernails grow",
+  "scene": "nails",
+  "end": 615.0,
+  "line": "The continents do move, about as fast as your fingernails grow."
+ },
+ {
+  "id": "v1-4-21",
+  "ch": "c4",
+  "start": 615.0,
+  "kind": "Marie draws all the oceans",
+  "scene": "oceans",
+  "end": 618.22,
+  "line": "Marie went on and drew all the oceans."
+ },
+ {
+  "id": "v1-4-22",
+  "ch": "c4",
+  "start": 618.22,
+  "kind": "The mountains in the middle run all the way around the world",
+  "scene": "ball",
+  "end": 628.71,
+  "line": "The mountains in the middle run all the way around the world. \"You can't find anything bigger than that,\" she wrote, \"at least on this planet.\""
+ },
+ {
+  "id": "v1-4-23",
+  "ch": "c4",
+  "start": 628.71,
+  "kind": "Four triangles are full, one is left",
+  "scene": "four",
+  "end": 634.07,
+  "line": "Now the bottom of the sea was on the map, too. One triangle is left,"
+ },
+ {
+  "id": "v1-4-24",
+  "ch": "c4",
+  "start": 634.07,
+  "kind": "A shout flies up to a star, and no echo comes back. How far away is it?",
+  "scene": "noecho",
+  "end": 644.933,
+  "line": "and it is not on this planet. From a star, no echo comes back. So how do you measure how far away it is?"
+ },
+ {
+  "id": "v1-5-1",
+  "ch": "c5",
+  "start": 644.933,
+  "kind": "Into the fifth triangle",
+  "scene": "card5",
+  "end": 648.92,
+  "line": "Chapter five, the blink."
+ },
+ {
+  "id": "v1-5-2",
+  "ch": "c5",
+  "start": 648.92,
+  "kind": "Back to 1837: a small observatory on a hill",
+  "scene": "back",
+  "end": 652.66,
+  "line": "For the stars, we have to go back to 1837."
+ },
+ {
+  "id": "v1-5-3",
+  "ch": "c5",
+  "start": 652.66,
+  "kind": "Friedrich Bessel leaves school at fourteen and works in a trading house by the ships",
+  "scene": "bremen",
+  "end": 657.56,
+  "line": "Friedrich Bessel had left school at fourteen. He wanted to go to sea,"
+ },
+ {
+  "id": "v1-5-4",
+  "ch": "c5",
+  "start": 657.56,
+  "kind": "He teaches himself how sailors find their way by the stars, and stays with the stars",
+  "scene": "stars5",
+  "end": 664.33,
+  "line": "so he taught himself how sailors find their way by the stars. And he stayed with the stars."
+ },
+ {
+  "id": "v1-5-5",
+  "ch": "c5",
+  "start": 664.33,
+  "kind": "Now he wants to know how far away one of them is",
+  "scene": "dome",
+  "end": 667.79,
+  "line": "Now he wanted to know how far away one of them was."
+ },
+ {
+  "id": "v1-5-6",
+  "ch": "c5",
+  "start": 667.79,
+  "kind": "Hold up a finger, close one eye, then the other: the finger jumps",
+  "scene": "finger",
+  "end": 674.89,
+  "line": "Hold up a finger and close one eye. Now the other eye. The finger jumps."
+ },
+ {
+  "id": "v1-5-7",
+  "ch": "c5",
+  "start": 674.89,
+  "kind": "The farther away it is, the less it jumps",
+  "scene": "arm",
+  "end": 677.98,
+  "line": "The farther away it is, the less it jumps."
+ },
+ {
+  "id": "v1-5-8",
+  "ch": "c5",
+  "start": 677.98,
+  "kind": "Two eyes and a finger make a triangle, just like Cassini's line and the tower",
+  "scene": "tri5",
+  "end": 683.95,
+  "line": "Your two eyes and your finger make a triangle, just like Cassini's line and the tower."
+ },
+ {
+  "id": "v1-5-9",
+  "ch": "c5",
+  "start": 683.95,
+  "kind": "For a star, your eyes are much too close together",
+  "scene": "close",
+  "end": 687.96,
+  "line": "For a star, your eyes are much too close together."
+ },
+ {
+  "id": "v1-5-10",
+  "ch": "c5",
+  "start": 687.96,
+  "kind": "Half a year later, the Earth is on the other side of the Sun: one look now, one look then",
+  "scene": "orbit",
+  "end": 700.21,
+  "line": "But in half a year, the Earth carries you to the other side of the Sun. Look at the star now, and look again then. It is as if you had one eye on each side of the Sun."
+ },
+ {
+  "id": "v1-5-11",
+  "ch": "c5",
+  "start": 700.21,
+  "kind": "Next to his star are two faint ones that hardly move. If his star jumps, the gap changes",
+  "scene": "gap",
+  "end": 709.24,
+  "line": "Next to Bessel's star were two faint ones, so far away that they hardly moved at all. If his star jumped, the gap would change."
+ },
+ {
+  "id": "v1-5-12",
+  "ch": "c5",
+  "start": 709.24,
+  "kind": "For more than a year, usually sixteen times a night",
+  "scene": "year",
+  "end": 715.25,
+  "line": "For more than a year, he measured that gap, usually sixteen times a night."
+ },
+ {
+  "id": "v1-5-13",
+  "ch": "c5",
+  "start": 715.25,
+  "kind": "And the star jumped",
+  "scene": "jump",
+  "end": 719.03,
+  "line": "And the star jumped. The jump was tiny,"
+ },
+ {
+  "id": "v1-5-14",
+  "ch": "c5",
+  "start": 719.03,
+  "kind": "As tiny as a small coin almost four miles away",
+  "scene": "coin",
+  "end": 722.5,
+  "line": "like a small coin almost four miles away."
+ },
+ {
+  "id": "v1-5-15",
+  "ch": "c5",
+  "start": 722.5,
+  "kind": "Now he has his triangle: the light of the star needs more than ten years to get here",
+  "scene": "his",
+  "end": 729.51,
+  "line": "But now he had his triangle. The star was so far away that its light takes more than ten years to get here."
+ },
+ {
+  "id": "v1-5-16",
+  "ch": "c5",
+  "start": 729.51,
+  "kind": "The light that reaches an eleven-year-old tonight set out around the time they were born",
+  "scene": "born",
+  "end": 735.73,
+  "line": "If you are eleven, the light that gets here tonight set out around the time you were born."
+ },
+ {
+  "id": "v1-5-17",
+  "ch": "c5",
+  "start": 735.73,
+  "kind": "By 1900 there are about sixty measured stars",
+  "scene": "sixty",
+  "end": 740.97,
+  "line": "That was one star. By 1900, people had measured about sixty."
+ },
+ {
+  "id": "v1-5-18",
+  "ch": "c5",
+  "start": 740.97,
+  "kind": "At that speed, two billion stars would take two billion years",
+  "scene": "speed",
+  "end": 745.5,
+  "line": "At that speed, two billion stars would take two billion years."
+ },
+ {
+  "id": "v1-5-19",
+  "ch": "c5",
+  "start": 745.5,
+  "kind": "December 2013: the telescope Gaia flies into space",
+  "scene": "launch",
+  "end": 750.28,
+  "line": "So in December 2013, a telescope named Gaia flew into space."
+ },
+ {
+  "id": "v1-5-20",
+  "ch": "c5",
+  "start": 750.28,
+  "kind": "It does what Bessel did, again and again, all around the sky",
+  "scene": "sweep",
+  "end": 755.43,
+  "line": "It did what Bessel had done, again and again, all around the sky."
+ },
+ {
+  "id": "v1-5-21",
+  "ch": "c5",
+  "start": 755.43,
+  "kind": "It could have measured a cookie on the Moon",
+  "scene": "cookie",
+  "end": 760.41,
+  "line": "It looked so closely that it could have measured a cookie on the Moon."
+ },
+ {
+  "id": "v1-5-22",
+  "ch": "c5",
+  "start": 760.41,
+  "kind": "December 2026: star after star flies into the new map. It is not flat: the stars rise like in a pop-up book",
+  "scene": "newmap",
+  "end": 772.04,
+  "line": "In December 2026, the new map came out. And this map is not flat. Because we now know how far away so many of the stars are,"
+ },
+ {
+  "id": "v1-5-23",
+  "ch": "c5",
+  "start": 772.04,
+  "kind": "We fly right through it",
+  "scene": "fly",
+  "end": 776.68,
+  "line": "we can fly right through it."
+ },
+ {
+  "id": "v1-5-24",
+  "ch": "c5",
+  "start": 776.68,
+  "kind": "The map from the beginning; the clay comes back around it, and all five triangles are full",
+  "scene": "begin",
+  "end": 783.1,
+  "line": "That is the map from the beginning. Now all five triangles are full."
+ },
+ {
+  "id": "v1-5-25",
+  "ch": "c5",
+  "start": 783.1,
+  "kind": "But most of our galaxy is still missing",
+  "scene": "missing",
+  "end": 788.367,
+  "line": "But most of our galaxy is still missing."
+ },
+ {
+  "id": "v1-6-1",
+  "ch": "c6",
+  "start": 788.367,
+  "kind": "Two billion stars are about one percent of our galaxy",
+  "scene": "percent",
+  "end": 793.33,
+  "line": "Two billion stars are only about one percent of our galaxy."
+ },
+ {
+  "id": "v1-6-2",
+  "ch": "c6",
+  "start": 793.33,
+  "kind": "Nobody has ever seen the whole galaxy from the outside, not even with a camera",
+  "scene": "outside",
+  "end": 798.56,
+  "line": "And nobody has ever seen the whole galaxy from the outside, not even with a camera."
+ },
+ {
+  "id": "v1-6-3",
+  "ch": "c6",
+  "start": 798.56,
+  "kind": "So who drew the map? People who have never left it, star after star, from the inside",
+  "scene": "inside",
+  "end": 807.8,
+  "line": "So who drew the map? People who have never left it. They measured star after star from the inside, and worked out the shape."
+ },
+ {
+  "id": "v1-6-4",
+  "ch": "c6",
+  "start": 807.8,
+  "kind": "Like drawing the outside of your house without ever going out of the door",
+  "scene": "house",
+  "end": 812.99,
+  "line": "It is like drawing the outside of your house without ever going out of the door."
+ },
+ {
+  "id": "v1-6-5",
+  "ch": "c6",
+  "start": 812.99,
+  "kind": "One map goes much farther: 47 million dots, and every dot is a whole galaxy",
+  "scene": "fans",
+  "end": 826.81,
+  "line": "But one map goes much farther. It has more than forty-seven million dots, and every dot stands for a whole galaxy. Ours is in the middle, but only because we look out from here,"
+ },
+ {
+  "id": "v1-6-6",
+  "ch": "c6",
+  "start": 826.81,
+  "kind": "Like the person with the clay: Babylon near the middle, the sea, and the lands from stories",
+  "scene": "clay6",
+  "end": 838.31,
+  "line": "like the person with the clay. Babylon near the middle. Around it, the sea. And beyond that, the lands they knew only from stories."
+ },
+ {
+  "id": "v1-6-7",
+  "ch": "c6",
+  "start": 838.31,
+  "kind": "The next map is for people who are not there yet: ice under the ground of Mars",
+  "scene": "marswalk",
+  "end": 850.31,
+  "line": "The next map is for people who are not there yet. On Mars, they will need water, so NASA is mapping the ice under the ground. In some places, you could dig it up with a shovel."
+ },
+ {
+  "id": "v1-6-8",
+  "ch": "c6",
+  "start": 850.31,
+  "kind": "One day somebody on Mars will draw a map too: red clay pressed flat, their own town near the middle, and a triangle with nothing in it yet",
+  "scene": "marsclay",
+  "end": 862.63,
+  "line": "And one day, somebody on Mars will draw a map too. Their own town will be near the middle. And at the edge, there will be a triangle with nothing in it yet."
+ },
+ {
+  "id": "v1-6-9",
+  "ch": "c6",
+  "start": 862.63,
+  "kind": "The closing card: the world of our banner. Twice a week, follow, subscribe",
+  "scene": "end",
+  "end": 880.1333333333333,
+  "line": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more."
+ }
+]

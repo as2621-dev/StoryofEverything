@@ -1,7 +1,7 @@
 # ep-010 The Map: brief for outline 1
 
-**Status, 29 December 2026:** chosen by the owner, third of five films, in a session of its own. Nothing is made yet. The job now is
-**outline 1**, a page they can type notes on. How that is done: `reference/outline-how-to.md`.
+**Status, 31 December 2026:** cut v1 of the film is finished (14:40) and with the owner. They approved outline 1 ("lets proceed with it") and script 1
+("proceed with the video") on 30 December. Links, what was decided and what is open: `DELIVERABLES.md`. How the outline was made: `reference/outline-how-to.md`.
 
 ## What the owner said
 

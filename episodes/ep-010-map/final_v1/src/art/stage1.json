@@ -1,0 +1,882 @@
+[
+{
+"name": "f-scribe",
+"refs": [
+"ref/people.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One man of ancient Babylon 2,600 years ago sits cross-legged on the ground. Exact side view facing right. Short curly black beard, curly black hair with a narrow band, light brown skin, a long cream robe with a fringed red-brown edge. He looks down at a small flat piece of light brown clay, as big as his hand, that he holds in front of him with one hand; in the other hand he holds a short thin reed like a pen."
+},
+{
+"name": "f-hand-clay",
+"refs": [
+"ref/hands.png"
+],
+"w": 1024,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. An open human hand seen from straight above, the palm up, light brown skin, the five fingers relaxed and close together pointing to the top of the picture. The wrist and the forearm go straight down to the lower edge of the picture, with a loose cream sleeve at the lower edge."
+},
+{
+"name": "f-hand-reed",
+"refs": [
+"ref/hands.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. A right hand with light brown skin holds one long thin straight light yellow reed stick like a pen and writes. The tip of the reed is at the far upper left and points to the upper left. The hand is in the middle, the forearm comes from the lower right corner, with a loose cream sleeve."
+},
+{
+"name": "f-erat-stand",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A Greek scholar of 2,200 years ago, about 45 years old: short curly brown beard with a little grey, short curly brown hair, olive skin, a long cream tunic, a terracotta-red cloak over one shoulder, leather sandals. His hands are folded in front of him, he listens with interest."
+},
+{
+"name": "f-donkey-man",
+"refs": [
+"ref/people.png"
+],
+"w": 1216,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Exact side view facing right. A traveller of ancient Egypt leads a loaded donkey by a rope, both walk to the right, the man in front of the donkey. The man: brown skin, short black hair, a white linen kilt and a light shawl over one shoulder, sandals. The donkey: grey, with two big woven baskets on its back."
+},
+{
+"name": "f-pacer-a",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right. A man of ancient Egypt walks to the right with one very long step, one straight leg far in front and the other straight leg far behind: brown skin, short black hair, a short cream tunic with a brown belt, sandals, a small wooden writing board in one hand."
+},
+{
+"name": "f-hand-hold",
+"refs": [
+"ref/hands.png"
+],
+"w": 1216,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. An open cupped hand seen from the side, the palm up, the fingers curved up a little as if a big ball lies in it, but the hand is empty. The forearm goes down to the lower edge of the picture, with a rolled-up blue shirt sleeve."
+},
+{
+"name": "f-hand-pick",
+"refs": [
+"ref/hands.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. The hand comes from the upper right corner and points to the lower left: thumb and index finger are pressed together at their tips as if they hold a very thin needle, the other fingers are curled in. Rolled-up blue shirt sleeve."
+},
+{
+"name": "f-cap-1550",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. A ship's captain of the 1550s, about 50 years old, seen from the front, turned a little to the right: short grey-brown beard, dark blue doublet with a small white ruff collar, short brown cloak, puffed knee breeches, stockings, flat black cap with a small feather. His head is bent and he looks down to the right, one hand at his chin."
+},
+{
+"name": "f-hand-quill",
+"refs": [
+"ref/hands.png"
+],
+"w": 1216,
+"h": 832,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. The hand comes from the right edge of the picture and draws with a white feather quill: the tip of the quill is at the far left. A dark blue sleeve with a small white ruffled cuff."
+},
+{
+"name": "f-nao",
+"refs": [
+"ref/things.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. A Portuguese sailing ship of the 1550s, seen exactly from the side, sailing to the right: a rounded dark brown wooden hull with a high castle at the front and a higher castle at the back, three masts, big cream square sails full of wind, a small red pennant on the top of the middle mast. No water."
+},
+{
+"name": "f-hand-flat",
+"refs": [
+"ref/hands.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. A left hand seen from straight above lies flat on something, the back of the hand is visible, the five fingers are spread apart and pressed down, pointing to the top of the picture. The forearm goes down to the lower edge with a rolled-up blue shirt sleeve."
+},
+{
+"name": "f-mercator",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A mapmaker of the 1560s, about 55 years old: a long grey-brown beard, a flat black cap, a long dark green coat with a broad brown fur collar, dark stockings, black shoes. One arm is stretched out in front of him at the height of his chest, the open hand lies on something round that is not in the picture."
+},
+{
+"name": "f-rope-a",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right. A land surveyor of the 1660s walks to the right with one long step and pulls a rope that lies over his shoulder, both hands in front of his chest hold the end of the rope: a black broad-brimmed hat, long brown hair, a brown coat, knee breeches, white stockings, black shoes."
+},
+{
+"name": "f-rider",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right. A rider of the 1660s in the pose of sitting on a horse, but there is no horse in the picture: a straight back, the thigh forward, the knee bent, the lower leg hanging straight down, both hands in front of him at the height of his belt holding a thin leather rein. A black broad-brimmed hat with a feather, long brown hair, a dark red coat, high brown leather boots."
+},
+{
+"name": "f-king",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A French king of the year 1747, about 37 years old: a white powdered wig with a black bow at the back, a sky-blue silk coat with gold embroidery, a white waistcoat, knee breeches, white stockings, black shoes with gold buckles. One arm is stretched out in front of him with the palm up, he gives an order in a friendly way."
+},
+{
+"name": "f-cassini",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A French mapmaker of the year 1747, about 33 years old: a grey powdered wig tied at the back with a black ribbon, a plain brown coat, a cream waistcoat, knee breeches, white stockings, black shoes with buckles. He holds one rolled-up paper map in both hands in front of him."
+},
+{
+"name": "f-cass-son",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A French astronomer of the year 1784, about 36 years old: his own brown hair tied at the back with a black ribbon, a dark green coat, a cream waistcoat, knee breeches, white stockings, black shoes. One hand is stretched out in front of him to receive something."
+},
+{
+"name": "f-cass-grand",
+"refs": [
+"ref/people.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. A portrait of an astronomer of the 1680s, about 55 years old, only the head and the upper body down to the belt, seen from the front, turned a little to the right: a very long curly dark brown wig, a thin moustache, white lace at the neck, a black robe. He looks proud and friendly."
+},
+{
+"name": "f-cass-father",
+"refs": [
+"ref/people.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. A portrait of an astronomer of the year 1715, about 38 years old, only the head and the upper body down to the belt, seen from the front, turned a little to the left: a long curly light grey wig, no beard, white lace at the neck, a dark red coat. He looks calm and friendly."
+},
+{
+"name": "f-surv-walk-a",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right. A land surveyor of the year 1750 walks to the right with one long step and carries one long straight wooden measuring rod on his shoulder: a black three-cornered hat, brown hair tied at the back, a dark green coat, brown knee breeches, white stockings, black shoes."
+},
+{
+"name": "f-surv-scope",
+"refs": [
+"ref/people.png"
+],
+"w": 1024,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Exact side view facing right. A land surveyor of the year 1750 stands behind a brass telescope on a wooden tripod, bends down a little and looks through it to the right: a black three-cornered hat, brown hair tied at the back, a dark green coat, brown knee breeches, white stockings, black shoes. The man at the left, the telescope at the right."
+},
+{
+"name": "f-priest",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A French village priest of the year 1750, about 60 years old, a little round: a long black robe down to the shoes, a small white collar, a broad black hat. He presses one big iron key against his chest with both hands and looks stern."
+},
+{
+"name": "f-surv-wet",
+"refs": [
+"ref/people.png"
+],
+"w": 1024,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Two land surveyors of the year 1750 stand side by side in the rain, exact side view facing right, soaking wet, with hanging shoulders and sad faces: black three-cornered hats, long dark coats, white stockings; the front one carries a folded wooden tripod under his arm."
+},
+{
+"name": "f-lady-coin",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A rich French lady of the year 1756: a wide long dusty-pink silk dress, white powdered high hair with a ribbon. She holds out one small round bag of coins in front of her with one hand and smiles."
+},
+{
+"name": "f-gent-coin",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A French merchant of the year 1756, about 50 years old: a short white wig, a plum-coloured long coat, a cream waistcoat over a round belly, knee breeches, white stockings. He holds out one big gold coin in front of him with one hand and smiles."
+},
+{
+"name": "f-kid-stand",
+"refs": [
+"ref/boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. He stands upright, seen from the front, both arms at his sides, and smiles. Whole figure from the hair to the boots, centred."
+},
+{
+"name": "f-kid-board",
+"refs": [
+"ref/boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Exact side view facing right. He stands and holds one flat white drawing board like a tray in front of his belly with both hands and looks down at it. Whole figure from the hair to the boots, centred."
+},
+{
+"name": "f-kid-walk-a",
+"refs": [
+"ref/boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Exact side view facing right. He walks to the right with one long step, one leg far in front and the other far behind, and carries one flat white drawing board under his arm. Whole figure from the hair to the boots, centred."
+},
+{
+"name": "f-kid-walk-b",
+"refs": [
+"ref/boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Exact side view facing right. He is in the middle of a step: he stands straight on one leg, the other knee is bent and its foot is lifted right beside the standing leg; he carries one flat white drawing board under his arm. Whole figure from the hair to the boots, centred."
+},
+{
+"name": "f-kid-wave",
+"refs": [
+"ref/boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Seen from the front. He stands and waves with one hand high above his head and laughs. Whole figure from the hair to the boots, centred."
+},
+{
+"name": "f-kid-shout",
+"refs": [
+"ref/boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Exact side view facing right. He stands and shouts to the right as loud as he can, the mouth wide open, both hands at the sides of his mouth like a funnel. Whole figure from the hair to the boots, centred."
+},
+{
+"name": "f-kid-finger",
+"refs": [
+"ref/boy.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Only his head, shoulders and chest, very large, seen exactly from the front, looking straight at us with both eyes wide open. He holds one index finger straight up in front of him, below his chin, the other fingers closed. He is curious."
+},
+{
+"name": "f-kid-arm",
+"refs": [
+"ref/boy.png"
+],
+"w": 1024,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Exact side view facing right. He stands and stretches one arm straight out in front of him at the height of his eyes, the index finger of that hand points straight up. He looks at his finger. Whole figure from the hair to the boots, centred."
+},
+{
+"name": "f-kid-measure",
+"refs": [
+"ref/boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Exact side view facing right. He stands and holds a yellow measuring tape against something in front of him with both hands, one hand high and one hand low, the tape straight up and down between his hands. Whole figure from the hair to the boots, centred."
+},
+{
+"name": "f-kid-look",
+"refs": [
+"ref/boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Exact side view facing right. He stands, his head lifted, and looks up at the sky with wonder, his arms at his sides. Whole figure from the hair to the boots, centred."
+},
+{
+"name": "f-kid-draw",
+"refs": [
+"ref/boy.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Exact side view facing right. He sits cross-legged on the floor, bends forward and draws with a pencil on a big white sheet of paper that lies in front of him."
+},
+{
+"name": "f-kid-school",
+"refs": [
+"ref/boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Now he is only six years old and small, with a round child's face. Exact side view facing right. He walks to the right with a blue school bag on his back. Whole figure from the hair to the shoes, centred."
+},
+{
+"name": "f-kid-two",
+"refs": [
+"ref/boy.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Now he is only one and a half years old, a toddler with a round baby face, in a yellow romper suit, barefoot. Exact side view facing right. He makes his first steps, both arms stretched out in front of him, and laughs. Whole figure, centred."
+},
+{
+"name": "f-count-1",
+"refs": [
+"ref/boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Exact side view facing right. He stands, his head lifted, and points with one stretched arm up at the sky. Whole figure from the hair to the boots, centred."
+},
+{
+"name": "f-count-2",
+"refs": [
+"ref/boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Now he is a young man of twenty-five, tall, with a short beard. Exact side view facing right. He stands, his head lifted, and points with one stretched arm up at the sky. Whole figure from the hair to the boots, centred."
+},
+{
+"name": "f-count-3",
+"refs": [
+"ref/boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Now he is a man of fifty, a little heavier, with a full beard and a little grey in his hair. Exact side view facing right. He stands, his head lifted, and points with one stretched arm up at the sky. Whole figure from the hair to the boots, centred."
+},
+{
+"name": "f-count-4",
+"refs": [
+"ref/boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Now he is an old man of seventy-five with white curly hair, a white beard, a wrinkled friendly face and a bent back. Exact side view facing right. He stands, leans on a walking stick with one hand, his head lifted, and points with the other arm up at the sky. Whole figure from the hair to the boots, centred."
+},
+{
+"name": "f-baby",
+"refs": [
+"ref/things.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One happy baby with brown skin and short dark curly hair in a yellow blanket lies in a wooden cradle on curved rockers, seen exactly from the side. Only the head, the small arms and the blanket show above the edge of the cradle."
+},
+{
+"name": "f-hand-finger",
+"refs": [
+"ref/hands.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. A child's hand with brown skin seen from behind, the back of the hand visible: the index finger points straight up to the top of the picture, the thumb and the other fingers are closed. The forearm goes straight down to the lower edge of the picture, with a yellow sleeve."
+},
+{
+"name": "f-hand-coin",
+"refs": [
+"ref/hands.png"
+],
+"w": 1216,
+"h": 832,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. The hand comes from the right edge of the picture and holds one small round silver coin upright between the tips of thumb and index finger at the far left, so that the whole flat face of the coin is visible. A dark blue sleeve with a white cuff."
+},
+{
+"name": "f-marie-stand",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A woman of the year 1952, about 32 years old: wavy dark brown hair down to the chin, a white blouse, a dark green skirt below the knees, brown shoes with low heels. Her arms hang at her sides, she looks ahead, calm and determined."
+},
+{
+"name": "f-marie-girl",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. An American girl of the year 1931, about eleven years old: dark brown hair with a side parting down to the chin, a simple light blue cotton dress, white socks, brown shoes. She holds one big unfolded paper map open with both hands in front of her and looks at it."
+},
+{
+"name": "f-father",
+"refs": [
+"ref/people.png"
+],
+"w": 1024,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. An American soil surveyor of the 1930s, about 50 years old. Exact side view facing right. He stands, bends forward and digs with a small spade in the ground in front of him: a brown felt hat, a white shirt with rolled-up sleeves, brown trousers with suspenders, high laced boots."
+},
+{
+"name": "f-father-draw",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. An American soil surveyor of the 1930s, about 50 years old, writes with a pencil in an open notebook that he holds in front of his chest: a brown felt hat, a white shirt with rolled-up sleeves, brown trousers with suspenders, high laced boots."
+},
+{
+"name": "f-heezen",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A young American scientist of the year 1952, about 28 years old: short dark hair, no beard, a white shirt with rolled-up sleeves, a dark red tie, grey trousers, black shoes. His hands are in his trouser pockets."
+},
+{
+"name": "f-dots-man",
+"refs": [
+"ref/people.png"
+],
+"w": 1216,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. A young man of the year 1952 with round glasses, short blond hair, a white shirt, a brown knitted vest and grey trousers. Exact side view facing right. He sits on a wooden stool at a big sloped wooden drawing table and makes small dots with a pen on a big white sheet of paper that lies on the table. The table with its sloped top and wooden legs is complete."
+},
+{
+"name": "f-sci-1",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. A scientist of the 1950s, about 65 years old, bald, with a white moustache, a brown suit and a bow tie. Seen exactly from the front, standing, both arms crossed in front of his chest, his head turned a little to the left, the eyebrows raised: he does not believe it."
+},
+{
+"name": "f-sci-2",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. A scientist of the 1950s, about 40 years old, tall and thin, with black glasses, short dark hair and a grey suit with a blue tie. Seen exactly from the front, standing, both arms crossed in front of his chest, his head turned a little to the left, the eyebrows raised: he does not believe it."
+},
+{
+"name": "f-sci-3",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. A scientist of the 1950s, about 55 years old, round, with a full grey beard and a dark green knitted jacket over a white shirt. Seen exactly from the front, standing, both arms crossed in front of his chest, his head turned a little to the left, the eyebrows raised: he does not believe it."
+},
+{
+"name": "f-sci-4",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. A scientist of the 1950s, about 35 years old, with neatly combed red hair and a beige suit with a brown tie. Seen exactly from the front, standing, both arms crossed in front of his chest, his head turned a little to the left, the eyebrows raised: he does not believe it."
+},
+{
+"name": "f-sci-5",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. A scientist of the 1950s, about 60 years old, with grey hair, a long face, a white lab coat over a shirt and a dark tie. Seen exactly from the front, standing, both arms crossed in front of his chest, his head turned a little to the left, the eyebrows raised: he does not believe it."
+},
+{
+"name": "f-hand-marie",
+"refs": [
+"ref/hands.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. A slim hand of a woman with light skin comes from the lower right corner and draws with a thin black pen: the tip of the pen is at the far upper left. A white blouse sleeve."
+},
+{
+"name": "f-sailor-a",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right. A sailor of the year 1952 walks to the right with one long step and carries a long canvas sack on his shoulder: a dark blue woollen cap, a dark blue short coat, grey trousers, black boots."
+},
+{
+"name": "f-diver",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right. A lean diver of the year 1959, about 49 years old, stands and rests both hands on something in front of him at the height of his belt, and looks far ahead: a red knitted woollen cap, a dark blue pullover, light trousers, canvas shoes, a long friendly face with a big nose."
+},
+{
+"name": "f-ship-1952",
+"refs": [
+"ref/things.png"
+],
+"w": 1408,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. A research ship of the year 1952, seen exactly from the side, sailing to the right: a long slim black iron hull with a white line, three tall wooden masts without sails, a small white deckhouse in the middle with a short yellow funnel, thin ropes. No water."
+},
+{
+"name": "f-ship-white",
+"refs": [
+"ref/things.png"
+],
+"w": 1408,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. A small white wooden research ship of the year 1959, seen exactly from the side, sailing to the right: a white hull, a white bridge with round windows, one short funnel, a small crane at the back. No water."
+},
+{
+"name": "f-sled",
+"refs": [
+"ref/things.png"
+],
+"w": 1216,
+"h": 832,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. A simple underwater camera sled of the year 1959, seen exactly from the side: two long curved yellow metal runners, a frame of pipes, one round metal camera housing with a glass lens at the front and two lamps on top."
+},
+{
+"name": "f-fish-yawn",
+"refs": [
+"ref/things.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One funny flat round brown fish with fins, seen from the side, swims to the left, the eyes half closed, and yawns with its mouth wide open. Very sleepy."
+},
+{
+"name": "f-bessel-boy",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A German boy of the year 1799, fourteen years old: dark brown short hair, a short dark blue jacket with buttons, grey knee breeches, white stockings, black shoes. He carries a brown leather school bag in one hand."
+},
+{
+"name": "f-bessel-scope",
+"refs": [
+"ref/people.png"
+],
+"w": 1216,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. A German astronomer of the year 1837, about 53 years old. Exact side view facing right. He sits on a low wooden stool at the lower end of a long telescope of dark wood and brass and looks into it with one eye. The long tube goes up to the upper right, on a tall wooden stand with four legs. The man: short dark hair with some grey, a black tail coat, a white scarf at the neck, grey trousers, black boots. The man at the left, the telescope at the right, both complete."
+},
+{
+"name": "f-bessel",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A German astronomer of the year 1837, about 53 years old: short dark hair with some grey, no beard, a black tail coat, a white scarf at the neck, grey trousers, black boots. His hands are behind his back, his head is lifted, he looks up at the sky."
+},
+{
+"name": "f-man-spy",
+"refs": [
+"ref/people.png"
+],
+"w": 1024,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right. A man of the year 1838 stands and looks through a long brass spyglass that he holds to his eye with both hands, straight ahead to the right: a black top hat, a brown coat, grey trousers, black boots."
+},
+{
+"name": "f-gaia",
+"refs": [
+"ref/things.png"
+],
+"w": 1216,
+"h": 832,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. A space telescope, seen from the side and a little from above: a very big flat round disc like the brim of a hat, made of dark blue solar panels and golden foil, and in the middle on top of it one short round white and golden drum. Nothing else."
+},
+{
+"name": "f-orbiter",
+"refs": [
+"ref/things.png"
+],
+"w": 1216,
+"h": 832,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. A small space probe that flies around Mars, seen from the side: a golden box-shaped body, one big round white dish antenna on top, two dark blue solar panels to the left and to the right, a long thin rod."
+},
+{
+"name": "f-cookie",
+"refs": [
+"ref/things.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single round chocolate chip cookie, seen exactly from the front like a full circle, golden brown with many dark chocolate chips."
+},
+{
+"name": "f-truck-1931",
+"refs": [
+"ref/things.png"
+],
+"w": 1216,
+"h": 832,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. An American farm truck of the year 1931, seen exactly from the side, driving to the right: dark green, a small cabin, wooden side boards, spoke wheels, round headlamps."
+},
+{
+"name": "f-observatory",
+"refs": [
+"ref/things.png"
+],
+"w": 1216,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. A small observatory of the year 1837, seen exactly from the front: a cream-coloured plastered two-storey house with a grey roof and one round tower with a dark dome in the middle, the dome has a tall narrow open slit."
+},
+{
+"name": "f-mars-walk",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right. An astronaut on Mars, a grown-up woman, walks to the right with one long step: a white space suit with orange stripes, a clear round helmet through which her calm face is visible, a small backpack. She carries one shovel over her shoulder and an open paper map in the other hand."
+},
+{
+"name": "f-hand-mars",
+"refs": [
+"ref/hands.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. A right hand with dark brown skin holds one thin straight grey stick like a pen and writes. The tip of the stick is at the far upper left and points to the upper left. The hand is in the middle, the forearm comes from the lower right corner, with a blue-grey sleeve that has one orange stripe."
+},
+{
+"name": "f-hand-mars-flat",
+"refs": [
+"ref/hands.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. A left hand with dark brown skin seen from straight above lies flat on something, the back of the hand is visible, the fingers close together and pressed down, pointing to the top of the picture. The forearm goes down to the lower edge with a blue-grey sleeve that has one orange stripe."
+},
+{
+"name": "b-attic",
+"refs": [
+"ref/room.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A room for drawing maps under the roof of a big old wooden house near New York in the year 1952: a sloped white ceiling with wooden beams, two windows with a view of green treetops, shelves full of rolled-up paper, one hanging lamp, a wooden floor. The middle of the room and the whole lower third are empty: no table, no chair."
+},
+{
+"name": "b-dock",
+"refs": [
+"ref/town.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A harbour near New York in the year 1952: along the left half in front a long wooden pier on posts, behind it a low brick warehouse; the right half is only calm grey-blue sea to the horizon under a wide pale sky with a few flat clouds. No ship."
+},
+{
+"name": "b-soil",
+"refs": [
+"ref/town.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. The wide farmland of Iowa in the 1930s: a brown ploughed field in the whole lower third, behind it a country road from left to right, green low hills, far away a white farmhouse with a red barn, a big pale blue sky."
+},
+{
+"name": "b-deep",
+"refs": [
+"ref/day.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. Deep down in the sea: at the left edge and at the right edge a high jagged black rock cliff, between them wide deep blue water that gets darker to the top, a flat light grey sandy bottom along the lower edge. No fish, no plants."
+},
+{
+"name": "b-bremen",
+"refs": [
+"ref/room.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. Inside the warehouse of a trading house in the harbour of Bremen in the year 1799: thick wooden beams, a wide open gate in the middle with a view of the quay and the masts of sailing ships, sacks and barrels along the left and the right wall, an empty wooden floor in front."
+},
+{
+"name": "b-nightroom",
+"refs": [
+"ref/room.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A plain small room under the roof at night in the year 1800: one very big open window in the right half with a view of a dark blue sky full of small stars over dark roofs and the masts of sailing ships; dark wooden walls, an empty wooden floor."
+},
+{
+"name": "b-dome",
+"refs": [
+"ref/room.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. Inside the round tower of an observatory at night in the year 1837: a dark curved wooden dome above, in the middle of it one tall wide open slit through which the dark blue sky with small stars is visible, a round brick wall below, an empty wooden floor."
+},
+{
+"name": "b-kidroom",
+"refs": [
+"ref/room.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. The bedroom of a child at night, today: one very big window in the right half with a view of a dark blue sky full of small stars over dark roofs, dark blue walls with a shelf with a globe and books at the left, an empty wooden floor."
+},
+{
+"name": "b-marsdome",
+"refs": [
+"ref/room.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. Inside a round house on Mars in the evening: one very wide curved window with a view of a red-brown desert with low hills and a small pale sun with a soft blue glow just above the horizon, green plants in pots at the left and at the right wall, warm light, an empty floor in front."
+},
+{
+"name": "b-mars",
+"refs": [
+"ref/town.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A wide plain on Mars: red-brown sand with small stones, low rocky hills far away, a pale yellow-pink sky. The whole lower third is empty red-brown sand. No spacecraft."
+},
+{
+"name": "b-hill",
+"refs": [
+"ref/day.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A bare low round hill at night under a wide dark blue sky with small stars, a few dark leafless trees at the left edge. The hill is covered with deep white snow."
+},
+{
+"name": "b-house",
+"refs": [
+"ref/town.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A cross-section of a small two-storey family house today, cut open like a dollhouse and seen exactly from the front: a red roof, one big room below and one big room above with plain cream walls, two windows, one closed wooden door at the right, wooden floors. The rooms are almost empty."
+}
+]

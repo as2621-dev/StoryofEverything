@@ -1,0 +1,53 @@
+[
+ {"part": "The clay map", "links": [
+  {"url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World", "name": "Wikipedia: the ring of sea, the triangles, the texts", "find": ["12\\.2 cm", "Babylon is marked north of center", "Seven or eight triangular sections", "descriptions for five of them have survived", "where the Sun is not seen", "copied from its old exemplar", "bitter river", "Neo-Babylonian"]}
+ ]},
+ {"part": "The shadow", "links": [
+  {"url": "https://en.wikipedia.org/wiki/Eratosthenes", "name": "Wikipedia: the well, the shadow, the word geography", "find": ["rods cast no shadows", "1/50 of a full circle", "coining the terms geography and geographer", "According to Cleomedes"]},
+  {"url": "https://mathshistory.st-andrews.ac.uk/Biographies/Eratosthenes/", "name": "University of St Andrews: the library, Beta, the lost book", "find": ["third librarian at Alexandria", "he was called Beta", "which is now lost", "depends on the length of the stadium"]},
+  {"url": "https://en.wikipedia.org/wiki/Oikoumene", "name": "Wikipedia: a quarter of the globe", "find": ["only a quarter of the globe"]}
+ ]},
+ {"part": "The orange", "links": [
+  {"url": "https://en.wikipedia.org/wiki/Gerardus_Mercator", "name": "Wikipedia: Mercator’s life", "find": ["he travelled little", "shoemaker by trade", "After seven months, Mercator was released for lack of evidence"]},
+  {"url": "https://en.wikipedia.org/wiki/Mercator_1569_world_map", "name": "Wikipedia: the map of 1569", "find": ["202×124 cm", "properly adapted for use in navigation", "progressively increased the degrees of latitude", "published at Duisburg in the year of Grace 1569", "inset map of the north polar regions"]},
+  {"url": "https://en.wikipedia.org/wiki/Mercator_projection", "name": "Wikipedia: Greenland and Africa", "find": ["Africa's area is 14 times as large", "rhumb lines as straight lines"]},
+  {"url": "https://en.wikipedia.org/wiki/Web_Mercator_projection", "name": "Wikipedia: the map on your phone", "find": ["virtually all major online map providers"]},
+  {"url": "https://en.wikipedia.org/wiki/Rupes_Nigra", "name": "Wikipedia: the four islands and the black rock", "find": ["surrounded by four large islands", "phantom island"]},
+  {"url": "https://en.wikipedia.org/wiki/Edward_Wright_(mathematician)", "name": "Wikipedia: explained in 1599", "find": ["for the first time explained the mathematical basis"]},
+  {"url": "https://en.wikipedia.org/wiki/Theorema_Egregium", "name": "Wikipedia: no flat map can be perfect", "find": ["no planar \\(flat\\) map of Earth can be perfect"]},
+  {"url": "https://en.wikipedia.org/wiki/List_of_circumnavigations", "name": "Wikipedia: around the Earth, 1519 to 1522", "find": ["These men were the first to circumnavigate the globe"]}
+ ]},
+ {"part": "The triangle", "links": [
+  {"url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cassini_de_Thury/", "name": "University of St Andrews: triangles, 20 years, the money", "find": ["just one side of one triangle", "it would take 20 years", "withdrew his financial support"]},
+  {"url": "https://fr.wikipedia.org/wiki/Carte_de_Cassini", "name": "Wikipedia in French: the king in July 1747", "find": ["7 juillet 1747", "je vous en charge", "ne verra jamais l'achèvement"]},
+  {"url": "https://en.wikipedia.org/wiki/Cassini_map", "name": "Wikipedia: more than sixty years, and it still fits", "find": ["more than six decades", "superimposing satellite photos"]},
+  {"url": "https://en.wikipedia.org/wiki/History_of_longitude", "name": "Wikipedia: France gets smaller", "find": ["substantially smaller than previously thought", "Louis XIV commented"]}
+ ]},
+ {"part": "The echo", "links": [
+  {"url": "https://www.whoi.edu/news-insights/content/marie-tharp/", "name": "Marie Tharp tells it herself", "find": ["soil surveyor", "constantly on the move", "a flat, unchanging plain", "pick up the echo", "went to work in 1952", "V-shaped indentation", "It cannot be", "girl talk", "tens of thousands of earthquakes by hand", "lined up within the valley", "Cousteau at first didn't believe", "aboard a Navy vessel Kane"]},
+  {"url": "https://en.wikipedia.org/wiki/Marie_Tharp", "name": "Wikipedia: not allowed to work on ships", "find": ["women were barred from working on ships"]},
+  {"url": "https://www.usgs.gov/faqs/how-fast-do-tectonic-plates-move", "name": "US Geological Survey: as fast as fingernails", "find": ["fingernails grow"]},
+  {"url": "https://www.usgs.gov/special-topics/water-science-school/science/how-much-water-there-earth", "name": "US Geological Survey: 71 percent water", "find": ["71 percent of the Earth's surface"]}
+ ]},
+ {"part": "The blink", "links": [
+  {"url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/", "name": "University of St Andrews: Bessel", "find": ["announcing his result in 1838"]},
+  {"url": "https://en.wikipedia.org/wiki/61_Cygni", "name": "Wikipedia: his star", "find": ["about 10\\.4 light-years", "about 11\\.4 light-years"]},
+  {"url": "https://en.wikipedia.org/wiki/Stellar_parallax", "name": "Wikipedia: three men, almost the same time", "find": ["Thomas Henderson"]},
+  {"url": "https://en.wikipedia.org/wiki/Minute_and_second_of_arc", "name": "Wikipedia: the coin", "find": ["dime coin"]},
+  {"url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Parallax", "name": "European Space Agency: the finger", "find": ["Your finger appears to move"]},
+  {"url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Gaia_factsheet", "name": "European Space Agency: Gaia", "find": ["19 December 2013", "about 1 percent of the stars", "more than 99\\.9% have never had", "merged with another large galaxy", "15 January 2025"]},
+  {"url": "https://www.dlr.de/en/latest/news/2026/gaia-space-telescope-produces-largest-star-catalogue-to-date", "name": "German space center: the new map, 2 December 2026", "find": ["published on 2 December 2026", "approximately two billion stars", "just a few centimetres on the Moon", "first 66 months of the mission"]}
+ ]},
+ {"part": "What comes next", "links": [
+  {"url": "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html", "name": "NASA: no picture of the galaxy from outside", "find": ["we don't have an image of the Milky Way as a whole"]},
+  {"url": "https://www.nasa.gov/missions/mars-reconnaissance-orbiter/nasas-treasure-map-for-water-ice-on-mars/", "name": "NASA: ice on Mars and a shovel", "find": ["You could use a shovel", "providing a map of water ice"]},
+  {"url": "https://noirlab.edu/public/news/noirlab2610/", "name": "NOIRLab: the largest map, April 2026", "find": ["more than 47 million galaxies and quasars", "largest high-resolution 3D map", "Earth is at the center of the wedges"]}
+ ]},
+ {"part": "The spare chapters", "links": [
+  {"url": "https://en.wikipedia.org/wiki/Marshall_Islands_stick_chart", "name": "Wikipedia: the sticks", "find": ["studied and memorized prior to a voyage", "lying prone in the canoe"]},
+  {"url": "https://en.wikipedia.org/wiki/Harry_Beck", "name": "Wikipedia: Harry Beck", "find": ["after being laid off", "initially rejected", "immediately popular"]},
+  {"url": "https://en.wikipedia.org/wiki/Sandy_Island,_New_Caledonia", "name": "Wikipedia: Sandy Island", "find": ["late 19th century", "R/V Southern Surveyor"]},
+  {"url": "https://science.nasa.gov/mission/voyager/golden-record-cover/", "name": "NASA: the map on Voyager", "find": ["location of the solar system with respect to 14 pulsars"]},
+  {"url": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/", "name": "NASA: one light-day away", "find": ["one light-day"]}
+ ]}
+]

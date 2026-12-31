@@ -1,0 +1,15 @@
+// p2: the ring of sea turns into the round map of the stars, same place, same size. A child on a roof counts them and grows old. Then only the stars
+const sc = COLD.open(PART, { theme: "navy" }), G = sc.world(-1, B + 1), w = S("g", null, G), H = W(2, "in december 2026"), IN = H + 0.35, DOT = W(2, "the dots on it"), TWO = WE(2, "two billion of them"), CNT = W(2, "count one"), MORE = W(2, "more than sixty years"), NOB = W(2, "and nobody"), R = 448;
+sc.date(H, "DECEMBER 2026"); const sky = S("g", null, w); GPS.sky(sky, "space"); const bg = SPACE.bigStars(sky, "m2", 60, [-60, -60, 1980, 1140]), cw = S("g", null, w); M.table(cw); const cl = M.clay(cw), mp = M.starmap(w, R, { n: 2600 }), ring = S("circle", { cx: 960, cy: 540, r: R, fill: "none", stroke: "#F0D9B0", "stroke-width": 20 }, w);
+// the roof and the one who counts
+const rf = S("g", null, G), roof = S("path", { d: "M-60,1140 V1010 L300,840 L660,1010 V1140 Z", fill: "#0A0F1E" }, rf); S("path", { d: "M-60,1003 L300,833 L660,1003", fill: "none", stroke: "#26304E", "stroke-width": 12, "stroke-linejoin": "round" }, rf); S("path", { d: "M452,900 V800 H512 V930 Z", fill: "#0A0F1E" }, rf);
+const AGE = [["count-1", 210], ["count-2", 290], ["count-3", 310], ["count-4", 292]].map(([n, h]) => M.who(rf, n, { h, w: h * 0.6, ax: 0.5, ay: 1 })), yr = COLD.panel(G, { size: 104, w: 330, sub: "YEARS" }), many = V4.tag(G, "ABOUT 2,000,000,000 STARS", { size: 46 }), mk = GPS.star(G, 17);
+const r = Kit.rng("m-count"), SP = [...Array(400)].map(() => { const a = r() * 6.283, q = Math.sqrt(r()) * 0.86 * R; return [960 + q * Math.cos(a), 520 + q * Math.sin(a) * 0.8]; });
+sc.on((t) => {
+  const zi = seg(t, A, IN, E.io2), s = 0.82 * Math.pow(R / (M.RING * 0.82), zi); cl.at(960, 575).all(t, 0); cw.setAttribute("transform", `translate(960,${f2(mix(575, 540, zi))}) scale(${s.toFixed(4)}) translate(-960,-575)`);
+  const x = seg(t, IN - 0.12, IN + 0.5, E.io2); V4.op(cw, 1 - x); V4.op(sky, t > IN - 0.2 ? 1 : 0); bg(t); ring.setAttribute("stroke-width", f2(mix(30, 8, x))); V4.op(ring, seg(t, IN - 0.3, IN) * (1 - seg(t, IN + 0.5, IN + 0.8)));
+  const dn = seg(t, CNT - 0.2, CNT + 0.7, E.io2) * (1 - seg(t, NOB - 0.1, NOB + 0.9, E.io2)), z = 1 + 0.05 * seg(t, NOB, B, E.sine); mp.at(960, 540, { s: z, o: x }).paint(t, 0.5 * seg(t, IN + 0.1, W(2, "galaxy") + 0.9, E.sine) + 0.5 * seg(t, DOT, TWO, E.sine)); const l = V4.land(t, W(2, "two billion"), 0.4), fo = 1 - seg(t, CNT - 0.5, CNT - 0.1); many.at(960, 960, { s: l.s, o: l.o * fo });
+  rf.setAttribute("transform", `translate(0,${f2(mix(420, 0, dn))})`); V4.op(rf, dn > 0 ? 1 : 0); const yrs = clamp((t - CNT - 0.2) / (MORE + 0.9 - CNT - 0.2), 0, 1), u = yrs * 3.999, k = Math.min(3, Math.floor(u)); AGE.forEach((a, i) => { a.at(300, 852, { o: i === k ? 1 : 0, s: 1 }); });
+  const y = seg(t, CNT + 0.3, CNT + 0.8) * dn; yr.set(String(Math.round(1 + 62 * yrs))); V4.op(yr.g, y); yr.at(1650, 850, { s: 1, o: y }); const n = Math.floor((t - CNT) * 7), q = SP[((n % 400) + 400) % 400], ph = ((t - CNT) * 7) % 1; mk.at(q[0], q[1], { s: 1.2 - 0.5 * ph, o: dn > 0.6 && t < MORE + 0.9 ? 1 - 0.7 * ph : 0, t });
+});
+sc.done();

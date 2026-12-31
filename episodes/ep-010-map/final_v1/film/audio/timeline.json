@@ -1,0 +1,466 @@
+[
+ {
+  "index": 0,
+  "section": "0a",
+  "text": "About twenty-six hundred years ago, in what is now Iraq, somebody took a piece of wet clay that fit in one hand, and pressed the whole world into it.",
+  "start": 0.0,
+  "end": 11.26,
+  "wpm": 155
+ },
+ {
+  "index": 1,
+  "section": "0a",
+  "text": "A river. The great city of Babylon, near the middle. Around it all, a ring of salt sea. And outside the ring, a few triangles: lands that people knew only from stories. Next to one of them it says: \"where the sun is not seen.\" And there the map ends.",
+  "start": 12.05,
+  "end": 33.09,
+  "wpm": 134
+ },
+ {
+  "index": 2,
+  "section": "0a",
+  "text": "In December 2026, a new map of our galaxy came out. The dots on it are stars, about two billion of them. Count one every second, day and night, and you will need more than sixty years. And nobody has ever been to a single one.",
+  "start": 34.42,
+  "end": 52.97,
+  "wpm": 147
+ },
+ {
+  "index": 3,
+  "section": "0a",
+  "text": "How did we get from the clay to this? And how do you draw a map of a place where nobody can go?",
+  "start": 54.81,
+  "end": 62.66,
+  "wpm": 173
+ },
+ {
+  "index": 4,
+  "section": "0b",
+  "text": "Ever since, maps have had triangles like these, places where nobody could go. But five times, somebody found a way to measure one of them from far away. So let's fill the triangles, one by one.",
+  "start": 67.62,
+  "end": 82.38,
+  "wpm": 143
+ },
+ {
+  "index": 5,
+  "section": "0b",
+  "text": "The story has five chapters. The shadow. The orange. The triangle. The echo. And the blink.",
+  "start": 83.2,
+  "end": 93.21,
+  "wpm": 92
+ },
+ {
+  "index": 6,
+  "section": "1a",
+  "text": "Chapter one, the shadow.",
+  "start": 96.1,
+  "end": 98.14,
+  "wpm": 105
+ },
+ {
+  "index": 7,
+  "section": "1a",
+  "text": "About twenty-two hundred years ago, Eratosthenes ran the great library of Alexandria, in Egypt. He wanted to draw a map of the whole world. He knew that it was round. But how big was it? You could not just walk around it and count your steps, because most of the way is water.",
+  "start": 99.8,
+  "end": 118.75,
+  "wpm": 167
+ },
+ {
+  "index": 8,
+  "section": "1a",
+  "text": "Then he heard about a town far in the south, called Syene. At noon on the longest day of the year, people said, the sun shone right down to the bottom of a deep well there. A stick in the ground had no shadow at all.",
+  "start": 119.61,
+  "end": 133.81,
+  "wpm": 194
+ },
+ {
+  "index": 9,
+  "section": "1a",
+  "text": "In Alexandria, on the same day at noon, a stick did have a shadow. A short one. Why?",
+  "start": 134.63,
+  "end": 141.03,
+  "wpm": 166
+ },
+ {
+  "index": 10,
+  "section": "1b",
+  "text": "Push two toothpicks into an orange, a little apart. Hold it in the sun, so that one of them points straight at the sun. That one has no shadow. The other one does. It leans away, because the orange is round. If you moved it all the way around the orange, it would make one full turn.",
+  "start": 142.51,
+  "end": 161.86,
+  "wpm": 175
+ },
+ {
+  "index": 11,
+  "section": "1b",
+  "text": "It is the same on the Earth. The longer the shadow, the more a stick leans away from the sun. He measured his shadow, and worked out that his stick leaned by one fiftieth of a full turn. So the road between the two towns was about one fiftieth of the way around, like one slice of a pie cut into fifty.",
+  "start": 162.68,
+  "end": 185.88,
+  "wpm": 156
+ },
+ {
+  "index": 12,
+  "section": "1b",
+  "text": "And how long is that slice? The road had been measured already, probably by men who counted their steps. It was about five hundred miles, three weeks on foot. Fifty times that is twenty-five thousand miles, almost three years on foot. And he was about right.",
+  "start": 186.62,
+  "end": 205.61,
+  "wpm": 139
+ },
+ {
+  "index": 13,
+  "section": "1b",
+  "text": "He had measured the whole Earth with a stick and a shadow. That filled the first triangle.",
+  "start": 206.16,
+  "end": 212.27,
+  "wpm": 156
+ },
+ {
+  "index": 14,
+  "section": "1b",
+  "text": "And now he could see how much was missing. People around him knew only a small part of that ball. To fill the rest of the map, somebody had to sail there, with a map that lies flat on a table. So how do you make a ball flat?",
+  "start": 212.93,
+  "end": 227.78,
+  "wpm": 191
+ },
+ {
+  "index": 15,
+  "section": "2a",
+  "text": "Chapter two, the orange.",
+  "start": 230.65,
+  "end": 233.0,
+  "wpm": 102
+ },
+ {
+  "index": 16,
+  "section": "2a",
+  "text": "Eighteen hundred years later, captains crossed the oceans with flat maps. Say one of them draws a straight line to a port on the other side. He sails in that direction for weeks. At last, he sees land. But there is no port. He did everything right. The map was wrong. Why?",
+  "start": 233.87,
+  "end": 254.37,
+  "wpm": 148
+ },
+ {
+  "index": 17,
+  "section": "2a",
+  "text": "Peel the orange, and press the peel flat on the table. It tears. You can close the gaps only by stretching the peel. It is the same with the Earth. Every flat map of the world is wrong somewhere.",
+  "start": 255.25,
+  "end": 269.29,
+  "wpm": 171
+ },
+ {
+  "index": 18,
+  "section": "2b",
+  "text": "Gerard Mercator, a shoemaker's son, made maps and globes in Duisburg, in Germany. He wanted to make a map that would bring that captain to his port. It had to be wrong somewhere, so he chose where. The sizes could be wrong, but not the directions.",
+  "start": 270.56,
+  "end": 286.7,
+  "wpm": 168
+ },
+ {
+  "index": 19,
+  "section": "2b",
+  "text": "The gaps in the peel close when you stretch it sideways, most of all near the top and the bottom. But that turns the captain's line the wrong way. Stretch the map up by just as much, and the line points the right way again. Only the land gets too big. That is what Mercator did.",
+  "start": 287.5,
+  "end": 304.5,
+  "wpm": 194
+ },
+ {
+  "index": 20,
+  "section": "2b",
+  "text": "In 1569, his map was ready. Draw the captain's line on this one, follow the compass, and there is the port. That was the second triangle. But up near the top, Greenland looks as big as Africa. Slide it down to Africa, and it shrinks.",
+  "start": 304.88,
+  "end": 322.13,
+  "wpm": 151
+ },
+ {
+  "index": 21,
+  "section": "2b",
+  "text": "Africa is fourteen times bigger. And many maps on your phone are still made this way.",
+  "start": 323.9,
+  "end": 330.19,
+  "wpm": 145
+ },
+ {
+  "index": 22,
+  "section": "2b",
+  "text": "But the top of the world was a guess. Nobody had ever been to the North Pole, so he drew it from old stories, with four big islands. They look as real as everything else on the map. None of them exist.",
+  "start": 330.6,
+  "end": 344.26,
+  "wpm": 182
+ },
+ {
+  "index": 23,
+  "section": "2b",
+  "text": "What else on the maps was only a guess? To find out, you have to measure. But how do you measure a whole country?",
+  "start": 345.1,
+  "end": 353.87,
+  "wpm": 160
+ },
+ {
+  "index": 24,
+  "section": "3a",
+  "text": "Chapter three, the triangle.",
+  "start": 356.33,
+  "end": 358.33,
+  "wpm": 120
+ },
+ {
+  "index": 25,
+  "section": "3a",
+  "text": "A hundred years later, people in France still counted the way to the next town in days on a horse.",
+  "start": 359.94,
+  "end": 366.03,
+  "wpm": 197
+ },
+ {
+  "index": 26,
+  "section": "3a",
+  "text": "In 1747, the king was away with his army when a mapmaker named Cassini showed him a map of the land around them. Cassini's father and grandfather had measured parts of France before him. Now the king wanted a map like that of his whole kingdom. \"I put you in charge of it,\" he said.",
+  "start": 366.61,
+  "end": 385.45,
+  "wpm": 175
+ },
+ {
+  "index": 27,
+  "section": "3b",
+  "text": "You cannot lay a ruler over mountains, forests and rivers. But measure one straight line, and you can work out the rest.",
+  "start": 386.83,
+  "end": 395.04,
+  "wpm": 161
+ },
+ {
+  "index": 28,
+  "section": "3b",
+  "text": "Draw a small copy of that line on paper. Stand at one end of the real line, and lay the paper so that both lines point the same way. Then draw a line straight toward a church tower far away. Walk to the other end, and do the same from there. Where the two new lines cross, there is the tower. Measure it on the paper, and you can work out how far away it really is. Nobody had to walk to it.",
+  "start": 395.76,
+  "end": 421.95,
+  "wpm": 191
+ },
+ {
+  "index": 29,
+  "section": "3b",
+  "text": "The line and the tower make a triangle. Now you know how long its sides are, and each side can start the next triangle. Cassini's men went on like that, from tower to tower, across the whole country.",
+  "start": 422.68,
+  "end": 435.44,
+  "wpm": 179
+ },
+ {
+  "index": 30,
+  "section": "3b",
+  "text": "He promised the king the map in about twenty years. But some priests would not let his men up the church tower. Then the king stopped paying, and Cassini had to find other people who would. When he died, his son went on. It took more than sixty years. But lay the map on top of a photo from space today, and its roads still fit very well.",
+  "start": 436.12,
+  "end": 458.69,
+  "wpm": 184
+ },
+ {
+  "index": 31,
+  "section": "3b",
+  "text": "A whole country was on paper, and three triangles were full. But at the beach, the map ended. Out in the water, there was no church tower. So how do you measure the bottom of the sea?",
+  "start": 459.14,
+  "end": 473.26,
+  "wpm": 157
+ },
+ {
+  "index": 32,
+  "section": "4a",
+  "text": "Chapter four, the echo.",
+  "start": 476.12,
+  "end": 477.94,
+  "wpm": 132
+ },
+ {
+  "index": 33,
+  "section": "4a",
+  "text": "In 1952, near New York, Marie Tharp sat at a desk and began to draw the bottom of the sea. On maps, the sea was just blue. Many scientists thought that the ground below it was flat and boring.",
+  "start": 479.63,
+  "end": 493.27,
+  "wpm": 170
+ },
+ {
+  "index": 34,
+  "section": "4a",
+  "text": "Her father had made maps of the soil for farmers. \"I guess I had map-making in my blood,\" she wrote later. But women were not allowed to work on the ship. So the ship sailed without her, and brought her its echoes.",
+  "start": 493.3,
+  "end": 508.43,
+  "wpm": 161
+ },
+ {
+  "index": 35,
+  "section": "4a",
+  "text": "Shout at a wall far away, and wait. The longer the echo takes, the farther away the wall is. The ship sent a loud ping down into the water. The longer the echo took, the lower a needle burned its mark on a strip of paper. Ping after ping, the marks became a line, with mountains and valleys that nobody had ever seen.",
+  "start": 509.28,
+  "end": 531.88,
+  "wpm": 164
+ },
+ {
+  "index": 36,
+  "section": "4b",
+  "text": "Marie drew six of those lines across the Atlantic. In the middle, there were always mountains. People knew about those. But in the middle of the mountains, she found the same deep valley every time.",
+  "start": 533.33,
+  "end": 545.48,
+  "wpm": 170
+ },
+ {
+  "index": 37,
+  "section": "4b",
+  "text": "Her partner groaned. \"It cannot be,\" he said. \"It looks too much like continental drift.\" The valley looked like a crack, as if the bottom of the sea were coming apart and the continents on both sides were moving. Almost every scientist around them thought that was impossible. He called it \"girl talk,\" Marie wrote many years later.",
+  "start": 546.28,
+  "end": 568.13,
+  "wpm": 158
+ },
+ {
+  "index": 38,
+  "section": "4b",
+  "text": "Was she right? At the next table, a man was marking earthquakes on a map of the same size, tens of thousands of them, by hand. So they laid one map on top of the other, and switched on a light below.",
+  "start": 568.99,
+  "end": 582.11,
+  "wpm": 190
+ },
+ {
+  "index": 39,
+  "section": "4b",
+  "text": "The earthquakes ran right down Marie's valley. The ground was shaking right where it came apart. It took her partner eight months, and then he believed her too.",
+  "start": 584.51,
+  "end": 594.12,
+  "wpm": 174
+ },
+ {
+  "index": 40,
+  "section": "4c",
+  "text": "But a famous diver did not. He towed a camera behind his ship, close to the bottom, to see for himself. And there it was, right where Marie had drawn it: big black cliffs in blue water. The continents do move, about as fast as your fingernails grow.",
+  "start": 595.61,
+  "end": 614.59,
+  "wpm": 150
+ },
+ {
+  "index": 41,
+  "section": "4c",
+  "text": "Marie went on and drew all the oceans. The mountains in the middle run all the way around the world. \"You can't find anything bigger than that,\" she wrote, \"at least on this planet.\"",
+  "start": 615.47,
+  "end": 628.46,
+  "wpm": 157
+ },
+ {
+  "index": 42,
+  "section": "4c",
+  "text": "Now the bottom of the sea was on the map, too. One triangle is left, and it is not on this planet. From a star, no echo comes back. So how do you measure how far away it is?",
+  "start": 629.16,
+  "end": 642.88,
+  "wpm": 169
+ },
+ {
+  "index": 43,
+  "section": "5a",
+  "text": "Chapter five, the blink.",
+  "start": 645.72,
+  "end": 647.79,
+  "wpm": 116
+ },
+ {
+  "index": 44,
+  "section": "5a",
+  "text": "For the stars, we have to go back to 1837. Friedrich Bessel had left school at fourteen. He wanted to go to sea, so he taught himself how sailors find their way by the stars. And he stayed with the stars. Now he wanted to know how far away one of them was.",
+  "start": 649.35,
+  "end": 667.64,
+  "wpm": 173
+ },
+ {
+  "index": 45,
+  "section": "5a",
+  "text": "Hold up a finger and close one eye. Now the other eye. The finger jumps. The farther away it is, the less it jumps. Your two eyes and your finger make a triangle, just like Cassini's line and the tower.",
+  "start": 668.21,
+  "end": 683.61,
+  "wpm": 162
+ },
+ {
+  "index": 46,
+  "section": "5a",
+  "text": "For a star, your eyes are much too close together. But in half a year, the Earth carries you to the other side of the Sun. Look at the star now, and look again then. It is as if you had one eye on each side of the Sun.",
+  "start": 684.35,
+  "end": 699.9,
+  "wpm": 190
+ },
+ {
+  "index": 47,
+  "section": "5a",
+  "text": "Next to Bessel's star were two faint ones, so far away that they hardly moved at all. If his star jumped, the gap would change. For more than a year, he measured that gap, usually sixteen times a night.",
+  "start": 700.69,
+  "end": 714.4,
+  "wpm": 171
+ },
+ {
+  "index": 48,
+  "section": "5a",
+  "text": "And the star jumped. The jump was tiny, like a small coin almost four miles away. But now he had his triangle. The star was so far away that its light takes more than ten years to get here. If you are eleven, the light that gets here tonight set out around the time you were born.",
+  "start": 715.72,
+  "end": 734.78,
+  "wpm": 179
+ },
+ {
+  "index": 49,
+  "section": "5b",
+  "text": "That was one star. By 1900, people had measured about sixty. At that speed, two billion stars would take two billion years.",
+  "start": 736.2,
+  "end": 745.45,
+  "wpm": 143
+ },
+ {
+  "index": 50,
+  "section": "5b",
+  "text": "So in December 2013, a telescope named Gaia flew into space. It did what Bessel had done, again and again, all around the sky. It looked so closely that it could have measured a cookie on the Moon.",
+  "start": 745.91,
+  "end": 760.1,
+  "wpm": 161
+ },
+ {
+  "index": 51,
+  "section": "5b",
+  "text": "In December 2026, the new map came out. And this map is not flat. Because we now know how far away so many of the stars are, we can fly right through it.",
+  "start": 760.98,
+  "end": 773.27,
+  "wpm": 158
+ },
+ {
+  "index": 52,
+  "section": "5b",
+  "text": "That is the map from the beginning. Now all five triangles are full. But most of our galaxy is still missing.",
+  "start": 777.15,
+  "end": 786.28,
+  "wpm": 138
+ },
+ {
+  "index": 53,
+  "section": "6a",
+  "text": "Two billion stars are only about one percent of our galaxy. And nobody has ever seen the whole galaxy from the outside, not even with a camera. So who drew the map? People who have never left it. They measured star after star from the inside, and worked out the shape. It is like drawing the outside of your house without ever going out of the door.",
+  "start": 789.16,
+  "end": 812.03,
+  "wpm": 172
+ },
+ {
+  "index": 54,
+  "section": "6b",
+  "text": "But one map goes much farther. It has more than forty-seven million dots, and every dot stands for a whole galaxy. Ours is in the middle, but only because we look out from here, like the person with the clay. Babylon near the middle. Around it, the sea. And beyond that, the lands they knew only from stories.",
+  "start": 813.51,
+  "end": 836.99,
+  "wpm": 148
+ },
+ {
+  "index": 55,
+  "section": "6c",
+  "text": "The next map is for people who are not there yet. On Mars, they will need water, so NASA is mapping the ice under the ground. In some places, you could dig it up with a shovel.",
+  "start": 838.88,
+  "end": 850.0,
+  "wpm": 200
+ },
+ {
+  "index": 56,
+  "section": "6c",
+  "text": "And one day, somebody on Mars will draw a map too. Their own town will be near the middle. And at the edge, there will be a triangle with nothing in it yet.",
+  "start": 850.79,
+  "end": 861.69,
+  "wpm": 180
+ },
+ {
+  "index": 57,
+  "section": "6d",
+  "text": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more.",
+  "start": 863.16,
+  "end": 871.14,
+  "wpm": 152
+ }
+]

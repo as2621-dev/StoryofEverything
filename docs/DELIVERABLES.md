@@ -6,6 +6,7 @@ ep-003 has its own list: [`episodes/ep-003-guano/DELIVERABLES.md`](../episodes/e
 ep-006 too: [`episodes/ep-006-gps/DELIVERABLES.md`](../episodes/ep-006-gps/DELIVERABLES.md).
 ep-007 too: [`episodes/ep-007-freezer/DELIVERABLES.md`](../episodes/ep-007-freezer/DELIVERABLES.md).
 ep-008 too: [`episodes/ep-008-helicopter/DELIVERABLES.md`](../episodes/ep-008-helicopter/DELIVERABLES.md).
+ep-010 too: [`episodes/ep-010-map/DELIVERABLES.md`](../episodes/ep-010-map/DELIVERABLES.md).
 ep-002 is listed here until it is next worked on, then it gets its own file.
 
 **The channel's own music (2026-12-23):** eight original pieces plus a listening page, draft 0.1, waiting for the owner's approval. Rules and use: [`score/README.md`](../score/README.md).

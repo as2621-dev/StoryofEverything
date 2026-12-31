@@ -1,0 +1,453 @@
+[
+{
+"name": "f-scribe",
+"refs": [
+"ref/people.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One man of ancient Babylon 2,600 years ago sits cross-legged on the ground. Exact side view facing right. Short curly black beard, curly black hair with a narrow red band, light brown skin, a long cream robe with a red-brown edge. On the open palm of one hand, in front of his chest, he holds one thick flat light brown clay tablet, as big as a loaf of bread, with small marks pressed into it. In the other hand he holds a short thin reed like a pen, its tip touches the clay tablet. He looks down at the clay tablet.",
+"n": 3
+},
+{
+"name": "f-donkey",
+"refs": [
+"ref/things.png"
+],
+"w": 1216,
+"h": 1024,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single grey donkey walks to the right, seen exactly from the side, with one big woven basket on its back and a rope halter. No person.",
+"n": 2
+},
+{
+"name": "f-guide-a",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right. One traveller of ancient Egypt walks to the right with one long step: brown skin, short black hair, a white linen kilt, a light sand-coloured shawl over one shoulder, sandals. One arm hangs down behind him, its hand holds the end of a rope.",
+"n": 2
+},
+{
+"name": "f-hand-hold",
+"refs": [
+"ref/hands.png"
+],
+"w": 1216,
+"h": 832,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. One single open human hand lies flat with the palm up, seen exactly from the side, the fingers stretched out to the left and curved up a little at their tips, like a shallow bowl. The hand is completely empty. The forearm comes horizontally from the right edge of the picture, with a rolled-up blue shirt sleeve.",
+"n": 3
+},
+{
+"name": "f-hand-pick",
+"refs": [
+"ref/hands.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. Only one hand. It comes from the upper right corner and reaches down to the lower left: the tips of thumb and index finger touch each other at the far lower left as if they pick up a very small thing, the other fingers are curled in. Rolled-up blue shirt sleeve in the upper right corner. No second hand.",
+"n": 3
+},
+{
+"name": "f-rider",
+"refs": [
+"ref/people.png"
+],
+"w": 1024,
+"h": 1216,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Exact side view facing right. A rider of the 1660s sits in the saddle pose on a plain bright green box that has exactly the same green colour as the background: a straight back, the thigh goes forward, the knee is bent, the lower leg hangs straight down, both hands in front of his belt hold a thin leather rein. A black broad-brimmed hat with a feather, long brown hair, a dark red coat, high brown leather boots. No horse, no chair.",
+"n": 3
+},
+{
+"name": "f-kid-face",
+"refs": [
+"ref/boy.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 107,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Only his head, neck and shoulders, very large, so that the head fills half of the height of the picture, seen exactly from the front, perfectly symmetrical, looking straight at us with both brown eyes open, normal-sized eyes, a calm curious face with a closed mouth. No hands in the picture.",
+"n": 3
+},
+{
+"name": "f-kid-arm",
+"refs": [
+"ref/boy.png"
+],
+"w": 1024,
+"h": 1216,
+"seed": 107,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Exact side view facing right. He stands and stretches one arm straight out in front of him, horizontally, at the height of his eyes; the hand at its end is a fist with only the index finger pointing straight up to the sky. He looks at this finger. Whole figure from the hair to the boots, centred.",
+"n": 3
+},
+{
+"name": "f-kid-scope",
+"refs": [
+"ref/boy.png"
+],
+"w": 1216,
+"h": 1216,
+"seed": 107,
+"prompt": "The same boy as in the reference picture, about eleven years old: the same face, short dark curly hair, brown skin, yellow hooded jacket, blue jeans and brown boots, the same flat paper-cutout illustration style with flat warm colours and soft simple shading. On a plain even bright green background with empty space on all sides. No ground, no shadow, no text, he holds no lantern. Exact side view facing right. He stands behind a small telescope on a wooden tripod and looks with one eye into its lower end; the tube points up to the upper right. Whole figure from the hair to the boots, the telescope complete.",
+"n": 3
+},
+{
+"name": "f-baby",
+"refs": [
+"ref/things.png"
+],
+"w": 1216,
+"h": 1024,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One wooden baby cradle on curved rockers, seen exactly from the side. Inside lies only one single baby with brown skin and short dark curly hair, asleep, under one yellow blanket: one head at the left end, the rest is blanket.",
+"n": 3
+},
+{
+"name": "f-hand-finger",
+"refs": [
+"ref/hands.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. A child's hand with brown skin shows the number one: the index finger points straight up to the top of the picture, the thumb lies across the three other fingers, which are folded down into the palm. The palm side is visible. The forearm goes straight down to the lower edge of the picture, with a yellow sleeve.",
+"n": 3
+},
+{
+"name": "f-dots-man",
+"refs": [
+"ref/people.png"
+],
+"w": 1216,
+"h": 1024,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single young man of the year 1952, alone, with round glasses, short blond hair, a white shirt, a brown knitted vest and grey trousers. Exact side view facing right. He sits at the left on a wooden stool in front of a big sloped wooden drawing table that stands at the right, and makes small red dots with a pen on a big white sheet of paper on the table. Nobody else is in the picture, nobody sits at the right side of the table.",
+"n": 3
+},
+{
+"name": "f-fish-yawn",
+"refs": [
+"ref/things.png"
+],
+"w": 1024,
+"h": 832,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One round brown deep-sea fish, seen exactly from the side, facing left, yawns with its mouth wide open. One closed sleepy eye. Small fins, a small tail.",
+"n": 3
+},
+{
+"name": "f-bessel-boy",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A German schoolboy of the year 1798, about fourteen years old: a dark blue tailcoat with brass buttons, a cream waistcoat, a white cloth tied at the neck, light grey knee breeches, white stockings, black shoes with buckles, brown hair tied at the back with a black ribbon. A brown leather satchel hangs on a long strap over his shoulder.",
+"n": 2
+},
+{
+"name": "f-bessel-scope",
+"refs": [
+"ref/people.png"
+],
+"w": 1216,
+"h": 1216,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. A German astronomer of the year 1837, about 53 years old. Exact side view facing right. He sits on a low wooden stool, his head bent back, and his eye is directly at the lower end of a long telescope of dark wood and brass, so close that his face touches it. The long tube goes from his eye up to the upper right corner; it is held in its middle by a tall wooden stand with three legs. The man: short dark hair with some grey, a black tail coat, a white scarf at the neck, grey trousers, black boots.",
+"n": 3
+},
+{
+"name": "f-truck-1931",
+"refs": [
+"ref/things.png"
+],
+"w": 1216,
+"h": 832,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. An empty American farm truck of the year 1931, seen exactly from the side, facing right: dark green, a small cabin, an empty loading area with wooden side boards, spoke wheels, round headlamps. No people at all, nobody in the cabin, nobody at the back.",
+"n": 2
+},
+{
+"name": "f-observatory",
+"refs": [
+"ref/things.png"
+],
+"w": 1216,
+"h": 1024,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. A small observatory of the year 1837, seen exactly from the front, deserted, nobody there: a cream-coloured plastered two-storey house with a grey roof and one round tower with a dark dome in the middle, the dome has a tall narrow open slit. All windows and the door are closed.",
+"n": 2
+},
+{
+"name": "f-hand-mars-flat",
+"refs": [
+"ref/hands.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. One single left hand with dark brown skin seen from straight above lies flat on something, the back of the hand is visible: four fingers close together pointing to the top of the picture and exactly one thumb, at the right side. The forearm goes down to the lower edge with a blue-grey sleeve that has one orange stripe.",
+"n": 3
+},
+{
+"name": "f-hand-dots",
+"refs": [
+"ref/hands.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Only one single hand with its forearm, nothing else of the body. A man's hand with light skin comes from the lower right corner and draws with a short red pencil: the tip of the pencil is at the far upper left. A white rolled-up shirt sleeve.",
+"n": 2
+},
+{
+"name": "b-dock",
+"refs": [
+"ref/town.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A harbour in the year 1952 on a grey morning. One single continuous picture with the same pale grey-blue sky and the same calm grey-blue sea from the left edge to the right edge: a long low brick warehouse far behind at the left, a wooden pier on posts in the left third in front of it, and wide open sea with a straight horizon in the whole right half. No ship.",
+"n": 3
+},
+{
+"name": "b-dome",
+"refs": [
+"ref/room.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 107,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but of a completely different place: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. Inside the round room of an observatory at night in the year 1837: the dark blue wooden dome fills the whole upper part of the picture from the left edge to the right edge; in the middle of it one tall wide open slit through which the dark blue sky with small stars is visible; below it a low dark brick wall from edge to edge and an empty dark wooden floor. Dim cool night light.",
+"n": 3
+},
+{
+"name": "f-surv-sad-a",
+"refs": [
+"raw/f-surv-walk-a.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 111,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands still in exact side view facing right in heavy rain, soaking wet, with hanging shoulders, both arms hanging down, a sad face, the head bent. The wooden rod is gone. Water drips from his hat and his coat. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-surv-sad-b",
+"refs": [
+"raw/f-surv-scope.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 112,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands still alone in exact side view facing right in heavy rain, soaking wet, with hanging shoulders and a sad face, and carries the folded wooden tripod under one arm. The telescope is gone. Water drips from his hat and his coat. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-look-far",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. One man of ancient Babylon: short curly black beard, curly black hair with a narrow red band, light brown skin, a long cream robe down to his ankles with a red-brown edge, sandals. One hand shades his eyes, he looks into the far distance.",
+"n": 2
+},
+{
+"name": "f-pacer-b",
+"refs": [
+"raw/f-pacer-a.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 21,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands still in exact side view facing right, upright, both legs straight and close together, one directly behind the other, so that they look almost like one leg; both feet flat on the ground side by side. He has exactly two legs and two feet. The small wooden writing board is still in his hand. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 3
+},
+{
+"name": "f-rope-b",
+"refs": [
+"raw/f-rope-a.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 22,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands still in exact side view facing right, upright, both legs straight and close together, one directly behind the other, so that they look almost like one leg; both feet flat on the ground side by side. He has exactly two legs and two feet. His hands hold the rope over his shoulder as before. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 3
+},
+{
+"name": "f-surv-walk-b",
+"refs": [
+"raw/f-surv-walk-a.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 23,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands still in exact side view facing right, upright, both legs straight and close together, one directly behind the other, so that they look almost like one leg; both feet flat on the ground side by side. He has exactly two legs and two feet. The long wooden measuring rod lies on his shoulder as before. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 3
+},
+{
+"name": "f-sailor-b",
+"refs": [
+"raw/f-sailor-a.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 24,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands still in exact side view facing right, upright, both legs straight and close together, one directly behind the other, so that they look almost like one leg; both feet flat on the ground side by side. He has exactly two legs and two feet. The canvas sack lies on his shoulder as before. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 3
+},
+{
+"name": "f-king-no",
+"refs": [
+"raw/f-king.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 25,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he refuses: he stands in exact side view facing right, both arms folded tightly in front of his chest, the hands hidden under the arms, his chin lifted, his eyes closed, an unhappy mouth. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 3
+},
+{
+"name": "f-bessel-sack",
+"refs": [
+"raw/f-bessel-boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 31,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he walks to the right in exact side view with one step and carries one big heavy cream sack on his bent back with both hands. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-bessel-book",
+"refs": [
+"raw/f-bessel-boy.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 32,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he sits on a wooden stool at a small wooden table in exact side view facing right and reads in a big open book that lies on the table. A candle burns on the table. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-bessel-octant",
+"refs": [
+"raw/f-bessel-boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 33,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands in exact side view facing right, his head lifted, and holds a small wooden octant, a triangular instrument for sailors, up to his eye with both hands and looks through it up at the sky. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-bessel2-sack",
+"refs": [
+"raw/f-bessel-boy-2.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 31,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he walks to the right in exact side view with one step and carries one big heavy cream sack on his bent back with both hands. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-bessel2-book",
+"refs": [
+"raw/f-bessel-boy-2.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 32,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he sits on a wooden stool at a small wooden table in exact side view facing right and reads in a big open book that lies on the table. A candle burns on the table. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-bessel2-octant",
+"refs": [
+"raw/f-bessel-boy-2.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 33,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands in exact side view facing right, his head lifted, and holds a small wooden octant, a triangular instrument for sailors, up to his eye with both hands and looks through it up at the sky. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-kid-face-l",
+"refs": [
+"raw/f-kid-face.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 41,
+"n": 2,
+"prompt": "Edit this picture: close the eye on the right side of the picture: only a closed eyelid as one simple curved dark line with lashes, the boy winks with this eye. The other eye stays wide open exactly as it is. Keep everything else exactly as it is, in the same place and size: the same head, hair, face, nose, closed mouth, yellow jacket and the same plain even bright green background, the same flat paper-cutout style."
+},
+{
+"name": "f-kid-face-r",
+"refs": [
+"raw/f-kid-face.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 41,
+"n": 2,
+"prompt": "Edit this picture: close the eye on the left side of the picture: only a closed eyelid as one simple curved dark line with lashes, the boy winks with this eye. The other eye stays wide open exactly as it is. Keep everything else exactly as it is, in the same place and size: the same head, hair, face, nose, closed mouth, yellow jacket and the same plain even bright green background, the same flat paper-cutout style."
+},
+{
+"name": "f-kid-face2-l",
+"refs": [
+"raw/f-kid-face-2.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 41,
+"n": 2,
+"prompt": "Edit this picture: close the eye on the right side of the picture: only a closed eyelid as one simple curved dark line with lashes, the boy winks with this eye. The other eye stays wide open exactly as it is. Keep everything else exactly as it is, in the same place and size: the same head, hair, face, nose, closed mouth, yellow jacket and the same plain even bright green background, the same flat paper-cutout style."
+},
+{
+"name": "f-kid-face2-r",
+"refs": [
+"raw/f-kid-face-2.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 41,
+"n": 2,
+"prompt": "Edit this picture: close the eye on the left side of the picture: only a closed eyelid as one simple curved dark line with lashes, the boy winks with this eye. The other eye stays wide open exactly as it is. Keep everything else exactly as it is, in the same place and size: the same head, hair, face, nose, closed mouth, yellow jacket and the same plain even bright green background, the same flat paper-cutout style."
+},
+{
+"name": "f-kid-face3-l",
+"refs": [
+"raw/f-kid-face-3.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 41,
+"n": 2,
+"prompt": "Edit this picture: close the eye on the right side of the picture: only a closed eyelid as one simple curved dark line with lashes, the boy winks with this eye. The other eye stays wide open exactly as it is. Keep everything else exactly as it is, in the same place and size: the same head, hair, face, nose, closed mouth, yellow jacket and the same plain even bright green background, the same flat paper-cutout style."
+},
+{
+"name": "f-kid-face3-r",
+"refs": [
+"raw/f-kid-face-3.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 41,
+"n": 2,
+"prompt": "Edit this picture: close the eye on the left side of the picture: only a closed eyelid as one simple curved dark line with lashes, the boy winks with this eye. The other eye stays wide open exactly as it is. Keep everything else exactly as it is, in the same place and size: the same head, hair, face, nose, closed mouth, yellow jacket and the same plain even bright green background, the same flat paper-cutout style."
+}
+]

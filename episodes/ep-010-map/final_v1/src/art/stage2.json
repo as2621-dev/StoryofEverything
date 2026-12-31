@@ -1,0 +1,282 @@
+[
+{
+"name": "f-look-far",
+"refs": [
+"raw/f-scribe.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands upright on both feet in exact side view facing right, the piece of clay and the reed are gone; one hand shades his eyes, and he looks up into the far distance. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-erat-scroll",
+"refs": [
+"raw/f-erat-stand.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands in exact side view facing right and holds an open papyrus scroll with both hands in front of his chest and reads it. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-erat-kneel",
+"refs": [
+"raw/f-erat-stand.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he kneels on one knee on the ground in exact side view facing right, bends forward and points with one finger at a spot on the ground in front of him. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-erat-stick",
+"refs": [
+"raw/f-erat-stand.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands in exact side view facing right and holds one tall straight dark wooden pole, taller than he is, upright on the ground in front of him with one hand. He looks up along the pole. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-pacer-b",
+"refs": [
+"raw/f-pacer-a.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he is in the middle of his step in exact side view facing right: he stands straight on one leg, the other knee is bent and its foot is lifted from the ground right beside the standing leg. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-merc-write",
+"refs": [
+"raw/f-mercator.png"
+],
+"w": 1024,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he sits on a wooden stool in exact side view facing right at a sloped wooden writing desk and draws with a white feather quill on a sheet of paper. He bends forward and looks at the paper. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-rope-b",
+"refs": [
+"raw/f-rope-a.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he is in the middle of his step in exact side view facing right: he stands straight on one leg, the other knee is bent and its foot is lifted from the ground right beside the standing leg. His hands hold the rope as before. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-king-no",
+"refs": [
+"raw/f-king.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands in exact side view facing left, both arms crossed in front of his chest, his chin lifted, and refuses. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-cass-ask",
+"refs": [
+"raw/f-cassini.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands in exact side view facing right without the paper map and holds his empty three-cornered black hat upside down in front of him with both hands, as if he asks for money. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-cass-old",
+"refs": [
+"raw/f-cassini.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he is an old man of 70 with a wrinkled face and a bent back, and stands in exact side view facing right with one hand on a walking stick. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-surv-walk-b",
+"refs": [
+"raw/f-surv-walk-a.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he is in the middle of his step in exact side view facing right: he stands straight on one leg, the other knee is bent and its foot is lifted from the ground right beside the standing leg. The measuring rod lies on his shoulder as before. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-marie-sit",
+"refs": [
+"raw/f-marie-stand.png"
+],
+"w": 1216,
+"h": 1024,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now she sits on a wooden stool at a big sloped wooden drawing table in exact side view facing right and draws with a pen on a big white sheet of paper that lies on the table. She bends forward a little and looks at the paper. The table with its sloped top and wooden legs is complete. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-marie-dock",
+"refs": [
+"raw/f-marie-stand.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now she wears a beige coat over her clothes and holds a long roll of paper under one arm. She stands in exact side view facing right and looks into the distance, a little sad. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-marie-point",
+"refs": [
+"raw/f-marie-stand.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now she stands in exact side view facing right, bends forward a little and points down with the index finger of one stretched arm at something in front of her at the height of her hips. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-heezen-oh",
+"refs": [
+"raw/f-heezen.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he is seen from the front, both hands on his head, elbows out, the eyes wide open and the mouth open: he groans and cannot believe it. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-heezen-lean",
+"refs": [
+"raw/f-heezen.png"
+],
+"w": 1024,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he bends forward in exact side view facing right and leans with both straight arms on something in front of him at the height of his hips, and looks down at it very closely. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-sci-1b",
+"refs": [
+"raw/f-sci-1.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. He stands in exactly the same pose at exactly the same place with crossed arms, only his head is now turned a little to the right, and his eyes are closed. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-sci-2b",
+"refs": [
+"raw/f-sci-2.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. He stands in exactly the same pose at exactly the same place with crossed arms, only his head is now turned a little to the right, and his eyes are closed. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-sci-3b",
+"refs": [
+"raw/f-sci-3.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. He stands in exactly the same pose at exactly the same place with crossed arms, only his head is now turned a little to the right, and his eyes are closed. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-sci-4b",
+"refs": [
+"raw/f-sci-4.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. He stands in exactly the same pose at exactly the same place with crossed arms, only his head is now turned a little to the right, and his eyes are closed. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-sci-5b",
+"refs": [
+"raw/f-sci-5.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. He stands in exactly the same pose at exactly the same place with crossed arms, only his head is now turned a little to the right, and his eyes are closed. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-sailor-b",
+"refs": [
+"raw/f-sailor-a.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he is in the middle of his step in exact side view facing right: he stands straight on one leg, the other knee is bent and its foot is lifted from the ground right beside the standing leg. The canvas sack lies on his shoulder as before. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-bessel-sack",
+"refs": [
+"raw/f-bessel-boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he walks to the right in exact side view and carries one big heavy cream sack on his back with both hands, bent forward. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-bessel-book",
+"refs": [
+"raw/f-bessel-boy.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he sits on a wooden stool at a small wooden table in exact side view facing right and reads in a big open book that lies on the table, his chin in one hand. A candle burns on the table. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-bessel-octant",
+"refs": [
+"raw/f-bessel-boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands in exact side view facing right, his head lifted, and holds a small wooden octant, a triangular instrument for sailors, up to his eye with both hands and looks through it up at the sky. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-mars-walk-b",
+"refs": [
+"raw/f-mars-walk.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now she is in the middle of her step in exact side view facing right: she stands straight on one leg, the other knee is bent and its foot is lifted from the ground right beside the standing leg. Shovel and map as before. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "f-mars-dig",
+"refs": [
+"raw/f-mars-walk.png"
+],
+"w": 1024,
+"h": 1216,
+"seed": 7,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now she stands in exact side view facing right, bends forward and pushes the shovel with both hands into the ground in front of her. The map is gone. Whole figure, centred, nothing else in the picture, no shadow, no text."
+},
+{
+"name": "b-hillspring",
+"refs": [
+"raw/b-hill.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 7,
+"prompt": "Edit this picture: It is spring now: the snow is gone, the hill is green with small colourful flowers, and the trees at the left edge have fresh green leaves. It is still night. Keep everything else exactly as it is, in the same place, with the same shapes and the same flat paper-cutout style. The place stays empty and quiet."
+}
+]

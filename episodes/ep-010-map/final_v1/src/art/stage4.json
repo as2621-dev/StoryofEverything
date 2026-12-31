@@ -1,0 +1,200 @@
+[
+{
+"name": "f-look-far",
+"refs": [
+"ref/people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 7,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same flat paper-cutout illustration style as the reference picture, but with other people and other things: flat warm colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. One man of ancient Babylon: short curly black beard, curly black hair with a narrow red band, light brown skin, a long cream robe down to his ankles with a red-brown edge, sandals. One hand shades his eyes, he looks into the far distance.",
+"n": 2
+},
+{
+"name": "f-pacer-b",
+"refs": [
+"raw/f-pacer-a.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 21,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands still in exact side view facing right, upright, both legs straight and close together, one directly behind the other, so that they look almost like one leg; both feet flat on the ground side by side. He has exactly two legs and two feet. The small wooden writing board is still in his hand. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 3
+},
+{
+"name": "f-rope-b",
+"refs": [
+"raw/f-rope-a.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 22,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands still in exact side view facing right, upright, both legs straight and close together, one directly behind the other, so that they look almost like one leg; both feet flat on the ground side by side. He has exactly two legs and two feet. His hands hold the rope over his shoulder as before. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 3
+},
+{
+"name": "f-surv-walk-b",
+"refs": [
+"raw/f-surv-walk-a.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 23,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands still in exact side view facing right, upright, both legs straight and close together, one directly behind the other, so that they look almost like one leg; both feet flat on the ground side by side. He has exactly two legs and two feet. The long wooden measuring rod lies on his shoulder as before. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 3
+},
+{
+"name": "f-sailor-b",
+"refs": [
+"raw/f-sailor-a.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 24,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands still in exact side view facing right, upright, both legs straight and close together, one directly behind the other, so that they look almost like one leg; both feet flat on the ground side by side. He has exactly two legs and two feet. The canvas sack lies on his shoulder as before. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 3
+},
+{
+"name": "f-king-no",
+"refs": [
+"raw/f-king.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 25,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he refuses: he stands in exact side view facing right, both arms folded tightly in front of his chest, the hands hidden under the arms, his chin lifted, his eyes closed, an unhappy mouth. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 3
+},
+{
+"name": "f-bessel-sack",
+"refs": [
+"raw/f-bessel-boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 31,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he walks to the right in exact side view with one step and carries one big heavy cream sack on his bent back with both hands. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-bessel-book",
+"refs": [
+"raw/f-bessel-boy.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 32,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he sits on a wooden stool at a small wooden table in exact side view facing right and reads in a big open book that lies on the table. A candle burns on the table. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-bessel-octant",
+"refs": [
+"raw/f-bessel-boy.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 33,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands in exact side view facing right, his head lifted, and holds a small wooden octant, a triangular instrument for sailors, up to his eye with both hands and looks through it up at the sky. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-bessel2-sack",
+"refs": [
+"raw/f-bessel-boy-2.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 31,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he walks to the right in exact side view with one step and carries one big heavy cream sack on his bent back with both hands. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-bessel2-book",
+"refs": [
+"raw/f-bessel-boy-2.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 32,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he sits on a wooden stool at a small wooden table in exact side view facing right and reads in a big open book that lies on the table. A candle burns on the table. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-bessel2-octant",
+"refs": [
+"raw/f-bessel-boy-2.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 33,
+"prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands in exact side view facing right, his head lifted, and holds a small wooden octant, a triangular instrument for sailors, up to his eye with both hands and looks through it up at the sky. The school bag is gone. Whole figure, centred, nothing else in the picture, no shadow, no text.",
+"n": 2
+},
+{
+"name": "f-kid-face-l",
+"refs": [
+"raw/f-kid-face.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 41,
+"n": 2,
+"prompt": "Edit this picture: close the eye on the right side of the picture: only a closed eyelid as one simple curved dark line with lashes, the boy winks with this eye. The other eye stays wide open exactly as it is. Keep everything else exactly as it is, in the same place and size: the same head, hair, face, nose, closed mouth, yellow jacket and the same plain even bright green background, the same flat paper-cutout style."
+},
+{
+"name": "f-kid-face-r",
+"refs": [
+"raw/f-kid-face.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 41,
+"n": 2,
+"prompt": "Edit this picture: close the eye on the left side of the picture: only a closed eyelid as one simple curved dark line with lashes, the boy winks with this eye. The other eye stays wide open exactly as it is. Keep everything else exactly as it is, in the same place and size: the same head, hair, face, nose, closed mouth, yellow jacket and the same plain even bright green background, the same flat paper-cutout style."
+},
+{
+"name": "f-kid-face2-l",
+"refs": [
+"raw/f-kid-face-2.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 41,
+"n": 2,
+"prompt": "Edit this picture: close the eye on the right side of the picture: only a closed eyelid as one simple curved dark line with lashes, the boy winks with this eye. The other eye stays wide open exactly as it is. Keep everything else exactly as it is, in the same place and size: the same head, hair, face, nose, closed mouth, yellow jacket and the same plain even bright green background, the same flat paper-cutout style."
+},
+{
+"name": "f-kid-face2-r",
+"refs": [
+"raw/f-kid-face-2.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 41,
+"n": 2,
+"prompt": "Edit this picture: close the eye on the left side of the picture: only a closed eyelid as one simple curved dark line with lashes, the boy winks with this eye. The other eye stays wide open exactly as it is. Keep everything else exactly as it is, in the same place and size: the same head, hair, face, nose, closed mouth, yellow jacket and the same plain even bright green background, the same flat paper-cutout style."
+},
+{
+"name": "f-kid-face3-l",
+"refs": [
+"raw/f-kid-face-3.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 41,
+"n": 2,
+"prompt": "Edit this picture: close the eye on the right side of the picture: only a closed eyelid as one simple curved dark line with lashes, the boy winks with this eye. The other eye stays wide open exactly as it is. Keep everything else exactly as it is, in the same place and size: the same head, hair, face, nose, closed mouth, yellow jacket and the same plain even bright green background, the same flat paper-cutout style."
+},
+{
+"name": "f-kid-face3-r",
+"refs": [
+"raw/f-kid-face-3.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 41,
+"n": 2,
+"prompt": "Edit this picture: close the eye on the left side of the picture: only a closed eyelid as one simple curved dark line with lashes, the boy winks with this eye. The other eye stays wide open exactly as it is. Keep everything else exactly as it is, in the same place and size: the same head, hair, face, nose, closed mouth, yellow jacket and the same plain even bright green background, the same flat paper-cutout style."
+}
+]

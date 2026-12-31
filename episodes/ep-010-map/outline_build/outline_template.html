@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story of Everything, Episode 10: The Map outline</title>
+<meta name="claude:search" content="Outline for a five-chapter explainer video on maps: from a Babylonian clay map of about 600 BC to the Gaia map of two billion stars of December 2026. Opening in four pictures, five chapters side by side (shadow, orange, triangle, echo, blink), the structure, each chapter with a note box, four spare chapters, decisions and sources. Also known as a video treatment, beat sheet or script plan.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+/* The page goes where the film goes: clay, hot sand, orange peel, green hills, deep sea, night, then the largest map. */
+:root{--bg:#fffaf3;--ink:#2b170b;--soft:#6a4f3d;--link:#8a3c12;--tint:#f6e6d3;--paper:#fffdf8;
+  --f0:#e6bd97;--f1:#ffdc85;--f2:#ffd3a0;--f3:#c5e0a5;--f4:#114766;--f5:#0e1430;--f6:#2c1533;--pale:#fff6e8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1a110b;--ink:#f8ecdf;--soft:#c9b19d;--link:#f2ab7c;--tint:#2a1b11;--paper:#23170f;
+  --f0:#4d2f1a;--f1:#4a3509;--f2:#54300d;--f3:#29401a;--f4:#0d3850;--f5:#0b1028;--f6:#25112b;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1a110b;--ink:#f8ecdf;--soft:#c9b19d;--link:#f2ab7c;--tint:#2a1b11;--paper:#23170f;
+  --f0:#4d2f1a;--f1:#4a3509;--f2:#54300d;--f3:#29401a;--f4:#0d3850;--f5:#0b1028;--f6:#25112b;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.band,.floor{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3{font-weight:800;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,3.7vw,46px);max-width:24ch}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+h3{font-size:24px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:var(--link)}
+svg{display:block;width:100%;height:auto}
+figure{margin:0}figcaption{font-size:16px;line-height:1.4;margin-top:10px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.n{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#3d1e0a;color:#fff3d9;font:800 16px/1 Rubik,"Segoe UI",system-ui,sans-serif;flex:none}
+
+.hero{background:var(--f0)}
+.hero .ep{margin:0 0 10px;font-size:16px;font-weight:500}.hero .lede{margin:14px 0 0;font-size:19px}
+.leap{display:grid;gap:22px 26px;margin-top:26px;max-width:1010px}
+.leap figcaption{font-size:18px;font-weight:700}
+@media(min-width:720px){.leap{grid-template-columns:1fr 1fr}}
+
+.strip{display:grid;gap:18px 16px;grid-template-columns:1fr 1fr;margin:20px 0 30px}
+.strip svg,.steps svg,.last svg{border-radius:10px}
+@media(min-width:900px){.strip{grid-template-columns:repeat(4,1fr)}}
+
+.steps{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:26px}
+.steps li{display:grid;gap:6px 18px;align-items:start}
+.steps p{margin:0 0 8px;font-size:16px;line-height:1.5}
+.steps .circle{display:flex;gap:9px;align-items:center;font-weight:700;line-height:1.25;margin:2px 0 10px}
+.steps h3{font-size:22px}.steps .when{font-size:15px;margin:3px 0 8px}
+.steps .far{font-weight:500}.steps .far b{font-weight:800}
+@media(min-width:560px){.steps li{grid-template-columns:minmax(0,250px) minmax(0,1fr)}}
+@media(min-width:1080px){.steps{grid-template-columns:repeat(5,1fr);gap:20px}.steps li{grid-template-columns:none}.steps .circle{margin-top:12px}}
+
+.frame{display:grid;gap:26px 48px;align-items:start}
+@media(min-width:940px){.frame{grid-template-columns:minmax(0,1fr) minmax(0,480px)}}
+.way{margin:18px 0 0;display:grid;gap:12px}.frame .own{margin-top:22px}
+.way h3{font-size:20px}
+.way dl{margin:0;display:grid;gap:9px}.way dt{font-weight:700}.way dd{margin:0}
+@media(min-width:560px){.way dl{grid-template-columns:auto minmax(0,1fr);gap:9px 20px}}
+.wide{margin-top:24px}
+.talk{display:grid;gap:14px 48px}
+@media(min-width:940px){.talk{grid-template-columns:minmax(0,1fr) minmax(0,380px)}.talk textarea{min-height:15em}}
+
+.need{background:var(--f1)}
+.need .card{background:var(--paper);border-radius:12px;padding:24px 26px 14px;max-width:900px}
+.need ol{margin:0;padding-left:1.3em;max-width:70ch}.need li{margin-bottom:12px;padding-left:4px}
+
+.floor{background:var(--fl);color:var(--fi,var(--ink))}
+.f0{--fl:var(--f0)}.f1{--fl:var(--f1)}.f2{--fl:var(--f2)}.f3{--fl:var(--f3)}.f4{--fl:var(--f4)}.f5{--fl:var(--f5)}.f6{--fl:var(--f6)}
+.f4,.f5,.f6{--fi:var(--pale)}
+.ch{display:grid;gap:14px 40px}
+.fig b{display:block;font-size:28px;font-weight:800;line-height:1.1;margin-top:10px}
+.fig span{display:block;margin-top:8px;font-size:15px;line-height:1.4}
+.f4 .n,.f5 .n{box-shadow:0 0 0 2px var(--pale)}
+.last{max-width:360px}
+.time{margin:4px 0 8px;font-size:15px;font-variant-numeric:tabular-nums}
+.track{position:relative;height:8px;border-radius:4px;background:color-mix(in srgb,currentColor 20%,transparent);margin-bottom:16px;max-width:66ch}
+.track i{position:absolute;inset-block:0;left:calc(var(--a)/{{RUN}}*100%);width:calc((var(--b) - var(--a))/{{RUN}}*100%);border-radius:4px;background:currentColor}
+.side{align-self:start;display:grid;gap:14px;font-size:16px;line-height:1.5}.side b{display:block}.side p{margin:0}
+.side .good{background:var(--paper);color:var(--ink);border-radius:10px;padding:14px 16px}
+.own{display:block;font-size:15px;font-weight:500;max-width:66ch}
+.own textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:17px;font-weight:400;line-height:1.5;color:var(--ink);background:var(--paper);border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:8px;padding:10px 12px;resize:vertical}
+.said{display:block;min-height:1.5em;font-weight:400}
+@media(min-width:700px){.ch{grid-template-columns:196px minmax(0,1fr)}.side,.ch .own{grid-column:2}}
+@media(min-width:1060px){.ch{grid-template-columns:200px minmax(0,1fr) 300px}.side{grid-column:3;grid-row:1/span 2}}
+
+.tint{background:var(--tint)}
+.cols{display:grid;gap:26px 44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:22px}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.cols h3{font-size:20px;margin-bottom:8px}.cols p{margin:0}
+.cols ul{margin:0;padding:0;list-style:none;font-size:16px}.cols li{margin-bottom:9px}
+
+{{PICTURES}}
+.leap svg,.frame figure svg,.spares svg{border-radius:12px}
+.spares{display:grid;gap:26px 22px;margin:22px 0;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}.spares h3{font-size:20px;margin-top:12px}.spares p{font-size:16px;line-height:1.5;margin:0 0 8px}.spares .when{font-size:15px;margin:3px 0 6px}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <p class="ep">Story of Everything · Episode 10 · The Map, outline 1</p>
+  <h1>How do we get from this piece of clay to a map of two billion stars?</h1>
+  <p class="lede">With five tricks for places that nobody could go to or measure by hand. The film takes about 13 minutes and is made so that children can follow it. No script is written yet.</p>
+  <div class="leap">
+    <figure>{{CLAY}}<figcaption>Babylonia, about 2,600 years ago. The questions on it are ours.</figcaption></figure>
+    <figure>{{STARS}}<figcaption>The newest map of the stars, 2 December 2026</figcaption></figure>
+  </div>
+</div></header>
+
+<main>
+<section class="floor f0" id="opening"><div class="in">
+  <h2>The opening</h2>
+  <p>Somebody presses the whole world into clay. Then the clay turns into stars.</p>
+  <div class="strip">{{STRIP}}</div>
+  <div class="talk"><div>{{OPENING}}</div>{{NOTE_OPENING}}</div>
+</div></section>
+
+<section class="band" id="trajectory"><div class="in">
+  <h2>The five chapters, side by side</h2>
+  <p>Every chapter answers one question with one trick, and you can try the trick at home. Then it runs into the next question.</p>
+  <ol class="steps">{{STEPS}}</ol>
+</div></section>
+
+<section class="band tint" id="structure"><div class="in">
+  <div class="frame">
+    <div>
+      <h2>The structure: the clay map</h2>
+      <p>On the real clay map, the triangles outside the ring are the lands far away. In our film, five of them are the five things nobody knows yet. After every chapter the clay comes back, one triangle fills with color, and the next one lights up.</p>
+      <div class="way">
+        <h3>Every chapter goes the same way, for example the echo</h3>
+        <dl>
+          <dt>A triangle lights up</dt><dd>What is under the sea?</dd>
+          <dt>Somebody can’t go there</dt><dd>Marie Tharp is not allowed to work on the ship.</dd>
+          <dt>A trick you can try at home</dt><dd>Shout at a wall and wait for the echo.</dd>
+          <dt>What it gave us</dt><dd>We know that the continents move.</dd>
+          <dt>Back to the clay</dt><dd>The triangle fills with mountains under the sea.</dd>
+        </dl>
+      </div>
+      <p class="wide"><b>The film closes with the same ring.</b> The largest map there is, more than 47 million dots, nearly every one a galaxy, lands exactly on the ring of clay. The clay has its own city near the middle, and the largest map has us.</p>
+    </div>
+    <div><figure>{{CLAY_END}}<figcaption>The clay map at the end of the film.</figcaption></figure>{{NOTE_STRUCTURE}}</div>
+  </div>
+</div></section>
+
+<section class="band need" id="need"><div class="in"><div class="card">
+  <h2>What I need from you</h2>
+  <ol>
+    <li>Is this the way you want it to go? Say go in the chat, and I write the script. Or write what to change. There is a box under every chapter.</li>
+    <li>The title. I would take <b>Nobody Has Ever Seen Our Galaxy. So Who Drew the Map?</b> You said yes to “Every World Map Is Wrong”, but Vox has a very big film with almost that title. A computer compared six titles with others on YouTube, and these two came out far ahead of the rest. It’s only a guess, not a test with real viewers. Which one do you want?</li>
+  </ol>
+</div></div></section>
+
+  {{CHAPTERS}}
+  <section class="band" id="spares"><div class="in">
+  <h2>Other chapters you could swap in</h2>
+  <p>I would keep the five above. If one of them bores you, take one of these.</p>
+  <div class="spares">{{SPARES}}</div>
+  {{NOTE_SPARES}}
+  </div></section>
+</main>
+
+<section class="band tint"><div class="in">
+  <h2>What I decided, and why</h2>
+  <div class="cols two">
+    <div><h3>Not the film that Vox has made</h3><p>Vox explains why a flat map of the world must be wrong, and it has been watched almost 24 million times. In ours that is one chapter of five. Our film is about something else: how you make a map of a place that nobody can get to.</p></div>
+    <div><h3>No satellites that find your phone</h3><p>They would tell our GPS film, The Dot, once more. The bottom of the sea takes their place. It brings us Marie Tharp, and it looks different from everything else in the film.</p></div>
+    <div><h3>The clay is the opening, not a chapter</h3><p>It works like Leonardo’s page in The Helicopter, and it made room for the shadow.</p></div>
+    <div><h3>What we know about the clay map</h3><p>We don’t know much about who wrote it, and the tablet says that it was copied from an older one. So the film says “somebody”. It once had seven or eight triangles, and the texts for five of them survive. That’s where our five come from. The film doesn’t call it the oldest map, because there are older maps of towns and fields.</p></div>
+    <div><h3>The story of the shadow</h3><p>His own book is lost, and another Greek told it later. Nobody knows exactly how long his unit of length was, and Syene is not exactly where the sun stands straight above you. So the film says “about right” and doesn’t say how close he was.</p></div>
+    <div><h3>Marie was not the first to find the mountains</h3><p>People knew since the 1800s that something rises in the middle of the Atlantic. What she found is the valley in it, and the film says it like that. What Bruce says to her comes from Marie. She wrote it down many years later.</p></div>
+    <div><h3>Bessel had two rivals</h3><p>Two others measured the distance of a star at almost the same time. So the film doesn’t say that he was the first.</p></div>
+    <div><h3>What makes it right for children</h3><p>Mercator was locked up for seven months because of what he believed. It has nothing to do with his map, so we leave it out. The wars are only the reason why the king is in the field and why he runs out of money. The maps have no modern borders. And nobody looks into the sun: the shadow is enough.</p></div>
+    <div><h3>Two billion or 2.8 billion?</h3><p>You will see both numbers in the news. The German space center says about two billion stars, and other reports count 2.8 billion stars and other things. The film takes the smaller number. The largest map also has some quasars in it, very bright centers of galaxies far away. That’s why the film says “nearly every one”.</p></div>
+    <div><h3>The largest map is not a full circle</h3><p>The telescope hasn’t mapped the whole sky, so the map looks like two wide fans. We are at the point where they meet. The last picture shows it like that, with a ring around it. The clay map on Mars is an idea of ours.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Where the facts come from</h2>
+  <p>{{CHECKED}}</p>
+  <div class="cols">{{SOURCES}}</div>
+</div></section>
+
+<script>
+// notes: one document per box in the artifact's db
+const boxes = [...document.querySelectorAll("textarea[data-id]")], timer = {}, touched = {}, busy = {};
+const say = (b, text) => b.parentElement.querySelector(".said").textContent = text;
+const OFF = "Not saved here. Please paste your note in the chat.";
+let db = null, state = "waiting";
+async function save(b) {
+  clearTimeout(timer[b.id]);
+  if (state !== "ready") return say(b, state === "off" ? OFF : "Waiting to save…");
+  if (busy[b.id]) return;  // the running save looks again when it is done
+  const note = b.value.trim();
+  busy[b.id] = true; say(b, "Saving…");
+  try { await db.collection("outline-v1").doc(b.dataset.id).set({ note, at: new Date().toISOString() }); }
+  catch { busy[b.id] = false; return say(b, OFF); }
+  busy[b.id] = false;
+  if (b.value.trim() !== note) return save(b);
+  touched[b.id] = false; say(b, "Saved");
+}
+for (const b of boxes) b.addEventListener("input", () => { touched[b.id] = true; clearTimeout(timer[b.id]); timer[b.id] = setTimeout(() => save(b), 900); });
+const off = () => { if (state === "ready") return; state = "off"; boxes.filter(b => touched[b.id]).forEach(b => say(b, OFF)); };
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) return off();
+  const t = setTimeout(off, 15000);
+  db.collection("outline-v1").onSnapshot(snap => {
+    clearTimeout(t);
+    for (const d of snap.docs) { const b = boxes.find(x => x.dataset.id === d.id); if (b && !touched[b.id] && document.activeElement !== b) b.value = d.data().note || ""; }
+    if (state !== "ready" && !snap.metadata?.fromCache) { state = "ready"; boxes.filter(b => touched[b.id]).forEach(save); }
+  }, () => { clearTimeout(t); off(); });
+})();
+</script>
+</body>
+</html>

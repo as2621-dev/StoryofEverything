@@ -1,0 +1,310 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:04.640 --> 00:00:07.680
+If I want to turn this globe into a flat map,
+
+00:00:07.680 --> 00:00:10.200
+I’m going to have to cut it open.
+
+00:00:17.080 --> 00:00:21.560
+In order to get this to look anything like a rectangle.
+
+00:00:21.560 --> 00:00:27.720
+I've had to cut it in places. I've had to stretch it so that the countries look all wonky.
+
+00:00:27.720 --> 00:00:34.120
+And even still, it's almost impossible to get it to lie flat.
+
+00:00:34.340 --> 00:00:39.690
+And that right there is the eternal dilemma
+of map makers: The surface of a sphere cannot
+
+00:00:39.690 --> 00:00:43.170
+be represented as a plane without some form
+of distortion.
+
+00:00:43.170 --> 00:00:46.239
+This guy proved that with math a long time
+ago.
+
+00:00:46.239 --> 00:00:51.019
+Since around 1500s, mathematicians have set
+about creating algorithms that would translate
+
+00:00:51.019 --> 00:00:52.960
+the globe into something flat.
+
+00:00:52.960 --> 00:00:56.530
+To do this, they use a process called projection.
+
+00:00:56.530 --> 00:00:59.420
+Popular rectangular maps use a cylindrical
+projections.
+
+00:00:59.420 --> 00:01:03.949
+Imagine putting a theoretical cylinder over
+the globe and projecting each point of the
+
+00:01:03.949 --> 00:01:07.360
+sphere onto the cylinder’s surface.
+
+00:01:07.360 --> 00:01:10.750
+Unroll the cylinder, and you have a flat,
+rectangular map.
+
+00:01:10.750 --> 00:01:15.570
+But you could also project the globe onto
+other objects, and how exactly a map maker
+
+00:01:15.570 --> 00:01:20.210
+projects the globe will affect what the map
+looks like once it’s all flattened out.
+
+00:01:20.210 --> 00:01:25.810
+And here’s the big problem: Every one of
+these projections comes with trade offs in
+
+00:01:25.810 --> 00:01:28.520
+shape, distance, direction and land area.
+
+00:01:28.520 --> 00:01:33.221
+Certain map projections can be either misleading
+or very helpful depending on what you are
+
+00:01:33.221 --> 00:01:34.280
+using them for.
+
+00:01:34.280 --> 00:01:35.670
+Here’s an example.
+
+00:01:35.670 --> 00:01:38.130
+This map is called the Mercator projection.
+
+00:01:38.130 --> 00:01:41.310
+If you’re American, you probably studied
+it in school.
+
+00:01:41.310 --> 00:01:43.860
+It’s the projection Google Maps uses.
+
+00:01:43.860 --> 00:01:46.280
+Mercator projection is popular for a couple
+of reasons.
+
+00:01:46.280 --> 00:01:49.190
+First, it generally preserves the shape of
+the countries.
+
+00:01:49.190 --> 00:01:53.570
+Brazil on the globe has the same shape as
+Brazil on the Mercator projection.
+
+00:01:53.570 --> 00:01:59.720
+But the real purpose of the Mercator projection
+was navigation -- it preserves direction,
+
+00:01:59.720 --> 00:02:03.420
+which is a big deal if you are trying to navigate
+the ocean with only a compass.
+
+00:02:03.420 --> 00:02:07.980
+It was designed so that a line drawn between
+two points on the map would provide the exact
+
+00:02:07.980 --> 00:02:12.390
+angle to follow on a compass to travel between
+those points.
+
+00:02:12.390 --> 00:02:15.970
+If we go back into a globe, you can see that
+this line is not shortest route.
+
+00:02:15.970 --> 00:02:20.510
+But it provides a simple, reliable way to
+navigate across oceans.
+
+00:02:20.510 --> 00:02:24.890
+Gerardus Mercator, who created the projection
+in the 16th century, was able to preserve
+
+00:02:24.890 --> 00:02:30.120
+direction by varying the distance between
+latitude lines while also making them straight,
+
+00:02:30.120 --> 00:02:32.790
+creating a grid of right angles..
+
+00:02:32.790 --> 00:02:34.540
+But that created other problems.
+
+00:02:34.540 --> 00:02:37.670
+Where mercator fails is its representation
+of size.
+
+00:02:37.670 --> 00:02:39.920
+Look at the size of Africa as compared to
+Greenland.
+
+00:02:39.920 --> 00:02:42.510
+On the mercator map they look about the same
+size.
+
+00:02:42.510 --> 00:02:47.100
+But look at a globe for Greenland’s true
+size, and you’ll see it’s way smaller
+
+00:02:47.100 --> 00:02:48.100
+than Africa.
+
+00:02:48.100 --> 00:02:51.950
+By a factor of 14 in fact.
+
+00:02:51.950 --> 00:02:56.850
+If we put some dot that are all the same size
+on a globe, then we projected as a mercator
+
+00:02:56.850 --> 00:02:59.180
+map, we would end up with this.
+
+00:02:59.180 --> 00:03:04.430
+The circles retain their shape but are enlarged
+the closer you get the poles.
+
+00:03:04.430 --> 00:03:09.230
+One modern critique is that this distortion
+perpetuates imperialist attitudes of European
+
+00:03:09.230 --> 00:03:11.510
+domination over the southern hemisphere
+
+00:03:11.510 --> 00:03:16.080
+"The Mercator projection has fostered imperialist attitudes for centuries
+
+00:03:16.080 --> 00:03:18.420
+and created a ethnic bias against the third world."
+
+00:03:18.940 --> 00:03:19.840
+"Really?"
+
+00:03:19.840 --> 00:03:25.540
+If you want to see a map that more accurately
+displays size, you can use the Gall-Peters
+
+00:03:25.540 --> 00:03:27.840
+projection, which is called an equal-area
+map.
+
+00:03:27.840 --> 00:03:29.819
+Look at Greenland and Africa.
+
+00:03:29.819 --> 00:03:31.390
+The size comparison is now accurate.
+
+00:03:31.390 --> 00:03:32.890
+Much better than the mercator.
+
+00:03:32.890 --> 00:03:36.880
+but it’s obvious that the country shapes
+are now stretched.
+
+00:03:36.880 --> 00:03:41.160
+Here are the dots again so you can see how
+the projection preserves area
+
+00:03:41.160 --> 00:03:45.340
+while totally distorting shape.
+
+00:03:45.340 --> 00:03:49.349
+Something happened in the late 60s that would
+change the whole purpose of mapping and the
+
+00:03:49.349 --> 00:03:51.060
+way we think about projections.
+
+00:03:51.060 --> 00:03:56.090
+Satellites orbiting our planet started sending
+location and navigation data to little receiver
+
+00:03:56.090 --> 00:04:12.950
+units all over the world.
+
+00:04:12.950 --> 00:04:17.560
+This global positioning system wiped out the
+need for paper maps as a means of navigating
+
+00:04:17.560 --> 00:04:19.489
+both the seas and the sky.
+
+00:04:19.489 --> 00:04:24.940
+Map projection choices became less about navigational
+imperatives and more about aesthetics, design,
+
+00:04:24.940 --> 00:04:26.360
+and presentation.
+
+00:04:26.360 --> 00:04:32.590
+The mercator map, that vital tool of pre-GPS
+navigation, was shunned by cartographers who
+
+00:04:32.590 --> 00:04:34.340
+now saw it as misleading.
+
+00:04:34.340 --> 00:04:38.360
+But most web mapping tools like Google maps
+still use the mercator.
+
+00:04:38.360 --> 00:04:42.690
+According to Google this is because the Mercator’s
+ability to preserve shape and angles makes
+
+00:04:42.690 --> 00:04:47.690
+close-up views of cities more accurate -- a
+90 degree left turn on the map is a 90degree
+
+00:04:47.690 --> 00:04:50.180
+left turn on the street you’re driving down.
+
+00:04:50.180 --> 00:04:57.620
+But when trying to display something on a
+world map, cartographers rarely use the mercator.
+
+00:04:57.620 --> 00:05:01.639
+Most modern cartographers have settled on
+a variety of non-rectangular projections that
+
+00:05:01.639 --> 00:05:05.380
+split the difference between totally distorting
+either size or shape.
+
+00:05:05.380 --> 00:05:10.000
+In 1998 The National Geographic Society adopted
+The Winkel tripel projection because of it’s
+
+00:05:10.000 --> 00:05:12.830
+a pleasant balance between size and shape
+accuracy.
+
+00:05:12.830 --> 00:05:16.430
+But the fact remains, that there is no one
+right projection.
+
+00:05:16.430 --> 00:05:21.580
+cartographers and mathematicians have created
+a huge library of available projections, each
+
+00:05:21.580 --> 00:05:23.960
+a new perspective on the planet.
+
+00:05:23.960 --> 00:05:27.990
+The best way to see what the earth really
+looks like is to look at a globe.
+
+00:05:27.990 --> 00:05:33.260
+But as long we use flat maps, we will deal
+with the tradeoffs of projections, Just remember:
+
+00:05:33.260 --> 00:05:35.000
+there’s no right answer.
+

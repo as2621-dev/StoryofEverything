@@ -1,0 +1,224 @@
+[
+ {
+  "part": "The clay map",
+  "links": [
+   {
+    "url": "https://en.wikipedia.org/wiki/Babylonian_Map_of_the_World",
+    "name": "Wikipedia: where the clay map was found",
+    "find": [
+     "Sippar"
+    ]
+   }
+  ]
+ },
+ {
+  "part": "The shadow",
+  "links": [
+   {
+    "url": "https://www.aps.org/apsnews/2006/06/eratosthenes-measures-earth",
+    "name": "American Physical Society: he plans a map of the whole world, the well, the stick",
+    "find": [
+     "planned to make a map of the entire world",
+     "needed to know the size of Earth",
+     "heard from travelers about a well in Syene",
+     "shadow cast by a stick at noon",
+     "nickname .Beta."
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Library_of_Alexandria",
+    "name": "Wikipedia: the books from the ships",
+    "find": [
+     "any books found on ships that came into port were taken to the library",
+     "the copies delivered to the owners",
+     "According to the Greek medical writer Galen"
+    ]
+   },
+   {
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17A3*.html",
+    "name": "Strabo, an ancient geographer: the well in Syene",
+    "find": [
+     "the well that marks the summer tropic",
+     "cast no shadow at midday"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Bematist",
+    "name": "Wikipedia: people whose job was counting steps",
+    "find": [
+     "Eratosthenes calculated the circumference of the Earth based on work of Egyptian bematists"
+    ]
+   }
+  ]
+ },
+ {
+  "part": "The triangle",
+  "links": [
+   {
+    "url": "https://fr.wikipedia.org/wiki/Carte_de_Cassini",
+    "name": "Wikipedia in French: days on a horse, the king in 1747, two thousand triangles",
+    "find": [
+     "journ.es de chevauch.e",
+     "Je veux que la carte de mon royaume soit lev.e",
+     "plus de deux mille triangles",
+     "aupr.s des cur.s",
+     "7 juillet 1747"
+    ]
+   },
+   {
+    "url": "https://hypergeo.eu/abbe-picard/",
+    "name": "Hypergeo: the coast is moved, and the king's joke in its oldest version",
+    "find": [
+     "leur voyage ne lui avoit caus. que de la perte",
+     "Philippe de La Hire",
+     "en plaisantant"
+    ]
+   },
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cassini_de_Thury/",
+    "name": "University of St Andrews: suspicious people, the king stops paying, fifty others, 20 years",
+    "find": [
+     "suspicious",
+     "fifty",
+     "20 years|twenty years",
+     "it would take 20 years",
+     "withdrew his financial support",
+     "eighteen accurately measured bases"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Paris_meridian",
+    "name": "Wikipedia: his grandfather and his father measure France",
+    "find": [
+     "Giovanni Domenico Cassini and Jacques Cassini",
+     "carried a triangulation"
+    ]
+   }
+  ]
+ },
+ {
+  "part": "The echo",
+  "links": [
+   {
+    "url": "https://www.whoi.edu/news-insights/content/marie-tharp/",
+    "name": "Marie Tharp tells it herself: her father, the needle, the valley, the light table, the cliffs",
+    "find": [
+     "nearly two dozen schools",
+     "flat, unchanging plain",
+     "opened the ship.s refrigerator",
+     "It cannot be. ?It looks too much like continental drift",
+     "girl talk",
+     "map-making in my blood",
+     "about eight months after",
+     "V-shaped indentation",
+     "light table",
+     "mermaids and shipwrecks",
+     "big black cliffs in blue water",
+     "did fire me",
+     "at least on this planet",
+     "tens of thousands",
+     "set in motion downward",
+     "mark the recording paper by burning it",
+     "Almost everyone in the United States thought continental drift was impossible"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Mid-ocean_ridge",
+    "name": "Wikipedia: the longest mountains in the world, like the seam of a baseball",
+    "find": [
+     "longest mountain range in the world",
+     "seam of a baseball"
+    ]
+   }
+  ]
+ },
+ {
+  "part": "The blink",
+  "links": [
+   {
+    "url": "https://archive.org/download/londonedinburghp143lond/londonedinburghp143lond_djvu.txt",
+    "name": "Bessel's own letter, printed in 1839: sixteen times every night, two faint stars",
+    "find": [
+     "I have commonly repeated the observations sixteen times every night",
+     "I selected among the small stars which surround that double star, two"
+    ]
+   },
+   {
+    "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bessel/",
+    "name": "University of St Andrews: he leaves school at 14, the trading company, the ships",
+    "find": [
+     "age of 14|aged 14|fourteen",
+     "import-export"
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bessel,_Friedrich_Wilhelm",
+    "name": "Encyclopaedia Britannica of 1911: he wants to go on a voyage",
+    "find": [
+     "desire to obtain a situation as supercargo on a foreign voyage",
+     "counting-house at Bremen"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/61_Cygni",
+    "name": "Wikipedia: his star moves fast, and he failed before",
+    "find": [
+     "Flying Star",
+     "1812|1815"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Stellar_parallax",
+    "name": "Wikipedia: about 60 stars by the end of the 19th century",
+    "find": [
+     "about 60",
+     "Hooke"
+    ]
+   },
+   {
+    "url": "https://www.esa.int/Science_Exploration/Space_Science/Gaia/Farewell_Gaia!_Spacecraft_operations_come_to_an_end",
+    "name": "European Space Agency: Gaia is switched off",
+    "find": [
+     "27 March 2025"
+    ]
+   },
+   {
+    "url": "https://www.dlr.de/en/latest/news/2026/gaia-space-telescope-produces-largest-star-catalogue-to-date",
+    "name": "German space center: the new map, 2 December 2026",
+    "find": [
+     "2 December 2026",
+     "first 66 months of the mission",
+     "more than two billion stars",
+     "few centimetres on the Moon"
+    ]
+   }
+  ]
+ },
+ {
+  "part": "What comes next",
+  "links": [
+   {
+    "url": "https://noirlab.edu/public/news/noirlab2610/",
+    "name": "NOIRLab: more than 47 million galaxies and quasars",
+    "find": [
+     "47 million galaxies and quasars"
+    ]
+   },
+   {
+    "url": "https://www.cosmos.esa.int/web/euclid/euclid-dr1",
+    "name": "European Space Agency: over 900 million galaxies, November 2026",
+    "find": [
+     "Over 900 million galaxies"
+    ]
+   },
+   {
+    "url": "https://www.nasa.gov/missions/mars-reconnaissance-orbiter/nasas-treasure-map-for-water-ice-on-mars/",
+    "name": "NASA: ice on Mars and a shovel",
+    "find": [
+     "shovel",
+     "easily accessible for astronauts"
+    ]
+   }
+  ]
+ }
+]
