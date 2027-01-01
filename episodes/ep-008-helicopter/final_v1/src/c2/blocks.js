@@ -1,0 +1,15 @@
+// p17: twice as long, twice as wide, twice as high = eight blocks; from above only four
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1); PLACE.dunes(st, G0, { y: 905 });
+const t0 = W(17, "why is"), t1 = W(17, "take a"), t2 = W(17, "a building"), t3 = W(17, "now build"), tL = W(17, "twice as long"), tW = W(17, "twice as wide"), tH = W(17, "twice as high"), t8 = W(17, "eight blocks"), tU = W(17, "but look"), tA = W(17, "from above"), t4 = W(17, "only four"), s = 215;
+const L = [[-0.5, 0.5, 0.5], [0.5, 0.5, 0.5], [-0.5, -0.5, 0.5], [0.5, -0.5, 0.5], [-0.5, 0.5, 1.5], [0.5, 0.5, 1.5], [-0.5, -0.5, 1.5], [0.5, -0.5, 1.5]], TT = [t2 - 0.1, tL, tW, tW + 0.16, tH, tH + 0.12, tH + 0.24, tH + 0.36], sh = H8.shade(G0), cb = SHOW.cubes(G0, s, L), hd = H8.hand(G0, "hand-block", { w: 700, ax: 0.15, ay: 0.8 }), ttl = V4.words(G0, [["Why", t0], ["is", t0], ["big", W(17, "big"), C.red], ["so", W(17, "so")], ["hard?", W(17, "hard")]], { x: 960, y: 160, size: 104 });
+const g1 = V4.tag(G0, "1 block", { size: 66 }), g8 = V4.tag(G0, "8 blocks", { size: 74, color: C.red, w: 380 }), g4 = V4.tag(G0, "from above: 4", { size: 74, color: BLUE }), DM = [["long", tL, [560, 905]], ["wide", tW, [1390, 905]], ["high", tH, [1440, 520]]].map((q) => [V4.tag(G0, "2 × " + q[0], { size: 54 }), q]);
+sc.on((t) => {
+  ttl.paint(t); ttl.o(1 - seg(t, t3 - 0.3, t3)); const up = seg(t, tU + 0.1, tA + 0.35, E.io2), pit = mix(27, 90, up), cen = [mix(0.5, 0, seg(t, t3, tL + 0.2, E.io2)), 0];
+  const o = TT.map((q) => (t > q - 0.3 ? 1 : 0)), dz = TT.map((q, i) => (i === 0 ? 0 : 2.4 * (1 - seg(t, q - 0.3, q + 0.02, E.in2)) + 0.12 * Math.sin(Math.PI * seg(t, q + 0.02, q + 0.24)))), hot = L.map((_, i) => { const k = t8 - 0.25 + i * 0.11; return Math.max(win(t, k, k + 0.12, 0.05, 0.2), i >= 4 ? win(t, t4 - 0.1 + (i - 4) * 0.12, t4 + 0.1 + (i - 4) * 0.12, 0.08, 0.3) : 0); });
+  // the first block comes in the hand: it is put down in the middle of the picture
+  const h = seg(t, t1 - 0.35, t2 + 0.25, E.out3), away = seg(t, t2 + 0.5, t2 + 1.0, E.in2), put = t > t2 + 0.35; o[0] = put ? 1 : 0; const X = 960 + mix(0, 0, up), Y = mix(800, 560, up); cb.at(X - s * 0.0 * cen[0], Y).paint({ yaw: 45, pitch: pit, o, up: dz, hot }); sh.at(X, 812, s * mix(0.9, 1.75, seg(t, tL, tW + 0.3)) * (o[0] ? 1 : 0.6), 0.2 * (1 - up) * Math.max(h, put ? 1 : 0), 46);
+  const p0 = [X, Y - 105]; hd.at(p0[0] + 900 * (1 - h) + 900 * away, p0[1] + 32 - 500 * (1 - h) - 420 * away, { o: h > 0 && away < 1 ? 1 : 0 });
+  const a = land(t, t2 + 0.4); g1.at(960, 940, { s: a.s, o: a.o * (1 - seg(t, t3 - 0.1, t3 + 0.1)) }); DM.forEach((e) => { const l = land(t, e[1][1]); e[0].at(e[1][2][0], e[1][2][1], { s: l.s, o: l.o * (1 - seg(t, t8 - 0.4, t8 - 0.2)) }); });
+  const n = clamp(Math.floor((t - t8 + 0.25) / 0.11) + 1, 1, 8), e = land(t, t8 - 0.25); g8.text.set(n + (n > 1 ? " blocks" : " block")); g8.at(960, 940, { s: e.s, o: e.o * (1 - seg(t, tU, tU + 0.25)) }); const f = land(t, t4 - 0.05); g4.at(960, 940, { s: f.s, o: f.o });
+}, -1, B + 1);
+sc.done();

@@ -1,0 +1,4 @@
+// p30: both men are safe
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]), be = STORM.beach(st, G, { y: 850 }), t1 = W(30, "both men"), t2 = W(30, "safe"), sh = [0, 1, 2].map(() => H8.shade(G)), m = H8.machine(G, "r5", { w: 760, ax: 0.686, ay: 0.985 }), b1 = V4.pic(G, "blanket-1", { h: 720, ax: 0.5, ay: 0.985, shadow: true }), b2 = V4.pic(G, "blanket-2", { h: 720, ax: 0.5, ay: 0.985, shadow: true }), ok = H8.tick(G, 84), tn = H8.turns([[A, 1.6], [B, 0.4]]);
+sc.on((t) => { cam({ x: 960, y: 560, s: track(t, [[A, 1.02], [B, 1.08, E.lin]]) }); be.paint(t); sh[2].at(1420, 902, 300, 0.2, 18); m.at(1470, 905).paint(tn(t), { v: tn.v(t) }); [[b1, 560, 0], [b2, 850, 1.3]].forEach((q, i) => { q[0].at(q[1], 1035 - 5 * Math.abs(Math.sin(t * 1.6 + q[2])), { r: 0.9 * Math.sin(t * 1.9 + q[2]) }); sh[i].at(q[1], 1032, 130, 0.24, 16); }); ok.draw(seg(t, t2 - 0.1, t2 + 0.35)).at(1150, 400); }, -1, B + 1);
+sc.done();

@@ -1,0 +1,8 @@
+// p52: on Earth nobody knows yet: the dark screen, the people who wait, and the clock that turns for more than three hours (from 12:34 to 3:46 at night)
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); V4.pic(G, "pl-waiting", { w: 1920 }).at(960, 540);
+const t1 = W(52, "nobody"), t2 = W(52, "had to wait"), t3 = W(52, "more than"), te = WE(52, "three hours"), CX = 908, CY = 352, hd = (len, w) => S("path", { d: `M0,${len * 0.16} V${-len}`, stroke: "#26221C", "stroke-width": w, "stroke-linecap": "round" }, G), tk = S("path", { d: [...Array(12)].map((_, i) => { const a = i * Math.PI / 6, r = i % 3 ? 52 : 46; return `M${f2(CX + r * Math.sin(a))},${f2(CY - r * Math.cos(a))} L${f2(CX + 57 * Math.sin(a))},${f2(CY - 57 * Math.cos(a))}`; }).join(" "), stroke: "#4A4338", "stroke-width": 4, "stroke-linecap": "round" }, G), h1 = hd(31, 8), h2 = hd(47, 5), pin = S("circle", { cx: CX, cy: CY, r: 5, fill: "#C7402B" }, G), qm = V4.txt(G, "?", { size: 300, fill: "#8FA3AE" }), g1 = V4.tag(G, "more than 3 hours", { size: 46 });
+sc.on((t) => {
+  const c = track(t, [[A, [960, 540, 1.0]], [t2 - 0.3, [965, 535, 1.05], E.lin], [t2 + 0.6, [960, 430, 1.55], E.io2], [B, [965, 436, 1.62], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] }); const m = 34 + 192 * seg(t, t2 - 0.15, te + 1.15, E.io2); h1.setAttribute("transform", `translate(${CX},${CY}) rotate(${f2(m * 0.5)})`); h2.setAttribute("transform", `translate(${CX},${CY}) rotate(${f2(m * 6)})`);
+  const q = land(t, t1), l = land(t, t3); qm.at(1454, 460, { s: q.s, o: q.o * (0.8 + 0.2 * Math.sin(t * 3)) * (1 - seg(t, t2 - 0.2, t2 + 0.2)) }); g1.at(CX, 490, { s: l.s, o: l.o });
+}, -1, B + 1);
+sc.done();

@@ -1,0 +1,10 @@
+// p43: and if something goes wrong, there is a person on the ground who can help
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); V4.pic(G, "pl-icefall", { w: 2300 }).at(960, 470);
+const t1 = W(43, "goes wrong"), t2 = W(43, "there is a"), t3 = W(43, "on the ground"), t4 = W(43, "can help"), sh = H8.shade(G), wo = V4.pic(G, "ctrl-woman", { h: 760, ax: 0.6, ay: 0.985, shadow: true }), ca = PEAK.carry(G, 520, { h: 0.5 }), al = S("g", null, G), wv = [0, 1, 2, 3].map(() => S("path", { stroke: "#2E6A9E", "stroke-width": 11, "stroke-linecap": "round", fill: "none" }, G)), ok = H8.tick(G, 86), D = [600, 330];
+S("circle", { r: 62, fill: H8.paper(G, "#C7402B"), filter: H8.lift(G) }, al); V4.txt(al, "!", { y: 34, size: 98, fill: "#FBF6E8" });
+sc.on((t) => {
+  const c = track(t, [[A, [760, 480, 1.18]], [t1 + 0.4, [720, 460, 1.26], E.io2], [t2 - 0.15, [722, 460, 1.28], E.lin], [t2 + 0.5, [1180, 560, 1.16], E.io2], [t4 - 0.1, [1170, 560, 1.18], E.lin], [t4 + 0.5, [960, 545, 1.0], E.io2], [B, [960, 545, 1.02], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] });
+  const bad = seg(t, t1 - 0.25, t1 + 0.1, E.io2) * (1 - seg(t, t4 + 0.1, t4 + 0.7, E.io2)), x = D[0] + 34 * bad * Math.sin(t * 5.1), y = D[1] + 30 * bad * Math.sin(t * 3.7) + 7 * Math.sin(t * 2); ca.at(x, y, { r: 19 * bad * Math.sin(t * 4.4) + Math.sin(t * 1.6) }).paint(t * 2.7, { v: 2.7 }).load("oxygen", 50, 14 * bad * Math.sin(t * 3.9 + 1) + 2 * Math.sin(t * 2)); V4.xf(al, x + 300, y - 130, { s: land(t, t1).s * (1 + 0.07 * Math.sin(t * 13)), o: land(t, t1).o * (1 - seg(t, t4 + 0.25, t4 + 0.45)) });
+  sh.at(1440, 1000, 200, 0.24, 18); wo.at(1450, 1004, { sy: 1 + 0.003 * Math.sin(t * 2.2) }); const h = [1450 - 0.52 * 298, 1004 - 0.68 * 760]; wv.forEach((p, i) => { const k = ((t * 1.5 + i / 4) % 1 + 1) % 1, r = 60 + 560 * k; p.setAttribute("d", "M" + H8.arc(h[0], h[1], r, 186, 216).map((q) => q.map(f2).join(",")).join(" L")); V4.op(p, 0.9 * Math.sin(Math.PI * Math.min(1, k * 1.1)) * seg(t, t4 - 0.25, t4)); }); ok.draw(seg(t, t4 + 0.35, t4 + 0.75)).at(D[0] + 310, D[1] - 120);
+}, -1, B + 1);
+sc.done();

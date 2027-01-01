@@ -1,0 +1,9 @@
+// p21: on a swivel chair, seen from above: the arms swing left, the chair turns right
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); S("rect", { x: -300, y: -300, width: 2520, height: 1700, fill: H8.paper(G, "#D9B98A") }, G); let d = ""; for (let y = -300; y < 1400; y += 118) d += `M-300,${y} H2220 `; S("path", { d, stroke: "#C6A270", "stroke-width": 5 }, G); S("ellipse", { cx: 960, cy: 560, rx: 640, ry: 560, fill: H8.paper(G, "#7F9FAE"), filter: H8.lift(G) }, G); S("ellipse", { cx: 960, cy: 560, rx: 590, ry: 512, fill: "none", stroke: "#A9C1CB", "stroke-width": 14 }, G);
+const t1 = W(21, "sit on"), t2 = W(21, "lift your"), t3 = W(21, "swing your"), t4 = W(21, "to the left"), t5 = W(21, "the chair"), t6 = W(21, "to the right"), K = 0.62, X = 960, Y = 470, bs = V4.pic(G, "sw-star", { w: 708 * K * 1.06, shadow: true }), se = V4.pic(G, "sw-seat", { w: 703 * K, ax: 0.5, ay: 0.36, shadow: true }), tp = V4.pic(G, "sw-top", { w: 557 * K * 1.05, ax: 0.5, ay: 0.3, shadow: true });
+const al = H8.bow(G, H8.arc(X, Y, 470, 78, -8), { w: 24 }), ar = H8.bow(G, H8.arc(X, Y, 560, 100, 186), { w: 24, color: BLUE }), g1 = V4.tag(G0, "arms: left", { size: 66, color: C.red }), g2 = V4.tag(G0, "chair: right", { size: 66, color: BLUE });
+sc.on((t) => {
+  const c = track(t, [[A, [960, 540, 1.1]], [t3 - 0.2, [960, 540, 1.04], E.io2], [B, [960, 540, 1.07], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] }); const sw = seg(t, t3 - 0.05, t4 + 0.55, E.io2), back = seg(t, t3 + 0.05, t6 + 0.6, E.io2), up = win(t, t2 - 0.1, B + 1, 0.25, 0.2);
+  bs.at(X, Y, { r: 20 }); se.at(X, Y, { r: 34 * back, s: 1 + 0.015 * up }); tp.at(X, Y, { r: 6 * win(t, t1, t3, 0.4, 0.3) - 72 * sw }); al.draw(seg(t, t3 + 0.05, t4 + 0.5, E.io2)); ar.draw(seg(t, t5 - 0.05, t6 + 0.4, E.io2)); const a = land(t, t4), b = land(t, t6); g1.at(1610, 660, { s: a.s, o: a.o }); g2.at(300, 800, { s: b.s, o: b.o });
+}, -1, B + 1);
+sc.done();

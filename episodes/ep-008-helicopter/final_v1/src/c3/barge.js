@@ -1,0 +1,14 @@
+// p27: November 1945, six years after Igor's first flight: a storm breaks a big flat boat apart on the rocks; two men are on it
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]), OV = S("g", null, G0), se = STORM.gale(st, G, { y: 800, over: OV });
+const t1 = W(27, "november"), t2 = W(27, "six years"), t3 = W(27, "off the coast"), t5 = W(27, "breaking"), t6 = W(27, "apart"), t7 = W(27, "the rocks"), t8 = W(27, "two men"), X = 960, Y = 905;
+const rk = V4.pic(G, "rocks", { w: 1560, ax: 0.5, ay: 0.79 }), wr = STORM.wreck(G, 1500), fr = S("g", null, G), sp = [0, 1].map((i) => H8.dust(G, { color: ["#F6F8F5", "#DDE7E8", "#C6D5DA"], n: 34, up: 190, r: 5.5, seed: "bsp" + i })); se.slot(rk.g, 1); se.slot(wr.g, 2); se.slot(fr, 3); sp.forEach((s) => se.slot(s.g, 3)); rk.at(X - 100, Y);
+S("path", { d: "M776,1040 L826,946 L866,912 L905,950 L940,878 L982,926 L1018,890 L1068,956 L1120,1040 Z", fill: H8.paper(G, "#42484E"), filter: H8.lift(G) }, fr); S("path", { d: "M940,878 L982,926 L964,1040 H914 L905,950 Z M1018,890 L1068,956 L1050,1040 H1010 Z M826,946 L866,912 L872,1040 H836 Z", fill: "#5A6168" }, fr);
+// six years earlier, on a card
+const cd = GPS.frame(OV, 470, 290); S("rect", { x: -240, y: -150, width: 480, height: 300, fill: H8.paper(G, "#D3E3E6") }, cd.in); PLACE.hill(cd.in, { x0: -260, x1: 260 }, 92, 12, "#A3B87A", 1.1); const vs = H8.machine(cd.in, "vs300", { w: 390, ax: 0.392, ay: 0.5 }), g1 = V4.tag(OV, "1939", { size: 58 }), g2 = V4.tag(OV, "6 years", { size: 58, color: C.red }), g3 = V4.tag(OV, "1945", { size: 84 }), ar = H8.bow(OV, [[715, 300], [1190, 300]], { w: 15 });
+sc.date(t1 - 0.05, "Connecticut, November 1945");
+sc.on((t) => {
+  const c = track(t, [[A, [960, 480, 0.86]], [t3 - 0.35, [960, 490, 0.89], E.lin], [t3 + 0.8, [960, 660, 1.1], E.io2], [t7 + 0.4, [960, 670, 1.14], E.lin], [t8 + 0.35, [1488, 740, 2.0], E.io2], [B, [1488, 742, 2.1], E.lin]]), q = Math.exp(-3.5 * Math.max(0, t - t6 + 0.1)) * (t > t6 - 0.1 ? 1 : 0); cam({ x: c[0], y: c[1] + 12 * q * Math.sin(t * 36), s: c[2] }); se.paint(t);
+  wr.at(X, Y).paint(t, { crack: seg(t, t5 - 0.25, t5 + 0.2), apart: E.back(seg(t, t6 - 0.3, t6 + 0.45)), rock: 1 }); sp.forEach((s, i) => s.paint(t * 1.5 + i * 0.37, X - 560 + i * 640, Y + 46, 210, 0.9 * (1 - seg(t, t7 + 0.2, t8 + 0.1)))); const o = win(t, t2 - 0.15, t3 - 0.15, 0.3, 0.3);
+  const a = land(t, t2 - 0.15, 0.5); cd.at(450, 300, { s: a.s, o: a.o * o }); vs.at(-40, 6 + 5 * Math.sin(t * 2)).paint(t * 2.2, { v: 2.2 }); const b = land(t, t2 + 0.1), d = land(t, t2 + 0.95), e = land(t, t2 + 1.35); g1.at(450, 492, { s: b.s, o: b.o * o }); ar.draw(seg(t, t2 + 0.35, t2 + 1.2, E.io2), o); g2.at(945, 225, { s: d.s, o: d.o * o }); g3.at(1390, 300, { s: e.s, o: e.o * o });
+}, -1, B + 1);
+sc.done();

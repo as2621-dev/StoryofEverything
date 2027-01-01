@@ -1,0 +1,155 @@
+{
+ "rotor_heli": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/rotor_heli_1.wav",
+   "duration": 6.0,
+   "license": "own",
+   "title": "a helicopter of today, a little way off",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "rotor_far": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/rotor_far_1.wav",
+   "duration": 6.0,
+   "license": "own",
+   "title": "a helicopter far away",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "rotor_old": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/rotor_old_1.wav",
+   "duration": 6.0,
+   "license": "own",
+   "title": "the first helicopters: slow blades and an engine with pistons",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "rotor_quiet": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/rotor_quiet_1.wav",
+   "duration": 6.0,
+   "license": "own",
+   "title": "big slow blades with an electric motor",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "rotor_giant": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/rotor_giant_1.wav",
+   "duration": 6.0,
+   "license": "own",
+   "title": "giant blades that turn very slowly",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "drone_hum": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/drone_hum_1.wav",
+   "duration": 6.0,
+   "license": "own",
+   "title": "a drone with eight motors",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "drone_small": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/drone_small_1.wav",
+   "duration": 5.0,
+   "license": "own",
+   "title": "small electric rotors",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "mars_whirr": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/mars_whirr_1.wav",
+   "duration": 6.0,
+   "license": "own",
+   "title": "the blades on Mars: a soft low hum",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "toy_whirr": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/toy_whirr_1.wav",
+   "duration": 2.4,
+   "license": "own",
+   "title": "the bat: paper blades and a rubber band",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "paper_spin": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/paper_spin_1.wav",
+   "duration": 2.8,
+   "license": "own",
+   "title": "a paper screw that turns",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "engine_old": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/engine_old_1.wav",
+   "duration": 4.2,
+   "license": "own",
+   "title": "an old engine starts",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "engine_run": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/engine_run_1.wav",
+   "duration": 4.0,
+   "license": "own",
+   "title": "an old engine runs",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "paper_tear": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/paper_tear_1.wav",
+   "duration": 0.75,
+   "license": "own",
+   "title": "a sheet of paper is torn",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "telephone": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/telephone_1.wav",
+   "duration": 1.7,
+   "license": "own",
+   "title": "an old telephone",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "bike_chain": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/bike_chain_1.wav",
+   "duration": 3.0,
+   "license": "own",
+   "title": "pedals and a chain",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "vac_pump": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/vac_pump_1.wav",
+   "duration": 5.0,
+   "license": "own",
+   "title": "a pump takes the air out",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ],
+ "jet_pass": [
+  {
+   "file": "E:/Youtube/Story of Everything/episodes/ep-008-helicopter/build_r1/sfx8/jet_pass_1.wav",
+   "duration": 3.4,
+   "license": "own",
+   "title": "an airliner passes, a little way off",
+   "credit": "made for this channel with episodes/ep-008-helicopter/build_r1/make_sfx.py"
+  }
+ ]
+}

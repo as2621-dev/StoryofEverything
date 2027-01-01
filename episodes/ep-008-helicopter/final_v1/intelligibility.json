@@ -1,0 +1,474 @@
+[
+ {
+  "i": 0,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Milan, around 1489. Leonardo da Vinci was looking for a way to fly straight up. He swung a thin ruler through the air. When he tilted it a little, the air pushed his whole arm along. What if something tilted went round and round, like a screw going into wood?"
+ },
+ {
+  "i": 1,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "So he drew it. A huge screw of cloth, pushed round by people. It will rise high, he wrote. He also wrote how to test it. Make a small one out of paper, with a thin steel wire in the middle. Twist the wire, and let go."
+ },
+ {
+  "i": 2,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Mars, April 19th, 2021. A small helicopter lifted off the ground. It was the first flying machine that ever took off on another planet."
+ },
+ {
+  "i": 3,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.963,
+  "diff": [],
+  "mix": "that took more than 500 years. How do we get from this sheet of paper to a helicopter on Mars? And if we can fly on Mars, why do you still have to walk to the top of Mount Everest?"
+ },
+ {
+  "i": 4,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Five questions stand between Leonardo's paper and Mars. Can it fly at all? Can it carry us? Can it help us? Can it fly without us? And can it fly on another planet?"
+ },
+ {
+  "i": 5,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "So the story has five chapters, the toy, the builder, the rope, the drone, and Mars."
+ },
+ {
+  "i": 6,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 1. The Toy"
+ },
+ {
+  "i": 7,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.963,
+  "diff": [],
+  "mix": "Can it fly at all? Leonardo never built his big screw. His notebooks ended up in a library. And for almost 400 years, hardly anybody knew this page. So the answer came from somewhere else. It came from a toy."
+ },
+ {
+  "i": 8,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Iowa, in the autumn of 1878, a father came home with something hidden in his hands, and he tossed it into the air. His two boys waited for it to fall. Instead, it flew across the room and bumped against the ceiling."
+ },
+ {
+  "i": 9,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "It was made of cork, bamboo, and paper. A twisted rubber band turned two paper screws, one this way and one that way. The oldest toys like it that we know come from China, long before Leonardo. The boys called theirs The Bat. Their names were Wilbur and Orville Wright. And later they built a famous airplane."
+ },
+ {
+  "i": 10,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.978,
+  "diff": [],
+  "mix": "The bat works like a ceiling fan. Stand under one, and you feel the wind. The blades push the air down, and the air pushes the blades up. A fan is far too heavy to rift itself, but the bat weighed almost nothing. So it flew."
+ },
+ {
+  "i": 11,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "A few years later, the boys built their own bats, each one bigger than the last. A bigger bat should fly even better. Instead, the bigger the bat, the less it flew."
+ },
+ {
+  "i": 12,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "They had no idea why, so they went back to their kites. A toy could fly, but could one ever be big enough for a person?"
+ },
+ {
+  "i": 13,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 2 The Builder"
+ },
+ {
+  "i": 14,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.959,
+  "diff": [],
+  "mix": "Can it carry us? In Kiev, a mother told her son about Leonardo da Vinci and his flying machines. The boy's name was Igor Sikorsky. By 1901, when he was 12, he had built a small helicopter with a rubber band. Now, he wanted one he could sit in."
+ },
+ {
+  "i": 15,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "In 1907, a machine in France lifted a man two feet off the ground, with an engine. So, it could be done. But nobody could steer it, and four men had to hold it steady."
+ },
+ {
+  "i": 16,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.982,
+  "diff": [],
+  "mix": "Two years later, Igor was 20, and his own helicopter was ready. He started the engine. The blades turned, and it stayed on the ground. It was a hundred pounds too heavy, as much as a very big dog. The next year, he built another one. This one could lift itself, but it could not lift Igor."
+ },
+ {
+  "i": 17,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Why is big so hard? Take a building block. Now build one that is twice as long, twice as wide, and twice as high. You need eight blocks. But look at it from above, and you see only four."
+ },
+ {
+  "i": 18,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "It is the same with a flying machine. Build it twice as big and it weighs eight times as much. But its blades are flat, so there is only four times as much blade to carry it. That is what went wrong with the boys' bats in Iowa."
+ },
+ {
+  "i": 19,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.971,
+  "diff": [],
+  "mix": "So Igor needed an engine that was very strong and very light. And there was none. He built airplanes instead, got famous, and moved to America. It took 30 years until he tried again."
+ },
+ {
+  "i": 20,
+  "mix_vs_clean": 0.967,
+  "mix_vs_script": 0.967,
+  "diff": [
+   [
+    "14",
+    "14th"
+   ]
+  ],
+  "mix": "Connecticut, September 14th, 1939. Igor was 50 now, and he sat in a helicopter again. This time, the engine was strong enough. But a strong engine makes a new problem."
+ },
+ {
+  "i": 21,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Sit on a swivel chair. Lift your feet and swing your arms to the left. The chair turns to the right. In a helicopter, the engine turns the big blades one way, so the rest of it wants to turn the other way, with you inside. That is why Igor put a small set of blades on the tail, a tail rotor. It pushes sideways and holds the body still."
+ },
+ {
+  "i": 22,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "To be safe, the helicopter was tied to the ground with cables. Igor gave it power."
+ },
+ {
+  "i": 23,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "And it lifted off. The next spring, he flew it without the cables. Most helicopters are still built like this."
+ },
+ {
+  "i": 24,
+  "mix_vs_clean": 0.982,
+  "mix_vs_script": 0.938,
+  "diff": [
+   [
+    "the",
+    "a"
+   ]
+  ],
+  "mix": "Later, a jet engine turned the blades. It was strong and light, and that helped. Because the higher you go, the thinner the air gets. In 1972, an almost empty helicopter climbed to nearly 41,000 feet, as high as the airplanes that take you on vacation. Igor was 83, and he lived to see it."
+ },
+ {
+  "i": 25,
+  "mix_vs_clean": 0.95,
+  "mix_vs_script": 1.0,
+  "diff": [
+   [
+    "they",
+    "it"
+   ]
+  ],
+  "mix": "But Igor's machine can do something even better. It can stand still in the air. What is that good for?"
+ },
+ {
+  "i": 26,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 3. The Rope"
+ },
+ {
+  "i": 27,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Can it help us? Let's go back to November 1945, six years after Igor's first flight. Off the coast of Connecticut, a storm was breaking a big flat boat apart on the rocks. Two men were on it. The beach was only a mile away, but no boat could get to them."
+ },
+ {
+  "i": 28,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Igor's factory was close by, so the police called there. His test pilot flew out to land on the boat and pick the men up. But there was no place to land, and he had to turn round."
+ },
+ {
+  "i": 29,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.955,
+  "diff": [],
+  "mix": "Then he came back with something new, a line that could pull a person up. The helicopter stood still in the storm, and the first man came up. He was sat down on the beach, then the helicopter went back for the other one."
+ },
+ {
+  "i": 30,
+  "mix_vs_clean": 0.977,
+  "mix_vs_script": 0.977,
+  "diff": [
+   [
+    "to",
+    "too"
+   ]
+  ],
+  "mix": "He came up too, but 30 feet below the helicopter, the line got stuck. Now he hung there in the storm, and he could not go up or down. So the pilot flew him to the beach. Like that, both men were safe."
+ },
+ {
+  "i": 31,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Why can't an airplane do that? Think of a kite on a day without wind. It flies as long as you run. Stop, and it comes down. An airplane has to rush forward all the time, too. In a helicopter, only the blades rush, and the rest can stand still."
+ },
+ {
+  "i": 32,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Today, the line helps animals, too. In the south of Africa, people hunt rhinos for their horns. So some rhinos have to move to a safer place. But a rhino weighs as much as a small car. And where it lives, there is often no road."
+ },
+ {
+  "i": 33,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "So, it flies. Animal doctors give it something to make it sleep, and they cover its eyes. Then it hangs on the line by its feet, upside down. The doctors were worried about that, so they tested it. It breathes a little better like this than lying on its side. About ten minutes later, it is at a truck, on its way to a new home."
+ },
+ {
+  "i": 34,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "But somebody has to sit in that helicopter, even in a storm. What about the places that are too dangerous for a pilot?"
+ },
+ {
+  "i": 35,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 4 The Drone"
+ },
+ {
+  "i": 36,
+  "mix_vs_clean": 0.979,
+  "mix_vs_script": 0.979,
+  "diff": [
+   [
+    "is",
+    "was"
+   ]
+  ],
+  "mix": "Can it fly without us? Mount Everest in the spring of 2026. Right above the base camp, there was a river of ice. It moves and it breaks. For years, guides have carried oxygen and supplies through it on their backs. One trip takes six to seven hours."
+ },
+ {
+  "i": 37,
+  "mix_vs_clean": 0.97,
+  "mix_vs_script": 0.955,
+  "diff": [
+   [
+    "rangi",
+    "ringi"
+   ]
+  ],
+  "mix": "Lakpa Ringi Sherpa is one of these guides, and he is 22. Every time we carried loads through the icefall, we prayed. He says, can't a helicopter just take everybody to the top?"
+ },
+ {
+  "i": 38,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.947,
+  "diff": [],
+  "mix": "In 2005, one really did land there. It stayed for 3 minutes and 50 seconds. But that was a test. The pilot was alone, and he had taken out everything he did not need. Even the other seats."
+ },
+ {
+  "i": 39,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "On the top of Everest, there is only a third of the air we have down here. And three things need air. The blades have less to push against. The engine gets weak. And you could not think straight after about two minutes without a mask. That is too little for a helicopter full of people. So you still have to walk."
+ },
+ {
+  "i": 40,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "But take away two of the three. An electric motor burns no fuel, so it runs without air. And if nobody sits inside, nobody has to breathe. That is a drone."
+ },
+ {
+  "i": 41,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.959,
+  "diff": [],
+  "mix": "Now, something hums over the heads of the guides. The ice lies far below the top, so there was enough air for the blades. In about ten minutes, the drone is across, with oxygen for the climbers. On the way back, it takes their trash down. In one spring, that was more than 6,000 pounds, as much as two small cars."
+ },
+ {
+  "i": 42,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "It needs no tail because half of its rotors turn one way and half the other way. But it wants to tip over all the time, like a broom that you balance on your hand. So a small computer keeps it level many times a second."
+ },
+ {
+  "i": 43,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "And if something goes wrong, there is a person on the ground who can help. But what if there is nobody for millions of miles, and almost no air?"
+ },
+ {
+  "i": 44,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.667,
+  "diff": [],
+  "mix": "Chapter 5 Mars"
+ },
+ {
+  "i": 45,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Can it fly on another planet? On Mars, the air is about a hundred times thinner than ours. Here, you would have to go more than twice as high as any helicopter has ever been to find air like that. An electric motor does not mind. But the blades still need something to push against."
+ },
+ {
+  "i": 46,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "California, December 2014. Engineers put a small helicopter into a big chamber and pumped the air out until it was as thin as on Mars. One of them held a joystick. If it could fly in here, it could fly on Mars."
+ },
+ {
+  "i": 47,
+  "mix_vs_clean": 0.969,
+  "mix_vs_script": 0.969,
+  "diff": [
+   [
+    "and",
+    "then"
+   ]
+  ],
+  "mix": "it lifted off. Then it wobbled. It bounced, then it crashed on its side, and pieces of its blades flew through the chamber. So it could fly, but nobody could steer it."
+ },
+ {
+  "i": 48,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.956,
+  "diff": [],
+  "mix": "Mimi Ong led the team that had to solve this. She grew up in Burma and Malaysia, and she loved math. When she was 16, she flew to America, alone. A lot of people thought it was not possible to fly at Mars, she says."
+ },
+ {
+  "i": 49,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.952,
+  "diff": [],
+  "mix": "In the chamber, a hand on a joystick was not good enough. And on Mars, there was not even a hand. A radio signal took about 15 minutes to get there. Move the joystick here, and it would be far too late."
+ },
+ {
+  "i": 50,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.93,
+  "diff": [],
+  "mix": "So the helicopter had to balance itself 500 times a second. In one blink of your eye, that is 50 times or more. It did that with a computer like the one in a phone."
+ },
+ {
+  "i": 51,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.971,
+  "diff": [],
+  "mix": "April 19th, 2021. A robot car had carried the helicopter to Mars under its belly, and now it stood on the ground, alone. On Earth, Mimi Ong had written a speech, in case it failed."
+ },
+ {
+  "i": 52,
+  "mix_vs_clean": 0.963,
+  "mix_vs_script": 0.963,
+  "diff": [
+   [
+    "thirty nine",
+    "39"
+   ]
+  ],
+  "mix": "The blades spun, about five times as fast as on most helicopters here. It lifted off. It stayed up for 39 seconds, and it landed. But on Earth, nobody knew yet. They had to wait for more than three hours."
+ },
+ {
+  "i": 53,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.938,
+  "diff": [],
+  "mix": "Then the first picture came in. It showed the ground of Mars, and on it, a small shadow. The helicopter was in the air. Mimi Ong tore up her speech. The helicopter was built for five flights. It made 72."
+ },
+ {
+  "i": 54,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Look at it closely. It has two rotors, and they turn opposite ways, like the bat that bumped against the ceiling in Iowa. And under its solar panel, there is a small piece of cloth. It comes from the airplane that the two boys built in 1903."
+ },
+ {
+  "i": 55,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.962,
+  "diff": [],
+  "mix": "One thing on Leonardo's page is still open. He wanted people to lift themselves. In Canada, in 2013, a man sat between four giant rotors, half a football field across. He pedaled, but he went up, 11 feet high, with nothing but his legs. Big blades that turn slowly need very little power."
+ },
+ {
+  "i": 56,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "What if every helicopter needed so little? Then a quiet one, with a battery, could pick you up from your roof. The first electric flying taxis are being tested now, but none of them comes to your roof yet. And maybe one day, one will even take you up Everest. Bring a mask."
+ },
+ {
+  "i": 57,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.963,
+  "diff": [],
+  "mix": "The easiest place to fly in the whole solar system is Titan, a moon of Saturn. The air there is four times thicker than ours. And if you weigh 70 pounds here, you would weigh only 10 there. In 2034, a helicopter as big as a small car is supposed to land on Titan."
+ },
+ {
+  "i": 58,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Nobody knows if Leonardo ever tried his little paper screw, but maybe one day a child on Titan makes one with a thin steel wire in the middle. The child twists the wire and lets go."
+ },
+ {
+  "i": 59,
+  "mix_vs_clean": 0.875,
+  "mix_vs_script": 1.0,
+  "diff": [
+   [
+    "then",
+    "and"
+   ]
+  ],
+  "mix": "And it goes up, and up, and up."
+ },
+ {
+  "i": 60,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more."
+ }
+]

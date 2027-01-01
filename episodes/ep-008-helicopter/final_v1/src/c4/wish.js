@@ -1,0 +1,8 @@
+// p37: can't a helicopter just take everybody to the top? A helicopter drawn in dashes, and a question mark
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); V4.pic(G, "pl-everest", { w: 2300 }).at(960, 640);
+const t1 = W(37, "helicopter"), t2 = W(37, "take everybody"), t3 = W(37, "to the top"), TOP = [1295, 228], P = [[210, 872], [330, 896], [462, 884], [588, 908]].map((q, i) => { const p = V4.pic(G, "climb-b", { h: [236, 226, 240, 230][i], ax: 0.5, ay: 0.985, shadow: true }); return [p, q[0], q[1]]; }), PT = V4.path(PEAK.curve([[430, 455], [640, 380], [900, 250], [1090, 172], [1206, 142]])), dl = S("path", { stroke: C.red, "stroke-width": 11, "stroke-linecap": "round", "stroke-dasharray": "2 26", fill: "none" }, G), gh = PEAK.ghost(G, 330, C.red), qm = V4.txt(G, "?", { size: 230, fill: C.red, halo: "#F4EFE2", hw: 22 }), rg = H8.ring(G, 70, { w: 10 });
+sc.on((t) => {
+  const c = track(t, [[A, [860, 600, 1.08]], [t2 + 0.5, [840, 600, 1.1], E.lin], [t3 + 0.5, [960, 545, 1.0], E.io2], [B, [960, 542, 1.03], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] }); P.forEach((p, i) => { const u = seg(t, t2 + i * 0.12, t2 + 0.36 + i * 0.12, E.lin); p[0].at(p[1], p[2] - 34 * Math.sin(Math.PI * u), { r: 0.7 * Math.sin(t * 1.8 + i * 1.7) }); });
+  const l = land(t, t1 - 0.05), u = seg(t, t3 - 0.25, t3 + 0.55, E.io2), q = PT.atL(PT.L * u); gh.at(q[0], q[1] + 5 * Math.sin(t * 3), { s: l.s, o: l.o }); dl.setAttribute("d", u > 0.02 ? PT.part(0, PT.L * u) : "M-9,-9"); const m = land(t, t3 + 0.6); qm.at(690, 250, { s: m.s, o: m.o, r: 7 * Math.sin(t * 2.4) }); rg.draw(seg(t, t3 + 0.3, t3 + 0.7, E.io2)).at(TOP[0], TOP[1] + 12);
+}, -1, B + 1);
+sc.done();

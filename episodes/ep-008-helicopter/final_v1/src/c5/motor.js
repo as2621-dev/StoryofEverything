@@ -1,0 +1,9 @@
+// p45: an electric motor does not mind that, but the blades still need something to push against
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); PLACE.mars(st, G, { x0: -500, x1: 2420, y: 640, top: -400, seed: "mo" });
+const t1 = W(45, "an electric"), t2 = W(45, "does not mind"), t3 = W(45, "but the blades"), t4 = W(45, "something to"), t5 = W(45, "push against"), sh = H8.shade(G, { color: "#4A1F12" }), m = H8.machine(G, "marsheli", { w: 740, ax: 0.518, ay: 0.98 }), X = 590, Y = 905, l1 = GPS.dim(G, { color: C.ink, w: 6, tick: 0 }), l2 = GPS.dim(G, { color: C.ink, w: 6, tick: 0 }), b1 = SHOW.badge(G, 172, "motor"), b2 = SHOW.badge(G, 172, "blades"), dt = FAR.dots(G, { n: 3, x0: 1205, x1: 1420, y0: 396, y1: 446, r: 9, seed: "mo3" }), ok = H8.tick(G, 66), qm = V4.txt(G, "?", { size: 150, fill: C.red, halo: "#F4EFE2", hw: 16 }), g1 = V4.tag(G, "needs no air", { size: 54, color: H8.GREEN }), g2 = V4.tag(G, "need air", { size: 54, color: C.red });
+sc.on((t) => {
+  const c = track(t, [[A, [860, 560, 1.08]], [t1 + 0.4, [960, 545, 1.0], E.io2], [B, [960, 542, 1.03], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] }); sh.at(X, Y + 2, 330, 0.3, 26); m.at(X, Y).paint(t * 0.9, { v: 0.9 }); const p = m.on([0.53, 0.56]), q = m.on([0.95, 0.09]);
+  const a = land(t, t1), b = land(t, t3 + 0.1), e = land(t, t2 + 0.1), f = land(t, t4 + 0.05), h = land(t, t5 - 0.1); l1.paint(p[0], p[1], 1146, 706, seg(t, t1 - 0.12, t1 + 0.2), 1); l2.paint(q[0], q[1], 1146, 372, seg(t, t3, t3 + 0.3), 1); b1.at(1310, 742, { s: a.s, o: a.o }).paint(t, {}); b2.at(1310, 338, { s: b.s, o: b.o }).paint(t, { v: 0.9 }); dt.paint(t, 3 * seg(t, t4 - 0.1, t5), b.o);
+  ok.draw(seg(t, t2 + 0.05, t2 + 0.45)).at(1452, 640); g1.at(1690, 776, { s: e.s, o: e.o }); g2.at(1660, 386, { s: f.s, o: f.o }); qm.at(1660, 326, { s: h.s, o: h.o, r: 6 * Math.sin(t * 2.3) });
+}, -1, B + 1);
+sc.done();

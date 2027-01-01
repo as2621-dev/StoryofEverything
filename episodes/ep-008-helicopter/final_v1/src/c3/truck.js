@@ -1,0 +1,9 @@
+// p33: about ten minutes later it is at a truck
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]), OV = S("g", null, G0); PLACE.africa(st, G, { x0: -500, x1: 2400, y: 800, top: -300 }); PLACE.acacia(G, 640, 850, 330); PLACE.acacia(G, 1840, 860, 380); S("path", { d: "M700,900 C1100,892 1600,896 2400,900 V1040 C1600,1050 1100,1048 640,1040 Z", fill: H8.paper(G, "#D9BE8E"), filter: H8.lift(G) }, G);
+const t1 = W(33, "ten minutes"), t2 = W(33, "it is at"), t3 = W(33, "a truck"), sh = [0, 1].map(() => H8.shade(G)), tr = MORE.truck(G, "truck-now", 680), du = H8.dust(G, { color: ["#D9BE8E", "#C9AB7A"], n: 22, r: 11, up: 80, seed: "td" }), sl = WILD.sling(G, 700, { rw: 0.5 }), RH = 350 * 660 / 778, ck = WILD.clock(OV, 128), g1 = V4.tag(OV, "10 minutes", { size: 54 });
+sc.on((t) => {
+  const c = track(t, [[A, [900, 540, 1.0]], [t2, [960, 545, 1.03], E.io2], [B, [990, 555, 1.08], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] }); tr.at(1170, 1000, 0); sh[0].at(1510, 998, 340, 0.24, 18);
+  const u = seg(t, A - 0.7, t2 + 0.1, E.out2), x = mix(-700, 960, u), v = clamp((1 - u) * 1.6, 0, 1), dn = seg(t, t2 - 0.3, B - 0.05, E.io2), y = 190 + 90 * dn + 6 * Math.sin(t * 2.2); sl.at(x, y, { r: 6 * v }).paint(t * 2.7, { v: 2.7 }); const s = sl.start(), th = -(14 * v + 2.2 * Math.sin(t * 2) * (1 - dn)) * Math.PI / 180, L = mix(330, 990 - RH * 0.95 - (190 + 90 + 0.36 * 700 * 394 / 1057), dn), px = s[0] + L * Math.sin(th), py = s[1] + L * Math.cos(th); sl.line(px, py, {}).rhino(px, py, { r: -th * 57 * 0.4 }); sh[1].at(px, 992, 130, 0.12 + 0.12 * dn, 13); du.paint(t, px, 990, 330, 0.7 * dn);
+  const a = land(t, A + 0.15, 0.4), b = land(t, t1 + 0.1), m = 10 * seg(t, t1 - 0.2, t1 + 0.55, E.io2); ck.at(330, 330, { s: a.s, o: a.o }).paint(m, 240); g1.at(330, 530, { s: b.s, o: b.o });
+}, -1, B + 1);
+sc.done();

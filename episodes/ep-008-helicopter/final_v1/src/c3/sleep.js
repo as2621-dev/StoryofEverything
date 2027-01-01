@@ -1,0 +1,8 @@
+// p33: animal doctors make it sleep, and they cover its eyes
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); PLACE.africa(st, G, { x0: -300, x1: 2300, y: 700, top: -200 }); PLACE.acacia(G, 170, 760, 420); PLACE.acacia(G, 1770, 770, 360); WILD.bush(G, 1640, 860, 130);
+const t1 = W(33, "animal doctors"), t2 = W(33, "make it sleep"), t2b = W(33, "sleep"), t3 = W(33, "they cover"), t4 = W(33, "its eyes"), K = 1230, X = 985, Y = 1015, HH = K * 835 / 1158, sh = H8.shade(G), rh = V4.pic(G, "rhino-bare", { w: K, ax: 0.5, ay: 0.985, shadow: true }), cl = V4.pic(G, "rhino-cloth", { w: K, ax: 0.5, ay: 0.985 }), gr = PLACE.grass(G, { x0: -100, x1: 2100, y: 1000, dy: 70, n: 60, h: 44, color: "#9A8F4E", seed: "slg" }), zz = [0, 1, 2].map((i) => V4.txt(G, "z", { size: 84 + 26 * i, fill: BLUE, halo: "#F8F1DE", hw: 12 }));
+sc.on((t) => {
+  const c = track(t, [[A, [960, 540, 1.0]], [t3 - 0.25, [955, 560, 1.05], E.lin], [t4 + 0.05, [690, 760, 1.85], E.io2], [B, [688, 760, 1.92], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] }); const sy = 1 + 0.006 * Math.sin(t * 1.9), cv = 1 - seg(t, t3 - 0.05, t3 + 0.4, E.out2); rh.at(X, Y, { sy }); cl.at(X - 40 * cv, Y - 330 * cv, { sy, r: 6 * cv, o: seg(t, t3 - 0.05, t3 + 0.07) }); sh.at(X, Y - 12, 560, 0.24, 34); gr.paint(t, 0.12, 0);
+  zz.forEach((z, i) => { const u = (((t - t2b) * 0.5 - i * 0.3) % 1 + 1) % 1, on = t > t2b + i * 0.6 ? 1 : 0; z.at(X - 0.47 * K - 40 - 90 * u - i * 10, Y - 0.42 * HH - 220 * u, { s: 0.6 + 0.6 * u, o: on * Math.sin(Math.PI * u) * (1 - seg(t, t3 - 0.1, t3 + 0.3)), r: 10 * Math.sin(u * 7) }); });
+}, -1, B + 1);
+sc.done();

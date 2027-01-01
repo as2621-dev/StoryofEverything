@@ -1,0 +1,8 @@
+// p50: in one blink of your eye that is fifty times or more: the eye closes once, fifty marks fill up
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); PLACE.dunes(st, G, { y: 960 });
+const t1 = W(50, "in one"), t2 = W(50, "blink"), te = WE(50, "of your eye"), t3 = W(50, "fifty"), t4 = W(50, "or more"), ey = GPS.eye(G, 760), br = S("path", { d: "M-330,-10 C-200,-120 180,-130 330,-22 C180,-86 -190,-80 -330,-10 Z", fill: H8.paper(G, "#3A2A20"), filter: H8.lift(G) }, G), N0 = 50, tk = [...Array(62)].map((_, i) => S("rect", { x: -7, y: -34, width: 14, height: 68, rx: 7, fill: "#C9B58F" }, G)), g1 = V4.tag(G, "50 times", { size: 84, color: C.red }), g2 = V4.tag(G, "or more", { size: 60 });
+sc.on((t) => {
+  cam({ x: 960, y: 540, s: track(t, [[A, 1.0], [B, 1.05, E.lin]]) }); const a = t2 - 0.05, b = te + 0.1, m = mix(a, b, 0.45), u = t < m ? 1 - seg(t, a, m, E.io2) : seg(t, m + 0.08, b, E.io2); ey.g.setAttribute("transform", "translate(960,380)"); ey.set(u, 0.16 * Math.sin(t * 0.8), 0.1); br.setAttribute("transform", `translate(960,${f2(196 + 26 * (1 - u))})`);
+  const n = N0 * seg(t, a, b, E.lin) + 12 * seg(t, t4 - 0.05, t4 + 0.45, E.lin), X = (i) => 960 + (i - 24.5) * 27; tk.forEach((q, i) => { const on = i < n; q.setAttribute("transform", `translate(${f2(X(i))},720) scale(1,${f2(on ? 1 : 0.62)})`); q.setAttribute("fill", on ? "#C7402B" : "#C9B58F"); V4.op(q, i < N0 ? seg(t, A + 0.1, A + 0.4) : on ? 1 : 0); }); const l = land(t, t3), h = land(t, t4 + 0.05); g1.at(900, 890, { s: l.s, o: l.o }); g2.at(1260, 890, { s: h.s, o: h.o });
+}, -1, B + 1);
+sc.done();

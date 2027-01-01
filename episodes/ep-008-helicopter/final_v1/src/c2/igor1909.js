@@ -1,0 +1,11 @@
+// p16: 1909, Igor is twenty. The engine starts, the blades turn, and it stays on the ground
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); PLACE.field(st, G, { x0: -300, x1: 2220, y: 770, top: -200 }); [[1700, 810, 440], [1860, 800, 330], [140, 800, 360]].forEach((q, i) => PLACE.tree(G, q[0], q[1], q[2], i % 2 ? { c: "#86A268" } : {})); const cl = V4.clouds(G, [[1, 520, 190, 420, 6, 0.8]]);
+const t1 = W(16, "igor was"), t2 = W(16, "twenty"), t3 = W(16, "his own"), t4 = W(16, "he started"), t5 = W(16, "the blades"), t6 = W(16, "it stayed"), Y = 985, X = 1130, sh = [0, 1].map(() => H8.shade(G)), sm = FX.smoke(G, { n: 14, colors: ["#8C8F8E", "#A8A9A5", "#C3C2BA"], rise: 210, drift: 90, r0: 12, r1: 46, speed: 0.6 }), m = H8.machine(G, "igor1909", { h: 660, ax: 0.52, ay: 0.985 }), ig = V4.pic(G, "igor20", { h: 470, ax: 0.42, ay: 0.985, shadow: true }), tg = V4.tag(G, "Igor, 20", { size: 60 }), gr = PLACE.grass(G, { x0: -100, x1: 2020, y: 975, dy: 90, n: 70, h: 34 }), dust = H8.dust(G, { leaf: true, color: ["#A9A35E", "#8B9A55", "#C9B870"], up: 60, seed: "ig9" }), ar = H8.bow(G, [[X, 250], [X, 120]], { w: 20 });
+[...ar.g.children][0].setAttribute("stroke-dasharray", "3 34"); const tn = H8.turns([[t5 - 0.3, 0], [t5 + 1.1, 1.7], [B, 1.8]]);
+sc.date(A + 0.4, "Kyiv, 1909");
+sc.on((t) => {
+  const c = track(t, [[A, [860, 600, 1.16]], [t3, [900, 590, 1.12], E.io2], [t4 - 0.2, [1080, 620, 1.2], E.io2], [t5 - 0.1, [1080, 610, 1.18], E.lin], [t5 + 0.8, [1010, 540, 1.0], E.io2], [B, [1010, 540, 1.03], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] }); cl(t);
+  const on = seg(t, t4 + 0.1, t4 + 0.5), sk = on * (1.6 * Math.sin(t * 47) + 1.0 * Math.sin(t * 31)), hop = 5 * Math.abs(Math.sin(t * 9)) * seg(t, t5 + 0.8, t6); m.at(X + sk, Y - hop, { r: 0.35 * sk }).paint(tn(t), { v: tn.v(t) }); sh[0].at(X, Y - 4, 250, 0.22, 22); ig.at(640, Y, { r: 0.6 * Math.sin(t * 1.8) - 1.2 * seg(t, t5, t5 + 0.8) }); sh[1].at(640, Y, 95, 0.2, 13); sm.paint(t, X + 60, Y - 150, 0.75 * on);
+  gr.paint(t, 0.75 * seg(t, t5, t5 + 1), X); dust.paint(t, X, Y, 760, 0.9 * seg(t, t5 + 0.2, t5 + 1)); const l = land(t, t2); tg.at(420, 640, { s: l.s, o: l.o }); ar.draw(seg(t, t5 + 0.7, t5 + 1.3, E.io2), 1 - seg(t, t6, t6 + 0.4));
+}, -1, B + 1);
+sc.done();

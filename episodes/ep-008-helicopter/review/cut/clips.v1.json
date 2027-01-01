@@ -1,0 +1,938 @@
+[
+ {
+  "id": "v1-0-1",
+  "ch": "c0",
+  "start": 0.0,
+  "kind": "Milan, around 1489: Leonardo swings a thin ruler through the air. Held at a slant, the air pushes it up",
+  "scene": "ruler",
+  "end": 14.26,
+  "line": "Milan, around 1489. Leonardo da Vinci was looking for a way to fly straight up. He swung a thin ruler through the air. When he tilted it a little, the air pushed his whole arm along."
+ },
+ {
+  "id": "v1-0-2",
+  "ch": "c0",
+  "start": 14.26,
+  "kind": "The slanted strip goes round and round and leaves a screw behind it; beside it, a screw goes into wood",
+  "scene": "screw",
+  "end": 20.29,
+  "line": "What if something tilted went round and round, like a screw going into wood?"
+ },
+ {
+  "id": "v1-0-3",
+  "ch": "c0",
+  "start": 20.29,
+  "kind": "His page: the pen draws the big screw of cloth and the people who push it. \"It will rise high\"",
+  "scene": "pen",
+  "end": 31.55,
+  "line": "So he drew it, a huge screw of cloth, pushed round by people. \"It will rise high,\" he wrote. He also wrote how to test it."
+ },
+ {
+  "id": "v1-0-4",
+  "ch": "c0",
+  "start": 31.55,
+  "kind": "How to test it: a small one out of paper, with a steel wire in the middle. A hand twists the wire and lets go",
+  "scene": "small",
+  "end": 39.93,
+  "line": "Make a small one out of paper, with a thin steel wire in the middle. Twist the wire, and let go."
+ },
+ {
+  "id": "v1-0-5",
+  "ch": "c0",
+  "start": 39.93,
+  "kind": "Mars, 2021: in the same place, the turning paper becomes turning blades, and the small helicopter lifts off",
+  "scene": "mars1",
+  "end": 50.39,
+  "line": "Mars, April 19th, 2021. A small helicopter lifted off the ground. It was the first flying machine that ever took off on another planet."
+ },
+ {
+  "id": "v1-0-6",
+  "ch": "c0",
+  "start": 50.39,
+  "kind": "Five hundred years lie between the sheet of paper and the helicopter on Mars",
+  "scene": "years",
+  "end": 57.7,
+  "line": "That took more than five hundred years. How do we get from this sheet of paper to a helicopter on Mars?"
+ },
+ {
+  "id": "v1-0-7",
+  "ch": "c0",
+  "start": 57.7,
+  "kind": "We fly on Mars, but you still walk up Mount Everest",
+  "scene": "walkup",
+  "end": 62.48,
+  "line": "And if we can fly on Mars, why do you still have to walk to the top of Mount Everest?"
+ },
+ {
+  "id": "v1-0-8",
+  "ch": "c0",
+  "start": 62.48,
+  "kind": "The channel intro: the world of our banner jumps up in layers, and everything in it moves",
+  "scene": "intro",
+  "end": 66.88,
+  "line": "(no words: the channel's own six notes)"
+ },
+ {
+  "id": "v1-0-9",
+  "ch": "c0",
+  "start": 66.88,
+  "kind": "Five questions between Leonardo's paper and Mars: five red circles on his page",
+  "scene": "questions",
+  "end": 80.99,
+  "line": "Five questions stand between Leonardo's paper and Mars. Can it fly at all? Can it carry us? Can it help us? Can it fly without us? And can it fly on another planet?"
+ },
+ {
+  "id": "v1-0-10",
+  "ch": "c0",
+  "start": 80.99,
+  "kind": "The five chapters: each card opens on its word",
+  "scene": "roadmap",
+  "end": 91.433,
+  "line": "So the story has five chapters. The toy. The builder. The rope. The drone. And Mars."
+ },
+ {
+  "id": "v1-1-1",
+  "ch": "c1",
+  "start": 91.433,
+  "kind": "Card 1 opens to the full picture. The first question: Leonardo never built his big screw",
+  "scene": "card1",
+  "end": 100.15,
+  "line": "Chapter one, the toy. Can it fly at all? Leonardo never built his big screw."
+ },
+ {
+  "id": "v1-1-2",
+  "ch": "c1",
+  "start": 100.15,
+  "kind": "His notebook goes on a library shelf, and four hundred years go by. The answer comes from a toy",
+  "scene": "shelf",
+  "end": 110.84,
+  "line": "His notebooks ended up in a library, and for almost four hundred years, hardly anybody knew this page. So the answer came from somewhere else. It came from a toy."
+ },
+ {
+  "id": "v1-1-3",
+  "ch": "c1",
+  "start": 110.84,
+  "kind": "Iowa, 1878: the father throws the thing into the air, the boys wait for it to fall, and it bumps against the ceiling",
+  "scene": "iowa",
+  "end": 126.32,
+  "line": "Iowa, in the autumn of 1878. A father came home with something hidden in his hands, and he tossed it into the air. His two boys waited for it to fall. Instead, it flew across the room and bumped against the ceiling."
+ },
+ {
+  "id": "v1-1-4",
+  "ch": "c1",
+  "start": 126.32,
+  "kind": "The toy, big: cork, bamboo and paper. The rubber band turns one paper screw this way and one that way",
+  "scene": "parts",
+  "end": 135.66,
+  "line": "It was made of cork, bamboo and paper. A twisted rubber band turned two paper screws, one this way and one that way."
+ },
+ {
+  "id": "v1-1-5",
+  "ch": "c1",
+  "start": 135.66,
+  "kind": "The oldest toys like it come from China. The boys called theirs the bat; later they built a famous airplane",
+  "scene": "china",
+  "end": 148.31,
+  "line": "The oldest toys like it that we know come from China, long before Leonardo. The boys called theirs the bat. Their names were Wilbur and Orville Wright, and later they built a famous airplane."
+ },
+ {
+  "id": "v1-1-6",
+  "ch": "c1",
+  "start": 148.31,
+  "kind": "It works like a ceiling fan: the blades push the air down, and the air pushes the blades up",
+  "scene": "fan",
+  "end": 158.41,
+  "line": "The bat works like a ceiling fan. Stand under one, and you feel the wind. The blades push the air down, and the air pushes the blades up."
+ },
+ {
+  "id": "v1-1-7",
+  "ch": "c1",
+  "start": 158.41,
+  "kind": "A fan is far too heavy to lift itself; the bat weighs almost nothing",
+  "scene": "heavy",
+  "end": 166.14,
+  "line": "A fan is far too heavy to lift itself. But the bat weighed almost nothing, so it flew."
+ },
+ {
+  "id": "v1-1-8",
+  "ch": "c1",
+  "start": 166.14,
+  "kind": "Their own bats, each one bigger than the last: the bigger the bat, the less it flew",
+  "scene": "bigger",
+  "end": 179.06,
+  "line": "A few years later, the boys built their own bats, each one bigger than the last. A bigger bat should fly even better. Instead, the bigger the bat, the less it flew."
+ },
+ {
+  "id": "v1-1-9",
+  "ch": "c1",
+  "start": 179.06,
+  "kind": "They go back to their kites. The first question has its answer; the second one: big enough for a person?",
+  "scene": "kites",
+  "end": 189.767,
+  "line": "They had no idea why, so they went back to their kites. A toy could fly. But could one ever be big enough for a person?"
+ },
+ {
+  "id": "v1-2-1",
+  "ch": "c2",
+  "start": 189.767,
+  "kind": "Card 2 opens to the full picture. The second question: can it carry us?",
+  "scene": "card2",
+  "end": 195.54,
+  "line": "Chapter two, the builder. Can it carry us?"
+ },
+ {
+  "id": "v1-2-2",
+  "ch": "c2",
+  "start": 195.54,
+  "kind": "Kyiv: a mother tells her son Igor Sikorsky about Leonardo's flying machines, and they come alive in the dark room",
+  "scene": "kyiv",
+  "end": 203.93,
+  "line": "In Kyiv, a mother told her son about Leonardo da Vinci and his flying machines. The boy's name was Igor Sikorsky."
+ },
+ {
+  "id": "v1-2-3",
+  "ch": "c2",
+  "start": 203.93,
+  "kind": "1901: he is twelve, and his small helicopter with a rubber band flies. Now he wants one he can sit in",
+  "scene": "igor12",
+  "end": 211.33,
+  "line": "By 1901, when he was twelve, he had built a small helicopter with a rubber band. Now he wanted one he could sit in."
+ },
+ {
+  "id": "v1-2-4",
+  "ch": "c2",
+  "start": 211.33,
+  "kind": "France, 1907: an engine lifts a man two feet off the ground; four men have to hold the machine steady",
+  "scene": "france",
+  "end": 223.84,
+  "line": "In 1907, a machine in France lifted a man two feet off the ground, with an engine. So it could be done. But nobody could steer it, and four men had to hold it steady."
+ },
+ {
+  "id": "v1-2-5",
+  "ch": "c2",
+  "start": 223.84,
+  "kind": "1909: Igor is twenty. The engine starts, the blades turn, and it stays on the ground",
+  "scene": "igor1909",
+  "end": 234.27,
+  "line": "Two years later, Igor was twenty, and his own helicopter was ready. He started the engine. The blades turned. And it stayed on the ground."
+ },
+ {
+  "id": "v1-2-6",
+  "ch": "c2",
+  "start": 234.27,
+  "kind": "A hundred pounds too heavy, as much as a very big dog. The next one lifts itself, but not Igor",
+  "scene": "dog",
+  "end": 245.44,
+  "line": "It was a hundred pounds too heavy, as much as a very big dog. The next year, he built another one. This one could lift itself. But it could not lift Igor."
+ },
+ {
+  "id": "v1-2-7",
+  "ch": "c2",
+  "start": 245.44,
+  "kind": "Why big is hard: twice as long, wide and high makes eight blocks, but from above you see only four",
+  "scene": "blocks",
+  "end": 258.78,
+  "line": "Why is big so hard? Take a building block. Now build one that is twice as long, twice as wide and twice as high. You need eight blocks. But look at it from above, and you see only four."
+ },
+ {
+  "id": "v1-2-8",
+  "ch": "c2",
+  "start": 258.78,
+  "kind": "The same with a flying machine: eight times the weight, only four times the blade",
+  "scene": "eightfour",
+  "end": 272.72,
+  "line": "It is the same with a flying machine. Build it twice as big, and it weighs eight times as much. But its blades are flat, so there is only four times as much blade to carry it. That is what went wrong with the boys' bats in Iowa."
+ },
+ {
+  "id": "v1-2-9",
+  "ch": "c2",
+  "start": 272.72,
+  "kind": "There is no engine that is strong and light enough: he builds airplanes, gets famous, moves to America, and thirty years go by",
+  "scene": "noengine",
+  "end": 285.56,
+  "line": "So Igor needed an engine that was very strong and very light, and there was none. He built airplanes instead, got famous, and moved to America. It took thirty years until he tried again."
+ },
+ {
+  "id": "v1-2-10",
+  "ch": "c2",
+  "start": 285.56,
+  "kind": "Connecticut, 1939: Igor sits in a helicopter again. The engine is strong enough, but now the body wants to turn",
+  "scene": "vs300",
+  "end": 298.3,
+  "line": "Connecticut, September 14th, 1939. Igor was fifty now, and he sat in a helicopter again. This time, the engine was strong enough. But a strong engine makes a new problem."
+ },
+ {
+  "id": "v1-2-11",
+  "ch": "c2",
+  "start": 298.3,
+  "kind": "On a swivel chair: swing your arms to the left, and the chair turns to the right",
+  "scene": "chair",
+  "end": 304.74,
+  "line": "Sit on a swivel chair, lift your feet, and swing your arms to the left. The chair turns to the right."
+ },
+ {
+  "id": "v1-2-12",
+  "ch": "c2",
+  "start": 304.74,
+  "kind": "The helicopter from above: the blades turn one way, the body the other way; the small blades on the tail push sideways and hold it",
+  "scene": "tail",
+  "end": 322.63,
+  "line": "In a helicopter, the engine turns the big blades one way, so the rest of it wants to turn the other way, with you inside. That is why Igor put a small set of blades on the tail, a tail rotor. It pushes sideways and holds the body still."
+ },
+ {
+  "id": "v1-2-13",
+  "ch": "c2",
+  "start": 322.63,
+  "kind": "Tied to the ground with cables, it lifts off",
+  "scene": "tied",
+  "end": 332.46,
+  "line": "To be safe, the helicopter was tied to the ground with cables. Igor gave it power. And it lifted off."
+ },
+ {
+  "id": "v1-2-14",
+  "ch": "c2",
+  "start": 332.46,
+  "kind": "The next spring it flies without the cables. Most helicopters are still built like this",
+  "scene": "spring",
+  "end": 338.23,
+  "line": "The next spring, he flew it without the cables. Most helicopters are still built like this."
+ },
+ {
+  "id": "v1-2-15",
+  "ch": "c2",
+  "start": 338.23,
+  "kind": "A jet engine turns the blades: strong and light. The higher you go, the thinner the air gets",
+  "scene": "thin",
+  "end": 348.45,
+  "line": "Later, a jet engine turned the blades. It was strong and light, and that helped, because the higher you go, the thinner the air gets."
+ },
+ {
+  "id": "v1-2-16",
+  "ch": "c2",
+  "start": 348.45,
+  "kind": "1972: an almost empty helicopter climbs to nearly 41,000 feet, as high as airplanes fly. Igor is eighty-three and lives to see it",
+  "scene": "record",
+  "end": 360.91,
+  "line": "In 1972, an almost empty helicopter climbed to nearly forty-one thousand feet, as high as the airplanes that take you on vacation. Igor was eighty-three, and he lived to see it."
+ },
+ {
+  "id": "v1-2-17",
+  "ch": "c2",
+  "start": 360.91,
+  "kind": "The second question has its answer. A helicopter can stand still in the air: what is that good for?",
+  "scene": "page2",
+  "end": 370.3,
+  "line": "But Igor's machine can do something even better. It can stand still in the air. What is that good for?"
+ },
+ {
+  "id": "v1-3-1",
+  "ch": "c3",
+  "start": 370.3,
+  "kind": "Card 3 opens to the full picture. The third question: can it help us?",
+  "scene": "card3",
+  "end": 375.71,
+  "line": "Chapter three, the rope. Can it help us?"
+ },
+ {
+  "id": "v1-3-2",
+  "ch": "c3",
+  "start": 375.71,
+  "kind": "November 1945: a storm breaks a big flat boat apart on the rocks, with two men on it",
+  "scene": "barge",
+  "end": 387.47,
+  "line": "Let's go back to November 1945, six years after Igor's first flight. Off the coast of Connecticut, a storm was breaking a big flat boat apart on the rocks. Two men were on it."
+ },
+ {
+  "id": "v1-3-3",
+  "ch": "c3",
+  "start": 387.47,
+  "kind": "The beach is only a mile away, but no boat can get to them",
+  "scene": "mile",
+  "end": 391.24,
+  "line": "The beach was only a mile away, but no boat could get to them."
+ },
+ {
+  "id": "v1-3-4",
+  "ch": "c3",
+  "start": 391.24,
+  "kind": "The telephone rings in Igor's factory; his test pilot runs to the helicopter and flies out. But there is no place to land",
+  "scene": "factory",
+  "end": 402.56,
+  "line": "Igor's factory was close by, so the police called there. His test pilot flew out to land on the boat and pick the men up. But there was no place to land, and he had to turn round."
+ },
+ {
+  "id": "v1-3-5",
+  "ch": "c3",
+  "start": 402.56,
+  "kind": "The pilot comes back with a line. The helicopter stands still in the storm, and the first man comes up",
+  "scene": "line1",
+  "end": 411.82,
+  "line": "Then he came back with something new, a line that could pull a person up. The helicopter stood still in the storm, and the first man came up."
+ },
+ {
+  "id": "v1-3-6",
+  "ch": "c3",
+  "start": 411.82,
+  "kind": "He is set down on the beach, and the helicopter goes back for the other one",
+  "scene": "beach1",
+  "end": 415.89,
+  "line": "He was set down on the beach, and the helicopter went back for the other one."
+ },
+ {
+  "id": "v1-3-7",
+  "ch": "c3",
+  "start": 415.89,
+  "kind": "The second man comes up too, but thirty feet below the helicopter the line gets stuck",
+  "scene": "stuck",
+  "end": 426.08,
+  "line": "He came up, too. But thirty feet below the helicopter, the line got stuck. Now he hung there in the storm, and he could not go up or down."
+ },
+ {
+  "id": "v1-3-8",
+  "ch": "c3",
+  "start": 426.08,
+  "kind": "The pilot flies him to the beach like that. Both men are safe",
+  "scene": "safe",
+  "end": 431.78,
+  "line": "So the pilot flew him to the beach like that. Both men were safe."
+ },
+ {
+  "id": "v1-3-9",
+  "ch": "c3",
+  "start": 431.78,
+  "kind": "Why can't an airplane do that? A kite on a day without wind flies as long as you run. Stop, and it comes down",
+  "scene": "whyplane",
+  "end": 441.46,
+  "line": "Why can't an airplane do that? Think of a kite on a day without wind. It flies as long as you run. Stop, and it comes down."
+ },
+ {
+  "id": "v1-3-10",
+  "ch": "c3",
+  "start": 441.46,
+  "kind": "An airplane has to rush forward, too. In a helicopter, only the blades rush, and the rest can stand still",
+  "scene": "plane",
+  "end": 449.83,
+  "line": "An airplane has to rush forward all the time, too. In a helicopter, only the blades rush, and the rest can stand still."
+ },
+ {
+  "id": "v1-3-11",
+  "ch": "c3",
+  "start": 449.83,
+  "kind": "Today the line helps animals: rhinos have to move to a safer place, because people hunt them for their horns",
+  "scene": "today",
+  "end": 461.25,
+  "line": "Today, the line helps animals, too. In the south of Africa, people hunt rhinos for their horns, so some rhinos have to move to a safer place."
+ },
+ {
+  "id": "v1-3-12",
+  "ch": "c3",
+  "start": 461.25,
+  "kind": "A rhino weighs as much as a small car, and where it lives, there is often no road",
+  "scene": "weighs",
+  "end": 467.65,
+  "line": "But a rhino weighs as much as a small car, and where it lives, there is often no road."
+ },
+ {
+  "id": "v1-3-13",
+  "ch": "c3",
+  "start": 467.65,
+  "kind": "So it flies. Animal doctors make it sleep and cover its eyes",
+  "scene": "comes",
+  "end": 474.98,
+  "line": "So it flies. Animal doctors give it something to make it sleep, and they cover its eyes."
+ },
+ {
+  "id": "v1-3-14",
+  "ch": "c3",
+  "start": 474.98,
+  "kind": "It hangs on the line by its feet, upside down",
+  "scene": "hang",
+  "end": 479.38,
+  "line": "Then it hangs on the line by its feet, upside down."
+ },
+ {
+  "id": "v1-3-15",
+  "ch": "c3",
+  "start": 479.38,
+  "kind": "The doctors tested it: like this, it breathes a little better than lying on its side",
+  "scene": "test",
+  "end": 487.81,
+  "line": "The doctors were worried about that, so they tested it. It breathes a little better like this than lying on its side."
+ },
+ {
+  "id": "v1-3-16",
+  "ch": "c3",
+  "start": 487.81,
+  "kind": "Ten minutes later it is at a truck, on its way to a new home",
+  "scene": "truck",
+  "end": 493.21,
+  "line": "About ten minutes later, it is at a truck, on its way to a new home."
+ },
+ {
+  "id": "v1-3-17",
+  "ch": "c3",
+  "start": 493.21,
+  "kind": "But somebody has to sit in that helicopter, even in a storm. The third question has its answer; the fourth one is lit",
+  "scene": "storm4",
+  "end": 503.233,
+  "line": "But somebody has to sit in that helicopter, even in a storm. What about the places that are too dangerous for a pilot?"
+ },
+ {
+  "id": "v1-4-1",
+  "ch": "c4",
+  "start": 503.233,
+  "kind": "Card 4 opens to the full picture. The fourth question: can it fly without us?",
+  "scene": "card4",
+  "end": 509.38,
+  "line": "Chapter four, the drone. Can it fly without us?"
+ },
+ {
+  "id": "v1-4-2",
+  "ch": "c4",
+  "start": 509.38,
+  "kind": "Mount Everest, spring 2026: the river of ice right above the base camp. It moves, and it breaks",
+  "scene": "icefall",
+  "end": 519.45,
+  "line": "Mount Everest, in the spring of 2026. Right above the base camp, there is a river of ice. It moves, and it breaks."
+ },
+ {
+  "id": "v1-4-3",
+  "ch": "c4",
+  "start": 519.45,
+  "kind": "For years, guides have carried oxygen and supplies through it on their backs: six to seven hours for one trip",
+  "scene": "guides",
+  "end": 527.54,
+  "line": "For years, guides have carried oxygen and supplies through it on their backs. One trip takes six to seven hours."
+ },
+ {
+  "id": "v1-4-4",
+  "ch": "c4",
+  "start": 527.54,
+  "kind": "Lakpa Ringi Sherpa, twenty-two, one of these guides: \"we prayed\"",
+  "scene": "lakpa",
+  "end": 537.81,
+  "line": "Lakpa Ringi Sherpa is one of these guides, and he is twenty-two. \"Every time we carried loads through the icefall, we prayed,\" he says."
+ },
+ {
+  "id": "v1-4-5",
+  "ch": "c4",
+  "start": 537.81,
+  "kind": "Can't a helicopter just take everybody to the top? In 2005, one really did land there, for three minutes and fifty seconds",
+  "scene": "wish",
+  "end": 550.22,
+  "line": "Can't a helicopter just take everybody to the top? In 2005, one really did land there. It stayed for three minutes and fifty seconds. But that was a test."
+ },
+ {
+  "id": "v1-4-6",
+  "ch": "c4",
+  "start": 550.22,
+  "kind": "But that was a test: the pilot was alone and had taken out everything, even the other seats",
+  "scene": "alone",
+  "end": 556.31,
+  "line": "The pilot was alone, and he had taken out everything he did not need, even the other seats."
+ },
+ {
+  "id": "v1-4-7",
+  "ch": "c4",
+  "start": 556.31,
+  "kind": "On the top there is only a third of the air we have down here",
+  "scene": "third",
+  "end": 561.09,
+  "line": "On the top of Everest, there is only a third of the air we have down here."
+ },
+ {
+  "id": "v1-4-8",
+  "ch": "c4",
+  "start": 561.09,
+  "kind": "Three things need air: the blades, the engine and you",
+  "scene": "threeair",
+  "end": 572.86,
+  "line": "And three things need air. The blades have less to push against. The engine gets weak. And you could not think straight after about two minutes, without a mask."
+ },
+ {
+  "id": "v1-4-9",
+  "ch": "c4",
+  "start": 572.86,
+  "kind": "Too little for a helicopter full of people, so you still have to walk",
+  "scene": "toolittle",
+  "end": 578.95,
+  "line": "That is too little for a helicopter full of people. So you still have to walk."
+ },
+ {
+  "id": "v1-4-10",
+  "ch": "c4",
+  "start": 578.95,
+  "kind": "Take away two of the three: an electric motor needs no air, and nobody sits inside. That is a drone",
+  "scene": "nobody",
+  "end": 591.41,
+  "line": "But take away two of the three. An electric motor burns no fuel, so it runs without air. And if nobody sits inside, nobody has to breathe. That is a drone."
+ },
+ {
+  "id": "v1-4-11",
+  "ch": "c4",
+  "start": 591.41,
+  "kind": "The drone hums over the heads of the guides; above the ice there is enough air for its blades",
+  "scene": "hums",
+  "end": 599.39,
+  "line": "Now something hums over the heads of the guides. The ice lies far below the top, so there is enough air for the blades."
+ },
+ {
+  "id": "v1-4-12",
+  "ch": "c4",
+  "start": 599.39,
+  "kind": "In about ten minutes it is across, with oxygen. On the way back it takes the trash down",
+  "scene": "across",
+  "end": 607.35,
+  "line": "In about ten minutes, the drone is across, with oxygen for the climbers. On the way back, it takes their trash down."
+ },
+ {
+  "id": "v1-4-13",
+  "ch": "c4",
+  "start": 607.35,
+  "kind": "In one spring that was more than six thousand pounds, as much as two small cars",
+  "scene": "pounds",
+  "end": 612.8,
+  "line": "In one spring, that was more than six thousand pounds, as much as two small cars."
+ },
+ {
+  "id": "v1-4-14",
+  "ch": "c4",
+  "start": 612.8,
+  "kind": "It needs no tail: half of its rotors turn one way and half the other way",
+  "scene": "notail",
+  "end": 619.04,
+  "line": "It needs no tail, because half of its rotors turn one way and half the other way."
+ },
+ {
+  "id": "v1-4-15",
+  "ch": "c4",
+  "start": 619.04,
+  "kind": "It wants to tip over all the time, like a broom on your hand, so a small computer keeps it level",
+  "scene": "tips",
+  "end": 628.77,
+  "line": "But it wants to tip over all the time, like a broom that you balance on your hand. So a small computer keeps it level, many times a second."
+ },
+ {
+  "id": "v1-4-16",
+  "ch": "c4",
+  "start": 628.77,
+  "kind": "If something goes wrong, there is a person on the ground who can help",
+  "scene": "ctrl",
+  "end": 633.25,
+  "line": "And if something goes wrong, there is a person on the ground who can help."
+ },
+ {
+  "id": "v1-4-17",
+  "ch": "c4",
+  "start": 633.25,
+  "kind": "But what if there is nobody for millions of miles, and almost no air? The fifth question is lit",
+  "scene": "space",
+  "end": 640.6,
+  "line": "But what if there is nobody for millions of miles? And almost no air?"
+ },
+ {
+  "id": "v1-5-1",
+  "ch": "c5",
+  "start": 640.6,
+  "kind": "Card 5 opens to the full picture. The fifth question: can it fly on another planet?",
+  "scene": "card5",
+  "end": 647.06,
+  "line": "Chapter five, Mars. Can it fly on another planet?"
+ },
+ {
+  "id": "v1-5-2",
+  "ch": "c5",
+  "start": 647.06,
+  "kind": "The air on Mars is about a hundred times thinner: here you would have to go more than twice as high as any helicopter has been",
+  "scene": "air100",
+  "end": 657.33,
+  "line": "On Mars, the air is about a hundred times thinner than ours. Here, you would have to go more than twice as high as any helicopter has ever been to find air like that."
+ },
+ {
+  "id": "v1-5-3",
+  "ch": "c5",
+  "start": 657.33,
+  "kind": "An electric motor does not mind, but the blades still need something to push against",
+  "scene": "motor",
+  "end": 662.89,
+  "line": "An electric motor does not mind. But the blades still need something to push against."
+ },
+ {
+  "id": "v1-5-4",
+  "ch": "c5",
+  "start": 662.89,
+  "kind": "California, 2014: a small helicopter in a big chamber, and the air is pumped out",
+  "scene": "chamber",
+  "end": 673.32,
+  "line": "California, December 2014. Engineers put a small helicopter into a big chamber and pumped the air out, until it was as thin as on Mars."
+ },
+ {
+  "id": "v1-5-5",
+  "ch": "c5",
+  "start": 673.32,
+  "kind": "One of the engineers holds a joystick. If it could fly in here, it could fly on Mars",
+  "scene": "joy",
+  "end": 678.48,
+  "line": "One of them held a joystick. If it could fly in here, it could fly on Mars."
+ },
+ {
+  "id": "v1-5-6",
+  "ch": "c5",
+  "start": 678.48,
+  "kind": "It lifts off, wobbles, bounces and crashes on its side; pieces of its blades fly through the chamber",
+  "scene": "lift1",
+  "end": 688.4,
+  "line": "It lifted off. Then it wobbled. It bounced, and it crashed on its side, and pieces of its blades flew through the chamber."
+ },
+ {
+  "id": "v1-5-7",
+  "ch": "c5",
+  "start": 688.4,
+  "kind": "So it could fly, but nobody could steer it",
+  "scene": "steer",
+  "end": 692.38,
+  "line": "So it could fly. But nobody could steer it."
+ },
+ {
+  "id": "v1-5-8",
+  "ch": "c5",
+  "start": 692.38,
+  "kind": "MiMi Aung leads the team: from Burma and Malaysia, good at math, and at sixteen alone to America",
+  "scene": "mimi",
+  "end": 703.02,
+  "line": "MiMi Aung led the team that had to solve this. She grew up in Burma and Malaysia, and she loved math. When she was sixteen, she flew to America, alone."
+ },
+ {
+  "id": "v1-5-9",
+  "ch": "c5",
+  "start": 703.02,
+  "kind": "\"A lot of people thought it was not possible to fly at Mars\"",
+  "scene": "notpossible",
+  "end": 707.4,
+  "line": "\"A lot of people thought it was not possible to fly at Mars,\" she says."
+ },
+ {
+  "id": "v1-5-10",
+  "ch": "c5",
+  "start": 707.4,
+  "kind": "In the chamber, a hand on a joystick is not good enough, and on Mars there is not even a hand",
+  "scene": "hand",
+  "end": 714.31,
+  "line": "In the chamber, a hand on a joystick was not good enough. And on Mars, there is not even a hand."
+ },
+ {
+  "id": "v1-5-11",
+  "ch": "c5",
+  "start": 714.31,
+  "kind": "A radio signal takes about fifteen minutes: move the joystick here, and it is far too late",
+  "scene": "fifteen",
+  "end": 721.26,
+  "line": "A radio signal took about fifteen minutes to get there. Move the joystick here, and it would be far too late."
+ },
+ {
+  "id": "v1-5-12",
+  "ch": "c5",
+  "start": 721.26,
+  "kind": "So the helicopter balances itself, five hundred times a second: fifty times in one blink, with a computer like the one in a phone",
+  "scene": "balance",
+  "end": 734.55,
+  "line": "So the helicopter had to balance itself, five hundred times a second. In one blink of your eye, that is fifty times or more. It did that with a computer like the one in a phone."
+ },
+ {
+  "id": "v1-5-13",
+  "ch": "c5",
+  "start": 734.55,
+  "kind": "Mars, April 19th, 2021: the robot car has set the helicopter down and drives away",
+  "scene": "ground21",
+  "end": 744.15,
+  "line": "April 19th, 2021. A robot car had carried the helicopter to Mars under its belly, and now it stood on the ground, alone."
+ },
+ {
+  "id": "v1-5-14",
+  "ch": "c5",
+  "start": 744.15,
+  "kind": "On Earth, MiMi Aung has written a speech, in case it fails",
+  "scene": "speech",
+  "end": 749.02,
+  "line": "On Earth, MiMi Aung had written a speech, in case it failed."
+ },
+ {
+  "id": "v1-5-15",
+  "ch": "c5",
+  "start": 749.02,
+  "kind": "The blades spin about five times as fast as on most helicopters here",
+  "scene": "fast",
+  "end": 754.92,
+  "line": "The blades spun, about five times as fast as on most helicopters here."
+ },
+ {
+  "id": "v1-5-16",
+  "ch": "c5",
+  "start": 754.92,
+  "kind": "It lifts off, stays up for thirty-nine seconds, and lands",
+  "scene": "up39",
+  "end": 761.21,
+  "line": "It lifted off. It stayed up for thirty-nine seconds, and it landed."
+ },
+ {
+  "id": "v1-5-17",
+  "ch": "c5",
+  "start": 761.21,
+  "kind": "On Earth nobody knows yet: they have to wait for more than three hours",
+  "scene": "waiting",
+  "end": 767.7,
+  "line": "But on Earth, nobody knew yet. They had to wait for more than three hours."
+ },
+ {
+  "id": "v1-5-18",
+  "ch": "c5",
+  "start": 767.7,
+  "kind": "The first picture comes in: the ground of Mars, and on it a small shadow",
+  "scene": "firstpic",
+  "end": 777.25,
+  "line": "Then the first picture came in. It showed the ground of Mars, and on it a small shadow. The helicopter was in the air."
+ },
+ {
+  "id": "v1-5-19",
+  "ch": "c5",
+  "start": 777.25,
+  "kind": "MiMi Aung tears up the speech. It was built for five flights and made seventy-two",
+  "scene": "tore",
+  "end": 784.58,
+  "line": "MiMi Aung tore up her speech. The helicopter was built for five flights. It made seventy-two."
+ },
+ {
+  "id": "v1-5-20",
+  "ch": "c5",
+  "start": 784.58,
+  "kind": "Two rotors that turn opposite ways, like the bat that bumped against the ceiling in Iowa",
+  "scene": "closely",
+  "end": 793.28,
+  "line": "Look at it closely. It has two rotors, and they turn opposite ways, like the bat that bumped against the ceiling in Iowa."
+ },
+ {
+  "id": "v1-5-21",
+  "ch": "c5",
+  "start": 793.28,
+  "kind": "Under its solar panel is a small piece of cloth from the airplane of 1903. All five questions have their answer",
+  "scene": "cloth",
+  "end": 803.467,
+  "line": "And under its solar panel, there is a small piece of cloth. It comes from the airplane that the two boys built in 1903."
+ },
+ {
+  "id": "v1-6-1",
+  "ch": "c6",
+  "start": 803.467,
+  "kind": "One thing on Leonardo's page is still open: people who lift themselves",
+  "scene": "open6",
+  "end": 810.0,
+  "line": "One thing on Leonardo's page is still open. He wanted people to lift themselves."
+ },
+ {
+  "id": "v1-6-2",
+  "ch": "c6",
+  "start": 810.0,
+  "kind": "Canada, 2013: a man sits between four giant rotors, half a football field across. He pedals, and he goes up eleven feet",
+  "scene": "atlas6",
+  "end": 822.4,
+  "line": "In Canada, in 2013, a man sat between four giant rotors, half a football field across. He pedaled, and he went up, eleven feet high, with nothing but his legs."
+ },
+ {
+  "id": "v1-6-3",
+  "ch": "c6",
+  "start": 822.4,
+  "kind": "Big blades that turn slowly need very little power",
+  "scene": "slowbig",
+  "end": 826.28,
+  "line": "Big blades that turn slowly need very little power."
+ },
+ {
+  "id": "v1-6-4",
+  "ch": "c6",
+  "start": 826.28,
+  "kind": "What if a quiet one with a battery could pick you up from your roof? On screen: \"hoped for\"",
+  "scene": "roof6",
+  "end": 833.57,
+  "line": "What if every helicopter needed so little? Then a quiet one with a battery could pick you up from your roof."
+ },
+ {
+  "id": "v1-6-5",
+  "ch": "c6",
+  "start": 833.57,
+  "kind": "The first electric flying taxis are being tested now, but none of them comes to your roof yet",
+  "scene": "taxis6",
+  "end": 839.16,
+  "line": "The first electric flying taxis are being tested now, but none of them comes to your roof yet."
+ },
+ {
+  "id": "v1-6-6",
+  "ch": "c6",
+  "start": 839.16,
+  "kind": "Maybe one day, one will even take you up Everest. Bring a mask",
+  "scene": "top6",
+  "end": 844.78,
+  "line": "And maybe one day, one will even take you up Everest. Bring a mask."
+ },
+ {
+  "id": "v1-6-7",
+  "ch": "c6",
+  "start": 844.78,
+  "kind": "The easiest place to fly in the whole solar system: Titan, a moon of Saturn",
+  "scene": "planets6",
+  "end": 850.87,
+  "line": "The easiest place to fly in the whole solar system is Titan, a moon of Saturn."
+ },
+ {
+  "id": "v1-6-8",
+  "ch": "c6",
+  "start": 850.87,
+  "kind": "The air there is four times thicker, and seventy pounds here are only ten there",
+  "scene": "thick6",
+  "end": 858.19,
+  "line": "The air there is four times thicker than ours. And if you weigh seventy pounds here, you would weigh only ten there."
+ },
+ {
+  "id": "v1-6-9",
+  "ch": "c6",
+  "start": 858.19,
+  "kind": "2034: a helicopter as big as a small car is supposed to land on Titan. On screen: \"planned\"",
+  "scene": "dfly6",
+  "end": 864.26,
+  "line": "In 2034, a helicopter as big as a small car is supposed to land on Titan."
+ },
+ {
+  "id": "v1-6-10",
+  "ch": "c6",
+  "start": 864.26,
+  "kind": "Leonardo's table: nobody knows if he ever tried his little paper screw",
+  "scene": "didhe6",
+  "end": 868.17,
+  "line": "Nobody knows if Leonardo ever tried his little paper screw."
+ },
+ {
+  "id": "v1-6-11",
+  "ch": "c6",
+  "start": 868.17,
+  "kind": "Maybe one day, a child on Titan makes one, twists the wire, and lets go",
+  "scene": "child6",
+  "end": 877.54,
+  "line": "But maybe one day, a child on Titan makes one, with a thin steel wire in the middle. The child twists the wire, and lets go."
+ },
+ {
+  "id": "v1-6-12",
+  "ch": "c6",
+  "start": 877.54,
+  "kind": "And it goes up, and up, and up: through the haze of Titan, out to Saturn",
+  "scene": "up6",
+  "end": 883.96,
+  "line": "And it goes up, and up, and up."
+ },
+ {
+  "id": "v1-6-13",
+  "ch": "c6",
+  "start": 883.96,
+  "kind": "The closing card: the whole world of our banner, alive. Twice a week, follow and subscribe",
+  "scene": "end6",
+  "end": 900.7333333333333,
+  "line": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more."
+ }
+]

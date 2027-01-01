@@ -1,0 +1,8 @@
+// p31: an airplane has to rush forward all the time too
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0); PLACE.sky(st, G, "#DCE8E4", [["#CFE0E1", 760, 0.4], ["#BCD4DC", 540, 1.7], ["#A6C5D3", 320, 3], ["#8FB4C8", 120, 4.2]], { x0: -60, x1: 1980 });
+const t1 = W(31, "rush"), t2 = W(31, "all the time"), cl = [[1, 200, 230, 520], [2, 900, 860, 620], [1, 1600, 430, 420], [2, 2200, 200, 480], [1, 2700, 900, 560]].map((q) => [V4.pic(G, "cloud" + q[0], { w: q[3] }), q]), wd = [...Array(22)].map((_, i) => { const r = Kit.rng("pw" + i); return [S("path", { stroke: "#FFFFFF", "stroke-width": 5, "stroke-linecap": "round", fill: "none" }, G), r() * 2400, 210 + 640 * r(), 0.8 + 0.5 * r(), 90 + 130 * r()]; }), pl = V4.pic(G, "airliner", { w: 1330, shadow: true }), ar = H8.bow(G, [[1610, 560], [1850, 560]], { w: 30 }), g1 = V4.tag(G, "always forward", { size: 70, color: C.red });
+sc.on((t) => {
+  cl.forEach((c) => { const v = 620 + c[1][3] * 0.35; c[0].at((((c[1][1] - v * t) % 3200) + 3200) % 3200 - 600, c[1][2], { o: 0.92 }); }); wd.forEach((e) => { const x = (((e[1] - 1900 * e[3] * t) % 2500) + 2500) % 2500 - 300, w = Math.exp(-Math.pow((e[2] - 560) / 90, 2)) * Math.exp(-Math.pow((x - 900) / 560, 2)) * (e[2] < 560 ? -70 : 70); e[0].setAttribute("d", `M${f2(x)},${f2(e[2] + w)} q${f2(-e[4] / 2)},0 ${f2(-e[4])},${f2(w * 0.05)}`); e[0].setAttribute("opacity", 0.55); });
+  const x = 880 + 26 * seg(t, t1 - 0.2, t1 + 0.5, E.io2); pl.at(x, 540 + 9 * Math.sin(t * 1.8), { r: 0.5 * Math.sin(t * 1.4) }); ar.draw(seg(t, t1 - 0.1, t1 + 0.35, E.io2)); const l = land(t, t2); g1.at(960, 880, { s: l.s, o: l.o });
+}, -1, B + 1);
+sc.done();

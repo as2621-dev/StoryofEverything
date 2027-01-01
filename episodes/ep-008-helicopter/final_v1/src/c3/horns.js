@@ -1,0 +1,8 @@
+// p32: in the south of Africa people hunt rhinos for their horns (no hunter in the picture, only the horn)
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]), OV = S("g", null, G0); PLACE.africa(st, G, { x0: -300, x1: 2300, y: 820, top: -200 }); PLACE.acacia(G, 1790, 850, 400); WILD.bush(G, 860, 880, 100);
+const t1 = W(32, "the south"), t2 = W(32, "africa"), t3 = W(32, "rhinos"), t4 = W(32, "their horns"), K = 920, sh = H8.shade(G), rh = V4.pic(G, "rhino", { w: K, ax: 0.5, ay: 0.985, shadow: true }), rg = H8.ring(G, 92, { w: 12 }), gr = PLACE.grass(G, { x0: 700, x1: 2100, y: 960, dy: 100, n: 46, h: 44, color: "#9A8F4E", seed: "hg" }), fm = GPS.frame(OV, 560, 640), mp = V4.map(fm.in, { center: [21, -4], scale: 520, r: [330, 370], k: 10, edge: 2.5, res: "110m" }), q = mp.P([24.5, -26.5]), r2 = H8.ring(fm.in, 92, { w: 10 }), g1 = V4.tag(OV, "the south of Africa", { size: 54 });
+sc.on((t) => {
+  const c = track(t, [[A, [960, 540, 1.0]], [t3 - 0.1, [975, 545, 1.02], E.lin], [t4 + 0.35, [1190, 620, 1.3], E.io2], [B, [1195, 622, 1.33], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] }); const X = 1330, Y = 1000; rh.at(X, Y, { r: 0.4 * Math.sin(t * 1.4) }); sh.at(X, Y - 4, 400, 0.22, 26); gr.paint(t, 0.15, 0);
+  const a = land(t, A + 0.12, 0.5), o = 1 - seg(t, t4 - 0.35, t4), dx = -500 * (1 - o); fm.at(400 + dx, 430, { s: a.s, o: a.o * o }); r2.draw(seg(t, t1 - 0.1, t2 + 0.1, E.io2)).at(q[0], q[1]); const b = land(t, t1 + 0.1); g1.at(400 + dx, 800, { s: b.s, o: b.o * o }); rg.draw(seg(t, t4 - 0.05, t4 + 0.5, E.io2)).at(X + 0.43 * K, Y - 0.79 * K * 630 / 1153);
+}, -1, B + 1);
+sc.done();

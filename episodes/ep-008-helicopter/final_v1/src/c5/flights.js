@@ -1,0 +1,10 @@
+// p53: it was built for five flights and made seventy-two: five red hops, then four rows of eighteen, far over the land
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); PLACE.mars(st, G, { x0: -900, x1: 2820, y: 470, top: -700, seed: "fl" });
+const t1 = W(53, "for five"), te = WE(53, "five flights"), t2 = W(53, "it made"), t3 = W(53, "seventy two"), tz = WE(53, "seventy two"), HOP = []; [[880, 1, 150], [745, 0.8, 120], [630, 0.62, 96], [540, 0.46, 74]].forEach((r, k) => { const w = 1750 / 18; for (let i = 0; i < 18; i++) { const j = k % 2 ? 17 - i : i, x0 = 85 + w * j, x1 = x0 + w, a = k % 2 ? x1 : x0, b = k % 2 ? x0 : x1; HOP.push({ a, b, y: r[0], h: r[2] * 0.62, s: r[1] }); } });
+const el = HOP.map((h, i) => S("path", { stroke: i < 5 ? "#C7402B" : "#FFF6DF", "stroke-width": f2((i < 5 ? 11 : 9) * h.s), "stroke-linecap": "round", fill: "none", d: "M-9999,0" }, G)), at = (h, u) => [mix(h.a, h.b, u), h.y - 4 * h.h * u * (1 - u)], m = H8.machine(G, "marsheli", { w: 150, ax: 0.518, ay: 0.98 }), g1 = V4.tag(G0, "built for 5 flights", { size: 62, color: C.red }), pn = COLD.panel(G0, { size: 150, sub: "FLIGHTS", w: 420 });
+sc.on((t) => {
+  const c = track(t, [[A, [420, 760, 1.75]], [te, [440, 755, 1.7], E.lin], [t3 + 0.2, [960, 560, 1.0], E.io2], [B, [960, 556, 1.01], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] }); const n = 5 * seg(t, t1 - 0.1, te + 0.05, E.lin) + 67 * seg(t, t2 + 0.05, tz + 0.35, E.lin), N = 10;
+  el.forEach((e, i) => { const u = clamp(n - i, 0, 1), h = HOP[i]; if (u <= 0.02) return e.setAttribute("d", "M-9999,0"); let d = ""; for (let j = 0; j <= N; j++) { const p = at(h, u * j / N); d += (j ? " L" : "M") + f2(p[0]) + "," + f2(p[1]); } e.setAttribute("d", d); }); const i = Math.min(71, Math.floor(n)), h = HOP[i], p = at(h, n >= 72 ? 1 : n - i); m.at(p[0], p[1], { s: h.s }).paint(t * 2.8, { v: 2.8 });
+  const l = land(t, t1), o = 1 - seg(t, t2 - 0.15, t2 + 0.1), k = land(t, t2 + 0.1); g1.at(960, 200, { s: l.s, o: l.o * o }); pn.at(960, 230, { s: k.s, o: k.o }); pn.set(String(Math.max(5, Math.min(72, Math.floor(n + 0.001)))));
+}, -1, B + 1);
+sc.done();

@@ -1,0 +1,57 @@
+[
+ {
+  "name": "bros-mid",
+  "image": "ref/bros.png",
+  "mask": "ref/bros-mask.png",
+  "w": 832,
+  "h": 992,
+  "seed": 5,
+  "n": 3,
+  "steps": 6,
+  "prompt": "Flat 2D paper-cutout illustration without outlines, soft flat shading, faint paper grain, on a plain even bright green background. No shadow on the ground, no text. Two brothers with white shirts and braces, brown knee trousers, grey socks and brown boots run fast to the right and laugh; the taller one lifts one fist. This is the middle of a running step: each boy lands on one almost straight leg that is exactly under the body, and the other leg is bent sharply at the knee and swings forward close past it, with the knee in front and the foot behind, above the ground. The legs are close together, not spread. Each boy has exactly two legs."
+ },
+ {
+  "name": "kid-mid",
+  "image": "ref/kid.png",
+  "mask": "ref/kid-mask.png",
+  "w": 640,
+  "h": 864,
+  "seed": 5,
+  "n": 3,
+  "steps": 6,
+  "prompt": "Flat 2D paper-cutout illustration without outlines, soft flat shading, faint paper grain, on a plain even bright green background. No shadow on the ground, no text. A boy with red hair, a red and white striped T-shirt, blue shorts and dark blue rubber boots runs fast to the left and laughs. This is the middle of a running step: he lands on one almost straight leg that is exactly under the body, and the other leg is bent sharply at the knee and swings forward close past it, with the knee in front and the foot behind, above the ground. The legs are close together, not spread. He has exactly two legs."
+ },
+ {
+  "name": "pilot-mid",
+  "image": "ref/pilot.png",
+  "mask": "ref/pilot-mask.png",
+  "w": 992,
+  "h": 1216,
+  "seed": 5,
+  "n": 3,
+  "steps": 6,
+  "prompt": "Flat 2D paper-cutout illustration without outlines, soft flat shading, faint paper grain, on a plain even bright green background. No shadow on the ground, no text. A pilot with a brown leather cap with goggles, a brown leather jacket, brown gloves, grey trousers and high dark brown boots runs fast to the right. This is the middle of a running step: he lands on one almost straight leg that is exactly under the body, and the other leg is bent sharply at the knee and swings forward close past it, with the knee in front and the foot behind, above the ground. The legs are close together, not spread. He has exactly two legs."
+ },
+ {
+  "name": "beach-mid",
+  "image": "ref/beach.png",
+  "mask": "ref/beach-mask.png",
+  "w": 1200,
+  "h": 864,
+  "seed": 5,
+  "n": 3,
+  "steps": 6,
+  "prompt": "Flat 2D paper-cutout illustration without outlines, soft flat shading, faint paper grain, on a plain even bright green background. No shadow on the ground, no text. A man with a flat cap, a dark blue jacket and brown trousers, a woman with a grey hat and a brown-grey coat, and a woman with a blue hat, a red coat and blue trousers carry a grey blanket and run fast to the left. This is the middle of a running step: each of them lands on one almost straight leg that is exactly under the body, and the other leg is bent sharply at the knee and swings forward close past it, with the knee in front and the foot behind, above the ground. The legs are close together, not spread. Each person has exactly two legs and dark shoes."
+ },
+ {
+  "name": "beach-stand",
+  "refs": [
+   "ref/beach.png"
+  ],
+  "w": 1200,
+  "h": 864,
+  "seed": 5,
+  "n": 3,
+  "prompt": "The same three people as in the reference picture: the same faces in side view, the same hats, hair, coats, trousers and shoes, in exactly the same flat 2D paper-cutout style without outlines, on the same plain even bright green background. They have stopped running. Now all three stand still and upright on both feet, side by side and close together, turned to the left, and look to the left. The blanket is gone and their hands are empty: the man lets his arms hang down, the woman in the middle holds her hands together in front of her, the woman in the red coat lays one hand on her heart. Whole figures from the hats to the shoes, natural human proportions, two arms and two legs each, nothing else in the picture, no shadow on the ground, no text."
+ }
+]

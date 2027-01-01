@@ -1,0 +1,18 @@
+// p7: his notebook is closed, goes on a shelf, and four hundred years go by. The answer comes from somewhere else: a toy
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]), t1 = W(7, "his notebooks"), t2 = W(7, "in a library"), t3 = W(7, "for almost"), t4 = WE(7, "hundred years"), t6 = W(7, "so the answer"), t7 = W(7, "it came from a toy");
+PLACE.plain(st, G, { c: "#6B4A33", x0: -900, x1: 2900 }); const SH = [330, 640, 950, 1260];
+SH.forEach((y, i) => { S("rect", { x: -900, y: y - 292, width: 3800, height: 292, fill: H8.paper(G, "#54382A") }, G); PLACE.books(G, -900, 2900, y, 262, "sh" + i, i === 1 ? { gap: [760, 1130] } : {}); S("rect", { x: -900, y: y, width: 3800, height: 20, fill: H8.paper(G, "#8A6243"), filter: H8.lift(G) }, G); });
+[-330, 420, 1500, 2250].forEach((x) => S("rect", { x: x - 14, y: -400, width: 28, height: 1900, fill: H8.paper(G, "#7B563A"), filter: H8.lift(G) }, G));
+// the notebook: the page, and a cover that turns over it
+const nb = S("g", null, G); S("path", { d: V4.rr(-196, -262, 400, 524, 10), fill: H8.paper(G, "#7A4A30"), filter: H8.lift(G) }, nb); S("path", { d: V4.rr(-184, -250, 376, 500, 5), fill: H8.paper(G, "#F1E0B8") }, nb); V4.pic(nb, "ink-screw", { h: 400 }); const cv = S("g", null, nb); S("path", { d: V4.rr(0, -262, 400, 524, 10), fill: H8.paper(G, "#8A5638"), filter: H8.lift(G) }, cv); const ins = S("path", { d: V4.rr(14, -250, 372, 500, 6), fill: H8.paper(G, "#EAD8AE") }, cv), out = S("g", null, cv); S("path", { d: "M26,-236 H374 V236 H26 Z", fill: "none", stroke: "#C99A5E", "stroke-width": 5 }, out); S("path", { d: "M330,-262 h24 v524 h-24 Z", fill: "#5E3622" }, out);
+const nt = S("rect", { x: -900, y: -500, width: 3800, height: 2200, fill: "#0E1A30" }, G), sun = V4.glow(G0, "warm", 900), yr = V4.tag(G0, "1489", { size: 96, font: "mono", w: 330 }), dust = [...Array(26)].map((_, i) => { const r = Kit.rng("du" + i); return [S("circle", { r: 2 + 3 * r(), fill: "#F5E6C4" }, G0), r() * 1920, r() * 1080, 12 + 24 * r(), r() * 6]; }), hl = COLD.halo(G0, "#FFF1C9", 520), ty = H8.toy(G0, 520);
+sc.on((t) => {
+  const cl = seg(t, t1 + 0.2, t1 + 0.95, E.io2), go = seg(t, t1 + 0.95, t2 + 0.55, E.io2), c = track(t, [[A, [945, 520, 1.3]], [t1 + 0.9, [945, 520, 1.3]], [t3, [960, 540, 1], E.io2], [t6 - 0.2, [960, 540, 1.05], E.lin], [t6 + 0.8, [960, 560, 1.18], E.io2], [B, [960, 560, 1.22], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] });
+  V4.xf(nb, 945, mix(505, 507, go), { s: mix(1.02, 0.5, go), r: -3 * (1 - go) }); const a = Math.cos(Math.PI * (1 - cl)); cv.setAttribute("transform", `translate(-196,0) scale(${f2(Math.abs(a) < 0.02 ? 0.02 : a)},1)`); V4.op(ins, a < 0 ? 1 : 0); V4.op(out, a < 0 ? 0 : 1);
+  // the days run by: a year number, light and dark
+  const y = track(t, [[t3 - 0.15, 1489], [t4 + 1.0, 1878, E.io2]]), run = win(t, t3 - 0.1, t4 + 1.1, 0.25, 0.4), ph = (t - t3) * 7.5; V4.op(nt, 0.1 + run * 0.3 * (0.5 + 0.5 * Math.sin(ph)) + 0.42 * seg(t, t6 - 0.1, t6 + 0.7)); sun.at(mix(-300, 2200, ((ph / 6.283 + 0.25) % 1 + 1) % 1), 160, 0.5 * run * Math.max(0, -Math.sin(ph)), 1);
+  const l = land(t, t3 - 0.1), o = 1 - seg(t, t6 - 0.35, t6); yr.text.set(String(Math.round(y))); yr.at(960, 880, { s: l.s, o: l.o * o });
+  dust.forEach((d) => { d[0].setAttribute("cx", f2(d[1] + 30 * Math.sin(t * 0.7 + d[4]))); d[0].setAttribute("cy", f2(((d[2] + d[3] * (t - A)) % 1080))); V4.op(d[0], 0.5 * seg(t, t3, t4)); });
+  const k = land(t, t7 + 0.1, 0.5), v = t - t7; hl.at(960, 540, 0.95 * seg(t, t7, t7 + 0.5), 1); ty.at(960, 545 + 12 * Math.sin(t * 2), { s: k.s, o: k.o, r: 5 * Math.sin(t * 1.4) }).paint(Math.max(0, v) * 1.6, { v: 1.6, wind: 1 - 0.3 * clamp(v / 3, 0, 1) });
+}, -1, B + 1);
+sc.done();

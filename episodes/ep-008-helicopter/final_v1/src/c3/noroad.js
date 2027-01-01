@@ -1,0 +1,10 @@
+// p32: where it lives there is often no road: the truck has to stop where the road ends
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); PLACE.africa(st, G, { x0: -300, x1: 2300, y: 740, top: -200 });
+const t1 = W(32, "it lives"), t2 = W(32, "there is"), t3 = W(32, "no road"), sh = [0, 1].map(() => H8.shade(G)); PLACE.hill(G, { x0: 1000, x1: 2300 }, 760, 26, "#B5B06C", 2.2); PLACE.acacia(G, 1130, 800, 300); const rh = V4.pic(G, "rhino", { w: 400, ax: 0.5, ay: 0.985, shadow: true, flip: true }); PLACE.hill(G, { x0: -300, x1: 2300 }, 880, 12, "#A9AE66", 1.1);
+S("path", { d: "M-300,930 C100,916 420,926 700,934 L742,944 L716,958 L768,968 L730,984 L778,996 L726,1012 L700,1022 C380,1030 40,1034 -300,1040 Z", fill: H8.paper(G, "#D9BE8E"), filter: H8.lift(G) }, G); S("path", { d: "M-300,962 C40,952 380,956 660,966 M-300,1004 C40,1000 380,1000 660,996", stroke: "#BFA173", "stroke-width": 9, fill: "none", "stroke-linecap": "round" }, G);
+[[930, 985, 150], [1130, 1010, 120], [1690, 990, 170]].forEach((q) => WILD.bush(G, q[0], q[1], q[2])); [[1010, 960, 190], [1370, 1010, 230], [1540, 950, 150]].forEach((q) => WILD.stones(G, q[0], q[1], q[2])); const tr = MORE.truck(G, "truck-now", 470), du = H8.dust(G, { color: ["#D9BE8E", "#C9AB7A"], n: 16, r: 12, up: 60, seed: "nr" }), gr = PLACE.grass(G, { x0: 860, x1: 2100, y: 940, dy: 130, n: 60, h: 46, color: "#9A8F4E", seed: "nrg" }), k = GPS.cross(G, 78), g1 = V4.tag(G, "no road", { size: 76, color: C.red });
+sc.on((t) => {
+  cam({ x: track(t, [[A, 930], [B, 985, E.lin]]), y: 545, s: 1.04 }); const u = seg(t, A - 0.3, t2 + 0.05, E.out2), x = mix(-520, 220, u), j = seg(t, t2 - 0.25, t2 + 0.05) * Math.exp(-6 * Math.max(0, t - t2)); tr.at(x, 1000, x + 520, { r: 1.4 * j }); sh[0].at(x + 235, 998, 230, 0.24, 14); du.paint(t, x + 60, 1000, 150, 0.7 * (1 - u)); rh.at(1500, 830, { r: 0.5 * Math.sin(t * 1.4) }); sh[1].at(1500, 828, 170, 0.18, 12); gr.paint(t, 0.2, 0);
+  k.at(880, 890, { u: seg(t, t3 - 0.1, t3 + 0.35) }); const l = land(t, t3); g1.at(880, 690, { s: l.s, o: l.o });
+}, -1, B + 1);
+sc.done();

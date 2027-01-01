@@ -1,0 +1,15 @@
+// p1: how to test it. A flat round of paper is pulled up into a screw, a thin wire goes through the middle, the hand twists the wire and lets go. The turning paper stays in the middle of the frame, where the blades on Mars turn next
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1); PLACE.plain(st, G0, { c: "#E9D7B2" }); const G = S("g", null, G0); S("rect", { x: -200, y: 800, width: 2320, height: 400, fill: H8.paper(G0, "#B07E50") }, G); S("rect", { x: -200, y: 800, width: 2320, height: 12, fill: "#C99865" }, G); S("path", { d: "M-200,905 H2120 M-200,1006 H2120", stroke: "#9A6A40", "stroke-width": 4 }, G);
+const t1 = W(1, "make a small"), t2 = W(1, "out of paper"), t3 = W(1, "with a thin"), t4 = W(1, "thin steel wire"), t5 = W(1, "in the middle"), t6 = W(1, "twist the wire"), t7 = W(1, "let go"), X = 960, Y = 590;
+const pgs = S("g", { transform: "translate(330,505) rotate(-4)" }, G); H8.sheet(pgs, 470, 620, "small"); V4.pic(pgs, "ink-screw", { h: 500 }); H8.shade(G).at(350, 822, 260, 0.16, 16);
+const ft = H8.foot(G, 215), sw = H8.screw(G, { R: 255, y0: 130, y1: -360, w: 8 }), hd = S("g", null, G), id = "sm-" + st.ctx.id; S("path", { d: "M-300,-330 H3000 V900 H-300 Z M-7,-330 H8.5 V-45 H-7 Z M-7,28 H8.5 V900 H-7 Z", "clip-rule": "evenodd" }, S("clipPath", { id }, st.ctx.defs));
+const hw = S("g", { "clip-path": `url(#${id})` }, hd), h1 = H8.hand(hw, "hand-wire", { w: 640, ax: 0.062, ay: 0.43 }), h2 = H8.hand(hd, "hand-let", { w: 690, ax: 0.075, ay: 0.36 }), tg = V4.tag(G0, "a thin steel wire", { size: 52 }), ln = GPS.dim(G0, { color: C.ink, w: 5, tick: 0 }), rn = V4.rings(G0, "#FFF6DF", 2);
+const twist = (t) => -0.42 * seg(t, t6 - 0.05, t6 + 0.45, E.io2) - 0.42 * seg(t, t6 + 0.62, t6 + 1.12, E.io2), go = H8.turns([[t7 + 0.08, 0], [B - 0.5, 2.8], [B, 2.8]]);
+sc.date(A + 0.3, "Milan, around 1489");
+sc.on((t) => {
+  const f = land(t, t1 - 0.1), p = seg(t, t2 - 0.35, t2 + 0.2, E.out3), pull = seg(t, t2 + 0.35, t2 + 1.15, E.io2), wi = seg(t, t3 + 0.1, t4 + 0.45, E.out2), rise = seg(t, t7 + 0.4, B, E.io2), up = 430 * rise, on = seg(t, t6 - 0.5, t6 - 0.08, E.out3), off = seg(t, t7 + 0.02, t7 + 0.75, E.io2);
+  G.setAttribute("transform", `translate(0,${f2(334 * rise)})`); ft.at(X, Y + 128, { s: f.s, o: f.o }); /* the eye goes up with it: it leaves the table far behind and is still where the blades on Mars turn next */ sw.at(X + mix(-1300, 0, p), Y - up).paint(twist(t) + go(t), { pitch: pull }); sw.wire.setAttribute("transform", `translate(0,${f2(-1000 * (1 - wi))})`); V4.op(sw.wire, wi > 0 ? 1 : 0);
+  const l = land(t, t4 + 0.2), o = 1 - seg(t, t6 - 0.6, t6 - 0.3); tg.at(1420, 215, { s: l.s, o: l.o * o }); ln.paint(1240, 222, X + 6, 262, seg(t, t4 + 0.3, t4 + 0.7), o); rn(t, t5 + 0.1, X, Y - 150, 170);
+  const x = X + mix(1100, 0, on) + 1150 * off, jig = 5 * Math.sin((twist(t)) * 15); hd.setAttribute("transform", `translate(${f2(x + jig)},${f2(Y + 62 + 60 * off)}) rotate(${f2(6 * off)})`); V4.op(hd, on > 0 && off < 1 ? 1 : 0); V4.op(h1.g, t < t7 + 0.02 ? 1 : 0); V4.op(h2.g, t < t7 + 0.02 ? 0 : 1);
+}, -1, B + 1);
+sc.done();

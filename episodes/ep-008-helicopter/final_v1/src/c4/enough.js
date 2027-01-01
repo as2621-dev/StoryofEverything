@@ -1,0 +1,9 @@
+// p41: the ice lies far below the top, so there is enough air for the blades
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); V4.pic(G, "pl-everest", { w: 2060 }).at(960, 540);
+const t1 = W(41, "the ice"), t2 = W(41, "far below"), t3 = W(41, "the top"), t4 = W(41, "enough air"), t5 = W(41, "for the blades"), dm = GPS.dim(G, { color: C.ink, w: 9, tick: 30 }), dh = S("path", { stroke: C.ink, "stroke-width": 5, "stroke-dasharray": "3 16", "stroke-linecap": "round" }, G), g1 = V4.tag(G, "the ice", { size: 58, color: "#2E6A9E" }), g2 = V4.tag(G, "the top", { size: 58 }), rg = H8.ring(G, 60, { w: 9 }), ca = PEAK.carry(G, 330, { h: 0.5 }), bx = H8.box(G, 250, 250, 30, { seed: "en", r: 9 }), ln = GPS.dim(G, { color: C.ink, w: 5, tick: 0 }), g3 = V4.tag(G, "enough air", { size: 58, color: H8.GREEN }), ok = H8.tick(G, 62);
+sc.on((t) => {
+  const c = track(t, [[A, [1140, 700, 1.3]], [t2 - 0.1, [1140, 695, 1.32], E.lin], [t3 + 0.1, [1010, 545, 1.02], E.io2], [B, [1000, 545, 1.05], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] }); const y = 640 + 8 * Math.sin(t * 2.3), x = 1210 + 12 * Math.sin(t * 0.9); ca.at(x, y, { r: 1.4 * Math.sin(t * 1.8) }).paint(t * 2.6, { v: 2.6 }).load("oxygen", 26, 3 * Math.sin(t * 1.9));
+  const a = land(t, t1), b = land(t, t3), d = land(t, t4 - 0.3), e = land(t, t4); g1.at(1420, 900, { s: a.s, o: a.o }); dm.paint(1620, 850, 1620, 176, seg(t, t2 - 0.05, t3 + 0.2, E.io2), 1); dh.setAttribute("d", `M${f2(mix(1600, 1310, seg(t, t3 - 0.1, t3 + 0.3)))},172 H1600`); V4.op(dh, seg(t, t3 - 0.1, t3)); g2.at(1080, 150, { s: b.s, o: b.o }); rg.draw(seg(t, t3, t3 + 0.4, E.io2)).at(1261, 186);
+  ln.paint(1020, 640, 700, 640, seg(t, t4 - 0.45, t4 - 0.2), 1); bx.at(560, 620, { s: d.s, o: d.o }).paint(t, 17); g3.at(560, 800, { s: e.s, o: e.o }); ok.draw(seg(t, t5, t5 + 0.4)).at(560 + g3.w / 2 + 66, 772);
+}, -1, B + 1);
+sc.done();

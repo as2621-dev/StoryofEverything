@@ -1,0 +1,10 @@
+// p38: in 2005 one really did land there; it stayed for three minutes and fifty seconds; but that was a test
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); PEAK.summit(st, G, { x0: -700, x1: 2700 });
+const t1 = W(38, "in 2005"), t2 = W(38, "land there"), te = WE(38, "land there"), t3 = W(38, "it stayed"), t4 = W(38, "three minutes"), t5 = W(38, "fifty"), t6 = WE(38, "seconds"), t7 = W(38, "that was a test"), fl = PEAK.flags(G, [[560, 880], [745, 772]], { n: 6, h: 26, sag: 14 }), sh = H8.shade(G), m = H8.machine(G, "as350", { w: 900, ax: 0.36, ay: 0.975 }), du = [0, 1].map((i) => H8.dust(G, { color: ["#FFFFFF", "#EEF4F4", "#DCE9EC"], n: 34, r: 12, up: 130, seed: "sd" + i })), ck = WILD.clock(G, 128), pn = COLD.panel(G, { size: 92, w: 560 }), g1 = V4.tag(G, "a test", { size: 96, color: C.red }), XT = 1030, YT = 772;
+sc.date(t1 - 0.05, "Mount Everest, 2005"); st.date.cur.style.color = "#F6F1E0";
+sc.on((t) => {
+  const c = track(t, [[A, [1060, 500, 1.0]], [t2 - 0.2, [1040, 520, 1.05], E.lin], [te + 0.2, [980, 590, 1.22], E.io2], [t3 - 0.1, [985, 588, 1.24], E.lin], [t3 + 0.5, [1080, 530, 1.02], E.io2], [B, [1080, 530, 1.06], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] }); fl.paint(t, 1.3);
+  const u = seg(t, A - 0.3, te - 0.12, E.io2), f = 1 - u, x = XT + 760 * f, y = YT - 430 * f * (0.45 + 0.55 * f) + 5 * f * Math.sin(t * 3); sh.at(x - 40, YT + 4, 330, 0.24 * u * u, 18); m.at(x, y, { r: -6 * Math.sin(Math.PI * clamp(u * 1.1, 0, 1)) + 0.5 * Math.sin(t * 9) * (u > 0.98 ? 1 : 0) }).paint(t * 2.7, { v: 2.7 }); du.forEach((d, i) => d.paint(t * 1.5 + i * 0.37, x - 40, YT + 2, 560, 0.9 * seg(t, t2 - 0.3, te)));
+  const a = land(t, t3), mi = 3 * seg(t, t4 - 0.1, t4 + 0.6, E.io2), s = 50 * seg(t, t5 - 0.1, t6 - 0.1, E.io2), v = mi + s / 60; ck.at(436, 352, { s: a.s * 0.94, o: a.o }).paint(v, 0); pn.g.setAttribute("transform", `translate(436,556) scale(${f2(a.s * 0.74)})`); V4.op(pn.g, a.o); pn.set(Math.round(mi) + " min " + String(Math.round(s)).padStart(2, "0") + " s"); const b = land(t, t7 + 0.25); g1.at(1660, 330, { s: b.s, o: b.o, r: 6 });
+}, -1, B + 1);
+sc.done();

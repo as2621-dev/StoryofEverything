@@ -1,0 +1,8 @@
+// p34: but somebody has to sit in that helicopter, even in a storm
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]), OV = S("g", null, G0), se = STORM.gale(st, G, { y: 900, over: OV, step: 52 });
+const t1 = W(34, "somebody"), t2 = W(34, "to sit"), t3 = W(34, "even in"), t4 = W(34, "a storm"), K = 1480, X = 1010, Y = 560, m = H8.machine(G, "r5", { w: K, ax: 0.686, ay: 0.5 }), rg = H8.ring(G, 86, { w: 9 }), wd = [...Array(16)].map((_, i) => { const r = Kit.rng("s4" + i); return [S("path", { stroke: "#EAF0F0", "stroke-width": 6, "stroke-linecap": "round", fill: "none" }, OV), r() * 2400, 120 + 760 * r(), 0.8 + 0.5 * r(), 120 + 160 * r()]; });
+sc.on((t) => {
+  const sw = seg(t, t3 - 0.2, t4 + 0.2, E.io2), c = track(t, [[A, [960, 545, 1.0]], [t1 + 0.1, [960, 545, 1.02], E.lin], [t2 + 0.35, [1270, 560, 2.0], E.io2], [t3 - 0.15, [1272, 560, 2.08], E.lin], [t4 + 0.3, [960, 545, 1.0], E.io2], [B, [960, 545, 1.03], E.lin]]); cam({ x: c[0], y: c[1] + 7 * sw * Math.sin(t * 21) * Math.exp(-1.6 * Math.max(0, t - t4)), s: c[2] }); se.paint(t * (1 + 0.0 * sw), 0.12 + 0.75 * sw);
+  m.at(X + (6 + 26 * sw) * Math.sin(t * 2.1), Y + (5 + 24 * sw) * Math.sin(t * 2.9), { r: (0.7 + 4.2 * sw) * Math.sin(t * 2.4) }).paint(t * 2.7, { v: 2.7 }); const p = m.on([0.888, 0.5]); rg.draw(seg(t, t2 - 0.05, t2 + 0.5, E.io2) * (t < t3 - 0.1 ? 1 : 0)).at(p[0], p[1]); wd.forEach((e) => { const x = (((e[1] - 1500 * e[3] * t) % 2500) + 2500) % 2500 - 300; e[0].setAttribute("d", `M${f2(x)},${f2(e[2])} q${f2(e[4] / 2)},-14 ${f2(e[4])},0`); V4.op(e[0], 0.7 * sw); });
+}, -1, B + 1);
+sc.done();

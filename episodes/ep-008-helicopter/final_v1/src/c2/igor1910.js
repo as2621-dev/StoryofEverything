@@ -1,0 +1,12 @@
+// p16: 1910: this one lifts itself, but not Igor
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); PLACE.field(st, G, { x0: -300, x1: 2220, y: 770, top: -200 }); [[1720, 810, 440], [1880, 800, 330], [120, 800, 360]].forEach((q, i) => PLACE.tree(G, q[0], q[1], q[2], i % 2 ? { c: "#86A268" } : {})); const cl = V4.clouds(G, [[2, 460, 210, 380, 7, 0.8], [1, 1500, 170, 380, 5, 0.75]]);
+const t1 = W(16, "another one"), t2 = W(16, "lift itself"), t3 = W(16, "but it"), t4 = W(16, "not lift"), t5 = WE(16, "lift igor") - 0.4, Y = 985, X = 1060, sh = [0, 1].map(() => H8.shade(G)), m = H8.machine(G, "igor1909", { h: 720, ax: 0.52, ay: 0.985 }), ig = V4.pic(G, "igor20", { h: 470, ax: 0.42, ay: 0.985, shadow: true }), in1 = V4.pic(m.back, "igor20", { h: 440, ax: 0.42, ay: 0.985 }), gr = PLACE.grass(G, { x0: -100, x1: 2020, y: 975, dy: 90, n: 70, h: 34 }), dust = H8.dust(G, { leaf: true, color: ["#A9A35E", "#8B9A55", "#C9B870"], up: 60, seed: "ig10" }), ok = H8.tick(G, 70), no = GPS.cross(G, 58);
+const tn = H8.turns([[A, 0.4], [t2 - 0.7, 1.3], [t2, 1.9], [B, 1.9]]), TI = t3 + 0.1; // he steps in
+sc.date(A + 0.4, "Kyiv, 1910");
+sc.on((t) => {
+  const up = 190 * seg(t, t2 - 0.1, t2 + 0.9, E.io2) * (1 - seg(t, t3 - 0.65, t3 + 0.1, E.io2)), sk = 1.6 * Math.sin(t * 43), hv = seg(t, t4 - 0.1, t4 + 0.2), hop = 7 * Math.abs(Math.sin(t * 8)) * hv; cl(t); const c = track(t, [[A, [960, 560, 1.06]], [t2 - 0.2, [980, 530, 1.0], E.io2], [t3 - 0.2, [980, 530, 1.02], E.lin], [t4 + 0.3, [1040, 620, 1.2], E.io2], [B, [1040, 620, 1.23], E.lin]]); cam({ x: c[0], y: c[1], s: c[2] });
+  m.at(X + sk, Y - up - hop, { r: 0.8 * Math.sin(t * 2.1) * (up > 5 ? 1 : 0.2) }).paint(tn(t), { v: tn.v(t) }); sh[0].at(X, Y - 4, 260 * (1 - up / 700), 0.22 * (1 - up / 500), 22);
+  const u = seg(t, TI, TI + 0.42, E.lin), inn = u >= 1; V4.op(ig.g, inn ? 0 : 1); V4.op(in1.g, inn ? 1 : 0); ig.at(mix(620, X - 12, u), Y - 120 * Math.sin(Math.PI * Math.min(1, u)) - 20 * u, { r: u > 0 ? 6 * Math.sin(Math.PI * u) : 0.6 * Math.sin(t * 1.8) }); in1.at(-12, -26); sh[1].at(620, Y, 95 * (1 - u), 0.2 * (1 - u), 13);
+  gr.paint(t, 0.8 * seg(t, t2 - 0.7, t2), X); dust.paint(t, X, Y, 760, 0.9 * seg(t, t2 - 0.5, t2)); const o = 1 - seg(t, t3 - 0.2, t3); ok.draw(seg(t, t2 + 0.2, t2 + 0.6)).at(X + 330, 330, { o }); no.at(X + 330, 330, { u: seg(t, t4 + 0.1, t4 + 0.5) });
+}, -1, B + 1);
+sc.done();

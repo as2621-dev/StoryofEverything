@@ -1,0 +1,13 @@
+// p24: 1972: an almost empty helicopter climbs to nearly 41,000 feet, as high as the airplanes on vacation
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), t1 = W(24, "an almost"), t2 = W(24, "climbed"), t3 = W(24, "nearly forty"), t4 = WE(24, "thousand feet"), t5 = W(24, "as high"), t6 = W(24, "airplanes"), t7 = W(24, "vacation");
+// the sky is one tall picture; it slides down while the helicopter climbs
+const H0 = 4200, sk = S("g", null, G), YB = (ft) => 900 - ft / 41000 * H0; S("rect", { x: -40, y: -H0 - 1200, width: 2000, height: H0 + 3000, fill: H8.paper(G, "#CFE0E2") }, sk); [["#B5D0DA", 9000], ["#93B9CC", 17000], ["#6E9CB9", 25000], ["#4C7DA0", 32000], ["#355F86", 38000]].forEach((q, i) => { let d = `M-40,${-H0 - 1200} H1960 V${f2(YB(q[1]))}`; for (let x = 1960; x >= -40; x -= 50) d += ` L${x},${f2(YB(q[1]) + 34 * Math.sin(x / 260 + i * 1.7))}`; S("path", { d: d + " Z", fill: H8.paper(G, q[0]), filter: H8.lift(G) }, sk); });
+PLACE.hill(sk, { x0: -40, x1: 1960 }, 850, 24, "#A9BFA6", 1.2); PLACE.hill(sk, { x0: -40, x1: 1960 }, 930, 14, "#8FA868", 3.1); [[1, 380, 5000, 460], [2, 1400, 8000, 520], [1, 700, 13000, 420], [2, 1650, 16000, 380], [1, 250, 21000, 460], [2, 1250, 24000, 420]].forEach((q) => V4.pic(sk, "cloud" + q[0], { w: q[3] }).at(q[1], YB(q[2]), { o: 0.9 }));
+const pl = V4.pic(G, "airliner", { w: 1000, shadow: true }), m = H8.machine(G, "lama", { w: 720, ax: 0.305, ay: 0.55 }), gl = V4.glow(G, "warm", 110), alt = COLD.panel(G0, { size: 92, sub: "FEET", w: 680 }), g1 = V4.tag(G0, "almost empty", { size: 52 }), g2 = V4.tag(G0, "as high as an airplane", { size: 56 });
+sc.date(A + 0.3, "1972");
+sc.on((t) => {
+  const ft = track(t, [[t2 - 0.3, 1500], [t4 - 0.1, 40800, E.io2]]), n = Math.round(ft / 100) * 100; sk.setAttribute("transform", `translate(0,${f2(560 - YB(ft))})`); const v = (track(t + 0.05, [[t2 - 0.3, 1500], [t4 - 0.1, 40800, E.io2]]) - ft) / 0.05;
+  const y = 610 - 40 * clamp(v / 20000, 0, 1) + 8 * Math.sin(t * 2), x = 530 + 26 * Math.sin(t * 0.7); m.at(x, y, { r: -4 * clamp(v / 16000, 0, 1) + 1.2 * Math.sin(t * 1.3) }).paint(t * 2.5, { v: 2.5 }); const e = m.on([0.42, 0.3]); gl.at(e[0], e[1], 0.5 + 0.25 * Math.sin(t * 25), 1);
+  st.date.cur.style.color = ft > 22000 ? "#F1E8D2" : "#2B2620"; alt.set(n >= 40800 ? "almost 41,000" : n.toLocaleString("en-US")); const a = land(t, A + 0.5); alt.at(1440, 520, { s: a.s, o: a.o }); const b = land(t, t1); g1.at(430, 300, { s: b.s, o: b.o * (1 - seg(t, t3, t3 + 0.3)) }); const u = seg(t, t5 - 0.1, B + 0.3, E.lin); pl.at(mix(-700, 1180, E.out2(u)), 250 + 6 * Math.sin(t * 1.5), {}); const c = land(t, t6); g2.at(960, 910, { s: c.s, o: c.o });
+}, -1, B + 1);
+sc.done();

@@ -1,0 +1,5 @@
+// p9: later they built a famous airplane (1903)
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), G = S("g", null, G0), cam = V4.cam([[G, 1]]); PLACE.sky(st, G, "#F5EACB", [["#E9E4D0", 660, 0.4], ["#D5DFD8", 520, 1.7], ["#BFD3D8", 360, 3], ["#A9C6D2", 190, 4.2]], { x0: -300, x1: 2220 }); PLACE.hill(G, { x0: -300, x1: 2220 }, 760, 26, "#E8D6A8", 1.1); PLACE.hill(G, { x0: -300, x1: 2220 }, 850, 14, "#DCC48E", 2.7); PLACE.hill(G, { x0: -300, x1: 2220 }, 960, 10, "#CFB47A", 0.3);
+const sh = H8.shade(G), fl = V4.pic(G, "wright", { w: 980, shadow: true }), tg = V4.tag(G0, "1903", { size: 84, font: "mono" }), t1 = W(9, "a famous"), gr = PLACE.grass(G, { x0: -200, x1: 2100, y: 930, dy: 130, n: 60, h: 40, color: "#B79F62", seed: "fg" });
+sc.on((t) => { const u = seg(t, A - 0.2, B, E.lin), x = mix(420, 1120, u), y = 520 - 60 * Math.sin(Math.PI * u) + 7 * Math.sin(t * 3); cam({ x: mix(900, 1000, u), y: 540, s: 1.04 }); fl.at(x, y, { r: 1.2 * Math.sin(t * 1.6) }); sh.at(x, 905, 380, 0.16, 20); gr.paint(t, 0.45, -300); const l = land(t, t1); tg.at(960, 210, { s: l.s, o: l.o }); }, -1, B + 1);
+sc.done();

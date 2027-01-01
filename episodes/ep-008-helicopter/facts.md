@@ -67,6 +67,11 @@ Checked at the sources on 28 December 2026, rows H39 to H53 on 29 December for o
 | H61 | Spare: 3 February 2026, Hefei, 22,580 drones from a single computer. Bigger shows with several computers exist (33,615 in May 2026), so never "the most drones ever" | https://www.guinnessworldrecords.com/world-records/657119-most-multirotor-drones-airborne-simultaneously-from-a-single-computer-outdoors |
 | H62 | Spare: the pilot has a stick (tilts the rotor), a lever (lift) and pedals (nose left and right). The two feet do one job together | https://en.wikipedia.org/wiki/Helicopter_flight_controls |
 | H63 | Spare: Leonardo's flier with four wings stands beside a drawing of a moth in MacCurdy's edition; others read it as a dragonfly. Do not say "dragonfly" as his word. It is not on the page with the screw | https://archive.org/download/noteboo00leon_202308/noteboo00leon_djvu.txt |
+| H64 | Picture: on 14 September 1939 Igor's machine was an open frame of steel tubes without a body: three blades, a short tail with a broad fin and a small tail rotor, a small wheel at the nose; Igor in a felt hat and a dark coat. The tail of open lattice came in 1940 | https://sikorskyarchives.com/vs-300/ |
+| H65 | Picture: his helicopter of 1909 was a tall open box of wood with one shaft and two rotors, one above the other, each with two paddle blades; the one of 1910 is on the second page | https://sikorskyarchives.com/h-1/ and https://sikorskyarchives.com/h-2/ |
+| H66 | Picture: there is a photo of the real rescue of November 1945 | https://sikorskyarchives.com/?p=13731 |
+| H67 | Picture: on 19 April 2021 the team sat in a plain grey meeting room, in orange polo shirts and cloth masks | NASA pictures PIA24499 and PIA24585 |
+| H68 | Picture: from the ground of Titan you cannot see Saturn, the haze hides it. So Saturn shows only when the paper screw comes out of the haze | https://www.jpl.nasa.gov/images/pia06225-saturn-through-the-haze/ |
 
 **How long:** Leonardo's page is from about 1489, the flight on Mars was in 2021. That is about 530 years, not 700.
 

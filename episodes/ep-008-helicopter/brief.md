@@ -1,8 +1,10 @@
 # ep-008 The Helicopter: brief
 
-**Status, 29 December 2026, night:** outline 3 is finished (`outline.html`, Drive: https://drive.google.com/drive/folders/19nZJ3YA2gAATUBrGjkQDdcXANfoPy5lp), but **not on the artifact link yet**: this session
-had no tool to publish. The link still shows outline 2. Next: publish `outline.html` to slug `06d590a1-93c0-48cb-8832-95cc3c04a55c` (base version
-`1798579480-d740`), check that notes save in `outline-v3`, then the owner's answer. No script yet.
+**Status, 31 December 2026:** cut v1 of the whole film (15:00) is finished and waits for the owner's notes on its review page: https://claude.ai/artifact/AmuUpsjEArZ3gBD4f7W6tu (db collection `notes-v1`). Their go, in the chat on 30 and again on 31 December: "proceed with the video". Files, checks and known flaws: `DELIVERABLES.md`.
+
+**How the film is made.** Its source is `final_v1/src/`, a text copy of `build_r1/`, which git leaves out. One file for every scene (`cN/<scene>.js`), all of them driven by the words of the voice: `plan8.py` says which scene starts on which word, `snd_a.py` to `snd_c.py` hold the sounds. `build.py cN` builds a part, `render_all.sh` renders parts, `build_x.py` puts all corrected seconds into one extra part, so that they need only one turn at the renderer. Then `final_v1/mix.py` (sound), `final_v1/assemble.py` (the film), `review/build_cut_v1_page.py` (the review page), `final_v1/to_drive.py` (Drive). Checks: `final_v1/checks.sh` (flicker, flashes, the picture at every word), `final_v1/strip.sh` (one still a second), `final_v1/check_voice.py` (Whisper on this PC), `final_v1/watch.sh` (one viewing by Gemini).
+
+**Pictures.** 54 were planned for the words, 20 of them are on the page of script 1. For the film 33 sheets of loose figures and empty places were made (`art/gen2.py`), so that people and machines can move; `art/cut1.py` and `art/cut2.py` cut them out. The owner allowed 34, so one is left.
 
 **What differs from the plan below:** Everest 2005 and the thin air moved from the builder to the drone, the tower in Toronto is out, the lost man and
 the whale are one sentence, the students of 2022 are out.

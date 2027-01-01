@@ -1,0 +1,6 @@
+// p57: the air there is four times thicker than ours: the two boxes again, 100 dots and 400 dots
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), hr = GPS.half(G0, 960, 1940, "none"), hl = GPS.half(G0, -20, 960, "right"), OL = { x0: -100, x1: 1000, top: -300 };
+PLACE.titan(st, hr.in, { x0: 900, x1: 2000, y: 800, top: -300, seed: "ti1" }); PLACE.sky(st, hl.in, "#F3EAD0", [["#E2E8DB", 700, 0.4], ["#C4DADD", 520, 1.7], ["#A3C5D3", 330, 3], ["#86B0C7", 140, 4.2]], OL); PLACE.hill(hl.in, OL, 742, 22, "#A9BFA6", 1.2); PLACE.hill(hl.in, OL, 830, 14, "#8FA868", 3.1);
+const t1 = W(57, "the air"), t2 = W(57, "four times"), t3 = W(57, "thicker"), t4 = W(57, "than ours"), b1 = H8.box(hl.in, 600, 600, 100, { seed: "e100", r: 10 }), b2 = H8.box(hr.in, 600, 600, 400, { seed: "t400", r: 10 }), g1 = V4.tag(G0, "Earth", { size: 76, color: BLUE }), g2 = V4.tag(G0, "Titan", { size: 76, color: C.red });
+sc.on((t) => { const a = land(t, A + 0.12), b = land(t, A + 0.24), k = 1 + 0.045 * Math.sin(Math.PI * seg(t, t4 - 0.05, t4 + 0.5, E.lin)); b1.at(480, 505, { s: a.s * k, o: a.o }).paint(t, 100); b2.at(1440, 505, { s: b.s, o: b.o }).paint(t, 100 + 300 * seg(t, t2 - 0.05, t3 + 0.35, E.io2)); const l = land(t, t1 + 0.1), m = land(t, t4); g2.at(1440, 910, { s: l.s, o: l.o }); g1.at(480, 910, { s: m.s, o: m.o }); }, -1, B + 1);
+sc.done();

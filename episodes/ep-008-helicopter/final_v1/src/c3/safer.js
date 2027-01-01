@@ -1,0 +1,8 @@
+// p32: some rhinos have to move to a safer place: from the coast in the south to the north of the country
+const sc = COLD.open(PART), st = sc.st, G0 = sc.world(-1, B + 1), mp = V4.map(S("g", { transform: "translate(960,540)" }, G0), { center: [25.4, -28.4], scale: 3300, k: 18, edge: 4 }), PP = (q) => { const e = mp.P(q); return [960 + e[0], 540 + e[1]]; }, a = PP([26.7, -32.9]), b = PP([28.4, -24.2]), t1 = W(32, "some rhinos"), t2 = W(32, "move"), t3 = W(32, "a safer"), t4 = W(32, "place");
+const pt = [...Array(25)].map((_, i) => { const u = i / 24; return [mix(a[0], b[0], u) + 170 * Math.sin(Math.PI * u), mix(a[1], b[1], u)]; }), P = V4.path(pt), ln = S("path", { stroke: C.red, "stroke-width": 13, "stroke-linecap": "round", "stroke-dasharray": "3 30", fill: "none" }, G0), d1 = S("circle", { cx: a[0], cy: a[1], r: 17, fill: C.red }, G0), hl = COLD.halo(G0, "#7FB069", 210), rg = H8.ring(G0, 88, { w: 12, color: H8.GREEN }), rh = V4.pic(G0, "rhino", { w: 300, ax: 0.5, ay: 0.9, shadow: true }), g1 = V4.tag(G0, "a safer place", { size: 62, color: H8.GREEN }), ok = H8.tick(G0, 50);
+sc.on((t) => {
+  const u = seg(t, t2 - 0.2, t4 + 0.25, E.io2), p = P.at(u), l = land(t, t1 - 0.05, 0.4); ln.setAttribute("d", P.part(0, Math.max(1, u * P.L)) || "M-99,0"); const w = u > 0.01 && u < 0.99; rh.at(p[0], p[1] + 14 - 8 * Math.abs(Math.sin(t * 9)) * (w ? 1 : 0), { s: l.s, o: l.o, r: w ? 2.4 * Math.sin(t * 9) : 0.6 * Math.sin(t * 2) });
+  const g = seg(t, t3 - 0.2, t3 + 0.4); hl.at(b[0], b[1], 0.55 * g, 1); rg.draw(seg(t, t3 - 0.15, t3 + 0.5, E.io2)).at(b[0], b[1], { s: 1.9 }); const m = land(t, t3 + 0.05); g1.at(b[0] + 470, b[1] - 10, { s: m.s, o: m.o }); ok.draw(seg(t, t4 + 0.15, t4 + 0.55)).at(b[0] + 470 + g1.w / 2 + 54, b[1] - 58);
+}, -1, B + 1);
+sc.done();
