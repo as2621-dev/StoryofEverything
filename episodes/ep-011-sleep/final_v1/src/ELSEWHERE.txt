@@ -1,0 +1,19 @@
+This copy and the files below are the whole film. Put them into a folder build_r1 beside final_v1, then run in it: python -X utf8 build.py
+
+In git already, with the same content:
+shared/assets/fonts/Newsreader-Italic.woff2  =  kit-starter/assets/fonts/Newsreader-Italic.woff2
+shared/assets/fonts/Newsreader.woff2  =  kit-starter/assets/fonts/Newsreader.woff2
+shared/assets/vendor/d3-array.min.js  =  kit-starter/assets/vendor/d3-array.min.js
+shared/assets/vendor/d3-geo.min.js  =  kit-starter/assets/vendor/d3-geo.min.js
+shared/assets/vendor/gsap.min.js  =  kit-starter/assets/vendor/gsap.min.js
+shared/assets/vendor/land-110m.js  =  kit-starter/assets/vendor/land-110m.js
+shared/assets/vendor/land-50m.js  =  kit-starter/assets/vendor/land-50m.js
+shared/assets/vendor/land-channel.js  =  episodes/ep-006-gps/final_v2/src/shared/assets/vendor/land-channel.js
+shared/assets/vendor/topojson-client.min.js  =  kit-starter/assets/vendor/topojson-client.min.js
+
+Pictures, on the channel's Drive in Story of Everything/ep-011-sleep/art-v1:
+shared/assets/ban/  <-  from-older-films/ban/  (60 used: ancient-ship.webp container-ship.webp el-body.webp el-fore-d.webp el-fore.webp el-hind-d.webp el-hind.webp el-tail.webp el-trunk.webp igloo.webp ly-l-dune-b.webp ly-l-dune-r.webp ly-l-dune-s.webp ly-l-dune-y.webp ly-l-front.webp ly-l-hills-a.webp ly-l-hills-b.webp ly-l-plain.webp ly-l-pyr-1.webp ly-l-pyr-2.webp ly-l-pyr-3.webp ly-l-pyr-4.webp ly-l-pyr-5.webp ly-l-snow-b.webp ly-l-snow-f.webp ly-l-snow-m.webp ly-l-sphinx.webp ly-l-stoneman.webp ly-r-b1.webp ly-r-b10.webp ly-r-b11.webp ly-r-b12.webp ly-r-b13.webp ly-r-b2.webp ly-r-b3.webp ly-r-b4.webp ly-r-b4b.webp ly-r-b5.webp ly-r-b7.webp ly-r-b8.webp ly-r-b9.webp ly-r-beach.webp ly-r-bush-b.webp ly-r-bushes.webp ly-r-city-0.webp ly-r-cliff-b.webp ly-r-cliff.webp ly-r-front-r.webp ly-r-palms.webp ly-r-surf.webp ly-r-viaduct.webp pel-body.webp pel-down-d.webp pel-down.webp pel-sit.webp pel-up-d.webp pel-up.webp satellite.webp starship.webp train-r.webp)
+shared/assets/s/  <-  cut-outs/  (118 used: ar-bed.webp ar-look.webp aristotle.webp ball-1.webp ball-2.webp bed-awake.webp bed-sleep.webp boy-cereal.webp breadman.webp caller.webp child-old.webp diner-1.webp diner-2.webp doc-1.webp doc-2.webp doc-3.webp dog-lie-1.webp dog-lie-2.webp dog-walk-1.webp dog-walk-2.webp dr-table.webp eu-ar-back.webp eu-pull.webp eu-scratch.webp eu-sit.webp euph-bed.webp euph-stand.webp euph-walk-1.webp euph-walk-2.webp eyes-armond-open.webp eyes-armond.webp eyes-man.webp eyes-nora.webp eyes-woman.webp eyes-young.webp fam-jump.webp fam-table.webp gamer-1.webp gamer-2.webp girl-hear.webp god.webp hall-1.webp hall-2.webp head-man.webp head-old.webp head-woman.webp hearer.webp henry-bed.webp henry-climb.webp henry-open.webp kid-blow.webp kid-close.webp kid-draw.webp kl-bed.webp kl-coat-2.webp kl-coat.webp kl-dem.webp kl-sun-2.webp kl-sun.webp kl-yawn.webp lab-man.webp lab-wake.webp lab-woman.webp loomis-laugh.webp loomis-tiptoe.webp loomis-wires.webp mars-man.webp monster.webp nm-table.webp nora-draw.webp nora-hand.webp nora-ride.webp nora-stand.webp nora-up.webp nora-walk-1.webp nora-walk-2.webp pad.webp parents.webp pr-1.webp pr-2.webp pr-3.webp pr-4.webp pr-5.webp pr-6.webp pr-7.webp pr-8.webp pr-9.webp rover.webp sci-desk.webp sci-sit.webp sci-up-2.webp sci-up.webp scribe.webp sick-1.webp sick-2.webp sick-3.webp sick-4.webp sister-bed.webp sl-1.webp sl-2.webp sl-3.webp sl-4.webp sl-5.webp sl-6-up.webp sl-6.webp st-bed.webp st-coat-2.webp st-coat.webp st-sun-2.webp st-sun.webp thr-m1.webp thr-m2.webp thr-w1.webp thr-w2.webp waver.webp whale-shadow.webp whale-toy.webp whale.webp)
+shared/assets/v4/  <-  from-older-films/v4/  (4 used: hand-press.webp phone-hand.webp rocket.webp walk-man.webp)
+shared/assets/v6/  <-  from-older-films/v6/  (1 used: canteen.webp)
+shared/assets/v7/  <-  from-older-films/v7/  (6 used: astronaut.webp elephant.webp hand-open.webp hand-point.webp iss.webp truck-now.webp)

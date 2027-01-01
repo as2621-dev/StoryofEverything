@@ -1,0 +1,431 @@
+[
+ {
+  "h": "The opening",
+  "links": [
+   {
+    "url": "https://artsandculture.google.com/asset/the-dream-book/MwFiHsBS2T_Qug",
+    "name": "British Museum: The Dream Book",
+    "what": "the scribe, the window, bad in red",
+    "find": [
+     "looking out of a window ?, good",
+     "the word 'bad' is written in red",
+     "hands of the scribe Qeniherkhepshef",
+     "-1220"
+    ]
+   },
+   {
+    "url": "https://www.nationalgeographic.com/premium/article/worlds-oldest-nightmare-ancient-egypt-dreams-sleep",
+    "name": "National Geographic: The world’s oldest nightmare",
+    "what": "222 dreams, the cure",
+    "find": [
+     "139 dreams that are interpreted as good omens are listed first, followed by 83 bad",
+     "poultice of bread, herbs, beer, and myrrh rubbed on the dreamer's face"
+    ]
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/",
+    "name": "Konkoly and others, 2021: talking with dreamers",
+    "what": "8 minus 6",
+    "find": [
+     "90-min daytime nap",
+     "8 minus 6",
+     "two left-right eye movements \\(LRLR\\) to signal the correct answer 2",
+     "I was in the video game",
+     "19-year-old American participant"
+    ]
+   }
+  ]
+ },
+ {
+  "h": "1. The temple",
+  "links": [
+   {
+    "url": "https://topostext.org/work/648",
+    "name": "ToposText: the stones of Epidaurus",
+    "what": "Euphanes",
+    "find": [
+     "Euphanes, a boy of Epidaurus",
+     "What will you give me if I cure you",
+     "The god laughed and said to him that he would cure him. When day came he walked out sound",
+     "Two large inscriptions, now in"
+    ]
+   },
+   {
+    "url": "https://www.attalus.org/docs/sig2/s1168.html",
+    "name": "Attalus: another translation",
+    "what": "ten knucklebones",
+    "find": [
+     "Ten knucklebones"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Asclepieion",
+    "name": "Wikipedia: the temples of Asclepius",
+    "what": "300 temples, dogs, gifts",
+    "find": [
+     "Over 300 asclepieia",
+     "presence of dogs and nonvenomous snakes",
+     "make an offering",
+     "dormitory located in the asclepieion"
+    ]
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10917557",
+    "name": "Medicine at the temples of Asclepius",
+    "what": "waiting for the god in a dream",
+    "find": [
+     "patients waited for the God to enter their dreams",
+     "rituals of purification"
+    ]
+   },
+   {
+    "url": "https://classics.mit.edu/Aristotle/prophesying.html",
+    "name": "Aristotle: On Prophesying by Dreams",
+    "what": "no god sends them",
+    "find": [
+     "the sender of such dreams should be God with the fact that those to whom he sends them are not the best and wisest"
+    ]
+   },
+   {
+    "url": "https://classics.mit.edu/Aristotle/sleep.html",
+    "name": "Aristotle: On Sleep",
+    "what": "sleep comes from dinner",
+    "find": [
+     "after meals especially that sleep comes on like this, for the evaporation from the foods eaten is then copious",
+     "driven onwards to a certain point, then turn back"
+    ]
+   }
+  ]
+ },
+ {
+  "h": "2. The drum",
+  "links": [
+   {
+    "url": "https://www.embs.org/pulse/articles/polysomnography/",
+    "name": "IEEE Pulse: how sleep is measured",
+    "what": "the drum",
+    "find": [
+     "8-ft-long, 44-in-circumference drum recorder",
+     "first continuous overnight sleep study"
+    ]
+   },
+   {
+    "url": "https://www.pbs.org/wgbh/americanexperience/films/secret-tuxedo-park/",
+    "name": "PBS: The Secret of Tuxedo Park",
+    "what": "the son and the sailboat",
+    "find": [
+     "Loomis enlisted his son Henry",
+     "whispered that Henry's beloved sailboat had caught fire",
+     "wires went flying everywhere and he tried to scramble up the side of the wall",
+     "Henry loved it"
+    ]
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2900993",
+    "name": "Alfred Lee Loomis and his laboratory",
+    "what": "the castle, the banker",
+    "find": [
+     "castle on a high hill in Tuxedo Park",
+     "investment banker"
+    ]
+   },
+   {
+    "url": "https://www.brainclinics.com/research/articles/history-of-the-eeg-in-the-united-states",
+    "name": "Brainclinics: the first brain waves",
+    "what": "Berger 1929, waves of sleep",
+    "find": [
+     "first description of the human EEG in 1929 by Berger",
+     "typical slow wave activity characteristic for deep sleep"
+    ]
+   },
+   {
+    "url": "https://www.smithsonianmag.com/science-nature/the-stubborn-scientist-who-unraveled-a-mystery-of-the-night-91514538/",
+    "name": "Smithsonian: The Stubborn Scientist",
+    "what": "the brain as a lamp",
+    "find": [
+     "the brain simply switched off at night like a desk lamp"
+    ]
+   }
+  ]
+ },
+ {
+  "h": "3. The cave",
+  "links": [
+   {
+    "url": "https://content.time.com/time/subscriber/article/0,33009,760040,00.html",
+    "name": "TIME, 18 July 1938: Cave Men",
+    "what": "the days in the cave",
+    "find": [
+     "On June 4",
+     "119 feet underground",
+     "sleeping nine hours each 28-hour \\\"day\\.\\\"",
+     "only six of their long days in a calendar week",
+     "After 32 calendar days underground",
+     "Kleitman is 43"
+    ]
+   },
+   {
+    "url": "https://www.nps.gov/articles/000/dreaming-underground-the-mammoth-cave-sleep-study.htm",
+    "name": "National Park Service: Dreaming Underground",
+    "what": "who got used to it",
+    "find": [
+     "remained anchored to a traditional 24-hour cycle",
+     "adapt smoothly to a 28-hour"
+    ]
+   },
+   {
+    "url": "https://link.springer.com/article/10.1007/s40656-023-00571-w",
+    "name": "History of the cave experiments",
+    "what": "thermometer, alarm clock, lamps",
+    "find": [
+     "temperature measurements taken every two hours",
+     "the alarm clock",
+     "camping lamps"
+    ]
+   },
+   {
+    "url": "https://www.nhlbi.nih.gov/health/sleep/sleep-wake-cycle",
+    "name": "National Institutes of Health: the sleep cycle",
+    "what": "the clock and the light",
+    "find": [
+     "slightly greater than 24 hours",
+     "light signals received through your eyes tell your brain that it is daytime"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Suprachiasmatic_nucleus",
+    "name": "Wikipedia: where the clock is",
+    "what": "above the crossing",
+    "find": [
+     "small region of the brain",
+     "directly above the optic chiasm"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Circadian_rhythm",
+    "name": "Wikipedia: the inner clock",
+    "what": "11 minutes",
+    "find": [
+     "24 hours and 11 minutes"
+    ]
+   },
+   {
+    "url": "https://www.scientificamerican.com/article/casting-light-on-astronaut-insomnia-iss-to-get-sleep-promoting-lightbulbs/",
+    "name": "Scientific American: lamps for astronauts",
+    "what": "blue and red",
+    "find": [
+     "blue-shifted light promotes alertness",
+     "red-shifted light triggers sleepiness"
+    ]
+   },
+   {
+    "url": "https://space.com/iss-astronauts-sleep-circadian-rhythm-lamp",
+    "name": "Space.com: sleeping on the space station",
+    "what": "16 sunrises",
+    "find": [
+     "16 sunrises and sunsets every single day"
+    ]
+   }
+  ]
+ },
+ {
+  "h": "4. The tomato fight",
+  "links": [
+   {
+    "url": "https://www.smithsonianmag.com/science-nature/the-stubborn-scientist-who-unraveled-a-mystery-of-the-night-91514538/",
+    "name": "Smithsonian: The Stubborn Scientist",
+    "what": "father and son",
+    "find": [
+     "December evening in 1951, his 8-year-old son",
+     "ancient brain-wave machine",
+     "from the basement",
+     "swinging back and forth",
+     "Yet another problem with the infernal machine",
+     "it meant spending time with his father",
+     "rapid eye movements were correlated with the recall of dreams"
+    ]
+   },
+   {
+    "url": "https://www.simplypsychology.org/dement-kleitman.html",
+    "name": "Dement and Kleitman, 1957",
+    "what": "tomatoes and basketballs",
+    "find": [
+     "two people throwing tomatoes at each other",
+     "throwing basketballs at a hoop"
+    ]
+   },
+   {
+    "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep",
+    "name": "National Institutes of Health: stages of sleep",
+    "what": "limp muscles, cycles",
+    "find": [
+     "muscles normally become limp to prevent you from acting out your dreams",
+     "four to six cycles per night",
+     "Dreaming usually happens during REM sleep"
+    ]
+   }
+  ]
+ },
+ {
+  "h": "5. The new ending",
+  "links": [
+   {
+    "url": "https://www.smithsonianmag.com/science-nature/can-certain-sounds-help-sleepers-overcome-nightmares-180981031/",
+    "name": "Smithsonian: can a sound stop bad dreams?",
+    "what": "one in 25, the chord",
+    "find": [
+     "around 4 percent of adults",
+     "can be an ordeal",
+     "imagine and rehearse alternate happy endings",
+     "lasting for at least three months",
+     "really small sample"
+    ]
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10122409/",
+    "name": "Review of treatments for nightmares, 2023",
+    "what": "children draw it",
+    "find": [
+     "drawing it in the case of children",
+     "IRT is listed as a first line treatment",
+     "approximately 5%"
+    ]
+   },
+   {
+    "url": "https://read.qxmd.com/read/19330581/imagery-rehearsal-therapy-for-frequent-nightmares-in-children",
+    "name": "St-Onge and others, 2009: children",
+    "what": "20 children",
+    "find": [
+     "Eleven boys and 9 girls aged 9 to 11",
+     "maintained over a 9-month follow-up"
+    ]
+   },
+   {
+    "url": "https://sciencedaily.com/releases/2022/10/221027123923.htm",
+    "name": "University of Geneva, 2022",
+    "what": "36 people, headband",
+    "find": [
+     "gathered 36 patients",
+     "major piano chord",
+     "sleep headband containing electrodes"
+    ]
+   },
+   {
+    "url": "https://www.sciencealert.com/nightmares-can-be-silenced-with-a-single-piano-chord-scientists-discover",
+    "name": "ScienceAlert: the numbers",
+    "what": "2.94 to 0.19",
+    "find": [
+     "average of 2\\.94 weekly nightmares",
+     "dropped to just 0\\.19",
+     "down to 1\\.02",
+     "1\\.48 and 0\\.33"
+    ]
+   },
+   {
+    "url": "https://api.osf.io/v2/preprints/exhtc_v1/",
+    "name": "How to end a nightmare, November 2026 (raw data page)",
+    "what": "34 seconds",
+    "find": [
+     "34 seconds after the help request",
+     "reported immediate relief",
+     "case report",
+     "2026-11-09"
+    ]
+   },
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5991964/",
+    "name": "American Academy of Sleep Medicine, 2018",
+    "what": "what doctors recommend",
+    "find": [
+     "Image rehearsal therapy is recommended for the treatment"
+    ]
+   }
+  ]
+ },
+ {
+  "h": "What comes next",
+  "links": [
+   {
+    "url": "https://www.uclahealth.org/news/release/why-sleep-ucla-scientist-delves-into-one-of-sciences-great-mysteries",
+    "name": "UCLA: Why sleep?",
+    "what": "nobody agrees",
+    "find": [
+     "sleep researchers still don't know why"
+    ]
+   },
+   {
+    "url": "https://www.nhlbi.nih.gov/health/sleep/why-sleep-important",
+    "name": "National Institutes of Health: why sleep matters",
+    "what": "growth, brain",
+    "find": [
+     "In children and teens, sleep also helps support growth",
+     "healthy brain function"
+    ]
+   },
+   {
+    "url": "https://csmonitor.com/Science/2012/0904/What-is-it-like-to-live-on-Mars-time-One-family-finds-out",
+    "name": "A family on Mars time, 2012",
+    "what": "bowling, foil, picnic",
+    "find": [
+     "taped aluminum foil",
+     "bowling alley at 4 a\\.m\\.",
+     "a midnight picnic in Santa Monica",
+     "about 40 minutes longer than the Earth day"
+    ]
+   },
+   {
+    "url": "https://www.nbcnews.com/science/cosmic-log/flight-directors-family-gets-back-down-earth-after-life-mars-flna1b7947334",
+    "name": "NBC: back on Earth time",
+    "what": "a month, again please",
+    "find": [
+     "30 sols on Mars time",
+     "kids are clamoring to live on Mars time again"
+    ]
+   },
+   {
+    "url": "https://www.esa.int/Enabling_Support/Space_Engineering_Technology/Hibernating_astronauts_would_need_smaller_spacecraft",
+    "name": "European Space Agency: sleeping to Mars",
+    "what": "a third lighter",
+    "find": [
+     "spacecraft mass could be reduced by a third",
+     "projected 180-day Earth-Mars cruise",
+     "certain bears"
+    ]
+   }
+  ]
+ },
+ {
+  "h": "The spare chapters",
+  "links": [
+   {
+    "url": "https://www.dentaltown.com/magazine/article/4265/breathe-easy-the-advent-of-cpap",
+    "name": "David K. Randall: the first mask",
+    "what": "vacuum cleaner",
+    "find": [
+     "grabbed the engine out of a vacuum cleaner",
+     "about seven straight hours",
+     "awake and alert for the first time in years"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Chinstrap_penguin",
+    "name": "Wikipedia: chinstrap penguin",
+    "what": "10,000 naps",
+    "find": [
+     "over 10,000 times a day",
+     "4-second bouts"
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Biphasic_and_polyphasic_sleep",
+    "name": "Wikipedia: first and second sleep",
+    "what": "two sleeps, and who disagrees",
+    "find": [
+     "about an hour of wakefulness",
+     "visited neighbors",
+     "all three experienced monophasic nighttime sleep"
+    ]
+   }
+  ]
+ }
+]

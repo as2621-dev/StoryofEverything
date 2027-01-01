@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story of Everything, Episode 11: The Sleep, cut v1 review</title>
+<meta name="claude:search" content="Story of Everything, Episode 11. Clip-by-clip video review page for The Sleep, cut v1. Each of 97 shots plays beside its script line, with a large box for change notes, file attachments and a Send to Claude button. Also called a video review page or cutting list.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an editor's cutting list. Each shot is a row: clip on the left, a large note pad on the right. */
+:root {
+  --bg: #eceeed; --panel: #f8f9f8; --ink: #17191a; --muted: #5d6366; --line: #cfd4d3;
+  --red: #b3261e; --red-soft: #f6dcd9; --ok: #2f6b3f; --ok-soft: #dcebdf;
+  --f-head: "Archivo Narrow", "Arial Narrow", system-ui, sans-serif;
+  --f-text: "Source Serif 4", Georgia, serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-head); }
+.wrap { max-width: 1320px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 80px; }
+header.top { display: grid; gap: 10px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
+h1 { font-size: clamp(26px, 4vw, 40px); margin: 0; letter-spacing: .01em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--red); }
+.proj { margin: 0; font-size: 19px; font-weight: 700; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; color: var(--muted); font-size: 15px; }
+.meta a { color: var(--red); font-weight: 700; }
+.tools { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding-block: 12px; border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.count { font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.count b { color: var(--red); font-weight: 500; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: 600 14px var(--f-head); padding: 6px 12px; background: var(--panel); color: var(--ink); border: 0; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+label.chk { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; cursor: pointer; }
+.status { margin-left: auto; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.status.bad { color: var(--red); }
+h2.sec { font-size: 20px; margin: 34px 0 6px; display: flex; gap: 10px; align-items: baseline; }
+h2.sec span { font-family: var(--f-mono); font-size: 13px; color: var(--red); font-weight: 500; }
+.shot { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding: 18px 0;
+  border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+.shot.playing .clip video { outline: 3px solid var(--red); outline-offset: 2px; }
+.clip { display: grid; gap: 8px; min-width: 0; }
+.clip video { width: 100%; max-width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; }
+.tag { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.tag .id { color: var(--ink); font-weight: 500; font-size: 15px; }
+.tag .tc { color: var(--red); }
+.line { font-family: var(--f-text); font-size: 16px; line-height: 1.5; margin: 0; max-width: 65ch; }
+.note { display: grid; gap: 8px; align-content: start; min-width: 0; }
+textarea { width: 100%; box-sizing: border-box; min-height: 190px; resize: vertical; padding: 12px 14px;
+  font: 16px/1.5 var(--f-text); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: transparent; }
+textarea:disabled { opacity: .6; }
+.foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.pill { padding: 2px 8px; border-radius: 99px; font-weight: 500; }
+.pill.open { background: var(--red-soft); color: var(--red); }
+.pill.done { background: var(--ok-soft); color: var(--ok); }
+.reply { font-family: var(--f-text); font-size: 15px; line-height: 1.45; background: var(--ok-soft); color: var(--ink);
+  border-radius: 6px; padding: 8px 12px; margin: 0; }
+.reply b { font-family: var(--f-head); color: var(--ok); }
+.mic { font: 600 13px var(--f-head); padding: 5px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.mic.rec { background: var(--red); color: #fff; border-color: var(--red); }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.acts button { font: 600 14px var(--f-head); min-height: 40px; padding: 6px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.acts .send { background: var(--red); color: #fff; border-color: var(--red); }
+.acts button:disabled { opacity: .5; cursor: default; }
+.acts .sent { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.files { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.files li { display: flex; gap: 10px; align-items: center; font-family: var(--f-mono); font-size: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; min-width: 0; }
+.files img, .files video { width: 72px; height: 48px; object-fit: cover; border-radius: 3px; background: #000; flex: none; }
+.files a { color: var(--ink); overflow-wrap: anywhere; flex: 1; }
+.files .x { font: 600 12px var(--f-head); border: 0; background: none; color: var(--red); cursor: pointer; padding: 4px 6px; }
+.pill.working { background: #fdf0c8; color: #7a5600; }
+.ver { justify-self: start; }
+[hidden] { display: none !important; }
+.fresh { margin: 0; font-family: var(--f-mono); font-size: 13px; color: var(--ok); }
+.hint { margin: 0; font-size: 15px; color: var(--muted); max-width: 80ch; }
+.partial { font-family: var(--f-mono); font-size: 12px; color: var(--muted); margin: 0; }
+.hist { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.hist summary { cursor: pointer; padding: 4px 0; list-style: none; }
+.hist summary::-webkit-details-marker { display: none; }
+.hist summary::before { content: "▸ "; }
+.hist[open] summary::before { content: "▾ "; }
+.hist .h { display: grid; gap: 4px; padding: 8px 0 4px; border-top: 1px dashed var(--line); }
+.hist .q { font-family: var(--f-text); font-size: 15px; line-height: 1.45; margin: 0; color: var(--ink); }
+.hist .q b, .hist .reply b { font-family: var(--f-head); font-weight: 700; }
+.hist .reply { margin: 0; }
+button:focus-visible, a:focus-visible, video:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 760px) { .shot { grid-template-columns: minmax(0, 1fr); } textarea { min-height: 140px; } .status { margin-left: 0; width: 100%; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <p class="proj">Story of Everything Interesting · Episode 11</p>
+    <h1 id="h1"></h1>
+    <div class="meta" id="meta"></div>
+    <p class="hint">The first full cut, from script 1 as you approved it: one new voice take, our own music, and every picture moves. Type a change beside the shot it belongs to; your notes are saved.</p>
+  </header>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Show">
+      <button id="f-all" aria-pressed="true">All shots</button>
+      <button id="f-changed" aria-pressed="false" hidden>Changed shots</button>
+      <button id="f-noted" aria-pressed="false">With notes</button>
+      <button id="f-open" aria-pressed="false">Open notes</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="auto" checked> Play next clip automatically</label>
+    <span class="count" id="count"></span>
+    <span class="status" id="status">Connecting to the notes store…</span>
+  </div>
+  <main id="list"></main>
+</div>
+
+<script>
+const DATA = {"title": "The Sleep, cut v1", "drive": "https://drive.google.com/file/d/1lEyJpaP-We9jmncMvilNnddz7lNhEWyG/view", "total": 955.0, "shots": [{"id": "c1-0-1", "n": 1, "sec": "c0", "secTitle": "Opening: bread on your face, a voice in a dream", "start": 0.0, "dur": 12.51, "kind": "Egypt, about 3,200 years ago: a village on the Nile at night. We fly through the one lit window to a scribe with his book of dreams, and the good dream rises out of it", "line": "Egypt, about 3,200 years ago. A scribe owned a book about dreams. If you looked out a window in your dream, the book said, that was good. It meant that somebody would hear you call.", "clip": "cut-v1/clips/c1-0-1.mp4", "poster": "cut-v1/posters/c1-0-1.jpg"}, {"id": "c1-0-2", "n": 2, "sec": "c0", "secTitle": "Opening: bread on your face, a voice in a dream", "start": 12.51, "dur": 4.43, "kind": "Other dreams were bad, and that word was written in red", "line": "But other dreams were bad, and that word was written in red.", "clip": "cut-v1/clips/c1-0-2.mp4", "poster": "cut-v1/posters/c1-0-2.jpg"}, {"id": "c1-0-3", "n": 3, "sec": "c0", "secTitle": "Opening: bread on your face, a voice in a dream", "start": 16.94, "dur": 7.55, "kind": "The cure: bread and herbs, wet with beer, rubbed on the face", "line": "For those, the book had a cure. You took bread and herbs, wet them with beer, and rubbed them on your face.", "clip": "cut-v1/clips/c1-0-3.mp4", "poster": "cut-v1/posters/c1-0-3.jpg"}, {"id": "c1-0-4", "n": 4, "sec": "c0", "secTitle": "Opening: bread on your face, a voice in a dream", "start": 24.49, "dur": 13.99, "kind": "America, a few years ago: a scientist watches the waves. We fly through her window to a young man asleep, inside his favorite video game, and a voice comes from outside", "line": "America, a few years ago. A young man took a nap in a laboratory. He was dreaming that he was inside his favorite video game. Then he heard a voice. \"Eight minus six.\"", "clip": "cut-v1/clips/c1-0-4.mp4", "poster": "cut-v1/posters/c1-0-4.jpg"}, {"id": "c1-0-5", "n": 5, "sec": "c0", "secTitle": "Opening: bread on your face, a voice in a dream", "start": 38.48, "dur": 12.32, "kind": "He answers with his eyes: left and right, one; left and right, two. Then he is still asleep, and we hear him breathe", "line": "He answered with his eyes. Left and right, that was one. Left and right again, that was two. Correct. And he was still asleep.", "clip": "cut-v1/clips/c1-0-5.mp4", "poster": "cut-v1/posters/c1-0-5.jpg"}, {"id": "c1-0-6", "n": 6, "sec": "c0", "secTitle": "Opening: bread on your face, a voice in a dream", "start": 50.8, "dur": 9.48, "kind": "From the bread to today: how did we get there? One window in the night is still lit", "line": "How did we get from bread on your face to talking with somebody inside a dream? And can that help people whose dreams are terrible, night after night?", "clip": "cut-v1/clips/c1-0-6.mp4", "poster": "cut-v1/posters/c1-0-6.jpg"}, {"id": "c1-0-7", "n": 7, "sec": "c0", "secTitle": "Opening: bread on your face, a voice in a dream", "start": 60.28, "dur": 4.4, "kind": "The channel intro: the pelican drops a toy whale on the compass", "line": "(no words: the channel's own six notes)", "clip": "cut-v1/clips/c1-0-7.mp4", "poster": "cut-v1/posters/c1-0-7.jpg"}, {"id": "c1-0-8", "n": 8, "sec": "c0", "secTitle": "Opening: bread on your face, a voice in a dream", "start": 64.68, "dur": 12.94, "kind": "Nora, nine, does not want to turn off the light; something dark comes over the roofs", "line": "Let's call this girl Nora. She is nine, and she does not want to turn off the light. Several nights a week, something big and dark comes over the roofs in her dream. Then she wakes up.", "clip": "cut-v1/clips/c1-0-8.mp4", "poster": "cut-v1/posters/c1-0-8.jpg"}, {"id": "c1-0-9", "n": 9, "sec": "c0", "secTitle": "Opening: bread on your face, a voice in a dream", "start": 77.62, "dur": 14.2, "kind": "Five questions, five stars over the roofs", "line": "Tonight, we stay beside her bed, with five questions. Who sends the dreams? Does the brain switch off? Who tells us when to sleep? When do we dream? And can we change a dream?", "clip": "cut-v1/clips/c1-0-9.mp4", "poster": "cut-v1/posters/c1-0-9.jpg"}, {"id": "c1-0-10", "n": 10, "sec": "c0", "secTitle": "Opening: bread on your face, a voice in a dream", "start": 91.82, "dur": 10.78, "kind": "The five chapters, each one on its word", "line": "So the story has five chapters. The temple. The drum. The cave. The tomato fight. And the new ending.", "clip": "cut-v1/clips/c1-0-10.mp4", "poster": "cut-v1/posters/c1-0-10.jpg"}, {"id": "c1-1-1", "n": 11, "sec": "c1", "secTitle": "Chapter 1: The Temple", "start": 102.6, "dur": 3.79, "kind": "Card 1 opens to the full picture", "line": "Chapter one, the temple.", "clip": "cut-v1/clips/c1-1-1.mp4", "poster": "cut-v1/posters/c1-1-1.jpg"}, {"id": "c1-1-2", "n": 12, "sec": "c1", "secTitle": "Chapter 1: The Temple", "start": 106.39, "dur": 6.71, "kind": "Greece, about 350 BC: sick people walk up to a temple at dusk", "line": "Who sends the dreams? In Greece, about 350 BC, sick people spent the night at a temple.", "clip": "cut-v1/clips/c1-1-2.mp4", "poster": "cut-v1/posters/c1-1-2.jpg"}, {"id": "c1-1-3", "n": 13, "sec": "c1", "secTitle": "Chapter 1: The Temple", "start": 113.1, "dur": 12.67, "kind": "They lie down in a long hall, the lamps go out, a dog finds its place", "line": "They brought a gift, and in the evening they lay down in a long hall. Dogs lived there, too. Everybody waited for Asclepius, the god of healing, because he was supposed to come to them in a dream.", "clip": "cut-v1/clips/c1-1-3.mp4", "poster": "cut-v1/posters/c1-1-3.jpg"}, {"id": "c1-1-4", "n": 14, "sec": "c1", "secTitle": "Chapter 1: The Temple", "start": 125.77, "dur": 18.82, "kind": "The boy Euphanes and the god in his dream: ten little bones", "line": "One of them was a boy named Euphanes. He dreamed that the god stood beside him. \"What will you give me if I make you well?\" asked the god. \"Ten knucklebones,\" said the boy. Those are little bones from sheep, and children played with them like dice. The god laughed and said that he would do it.", "clip": "cut-v1/clips/c1-1-4.mp4", "poster": "cut-v1/posters/c1-1-4.jpg"}, {"id": "c1-1-5", "n": 15, "sec": "c1", "secTitle": "Chapter 1: The Temple", "start": 144.59, "dur": 3.58, "kind": "In the morning the boy is well", "line": "In the morning, the boy walked out, and he was well.", "clip": "cut-v1/clips/c1-1-5.mp4", "poster": "cut-v1/posters/c1-1-5.jpg"}, {"id": "c1-1-6", "n": 16, "sec": "c1", "secTitle": "Chapter 1: The Temple", "start": 148.17, "dur": 7.46, "kind": "A stone tells the story, and you can still read it (the real Greek words; in red: ten knucklebones)", "line": "That is what a stone at the temple said, and you can still read it. Is it true? Nobody could check.", "clip": "cut-v1/clips/c1-1-6.mp4", "poster": "cut-v1/posters/c1-1-6.jpg"}, {"id": "c1-1-7", "n": 17, "sec": "c1", "secTitle": "Chapter 1: The Temple", "start": 155.63, "dur": 2.65, "kind": "People believed it: more than 300 temples", "line": "But people believed it.", "clip": "cut-v1/clips/c1-1-7.mp4", "poster": "cut-v1/posters/c1-1-7.jpg"}, {"id": "c1-1-8", "n": 18, "sec": "c1", "secTitle": "Chapter 1: The Temple", "start": 158.28, "dur": 20.34, "kind": "Aristotle and the dog that barks in its sleep: why would a god send a dream to a dog?", "line": "One man in Greece did not believe that a god sent the dreams. His name was Aristotle. Dogs bark in their sleep, he said, so dogs dream, too. And why would a god send a dream to a dog? Dreams had to come from inside us.", "clip": "cut-v1/clips/c1-1-8.mp4", "poster": "cut-v1/posters/c1-1-8.jpg"}, {"id": "c1-1-9", "n": 19, "sec": "c1", "secTitle": "Chapter 1: The Temple", "start": 178.62, "dur": 10.9, "kind": "A tiny sound grows into thunder", "line": "He noticed something else. A tiny sound can get into a dream, and there it grows. A faint ringing in the ear turns into thunder.", "clip": "cut-v1/clips/c1-1-9.mp4", "poster": "cut-v1/posters/c1-1-9.jpg"}, {"id": "c1-1-10", "n": 20, "sec": "c1", "secTitle": "Chapter 1: The Temple", "start": 189.52, "dur": 14.3, "kind": "Where does sleep come from? From dinner, he thought", "line": "And where does sleep come from? From dinner, he thought. Something warm rose up into the head, like steam from a pot of soup. It made the head heavy, and we nodded off.", "clip": "cut-v1/clips/c1-1-10.mp4", "poster": "cut-v1/posters/c1-1-10.jpg"}, {"id": "c1-1-11", "n": 21, "sec": "c1", "secTitle": "Chapter 1: The Temple", "start": 203.82, "dur": 6.65, "kind": "Wrong about dinner, but he looked in the right place: inside us", "line": "He was wrong about dinner. But he was looking in the right place, inside us.", "clip": "cut-v1/clips/c1-1-11.mp4", "poster": "cut-v1/posters/c1-1-11.jpg"}, {"id": "c1-1-12", "n": 22, "sec": "c1", "secTitle": "Chapter 1: The Temple", "start": 210.47, "dur": 6.87, "kind": "Oil lamp, candle, gas lamp, light bulb: more than two thousand years, and nobody knew", "line": "So how do you look inside somebody who is asleep? For more than two thousand years, nobody knew.", "clip": "cut-v1/clips/c1-1-12.mp4", "poster": "cut-v1/posters/c1-1-12.jpg"}, {"id": "c1-1-13", "n": 23, "sec": "c1", "secTitle": "Chapter 1: The Temple", "start": 217.34, "dur": 14.03, "kind": "Ten o'clock: Nora has fallen asleep", "line": "Ten o'clock. Nora has fallen asleep. We see two closed eyes, and a blanket that goes up and down. For a long time, nobody saw more than that.", "clip": "cut-v1/clips/c1-1-13.mp4", "poster": "cut-v1/posters/c1-1-13.jpg"}, {"id": "c1-2-1", "n": 24, "sec": "c2", "secTitle": "Chapter 2: The Drum", "start": 231.37, "dur": 3.98, "kind": "Card 2 opens to the full picture", "line": "Chapter two, the drum.", "clip": "cut-v1/clips/c1-2-1.mp4", "poster": "cut-v1/posters/c1-2-1.jpg"}, {"id": "c1-2-2", "n": 25, "sec": "c2", "secTitle": "Chapter 2: The Drum", "start": 235.35, "dur": 6.71, "kind": "A lamp in every head; one after the other clicks out", "line": "Does the brain switch off? Many scientists thought so, like a lamp at night.", "clip": "cut-v1/clips/c1-2-2.mp4", "poster": "cut-v1/posters/c1-2-2.jpg"}, {"id": "c1-2-3", "n": 26, "sec": "c2", "secTitle": "Chapter 2: The Drum", "start": 242.06, "dur": 5.43, "kind": "A stone house like a castle near New York, at night", "line": "In the 1930s, in a stone house like a castle near New York,", "clip": "cut-v1/clips/c1-2-3.mp4", "poster": "cut-v1/posters/c1-2-3.jpg"}, {"id": "c1-2-4", "n": 27, "sec": "c2", "secTitle": "Chapter 2: The Drum", "start": 247.49, "dur": 9.74, "kind": "Cut open like a doll's house: Henry in bed, the wires, and his father behind the wall", "line": "a teenager named Henry went to bed with wires all over his head. His father, Alfred Loomis, wanted to see what a brain does all night.", "clip": "cut-v1/clips/c1-2-4.mp4", "poster": "cut-v1/posters/c1-2-4.jpg"}, {"id": "c1-2-5", "n": 28, "sec": "c2", "secTitle": "Chapter 2: The Drum", "start": 257.23, "dur": 14.32, "kind": "Germany: a pad on the skin, a tiny spark, a pen that draws. Most doctors did not believe it", "line": "A doctor in Germany had found out that the brain makes tiny electric signals. Wires on the skin can pick them up, and a pen can draw them. It does not hurt. But most doctors did not believe it.", "clip": "cut-v1/clips/c1-2-5.mp4", "poster": "cut-v1/posters/c1-2-5.jpg"}, {"id": "c1-2-6", "n": 29, "sec": "c2", "secTitle": "Chapter 2: The Drum", "start": 271.55, "dur": 15.55, "kind": "A better machine: a drum as long as a couch, with paper around it", "line": "Henry's father thought that their machines were just not good enough. So he built a better one, a drum as long as a couch, with paper wrapped around it. If Henry's brain switched off, the pens would have nothing to draw.", "clip": "cut-v1/clips/c1-2-6.mp4", "poster": "cut-v1/posters/c1-2-6.jpg"}, {"id": "c1-2-7", "n": 30, "sec": "c2", "secTitle": "Chapter 2: The Drum", "start": 287.1, "dur": 10.57, "kind": "Small, quick waves; then he falls asleep, and the pens do not stop", "line": "As long as Henry was awake, the pens drew small, quick waves. Then he fell asleep. And the pens did not stop.", "clip": "cut-v1/clips/c1-2-7.mp4", "poster": "cut-v1/posters/c1-2-7.jpg"}, {"id": "c1-2-8", "n": 31, "sec": "c2", "secTitle": "Chapter 2: The Drum", "start": 297.67, "dur": 7.95, "kind": "Big, slow waves, like far out at sea", "line": "The waves got big and slow, like waves far out at sea. His brain was busy all night.", "clip": "cut-v1/clips/c1-2-8.mp4", "poster": "cut-v1/posters/c1-2-8.jpg"}, {"id": "c1-2-9", "n": 32, "sec": "c2", "secTitle": "Chapter 2: The Drum", "start": 305.62, "dur": 9.53, "kind": "The trick: his father whispers that the sailboat is on fire", "line": "Once, his father played a trick on him. Henry was fast asleep, and his father whispered that Henry's sailboat was on fire.", "clip": "cut-v1/clips/c1-2-9.mp4", "poster": "cut-v1/posters/c1-2-9.jpg"}, {"id": "c1-2-10", "n": 33, "sec": "c2", "secTitle": "Chapter 2: The Drum", "start": 315.15, "dur": 6.14, "kind": "Henry flies out of bed and tries to climb up the wall", "line": "Henry flew out of bed, the wires went everywhere, and he tried to climb up the wall.", "clip": "cut-v1/clips/c1-2-10.mp4", "poster": "cut-v1/posters/c1-2-10.jpg"}, {"id": "c1-2-11", "n": 34, "sec": "c2", "secTitle": "Chapter 2: The Drum", "start": 321.29, "dur": 8.01, "kind": "The boat was fine. Even in deep sleep, a part of us is listening", "line": "The boat was fine, and Henry loved the trick. So even in deep sleep, a part of us is listening.", "clip": "cut-v1/clips/c1-2-11.mp4", "poster": "cut-v1/posters/c1-2-11.jpg"}, {"id": "c1-2-12", "n": 35, "sec": "c2", "secTitle": "Chapter 2: The Drum", "start": 329.3, "dur": 10.51, "kind": "The brain does not switch off. But what tells it when to sleep?", "line": "No, the brain does not switch off. But what tells it when it is time to sleep? The sun outside, or something inside us?", "clip": "cut-v1/clips/c1-2-12.mp4", "poster": "cut-v1/posters/c1-2-12.jpg"}, {"id": "c1-2-13", "n": 36, "sec": "c2", "secTitle": "Chapter 2: The Drum", "start": 339.81, "dur": 9.39, "kind": "Eleven o'clock: slow waves of light over Nora's bed", "line": "Eleven o'clock. Now we can see more. Big, slow waves of light roll over Nora's bed.", "clip": "cut-v1/clips/c1-2-13.mp4", "poster": "cut-v1/posters/c1-2-13.jpg"}, {"id": "c1-3-1", "n": 37, "sec": "c3", "secTitle": "Chapter 3: The Cave", "start": 349.2, "dur": 4.27, "kind": "Card 3 opens to the full picture", "line": "Chapter three, the cave.", "clip": "cut-v1/clips/c1-3-1.mp4", "poster": "cut-v1/posters/c1-3-1.jpg"}, {"id": "c1-3-2", "n": 38, "sec": "c3", "secTitle": "Chapter 3: The Cave", "start": 353.47, "dur": 7.81, "kind": "Maybe the sun? Down through the earth, to where it never shines", "line": "Who tells us when to sleep? Maybe it is the sun. To find out, you have to go where it never shines.", "clip": "cut-v1/clips/c1-3-2.mp4", "poster": "cut-v1/posters/c1-3-2.jpg"}, {"id": "c1-3-3", "n": 39, "sec": "c3", "secTitle": "Chapter 3: The Cave", "start": 361.28, "dur": 8.62, "kind": "Kentucky, June 1938: Nathaniel Kleitman and his student go into the cave", "line": "Kentucky, June 1938. Nathaniel Kleitman, who studied sleep, moved into a cave with one of his students.", "clip": "cut-v1/clips/c1-3-3.mp4", "poster": "cut-v1/posters/c1-3-3.jpg"}, {"id": "c1-3-4", "n": 40, "sec": "c3", "secTitle": "Chapter 3: The Cave", "start": 369.9, "dur": 8.59, "kind": "As deep as a ten-story building is tall, and so cold that they wear coats in June", "line": "They lived under the ground, as deep as a ten-story building is tall. It was so cold down there that they wore heavy coats in June.", "clip": "cut-v1/clips/c1-3-4.mp4", "poster": "cut-v1/posters/c1-3-4.jpg"}, {"id": "c1-3-5", "n": 41, "sec": "c3", "secTitle": "Chapter 3: The Cave", "start": 378.49, "dur": 13.14, "kind": "No sun: an alarm clock and a day of 28 hours. The two days get out of step", "line": "No sun told them if it was day or night. So they set an alarm clock and made a day of their own, with twenty-eight hours. If the body just followed the day around it, it would get used to the new one.", "clip": "cut-v1/clips/c1-3-5.mp4", "poster": "cut-v1/posters/c1-3-5.jpg"}, {"id": "c1-3-6", "n": 42, "sec": "c3", "secTitle": "Chapter 3: The Cave", "start": 391.63, "dur": 8.52, "kind": "The student gets used to it, Kleitman does not", "line": "The student's body got used to it. Kleitman's did not. He got sleepy when it was night up there, whatever the alarm clock said.", "clip": "cut-v1/clips/c1-3-6.mp4", "poster": "cut-v1/posters/c1-3-6.jpg"}, {"id": "c1-3-7", "n": 43, "sec": "c3", "secTitle": "Chapter 3: The Cave", "start": 400.15, "dur": 14.18, "kind": "After 32 days they walk out into the sun: there is a clock inside us", "line": "After thirty-two days, they walked out into the sun, Kleitman with a new beard. There had been no sun in the cave, and still his body had known when it was night. So there is a clock inside us.", "clip": "cut-v1/clips/c1-3-7.mp4", "poster": "cut-v1/posters/c1-3-7.jpg"}, {"id": "c1-3-8", "n": 44, "sec": "c3", "secTitle": "Chapter 3: The Cave", "start": 414.33, "dur": 14.05, "kind": "The clock: a tiny spot behind the eyes, set right by the morning light", "line": "Today, we know where that clock is. It is a tiny spot in the brain, behind your eyes. In most people, it runs a few minutes late every day, like an old watch, and the morning light sets it right.", "clip": "cut-v1/clips/c1-3-8.mp4", "poster": "cut-v1/posters/c1-3-8.jpg"}, {"id": "c1-3-9", "n": 45, "sec": "c3", "secTitle": "Chapter 3: The Cave", "start": 428.38, "dur": 6.58, "kind": "The space station: 16 sunrises a day, and lamps that change their color", "line": "On the space station, the sun comes up sixteen times a day, so astronauts try special lamps.", "clip": "cut-v1/clips/c1-3-9.mp4", "poster": "cut-v1/posters/c1-3-9.jpg"}, {"id": "c1-3-10", "n": 46, "sec": "c3", "secTitle": "Chapter 3: The Cave", "start": 434.96, "dur": 5.05, "kind": "A bright screen in bed tells the clock that it is still day", "line": "And a bright screen in bed tells your clock that it is still day.", "clip": "cut-v1/clips/c1-3-10.mp4", "poster": "cut-v1/posters/c1-3-10.jpg"}, {"id": "c1-3-11", "n": 47, "sec": "c3", "secTitle": "Chapter 3: The Cave", "start": 440.01, "dur": 11.46, "kind": "One o'clock: a small clock glows behind Nora's eyes", "line": "One o'clock. A small clock glows behind Nora's eyes. So now we know when we get sleepy. But what happens in the middle of the night?", "clip": "cut-v1/clips/c1-3-11.mp4", "poster": "cut-v1/posters/c1-3-11.jpg"}, {"id": "c1-4-1", "n": 48, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 451.47, "dur": 4.2, "kind": "Card 4 opens to the full picture", "line": "Chapter four, the tomato fight.", "clip": "cut-v1/clips/c1-4-1.mp4", "poster": "cut-v1/posters/c1-4-1.jpg"}, {"id": "c1-4-2", "n": 49, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 455.67, "dur": 10.48, "kind": "Chicago, December 1951: a light in a basement window", "line": "When do we dream? Chicago, December 1951. Eugene Aserinsky, one of Kleitman's students, wanted to know what our eyes do while we sleep.", "clip": "cut-v1/clips/c1-4-2.mp4", "poster": "cut-v1/posters/c1-4-2.jpg"}, {"id": "c1-4-3", "n": 50, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 466.15, "dur": 11.6, "kind": "The very old machine in the basement, and Armond, who is eight", "line": "In a basement, he found a very old machine for brain waves. Its pens could draw eye movements, too. He tried it out on his son Armond, who was eight.", "clip": "cut-v1/clips/c1-4-3.mp4", "poster": "cut-v1/posters/c1-4-3.jpg"}, {"id": "c1-4-4", "n": 51, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 477.75, "dur": 4.41, "kind": "Hand in hand down the corridor", "line": "The boy liked the laboratory, because it meant time with his dad.", "clip": "cut-v1/clips/c1-4-4.mp4", "poster": "cut-v1/posters/c1-4-4.jpg"}, {"id": "c1-4-5", "n": 52, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 482.16, "dur": 9.3, "kind": "Wires beside his eyes: left, right, up, down, and the pens jump along", "line": "He got wires taped next to his eyes. He looked left, right, up and down, and the pens jumped along.", "clip": "cut-v1/clips/c1-4-5.mp4", "poster": "cut-v1/posters/c1-4-5.jpg"}, {"id": "c1-4-6", "n": 53, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 491.46, "dur": 5.6, "kind": "Light out; Eugene stays awake with coffee and pretzels", "line": "Then the light went out, and Eugene stayed awake with coffee and pretzels.", "clip": "cut-v1/clips/c1-4-6.mp4", "poster": "cut-v1/posters/c1-4-6.jpg"}, {"id": "c1-4-7", "n": 54, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 497.06, "dur": 4.4, "kind": "Hours later, the pens begin to swing", "line": "Hours later, the pens began to swing back and forth.", "clip": "cut-v1/clips/c1-4-7.mp4", "poster": "cut-v1/posters/c1-4-7.jpg"}, {"id": "c1-4-8", "n": 55, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 501.46, "dur": 10.3, "kind": "He goes in to look: the boy is fast asleep. Is the machine broken again?", "line": "He must be awake, Eugene thought, and he went in to look. But the boy was fast asleep. Was the old machine broken again?", "clip": "cut-v1/clips/c1-4-8.mp4", "poster": "cut-v1/posters/c1-4-8.jpg"}, {"id": "c1-4-9", "n": 56, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 511.76, "dur": 5.61, "kind": "It is not: the eyes really are moving", "line": "It was not. The eyes really were moving, under closed lids.", "clip": "cut-v1/clips/c1-4-9.mp4", "poster": "cut-v1/posters/c1-4-9.jpg"}, {"id": "c1-4-10", "n": 57, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 517.37, "dur": 7.11, "kind": "For thousands of years, anybody could have seen it", "line": "For thousands of years, anybody could have seen it on a sleeping child, or on a dog that runs in its sleep.", "clip": "cut-v1/clips/c1-4-10.mp4", "poster": "cut-v1/posters/c1-4-10.jpg"}, {"id": "c1-4-11", "n": 58, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 524.48, "dur": 9.87, "kind": "Several times a night, with many people: most of them tell him a dream", "line": "Eugene tried it with many people. It happened several times a night. And when he woke them up just then, most of them told him a dream.", "clip": "cut-v1/clips/c1-4-11.mp4", "poster": "cut-v1/posters/c1-4-11.jpg"}, {"id": "c1-4-12", "n": 59, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 534.35, "dur": 18.34, "kind": "Kleitman and another student watch the pens: what are the eyes looking at? Left and right, left and right: two people throw tomatoes", "line": "Later, Kleitman and another student wanted to know what the eyes were looking at. One sleeper's eyes went left and right, left and right. So they woke the sleeper up and asked. Two people were throwing tomatoes at each other, and the sleeper was watching.", "clip": "cut-v1/clips/c1-4-12.mp4", "poster": "cut-v1/posters/c1-4-12.jpg"}, {"id": "c1-4-13", "n": 60, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 552.69, "dur": 10.13, "kind": "Up and down: ball after ball flies into a hoop", "line": "Another sleeper's eyes went up and down. That one was throwing basketballs at a hoop. So sometimes, the eyes follow the dream.", "clip": "cut-v1/clips/c1-4-13.mp4", "poster": "cut-v1/posters/c1-4-13.jpg"}, {"id": "c1-4-14", "n": 61, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 562.82, "dur": 14.02, "kind": "Your arm lies still under the blanket; only the eyes keep moving", "line": "You can throw a ball in your dream, and your arm lies still under the blanket. In this part of the night, the brain gives your arms and legs a rest, so you stay safe in bed. But your eyes keep moving.", "clip": "cut-v1/clips/c1-4-14.mp4", "poster": "cut-v1/posters/c1-4-14.jpg"}, {"id": "c1-4-15", "n": 62, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 576.84, "dur": 9.74, "kind": "From the outside we can see when somebody is most likely dreaming", "line": "So now you can see from the outside when somebody is most likely dreaming. But if it is a bad dream, all you can do is wake them up.", "clip": "cut-v1/clips/c1-4-15.mp4", "poster": "cut-v1/posters/c1-4-15.jpg"}, {"id": "c1-4-16", "n": 63, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 586.58, "dur": 10.97, "kind": "Three o'clock: Nora's dream, something big and dark", "line": "Three o'clock. Nora's eyes begin to move, and for the first time, we see her dream. Something big and dark comes over the roofs.", "clip": "cut-v1/clips/c1-4-16.mp4", "poster": "cut-v1/posters/c1-4-16.jpg"}, {"id": "c1-4-17", "n": 64, "sec": "c4", "secTitle": "Chapter 4: The Tomato Fight", "start": 597.55, "dur": 12.28, "kind": "She wakes up; the light helps. But the next night, the shadow is back", "line": "She wakes up and holds on to her toy whale. She turns the light on, and that helps her fall asleep again. But the next night, the shadow is back.", "clip": "cut-v1/clips/c1-4-17.mp4", "poster": "cut-v1/posters/c1-4-17.jpg"}, {"id": "c1-5-1", "n": 65, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 609.83, "dur": 4.53, "kind": "Card 5 opens to the full picture", "line": "Chapter five, the new ending.", "clip": "cut-v1/clips/c1-5-1.mp4", "poster": "cut-v1/posters/c1-5-1.jpg"}, {"id": "c1-5-2", "n": 66, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 614.36, "dur": 13.15, "kind": "Can we change a dream? One grown-up in twenty-five has bad dreams again and again", "line": "Can we change a dream? Everybody has a bad dream sometimes. But in America, about one grown-up in twenty-five has them again and again, and some children do, too.", "clip": "cut-v1/clips/c1-5-2.mp4", "poster": "cut-v1/posters/c1-5-2.jpg"}, {"id": "c1-5-3", "n": 67, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 627.51, "dur": 10.44, "kind": "A bad dream can be like a habit, a path in the meadow; so practice a better one", "line": "A bad dream that keeps coming back can be like a habit. The brain has practiced it, so it can practice something better, too.", "clip": "cut-v1/clips/c1-5-3.mp4", "poster": "cut-v1/posters/c1-5-3.jpg"}, {"id": "c1-5-4", "n": 68, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 637.95, "dur": 15.04, "kind": "New Mexico, 1987: change your bad dream any way you wish. A monster as small as an ant", "line": "In 1987, two doctors in New Mexico told people how. In bright daylight, change your bad dream any way you wish. One child makes the monster as small as an ant and blows it away.", "clip": "cut-v1/clips/c1-5-4.mp4", "poster": "cut-v1/posters/c1-5-4.jpg"}, {"id": "c1-5-5", "n": 69, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 652.99, "dur": 13.79, "kind": "Close your eyes and picture it, a few minutes every day; nine months later it still helped", "line": "Then close your eyes and picture the new dream, a few minutes every day. Children who tried this in a small study had fewer nightmares, and nine months later, that was still true.", "clip": "cut-v1/clips/c1-5-5.mp4", "poster": "cut-v1/posters/c1-5-5.jpg"}, {"id": "c1-5-6", "n": 70, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 666.78, "dur": 12.5, "kind": "Nora draws the shadow. What if it is her whale?", "line": "The next day, Nora sits at the kitchen table and draws the shadow. Beside her lies her toy whale. What if the shadow is the whale? She draws that,", "clip": "cut-v1/clips/c1-5-6.mp4", "poster": "cut-v1/posters/c1-5-6.jpg"}, {"id": "c1-5-7", "n": 71, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 679.28, "dur": 5.15, "kind": "She hangs it over her bed", "line": "hangs it over her bed, and thinks of it every evening.", "clip": "cut-v1/clips/c1-5-7.mp4", "poster": "cut-v1/posters/c1-5-7.jpg"}, {"id": "c1-5-8", "n": 72, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 684.43, "dur": 13.88, "kind": "But at night she cannot see her drawing: two things we already know", "line": "But at night, Nora cannot look at her drawing. How do you tell somebody something while they are asleep? A part of us is listening, and a tiny sound can get into a dream.", "clip": "cut-v1/clips/c1-5-8.mp4", "poster": "cut-v1/posters/c1-5-8.jpg"}, {"id": "c1-5-9", "n": 73, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 698.31, "dur": 3.88, "kind": "The ice cream truck", "line": "When you hear the ice cream truck, you think of ice cream.", "clip": "cut-v1/clips/c1-5-9.mp4", "poster": "cut-v1/posters/c1-5-9.jpg"}, {"id": "c1-5-10", "n": 74, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 702.19, "dur": 7.79, "kind": "Geneva: one chord on a piano", "line": "Doctors in Geneva, in Switzerland, wanted to do that with a soft sound, one chord on a piano.", "clip": "cut-v1/clips/c1-5-10.mp4", "poster": "cut-v1/posters/c1-5-10.jpg"}, {"id": "c1-5-11", "n": 75, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 709.98, "dur": 9.66, "kind": "Thirty-six people practice; half of them hear the chord", "line": "Thirty-six people practiced their new endings, and half of them heard the chord while they did it. So for them, the chord meant the new ending.", "clip": "cut-v1/clips/c1-5-11.mp4", "poster": "cut-v1/posters/c1-5-11.jpg"}, {"id": "c1-5-12", "n": 76, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 719.64, "dur": 13.9, "kind": "A headband reads the waves and plays the chord, very softly", "line": "At night, all of them wore a headband. It read their brain waves, like the drum, and it could tell when they were most likely dreaming. Then it played the chord, very softly.", "clip": "cut-v1/clips/c1-5-12.mp4", "poster": "cut-v1/posters/c1-5-12.jpg"}, {"id": "c1-5-13", "n": 77, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 733.54, "dur": 13.51, "kind": "Two weeks later: almost no nightmares", "line": "Two weeks later, the people who knew the chord had almost no nightmares. The others had fewer, too, but still about one a week. It was a small study, so others have to try it again.", "clip": "cut-v1/clips/c1-5-13.mp4", "poster": "cut-v1/posters/c1-5-13.jpg"}, {"id": "c1-5-14", "n": 78, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 747.05, "dur": 5.59, "kind": "In the middle of a bad dream: can you call for help?", "line": "And what if you are right in the middle of a bad dream? Can you call for help?", "clip": "cut-v1/clips/c1-5-14.mp4", "poster": "cut-v1/posters/c1-5-14.jpg"}, {"id": "c1-5-15", "n": 79, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 752.64, "dur": 10.36, "kind": "Arms and legs rest, the eyes do not", "line": "Your arms and legs are resting. But your eyes are not. That is how the young man with the video game could answer, in that laboratory in America.", "clip": "cut-v1/clips/c1-5-15.mp4", "poster": "cut-v1/posters/c1-5-15.jpg"}, {"id": "c1-5-16", "n": 80, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 763.0, "dur": 9.88, "kind": "November 2026: a woman suddenly knows that it is a dream", "line": "In November 2026, the scientists there told the story of a woman. She had a nightmare, and suddenly, she knew that it was a dream.", "clip": "cut-v1/clips/c1-5-16.mp4", "poster": "cut-v1/posters/c1-5-16.jpg"}, {"id": "c1-5-17", "n": 81, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 772.88, "dur": 8.3, "kind": "Her signal: left, right, left, right", "line": "She had learned a signal, left, right, left, right. It only meant, \"I know that I am dreaming.\"", "clip": "cut-v1/clips/c1-5-17.mp4", "poster": "cut-v1/posters/c1-5-17.jpg"}, {"id": "c1-5-18", "n": 82, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 781.18, "dur": 6.47, "kind": "So now she uses it to call for help", "line": "But the scientists woke people up after every signal. So now she used it to call for help.", "clip": "cut-v1/clips/c1-5-18.mp4", "poster": "cut-v1/posters/c1-5-18.jpg"}, {"id": "c1-5-19", "n": 83, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 787.65, "dur": 9.58, "kind": "Thirty-four seconds later she is awake: \"Oh my!\"", "line": "Thirty-four seconds later, she was awake. \"Oh my, I can't believe it worked!\" she said. And then she went back to sleep.", "clip": "cut-v1/clips/c1-5-19.mp4", "poster": "cut-v1/posters/c1-5-19.jpg"}, {"id": "c1-5-20", "n": 84, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 797.23, "dur": 15.47, "kind": "Nobody before; others still have to check it. And the window from the old book", "line": "As far as the scientists know, nobody had ever done that before, and others still have to check it. In the old book from Egypt, a window meant that somebody would hear you call. Now, somebody did.", "clip": "cut-v1/clips/c1-5-20.mp4", "poster": "cut-v1/posters/c1-5-20.jpg"}, {"id": "c1-5-21", "n": 85, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 812.7, "dur": 17.18, "kind": "It takes practice; tell your parents or a doctor", "line": "You do not need a laboratory for a new ending. But it takes practice, and it does not work for everybody. That is nobody's fault. If bad dreams keep coming back, tell your parents or a doctor. You do not have to do it alone.", "clip": "cut-v1/clips/c1-5-21.mp4", "poster": "cut-v1/posters/c1-5-21.jpg"}, {"id": "c1-5-22", "n": 86, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 829.88, "dur": 7.9, "kind": "One night at three o'clock, the shadow comes again", "line": "And then, one night at three o'clock, the shadow comes over the roofs again.", "clip": "cut-v1/clips/c1-5-22.mp4", "poster": "cut-v1/posters/c1-5-22.jpg"}, {"id": "c1-5-23", "n": 87, "sec": "c5", "secTitle": "Chapter 5: The New Ending", "start": 837.78, "dur": 8.55, "kind": "It is her whale", "line": "This time, Nora looks up. It is her whale. She climbs onto its back.", "clip": "cut-v1/clips/c1-5-23.mp4", "poster": "cut-v1/posters/c1-5-23.jpg"}, {"id": "c1-6-1", "n": 88, "sec": "c6", "secTitle": "The end: morning, and Mars", "start": 846.33, "dur": 11.81, "kind": "Seven o'clock: the sun sets Nora's clock", "line": "Seven o'clock. The sun comes in and sets Nora's clock. The old book in Egypt had bread and herbs. Nora has a whale.", "clip": "cut-v1/clips/c1-6-1.mp4", "poster": "cut-v1/posters/c1-6-1.jpg"}, {"id": "c1-6-2", "n": 89, "sec": "c6", "secTitle": "The end: morning, and Mars", "start": 858.14, "dur": 9.0, "kind": "One question is still open: why do we have to sleep at all?", "line": "One question is still open. Why do we have to sleep at all? It helps children grow, and it helps the brain.", "clip": "cut-v1/clips/c1-6-2.mp4", "poster": "cut-v1/posters/c1-6-2.jpg"}, {"id": "c1-6-3", "n": 90, "sec": "c6", "secTitle": "The end: morning, and Mars", "start": 867.14, "dur": 4.24, "kind": "Scientists do not agree on the real reason", "line": "But scientists do not agree on the real reason.", "clip": "cut-v1/clips/c1-6-3.mp4", "poster": "cut-v1/posters/c1-6-3.jpg"}, {"id": "c1-6-4", "n": 91, "sec": "c6", "secTitle": "The end: morning, and Mars", "start": 871.38, "dur": 12.71, "kind": "Even to Mars: a day there is about forty minutes longer", "line": "Whatever the reason is, we have to take our sleep along, even to Mars. A day there is about forty minutes longer than ours. A robot car on Mars lives by that day.", "clip": "cut-v1/clips/c1-6-4.mp4", "poster": "cut-v1/posters/c1-6-4.jpg"}, {"id": "c1-6-5", "n": 92, "sec": "c6", "secTitle": "The end: morning, and Mars", "start": 884.09, "dur": 6.96, "kind": "California, 2012: a man who lives on Mars time", "line": "So in 2012, a man in California who worked with that car had to live on Mars time, too.", "clip": "cut-v1/clips/c1-6-5.mp4", "poster": "cut-v1/posters/c1-6-5.jpg"}, {"id": "c1-6-6", "n": 93, "sec": "c6", "secTitle": "The end: morning, and Mars", "start": 891.05, "dur": 10.87, "kind": "His family does it with him: breakfast at three in the afternoon, bowling at four in the morning", "line": "His wife and their three children did it with him, for a month. They had breakfast at three in the afternoon, and they went bowling at four in the morning.", "clip": "cut-v1/clips/c1-6-6.mp4", "poster": "cut-v1/posters/c1-6-6.jpg"}, {"id": "c1-6-7", "n": 94, "sec": "c6", "secTitle": "The end: morning, and Mars", "start": 901.92, "dur": 12.41, "kind": "The oldest loves it; his sister's clock does not want to follow", "line": "The oldest loved the strange hours. But his sister kept waking up too early. Her clock did not want to follow, just like Kleitman's in the cave.", "clip": "cut-v1/clips/c1-6-7.mp4", "poster": "cut-v1/posters/c1-6-7.jpg"}, {"id": "c1-6-8", "n": 95, "sec": "c6", "secTitle": "The end: morning, and Mars", "start": 914.33, "dur": 8.23, "kind": "Maybe one day, you will choose your dream", "line": "And maybe one day, you will not only set your clock. You will choose your dream, before you turn off the light.", "clip": "cut-v1/clips/c1-6-8.mp4", "poster": "cut-v1/posters/c1-6-8.jpg"}, {"id": "c1-6-9", "n": 96, "sec": "c6", "secTitle": "The end: morning, and Mars", "start": 922.56, "dur": 15.74, "kind": "Mars, some night in the future: a whale swims by", "line": "Mars, some night in the future. A child is asleep under a glass roof. The eyes begin to move. And outside, over the red hills, a whale swims by.", "clip": "cut-v1/clips/c1-6-9.mp4", "poster": "cut-v1/posters/c1-6-9.jpg"}, {"id": "c1-6-10", "n": 97, "sec": "c6", "secTitle": "The end: morning, and Mars", "start": 938.3, "dur": 16.7, "kind": "The closing card: twice a week, follow, subscribe", "line": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more.", "clip": "cut-v1/clips/c1-6-10.mp4", "poster": "cut-v1/posters/c1-6-10.jpg"}], "collection": "notes-cut-v1"};
+const prevBy = {};       // this version's shot id -> earlier notes that point at it
+const $ = (s, el = document) => el.querySelector(s);
+const tc = t => { const m = Math.floor(t / 60), s = t - m * 60; return m + ":" + s.toFixed(1).padStart(4, "0"); };
+const docs = {};          // shot id -> stored doc body
+const rowsById = {};
+let db = null, canWrite = true, filter = "all", dictating = false;
+function pauseAll() { document.querySelectorAll("video").forEach(v => v.pause()); }
+
+document.title = "Story of Everything, Episode 11: " + DATA.title + " review";
+$("#h1").innerHTML = "";
+$("#h1").append(DATA.title + " ", Object.assign(document.createElement("em"), { textContent: "clip review" }));
+const meta = $("#meta");
+meta.append(`${DATA.shots.length} shots · ${tc(DATA.total)} · type a note beside any clip; it saves by itself`);
+[["drive", "Full video, cut v1"], ["driveOld", "Full video, original (v1)"]].forEach(([k, label]) => { if (!DATA[k]) return; const a = document.createElement("a"); a.href = DATA[k]; a.target = "_blank"; a.rel = "noopener"; a.textContent = label; meta.append(a); });
+
+function status(msg, bad) { const s = $("#status"); s.textContent = msg; s.classList.toggle("bad", !!bad); }
+
+let lastSec = null;
+const list = $("#list");
+DATA.shots.forEach((s, i) => {
+  if (s.sec !== lastSec) {
+    lastSec = s.sec;
+    const h = document.createElement("h2"); h.className = "sec";
+    h.append(s.secTitle);
+    list.append(h);
+  }
+  const row = document.createElement("article"); row.className = "shot"; row.id = s.id;
+  row.innerHTML = `
+    <div class="clip">
+      <video controls preload="none" playsinline poster="${s.poster}" src="${s.clip}"></video>
+      <div class="seg ver" role="group" aria-label="Clip version" hidden><button type="button" class="v-new" aria-pressed="true">Revised</button><button type="button" class="v-old" aria-pressed="false">Original</button></div>
+      <p class="fresh" hidden>New shot: cut v1 had nothing here.</p>
+      <div class="tag"><span class="id"></span><span class="tc"></span><span class="kind"></span></div>
+      <p class="line"></p>
+    </div>
+    <div class="note">
+      <textarea id="note-${s.id}" placeholder="What should change in this shot? Script, image, marks, motion, sound, timing…"></textarea>
+      <div class="foot"><span class="saved"></span><span class="state"></span><button type="button" class="mic" hidden>Dictate</button></div>
+      <p class="partial" hidden></p>
+      <ul class="files"></ul>
+      <div class="acts">
+        <button type="button" class="att" hidden>Attach files</button>
+        <input type="file" class="pick" multiple hidden>
+        <button type="button" class="send">Send to Claude</button>
+        <span class="sent"></span>
+      </div>
+      <p class="reply" hidden></p>
+      <details class="hist" hidden><summary></summary><div class="hlist"></div></details>
+    </div>`;
+  $(".id", row).textContent = "Shot " + s.n + " · " + s.id;
+  $(".tc", row).textContent = tc(s.start) + " – " + tc(s.start + s.dur);
+  showVersion(s, row, true);
+  const ta = $("textarea", row);
+  let timer = null;
+  ta.addEventListener("focus", pauseAll);
+  ta.addEventListener("input", () => { $(".saved", row).textContent = "typing…"; clearTimeout(timer); timer = setTimeout(() => save(s, row), 1200); });
+  ta.addEventListener("blur", () => { if (timer) { clearTimeout(timer); timer = null; save(s, row); } });
+  $(".att", row).addEventListener("click", () => $(".pick", row).click());
+  $(".pick", row).addEventListener("change", e => { attach(s, row, [...e.target.files]); e.target.value = ""; });
+  $(".send", row).addEventListener("click", () => { clearTimeout(timer); timer = null; send(s, row); });
+  $(".v-new", row).addEventListener("click", () => showVersion(s, row, true, true));
+  $(".v-old", row).addEventListener("click", () => showVersion(s, row, false, true));
+  const v = $("video", row);
+  v.addEventListener("play", () => { document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); }); document.querySelectorAll(".shot.playing").forEach(r => r.classList.remove("playing")); row.classList.add("playing"); });
+  v.addEventListener("ended", () => {
+    row.classList.remove("playing");
+    if (row.dataset.version === "old") return;   // comparing: stay on this shot
+    // Reason: never move on while a note is being typed or dictated.
+    if (!$("#auto").checked || (document.activeElement && document.activeElement.tagName === "TEXTAREA") || dictating) return;
+    let j = i + 1; while (j < DATA.shots.length && rowsById[DATA.shots[j].id].hidden) j++;
+    if (j >= DATA.shots.length) return;
+    const next = rowsById[DATA.shots[j].id];
+    next.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    $("video", next).play().catch(() => {});
+  });
+  rowsById[s.id] = row;
+  list.append(row);
+});
+
+
+const pending = {}, inflight = {};
+async function save(s, row) {
+  if (!db || !canWrite) { $(".saved", row).textContent = db ? "read-only" : "not saved: notes store unavailable"; return; }
+  const body = { shot: s.id, n: s.n, tc: tc(s.start), text: $("textarea", row).value };
+  const old = docs[s.id];
+  if (old && old.text === body.text) { $(".saved", row).textContent = old.updatedAt ? "saved" : ""; return; }
+  if (inflight[s.id]) { pending[s.id] = true; return; }
+  inflight[s.id] = true;
+  body.updatedAt = new Date().toISOString();
+  body.status = (body.text.trim() || (old && old.files && old.files.length)) ? (old && old.status === "done" && old.text === body.text ? "done" : "open") : "empty";
+  $(".saved", row).textContent = "saving…";
+  try {
+    const ref = db.collection(DATA.collection || "notes").doc(s.id);
+    if (old) await ref.update(body); else await ref.set(body);
+    docs[s.id] = { ...(old || {}), ...body };
+    $(".saved", row).textContent = "saved " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    paint(s.id);
+  } catch (e) {
+    if (e && e.code === "invalid_argument" && !old) { canWrite = false; status("You can read these notes but not write them.", true); }
+    $(".saved", row).textContent = "not saved (" + (e && e.code || "error") + ")";
+  } finally {
+    inflight[s.id] = false;
+    if (pending[s.id]) { pending[s.id] = false; save(s, row); }
+  }
+}
+
+// Write some fields of a shot's note (attachments, the sent mark) without touching the rest.
+async function patch(s, fields) {
+  const old = docs[s.id];
+  const ref = db.collection(DATA.collection || "notes").doc(s.id);
+  const body = { ...fields, updatedAt: new Date().toISOString() };
+  if (old) await ref.update(body); else await ref.set({ shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open", ...body });
+  docs[s.id] = { ...(old || {}), ...(old ? {} : { shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open" }), ...body };
+  paint(s.id);
+}
+
+// ---- Attachments: reference images, videos or other files, stored with the artifact, listed on the note ----
+let assets = null;
+async function attach(s, row, files) {
+  if (!assets || !db || !canWrite || !files.length) return;
+  const sent = $(".sent", row);
+  const list = [...((docs[s.id] && docs[s.id].files) || [])];
+  for (const f of files) {
+    sent.textContent = "uploading " + f.name + "…";
+    try {
+      const a = await assets.upload(f);
+      list.push({ id: a.id, name: f.name, type: a.contentType || f.type || "", size: a.sizeBytes || f.size });
+    } catch (e) {
+      sent.textContent = f.name + ": not uploaded (" + ((e && e.message) || (e && e.code) || "error") + ")";
+      continue;
+    }
+    try { await patch(s, { files: list }); sent.textContent = "attached " + f.name; }
+    catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; }
+  }
+}
+async function detach(s, fileId) {
+  const list = ((docs[s.id] && docs[s.id].files) || []).filter(f => f.id !== fileId);
+  try { await patch(s, { files: list }); } catch {}
+}
+function paintFiles(id) {
+  const row = rowsById[id], ul = $(".files", row), fs = (docs[id] && docs[id].files) || [];
+  ul.innerHTML = "";
+  fs.forEach(f => {
+    const li = document.createElement("li"), url = "/_blob/" + encodeURIComponent(f.id);
+    if (/^image\//.test(f.type)) li.append(Object.assign(document.createElement("img"), { src: url, alt: "" }));
+    else if (/^video\//.test(f.type)) li.append(Object.assign(document.createElement("video"), { src: url, muted: true, preload: "metadata" }));
+    const a = Object.assign(document.createElement("a"), { href: url, target: "_blank", rel: "noopener", textContent: f.name || f.id });
+    const x = Object.assign(document.createElement("button"), { type: "button", className: "x", textContent: "Remove" });
+    x.setAttribute("aria-label", "Remove " + (f.name || "file"));
+    x.addEventListener("click", () => detach(DATA.shots.find(s => s.id === id), f.id));
+    li.append(a, x); ul.append(li);
+  });
+}
+
+// ---- Send to Claude: saves the note, marks it sent, and pings the Claude session through the comment channel ----
+let comments = null;
+async function send(s, row) {
+  const sent = $(".sent", row), btn = $(".send", row);
+  const text = $("textarea", row).value.trim(), fs = (docs[s.id] && docs[s.id].files) || [];
+  if (!text && !fs.length) { sent.textContent = "write a note or attach a file first"; return; }
+  if (!db || !canWrite) { sent.textContent = "not sent: notes store unavailable"; return; }
+  btn.disabled = true; sent.textContent = "sending…";
+  try {
+    await save(s, row);
+    await patch(s, { sentAt: new Date().toISOString(), status: "open" });
+  } catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; btn.disabled = false; return; }
+  let pinged = false;
+  try {
+    if (comments && (await comments.canSendToClaude()) === "available") {
+      const msg = "Review note for shot " + s.n + " (" + s.id + ", " + tc(s.start) + "), saved in " + (DATA.collection || "notes") + "/" + s.id +
+        (fs.length ? " with " + fs.length + " attachment" + (fs.length > 1 ? "s" : "") : "") + ":\n" + text.slice(0, 3000);
+      await comments.sendToClaude({ anchor: await comments.anchorFor(row), text: msg });
+      pinged = true;
+    }
+  } catch {}
+  sent.textContent = pinged ? "sent: Claude is starting on it" : "saved as sent; Claude will pick it up at the next check";
+  btn.disabled = false;
+}
+
+// The two versions of a shot, newest first, or null when it has only one. The newest is a clip Claude made after a note on
+// this cut (an asset id in `preview`), else this cut's own clip; the one before it is this cut's clip, else the earlier cut's (`s.old`).
+function pair(s) {
+  const p = (docs[s.id] || {}).preview;
+  return p ? [{ clip: "/_blob/" + encodeURIComponent(p) }, s] : s.old ? [s, s.old] : null;
+}
+// Revised and Original play in the same player; the description and the script line are those of the version on screen.
+function showVersion(s, row, revised, play) {
+  const two = pair(s), c = two ? two[revised ? 0 : 1] : s, words = c.line ? c : s, v = $("video", row);
+  if (v.getAttribute("src") !== c.clip) { if (c.poster) v.poster = c.poster; else v.removeAttribute("poster"); v.preload = c.poster ? "none" : "metadata"; v.src = c.clip; }
+  $(".kind", row).textContent = words.kind; $(".line", row).textContent = words.line;
+  $(".ver", row).hidden = !two; $(".fresh", row).hidden = !s.fresh || !!two;
+  $(".v-new", row).setAttribute("aria-pressed", String(!!revised)); $(".v-old", row).setAttribute("aria-pressed", String(!revised));
+  row.dataset.version = two && !revised ? "old" : "";
+  if (play) v.play().catch(() => {});
+}
+
+function paint(id) {
+  const row = rowsById[id], d = docs[id];
+  if (!row) return;
+  const ta = $("textarea", row);
+  if (d && document.activeElement !== ta && !inflight[id]) {
+    ta.value = d.text || "";
+  }
+  const st = $(".state", row);
+  st.textContent = ""; st.className = "state";
+  if (d && hasNote(id) && (d.status === "open" || d.status === "done" || d.status === "working")) {
+    st.textContent = d.status === "done" ? "done" : d.status === "working" ? "Claude working" : d.sentAt ? "sent" : "open";
+    st.className = "state pill " + d.status;
+  }
+  paintFiles(id);
+  const rep = $(".reply", row);
+  if (d && d.reply) { rep.hidden = false; rep.innerHTML = ""; rep.append(Object.assign(document.createElement("b"), { textContent: "Claude: " }), d.reply); } else rep.hidden = true;
+  // a shot changed after a note on this cut (an asset id in `preview`) gets the new clip as Revised, without republishing the page
+  const preview = (d && d.preview) || "";
+  if ((row.dataset.preview || "") !== preview) { row.dataset.preview = preview; showVersion(DATA.shots.find(s => s.id === id), row, true); }
+  applyFilter();
+}
+
+function hasNote(id) { const d = docs[id]; return d && ((d.text || "").trim() || (d.files && d.files.length)); }
+function applyFilter() {
+  let noted = 0, open = 0, changed = 0;
+  DATA.shots.forEach(s => {
+    const n = hasNote(s.id), o = n && docs[s.id].status !== "done";
+    const c = !!(s.fresh || pair(s));
+    if (n) noted++; if (o) open++; if (c) changed++;
+    rowsById[s.id].hidden = filter === "changed" ? !c : filter === "noted" ? !n : filter === "open" ? !o : false;
+  });
+  document.querySelectorAll("h2.sec").forEach(h => {
+    let el = h.nextElementSibling, any = false;
+    while (el && el.tagName !== "H2") { if (!el.hidden) any = true; el = el.nextElementSibling; }
+    h.hidden = !any;
+  });
+  $("#f-changed").textContent = "Changed shots (" + changed + ")";
+  $("#count").innerHTML = "";
+  $("#count").append("Notes: ", Object.assign(document.createElement("b"), { textContent: open + " open" }), " · " + (noted - open) + " done");
+}
+["all", "changed", "noted", "open"].forEach(f => $("#f-" + f).addEventListener("click", () => {
+  filter = f; ["all", "changed", "noted", "open"].forEach(g => $("#f-" + g).setAttribute("aria-pressed", g === f ? "true" : "false")); applyFilter();
+}));
+applyFilter();
+
+// ---- Dictate button on every box: Claude's own speech-to-text, a fallback for outside dictation tools ----
+(async () => {
+  let dict = null;
+  try { dict = window.claude ? await window.claude.use("dictation") : null; } catch { dict = null; }
+  if (!dict) return;
+  let target = null;   // the row being dictated into
+  document.querySelectorAll(".mic").forEach(b => b.hidden = false);
+  dict.onPartial(({ text }) => { if (!target) return; const p = $(".partial", target); p.hidden = !text; p.textContent = text; });
+  dict.onFinal(({ text }) => {
+    if (!text || !target) return;
+    const ta = $("textarea", target), sep = ta.value && !/\s$/.test(ta.value) ? " " : "";
+    ta.value = ta.value + sep + text.trim();
+    ta.dispatchEvent(new Event("input"));
+    $(".partial", target).hidden = true;
+  });
+  dict.onState(({ state, reason }) => {
+    dictating = state !== "idle";
+    document.querySelectorAll(".mic").forEach(b => { const on = dictating && target && b.closest(".shot") === target; b.textContent = on ? "Stop" : "Dictate"; b.classList.toggle("rec", on); });
+    if (state === "idle") {
+      if (target) { $(".partial", target).hidden = true; $("textarea", target).dispatchEvent(new Event("blur")); }
+      target = null;
+      if (reason === "not_granted" || reason === "unavailable") document.querySelectorAll(".mic").forEach(b => b.hidden = true);
+    }
+  });
+  document.querySelectorAll(".mic").forEach(b => b.addEventListener("click", () => {
+    if (dictating) { dict.stop().catch(() => {}); return; }
+    pauseAll(); target = b.closest(".shot");
+    dict.start().catch(() => {});
+  }));
+})();
+
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) { status("Notes store unavailable here: open this page on claude.ai, signed in, to save notes.", true); return; }
+  const loading = setTimeout(() => status("Notes store not answering yet; notes typed now may not save.", true), 10000);
+  db.collection(DATA.collection || "notes").onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(loading); status("Notes save automatically"); }
+    snap.docChanges().forEach(ch => {
+      if (ch.type === "removed") delete docs[ch.doc.id]; else docs[ch.doc.id] = ch.doc.data();
+      paint(ch.doc.id);
+    });
+  }, e => { clearTimeout(loading); status("Notes store stopped (" + e.code + "). Reload the page.", true); });
+  // Earlier round's notes sit under the shot they now belong to, folded: a note's `next` lists this version's shot ids.
+  const paintPrev = notes => {
+    Object.keys(prevBy).forEach(k => delete prevBy[k]);
+    notes.filter(d => (d.text || "").trim()).forEach(d => {
+      (Array.isArray(d.next) && d.next.length ? d.next : [d.shot]).forEach(id => { if (rowsById[id]) (prevBy[id] = prevBy[id] || []).push(d); });
+    });
+    DATA.shots.forEach(s => {
+      const box = $(".hist", rowsById[s.id]), ps = prevBy[s.id] || [];
+      box.hidden = ps.length === 0;
+      if (!ps.length) return;
+      const done = ps.filter(d => d.status === "done").length;
+      $("summary", box).textContent = "Last round: " + ps.length + (ps.length === 1 ? " note" : " notes") + " · " + (done === ps.length ? "all changed" : (ps.length - done) + " still open");
+      const hl = $(".hlist", box); hl.innerHTML = "";
+      ps.sort((x, y) => (x.n || 0) - (y.n || 0)).forEach(d => {
+        const w = document.createElement("div"); w.className = "h";
+        const q = document.createElement("p"); q.className = "q";
+        q.append(Object.assign(document.createElement("b"), { textContent: "You said" + (d.n ? " (old shot " + d.n + ")" : "") + ": " }), d.text);
+        const r = document.createElement("p"); r.className = "reply";
+        r.append(Object.assign(document.createElement("b"), { textContent: "What changed: " }), d.reply || "Not changed yet.");
+        w.append(q, r); hl.append(w);
+      });
+    });
+  };
+  if (DATA.prevNotes) paintPrev(DATA.prevNotes);
+  else if (DATA.prev) db.collection(DATA.prev).onSnapshot(snap => paintPrev(snap.docs.map(d => d.data())), () => {});
+  try {
+    const user = window.claude ? await window.claude.use("user") : null;
+    const w = user && user.can ? await user.can("data.write") : null;
+    if (w === false) { canWrite = false; document.querySelectorAll("textarea, .acts button").forEach(t => t.disabled = true); status("You can read these notes but not write them."); }
+  } catch {}
+  try { assets = window.claude ? await window.claude.use("assets") : null; } catch { assets = null; }
+  if (assets && canWrite) document.querySelectorAll(".att").forEach(b => b.hidden = false);
+  try { comments = window.claude ? await window.claude.use("comments") : null; } catch { comments = null; }
+})();
+</script>
+</body>
+</html>

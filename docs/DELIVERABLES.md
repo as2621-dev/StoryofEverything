@@ -9,6 +9,7 @@ ep-008 too: [`episodes/ep-008-helicopter/DELIVERABLES.md`](../episodes/ep-008-he
 ep-010 too: [`episodes/ep-010-map/DELIVERABLES.md`](../episodes/ep-010-map/DELIVERABLES.md).
 ep-012 too: [`episodes/ep-012-city/DELIVERABLES.md`](../episodes/ep-012-city/DELIVERABLES.md).
 ep-002 is listed here until it is next worked on, then it gets its own file.
+ep-011 too: [`episodes/ep-011-sleep/DELIVERABLES.md`](../episodes/ep-011-sleep/DELIVERABLES.md).
 
 **The channel's own music (2026-12-23):** eight original pieces plus a listening page, draft 0.1, waiting for the owner's approval. Rules and use: [`score/README.md`](../score/README.md).
 

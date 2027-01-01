@@ -1,0 +1,875 @@
+[
+ {
+  "id": "c1-0-1",
+  "ch": "c0",
+  "start": 0.0,
+  "kind": "Egypt, about 3,200 years ago: a village on the Nile at night. We fly through the one lit window to a scribe with his book of dreams, and the good dream rises out of it",
+  "sid": "scribe",
+  "end": 12.51,
+  "line": "Egypt, about 3,200 years ago. A scribe owned a book about dreams. If you looked out a window in your dream, the book said, that was good. It meant that somebody would hear you call."
+ },
+ {
+  "id": "c1-0-2",
+  "ch": "c0",
+  "start": 12.51,
+  "kind": "Other dreams were bad, and that word was written in red",
+  "sid": "red",
+  "end": 16.94,
+  "line": "But other dreams were bad, and that word was written in red."
+ },
+ {
+  "id": "c1-0-3",
+  "ch": "c0",
+  "start": 16.94,
+  "kind": "The cure: bread and herbs, wet with beer, rubbed on the face",
+  "sid": "cure",
+  "end": 24.49,
+  "line": "For those, the book had a cure. You took bread and herbs, wet them with beer, and rubbed them on your face."
+ },
+ {
+  "id": "c1-0-4",
+  "ch": "c0",
+  "start": 24.49,
+  "kind": "America, a few years ago: a scientist watches the waves. We fly through her window to a young man asleep, inside his favorite video game, and a voice comes from outside",
+  "sid": "nap",
+  "end": 38.48,
+  "line": "America, a few years ago. A young man took a nap in a laboratory. He was dreaming that he was inside his favorite video game. Then he heard a voice. \"Eight minus six.\""
+ },
+ {
+  "id": "c1-0-5",
+  "ch": "c0",
+  "start": 38.48,
+  "kind": "He answers with his eyes: left and right, one; left and right, two. Then he is still asleep, and we hear him breathe",
+  "sid": "answer",
+  "end": 50.8,
+  "line": "He answered with his eyes. Left and right, that was one. Left and right again, that was two. Correct. And he was still asleep."
+ },
+ {
+  "id": "c1-0-6",
+  "ch": "c0",
+  "start": 50.8,
+  "kind": "From the bread to today: how did we get there? One window in the night is still lit",
+  "sid": "fromto",
+  "end": 60.28,
+  "line": "How did we get from bread on your face to talking with somebody inside a dream? And can that help people whose dreams are terrible, night after night?"
+ },
+ {
+  "id": "c1-0-7",
+  "ch": "c0",
+  "start": 60.28,
+  "kind": "The channel intro: the pelican drops a toy whale on the compass",
+  "sid": "intro",
+  "end": 64.68,
+  "line": "(no words: the channel's own six notes)"
+ },
+ {
+  "id": "c1-0-8",
+  "ch": "c0",
+  "start": 64.68,
+  "kind": "Nora, nine, does not want to turn off the light; something dark comes over the roofs",
+  "sid": "nora",
+  "end": 77.62,
+  "line": "Let's call this girl Nora. She is nine, and she does not want to turn off the light. Several nights a week, something big and dark comes over the roofs in her dream. Then she wakes up."
+ },
+ {
+  "id": "c1-0-9",
+  "ch": "c0",
+  "start": 77.62,
+  "kind": "Five questions, five stars over the roofs",
+  "sid": "stars",
+  "end": 91.82,
+  "line": "Tonight, we stay beside her bed, with five questions. Who sends the dreams? Does the brain switch off? Who tells us when to sleep? When do we dream? And can we change a dream?"
+ },
+ {
+  "id": "c1-0-10",
+  "ch": "c0",
+  "start": 91.82,
+  "kind": "The five chapters, each one on its word",
+  "sid": "roadmap",
+  "end": 102.6,
+  "line": "So the story has five chapters. The temple. The drum. The cave. The tomato fight. And the new ending."
+ },
+ {
+  "id": "c1-1-1",
+  "ch": "c1",
+  "start": 102.6,
+  "kind": "Card 1 opens to the full picture",
+  "sid": "card1",
+  "end": 106.39,
+  "line": "Chapter one, the temple."
+ },
+ {
+  "id": "c1-1-2",
+  "ch": "c1",
+  "start": 106.39,
+  "kind": "Greece, about 350 BC: sick people walk up to a temple at dusk",
+  "sid": "temple",
+  "end": 113.1,
+  "line": "Who sends the dreams? In Greece, about 350 BC, sick people spent the night at a temple."
+ },
+ {
+  "id": "c1-1-3",
+  "ch": "c1",
+  "start": 113.1,
+  "kind": "They lie down in a long hall, the lamps go out, a dog finds its place",
+  "sid": "hall",
+  "end": 125.77,
+  "line": "They brought a gift, and in the evening they lay down in a long hall. Dogs lived there, too. Everybody waited for Asclepius, the god of healing, because he was supposed to come to them in a dream."
+ },
+ {
+  "id": "c1-1-4",
+  "ch": "c1",
+  "start": 125.77,
+  "kind": "The boy Euphanes and the god in his dream: ten little bones",
+  "sid": "euphanes",
+  "end": 144.59,
+  "line": "One of them was a boy named Euphanes. He dreamed that the god stood beside him. \"What will you give me if I make you well?\" asked the god. \"Ten knucklebones,\" said the boy. Those are little bones from sheep, and children played with them like dice. The god laughed and said that he would do it."
+ },
+ {
+  "id": "c1-1-5",
+  "ch": "c1",
+  "start": 144.59,
+  "kind": "In the morning the boy is well",
+  "sid": "morning",
+  "end": 148.17,
+  "line": "In the morning, the boy walked out, and he was well."
+ },
+ {
+  "id": "c1-1-6",
+  "ch": "c1",
+  "start": 148.17,
+  "kind": "A stone tells the story, and you can still read it (the real Greek words; in red: ten knucklebones)",
+  "sid": "stone",
+  "end": 155.63,
+  "line": "That is what a stone at the temple said, and you can still read it. Is it true? Nobody could check."
+ },
+ {
+  "id": "c1-1-7",
+  "ch": "c1",
+  "start": 155.63,
+  "kind": "People believed it: more than 300 temples",
+  "sid": "temples",
+  "end": 158.28,
+  "line": "But people believed it."
+ },
+ {
+  "id": "c1-1-8",
+  "ch": "c1",
+  "start": 158.28,
+  "kind": "Aristotle and the dog that barks in its sleep: why would a god send a dream to a dog?",
+  "sid": "aristotle",
+  "end": 178.62,
+  "line": "One man in Greece did not believe that a god sent the dreams. His name was Aristotle. Dogs bark in their sleep, he said, so dogs dream, too. And why would a god send a dream to a dog? Dreams had to come from inside us."
+ },
+ {
+  "id": "c1-1-9",
+  "ch": "c1",
+  "start": 178.62,
+  "kind": "A tiny sound grows into thunder",
+  "sid": "thunder",
+  "end": 189.52,
+  "line": "He noticed something else. A tiny sound can get into a dream, and there it grows. A faint ringing in the ear turns into thunder."
+ },
+ {
+  "id": "c1-1-10",
+  "ch": "c1",
+  "start": 189.52,
+  "kind": "Where does sleep come from? From dinner, he thought",
+  "sid": "dinner",
+  "end": 203.82,
+  "line": "And where does sleep come from? From dinner, he thought. Something warm rose up into the head, like steam from a pot of soup. It made the head heavy, and we nodded off."
+ },
+ {
+  "id": "c1-1-11",
+  "ch": "c1",
+  "start": 203.82,
+  "kind": "Wrong about dinner, but he looked in the right place: inside us",
+  "sid": "wrong",
+  "end": 210.47,
+  "line": "He was wrong about dinner. But he was looking in the right place, inside us."
+ },
+ {
+  "id": "c1-1-12",
+  "ch": "c1",
+  "start": 210.47,
+  "kind": "Oil lamp, candle, gas lamp, light bulb: more than two thousand years, and nobody knew",
+  "sid": "lamps",
+  "end": 217.34,
+  "line": "So how do you look inside somebody who is asleep? For more than two thousand years, nobody knew."
+ },
+ {
+  "id": "c1-1-13",
+  "ch": "c1",
+  "start": 217.34,
+  "kind": "Ten o'clock: Nora has fallen asleep",
+  "sid": "bed10",
+  "end": 231.367,
+  "line": "Ten o'clock. Nora has fallen asleep. We see two closed eyes, and a blanket that goes up and down. For a long time, nobody saw more than that."
+ },
+ {
+  "id": "c1-2-1",
+  "ch": "c2",
+  "start": 231.367,
+  "kind": "Card 2 opens to the full picture",
+  "sid": "card2",
+  "end": 235.35,
+  "line": "Chapter two, the drum."
+ },
+ {
+  "id": "c1-2-2",
+  "ch": "c2",
+  "start": 235.35,
+  "kind": "A lamp in every head; one after the other clicks out",
+  "sid": "lampheads",
+  "end": 242.06,
+  "line": "Does the brain switch off? Many scientists thought so, like a lamp at night."
+ },
+ {
+  "id": "c1-2-3",
+  "ch": "c2",
+  "start": 242.06,
+  "kind": "A stone house like a castle near New York, at night",
+  "sid": "stonehouse",
+  "end": 247.49,
+  "line": "In the 1930s, in a stone house like a castle near New York,"
+ },
+ {
+  "id": "c1-2-4",
+  "ch": "c2",
+  "start": 247.49,
+  "kind": "Cut open like a doll's house: Henry in bed, the wires, and his father behind the wall",
+  "sid": "wires",
+  "end": 257.23,
+  "line": "a teenager named Henry went to bed with wires all over his head. His father, Alfred Loomis, wanted to see what a brain does all night."
+ },
+ {
+  "id": "c1-2-5",
+  "ch": "c2",
+  "start": 257.23,
+  "kind": "Germany: a pad on the skin, a tiny spark, a pen that draws. Most doctors did not believe it",
+  "sid": "germany",
+  "end": 271.55,
+  "line": "A doctor in Germany had found out that the brain makes tiny electric signals. Wires on the skin can pick them up, and a pen can draw them. It does not hurt. But most doctors did not believe it."
+ },
+ {
+  "id": "c1-2-6",
+  "ch": "c2",
+  "start": 271.55,
+  "kind": "A better machine: a drum as long as a couch, with paper around it",
+  "sid": "couch",
+  "end": 287.1,
+  "line": "Henry's father thought that their machines were just not good enough. So he built a better one, a drum as long as a couch, with paper wrapped around it. If Henry's brain switched off, the pens would have nothing to draw."
+ },
+ {
+  "id": "c1-2-7",
+  "ch": "c2",
+  "start": 287.1,
+  "kind": "Small, quick waves; then he falls asleep, and the pens do not stop",
+  "sid": "pens",
+  "end": 297.67,
+  "line": "As long as Henry was awake, the pens drew small, quick waves. Then he fell asleep. And the pens did not stop."
+ },
+ {
+  "id": "c1-2-8",
+  "ch": "c2",
+  "start": 297.67,
+  "kind": "Big, slow waves, like far out at sea",
+  "sid": "waves",
+  "end": 305.62,
+  "line": "The waves got big and slow, like waves far out at sea. His brain was busy all night."
+ },
+ {
+  "id": "c1-2-9",
+  "ch": "c2",
+  "start": 305.62,
+  "kind": "The trick: his father whispers that the sailboat is on fire",
+  "sid": "sailboat",
+  "end": 315.15,
+  "line": "Once, his father played a trick on him. Henry was fast asleep, and his father whispered that Henry's sailboat was on fire."
+ },
+ {
+  "id": "c1-2-10",
+  "ch": "c2",
+  "start": 315.15,
+  "kind": "Henry flies out of bed and tries to climb up the wall",
+  "sid": "climb",
+  "end": 321.29,
+  "line": "Henry flew out of bed, the wires went everywhere, and he tried to climb up the wall."
+ },
+ {
+  "id": "c1-2-11",
+  "ch": "c2",
+  "start": 321.29,
+  "kind": "The boat was fine. Even in deep sleep, a part of us is listening",
+  "sid": "fine",
+  "end": 329.3,
+  "line": "The boat was fine, and Henry loved the trick. So even in deep sleep, a part of us is listening."
+ },
+ {
+  "id": "c1-2-12",
+  "ch": "c2",
+  "start": 329.3,
+  "kind": "The brain does not switch off. But what tells it when to sleep?",
+  "sid": "twocards",
+  "end": 339.81,
+  "line": "No, the brain does not switch off. But what tells it when it is time to sleep? The sun outside, or something inside us?"
+ },
+ {
+  "id": "c1-2-13",
+  "ch": "c2",
+  "start": 339.81,
+  "kind": "Eleven o'clock: slow waves of light over Nora's bed",
+  "sid": "bed11",
+  "end": 349.2,
+  "line": "Eleven o'clock. Now we can see more. Big, slow waves of light roll over Nora's bed."
+ },
+ {
+  "id": "c1-3-1",
+  "ch": "c3",
+  "start": 349.2,
+  "kind": "Card 3 opens to the full picture",
+  "sid": "card3",
+  "end": 353.47,
+  "line": "Chapter three, the cave."
+ },
+ {
+  "id": "c1-3-2",
+  "ch": "c3",
+  "start": 353.47,
+  "kind": "Maybe the sun? Down through the earth, to where it never shines",
+  "sid": "sunhouse",
+  "end": 361.28,
+  "line": "Who tells us when to sleep? Maybe it is the sun. To find out, you have to go where it never shines."
+ },
+ {
+  "id": "c1-3-3",
+  "ch": "c3",
+  "start": 361.28,
+  "kind": "Kentucky, June 1938: Nathaniel Kleitman and his student go into the cave",
+  "sid": "kentucky",
+  "end": 369.9,
+  "line": "Kentucky, June 1938. Nathaniel Kleitman, who studied sleep, moved into a cave with one of his students."
+ },
+ {
+  "id": "c1-3-4",
+  "ch": "c3",
+  "start": 369.9,
+  "kind": "As deep as a ten-story building is tall, and so cold that they wear coats in June",
+  "sid": "deep",
+  "end": 378.49,
+  "line": "They lived under the ground, as deep as a ten-story building is tall. It was so cold down there that they wore heavy coats in June."
+ },
+ {
+  "id": "c1-3-5",
+  "ch": "c3",
+  "start": 378.49,
+  "kind": "No sun: an alarm clock and a day of 28 hours. The two days get out of step",
+  "sid": "day28",
+  "end": 391.63,
+  "line": "No sun told them if it was day or night. So they set an alarm clock and made a day of their own, with twenty-eight hours. If the body just followed the day around it, it would get used to the new one."
+ },
+ {
+  "id": "c1-3-6",
+  "ch": "c3",
+  "start": 391.63,
+  "kind": "The student gets used to it, Kleitman does not",
+  "sid": "twomen",
+  "end": 400.15,
+  "line": "The student's body got used to it. Kleitman's did not. He got sleepy when it was night up there, whatever the alarm clock said."
+ },
+ {
+  "id": "c1-3-7",
+  "ch": "c3",
+  "start": 400.15,
+  "kind": "After 32 days they walk out into the sun: there is a clock inside us",
+  "sid": "out32",
+  "end": 414.33,
+  "line": "After thirty-two days, they walked out into the sun, Kleitman with a new beard. There had been no sun in the cave, and still his body had known when it was night. So there is a clock inside us."
+ },
+ {
+  "id": "c1-3-8",
+  "ch": "c3",
+  "start": 414.33,
+  "kind": "The clock: a tiny spot behind the eyes, set right by the morning light",
+  "sid": "spot",
+  "end": 428.38,
+  "line": "Today, we know where that clock is. It is a tiny spot in the brain, behind your eyes. In most people, it runs a few minutes late every day, like an old watch, and the morning light sets it right."
+ },
+ {
+  "id": "c1-3-9",
+  "ch": "c3",
+  "start": 428.38,
+  "kind": "The space station: 16 sunrises a day, and lamps that change their color",
+  "sid": "station",
+  "end": 434.96,
+  "line": "On the space station, the sun comes up sixteen times a day, so astronauts try special lamps."
+ },
+ {
+  "id": "c1-3-10",
+  "ch": "c3",
+  "start": 434.96,
+  "kind": "A bright screen in bed tells the clock that it is still day",
+  "sid": "screen",
+  "end": 440.01,
+  "line": "And a bright screen in bed tells your clock that it is still day."
+ },
+ {
+  "id": "c1-3-11",
+  "ch": "c3",
+  "start": 440.01,
+  "kind": "One o'clock: a small clock glows behind Nora's eyes",
+  "sid": "bed1",
+  "end": 451.467,
+  "line": "One o'clock. A small clock glows behind Nora's eyes. So now we know when we get sleepy. But what happens in the middle of the night?"
+ },
+ {
+  "id": "c1-4-1",
+  "ch": "c4",
+  "start": 451.467,
+  "kind": "Card 4 opens to the full picture",
+  "sid": "card4",
+  "end": 455.67,
+  "line": "Chapter four, the tomato fight."
+ },
+ {
+  "id": "c1-4-2",
+  "ch": "c4",
+  "start": 455.67,
+  "kind": "Chicago, December 1951: a light in a basement window",
+  "sid": "chicago",
+  "end": 466.15,
+  "line": "When do we dream? Chicago, December 1951. Eugene Aserinsky, one of Kleitman's students, wanted to know what our eyes do while we sleep."
+ },
+ {
+  "id": "c1-4-3",
+  "ch": "c4",
+  "start": 466.15,
+  "kind": "The very old machine in the basement, and Armond, who is eight",
+  "sid": "machine",
+  "end": 477.75,
+  "line": "In a basement, he found a very old machine for brain waves. Its pens could draw eye movements, too. He tried it out on his son Armond, who was eight."
+ },
+ {
+  "id": "c1-4-4",
+  "ch": "c4",
+  "start": 477.75,
+  "kind": "Hand in hand down the corridor",
+  "sid": "dad",
+  "end": 482.16,
+  "line": "The boy liked the laboratory, because it meant time with his dad."
+ },
+ {
+  "id": "c1-4-5",
+  "ch": "c4",
+  "start": 482.16,
+  "kind": "Wires beside his eyes: left, right, up, down, and the pens jump along",
+  "sid": "jump",
+  "end": 491.46,
+  "line": "He got wires taped next to his eyes. He looked left, right, up and down, and the pens jumped along."
+ },
+ {
+  "id": "c1-4-6",
+  "ch": "c4",
+  "start": 491.46,
+  "kind": "Light out; Eugene stays awake with coffee and pretzels",
+  "sid": "pretzels",
+  "end": 497.06,
+  "line": "Then the light went out, and Eugene stayed awake with coffee and pretzels."
+ },
+ {
+  "id": "c1-4-7",
+  "ch": "c4",
+  "start": 497.06,
+  "kind": "Hours later, the pens begin to swing",
+  "sid": "swing",
+  "end": 501.46,
+  "line": "Hours later, the pens began to swing back and forth."
+ },
+ {
+  "id": "c1-4-8",
+  "ch": "c4",
+  "start": 501.46,
+  "kind": "He goes in to look: the boy is fast asleep. Is the machine broken again?",
+  "sid": "look",
+  "end": 511.76,
+  "line": "He must be awake, Eugene thought, and he went in to look. But the boy was fast asleep. Was the old machine broken again?"
+ },
+ {
+  "id": "c1-4-9",
+  "ch": "c4",
+  "start": 511.76,
+  "kind": "It is not: the eyes really are moving",
+  "sid": "really",
+  "end": 517.37,
+  "line": "It was not. The eyes really were moving, under closed lids."
+ },
+ {
+  "id": "c1-4-10",
+  "ch": "c4",
+  "start": 517.37,
+  "kind": "For thousands of years, anybody could have seen it",
+  "sid": "longago",
+  "end": 524.48,
+  "line": "For thousands of years, anybody could have seen it on a sleeping child, or on a dog that runs in its sleep."
+ },
+ {
+  "id": "c1-4-11",
+  "ch": "c4",
+  "start": 524.48,
+  "kind": "Several times a night, with many people: most of them tell him a dream",
+  "sid": "many",
+  "end": 534.35,
+  "line": "Eugene tried it with many people. It happened several times a night. And when he woke them up just then, most of them told him a dream."
+ },
+ {
+  "id": "c1-4-12",
+  "ch": "c4",
+  "start": 534.35,
+  "kind": "Kleitman and another student watch the pens: what are the eyes looking at? Left and right, left and right: two people throw tomatoes",
+  "sid": "tomato",
+  "end": 552.69,
+  "line": "Later, Kleitman and another student wanted to know what the eyes were looking at. One sleeper's eyes went left and right, left and right. So they woke the sleeper up and asked. Two people were throwing tomatoes at each other, and the sleeper was watching."
+ },
+ {
+  "id": "c1-4-13",
+  "ch": "c4",
+  "start": 552.69,
+  "kind": "Up and down: ball after ball flies into a hoop",
+  "sid": "basket",
+  "end": 562.82,
+  "line": "Another sleeper's eyes went up and down. That one was throwing basketballs at a hoop. So sometimes, the eyes follow the dream."
+ },
+ {
+  "id": "c1-4-14",
+  "ch": "c4",
+  "start": 562.82,
+  "kind": "Your arm lies still under the blanket; only the eyes keep moving",
+  "sid": "still",
+  "end": 576.84,
+  "line": "You can throw a ball in your dream, and your arm lies still under the blanket. In this part of the night, the brain gives your arms and legs a rest, so you stay safe in bed. But your eyes keep moving."
+ },
+ {
+  "id": "c1-4-15",
+  "ch": "c4",
+  "start": 576.84,
+  "kind": "From the outside we can see when somebody is most likely dreaming",
+  "sid": "outside",
+  "end": 586.58,
+  "line": "So now you can see from the outside when somebody is most likely dreaming. But if it is a bad dream, all you can do is wake them up."
+ },
+ {
+  "id": "c1-4-16",
+  "ch": "c4",
+  "start": 586.58,
+  "kind": "Three o'clock: Nora's dream, something big and dark",
+  "sid": "bed3",
+  "end": 597.55,
+  "line": "Three o'clock. Nora's eyes begin to move, and for the first time, we see her dream. Something big and dark comes over the roofs."
+ },
+ {
+  "id": "c1-4-17",
+  "ch": "c4",
+  "start": 597.55,
+  "kind": "She wakes up; the light helps. But the next night, the shadow is back",
+  "sid": "again",
+  "end": 609.833,
+  "line": "She wakes up and holds on to her toy whale. She turns the light on, and that helps her fall asleep again. But the next night, the shadow is back."
+ },
+ {
+  "id": "c1-5-1",
+  "ch": "c5",
+  "start": 609.833,
+  "kind": "Card 5 opens to the full picture",
+  "sid": "card5",
+  "end": 614.36,
+  "line": "Chapter five, the new ending."
+ },
+ {
+  "id": "c1-5-2",
+  "ch": "c5",
+  "start": 614.36,
+  "kind": "Can we change a dream? One grown-up in twenty-five has bad dreams again and again",
+  "sid": "windows25",
+  "end": 627.51,
+  "line": "Can we change a dream? Everybody has a bad dream sometimes. But in America, about one grown-up in twenty-five has them again and again, and some children do, too."
+ },
+ {
+  "id": "c1-5-3",
+  "ch": "c5",
+  "start": 627.51,
+  "kind": "A bad dream can be like a habit, a path in the meadow; so practice a better one",
+  "sid": "habit",
+  "end": 637.95,
+  "line": "A bad dream that keeps coming back can be like a habit. The brain has practiced it, so it can practice something better, too."
+ },
+ {
+  "id": "c1-5-4",
+  "ch": "c5",
+  "start": 637.95,
+  "kind": "New Mexico, 1987: change your bad dream any way you wish. A monster as small as an ant",
+  "sid": "newmexico",
+  "end": 652.99,
+  "line": "In 1987, two doctors in New Mexico told people how. In bright daylight, change your bad dream any way you wish. One child makes the monster as small as an ant and blows it away."
+ },
+ {
+  "id": "c1-5-5",
+  "ch": "c5",
+  "start": 652.99,
+  "kind": "Close your eyes and picture it, a few minutes every day; nine months later it still helped",
+  "sid": "picture",
+  "end": 666.78,
+  "line": "Then close your eyes and picture the new dream, a few minutes every day. Children who tried this in a small study had fewer nightmares, and nine months later, that was still true."
+ },
+ {
+  "id": "c1-5-6",
+  "ch": "c5",
+  "start": 666.78,
+  "kind": "Nora draws the shadow. What if it is her whale?",
+  "sid": "table",
+  "end": 679.28,
+  "line": "The next day, Nora sits at the kitchen table and draws the shadow. Beside her lies her toy whale. What if the shadow is the whale? She draws that,"
+ },
+ {
+  "id": "c1-5-7",
+  "ch": "c5",
+  "start": 679.28,
+  "kind": "She hangs it over her bed",
+  "sid": "hang",
+  "end": 684.43,
+  "line": "hangs it over her bed, and thinks of it every evening."
+ },
+ {
+  "id": "c1-5-8",
+  "ch": "c5",
+  "start": 684.43,
+  "kind": "But at night she cannot see her drawing: two things we already know",
+  "sid": "dark",
+  "end": 698.31,
+  "line": "But at night, Nora cannot look at her drawing. How do you tell somebody something while they are asleep? A part of us is listening, and a tiny sound can get into a dream."
+ },
+ {
+  "id": "c1-5-9",
+  "ch": "c5",
+  "start": 698.31,
+  "kind": "The ice cream truck",
+  "sid": "icecream",
+  "end": 702.19,
+  "line": "When you hear the ice cream truck, you think of ice cream."
+ },
+ {
+  "id": "c1-5-10",
+  "ch": "c5",
+  "start": 702.19,
+  "kind": "Geneva: one chord on a piano",
+  "sid": "geneva",
+  "end": 709.98,
+  "line": "Doctors in Geneva, in Switzerland, wanted to do that with a soft sound, one chord on a piano."
+ },
+ {
+  "id": "c1-5-11",
+  "ch": "c5",
+  "start": 709.98,
+  "kind": "Thirty-six people practice; half of them hear the chord",
+  "sid": "thirtysix",
+  "end": 719.64,
+  "line": "Thirty-six people practiced their new endings, and half of them heard the chord while they did it. So for them, the chord meant the new ending."
+ },
+ {
+  "id": "c1-5-12",
+  "ch": "c5",
+  "start": 719.64,
+  "kind": "A headband reads the waves and plays the chord, very softly",
+  "sid": "headband",
+  "end": 733.54,
+  "line": "At night, all of them wore a headband. It read their brain waves, like the drum, and it could tell when they were most likely dreaming. Then it played the chord, very softly."
+ },
+ {
+  "id": "c1-5-13",
+  "ch": "c5",
+  "start": 733.54,
+  "kind": "Two weeks later: almost no nightmares",
+  "sid": "twoweeks",
+  "end": 747.05,
+  "line": "Two weeks later, the people who knew the chord had almost no nightmares. The others had fewer, too, but still about one a week. It was a small study, so others have to try it again."
+ },
+ {
+  "id": "c1-5-14",
+  "ch": "c5",
+  "start": 747.05,
+  "kind": "In the middle of a bad dream: can you call for help?",
+  "sid": "help",
+  "end": 752.64,
+  "line": "And what if you are right in the middle of a bad dream? Can you call for help?"
+ },
+ {
+  "id": "c1-5-15",
+  "ch": "c5",
+  "start": 752.64,
+  "kind": "Arms and legs rest, the eyes do not",
+  "sid": "rest",
+  "end": 763.0,
+  "line": "Your arms and legs are resting. But your eyes are not. That is how the young man with the video game could answer, in that laboratory in America."
+ },
+ {
+  "id": "c1-5-16",
+  "ch": "c5",
+  "start": 763.0,
+  "kind": "November 2026: a woman suddenly knows that it is a dream",
+  "sid": "nov26",
+  "end": 772.88,
+  "line": "In November 2026, the scientists there told the story of a woman. She had a nightmare, and suddenly, she knew that it was a dream."
+ },
+ {
+  "id": "c1-5-17",
+  "ch": "c5",
+  "start": 772.88,
+  "kind": "Her signal: left, right, left, right",
+  "sid": "signal",
+  "end": 781.18,
+  "line": "She had learned a signal, left, right, left, right. It only meant, \"I know that I am dreaming.\""
+ },
+ {
+  "id": "c1-5-18",
+  "ch": "c5",
+  "start": 781.18,
+  "kind": "So now she uses it to call for help",
+  "sid": "callhelp",
+  "end": 787.65,
+  "line": "But the scientists woke people up after every signal. So now she used it to call for help."
+ },
+ {
+  "id": "c1-5-19",
+  "ch": "c5",
+  "start": 787.65,
+  "kind": "Thirty-four seconds later she is awake: \"Oh my!\"",
+  "sid": "sec34",
+  "end": 797.23,
+  "line": "Thirty-four seconds later, she was awake. \"Oh my, I can't believe it worked!\" she said. And then she went back to sleep."
+ },
+ {
+  "id": "c1-5-20",
+  "ch": "c5",
+  "start": 797.23,
+  "kind": "Nobody before; others still have to check it. And the window from the old book",
+  "sid": "window",
+  "end": 812.7,
+  "line": "As far as the scientists know, nobody had ever done that before, and others still have to check it. In the old book from Egypt, a window meant that somebody would hear you call. Now, somebody did."
+ },
+ {
+  "id": "c1-5-21",
+  "ch": "c5",
+  "start": 812.7,
+  "kind": "It takes practice; tell your parents or a doctor",
+  "sid": "parents",
+  "end": 829.88,
+  "line": "You do not need a laboratory for a new ending. But it takes practice, and it does not work for everybody. That is nobody's fault. If bad dreams keep coming back, tell your parents or a doctor. You do not have to do it alone."
+ },
+ {
+  "id": "c1-5-22",
+  "ch": "c5",
+  "start": 829.88,
+  "kind": "One night at three o'clock, the shadow comes again",
+  "sid": "bed3b",
+  "end": 837.78,
+  "line": "And then, one night at three o'clock, the shadow comes over the roofs again."
+ },
+ {
+  "id": "c1-5-23",
+  "ch": "c5",
+  "start": 837.78,
+  "kind": "It is her whale",
+  "sid": "whale",
+  "end": 846.333,
+  "line": "This time, Nora looks up. It is her whale. She climbs onto its back."
+ },
+ {
+  "id": "c1-6-1",
+  "ch": "c6",
+  "start": 846.333,
+  "kind": "Seven o'clock: the sun sets Nora's clock",
+  "sid": "bed7",
+  "end": 858.14,
+  "line": "Seven o'clock. The sun comes in and sets Nora's clock. The old book in Egypt had bread and herbs. Nora has a whale."
+ },
+ {
+  "id": "c1-6-2",
+  "ch": "c6",
+  "start": 858.14,
+  "kind": "One question is still open: why do we have to sleep at all?",
+  "sid": "grow",
+  "end": 867.14,
+  "line": "One question is still open. Why do we have to sleep at all? It helps children grow, and it helps the brain."
+ },
+ {
+  "id": "c1-6-3",
+  "ch": "c6",
+  "start": 867.14,
+  "kind": "Scientists do not agree on the real reason",
+  "sid": "noagree",
+  "end": 871.38,
+  "line": "But scientists do not agree on the real reason."
+ },
+ {
+  "id": "c1-6-4",
+  "ch": "c6",
+  "start": 871.38,
+  "kind": "Even to Mars: a day there is about forty minutes longer",
+  "sid": "mars",
+  "end": 884.09,
+  "line": "Whatever the reason is, we have to take our sleep along, even to Mars. A day there is about forty minutes longer than ours. A robot car on Mars lives by that day."
+ },
+ {
+  "id": "c1-6-5",
+  "ch": "c6",
+  "start": 884.09,
+  "kind": "California, 2012: a man who lives on Mars time",
+  "sid": "desk",
+  "end": 891.05,
+  "line": "So in 2012, a man in California who worked with that car had to live on Mars time, too."
+ },
+ {
+  "id": "c1-6-6",
+  "ch": "c6",
+  "start": 891.05,
+  "kind": "His family does it with him: breakfast at three in the afternoon, bowling at four in the morning",
+  "sid": "breakfast",
+  "end": 901.92,
+  "line": "His wife and their three children did it with him, for a month. They had breakfast at three in the afternoon, and they went bowling at four in the morning."
+ },
+ {
+  "id": "c1-6-7",
+  "ch": "c6",
+  "start": 901.92,
+  "kind": "The oldest loves it; his sister's clock does not want to follow",
+  "sid": "sister",
+  "end": 914.33,
+  "line": "The oldest loved the strange hours. But his sister kept waking up too early. Her clock did not want to follow, just like Kleitman's in the cave."
+ },
+ {
+  "id": "c1-6-8",
+  "ch": "c6",
+  "start": 914.33,
+  "kind": "Maybe one day, you will choose your dream",
+  "sid": "maybe",
+  "end": 922.56,
+  "line": "And maybe one day, you will not only set your clock. You will choose your dream, before you turn off the light."
+ },
+ {
+  "id": "c1-6-9",
+  "ch": "c6",
+  "start": 922.56,
+  "kind": "Mars, some night in the future: a whale swims by",
+  "sid": "marsnight",
+  "end": 938.3,
+  "line": "Mars, some night in the future. A child is asleep under a glass roof. The eyes begin to move. And outside, over the red hills, a whale swims by."
+ },
+ {
+  "id": "c1-6-10",
+  "ch": "c6",
+  "start": 938.3,
+  "kind": "The closing card: twice a week, follow, subscribe",
+  "sid": "end",
+  "end": 955.0,
+  "line": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more."
+ }
+]

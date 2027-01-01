@@ -1,0 +1,7 @@
+// p7: Greece, about 350 BC: sick people walk up to a temple at dusk, each with a small gift
+const sc = COLD.open(PART, {}), G0 = sc.world(-1, B + 1), cm = S("g", null, G0); GPS.sky(cm, "dusk"); const tw = V4.stars(cm, "gr1", 60, [0, 0, 1920, 240]); SLP.ground(cm, "#7A6066", { y: 640, amp: 70, len: 260, ph: 0.6 }); SLP.ground(cm, "#66575A", { y: 730, amp: 46, len: 330, ph: 2.6 }); SLP.up(cm, "M-300,1300 V800 Q500,760 1100,786 Q1700,800 2240,770 V1300 Z", "#8A7552");
+const tr = [[120, 806, 330], [300, 796, 260], [700, 786, 300], [1830, 800, 360]].map((q) => SLP.cypress(cm, q[2]).at(q[0], q[1])), T = SLP.temple(cm, 860).at(1270, 822); SLP.up(cm, "M-300,1300 V930 Q400,892 1000,866 Q1400,850 2240,890 V1300 Z", "#9C8459"); SLP.P(cm, "M-300,1000 Q500,950 1200,866 L1360,866 Q900,985 500,1100 L-300,1120 Z", "#C9AF7C");
+const L = [4, 3, 2, 1].map((n) => V4.pic(cm, "s/sick-" + n, { h: [330, 330, 340, 300][n - 1], ay: 1, shadow: true }));
+sc.on((t) => { SLP.camera(cm, t, [[A, 960, 540, 1], [B, 1080, 610, 1.09]]); tw(t); T.paint(t); tr.forEach((c, i) => c.sway(t + i)); L.forEach((p, j) => { const i = 3 - j, u = clamp((880 - i * 235 + 62 * (t - W(7, "sick people")) + 120) / 1380, 0, 1); SLP.robe(p, t, mix(-120, 1220, u), mix(1060, 896, E.out2(u)), { ph: i * 0.37, step: 0.6 + 0.05 * i, s: mix(1.12, 0.84, u) }); }); });
+SLP.question(sc, G0, W(7, "who sends") - 0.05, W(7, "in greece") - 0.05, "Who sends the dreams?"); SLP.date(sc, G0, W(7, "in greece"), "Greece, about 350 BC");
+sc.done();

@@ -1,0 +1,17 @@
+"""Grey stand-ins for the figures that are not painted yet -> build_r1/shared/assets/ph/*.webp and ph/sizes.js (loaded before s/sizes.js, so a real picture always wins).
+  uv run --no-project --with pillow python -X utf8 placeholder.py"""
+import json, pathlib
+from PIL import Image, ImageDraw, ImageFont
+H = pathlib.Path(__file__).resolve().parent; A = H.parent / "build_r1/shared/assets"; O = A / "ph"; O.mkdir(exist_ok=True)
+SIZE = {"bed-sleep": (1300, 600), "bed-awake": (1300, 760), "nora-draw": (700, 640), "nora-walk-1": (360, 760), "nora-walk-2": (330, 760), "nora-ride": (420, 620), "nora-hand": (420, 420), "scribe": (640, 640), "breadman": (560, 640), "caller": (520, 560), "hearer": (320, 760),
+        "lab-man": (1200, 440), "lab-woman": (1200, 440), "lab-wake": (420, 640), "gamer-1": (330, 760), "gamer-2": (330, 760), "euph-bed": (1000, 380), "god": (380, 820), "sick-1": (300, 760), "sick-2": (420, 760), "sick-3": (300, 760), "sick-4": (300, 700),
+        "aristotle": (320, 800), "dog-lie-1": (640, 300), "dog-lie-2": (640, 300), "dog-walk-1": (560, 420), "dog-walk-2": (560, 420), "diner-1": (640, 640), "diner-2": (640, 640), "hall-1": (1000, 380), "hall-2": (1000, 380), "euph-stand": (300, 700), "euph-walk-1": (400, 720), "euph-walk-2": (400, 720), "henry-bed": (1200, 520), "henry-climb": (420, 760), "loomis-wires": (340, 800), "loomis-tiptoe": (460, 700), "loomis-laugh": (480, 800), "pad": (640, 800), "doc-1": (300, 800), "doc-2": (340, 800), "doc-3": (300, 800),
+        "kl-coat": (380, 800), "st-coat": (380, 800), "kl-sun": (340, 800), "st-sun": (340, 800), "kl-sun-2": (340, 800), "st-sun-2": (340, 800), "st-bed": (1100, 460), "kl-bed": (1100, 460), "kl-yawn": (640, 700), "eu-scratch": (320, 800), "eu-sit": (640, 700), "ar-look": (300, 640), "eu-ar-back": (420, 800), "ar-bed": (1100, 460), "child-old": (1000, 380),
+        "thr-w1": (420, 760), "thr-w2": (480, 760), "thr-m1": (480, 760), "thr-m2": (420, 760), **{f"sl-{i}": (900, 380) for i in range(1, 7)}, "kid-draw": (700, 560), "girl-hear": (420, 1000), "nora-up": (430, 980), "nora-stand": (360, 980), "ball-1": (520, 640), "ball-2": (520, 640), "kid-blow": (420, 420), "monster": (560, 560), "nm-table": (900, 600), "dr-table": (900, 600), "parents": (620, 420),
+        "fam-table": (1500, 600), "fam-jump": (1500, 760), "mars-man": (760, 640), "rover": (900, 640), "boy-cereal": (460, 640), "sister-bed": (1000, 440), "eu-pull": (560, 800), "henry-open": (1200, 520), "kid-close": (700, 560), "sci-sit": (700, 640), "sci-up": (460, 780), "sl-6-up": (900, 560), "waver": (520, 640), **{f"pr-{i}": (330, 640) for i in range(1, 10)}, "eyes-armond": (1234, 200), "eyes-armond-open": (1234, 200), "eyes-man": (1234, 200)}
+f = ImageFont.truetype("arial.ttf", 60)
+for n, (w, h) in SIZE.items():
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im); d.rounded_rectangle([4, 4, w - 4, h - 4], 60, fill=(150, 150, 158, 235), outline=(90, 90, 100, 255), width=6)
+    if "bed" in n or n.startswith(("lab-m", "lab-wo", "sl-", "child")): d.ellipse([w * .1, h * .3, w * .1 + h * .3, h * .6], fill=(200, 180, 165, 255))
+    t = d.textlength(n, font=f); d.text(((w - t) / 2, h / 2 - 30), n, font=f, fill=(40, 40, 48, 255)); im.save(O / f"{n}.webp", quality=80)
+(O / "sizes.js").write_text("Object.assign(window.V4_SIZES, " + json.dumps({f"s/{n}": [f"ph/{n}.webp", *s] for n, s in SIZE.items()}) + ");\n", encoding="utf-8"); print(len(SIZE), "stand-ins")

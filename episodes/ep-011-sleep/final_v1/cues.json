@@ -1,0 +1,5204 @@
+{
+ "library": "0.1-draft",
+ "total": 955.0,
+ "changes": 74,
+ "changes_in_a_pause": 74,
+ "max_tempo_change_pct": 3.0,
+ "music_under_voice_db": 23.0,
+ "pieces_used": [
+  "curious",
+  "everyday",
+  "excited",
+  "outro",
+  "sad",
+  "tense",
+  "theme",
+  "wonder"
+ ],
+ "effects": 701,
+ "cues": [
+  {
+   "mood": "theme",
+   "p0": 0,
+   "t0": 0.0,
+   "into": "film",
+   "out": "turn",
+   "t1": 24.64,
+   "next": "curious",
+   "next_t0": 24.64,
+   "bars": 9,
+   "last_bar_beats": 3.5,
+   "bpm": 96.2,
+   "tempo_change_pct": 0.2,
+   "title": "Page One"
+  },
+  {
+   "mood": "curious",
+   "p0": 1,
+   "t0": 24.64,
+   "into": "turn",
+   "out": "rest",
+   "t1": 46.169999999999995,
+   "next": "curious",
+   "next_t0": 50.91,
+   "bars": 8,
+   "last_bar_beats": 5.5,
+   "bpm": 104.5,
+   "tempo_change_pct": 0.5,
+   "title": "How Come?"
+  },
+  {
+   "mood": "curious",
+   "p0": 2,
+   "t0": 50.91,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 65.06,
+   "next": "wonder",
+   "next_t0": 65.06,
+   "bars": 5,
+   "last_bar_beats": 4.5,
+   "bpm": 103.9,
+   "tempo_change_pct": -0.1,
+   "title": "How Come?"
+  },
+  {
+   "mood": "wonder",
+   "p0": 3,
+   "t0": 65.06,
+   "into": "turn",
+   "out": "turn",
+   "t1": 77.75,
+   "next": "curious",
+   "next_t0": 77.75,
+   "bars": 4,
+   "last_bar_beats": 4.5,
+   "bpm": 96.9,
+   "tempo_change_pct": 1.0,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "curious",
+   "p0": 4,
+   "t0": 77.75,
+   "into": "turn",
+   "out": "turn",
+   "t1": 91.92,
+   "next": "theme",
+   "next_t0": 91.92,
+   "bars": 5,
+   "last_bar_beats": 4.5,
+   "bpm": 103.7,
+   "tempo_change_pct": -0.2,
+   "title": "How Come?"
+  },
+  {
+   "mood": "theme",
+   "p0": 5,
+   "t0": 91.92,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 100.63000000000001,
+   "next": "everyday",
+   "next_t0": 102.49,
+   "bars": 2,
+   "last_bar_beats": 6.0,
+   "bpm": 96.4,
+   "tempo_change_pct": 0.5,
+   "title": "Page One"
+  },
+  {
+   "mood": "everyday",
+   "p0": 6,
+   "t0": 102.49,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 125.86,
+   "next": "wonder",
+   "next_t0": 125.86,
+   "bars": 8,
+   "last_bar_beats": 5.5,
+   "bpm": 96.3,
+   "tempo_change_pct": 0.3,
+   "title": "Everyday"
+  },
+  {
+   "mood": "wonder",
+   "p0": 8,
+   "t0": 125.86,
+   "into": "turn",
+   "out": "turn",
+   "t1": 148.29,
+   "next": "curious",
+   "next_t0": 148.29,
+   "bars": 8,
+   "last_bar_beats": 4.0,
+   "bpm": 96.3,
+   "tempo_change_pct": 0.3,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "curious",
+   "p0": 9,
+   "t0": 148.29,
+   "into": "turn",
+   "out": "turn",
+   "t1": 158.07,
+   "next": "everyday",
+   "next_t0": 158.07,
+   "bars": 3,
+   "last_bar_beats": 5.0,
+   "bpm": 104.3,
+   "tempo_change_pct": 0.3,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 10,
+   "t0": 158.07,
+   "into": "turn",
+   "out": "turn",
+   "t1": 178.66333333333333,
+   "next": "tense",
+   "next_t0": 178.66333333333333,
+   "bars": 7,
+   "last_bar_beats": 5.0,
+   "bpm": 96.1,
+   "tempo_change_pct": 0.2,
+   "title": "Everyday"
+  },
+  {
+   "mood": "tense",
+   "p0": 11,
+   "t0": 178.66333333333333,
+   "into": "turn",
+   "out": "turn",
+   "t1": 189.45333333333335,
+   "next": "everyday",
+   "next_t0": 189.45333333333335,
+   "bars": 3,
+   "last_bar_beats": 5.5,
+   "bpm": 97.3,
+   "tempo_change_pct": 1.4,
+   "title": "Trouble"
+  },
+  {
+   "mood": "everyday",
+   "p0": 12,
+   "t0": 189.45333333333335,
+   "into": "turn",
+   "out": "turn",
+   "t1": 203.93333333333334,
+   "next": "curious",
+   "next_t0": 203.93333333333334,
+   "bars": 5,
+   "last_bar_beats": 3.0,
+   "bpm": 95.3,
+   "tempo_change_pct": -0.7,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 13,
+   "t0": 203.93333333333334,
+   "into": "turn",
+   "out": "turn",
+   "t1": 217.66,
+   "next": "wonder",
+   "next_t0": 217.66,
+   "bars": 5,
+   "last_bar_beats": 4.0,
+   "bpm": 104.9,
+   "tempo_change_pct": 0.9,
+   "title": "How Come?"
+  },
+  {
+   "mood": "wonder",
+   "p0": 14,
+   "t0": 217.66,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 229.4,
+   "next": "curious",
+   "next_t0": 231.26,
+   "bars": 4,
+   "last_bar_beats": 3.0,
+   "bpm": 97.1,
+   "tempo_change_pct": 1.1,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "curious",
+   "p0": 15,
+   "t0": 231.26,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 242.23,
+   "next": "everyday",
+   "next_t0": 242.23,
+   "bars": 4,
+   "last_bar_beats": 3.0,
+   "bpm": 103.9,
+   "tempo_change_pct": -0.1,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 17,
+   "t0": 242.23,
+   "into": "turn",
+   "out": "turn",
+   "t1": 257.34,
+   "next": "curious",
+   "next_t0": 257.34,
+   "bars": 5,
+   "last_bar_beats": 4.0,
+   "bpm": 95.3,
+   "tempo_change_pct": -0.7,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 18,
+   "t0": 257.34,
+   "into": "turn",
+   "out": "turn",
+   "t1": 271.67,
+   "next": "everyday",
+   "next_t0": 271.67,
+   "bars": 5,
+   "last_bar_beats": 5.0,
+   "bpm": 104.7,
+   "tempo_change_pct": 0.6,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 19,
+   "t0": 271.67,
+   "into": "turn",
+   "out": "turn",
+   "t1": 287.22,
+   "next": "everyday",
+   "next_t0": 287.22,
+   "bars": 5,
+   "last_bar_beats": 5.0,
+   "bpm": 96.5,
+   "tempo_change_pct": 0.5,
+   "title": "Everyday"
+  },
+  {
+   "mood": "everyday",
+   "p0": 20,
+   "t0": 287.22,
+   "into": "turn",
+   "out": "rest",
+   "t1": 293.21,
+   "next": "wonder",
+   "next_t0": 297.69,
+   "bars": 1,
+   "last_bar_beats": 5.5,
+   "bpm": 95.2,
+   "tempo_change_pct": -0.9,
+   "title": "Everyday"
+  },
+  {
+   "mood": "wonder",
+   "p0": 21,
+   "t0": 297.69,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 305.73333333333335,
+   "next": "tense",
+   "next_t0": 305.73333333333335,
+   "bars": 2,
+   "last_bar_beats": 5.0,
+   "bpm": 97.0,
+   "tempo_change_pct": 1.0,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "tense",
+   "p0": 22,
+   "t0": 305.73333333333335,
+   "into": "turn",
+   "out": "turn",
+   "t1": 321.27,
+   "next": "everyday",
+   "next_t0": 321.27,
+   "bars": 5,
+   "last_bar_beats": 5.0,
+   "bpm": 96.5,
+   "tempo_change_pct": 0.6,
+   "title": "Trouble"
+  },
+  {
+   "mood": "everyday",
+   "p0": 22,
+   "t0": 321.27,
+   "into": "turn",
+   "out": "turn",
+   "t1": 329.42,
+   "next": "curious",
+   "next_t0": 329.42,
+   "bars": 2,
+   "last_bar_beats": 5.0,
+   "bpm": 95.7,
+   "tempo_change_pct": -0.3,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 23,
+   "t0": 329.42,
+   "into": "turn",
+   "out": "turn",
+   "t1": 340.07,
+   "next": "wonder",
+   "next_t0": 340.07,
+   "bars": 3,
+   "last_bar_beats": 6.5,
+   "bpm": 104.2,
+   "tempo_change_pct": 0.2,
+   "title": "How Come?"
+  },
+  {
+   "mood": "wonder",
+   "p0": 24,
+   "t0": 340.07,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 347.28999999999996,
+   "next": "curious",
+   "next_t0": 349.1,
+   "bars": 2,
+   "last_bar_beats": 3.5,
+   "bpm": 95.6,
+   "tempo_change_pct": -0.5,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "curious",
+   "p0": 25,
+   "t0": 349.1,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 361.5,
+   "next": "everyday",
+   "next_t0": 361.5,
+   "bars": 4,
+   "last_bar_beats": 5.5,
+   "bpm": 104.0,
+   "tempo_change_pct": 0.0,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 27,
+   "t0": 361.5,
+   "into": "turn",
+   "out": "turn",
+   "t1": 378.59,
+   "next": "curious",
+   "next_t0": 378.59,
+   "bars": 6,
+   "last_bar_beats": 3.5,
+   "bpm": 96.5,
+   "tempo_change_pct": 0.6,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 28,
+   "t0": 378.59,
+   "into": "turn",
+   "out": "turn",
+   "t1": 400.28,
+   "next": "wonder",
+   "next_t0": 400.28,
+   "bars": 8,
+   "last_bar_beats": 5.5,
+   "bpm": 103.7,
+   "tempo_change_pct": -0.3,
+   "title": "How Come?"
+  },
+  {
+   "mood": "wonder",
+   "p0": 30,
+   "t0": 400.28,
+   "into": "turn",
+   "out": "turn",
+   "t1": 414.45,
+   "next": "everyday",
+   "next_t0": 414.45,
+   "bars": 5,
+   "last_bar_beats": 2.5,
+   "bpm": 95.3,
+   "tempo_change_pct": -0.8,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "everyday",
+   "p0": 31,
+   "t0": 414.45,
+   "into": "turn",
+   "out": "turn",
+   "t1": 440.28,
+   "next": "wonder",
+   "next_t0": 440.28,
+   "bars": 9,
+   "last_bar_beats": 5.5,
+   "bpm": 96.4,
+   "tempo_change_pct": 0.4,
+   "title": "Everyday"
+  },
+  {
+   "mood": "wonder",
+   "p0": 32,
+   "t0": 440.28,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 449.59,
+   "next": "curious",
+   "next_t0": 451.38,
+   "bars": 3,
+   "last_bar_beats": 3.0,
+   "bpm": 96.7,
+   "tempo_change_pct": 0.7,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "curious",
+   "p0": 33,
+   "t0": 451.38,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 477.87,
+   "next": "everyday",
+   "next_t0": 477.87,
+   "bars": 10,
+   "last_bar_beats": 6.0,
+   "bpm": 104.2,
+   "tempo_change_pct": 0.2,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 35,
+   "t0": 477.87,
+   "into": "turn",
+   "out": "turn",
+   "t1": 497.18,
+   "next": "tense",
+   "next_t0": 497.18,
+   "bars": 7,
+   "last_bar_beats": 3.0,
+   "bpm": 96.3,
+   "tempo_change_pct": 0.3,
+   "title": "Everyday"
+  },
+  {
+   "mood": "tense",
+   "p0": 36,
+   "t0": 497.18,
+   "into": "turn",
+   "out": "rest",
+   "t1": 507.90999999999997,
+   "next": "wonder",
+   "next_t0": 511.88,
+   "bars": 3,
+   "last_bar_beats": 5.0,
+   "bpm": 95.1,
+   "tempo_change_pct": -1.0,
+   "title": "Trouble"
+  },
+  {
+   "mood": "wonder",
+   "p0": 37,
+   "t0": 511.88,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 524.58,
+   "next": "everyday",
+   "next_t0": 524.58,
+   "bars": 4,
+   "last_bar_beats": 4.5,
+   "bpm": 96.9,
+   "tempo_change_pct": 0.9,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "everyday",
+   "p0": 38,
+   "t0": 524.58,
+   "into": "turn",
+   "out": "turn",
+   "t1": 534.47,
+   "next": "excited",
+   "next_t0": 534.47,
+   "bars": 3,
+   "last_bar_beats": 4.0,
+   "bpm": 97.1,
+   "tempo_change_pct": 1.1,
+   "title": "Everyday"
+  },
+  {
+   "mood": "excited",
+   "p0": 39,
+   "t0": 534.47,
+   "into": "turn",
+   "out": "turn",
+   "t1": 562.96,
+   "next": "everyday",
+   "next_t0": 562.96,
+   "bars": 14,
+   "last_bar_beats": 5.0,
+   "bpm": 128.5,
+   "tempo_change_pct": 0.4,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "everyday",
+   "p0": 40,
+   "t0": 562.96,
+   "into": "turn",
+   "out": "turn",
+   "t1": 576.95,
+   "next": "curious",
+   "next_t0": 576.95,
+   "bars": 4,
+   "last_bar_beats": 6.5,
+   "bpm": 96.5,
+   "tempo_change_pct": 0.5,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 41,
+   "t0": 576.95,
+   "into": "turn",
+   "out": "turn",
+   "t1": 586.89,
+   "next": "wonder",
+   "next_t0": 586.89,
+   "bars": 3,
+   "last_bar_beats": 5.0,
+   "bpm": 102.6,
+   "tempo_change_pct": -1.3,
+   "title": "How Come?"
+  },
+  {
+   "mood": "wonder",
+   "p0": 42,
+   "t0": 586.89,
+   "into": "turn",
+   "out": "turn",
+   "t1": 594.3,
+   "next": "tense",
+   "next_t0": 594.3,
+   "bars": 2,
+   "last_bar_beats": 4.0,
+   "bpm": 97.2,
+   "tempo_change_pct": 1.2,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "tense",
+   "p0": 42,
+   "t0": 594.3,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 608.05,
+   "next": "curious",
+   "next_t0": 609.74,
+   "bars": 4,
+   "last_bar_beats": 6.0,
+   "bpm": 96.0,
+   "tempo_change_pct": 0.0,
+   "title": "Trouble"
+  },
+  {
+   "mood": "curious",
+   "p0": 43,
+   "t0": 609.74,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 614.5,
+   "next": "sad",
+   "next_t0": 614.5,
+   "bars": 1,
+   "last_bar_beats": 4.5,
+   "bpm": 107.1,
+   "tempo_change_pct": 3.0,
+   "title": "How Come?"
+  },
+  {
+   "mood": "sad",
+   "p0": 44,
+   "t0": 614.5,
+   "into": "turn",
+   "out": "turn",
+   "t1": 627.31,
+   "next": "everyday",
+   "next_t0": 627.31,
+   "bars": 3,
+   "last_bar_beats": 3.5,
+   "bpm": 72.6,
+   "tempo_change_pct": 0.8,
+   "title": "What Was Lost"
+  },
+  {
+   "mood": "everyday",
+   "p0": 45,
+   "t0": 627.31,
+   "into": "turn",
+   "out": "turn",
+   "t1": 642.6433333333333,
+   "next": "curious",
+   "next_t0": 642.6433333333333,
+   "bars": 5,
+   "last_bar_beats": 4.5,
+   "bpm": 95.9,
+   "tempo_change_pct": -0.1,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 46,
+   "t0": 642.6433333333333,
+   "into": "turn",
+   "out": "turn",
+   "t1": 666.9,
+   "next": "wonder",
+   "next_t0": 666.9,
+   "bars": 9,
+   "last_bar_beats": 6.0,
+   "bpm": 103.9,
+   "tempo_change_pct": -0.1,
+   "title": "How Come?"
+  },
+  {
+   "mood": "wonder",
+   "p0": 47,
+   "t0": 666.9,
+   "into": "turn",
+   "out": "turn",
+   "t1": 684.51,
+   "next": "curious",
+   "next_t0": 684.51,
+   "bars": 6,
+   "last_bar_beats": 4.0,
+   "bpm": 95.4,
+   "tempo_change_pct": -0.6,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "curious",
+   "p0": 48,
+   "t0": 684.51,
+   "into": "turn",
+   "out": "turn",
+   "t1": 698.43,
+   "next": "everyday",
+   "next_t0": 698.43,
+   "bars": 5,
+   "last_bar_beats": 4.0,
+   "bpm": 103.4,
+   "tempo_change_pct": -0.5,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 49,
+   "t0": 698.43,
+   "into": "turn",
+   "out": "turn",
+   "t1": 719.4533333333334,
+   "next": "wonder",
+   "next_t0": 719.4533333333334,
+   "bars": 7,
+   "last_bar_beats": 5.5,
+   "bpm": 95.6,
+   "tempo_change_pct": -0.4,
+   "title": "Everyday"
+  },
+  {
+   "mood": "wonder",
+   "p0": 50,
+   "t0": 719.4533333333334,
+   "into": "turn",
+   "out": "turn",
+   "t1": 733.34,
+   "next": "everyday",
+   "next_t0": 733.34,
+   "bars": 4,
+   "last_bar_beats": 6.0,
+   "bpm": 95.1,
+   "tempo_change_pct": -1.0,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "everyday",
+   "p0": 51,
+   "t0": 733.34,
+   "into": "turn",
+   "out": "turn",
+   "t1": 746.84,
+   "next": "tense",
+   "next_t0": 746.84,
+   "bars": 4,
+   "last_bar_beats": 5.5,
+   "bpm": 95.6,
+   "tempo_change_pct": -0.5,
+   "title": "Everyday"
+  },
+  {
+   "mood": "tense",
+   "p0": 52,
+   "t0": 746.84,
+   "into": "turn",
+   "out": "turn",
+   "t1": 752.43,
+   "next": "curious",
+   "next_t0": 752.43,
+   "bars": 1,
+   "last_bar_beats": 5.0,
+   "bpm": 96.6,
+   "tempo_change_pct": 0.6,
+   "title": "Trouble"
+  },
+  {
+   "mood": "curious",
+   "p0": 53,
+   "t0": 752.43,
+   "into": "turn",
+   "out": "turn",
+   "t1": 762.8333333333333,
+   "next": "tense",
+   "next_t0": 762.8333333333333,
+   "bars": 3,
+   "last_bar_beats": 6.0,
+   "bpm": 103.8,
+   "tempo_change_pct": -0.2,
+   "title": "How Come?"
+  },
+  {
+   "mood": "tense",
+   "p0": 54,
+   "t0": 762.8333333333333,
+   "into": "turn",
+   "out": "turn",
+   "t1": 768.27,
+   "next": "wonder",
+   "next_t0": 768.27,
+   "bars": 1,
+   "last_bar_beats": 4.5,
+   "bpm": 93.8,
+   "tempo_change_pct": -2.3,
+   "title": "Trouble"
+  },
+  {
+   "mood": "wonder",
+   "p0": 54,
+   "t0": 768.27,
+   "into": "turn",
+   "out": "turn",
+   "t1": 787.54,
+   "next": "excited",
+   "next_t0": 787.54,
+   "bars": 7,
+   "last_bar_beats": 3.0,
+   "bpm": 96.5,
+   "tempo_change_pct": 0.5,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "excited",
+   "p0": 55,
+   "t0": 787.54,
+   "into": "turn",
+   "out": "turn",
+   "t1": 797.35,
+   "next": "wonder",
+   "next_t0": 797.35,
+   "bars": 4,
+   "last_bar_beats": 5.0,
+   "bpm": 128.4,
+   "tempo_change_pct": 0.3,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "wonder",
+   "p0": 56,
+   "t0": 797.35,
+   "into": "turn",
+   "out": "turn",
+   "t1": 812.84,
+   "next": "everyday",
+   "next_t0": 812.84,
+   "bars": 5,
+   "last_bar_beats": 5.0,
+   "bpm": 96.8,
+   "tempo_change_pct": 0.9,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "everyday",
+   "p0": 57,
+   "t0": 812.84,
+   "into": "turn",
+   "out": "rest",
+   "t1": 829.73,
+   "next": "wonder",
+   "next_t0": 837.85,
+   "bars": 6,
+   "last_bar_beats": 3.0,
+   "bpm": 95.9,
+   "tempo_change_pct": -0.1,
+   "title": "Everyday"
+  },
+  {
+   "mood": "wonder",
+   "p0": 59,
+   "t0": 837.85,
+   "into": "chapter",
+   "out": "chapter",
+   "t1": 844.41,
+   "next": "everyday",
+   "next_t0": 846.23,
+   "bars": 1,
+   "last_bar_beats": 6.5,
+   "bpm": 96.0,
+   "tempo_change_pct": 0.0,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "everyday",
+   "p0": 60,
+   "t0": 846.23,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 858.31,
+   "next": "curious",
+   "next_t0": 858.31,
+   "bars": 4,
+   "last_bar_beats": 3.5,
+   "bpm": 96.9,
+   "tempo_change_pct": 0.9,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 61,
+   "t0": 858.31,
+   "into": "turn",
+   "out": "turn",
+   "t1": 871.5,
+   "next": "curious",
+   "next_t0": 871.5,
+   "bars": 5,
+   "last_bar_beats": 3.0,
+   "bpm": 104.6,
+   "tempo_change_pct": 0.6,
+   "title": "How Come?"
+  },
+  {
+   "mood": "curious",
+   "p0": 62,
+   "t0": 871.5,
+   "into": "turn",
+   "out": "turn",
+   "t1": 891.17,
+   "next": "excited",
+   "next_t0": 891.17,
+   "bars": 7,
+   "last_bar_beats": 6.0,
+   "bpm": 103.7,
+   "tempo_change_pct": -0.3,
+   "title": "How Come?"
+  },
+  {
+   "mood": "excited",
+   "p0": 63,
+   "t0": 891.17,
+   "into": "turn",
+   "out": "turn",
+   "t1": 902.04,
+   "next": "everyday",
+   "next_t0": 902.04,
+   "bars": 5,
+   "last_bar_beats": 3.0,
+   "bpm": 127.0,
+   "tempo_change_pct": -0.8,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "everyday",
+   "p0": 64,
+   "t0": 902.04,
+   "into": "turn",
+   "out": "turn",
+   "t1": 914.46,
+   "next": "outro",
+   "next_t0": 914.46,
+   "bars": 4,
+   "last_bar_beats": 4.0,
+   "bpm": 96.6,
+   "tempo_change_pct": 0.6,
+   "title": "Everyday"
+  },
+  {
+   "mood": "outro",
+   "p0": 65,
+   "t0": 914.46,
+   "into": "turn",
+   "out": "turn",
+   "t1": 922.71,
+   "next": "wonder",
+   "next_t0": 922.71,
+   "bars": 2,
+   "last_bar_beats": 3.0,
+   "bpm": 80.0,
+   "tempo_change_pct": 0.0,
+   "title": "Last Page"
+  },
+  {
+   "mood": "wonder",
+   "p0": 66,
+   "t0": 922.71,
+   "into": "turn",
+   "out": "turn",
+   "t1": 938.93,
+   "next": "theme",
+   "next_t0": 938.93,
+   "bars": 5,
+   "last_bar_beats": 6.0,
+   "bpm": 96.2,
+   "tempo_change_pct": 0.2,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "theme",
+   "p0": 67,
+   "t0": 938.93,
+   "into": "turn",
+   "out": "film",
+   "t1": 946.15,
+   "next": null,
+   "next_t0": 956.0,
+   "bars": 2,
+   "last_bar_beats": 3.5,
+   "bpm": 95.6,
+   "tempo_change_pct": -0.5,
+   "title": "Page One"
+  }
+ ],
+ "sfx": [
+  {
+   "ch": "c0",
+   "t": 0.05,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c0",
+   "t": 1.6,
+   "sfx": "ui_whoosh",
+   "note": "the flight through the lit window"
+  },
+  {
+   "ch": "c0",
+   "t": 2.95,
+   "sfx": "scroll",
+   "note": "the scribe and his book of dreams"
+  },
+  {
+   "ch": "c0",
+   "t": 5.75,
+   "sfx": "ui_whoosh_short",
+   "note": "the dream rises out of the book"
+  },
+  {
+   "ch": "c0",
+   "t": 5.99,
+   "sfx": "ui_pop",
+   "note": "the window"
+  },
+  {
+   "ch": "c0",
+   "t": 9.36,
+   "sfx": "ui_click_soft",
+   "note": "good"
+  },
+  {
+   "ch": "c0",
+   "t": 11.03,
+   "sfx": "ui_pop",
+   "note": "somebody hears"
+  },
+  {
+   "ch": "c0",
+   "t": 12.57,
+   "sfx": "paper_slide",
+   "note": "the book itself"
+  },
+  {
+   "ch": "c0",
+   "t": 13.46,
+   "sfx": "ui_pop",
+   "note": "bad"
+  },
+  {
+   "ch": "c0",
+   "t": 15.19,
+   "sfx": "quill",
+   "note": "written in red"
+  },
+  {
+   "ch": "c0",
+   "t": 16.97,
+   "sfx": "paper_slide",
+   "note": "the cure"
+  },
+  {
+   "ch": "c0",
+   "t": 19.51,
+   "sfx": "mug",
+   "note": "the bread on the table"
+  },
+  {
+   "ch": "c0",
+   "t": 20.08,
+   "sfx": "paper_rustle",
+   "note": "herbs"
+  },
+  {
+   "ch": "c0",
+   "t": 21.45,
+   "sfx": "splash",
+   "note": "beer"
+  },
+  {
+   "ch": "c0",
+   "t": 22.35,
+   "sfx": "grains",
+   "note": "rubbed on the face"
+  },
+  {
+   "ch": "c0",
+   "t": 24.54,
+   "sfx": "ui_whoosh",
+   "note": "America, a few years ago"
+  },
+  {
+   "ch": "c0",
+   "t": 24.59,
+   "sfx": "fridge_hum",
+   "note": "the laboratory"
+  },
+  {
+   "ch": "c0",
+   "t": 25.49,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c0",
+   "t": 26.48,
+   "sfx": "ui_whoosh",
+   "note": "the flight through the window of the control room"
+  },
+  {
+   "ch": "c0",
+   "t": 28.23,
+   "sfx": "lamp_click",
+   "note": "the light goes out"
+  },
+  {
+   "ch": "c0",
+   "t": 30.58,
+   "sfx": "ui_whoosh_short",
+   "note": "his dream opens"
+  },
+  {
+   "ch": "c0",
+   "t": 30.78,
+   "sfx": "ui_pop",
+   "note": "the game"
+  },
+  {
+   "ch": "c0",
+   "t": 34.57,
+   "sfx": "radio_ping",
+   "note": "a voice from outside"
+  },
+  {
+   "ch": "c0",
+   "t": 36.27,
+   "sfx": "ui_click_soft",
+   "note": "8 - 6"
+  },
+  {
+   "ch": "c0",
+   "t": 38.51,
+   "sfx": "paper_slide",
+   "note": "his eyes"
+  },
+  {
+   "ch": "c0",
+   "t": 40.55,
+   "sfx": "ui_whoosh_short",
+   "note": "the eyes: left"
+  },
+  {
+   "ch": "c0",
+   "t": 41.05,
+   "sfx": "ui_whoosh_short",
+   "note": "the eyes: right"
+  },
+  {
+   "ch": "c0",
+   "t": 42.37,
+   "sfx": "ui_pop",
+   "note": "one"
+  },
+  {
+   "ch": "c0",
+   "t": 43.6,
+   "sfx": "ui_whoosh_short",
+   "note": "the eyes: left"
+  },
+  {
+   "ch": "c0",
+   "t": 44.1,
+   "sfx": "ui_whoosh_short",
+   "note": "the eyes: right"
+  },
+  {
+   "ch": "c0",
+   "t": 45.65,
+   "sfx": "ui_pop",
+   "note": "two"
+  },
+  {
+   "ch": "c0",
+   "t": 46.84,
+   "sfx": "ui_click_soft",
+   "note": "correct"
+  },
+  {
+   "ch": "c0",
+   "t": 46.96,
+   "sfx": "glow",
+   "note": "the golden ring"
+  },
+  {
+   "ch": "c0",
+   "t": 47.71,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c0",
+   "t": 50.85,
+   "sfx": "paper_slide",
+   "note": "from the bread"
+  },
+  {
+   "ch": "c0",
+   "t": 51.84,
+   "sfx": "ui_pop",
+   "note": "bread"
+  },
+  {
+   "ch": "c0",
+   "t": 53.11,
+   "sfx": "ui_whoosh_short",
+   "note": "to today"
+  },
+  {
+   "ch": "c0",
+   "t": 54.01,
+   "sfx": "ui_pop",
+   "note": "the talking bubble"
+  },
+  {
+   "ch": "c0",
+   "t": 56.25,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c0",
+   "t": 60.28,
+   "sfx": "waves",
+   "note": "the sea rises"
+  },
+  {
+   "ch": "c0",
+   "t": 60.28,
+   "sfx": "ui_whoosh",
+   "note": "the sea rises"
+  },
+  {
+   "ch": "c0",
+   "t": 60.86,
+   "sfx": "paper_slide",
+   "note": "the shore"
+  },
+  {
+   "ch": "c0",
+   "t": 60.944,
+   "sfx": "paper_slide",
+   "note": "the hills"
+  },
+  {
+   "ch": "c0",
+   "t": 61.0,
+   "sfx": "wing_flap",
+   "note": "the pelican"
+  },
+  {
+   "ch": "c0",
+   "t": 61.081,
+   "sfx": "paper_slide",
+   "note": "the dunes"
+  },
+  {
+   "ch": "c0",
+   "t": 61.102,
+   "sfx": "ui_pop",
+   "note": "the city"
+  },
+  {
+   "ch": "c0",
+   "t": 61.176,
+   "sfx": "ui_pop",
+   "note": "a tower"
+  },
+  {
+   "ch": "c0",
+   "t": 61.255,
+   "sfx": "ui_pop",
+   "note": "a tower"
+  },
+  {
+   "ch": "c0",
+   "t": 61.281,
+   "sfx": "ui_pop",
+   "note": "the stone man"
+  },
+  {
+   "ch": "c0",
+   "t": 61.313,
+   "sfx": "ui_pop",
+   "note": "the elephant"
+  },
+  {
+   "ch": "c0",
+   "t": 61.334,
+   "sfx": "ui_pop",
+   "note": "a tower"
+  },
+  {
+   "ch": "c0",
+   "t": 61.349,
+   "sfx": "ui_pop",
+   "note": "the igloo"
+  },
+  {
+   "ch": "c0",
+   "t": 61.38,
+   "sfx": "wing_flap",
+   "note": "the pelican"
+  },
+  {
+   "ch": "c0",
+   "t": 61.386,
+   "sfx": "ui_pop",
+   "note": "the sphinx"
+  },
+  {
+   "ch": "c0",
+   "t": 61.413,
+   "sfx": "ui_pop",
+   "note": "a tower"
+  },
+  {
+   "ch": "c0",
+   "t": 61.439,
+   "sfx": "ui_pop",
+   "note": "a pyramid"
+  },
+  {
+   "ch": "c0",
+   "t": 61.492,
+   "sfx": "ui_pop",
+   "note": "a tower"
+  },
+  {
+   "ch": "c0",
+   "t": 61.502,
+   "sfx": "ui_pop",
+   "note": "a pyramid"
+  },
+  {
+   "ch": "c0",
+   "t": 61.502,
+   "sfx": "ui_pop",
+   "note": "the moon"
+  },
+  {
+   "ch": "c0",
+   "t": 61.565,
+   "sfx": "ui_pop",
+   "note": "a pyramid"
+  },
+  {
+   "ch": "c0",
+   "t": 61.628,
+   "sfx": "ui_pop",
+   "note": "a pyramid"
+  },
+  {
+   "ch": "c0",
+   "t": 61.649,
+   "sfx": "ui_pop",
+   "note": "the satellite"
+  },
+  {
+   "ch": "c0",
+   "t": 61.692,
+   "sfx": "ui_pop",
+   "note": "a windmill"
+  },
+  {
+   "ch": "c0",
+   "t": 61.713,
+   "sfx": "ui_pop",
+   "note": "the rocket"
+  },
+  {
+   "ch": "c0",
+   "t": 61.744,
+   "sfx": "ui_pop",
+   "note": "a windmill"
+  },
+  {
+   "ch": "c0",
+   "t": 61.75,
+   "sfx": "wing_flap",
+   "note": "the pelican"
+  },
+  {
+   "ch": "c0",
+   "t": 61.797,
+   "sfx": "ui_pop",
+   "note": "a windmill"
+  },
+  {
+   "ch": "c0",
+   "t": 61.94,
+   "sfx": "stamp",
+   "note": "the toy whale lands on the compass"
+  },
+  {
+   "ch": "c0",
+   "t": 61.96,
+   "sfx": "ui_pop",
+   "note": "a soft toy"
+  },
+  {
+   "ch": "c0",
+   "t": 62.03,
+   "sfx": "rumble",
+   "note": "the rocket"
+  },
+  {
+   "ch": "c0",
+   "t": 62.08,
+   "sfx": "wing_flap",
+   "note": "the pelican"
+  },
+  {
+   "ch": "c0",
+   "t": 62.14,
+   "sfx": "ui_whoosh_short",
+   "note": "the name opens"
+  },
+  {
+   "ch": "c0",
+   "t": 62.78,
+   "sfx": "ui_click_soft",
+   "note": "Interesting"
+  },
+  {
+   "ch": "c0",
+   "t": 62.88,
+   "sfx": "splash",
+   "note": "the whale is in the sea"
+  },
+  {
+   "ch": "c0",
+   "t": 64.18,
+   "sfx": "waves",
+   "note": "the sea rises again"
+  },
+  {
+   "ch": "c0",
+   "t": 64.23,
+   "sfx": "ui_whoosh",
+   "note": "the sea rises again"
+  },
+  {
+   "ch": "c0",
+   "t": 64.78,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c0",
+   "t": 65.95,
+   "sfx": "ui_pop",
+   "note": "Nora"
+  },
+  {
+   "ch": "c0",
+   "t": 67.21,
+   "sfx": "ui_click_soft",
+   "note": "nine"
+  },
+  {
+   "ch": "c0",
+   "t": 70.6,
+   "sfx": "deep_sea",
+   "note": "something dark over the roofs"
+  },
+  {
+   "ch": "c0",
+   "t": 77.72,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c0",
+   "t": 80.26,
+   "sfx": "glow",
+   "note": "the golden ring"
+  },
+  {
+   "ch": "c0",
+   "t": 81.96,
+   "sfx": "ui_pop",
+   "note": "a star"
+  },
+  {
+   "ch": "c0",
+   "t": 83.88,
+   "sfx": "ui_pop",
+   "note": "a star"
+  },
+  {
+   "ch": "c0",
+   "t": 86.26,
+   "sfx": "ui_pop",
+   "note": "a star"
+  },
+  {
+   "ch": "c0",
+   "t": 87.94,
+   "sfx": "ui_pop",
+   "note": "a star"
+  },
+  {
+   "ch": "c0",
+   "t": 90.14,
+   "sfx": "ui_pop",
+   "note": "a star"
+  },
+  {
+   "ch": "c0",
+   "t": 91.94,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 92.03,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 92.12,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 92.21,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 92.3,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 93.07,
+   "sfx": "ui_click_soft",
+   "note": "five chapters"
+  },
+  {
+   "ch": "c0",
+   "t": 94.76,
+   "sfx": "stone_scratch",
+   "note": "chapter one, the temple"
+  },
+  {
+   "ch": "c0",
+   "t": 95.78,
+   "sfx": "pens_wild",
+   "note": "chapter two, the drum"
+  },
+  {
+   "ch": "c0",
+   "t": 96.81,
+   "sfx": "chain",
+   "note": "chapter three, the lantern in the cave"
+  },
+  {
+   "ch": "c0",
+   "t": 98.07,
+   "sfx": "splat",
+   "note": "chapter four, the tomato"
+  },
+  {
+   "ch": "c0",
+   "t": 99.49,
+   "sfx": "quill",
+   "note": "chapter five, the pencil"
+  },
+  {
+   "ch": "c1",
+   "t": 102.92,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c1",
+   "t": 103.41,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c1",
+   "t": 103.57,
+   "sfx": "stamp",
+   "note": "one"
+  },
+  {
+   "ch": "c1",
+   "t": 106.49,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c1",
+   "t": 106.89,
+   "sfx": "march",
+   "note": "people walk up to the temple"
+  },
+  {
+   "ch": "c1",
+   "t": 109.03,
+   "sfx": "ui_click_soft",
+   "note": "Greece, about 350 BC"
+  },
+  {
+   "ch": "c1",
+   "t": 113.14,
+   "sfx": "paper_slide",
+   "note": "the long hall"
+  },
+  {
+   "ch": "c1",
+   "t": 113.35,
+   "sfx": "ui_pop",
+   "note": "a small gift"
+  },
+  {
+   "ch": "c1",
+   "t": 113.51,
+   "sfx": "ui_pop",
+   "note": "a small gift"
+  },
+  {
+   "ch": "c1",
+   "t": 113.67,
+   "sfx": "ui_pop",
+   "note": "a small gift"
+  },
+  {
+   "ch": "c1",
+   "t": 113.83,
+   "sfx": "ui_pop",
+   "note": "a small gift"
+  },
+  {
+   "ch": "c1",
+   "t": 113.99,
+   "sfx": "ui_pop",
+   "note": "a small gift"
+  },
+  {
+   "ch": "c1",
+   "t": 114.91,
+   "sfx": "screen_dark",
+   "note": "a lamp goes out"
+  },
+  {
+   "ch": "c1",
+   "t": 115.27,
+   "sfx": "screen_dark",
+   "note": "a lamp goes out"
+  },
+  {
+   "ch": "c1",
+   "t": 115.63,
+   "sfx": "screen_dark",
+   "note": "a lamp goes out"
+  },
+  {
+   "ch": "c1",
+   "t": 115.99,
+   "sfx": "screen_dark",
+   "note": "a lamp goes out"
+  },
+  {
+   "ch": "c1",
+   "t": 116.35,
+   "sfx": "screen_dark",
+   "note": "a lamp goes out"
+  },
+  {
+   "ch": "c1",
+   "t": 118.1,
+   "sfx": "paper_rustle",
+   "note": "a dog lies down"
+  },
+  {
+   "ch": "c1",
+   "t": 120.19,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c1",
+   "t": 120.31,
+   "sfx": "glow",
+   "note": "the god's place"
+  },
+  {
+   "ch": "c1",
+   "t": 125.82,
+   "sfx": "paper_slide",
+   "note": "one of them, a boy"
+  },
+  {
+   "ch": "c1",
+   "t": 126.37,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c1",
+   "t": 127.4,
+   "sfx": "ui_click_soft",
+   "note": "Euphanes"
+  },
+  {
+   "ch": "c1",
+   "t": 128.53,
+   "sfx": "ui_whoosh_short",
+   "note": "his dream opens"
+  },
+  {
+   "ch": "c1",
+   "t": 128.93,
+   "sfx": "glow",
+   "note": "the god"
+  },
+  {
+   "ch": "c1",
+   "t": 131.33,
+   "sfx": "ui_pop",
+   "note": "what will you give me?"
+  },
+  {
+   "ch": "c1",
+   "t": 135.07,
+   "sfx": "ui_pop",
+   "note": "ten knucklebones"
+  },
+  {
+   "ch": "c1",
+   "t": 135.17,
+   "sfx": "bead",
+   "note": "the little bones"
+  },
+  {
+   "ch": "c1",
+   "t": 135.28,
+   "sfx": "bead",
+   "note": "the little bones"
+  },
+  {
+   "ch": "c1",
+   "t": 135.39,
+   "sfx": "bead",
+   "note": "the little bones"
+  },
+  {
+   "ch": "c1",
+   "t": 135.5,
+   "sfx": "bead",
+   "note": "the little bones"
+  },
+  {
+   "ch": "c1",
+   "t": 135.61,
+   "sfx": "bead",
+   "note": "the little bones"
+  },
+  {
+   "ch": "c1",
+   "t": 135.72,
+   "sfx": "bead",
+   "note": "the little bones"
+  },
+  {
+   "ch": "c1",
+   "t": 144.63,
+   "sfx": "ui_whoosh",
+   "note": "morning"
+  },
+  {
+   "ch": "c1",
+   "t": 145.58,
+   "sfx": "bead",
+   "note": "he catches the bones"
+  },
+  {
+   "ch": "c1",
+   "t": 145.71,
+   "sfx": "bead",
+   "note": "he catches the bones"
+  },
+  {
+   "ch": "c1",
+   "t": 145.84,
+   "sfx": "bead",
+   "note": "he catches the bones"
+  },
+  {
+   "ch": "c1",
+   "t": 145.97,
+   "sfx": "bead",
+   "note": "he catches the bones"
+  },
+  {
+   "ch": "c1",
+   "t": 147.2,
+   "sfx": "ui_click_soft",
+   "note": "well again"
+  },
+  {
+   "ch": "c1",
+   "t": 148.22,
+   "sfx": "paper_slide",
+   "note": "the stone"
+  },
+  {
+   "ch": "c1",
+   "t": 150.48,
+   "sfx": "stone_scratch",
+   "note": "you can still read it"
+  },
+  {
+   "ch": "c1",
+   "t": 152.6,
+   "sfx": "ui_pop",
+   "note": "is it true?"
+  },
+  {
+   "ch": "c1",
+   "t": 155.68,
+   "sfx": "ui_whoosh_short",
+   "note": "all over the Greek world"
+  },
+  {
+   "ch": "c1",
+   "t": 156.28,
+   "sfx": "ui_pop",
+   "note": "temples"
+  },
+  {
+   "ch": "c1",
+   "t": 156.44,
+   "sfx": "ui_pop",
+   "note": "temples"
+  },
+  {
+   "ch": "c1",
+   "t": 156.6,
+   "sfx": "ui_pop",
+   "note": "temples"
+  },
+  {
+   "ch": "c1",
+   "t": 156.76,
+   "sfx": "ui_pop",
+   "note": "temples"
+  },
+  {
+   "ch": "c1",
+   "t": 156.88,
+   "sfx": "stamp",
+   "note": "more than 300 temples"
+  },
+  {
+   "ch": "c1",
+   "t": 156.92,
+   "sfx": "ui_pop",
+   "note": "temples"
+  },
+  {
+   "ch": "c1",
+   "t": 157.08,
+   "sfx": "ui_pop",
+   "note": "temples"
+  },
+  {
+   "ch": "c1",
+   "t": 157.24,
+   "sfx": "ui_pop",
+   "note": "temples"
+  },
+  {
+   "ch": "c1",
+   "t": 157.4,
+   "sfx": "ui_pop",
+   "note": "temples"
+  },
+  {
+   "ch": "c1",
+   "t": 157.56,
+   "sfx": "ui_pop",
+   "note": "temples"
+  },
+  {
+   "ch": "c1",
+   "t": 158.47,
+   "sfx": "paper_slide",
+   "note": "Aristotle"
+  },
+  {
+   "ch": "c1",
+   "t": 159.62,
+   "sfx": "sleep_breath",
+   "note": "the dog sleeps"
+  },
+  {
+   "ch": "c1",
+   "t": 164.55,
+   "sfx": "ui_click_soft",
+   "note": "Aristotle"
+  },
+  {
+   "ch": "c1",
+   "t": 166.82,
+   "sfx": "dog_bark",
+   "note": "it barks in its sleep"
+  },
+  {
+   "ch": "c1",
+   "t": 167.32,
+   "sfx": "dog_bark",
+   "note": "and again"
+  },
+  {
+   "ch": "c1",
+   "t": 169.27,
+   "sfx": "ui_whoosh_short",
+   "note": "the dog's dream"
+  },
+  {
+   "ch": "c1",
+   "t": 171.48,
+   "sfx": "ui_pop",
+   "note": "why a dog?"
+  },
+  {
+   "ch": "c1",
+   "t": 176.5,
+   "sfx": "glow",
+   "note": "from inside us"
+  },
+  {
+   "ch": "c1",
+   "t": 178.49,
+   "sfx": "paper_slide",
+   "note": "a sleeper"
+  },
+  {
+   "ch": "c1",
+   "t": 181.02,
+   "sfx": "radio_ping",
+   "note": "a tiny sound"
+  },
+  {
+   "ch": "c1",
+   "t": 184.48,
+   "sfx": "ui_whoosh_short",
+   "note": "into the dream"
+  },
+  {
+   "ch": "c1",
+   "t": 187.57,
+   "sfx": "thunder",
+   "note": "it grows to thunder"
+  },
+  {
+   "ch": "c1",
+   "t": 189.6,
+   "sfx": "paper_slide",
+   "note": "dinner"
+  },
+  {
+   "ch": "c1",
+   "t": 193.27,
+   "sfx": "ui_pop",
+   "note": "dinner"
+  },
+  {
+   "ch": "c1",
+   "t": 195.19,
+   "sfx": "ui_whoosh",
+   "note": "something warm rises"
+  },
+  {
+   "ch": "c1",
+   "t": 197.88,
+   "sfx": "boil",
+   "note": "a pot of soup"
+  },
+  {
+   "ch": "c1",
+   "t": 202.63,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c1",
+   "t": 204.53,
+   "sfx": "stamp",
+   "note": "not dinner"
+  },
+  {
+   "ch": "c1",
+   "t": 206.27,
+   "sfx": "ui_whoosh_short",
+   "note": "inside us"
+  },
+  {
+   "ch": "c1",
+   "t": 209.04,
+   "sfx": "glow",
+   "note": "inside us"
+  },
+  {
+   "ch": "c1",
+   "t": 210.3,
+   "sfx": "paper_slide",
+   "note": "how do you look inside?"
+  },
+  {
+   "ch": "c1",
+   "t": 213.95,
+   "sfx": "fire",
+   "note": "an oil lamp"
+  },
+  {
+   "ch": "c1",
+   "t": 214.45,
+   "sfx": "fire",
+   "note": "a candle"
+  },
+  {
+   "ch": "c1",
+   "t": 214.95,
+   "sfx": "hiss",
+   "note": "a gas lamp"
+  },
+  {
+   "ch": "c1",
+   "t": 215.45,
+   "sfx": "lamp_click",
+   "note": "a light bulb"
+  },
+  {
+   "ch": "c1",
+   "t": 217.44,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c1",
+   "t": 218.94,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c1",
+   "t": 223.94,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c2",
+   "t": 231.687,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c2",
+   "t": 232.19,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c2",
+   "t": 232.42,
+   "sfx": "stamp",
+   "note": "two"
+  },
+  {
+   "ch": "c2",
+   "t": 235.4,
+   "sfx": "paper_slide",
+   "note": "a lamp in every head"
+  },
+  {
+   "ch": "c2",
+   "t": 240.22,
+   "sfx": "lamp_click",
+   "note": "a lamp clicks out"
+  },
+  {
+   "ch": "c2",
+   "t": 240.55,
+   "sfx": "lamp_click",
+   "note": "a lamp clicks out"
+  },
+  {
+   "ch": "c2",
+   "t": 240.88,
+   "sfx": "lamp_click",
+   "note": "a lamp clicks out"
+  },
+  {
+   "ch": "c2",
+   "t": 241.21,
+   "sfx": "lamp_click",
+   "note": "a lamp clicks out"
+  },
+  {
+   "ch": "c2",
+   "t": 241.54,
+   "sfx": "lamp_click",
+   "note": "a lamp clicks out"
+  },
+  {
+   "ch": "c2",
+   "t": 242.16,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c2",
+   "t": 242.71,
+   "sfx": "ui_click_soft",
+   "note": "near New York, 1930s"
+  },
+  {
+   "ch": "c2",
+   "t": 243.9,
+   "sfx": "ui_whoosh",
+   "note": "towards the window"
+  },
+  {
+   "ch": "c2",
+   "t": 247.54,
+   "sfx": "paper_slide",
+   "note": "the house cut open"
+  },
+  {
+   "ch": "c2",
+   "t": 248.45,
+   "sfx": "ui_click_soft",
+   "note": "Henry"
+  },
+  {
+   "ch": "c2",
+   "t": 249.76,
+   "sfx": "paper_rustle",
+   "note": "wires"
+  },
+  {
+   "ch": "c2",
+   "t": 249.86,
+   "sfx": "bead",
+   "note": "a wire on his head"
+  },
+  {
+   "ch": "c2",
+   "t": 250.06,
+   "sfx": "bead",
+   "note": "a wire on his head"
+  },
+  {
+   "ch": "c2",
+   "t": 250.26,
+   "sfx": "bead",
+   "note": "a wire on his head"
+  },
+  {
+   "ch": "c2",
+   "t": 250.46,
+   "sfx": "bead",
+   "note": "a wire on his head"
+  },
+  {
+   "ch": "c2",
+   "t": 250.66,
+   "sfx": "bead",
+   "note": "a wire on his head"
+  },
+  {
+   "ch": "c2",
+   "t": 252.66,
+   "sfx": "ui_whoosh_short",
+   "note": "his father behind the wall"
+  },
+  {
+   "ch": "c2",
+   "t": 253.16,
+   "sfx": "ui_click_soft",
+   "note": "Alfred Loomis"
+  },
+  {
+   "ch": "c2",
+   "t": 257.28,
+   "sfx": "paper_slide",
+   "note": "a doctor in Germany"
+  },
+  {
+   "ch": "c2",
+   "t": 260.59,
+   "sfx": "spark",
+   "note": "a tiny spark"
+  },
+  {
+   "ch": "c2",
+   "t": 261.14,
+   "sfx": "spark",
+   "note": "a tiny spark"
+  },
+  {
+   "ch": "c2",
+   "t": 261.69,
+   "sfx": "spark",
+   "note": "a tiny spark"
+  },
+  {
+   "ch": "c2",
+   "t": 265.33,
+   "sfx": "quill",
+   "note": "the pen draws"
+  },
+  {
+   "ch": "c2",
+   "t": 267.27,
+   "sfx": "ui_click_soft",
+   "note": "it does not hurt"
+  },
+  {
+   "ch": "c2",
+   "t": 268.53,
+   "sfx": "paper_slide",
+   "note": "the paper"
+  },
+  {
+   "ch": "c2",
+   "t": 270.23,
+   "sfx": "ui_pop",
+   "note": "?"
+  },
+  {
+   "ch": "c2",
+   "t": 270.45,
+   "sfx": "ui_pop",
+   "note": "?"
+  },
+  {
+   "ch": "c2",
+   "t": 270.67,
+   "sfx": "ui_pop",
+   "note": "?"
+  },
+  {
+   "ch": "c2",
+   "t": 271.6,
+   "sfx": "paper_slide",
+   "note": "their machines"
+  },
+  {
+   "ch": "c2",
+   "t": 273.34,
+   "sfx": "ui_pop",
+   "note": "their machines"
+  },
+  {
+   "ch": "c2",
+   "t": 273.52,
+   "sfx": "ui_pop",
+   "note": "their machines"
+  },
+  {
+   "ch": "c2",
+   "t": 273.7,
+   "sfx": "ui_pop",
+   "note": "their machines"
+  },
+  {
+   "ch": "c2",
+   "t": 277.09,
+   "sfx": "ui_whoosh_short",
+   "note": "the drum"
+  },
+  {
+   "ch": "c2",
+   "t": 277.39,
+   "sfx": "crane_motor",
+   "note": "the drum turns"
+  },
+  {
+   "ch": "c2",
+   "t": 278.19,
+   "sfx": "ui_whoosh_short",
+   "note": "a couch beside it"
+  },
+  {
+   "ch": "c2",
+   "t": 279.09,
+   "sfx": "ui_pop",
+   "note": "as long as a couch"
+  },
+  {
+   "ch": "c2",
+   "t": 279.86,
+   "sfx": "scroll",
+   "note": "paper round the drum"
+  },
+  {
+   "ch": "c2",
+   "t": 284.56,
+   "sfx": "pens_calm",
+   "note": "the pens"
+  },
+  {
+   "ch": "c2",
+   "t": 287.2,
+   "sfx": "pens_calm",
+   "note": "small, quick waves"
+  },
+  {
+   "ch": "c2",
+   "t": 292.29,
+   "sfx": "sleep_breath",
+   "note": "Henry falls asleep"
+  },
+  {
+   "ch": "c2",
+   "t": 293.69,
+   "sfx": "pens_slow",
+   "note": "the pens do not stop"
+  },
+  {
+   "ch": "c2",
+   "t": 297.77,
+   "sfx": "pens_slow",
+   "note": "big and slow"
+  },
+  {
+   "ch": "c2",
+   "t": 300.41,
+   "sfx": "waves",
+   "note": "the sea far out at night"
+  },
+  {
+   "ch": "c2",
+   "t": 305.67,
+   "sfx": "paper_slide",
+   "note": "a trick"
+  },
+  {
+   "ch": "c2",
+   "t": 306.02,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c2",
+   "t": 306.59,
+   "sfx": "boot",
+   "note": "his father on tiptoe"
+  },
+  {
+   "ch": "c2",
+   "t": 307.01,
+   "sfx": "boot",
+   "note": "his father on tiptoe"
+  },
+  {
+   "ch": "c2",
+   "t": 307.43,
+   "sfx": "boot",
+   "note": "his father on tiptoe"
+  },
+  {
+   "ch": "c2",
+   "t": 307.85,
+   "sfx": "boot",
+   "note": "his father on tiptoe"
+  },
+  {
+   "ch": "c2",
+   "t": 312.19,
+   "sfx": "ui_whoosh_short",
+   "note": "his sailboat"
+  },
+  {
+   "ch": "c2",
+   "t": 313.91,
+   "sfx": "fire",
+   "note": "on fire"
+  },
+  {
+   "ch": "c2",
+   "t": 315.35,
+   "sfx": "ui_whoosh",
+   "note": "Henry flies out of bed"
+  },
+  {
+   "ch": "c2",
+   "t": 317.05,
+   "sfx": "cable_snap",
+   "note": "the wires"
+  },
+  {
+   "ch": "c2",
+   "t": 317.3,
+   "sfx": "chain",
+   "note": "the wires"
+  },
+  {
+   "ch": "c2",
+   "t": 319.46,
+   "sfx": "boot",
+   "note": "he runs up the wall"
+  },
+  {
+   "ch": "c2",
+   "t": 319.98,
+   "sfx": "boot",
+   "note": "he runs up the wall"
+  },
+  {
+   "ch": "c2",
+   "t": 320.36,
+   "sfx": "thud",
+   "note": "the picture on the wall shakes"
+  },
+  {
+   "ch": "c2",
+   "t": 320.5,
+   "sfx": "boot",
+   "note": "he runs up the wall"
+  },
+  {
+   "ch": "c2",
+   "t": 321.02,
+   "sfx": "boot",
+   "note": "he runs up the wall"
+  },
+  {
+   "ch": "c2",
+   "t": 321.28,
+   "sfx": "waves",
+   "note": "the boat is fine"
+  },
+  {
+   "ch": "c2",
+   "t": 321.54,
+   "sfx": "boot",
+   "note": "he runs up the wall"
+  },
+  {
+   "ch": "c2",
+   "t": 321.68,
+   "sfx": "ship_creak",
+   "note": "it rocks"
+  },
+  {
+   "ch": "c2",
+   "t": 322.08,
+   "sfx": "gulls",
+   "note": "morning"
+  },
+  {
+   "ch": "c2",
+   "t": 324.78,
+   "sfx": "paper_slide",
+   "note": "deep sleep"
+  },
+  {
+   "ch": "c2",
+   "t": 325.13,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c2",
+   "t": 327.78,
+   "sfx": "glow",
+   "note": "one small light stays awake"
+  },
+  {
+   "ch": "c2",
+   "t": 329.35,
+   "sfx": "paper_slide",
+   "note": "the lamp in the head"
+  },
+  {
+   "ch": "c2",
+   "t": 331.11,
+   "sfx": "stamp",
+   "note": "it stays on"
+  },
+  {
+   "ch": "c2",
+   "t": 335.84,
+   "sfx": "paper_slide",
+   "note": "the sun outside"
+  },
+  {
+   "ch": "c2",
+   "t": 337.45,
+   "sfx": "paper_slide",
+   "note": "something inside us"
+  },
+  {
+   "ch": "c2",
+   "t": 339.91,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c2",
+   "t": 341.01,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c2",
+   "t": 343.3,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "slow waves of light"
+  },
+  {
+   "ch": "c3",
+   "t": 349.52,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c3",
+   "t": 350.07,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c3",
+   "t": 350.24,
+   "sfx": "stamp",
+   "note": "three"
+  },
+  {
+   "ch": "c3",
+   "t": 353.52,
+   "sfx": "paper_slide",
+   "note": "the house"
+  },
+  {
+   "ch": "c3",
+   "t": 354.02,
+   "sfx": "ui_pop",
+   "note": "who tells us when to sleep?"
+  },
+  {
+   "ch": "c3",
+   "t": 358.78,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "down through the earth"
+  },
+  {
+   "ch": "c3",
+   "t": 359.83,
+   "sfx": "drip",
+   "note": "a cave"
+  },
+  {
+   "ch": "c3",
+   "t": 360.83,
+   "sfx": "drip",
+   "note": "a cave"
+  },
+  {
+   "ch": "c3",
+   "t": 361.88,
+   "sfx": "march",
+   "note": "two men with lanterns"
+  },
+  {
+   "ch": "c3",
+   "t": 361.98,
+   "sfx": "ui_click_soft",
+   "note": "Kentucky, June 1938"
+  },
+  {
+   "ch": "c3",
+   "t": 363.58,
+   "sfx": "march",
+   "note": "two men with lanterns"
+  },
+  {
+   "ch": "c3",
+   "t": 364.8,
+   "sfx": "ui_click_soft",
+   "note": "Nathaniel Kleitman"
+  },
+  {
+   "ch": "c3",
+   "t": 365.28,
+   "sfx": "march",
+   "note": "two men with lanterns"
+  },
+  {
+   "ch": "c3",
+   "t": 366.98,
+   "sfx": "march",
+   "note": "two men with lanterns"
+  },
+  {
+   "ch": "c3",
+   "t": 367.24,
+   "sfx": "drip",
+   "note": "the cave"
+  },
+  {
+   "ch": "c3",
+   "t": 368.59,
+   "sfx": "ui_click_soft",
+   "note": "his student"
+  },
+  {
+   "ch": "c3",
+   "t": 369.95,
+   "sfx": "ui_whoosh",
+   "note": "under the ground"
+  },
+  {
+   "ch": "c3",
+   "t": 371.94,
+   "sfx": "bead",
+   "note": "floor by floor"
+  },
+  {
+   "ch": "c3",
+   "t": 372.04,
+   "sfx": "bead",
+   "note": "floor by floor"
+  },
+  {
+   "ch": "c3",
+   "t": 372.14,
+   "sfx": "bead",
+   "note": "floor by floor"
+  },
+  {
+   "ch": "c3",
+   "t": 372.24,
+   "sfx": "bead",
+   "note": "floor by floor"
+  },
+  {
+   "ch": "c3",
+   "t": 372.34,
+   "sfx": "bead",
+   "note": "floor by floor"
+  },
+  {
+   "ch": "c3",
+   "t": 372.44,
+   "sfx": "bead",
+   "note": "floor by floor"
+  },
+  {
+   "ch": "c3",
+   "t": 372.54,
+   "sfx": "bead",
+   "note": "floor by floor"
+  },
+  {
+   "ch": "c3",
+   "t": 372.64,
+   "sfx": "bead",
+   "note": "floor by floor"
+  },
+  {
+   "ch": "c3",
+   "t": 372.74,
+   "sfx": "bead",
+   "note": "floor by floor"
+  },
+  {
+   "ch": "c3",
+   "t": 372.79,
+   "sfx": "stamp",
+   "note": "ten stories down"
+  },
+  {
+   "ch": "c3",
+   "t": 374.0,
+   "sfx": "ui_whoosh_short",
+   "note": "down to the men"
+  },
+  {
+   "ch": "c3",
+   "t": 374.5,
+   "sfx": "storm",
+   "note": "cold air"
+  },
+  {
+   "ch": "c3",
+   "t": 376.61,
+   "sfx": "paper_rustle",
+   "note": "coats"
+  },
+  {
+   "ch": "c3",
+   "t": 377.2,
+   "sfx": "paper_slide",
+   "note": "June"
+  },
+  {
+   "ch": "c3",
+   "t": 378.89,
+   "sfx": "ui_pop",
+   "note": "no sun"
+  },
+  {
+   "ch": "c3",
+   "t": 379.24,
+   "sfx": "stamp",
+   "note": "no sun"
+  },
+  {
+   "ch": "c3",
+   "t": 381.77,
+   "sfx": "alarm_ring",
+   "note": "the alarm clock"
+  },
+  {
+   "ch": "c3",
+   "t": 382.85,
+   "sfx": "ui_whoosh_short",
+   "note": "two days side by side"
+  },
+  {
+   "ch": "c3",
+   "t": 383.02,
+   "sfx": "clock_tick",
+   "note": "it ticks"
+  },
+  {
+   "ch": "c3",
+   "t": 385.15,
+   "sfx": "stamp",
+   "note": "28 hours"
+  },
+  {
+   "ch": "c3",
+   "t": 387.19,
+   "sfx": "ui_pop",
+   "note": "which day does the body follow?"
+  },
+  {
+   "ch": "c3",
+   "t": 391.68,
+   "sfx": "paper_slide",
+   "note": "two men"
+  },
+  {
+   "ch": "c3",
+   "t": 391.91,
+   "sfx": "alarm_ring",
+   "note": "the alarm clock"
+  },
+  {
+   "ch": "c3",
+   "t": 392.13,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c3",
+   "t": 392.61,
+   "sfx": "ui_click_soft",
+   "note": "got used to it"
+  },
+  {
+   "ch": "c3",
+   "t": 394.64,
+   "sfx": "ui_click_soft",
+   "note": "did not"
+  },
+  {
+   "ch": "c3",
+   "t": 396.61,
+   "sfx": "clock_tick",
+   "note": "whatever the clock says"
+  },
+  {
+   "ch": "c3",
+   "t": 400.35,
+   "sfx": "bead",
+   "note": "the days"
+  },
+  {
+   "ch": "c3",
+   "t": 400.65,
+   "sfx": "bead",
+   "note": "the days"
+  },
+  {
+   "ch": "c3",
+   "t": 400.83,
+   "sfx": "stamp",
+   "note": "32 days"
+  },
+  {
+   "ch": "c3",
+   "t": 400.95,
+   "sfx": "bead",
+   "note": "the days"
+  },
+  {
+   "ch": "c3",
+   "t": 401.25,
+   "sfx": "bead",
+   "note": "the days"
+  },
+  {
+   "ch": "c3",
+   "t": 401.55,
+   "sfx": "bead",
+   "note": "the days"
+  },
+  {
+   "ch": "c3",
+   "t": 401.85,
+   "sfx": "bead",
+   "note": "the days"
+  },
+  {
+   "ch": "c3",
+   "t": 402.15,
+   "sfx": "bead",
+   "note": "the days"
+  },
+  {
+   "ch": "c3",
+   "t": 402.22,
+   "sfx": "boot",
+   "note": "they walk out"
+  },
+  {
+   "ch": "c3",
+   "t": 402.52,
+   "sfx": "ui_whoosh",
+   "note": "sunlight"
+  },
+  {
+   "ch": "c3",
+   "t": 402.84,
+   "sfx": "boot",
+   "note": "they walk out"
+  },
+  {
+   "ch": "c3",
+   "t": 403.46,
+   "sfx": "boot",
+   "note": "they walk out"
+  },
+  {
+   "ch": "c3",
+   "t": 404.73,
+   "sfx": "ui_pop",
+   "note": "a new beard"
+  },
+  {
+   "ch": "c3",
+   "t": 408.24,
+   "sfx": "ui_pop",
+   "note": "a small clock in each of them"
+  },
+  {
+   "ch": "c3",
+   "t": 411.11,
+   "sfx": "glow",
+   "note": "a clock inside us"
+  },
+  {
+   "ch": "c3",
+   "t": 411.45,
+   "sfx": "clock_tick",
+   "note": "it ticks"
+  },
+  {
+   "ch": "c3",
+   "t": 414.38,
+   "sfx": "paper_slide",
+   "note": "the clock"
+  },
+  {
+   "ch": "c3",
+   "t": 417.5,
+   "sfx": "glow",
+   "note": "a tiny spot"
+  },
+  {
+   "ch": "c3",
+   "t": 422.69,
+   "sfx": "ui_click_soft",
+   "note": "a few minutes late"
+  },
+  {
+   "ch": "c3",
+   "t": 424.15,
+   "sfx": "clock_tick",
+   "note": "an old watch"
+  },
+  {
+   "ch": "c3",
+   "t": 426.11,
+   "sfx": "ui_whoosh",
+   "note": "the morning light"
+  },
+  {
+   "ch": "c3",
+   "t": 427.18,
+   "sfx": "ui_click_soft",
+   "note": "set right"
+  },
+  {
+   "ch": "c3",
+   "t": 428.43,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "the space station"
+  },
+  {
+   "ch": "c3",
+   "t": 428.48,
+   "sfx": "fridge_hum",
+   "note": "the station"
+  },
+  {
+   "ch": "c3",
+   "t": 430.47,
+   "sfx": "stamp",
+   "note": "16 sunrises a day"
+  },
+  {
+   "ch": "c3",
+   "t": 433.7,
+   "sfx": "lamp_click",
+   "note": "a blue lamp"
+  },
+  {
+   "ch": "c3",
+   "t": 434.6,
+   "sfx": "lamp_click",
+   "note": "a red lamp"
+  },
+  {
+   "ch": "c3",
+   "t": 435.01,
+   "sfx": "paper_slide",
+   "note": "a bright screen"
+  },
+  {
+   "ch": "c3",
+   "t": 435.36,
+   "sfx": "ui_click_soft",
+   "note": "the screen"
+  },
+  {
+   "ch": "c3",
+   "t": 437.25,
+   "sfx": "ui_whoosh_short",
+   "note": "the clock jumps back"
+  },
+  {
+   "ch": "c3",
+   "t": 438.4,
+   "sfx": "stamp",
+   "note": "still day!"
+  },
+  {
+   "ch": "c3",
+   "t": 440.11,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c3",
+   "t": 441.21,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c3",
+   "t": 441.84,
+   "sfx": "glow",
+   "note": "a small clock"
+  },
+  {
+   "ch": "c3",
+   "t": 442.34,
+   "sfx": "clock_tick",
+   "note": "it ticks"
+  },
+  {
+   "ch": "c4",
+   "t": 451.787,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c4",
+   "t": 452.36,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c4",
+   "t": 452.52,
+   "sfx": "stamp",
+   "note": "four"
+  },
+  {
+   "ch": "c4",
+   "t": 455.77,
+   "sfx": "storm",
+   "note": "snow and wind"
+  },
+  {
+   "ch": "c4",
+   "t": 456.22,
+   "sfx": "ui_pop",
+   "note": "when do we dream?"
+  },
+  {
+   "ch": "c4",
+   "t": 457.78,
+   "sfx": "ui_click_soft",
+   "note": "Chicago, December 1951"
+  },
+  {
+   "ch": "c4",
+   "t": 466.2,
+   "sfx": "paper_slide",
+   "note": "the basement"
+  },
+  {
+   "ch": "c4",
+   "t": 467.58,
+   "sfx": "ui_whoosh_short",
+   "note": "the old machine"
+  },
+  {
+   "ch": "c4",
+   "t": 468.03,
+   "sfx": "ship_creak",
+   "note": "it is very old"
+  },
+  {
+   "ch": "c4",
+   "t": 470.78,
+   "sfx": "pens_wild",
+   "note": "its pens"
+  },
+  {
+   "ch": "c4",
+   "t": 475.66,
+   "sfx": "ui_click_soft",
+   "note": "Armond"
+  },
+  {
+   "ch": "c4",
+   "t": 476.56,
+   "sfx": "ui_pop",
+   "note": "eight"
+  },
+  {
+   "ch": "c4",
+   "t": 478.15,
+   "sfx": "boot",
+   "note": "hand in hand down the corridor"
+  },
+  {
+   "ch": "c4",
+   "t": 478.67,
+   "sfx": "boot",
+   "note": "hand in hand down the corridor"
+  },
+  {
+   "ch": "c4",
+   "t": 479.19,
+   "sfx": "boot",
+   "note": "hand in hand down the corridor"
+  },
+  {
+   "ch": "c4",
+   "t": 479.71,
+   "sfx": "boot",
+   "note": "hand in hand down the corridor"
+  },
+  {
+   "ch": "c4",
+   "t": 480.23,
+   "sfx": "boot",
+   "note": "hand in hand down the corridor"
+  },
+  {
+   "ch": "c4",
+   "t": 480.75,
+   "sfx": "boot",
+   "note": "hand in hand down the corridor"
+  },
+  {
+   "ch": "c4",
+   "t": 481.27,
+   "sfx": "boot",
+   "note": "hand in hand down the corridor"
+  },
+  {
+   "ch": "c4",
+   "t": 481.99,
+   "sfx": "paper_slide",
+   "note": "wires beside his eyes"
+  },
+  {
+   "ch": "c4",
+   "t": 482.76,
+   "sfx": "bead",
+   "note": "a wire"
+  },
+  {
+   "ch": "c4",
+   "t": 482.98,
+   "sfx": "bead",
+   "note": "a wire"
+  },
+  {
+   "ch": "c4",
+   "t": 483.2,
+   "sfx": "bead",
+   "note": "a wire"
+  },
+  {
+   "ch": "c4",
+   "t": 485.45,
+   "sfx": "ui_whoosh_short",
+   "note": "left"
+  },
+  {
+   "ch": "c4",
+   "t": 485.5,
+   "sfx": "quill",
+   "note": "the pens jump along"
+  },
+  {
+   "ch": "c4",
+   "t": 486.54,
+   "sfx": "ui_whoosh_short",
+   "note": "right"
+  },
+  {
+   "ch": "c4",
+   "t": 486.59,
+   "sfx": "quill",
+   "note": "the pens jump along"
+  },
+  {
+   "ch": "c4",
+   "t": 487.58,
+   "sfx": "ui_whoosh_short",
+   "note": "up"
+  },
+  {
+   "ch": "c4",
+   "t": 487.63,
+   "sfx": "quill",
+   "note": "the pens jump along"
+  },
+  {
+   "ch": "c4",
+   "t": 488.37,
+   "sfx": "ui_whoosh_short",
+   "note": "down"
+  },
+  {
+   "ch": "c4",
+   "t": 488.42,
+   "sfx": "quill",
+   "note": "the pens jump along"
+  },
+  {
+   "ch": "c4",
+   "t": 492.45,
+   "sfx": "lamp_click",
+   "note": "the light goes out"
+  },
+  {
+   "ch": "c4",
+   "t": 492.75,
+   "sfx": "pens_calm",
+   "note": "the machine"
+  },
+  {
+   "ch": "c4",
+   "t": 495.02,
+   "sfx": "ui_pop",
+   "note": "coffee"
+  },
+  {
+   "ch": "c4",
+   "t": 495.17,
+   "sfx": "mug",
+   "note": "coffee"
+  },
+  {
+   "ch": "c4",
+   "t": 495.91,
+   "sfx": "ice_crack",
+   "note": "a pretzel"
+  },
+  {
+   "ch": "c4",
+   "t": 497.16,
+   "sfx": "clock_tick",
+   "note": "hours later"
+  },
+  {
+   "ch": "c4",
+   "t": 498.94,
+   "sfx": "pens_wild",
+   "note": "the pens begin to swing"
+  },
+  {
+   "ch": "c4",
+   "t": 501.51,
+   "sfx": "paper_slide",
+   "note": "he must be awake"
+  },
+  {
+   "ch": "c4",
+   "t": 504.26,
+   "sfx": "ship_creak",
+   "note": "the door"
+  },
+  {
+   "ch": "c4",
+   "t": 504.66,
+   "sfx": "boot",
+   "note": "on tiptoe"
+  },
+  {
+   "ch": "c4",
+   "t": 505.16,
+   "sfx": "boot",
+   "note": "on tiptoe"
+  },
+  {
+   "ch": "c4",
+   "t": 506.16,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c4",
+   "t": 508.32,
+   "sfx": "pens_wild",
+   "note": "the pens go on swinging"
+  },
+  {
+   "ch": "c4",
+   "t": 509.32,
+   "sfx": "stamp",
+   "note": "broken again?"
+  },
+  {
+   "ch": "c4",
+   "t": 511.81,
+   "sfx": "paper_slide",
+   "note": "it is not broken"
+  },
+  {
+   "ch": "c4",
+   "t": 513.36,
+   "sfx": "pens_wild",
+   "note": "the eyes are moving"
+  },
+  {
+   "ch": "c4",
+   "t": 513.41,
+   "sfx": "ui_pop",
+   "note": "under closed lids"
+  },
+  {
+   "ch": "c4",
+   "t": 517.41,
+   "sfx": "fire",
+   "note": "a fire"
+  },
+  {
+   "ch": "c4",
+   "t": 519.91,
+   "sfx": "fire",
+   "note": "a fire"
+  },
+  {
+   "ch": "c4",
+   "t": 520.37,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c4",
+   "t": 521.71,
+   "sfx": "ui_whoosh_short",
+   "note": "a dog"
+  },
+  {
+   "ch": "c4",
+   "t": 522.66,
+   "sfx": "dog_bark",
+   "note": "it runs in its sleep"
+  },
+  {
+   "ch": "c4",
+   "t": 524.63,
+   "sfx": "ui_pop",
+   "note": "many people"
+  },
+  {
+   "ch": "c4",
+   "t": 524.85,
+   "sfx": "ui_pop",
+   "note": "many people"
+  },
+  {
+   "ch": "c4",
+   "t": 525.07,
+   "sfx": "ui_pop",
+   "note": "many people"
+  },
+  {
+   "ch": "c4",
+   "t": 525.29,
+   "sfx": "ui_pop",
+   "note": "many people"
+  },
+  {
+   "ch": "c4",
+   "t": 525.48,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c4",
+   "t": 526.75,
+   "sfx": "paper_slide",
+   "note": "one whole night"
+  },
+  {
+   "ch": "c4",
+   "t": 527.25,
+   "sfx": "pens_wild",
+   "note": "several times a night"
+  },
+  {
+   "ch": "c4",
+   "t": 527.59,
+   "sfx": "ui_click_soft",
+   "note": "several times"
+  },
+  {
+   "ch": "c4",
+   "t": 529.98,
+   "sfx": "ui_pop",
+   "note": "a dream"
+  },
+  {
+   "ch": "c4",
+   "t": 530.4,
+   "sfx": "ui_pop",
+   "note": "a dream"
+  },
+  {
+   "ch": "c4",
+   "t": 530.82,
+   "sfx": "ui_pop",
+   "note": "a dream"
+  },
+  {
+   "ch": "c4",
+   "t": 531.24,
+   "sfx": "ui_pop",
+   "note": "a dream"
+  },
+  {
+   "ch": "c4",
+   "t": 534.4,
+   "sfx": "paper_slide",
+   "note": "what are the eyes looking at?"
+  },
+  {
+   "ch": "c4",
+   "t": 540.97,
+   "sfx": "ui_whoosh_short",
+   "note": "left"
+  },
+  {
+   "ch": "c4",
+   "t": 541.47,
+   "sfx": "ui_whoosh_short",
+   "note": "right"
+  },
+  {
+   "ch": "c4",
+   "t": 542.78,
+   "sfx": "ui_whoosh_short",
+   "note": "left"
+  },
+  {
+   "ch": "c4",
+   "t": 543.28,
+   "sfx": "ui_whoosh_short",
+   "note": "right"
+  },
+  {
+   "ch": "c4",
+   "t": 544.95,
+   "sfx": "ui_click_soft",
+   "note": "he wakes the sleeper up"
+  },
+  {
+   "ch": "c4",
+   "t": 545.77,
+   "sfx": "ui_whoosh_short",
+   "note": "up"
+  },
+  {
+   "ch": "c4",
+   "t": 546.58,
+   "sfx": "ui_pop",
+   "note": "?"
+  },
+  {
+   "ch": "c4",
+   "t": 547.36,
+   "sfx": "ui_whoosh_short",
+   "note": "the dream"
+  },
+  {
+   "ch": "c4",
+   "t": 548.26,
+   "sfx": "ui_whoosh_short",
+   "note": "a tomato flies"
+  },
+  {
+   "ch": "c4",
+   "t": 548.88,
+   "sfx": "splat",
+   "note": "a tomato"
+  },
+  {
+   "ch": "c4",
+   "t": 549.21,
+   "sfx": "ui_whoosh_short",
+   "note": "a tomato flies"
+  },
+  {
+   "ch": "c4",
+   "t": 549.83,
+   "sfx": "splat",
+   "note": "a tomato"
+  },
+  {
+   "ch": "c4",
+   "t": 550.16,
+   "sfx": "ui_whoosh_short",
+   "note": "a tomato flies"
+  },
+  {
+   "ch": "c4",
+   "t": 550.78,
+   "sfx": "splat",
+   "note": "a tomato"
+  },
+  {
+   "ch": "c4",
+   "t": 551.11,
+   "sfx": "ui_whoosh_short",
+   "note": "a tomato flies"
+  },
+  {
+   "ch": "c4",
+   "t": 551.73,
+   "sfx": "splat",
+   "note": "a tomato"
+  },
+  {
+   "ch": "c4",
+   "t": 552.72,
+   "sfx": "paper_slide",
+   "note": "another sleeper"
+  },
+  {
+   "ch": "c4",
+   "t": 555.03,
+   "sfx": "ui_whoosh_short",
+   "note": "down"
+  },
+  {
+   "ch": "c4",
+   "t": 556.62,
+   "sfx": "ui_whoosh_short",
+   "note": "a ball flies"
+  },
+  {
+   "ch": "c4",
+   "t": 557.42,
+   "sfx": "flag",
+   "note": "through the net"
+  },
+  {
+   "ch": "c4",
+   "t": 557.72,
+   "sfx": "ui_whoosh_short",
+   "note": "a ball flies"
+  },
+  {
+   "ch": "c4",
+   "t": 557.77,
+   "sfx": "thud",
+   "note": "the ball on the floor"
+  },
+  {
+   "ch": "c4",
+   "t": 558.52,
+   "sfx": "flag",
+   "note": "through the net"
+  },
+  {
+   "ch": "c4",
+   "t": 558.82,
+   "sfx": "ui_whoosh_short",
+   "note": "a ball flies"
+  },
+  {
+   "ch": "c4",
+   "t": 558.87,
+   "sfx": "thud",
+   "note": "the ball on the floor"
+  },
+  {
+   "ch": "c4",
+   "t": 559.62,
+   "sfx": "flag",
+   "note": "through the net"
+  },
+  {
+   "ch": "c4",
+   "t": 559.87,
+   "sfx": "ui_click_soft",
+   "note": "sometimes, the eyes follow the dream"
+  },
+  {
+   "ch": "c4",
+   "t": 559.97,
+   "sfx": "thud",
+   "note": "the ball on the floor"
+  },
+  {
+   "ch": "c4",
+   "t": 563.02,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c4",
+   "t": 563.41,
+   "sfx": "ui_whoosh_short",
+   "note": "a ball in the dream"
+  },
+  {
+   "ch": "c4",
+   "t": 570.27,
+   "sfx": "ui_click_soft",
+   "note": "arms and legs rest"
+  },
+  {
+   "ch": "c4",
+   "t": 574.29,
+   "sfx": "pens_wild",
+   "note": "only the eyes keep moving"
+  },
+  {
+   "ch": "c4",
+   "t": 574.69,
+   "sfx": "ui_click_soft",
+   "note": "the eyes keep moving"
+  },
+  {
+   "ch": "c4",
+   "t": 576.94,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c4",
+   "t": 580.24,
+   "sfx": "glow",
+   "note": "most likely dreaming"
+  },
+  {
+   "ch": "c4",
+   "t": 582.5,
+   "sfx": "deep_sea",
+   "note": "a gray cloud"
+  },
+  {
+   "ch": "c4",
+   "t": 585.17,
+   "sfx": "lamp_click",
+   "note": "the light goes on"
+  },
+  {
+   "ch": "c4",
+   "t": 585.35,
+   "sfx": "ui_pop",
+   "note": "the cloud is gone"
+  },
+  {
+   "ch": "c4",
+   "t": 586.68,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c4",
+   "t": 587.28,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c4",
+   "t": 588.33,
+   "sfx": "pens_wild",
+   "note": "her eyes begin to move"
+  },
+  {
+   "ch": "c4",
+   "t": 592.38,
+   "sfx": "ui_whoosh_short",
+   "note": "her dream"
+  },
+  {
+   "ch": "c4",
+   "t": 593.74,
+   "sfx": "deep_sea",
+   "note": "something big and dark"
+  },
+  {
+   "ch": "c4",
+   "t": 597.65,
+   "sfx": "ui_whoosh_short",
+   "note": "she wakes up"
+  },
+  {
+   "ch": "c4",
+   "t": 598.55,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c4",
+   "t": 601.76,
+   "sfx": "lamp_click",
+   "note": "the light"
+  },
+  {
+   "ch": "c4",
+   "t": 603.61,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c4",
+   "t": 605.23,
+   "sfx": "ui_whoosh_short",
+   "note": "the next night"
+  },
+  {
+   "ch": "c4",
+   "t": 606.39,
+   "sfx": "deep_sea",
+   "note": "the shadow is back"
+  },
+  {
+   "ch": "c5",
+   "t": 610.153,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c5",
+   "t": 610.67,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c5",
+   "t": 610.86,
+   "sfx": "stamp",
+   "note": "five"
+  },
+  {
+   "ch": "c5",
+   "t": 614.46,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c5",
+   "t": 616.97,
+   "sfx": "ui_whoosh",
+   "note": "small gray clouds"
+  },
+  {
+   "ch": "c5",
+   "t": 621.2,
+   "sfx": "stamp",
+   "note": "1 in 25"
+  },
+  {
+   "ch": "c5",
+   "t": 623.25,
+   "sfx": "deep_sea",
+   "note": "again and again"
+  },
+  {
+   "ch": "c5",
+   "t": 625.64,
+   "sfx": "ui_pop",
+   "note": "some children too"
+  },
+  {
+   "ch": "c5",
+   "t": 625.99,
+   "sfx": "ui_pop",
+   "note": "some children too"
+  },
+  {
+   "ch": "c5",
+   "t": 626.34,
+   "sfx": "ui_pop",
+   "note": "some children too"
+  },
+  {
+   "ch": "c5",
+   "t": 627.8,
+   "sfx": "paper_slide",
+   "note": "a meadow"
+  },
+  {
+   "ch": "c5",
+   "t": 628.25,
+   "sfx": "march",
+   "note": "always the same way"
+  },
+  {
+   "ch": "c5",
+   "t": 630.74,
+   "sfx": "ui_click_soft",
+   "note": "a habit"
+  },
+  {
+   "ch": "c5",
+   "t": 631.65,
+   "sfx": "march",
+   "note": "the path gets deeper"
+  },
+  {
+   "ch": "c5",
+   "t": 636.34,
+   "sfx": "ui_whoosh_short",
+   "note": "a new way"
+  },
+  {
+   "ch": "c5",
+   "t": 636.54,
+   "sfx": "glow",
+   "note": "something better"
+  },
+  {
+   "ch": "c5",
+   "t": 636.64,
+   "sfx": "march",
+   "note": "a new path"
+  },
+  {
+   "ch": "c5",
+   "t": 638.0,
+   "sfx": "paper_slide",
+   "note": "New Mexico"
+  },
+  {
+   "ch": "c5",
+   "t": 638.45,
+   "sfx": "ui_click_soft",
+   "note": "New Mexico, 1987"
+  },
+  {
+   "ch": "c5",
+   "t": 640.76,
+   "sfx": "paper_slide",
+   "note": "another ending"
+  },
+  {
+   "ch": "c5",
+   "t": 648.48,
+   "sfx": "ui_pop",
+   "note": "a monster"
+  },
+  {
+   "ch": "c5",
+   "t": 649.81,
+   "sfx": "ui_whoosh_short",
+   "note": "it gets small"
+  },
+  {
+   "ch": "c5",
+   "t": 650.33,
+   "sfx": "ui_pop",
+   "note": "as small as an ant"
+  },
+  {
+   "ch": "c5",
+   "t": 651.49,
+   "sfx": "hiss",
+   "note": "and it is blown away"
+  },
+  {
+   "ch": "c5",
+   "t": 652.98,
+   "sfx": "paper_slide",
+   "note": "eyes closed"
+  },
+  {
+   "ch": "c5",
+   "t": 655.24,
+   "sfx": "glow",
+   "note": "the new ending"
+  },
+  {
+   "ch": "c5",
+   "t": 657.09,
+   "sfx": "ui_click_soft",
+   "note": "a few minutes a day"
+  },
+  {
+   "ch": "c5",
+   "t": 659.49,
+   "sfx": "ui_pop",
+   "note": "children"
+  },
+  {
+   "ch": "c5",
+   "t": 659.63,
+   "sfx": "ui_pop",
+   "note": "children"
+  },
+  {
+   "ch": "c5",
+   "t": 659.77,
+   "sfx": "ui_pop",
+   "note": "children"
+  },
+  {
+   "ch": "c5",
+   "t": 659.91,
+   "sfx": "ui_pop",
+   "note": "children"
+  },
+  {
+   "ch": "c5",
+   "t": 660.05,
+   "sfx": "ui_pop",
+   "note": "children"
+  },
+  {
+   "ch": "c5",
+   "t": 660.19,
+   "sfx": "ui_pop",
+   "note": "children"
+  },
+  {
+   "ch": "c5",
+   "t": 660.52,
+   "sfx": "ui_click_soft",
+   "note": "a small study"
+  },
+  {
+   "ch": "c5",
+   "t": 661.8,
+   "sfx": "ui_click_soft",
+   "note": "fewer nightmares"
+  },
+  {
+   "ch": "c5",
+   "t": 662.08,
+   "sfx": "ui_click_soft",
+   "note": "fewer nightmares"
+  },
+  {
+   "ch": "c5",
+   "t": 662.36,
+   "sfx": "ui_click_soft",
+   "note": "fewer nightmares"
+  },
+  {
+   "ch": "c5",
+   "t": 662.64,
+   "sfx": "ui_click_soft",
+   "note": "fewer nightmares"
+  },
+  {
+   "ch": "c5",
+   "t": 662.81,
+   "sfx": "paper_slide",
+   "note": "nine months later"
+  },
+  {
+   "ch": "c5",
+   "t": 665.28,
+   "sfx": "ui_click_soft",
+   "note": "still true"
+  },
+  {
+   "ch": "c5",
+   "t": 666.83,
+   "sfx": "paper_slide",
+   "note": "the kitchen table"
+  },
+  {
+   "ch": "c5",
+   "t": 670.58,
+   "sfx": "quill",
+   "note": "she draws the shadow"
+  },
+  {
+   "ch": "c5",
+   "t": 673.15,
+   "sfx": "ui_pop",
+   "note": "her toy whale"
+  },
+  {
+   "ch": "c5",
+   "t": 675.44,
+   "sfx": "ui_pop",
+   "note": "what if?"
+  },
+  {
+   "ch": "c5",
+   "t": 676.54,
+   "sfx": "glow",
+   "note": "it is the whale"
+  },
+  {
+   "ch": "c5",
+   "t": 677.92,
+   "sfx": "quill",
+   "note": "the shadow gets a face"
+  },
+  {
+   "ch": "c5",
+   "t": 679.57,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c5",
+   "t": 679.67,
+   "sfx": "paper_rustle",
+   "note": "she hangs it up"
+  },
+  {
+   "ch": "c5",
+   "t": 680.17,
+   "sfx": "ui_pop",
+   "note": "a pin"
+  },
+  {
+   "ch": "c5",
+   "t": 685.18,
+   "sfx": "lamp_click",
+   "note": "the light goes out"
+  },
+  {
+   "ch": "c5",
+   "t": 685.43,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c5",
+   "t": 689.27,
+   "sfx": "ui_pop",
+   "note": "?"
+  },
+  {
+   "ch": "c5",
+   "t": 690.93,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c5",
+   "t": 692.72,
+   "sfx": "paper_slide",
+   "note": "a part of us is listening"
+  },
+  {
+   "ch": "c5",
+   "t": 695.19,
+   "sfx": "paper_slide",
+   "note": "a tiny sound"
+  },
+  {
+   "ch": "c5",
+   "t": 696.1,
+   "sfx": "radio_ping",
+   "note": "a tiny sound"
+  },
+  {
+   "ch": "c5",
+   "t": 698.51,
+   "sfx": "bell",
+   "note": "the ice cream truck"
+  },
+  {
+   "ch": "c5",
+   "t": 700.21,
+   "sfx": "bell",
+   "note": "it comes nearer"
+  },
+  {
+   "ch": "c5",
+   "t": 701.22,
+   "sfx": "ui_pop",
+   "note": "ice cream"
+  },
+  {
+   "ch": "c5",
+   "t": 702.46,
+   "sfx": "paper_slide",
+   "note": "Geneva"
+  },
+  {
+   "ch": "c5",
+   "t": 702.91,
+   "sfx": "ui_click_soft",
+   "note": "Geneva, Switzerland"
+  },
+  {
+   "ch": "c5",
+   "t": 705.99,
+   "sfx": "ui_whoosh_short",
+   "note": "a piano"
+  },
+  {
+   "ch": "c5",
+   "t": 708.04,
+   "sfx": "piano_chord",
+   "note": "one chord on a piano"
+  },
+  {
+   "ch": "c5",
+   "t": 710.28,
+   "sfx": "ui_pop",
+   "note": "36 people"
+  },
+  {
+   "ch": "c5",
+   "t": 710.34,
+   "sfx": "ui_pop",
+   "note": "36 people"
+  },
+  {
+   "ch": "c5",
+   "t": 710.4,
+   "sfx": "ui_pop",
+   "note": "36 people"
+  },
+  {
+   "ch": "c5",
+   "t": 710.46,
+   "sfx": "ui_pop",
+   "note": "36 people"
+  },
+  {
+   "ch": "c5",
+   "t": 710.52,
+   "sfx": "ui_pop",
+   "note": "36 people"
+  },
+  {
+   "ch": "c5",
+   "t": 710.58,
+   "sfx": "ui_pop",
+   "note": "36 people"
+  },
+  {
+   "ch": "c5",
+   "t": 710.58,
+   "sfx": "stamp",
+   "note": "36"
+  },
+  {
+   "ch": "c5",
+   "t": 710.64,
+   "sfx": "ui_pop",
+   "note": "36 people"
+  },
+  {
+   "ch": "c5",
+   "t": 710.7,
+   "sfx": "ui_pop",
+   "note": "36 people"
+  },
+  {
+   "ch": "c5",
+   "t": 710.76,
+   "sfx": "ui_pop",
+   "note": "36 people"
+  },
+  {
+   "ch": "c5",
+   "t": 710.82,
+   "sfx": "ui_pop",
+   "note": "36 people"
+  },
+  {
+   "ch": "c5",
+   "t": 710.88,
+   "sfx": "ui_pop",
+   "note": "36 people"
+  },
+  {
+   "ch": "c5",
+   "t": 710.94,
+   "sfx": "ui_pop",
+   "note": "36 people"
+  },
+  {
+   "ch": "c5",
+   "t": 712.96,
+   "sfx": "ui_whoosh_short",
+   "note": "one half hears it"
+  },
+  {
+   "ch": "c5",
+   "t": 714.12,
+   "sfx": "piano_chord",
+   "note": "the chord"
+  },
+  {
+   "ch": "c5",
+   "t": 718.08,
+   "sfx": "glow",
+   "note": "the new ending"
+  },
+  {
+   "ch": "c5",
+   "t": 719.83,
+   "sfx": "paper_slide",
+   "note": "a headband"
+  },
+  {
+   "ch": "c5",
+   "t": 719.88,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c5",
+   "t": 723.46,
+   "sfx": "pens_calm",
+   "note": "it reads the waves"
+  },
+  {
+   "ch": "c5",
+   "t": 724.72,
+   "sfx": "ui_whoosh_short",
+   "note": "like the drum"
+  },
+  {
+   "ch": "c5",
+   "t": 727.51,
+   "sfx": "ui_click_soft",
+   "note": "now"
+  },
+  {
+   "ch": "c5",
+   "t": 729.52,
+   "sfx": "ui_click_soft",
+   "note": "it plays"
+  },
+  {
+   "ch": "c5",
+   "t": 730.64,
+   "sfx": "piano_chord",
+   "note": "the chord, very softly"
+  },
+  {
+   "ch": "c5",
+   "t": 733.81,
+   "sfx": "paper_slide",
+   "note": "two weeks later"
+  },
+  {
+   "ch": "c5",
+   "t": 734.46,
+   "sfx": "bead",
+   "note": "night after night"
+  },
+  {
+   "ch": "c5",
+   "t": 734.66,
+   "sfx": "bead",
+   "note": "night after night"
+  },
+  {
+   "ch": "c5",
+   "t": 734.86,
+   "sfx": "bead",
+   "note": "night after night"
+  },
+  {
+   "ch": "c5",
+   "t": 735.06,
+   "sfx": "bead",
+   "note": "night after night"
+  },
+  {
+   "ch": "c5",
+   "t": 735.26,
+   "sfx": "bead",
+   "note": "night after night"
+  },
+  {
+   "ch": "c5",
+   "t": 735.46,
+   "sfx": "bead",
+   "note": "night after night"
+  },
+  {
+   "ch": "c5",
+   "t": 735.66,
+   "sfx": "bead",
+   "note": "night after night"
+  },
+  {
+   "ch": "c5",
+   "t": 736.72,
+   "sfx": "stamp",
+   "note": "almost none"
+  },
+  {
+   "ch": "c5",
+   "t": 740.57,
+   "sfx": "ui_click_soft",
+   "note": "about one a week"
+  },
+  {
+   "ch": "c5",
+   "t": 742.85,
+   "sfx": "ui_click_soft",
+   "note": "a small study"
+  },
+  {
+   "ch": "c5",
+   "t": 743.29,
+   "sfx": "ui_whoosh_short",
+   "note": "others try it again"
+  },
+  {
+   "ch": "c5",
+   "t": 747.42,
+   "sfx": "deep_sea",
+   "note": "a gray cloud"
+  },
+  {
+   "ch": "c5",
+   "t": 751.09,
+   "sfx": "ui_pop",
+   "note": "can you call for help?"
+  },
+  {
+   "ch": "c5",
+   "t": 751.49,
+   "sfx": "glow",
+   "note": "a small light"
+  },
+  {
+   "ch": "c5",
+   "t": 752.29,
+   "sfx": "glow",
+   "note": "a small light"
+  },
+  {
+   "ch": "c5",
+   "t": 753.05,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c5",
+   "t": 753.4,
+   "sfx": "ui_click_soft",
+   "note": "arms and legs rest"
+  },
+  {
+   "ch": "c5",
+   "t": 756.12,
+   "sfx": "pens_wild",
+   "note": "the eyes do not"
+  },
+  {
+   "ch": "c5",
+   "t": 758.09,
+   "sfx": "ui_whoosh_short",
+   "note": "the young man"
+  },
+  {
+   "ch": "c5",
+   "t": 759.83,
+   "sfx": "ui_pop",
+   "note": "2"
+  },
+  {
+   "ch": "c5",
+   "t": 763.2,
+   "sfx": "paper_slide",
+   "note": "November 2026"
+  },
+  {
+   "ch": "c5",
+   "t": 763.6,
+   "sfx": "ui_click_soft",
+   "note": "November 2026"
+  },
+  {
+   "ch": "c5",
+   "t": 768.18,
+   "sfx": "deep_sea",
+   "note": "a nightmare"
+  },
+  {
+   "ch": "c5",
+   "t": 770.29,
+   "sfx": "glow",
+   "note": "suddenly she knows"
+  },
+  {
+   "ch": "c5",
+   "t": 771.71,
+   "sfx": "ui_click_soft",
+   "note": "it is a dream"
+  },
+  {
+   "ch": "c5",
+   "t": 775.19,
+   "sfx": "ui_whoosh_short",
+   "note": "left"
+  },
+  {
+   "ch": "c5",
+   "t": 775.19,
+   "sfx": "quill",
+   "note": "the pen"
+  },
+  {
+   "ch": "c5",
+   "t": 775.85,
+   "sfx": "ui_whoosh_short",
+   "note": "right"
+  },
+  {
+   "ch": "c5",
+   "t": 775.85,
+   "sfx": "quill",
+   "note": "the pen"
+  },
+  {
+   "ch": "c5",
+   "t": 776.41,
+   "sfx": "ui_whoosh_short",
+   "note": "left"
+  },
+  {
+   "ch": "c5",
+   "t": 776.41,
+   "sfx": "quill",
+   "note": "the pen"
+  },
+  {
+   "ch": "c5",
+   "t": 776.82,
+   "sfx": "ui_whoosh_short",
+   "note": "right"
+  },
+  {
+   "ch": "c5",
+   "t": 776.82,
+   "sfx": "quill",
+   "note": "the pen"
+  },
+  {
+   "ch": "c5",
+   "t": 779.26,
+   "sfx": "ui_click_soft",
+   "note": "I know that I am dreaming"
+  },
+  {
+   "ch": "c5",
+   "t": 782.23,
+   "sfx": "ui_click_soft",
+   "note": "they wake people up"
+  },
+  {
+   "ch": "c5",
+   "t": 782.53,
+   "sfx": "ui_click_soft",
+   "note": "they wake people up"
+  },
+  {
+   "ch": "c5",
+   "t": 784.52,
+   "sfx": "ui_whoosh_short",
+   "note": "so now"
+  },
+  {
+   "ch": "c5",
+   "t": 786.33,
+   "sfx": "ui_whoosh_short",
+   "note": "the signal"
+  },
+  {
+   "ch": "c5",
+   "t": 786.53,
+   "sfx": "radio_ping",
+   "note": "a call for help"
+  },
+  {
+   "ch": "c5",
+   "t": 786.68,
+   "sfx": "ui_whoosh_short",
+   "note": "the signal"
+  },
+  {
+   "ch": "c5",
+   "t": 786.73,
+   "sfx": "boot",
+   "note": "somebody runs to wake her"
+  },
+  {
+   "ch": "c5",
+   "t": 786.97,
+   "sfx": "boot",
+   "note": "somebody runs to wake her"
+  },
+  {
+   "ch": "c5",
+   "t": 787.03,
+   "sfx": "ui_whoosh_short",
+   "note": "the signal"
+  },
+  {
+   "ch": "c5",
+   "t": 787.21,
+   "sfx": "boot",
+   "note": "somebody runs to wake her"
+  },
+  {
+   "ch": "c5",
+   "t": 787.38,
+   "sfx": "ui_whoosh_short",
+   "note": "the signal"
+  },
+  {
+   "ch": "c5",
+   "t": 787.75,
+   "sfx": "clock_tick",
+   "note": "thirty-four seconds"
+  },
+  {
+   "ch": "c5",
+   "t": 787.75,
+   "sfx": "stamp",
+   "note": "34 seconds"
+  },
+  {
+   "ch": "c5",
+   "t": 789.68,
+   "sfx": "lamp_click",
+   "note": "awake"
+  },
+  {
+   "ch": "c5",
+   "t": 791.18,
+   "sfx": "ui_pop",
+   "note": "Oh my!"
+  },
+  {
+   "ch": "c5",
+   "t": 795.35,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c5",
+   "t": 797.28,
+   "sfx": "paper_slide",
+   "note": "nobody before"
+  },
+  {
+   "ch": "c5",
+   "t": 799.57,
+   "sfx": "ui_click_soft",
+   "note": "nobody before"
+  },
+  {
+   "ch": "c5",
+   "t": 801.86,
+   "sfx": "ui_click_soft",
+   "note": "others still have to check"
+  },
+  {
+   "ch": "c5",
+   "t": 804.08,
+   "sfx": "scroll",
+   "note": "the old book"
+  },
+  {
+   "ch": "c5",
+   "t": 805.9,
+   "sfx": "ui_pop",
+   "note": "a window"
+  },
+  {
+   "ch": "c5",
+   "t": 808.63,
+   "sfx": "ui_whoosh_short",
+   "note": "now"
+  },
+  {
+   "ch": "c5",
+   "t": 809.97,
+   "sfx": "glow",
+   "note": "somebody hears"
+  },
+  {
+   "ch": "c5",
+   "t": 812.75,
+   "sfx": "paper_slide",
+   "note": "practice"
+  },
+  {
+   "ch": "c5",
+   "t": 816.66,
+   "sfx": "bead",
+   "note": "practice"
+  },
+  {
+   "ch": "c5",
+   "t": 816.75,
+   "sfx": "bead",
+   "note": "practice"
+  },
+  {
+   "ch": "c5",
+   "t": 816.84,
+   "sfx": "bead",
+   "note": "practice"
+  },
+  {
+   "ch": "c5",
+   "t": 816.93,
+   "sfx": "bead",
+   "note": "practice"
+  },
+  {
+   "ch": "c5",
+   "t": 817.02,
+   "sfx": "bead",
+   "note": "practice"
+  },
+  {
+   "ch": "c5",
+   "t": 817.11,
+   "sfx": "bead",
+   "note": "practice"
+  },
+  {
+   "ch": "c5",
+   "t": 823.54,
+   "sfx": "boot",
+   "note": "her parents come to her"
+  },
+  {
+   "ch": "c5",
+   "t": 823.96,
+   "sfx": "boot",
+   "note": "her parents come to her"
+  },
+  {
+   "ch": "c5",
+   "t": 824.38,
+   "sfx": "boot",
+   "note": "her parents come to her"
+  },
+  {
+   "ch": "c5",
+   "t": 824.8,
+   "sfx": "boot",
+   "note": "her parents come to her"
+  },
+  {
+   "ch": "c5",
+   "t": 826.28,
+   "sfx": "ui_whoosh_short",
+   "note": "a doctor"
+  },
+  {
+   "ch": "c5",
+   "t": 828.26,
+   "sfx": "ui_click_soft",
+   "note": "you do not have to do it alone"
+  },
+  {
+   "ch": "c5",
+   "t": 829.98,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c5",
+   "t": 830.38,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c5",
+   "t": 833.3,
+   "sfx": "deep_sea",
+   "note": "the shadow comes again"
+  },
+  {
+   "ch": "c5",
+   "t": 839.54,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "she looks up"
+  },
+  {
+   "ch": "c5",
+   "t": 841.3,
+   "sfx": "glow",
+   "note": "it is her whale"
+  },
+  {
+   "ch": "c5",
+   "t": 841.55,
+   "sfx": "whale_call",
+   "note": "the whale"
+  },
+  {
+   "ch": "c5",
+   "t": 843.0,
+   "sfx": "ui_whoosh",
+   "note": "she climbs onto its back"
+  },
+  {
+   "ch": "c5",
+   "t": 844.02,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "they glide over the town"
+  },
+  {
+   "ch": "c6",
+   "t": 846.633,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c6",
+   "t": 848.29,
+   "sfx": "ui_whoosh",
+   "note": "the sun comes in"
+  },
+  {
+   "ch": "c6",
+   "t": 850.09,
+   "sfx": "ui_click_soft",
+   "note": "her clock is set"
+  },
+  {
+   "ch": "c6",
+   "t": 850.99,
+   "sfx": "clock_tick",
+   "note": "it ticks"
+  },
+  {
+   "ch": "c6",
+   "t": 852.3,
+   "sfx": "paper_slide",
+   "note": "the old book"
+  },
+  {
+   "ch": "c6",
+   "t": 853.4,
+   "sfx": "ui_pop",
+   "note": "bread and herbs"
+  },
+  {
+   "ch": "c6",
+   "t": 855.64,
+   "sfx": "ui_whoosh_short",
+   "note": "out of bed"
+  },
+  {
+   "ch": "c6",
+   "t": 856.14,
+   "sfx": "boot",
+   "note": "bare feet"
+  },
+  {
+   "ch": "c6",
+   "t": 856.52,
+   "sfx": "boot",
+   "note": "bare feet"
+  },
+  {
+   "ch": "c6",
+   "t": 856.9,
+   "sfx": "boot",
+   "note": "bare feet"
+  },
+  {
+   "ch": "c6",
+   "t": 857.22,
+   "sfx": "ui_pop",
+   "note": "her whale"
+  },
+  {
+   "ch": "c6",
+   "t": 858.19,
+   "sfx": "paper_slide",
+   "note": "one open question"
+  },
+  {
+   "ch": "c6",
+   "t": 861.47,
+   "sfx": "ui_pop",
+   "note": "why do we have to sleep?"
+  },
+  {
+   "ch": "c6",
+   "t": 863.93,
+   "sfx": "ui_click_soft",
+   "note": "a mark on the door frame"
+  },
+  {
+   "ch": "c6",
+   "t": 864.35,
+   "sfx": "ui_click_soft",
+   "note": "a mark on the door frame"
+  },
+  {
+   "ch": "c6",
+   "t": 864.77,
+   "sfx": "ui_click_soft",
+   "note": "a mark on the door frame"
+  },
+  {
+   "ch": "c6",
+   "t": 865.19,
+   "sfx": "ui_click_soft",
+   "note": "a mark on the door frame"
+  },
+  {
+   "ch": "c6",
+   "t": 865.91,
+   "sfx": "glow",
+   "note": "it helps the brain"
+  },
+  {
+   "ch": "c6",
+   "t": 867.16,
+   "sfx": "paper_slide",
+   "note": "at the table"
+  },
+  {
+   "ch": "c6",
+   "t": 867.37,
+   "sfx": "paper_slide",
+   "note": "another card"
+  },
+  {
+   "ch": "c6",
+   "t": 867.53,
+   "sfx": "paper_slide",
+   "note": "another card"
+  },
+  {
+   "ch": "c6",
+   "t": 867.69,
+   "sfx": "paper_slide",
+   "note": "another card"
+  },
+  {
+   "ch": "c6",
+   "t": 867.85,
+   "sfx": "paper_slide",
+   "note": "another card"
+  },
+  {
+   "ch": "c6",
+   "t": 868.01,
+   "sfx": "paper_slide",
+   "note": "another card"
+  },
+  {
+   "ch": "c6",
+   "t": 868.17,
+   "sfx": "paper_slide",
+   "note": "another card"
+  },
+  {
+   "ch": "c6",
+   "t": 871.43,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "to Mars"
+  },
+  {
+   "ch": "c6",
+   "t": 871.58,
+   "sfx": "storm",
+   "note": "thin wind"
+  },
+  {
+   "ch": "c6",
+   "t": 872.18,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c6",
+   "t": 876.55,
+   "sfx": "ui_whoosh_short",
+   "note": "two clocks"
+  },
+  {
+   "ch": "c6",
+   "t": 877.0,
+   "sfx": "clock_tick",
+   "note": "Earth and Mars"
+  },
+  {
+   "ch": "c6",
+   "t": 877.72,
+   "sfx": "stamp",
+   "note": "40 minutes longer"
+  },
+  {
+   "ch": "c6",
+   "t": 879.98,
+   "sfx": "crane_motor",
+   "note": "the robot car"
+  },
+  {
+   "ch": "c6",
+   "t": 881.96,
+   "sfx": "engine_pass",
+   "note": "it rolls on"
+  },
+  {
+   "ch": "c6",
+   "t": 884.18,
+   "sfx": "paper_slide",
+   "note": "California"
+  },
+  {
+   "ch": "c6",
+   "t": 884.63,
+   "sfx": "ui_click_soft",
+   "note": "California, 2012"
+  },
+  {
+   "ch": "c6",
+   "t": 884.73,
+   "sfx": "ui_typing",
+   "note": "he works on"
+  },
+  {
+   "ch": "c6",
+   "t": 885.53,
+   "sfx": "ui_whoosh",
+   "note": "dark and light"
+  },
+  {
+   "ch": "c6",
+   "t": 887.63,
+   "sfx": "ui_whoosh",
+   "note": "dark and light"
+  },
+  {
+   "ch": "c6",
+   "t": 889.23,
+   "sfx": "ui_click_soft",
+   "note": "Mars time"
+  },
+  {
+   "ch": "c6",
+   "t": 889.73,
+   "sfx": "ui_whoosh",
+   "note": "dark and light"
+  },
+  {
+   "ch": "c6",
+   "t": 891.1,
+   "sfx": "paper_slide",
+   "note": "his family"
+  },
+  {
+   "ch": "c6",
+   "t": 893.36,
+   "sfx": "ui_pop",
+   "note": "on Mars time"
+  },
+  {
+   "ch": "c6",
+   "t": 896.31,
+   "sfx": "clock_tick",
+   "note": "three in the afternoon"
+  },
+  {
+   "ch": "c6",
+   "t": 896.43,
+   "sfx": "mug",
+   "note": "breakfast"
+  },
+  {
+   "ch": "c6",
+   "t": 896.78,
+   "sfx": "glass_clink",
+   "note": "spoons"
+  },
+  {
+   "ch": "c6",
+   "t": 898.84,
+   "sfx": "rumble",
+   "note": "the ball rolls"
+  },
+  {
+   "ch": "c6",
+   "t": 900.41,
+   "sfx": "bowling",
+   "note": "the pins fall"
+  },
+  {
+   "ch": "c6",
+   "t": 900.59,
+   "sfx": "ui_click_soft",
+   "note": "4 in the morning"
+  },
+  {
+   "ch": "c6",
+   "t": 901.03,
+   "sfx": "crowd_cheer",
+   "note": "all five are happy"
+  },
+  {
+   "ch": "c6",
+   "t": 902.02,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c6",
+   "t": 902.22,
+   "sfx": "glass_clink",
+   "note": "a spoon"
+  },
+  {
+   "ch": "c6",
+   "t": 905.55,
+   "sfx": "paper_slide",
+   "note": "his sister"
+  },
+  {
+   "ch": "c6",
+   "t": 908.79,
+   "sfx": "ui_pop",
+   "note": "her clock"
+  },
+  {
+   "ch": "c6",
+   "t": 909.19,
+   "sfx": "clock_tick",
+   "note": "it does not want to follow"
+  },
+  {
+   "ch": "c6",
+   "t": 911.28,
+   "sfx": "ui_whoosh_short",
+   "note": "just like Kleitman"
+  },
+  {
+   "ch": "c6",
+   "t": 911.93,
+   "sfx": "ui_pop",
+   "note": "the same clock"
+  },
+  {
+   "ch": "c6",
+   "t": 914.43,
+   "sfx": "crickets",
+   "note": "a warm night"
+  },
+  {
+   "ch": "c6",
+   "t": 914.48,
+   "sfx": "paper_slide",
+   "note": "her drawings"
+  },
+  {
+   "ch": "c6",
+   "t": 914.66,
+   "sfx": "paper_slide",
+   "note": "her drawings"
+  },
+  {
+   "ch": "c6",
+   "t": 914.81,
+   "sfx": "ui_pop",
+   "note": "maybe one day"
+  },
+  {
+   "ch": "c6",
+   "t": 914.84,
+   "sfx": "paper_slide",
+   "note": "her drawings"
+  },
+  {
+   "ch": "c6",
+   "t": 915.02,
+   "sfx": "paper_slide",
+   "note": "her drawings"
+  },
+  {
+   "ch": "c6",
+   "t": 918.94,
+   "sfx": "paper_rustle",
+   "note": "she takes one"
+  },
+  {
+   "ch": "c6",
+   "t": 919.29,
+   "sfx": "glow",
+   "note": "the golden ring"
+  },
+  {
+   "ch": "c6",
+   "t": 921.56,
+   "sfx": "lamp_click",
+   "note": "the light goes out"
+  },
+  {
+   "ch": "c6",
+   "t": 922.61,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "Mars, some night in the future"
+  },
+  {
+   "ch": "c6",
+   "t": 922.76,
+   "sfx": "storm",
+   "note": "thin wind"
+  },
+  {
+   "ch": "c6",
+   "t": 926.56,
+   "sfx": "sleep_breath",
+   "note": "the breath of a sleeper"
+  },
+  {
+   "ch": "c6",
+   "t": 929.58,
+   "sfx": "pens_wild",
+   "note": "the eyes begin to move"
+  },
+  {
+   "ch": "c6",
+   "t": 931.63,
+   "sfx": "deep_sea",
+   "note": "a glow over the hills"
+  },
+  {
+   "ch": "c6",
+   "t": 934.92,
+   "sfx": "whale_call",
+   "note": "a whale"
+  },
+  {
+   "ch": "c6",
+   "t": 936.14,
+   "sfx": "glow",
+   "note": "the golden ring"
+  },
+  {
+   "ch": "c6",
+   "t": 938.35,
+   "sfx": "waves",
+   "note": "our own sea"
+  },
+  {
+   "ch": "c6",
+   "t": 939.12,
+   "sfx": "ui_whoosh",
+   "note": "the logo opens"
+  },
+  {
+   "ch": "c6",
+   "t": 939.17,
+   "sfx": "glow",
+   "note": "the logo"
+  },
+  {
+   "ch": "c6",
+   "t": 940.26,
+   "sfx": "ui_click_soft",
+   "note": "Interesting"
+  },
+  {
+   "ch": "c6",
+   "t": 942.62,
+   "sfx": "ui_click_soft",
+   "note": "new stories twice a week"
+  },
+  {
+   "ch": "c6",
+   "t": 944.1,
+   "sfx": "ui_pop",
+   "note": "the button"
+  },
+  {
+   "ch": "c6",
+   "t": 944.88,
+   "sfx": "ui_click_soft",
+   "note": "Subscribe"
+  },
+  {
+   "ch": "c6",
+   "t": 947.1,
+   "sfx": "whale_call",
+   "note": "far away"
+  },
+  {
+   "ch": "turn",
+   "t": 102.59,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 231.36,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 349.2,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 451.48,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 609.84,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 846.33,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  }
+ ]
+}

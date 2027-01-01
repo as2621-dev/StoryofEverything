@@ -1,0 +1,4 @@
+// p1: and he is still asleep. Two quiet seconds: only the blanket moves
+const sc = COLD.open(PART, {}), G0 = sc.world(-1, B + 1), cm = S("g", null, G0), R = SLP.lab(sc, cm, { pic: "s/lab-man", x: 330, w: 1260 }), z = [0, 1, 2].map((i) => V4.txt(G0, "z", { size: [44, 60, 80][i], fill: "#CFE0EA", italic: true })); R.sp.setAttribute("transform", "translate(1760,820)");
+sc.on((t) => { cm.setAttribute("transform", "translate(620,760) scale(" + mix(1.0, 1.1, seg(t, A, B)).toFixed(4) + ") translate(-620,-760)"); R.paint(t, { night: 0.86, breathe: 1.25 }); const h = R.p(0.13, 0.4); z.forEach((e, i) => { const u = (((t - A) * 0.34 - i * 0.26) % 1 + 1) % 1; e.at(h[0] + 60 + 120 * u + 14 * Math.sin(u * 7), h[1] - 70 - 260 * u, { o: t > A + 0.5 + i * 0.7 ? Math.min(1, u * 5) * (1 - u) : 0 }); }); });
+sc.done();

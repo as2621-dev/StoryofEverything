@@ -1,0 +1,9 @@
+// p2: how did we get from bread on your face to talking with somebody inside a dream?
+const sc = COLD.open(PART, {}), G0 = sc.world(-1, B + 1), H1 = GPS.half(G0, 0, 958, "left"), H2 = GPS.half(G0, 962, 1920, "right"), a = H1.in, b = H2.in; SLP.egypt(a); const lp = SLP.oillamp(a).at(110, 960), m = V4.pic(a, "s/breadman", { h: 760, ay: 1, shadow: true }), g1 = SLP.halo(a, "#FFC778", 620);
+SLP.box(b, 900, -20, 1100, 1120, "#5C7488"); SLP.box(b, 900, 930, 1100, 200, "#3C505E"); const bed = SLP.sleeper(b, "s/lab-man", 1010, { ax: 0, ay: 1, base: 0.6 }).at(985, 985), dk = SLP.dark(b, "#6B83AA"), bb = SLP.bubble(b, 620, 330, { back: "#8FD0D8", n: 13 }), I = bb.in; for (let x = -7; x < 14; x++) { S("rect", { x: x * 44, y: 96, width: 42, height: 90, fill: x % 2 ? "#7A5CA0" : "#6A4E90" }, I); } [[1, 0], [2, 0], [2, 1]].forEach((q) => S("rect", { x: q[0] * 44 + 40, y: 52 - q[1] * 44, width: 42, height: 42, fill: "#E0A33B" }, I)); const gm = [V4.pic(I, "s/gamer-1", { h: 150, ay: 1 }), V4.pic(I, "s/gamer-2", { h: 150, ay: 1 })], sm = V4.txt(I, "8 − 6", { size: 92, fill: "#FFFFFF", halo: "#3A6B7E", hw: 12 });
+const tg = V4.tag(G0, "more than 3,000 years", { size: 58 }), arw = SLP.line(G0, "M0,0", C.red, 12);
+sc.on((t) => {
+  const p = W(2, "bread"), q = W(2, "to talking"), s = Math.sin(t * 7), f = Math.floor(t * 4) % 2; lp.paint(t); m.at(500 + 4 * s, 1085, { r: 1.2 * s }); g1.at(250, 520, 0.42); H2.at(mix(980, 0, seg(t, q - 0.45, q + 0.15, E.out3)), 0); bed.breathe(t); dk(0.5); bb.paint(1500, 390, seg(t, q + 0.05, q + 0.75), [1130, 700], t); gm.forEach((e, i) => e.at(-110, 98, { o: i === f ? 1 : 0 })); sm.at(110, -40 + 5 * Math.sin(t * 1.7), { o: 1 });
+  const u = seg(t, q + 0.5, q + 1.3), l = land(t, q + 0.45, 0.45); tg.at(960, 210, { s: l.s, o: l.o }); arw.setAttribute("d", u > 0.02 ? "M640,300 H" + f2(mix(640, 1280, u)) + " m-30,-24 l30,24 l-30,24" : "M-99,-99");
+});
+sc.done();

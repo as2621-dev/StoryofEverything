@@ -1,0 +1,14 @@
+[
+ {
+  "name": "gamer-2",
+  "refs": [
+   "raw/k/gamer-1.png",
+   "ref/walk-2.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view, walking to the RIGHT: the legs and the feet exactly as in the second reference picture, close together, one leg straight under the body, the other knee bent beside it with the foot lifted a little. The same young man, both hands empty. No lantern."
+ }
+]

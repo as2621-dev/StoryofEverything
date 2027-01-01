@@ -1,0 +1,84 @@
+{
+ "chapters": [
+  {
+   "id": "c0",
+   "title": "The bread and the voice",
+   "sections": [
+    "0a",
+    "0b"
+   ]
+  },
+  {
+   "id": "c1",
+   "title": "The temple",
+   "sections": [
+    "1a",
+    "1b"
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "The drum",
+   "sections": [
+    "2a",
+    "2b"
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "The cave",
+   "sections": [
+    "3a",
+    "3b"
+   ]
+  },
+  {
+   "id": "c4",
+   "title": "The tomato fight",
+   "sections": [
+    "4a",
+    "4b"
+   ]
+  },
+  {
+   "id": "c5",
+   "title": "The new ending",
+   "sections": [
+    "5a",
+    "5b",
+    "5c",
+    "5d"
+   ]
+  },
+  {
+   "id": "c6",
+   "title": "What comes next",
+   "sections": [
+    "6a",
+    "6b",
+    "6c",
+    "6d"
+   ]
+  }
+ ],
+ "tabs": {
+  "0a": -1,
+  "0b": -1,
+  "1a": 0,
+  "1b": 0,
+  "2a": 1,
+  "2b": 1,
+  "3a": 2,
+  "3b": 2,
+  "4a": 3,
+  "4b": 3,
+  "5a": 4,
+  "5b": 4,
+  "5c": 4,
+  "5d": 4,
+  "6a": -1,
+  "6b": -1,
+  "6c": -1,
+  "6d": -1
+ }
+}

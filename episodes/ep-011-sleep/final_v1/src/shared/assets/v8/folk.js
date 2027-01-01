@@ -1,0 +1,36 @@
+/* ep-007 clip 4 (owner's note, 30 December 2026: "the heads look cut on"): people whose head, coat, arms and load are ONE drawing; only the legs move. window.FOLK, after v8/puppet.js and v10/sizes.js. Pure functions of time and distance.
+ *   FOLK.carrier(parent, h, "blue"|"brown")  .walk(x, y, way, {a})                         a man with a block of ice in his tongs; h: cap to sole
+ *   FOLK.tudor(parent, h)                    .walk(x, y, way, {a, face, dir})              face 0: hands behind his back, 1: hand above his eyes, 2: both arms up; dir between 1 and -1 = he turns round like a paper figure
+ *   FOLK.worker(parent, h, kind)           .walk(x, y, way, {a, nod, dip, stand})       the men on the ice, v11: "driver" (behind the cutter), "pole" (hook pole), "bar" (chisel bar), "axe" and "saw" (on the shoulder), "cut" (saws); dip: px lower, his knees bend; stand: [near, far] foot, parts of h
+ *   any figure: .pt([x, y], n)  a point of its drawing n (parts of the picture) after walk(), in the group it lies in (dir 1)
+ *   FOLK.lady(parent, h)                     .walk(x, y, way, {a})                         the scientist who pushes the sensor; its handles are drawn by the scene, from .pt([0.768, 0.844]) and .pt([0.977, 0.795])
+ *   FOLK.boy(parent, h)                      .walk(x, y, way, {a, face, sit})              face 0: spoon in the bowl, 1: spoon at his mouth, 2: both hands reach out, 3: he carries a lump of ice; dir -1: to the left; sit 0..1: from standing to sitting on a bench behind him; .seat = height of the seat, .thigh = how far back he sits */
+(function () {
+  "use strict";
+  var S = V4.S, f2 = V4.f2, mix = V4.mix, clamp = V4.clamp, op = V4.op, TAU = Math.PI * 2, Z = window.V4_SIZES;
+  function legged(parent, h, q) {
+    var k = h / (q.top + q.leg), g = S("g", null, parent), sh = S("ellipse", { rx: f2(h * q.sh), ry: f2(h * 0.02), cx: f2(h * (q.shx || 0)), fill: "#22303A", opacity: 0.17 }, g), px = function (n, a, b) { var z = Z[n]; return Math.hypot((b[0] - a[0]) * z[1], (b[1] - a[1]) * z[2]); };
+    var kl = q.leg / 0.985 / (px(q.l1, q.a1, q.b1) + (1 - q.a2[1]) * Z[q.l2][2]) * k;
+    var pieces = function (p, L) { return (L || []).map(function (b) { return PUP.piece(p, b[0], b[1], [b[1][0], 0], k * (b[2] || 1)); }); };
+    var bi = pieces(S("g", null, g), q.back), far = PUP.leg3(g, q, "-d", kl), near = PUP.leg3(g, q, "", kl), bd = S("g", null, g), im = pieces(bd, q.body); if (q.legsFront) g.insertBefore(bd, near.up.g); // back: what lies behind the legs (the lining of an open coat)
+    var hipY = -q.leg * k, L = near.L, G = PUP.gait(L, near.heel, near.toe, h, L * q.step), stride = G.stride, foot = G.foot, hip = G.hip, sole = G.sole;
+    return { g: g, h: h, stride: stride, hipY: hipY, thigh: near.up.L, shin: near.lo.h * (1 - q.a2[1]), walk: function (x, y, way, p) {
+      p = p || {}; var a = p.a == null ? 1 : p.a, ph = way / stride, s = p.sit || 0, F = [foot(ph), foot(ph + 0.5)], stand = (p.stand || [0.02, -0.03]).map(function (v) { return v * h; }), hs = q.tall ? -sole - Math.sqrt(Math.pow(0.998 * L, 2) - Math.pow(Math.max(Math.abs(stand[0]), Math.abs(stand[1])), 2)) : hipY + h * 0.004;
+      var fw = near.up.L * 0.94, H = [mix((q.fwd || 0) * h, -fw, s), mix(mix(hs, hip(ph), a) + (p.dip || 0), -near.lo.h * (1 - q.a2[1]) * 0.99, s)];
+      g.setAttribute("transform", "translate(" + f2(x) + "," + f2(y) + ")" + (p.dir != null && p.dir !== 1 ? " scale(" + (Math.abs(p.dir) < 0.62 ? (p.dir < 0 ? -0.62 : 0.62) : p.dir) + ",1)" : "")); if (p.o != null) op(g, p.o);
+      [near, far].forEach(function (l, i) { l.set(H, [mix(stand[i], F[i][0], a) + (i ? s * h * 0.09 : 0), mix(-sole, F[i][1], a), F[i][2] * a]); });
+      var r = (q.lean || 0) + 0.7 * Math.sin(2 * TAU * ph + 0.5) * a + 9 * Math.sin(Math.PI * s) + (p.nod || 0); [im, bi].forEach(function (L) { L.forEach(function (b, i) { b.at(H[0], H[1], r); op(b.g, (p.face || 0) === i ? 1 : 0); }); }); this.at = [x + H[0], y + H[1]]; return this; }, pt: function (v, n) { var a = im[n || 0].pt(v); return [this.at[0] + a[0], this.at[1] + a[1]]; } };
+  }
+  // where a boot ends and the leg begins
+  var BOOT = { r: 0.215, shin: [[1.2, 0.7], [0.62, 0.8], [0.5, 0.82], [0.5, 0.885], [-0.2, 0.885]], shoe: [[-0.2, 0.79], [0.48, 0.79], [0.5, 0.765], [1.2, 0.6]] };
+  var man = function (l, b) { return { body: [b], top: 478, leg: 372, l1: l + "-leg1", l2: l + "-leg2", a1: [0.5, 0.16], b1: [0.5, 0.88], a2: [0.36, 0.16], b2: [0.27, 0.86], heel: [0.07, 0.985], toe: [0.93, 0.99], an: BOOT, step: 0.66, sh: 0.24, shx: 0.09, lean: -1.5 }; };
+  var TUD = [[0.5517, 0.7027], [0.3776, 0.6993], [0.513, 0.7224], [-0.1084, 0.1949], [-0.1529, 0.1929], [-0.1818, 0.197]]; // where his hips are in each picture (art/cut11.py)
+  var CREW = { driver: ["a", "man-driver", [0.339, 0.7296], 1, 478, 425], driver2: ["b", "man-driver-2", [0.339, 0.7296], 1, 478, 425], pole: ["b", "man-pole", [0.3254, 0.7325], 1, 478, 425], bar: ["b", "man-bar", [0.3345, 0.5766], 655 / 559, 478, 425], axe: ["a", "iceman-axe-b", [0.5057, 0.905], 1, 600, 440], saw: ["b", "iceman-saw-b", [0.4512, 0.8929], 1, 600, 440], cut: ["b", "iceman-cut-b", [0.2611, 0.9185], 1, 575, 445] };
+  window.FOLK = { legged: legged, worker: function (p, h, who) { var c = CREW[who], m = man(c[0], [c[1], c[2], c[3] || 1]); m.tall = 0.998; m.lean = 0; if (c[4]) { m.top = c[4]; m.leg = c[5]; } return legged(p, h, m); },
+    carrier: function (p, h, c) { return legged(p, h, c === "blue" ? man("b", ["man-blue", [0.283, 0.736]]) : man("a", ["man-brown", [0.274, 0.738]])); },
+    // Tudor (the owner, 30 December 2026: "look at his hands, he should be walking normally"). face 0: his hands behind his back, 1: he looks into the distance, 2: he cheers
+    tudor: function (p, h) { var b = [["tudor-walk", TUD[0]], ["tudor-look", TUD[1]], ["tudor-cheer", TUD[2]]], n = [["tudor-walk-in", TUD[3]], ["tudor-look-in", TUD[4]], ["tudor-cheer-in", TUD[5]]]; return legged(p, h, { body: b, back: n, top: 420, leg: 425, l1: "u-leg1", l2: "u-leg2", a1: [0.49, 0.176], b1: [0.44, 0.85], a2: [0.29, 0.135], b2: [0.26, 0.86], heel: [0.05, 0.985], toe: [0.95, 0.985], an: BOOT, step: 0.6, sh: 0.2, shx: 0.04, tall: 0.998 }); },
+    // the scientist who pushes the sensor (chapter 4)
+    lady: function (p, h) { var q = legged(p, h, { body: [["lady", [0.2966, 0.9091]]], top: 590, leg: 441, l1: "lady-leg1", l2: "lady-leg2", a1: [0.4111, 0.1417], b1: [0.7278, 0.7976], a2: [0.2367, 0.1476], b2: [0.4203, 0.7681], heel: [0.285, 0.985], toe: [0.98, 0.9127], an: { r: 0.22, shin: [[1.2, 0.68], [0.9, 0.7], [0.9, 0.8], [-0.2, 0.8]], shoe: [[-0.2, 0.785], [1.2, 0.72]], under: true }, step: 0.64, sh: 0.2, shx: 0.05, legsFront: false, tall: 0.998 }); return q; },
+    boy: function (p, h) { return legged(p, h, { body: [["boy-a", [0.324, 0.893], 460 / 642], ["boy-b", [0.324, 0.893]], ["boy-reach", [0.297, 0.893], 460 / 642], ["boy-lump", [0.31, 0.893], 460 / 642]], top: 409, leg: 335, l1: "boy-leg1", l2: "boy-leg2", a1: [0.5, 0.16], b1: [0.5, 0.86], a2: [0.335, 0.128], b2: [0.32, 0.885], heel: [0.1, 0.985], toe: [0.965, 0.985], an: { r: 0.17, shin: [[1.2, 0.75], [0.5, 0.77], [0.5, 0.87], [-0.2, 0.87]], shoe: [[-0.2, 0.79], [0.13, 0.79], [0.35, 0.84], [0.35, 0.785], [0.5, 0.745], [1.2, 0.68]] }, step: 0.68, sh: 0.17 }); } };
+})();

@@ -1,0 +1,14 @@
+[
+ {
+  "name": "th-whale2",
+  "refs": [
+   "raw/whale.png",
+   "ref/th-pigeon.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 40,
+  "n": 3,
+  "prompt": "The same whale as in the first reference picture, with exactly the same shape, the same pose, the same fins, the same tail and the same view, but now very large in the RIGHT half of a wide picture and made in the rich layered-paper craft of the second reference picture: fine paper grain, soft shadows between the paper layers, warm rim light on the edges. The whale swims through a deep navy-blue night sky with a few tiny stars, high above the small dark roofs of a sleeping town with little warm yellow windows along the bottom edge. A small happy nine-year-old girl with dark-brown shoulder-long hair and dull-red pajamas sits on the whale's back and holds on. A soft light-blue glow around the whale. The LEFT half is only calm, dark, empty night sky. One whale with one head and one tail. No text, no letters, no bird, no satellites."
+ }
+]

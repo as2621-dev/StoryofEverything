@@ -1,0 +1,4 @@
+// p0: other dreams were bad, and that word was written in red
+const sc = COLD.open(PART, {}), G0 = sc.world(-1, B + 1), cm = S("g", null, G0); SLP.box(cm, -200, -200, 2320, 1500, "#6E4A30"); [90, 330, 570, 810, 1050].forEach((y) => SLP.box(cm, -200, y, 2320, 5, "#5B3C26")); const pp = SLP.papyrus(cm, 1560, 760, { rows: 5, cols: 15, red: 0.42, seed: "book2" }), gl = SLP.halo(cm, "#FFDDA0", 1100), bad = V4.tag(G0, "bad", { size: 72, color: C.red });
+sc.on((t) => { const r = W(0, "written in red"); cm.setAttribute("transform", "translate(960,540) scale(" + mix(1.0, 1.1, seg(t, A, B)).toFixed(4) + ") translate(" + f2(-960 + mix(30, -30, seg(t, A, B))) + ",-540)"); pp.at(960, 560, { r: -1.6 }); pp.signs(mix(0.25, 1, seg(t, A - 0.2, r - 0.2, (x) => x)), seg(t, r - 0.25, r + 0.95, (x) => x)); gl.at(700, 380, 0.5 + 0.02 * Math.sin(t * 7)); const l = land(t, W(0, "were bad"), 0.4); bad.at(400, 180, { s: l.s, o: l.o, r: -4 }); });
+sc.done();

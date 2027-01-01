@@ -1,0 +1,12 @@
+// p1: he answers with his eyes: left and right, one; left and right again, two
+const sc = COLD.open(PART, {}), G0 = sc.world(-1, B + 1); SLP.box(G0, -20, -20, 1960, 1120, "#24384F"); const gl = SLP.halo(G0, "#5C86A6", 900), EY = SLP.eyes(G0, "young", 1760).at(960, 384), q = V4.txt(G0, "8 − 6 =", { size: 170, fill: C.cream }), two = V4.txt(G0, "2", { size: 190, fill: "#F2BE4A" }), ok = SLP.line(G0, "M0,0", "#7FC08A", 20);
+const n = [1, 2].map((v) => { const g = S("g", null, G0), a = S("path", { d: SLP.rr(-95, -105, 190, 210, 12), fill: SLP.paper(G0, "#33506B"), filter: SLP.lift(G0) }, g), b = S("path", { d: SLP.rr(-95, -105, 190, 210, 12), fill: SLP.paper(G0, "#F2BE4A") }, g); return [g, b, V4.txt(g, String(v), { y: 52, size: 150, fill: "#8FA6B8" }), V4.txt(g, String(v), { y: 52, size: 150, fill: C.ink })]; });
+const arr = SLP.line(G0, "M0,0", "#F6E3B4", 9), L = W(1, "left and right"), L2 = W(1, "left and right", 2), K = [[L - 0.05, -1], [W(1, "right") - 0.02, 1], [W(1, "that was one") - 0.05, 0], [L2 - 0.05, -1], [W(1, "right", 2) - 0.02, 1], [W(1, "that was two") - 0.05, 0]];
+sc.on((t) => {
+  gl.at(960, 420, 0.5); EY.look(SLP.gaze(t, K, 0.3) + 0.06 * Math.sin(t * 2.7), 0.1 * Math.sin(t * 1.9)); const o = [W(1, "one"), W(1, "two")], c = W(1, "correct");
+  n.forEach((e, i) => { const a = seg(t, o[i] - 0.06, o[i] + 0.18), l = land(t, A + 0.35 + 0.12 * i, 0.4), s = 1 + 0.12 * win(t, o[i] - 0.05, o[i] + 0.5, 0.12, 0.35); e[0].setAttribute("transform", "translate(" + (i ? 640 : 400) + ",800) scale(" + f2(l.s * s * 100) / 100 + ")"); V4.op(e[0], l.o); V4.op(e[1], a); V4.op(e[2].g, 1 - a); V4.op(e[3].g, a); });
+  const l = land(t, A + 0.7, 0.4); q.at(1190, 858, { o: l.o, s: l.s }); const m = land(t, c - 0.12, 0.4); two.at(1560, 862, { s: m.s, o: m.o }); const u = seg(t, c + 0.1, c + 0.5); ok.setAttribute("d", u > 0 ? "M1650,800 L" + f2(mix(1650, 1690, clamp(u * 2.5, 0, 1))) + "," + f2(mix(800, 850, clamp(u * 2.5, 0, 1))) + (u > 0.4 ? " L" + f2(mix(1690, 1780, (u - 0.4) / 0.6)) + "," + f2(mix(850, 736, (u - 0.4) / 0.6)) : "") : "M-99,-99");
+  // an arrow under the eyes shows where they go
+  const g = SLP.gaze(t, K, 0.3), x = 960 + 210 * g, on = Math.max(...K.map((k) => win(t, k[0] - 0.02, k[0] + 0.5, 0.05, 0.2))); arr.setAttribute("d", Math.abs(g) > 0.05 ? "M960,596 H" + f2(x) + " m" + (g > 0 ? -26 : 26) + ",-20 l" + (g > 0 ? 26 : -26) + ",20 l" + (g > 0 ? -26 : 26) + ",20" : "M-99,-99"); V4.op(arr, on);
+});
+sc.done();

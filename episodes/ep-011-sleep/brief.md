@@ -1,6 +1,6 @@
 # ep-011 The Sleep: brief for outline 1
 
-**Status, 29 December 2026:** chosen by the owner, fourth of five films, in a session of its own. Nothing is made yet. The job now is
+**Status, 31 December 2026:** chosen by the owner, fourth of five films, in a session of its own. The owner approved outline 1 on 30 December ("prcoeed"). Then they said "proceed with the video": cut v1 (15:55) is finished and with them, see `DELIVERABLES.md` and `PRODUCTION.md`. The job of this brief was
 **outline 1**, a page they can type notes on. How that is done: `reference/outline-how-to.md`.
 
 ## What the owner said (28 December 2026)

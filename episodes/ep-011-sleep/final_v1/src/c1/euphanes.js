@@ -1,0 +1,11 @@
+// p8: a boy named Euphanes dreams that the god stands beside him: "What will you give me?" - "Ten knucklebones."
+const sc = COLD.open(PART, {}), G0 = sc.world(-1, B + 1), cm = S("g", null, G0), H = SLP.hall(cm, { floor: 800, n: 4 }), dk = SLP.dark(cm, "#5A628E", "#1A1826"), bed = SLP.sleeper(cm, "s/euph-bed", 980, { ax: 0, ay: 1, base: 0.6 }).at(50, 1020), dk2 = SLP.dark(cm, "#8C96BC", "#1A1826"), nm = V4.tag(G0, "Euphanes", { size: 54 });
+const bb = SLP.bubble(G0, 1080, 660, { back: "#F3DFAE", n: 16 }), I = bb.in; SLP.box(I, -700, 190, 1400, 200, "#D9BC84"); [-420, -140, 140, 420].forEach((x) => SLP.up(I, "M" + (x - 34) + ",200 L" + (x - 28) + ",-380 H" + (x + 28) + " L" + (x + 34) + ",200 Z", "#EFE1BC")); const sun = SLP.halo(I, "#FFF0B6", 420), god = V4.pic(I, "s/god", { h: 540, ay: 1, shadow: true }), boy = V4.pic(I, "s/euph-stand", { h: 330, ay: 1, shadow: true }), bones = [...Array(10)].map(() => SLP.knuckle(I, 40)), q1 = V4.tag(G0, "What will you give me?", { size: 46 }), q2 = V4.tag(G0, "10 knucklebones", { size: 52, color: C.red });
+sc.on((t) => {
+  const d = W(8, "he dreamed"), w1 = W(8, "what will"), ten = W(8, "ten knucklebones"), la = W(8, "the god laughed"); dk(0.72); dk2(0.3); bed.breathe(t); SLP.camera(cm, t, [[A, 900, 560, 1], [B, 760, 620, 1.06]]);
+  const n = land(t, W(8, "euphanes"), 0.45); nm.at(330, 600, { s: n.s, o: n.o * (1 - seg(t, d + 0.3, d + 0.7)) }); bb.paint(1260, 440, seg(t, d - 0.1, d + 0.85, E.sine), [330, 800], t); sun.at(150, -120, 0.8);
+  const sh = t > la && t < la + 1.8 ? Math.sin((t - la) * 24) * Math.exp(-1.1 * (t - la)) : 0; god.at(200 + 2 * sh, 262 - 7 * Math.abs(sh), { r: -2 + 1.3 * Math.sin(t * 0.9) + 1.2 * sh }); boy.at(-210, 262, { r: 0.8 * Math.sin(t * 1.3) });
+  bones.forEach((b, i) => { const u = clamp((t - ten - 0.02 - i * 0.11) / 0.42, 0, 1), x = -330 + (i % 5) * 62 - (i > 4 ? 26 : 0), y = 286 - (i > 4 ? 34 : 0); b.at(mix(-150, x + 180, u), mix(40, y - 18, E.in2(u)) - 180 * u * (1 - u), { r: 260 * u + i * 40, o: u > 0 ? 1 : 0 }); });
+  const l = land(t, w1 - 0.05, 0.4), m = land(t, ten - 0.05, 0.4); q1.at(1460, 846, { s: l.s, o: l.o * (1 - seg(t, ten - 0.3, ten - 0.05)) }); q2.at(1140, 860, { s: m.s, o: m.o * (1 - seg(t, la - 0.3, la)) });
+});
+sc.done();

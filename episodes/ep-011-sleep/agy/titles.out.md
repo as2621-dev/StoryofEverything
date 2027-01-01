@@ -1,0 +1,7 @@
+ 100%  You Can Talk to Someone Inside Their Dream  (42 characters)
+  96%  Scientists Can Now Reach You Inside a Nightmare  (47 characters)
+  90%  Nobody Knows for Sure Why We Sleep  (34 characters)
+  79%  Your Brain Never Turns Off. So What Is It Doing All Night?  (58 characters)
+  33%  What Is Eight Minus Six? He Answered in His Sleep  (49 characters)
+  33%  How Do You Change a Dream?  (26 characters)
+   8%  3,000 Years Ago They Rubbed Bread on Their Face to Stop Nightmares  (66 characters)

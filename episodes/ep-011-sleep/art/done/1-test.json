@@ -1,0 +1,139 @@
+[
+ {
+  "name": "bed-sleep",
+  "refs": [
+   "ref/kids.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 1,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a simple light-wood child's bed with a rounded headboard and a thick mustard-yellow blanket with a few small cream stars. Nora, a nine-year-old girl with warm light-brown skin, a round friendly face and dark-brown shoulder-long hair with a straight fringe, in dull-red pajamas with a cream collar and cream buttons, lies flat on the back in the bed, the head deep on the pillow at the LEFT, her face turned a little to the viewer; eyes closed, mouth closed, relaxed, fast asleep. The blanket covers her up to the chest, one arm lies relaxed on top of it."
+ },
+ {
+  "name": "t-bed-30",
+  "refs": [
+   "ref/bed30.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 1,
+  "prompt": "Change this picture: the same drawing style, the same view and the same place, but the bed and the person are others. It is a simple light-wood child's bed with a rounded headboard and a thick mustard-yellow blanket with a few small cream stars. Nora, a nine-year-old girl with warm light-brown skin, a round friendly face and dark-brown shoulder-long hair with a straight fringe, in dull-red pajamas with a cream collar and cream buttons, lies flat on the back in the bed, the head deep on the pillow at the LEFT, her face turned a little to the viewer; eyes closed, mouth closed, relaxed, fast asleep. The blanket covers her up to the chest, one arm lies relaxed on top of it. The background stays plain flat bright green, no text."
+ },
+ {
+  "name": "t-bed-mo",
+  "refs": [
+   "ref/bed.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 1,
+  "prompt": "Change this picture: the same drawing style, the same exact side view and the same place, but it is no hospital bed and the person is another one: no mask, no tube, no wheels, no plastic; the back of the bed is flat. It is a simple light-wood child's bed with a rounded headboard and a thick mustard-yellow blanket with a few small cream stars. Nora, a nine-year-old girl with warm light-brown skin, a round friendly face and dark-brown shoulder-long hair with a straight fringe, in dull-red pajamas with a cream collar and cream buttons, lies flat on the back in the bed, the head deep on the pillow at the LEFT, her face turned a little to the viewer; eyes closed, mouth closed, relaxed, fast asleep. The blanket covers her up to the chest, one arm lies relaxed on top of it. The background stays plain flat bright green, no text."
+ },
+ {
+  "name": "lab-man",
+  "refs": [
+   "ref/people.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 1,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a plain modern narrow bed with a low headboard, white sheets and a plain dusty-blue blanket. A young man of twenty-five with short black hair and light-brown skin in a plain grey t-shirt, lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; a few small round flat cream-coloured pads stick on the forehead and beside the eye, a thin soft red wire and a thin soft blue wire run from them up over the headboard; eyes closed, mouth closed, relaxed, fast asleep. The blanket covers him up to the chest, both arms are under the blanket."
+ },
+ {
+  "name": "gamer-1",
+  "refs": [
+   "ref/people.png",
+   "ref/walk-1.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view, walking to the RIGHT with a long step: the legs and the feet exactly as in the second reference picture, the front leg stretched forward with the heel on the ground, the back leg stretched back on its toes. A young man of twenty-five with short black hair and light-brown skin in a plain grey t-shirt, dark-blue jeans and white sneakers, walks happily and looks ahead, both hands empty."
+ },
+ {
+  "name": "aristotle",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT, standing upright, both feet flat on the ground. A Greek philosopher of fifty with olive skin, short grey-brown hair, a high forehead and a short trimmed grey beard, in a long pale-blue robe over a cream shirt down to the ankles, sandals. He looks down to the right, one hand at his chin, and thinks."
+ },
+ {
+  "name": "scribe",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 1,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. A scribe in ancient Egypt, a man of forty with warm brown skin, a short black wig, a bare chest and a long white linen kilt, sits cross-legged on the ground, seen from the front and turned a little to the right; with both hands he holds a long open papyrus scroll across his knees and reads in it, looking down. The papyrus is plain light tan and empty."
+ },
+ {
+  "name": "thr-w1",
+  "refs": [
+   "ref/people.png",
+   "ref/throw-1.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 1,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Facing RIGHT, in exactly the same throwing pose as in the second reference picture: a cheerful woman of thirty with light skin and a dark-brown ponytail, in a cream blouse, a dusty-blue apron and brown trousers, holds one ripe red tomato in the raised hand behind her head, laughing."
+ },
+ {
+  "name": "dog-lie-1",
+  "refs": [
+   "ref/dog.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 1,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same soft shading, but with a different animal. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One slim light-brown and cream dog with long hanging ears lies stretched out flat on its side on the ground, fast asleep; seen from its belly side: the head lies flat at the LEFT, the back is the upper edge of the body, all four long legs are stretched out away from the body to the lower right, clearly separate, the tail lies at the RIGHT. Eyes closed, mouth closed. It is NOT curled up."
+ },
+ {
+  "name": "eyes-man",
+  "refs": [
+   "ref/eyes.png"
+  ],
+  "w": 1232,
+  "h": 208,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same very wide narrow close-up strip as the reference picture, with exactly the same framing, size, position of the eyes and drawing style: only both eyebrows, both closed eyes and the upper part of the nose. But now it is the face of a man of fifty with olive skin, grey hair and thick grey eyebrows, fast asleep, smooth rounded lids, calm curved lash lines. No pads, no wires, no tape."
+ },
+ {
+  "name": "ar-look",
+  "refs": [
+   "ref/kids.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT. An eight-year-old boy in 1951 with light skin and short brown hair with a side parting, in a mustard-and-cream striped pullover, short brown trousers, long socks and brown shoes, bends a little forward with both hands on his back and looks at something with great curiosity."
+ },
+ {
+  "name": "ar-bed",
+  "refs": [
+   "ref/kids.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 1,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a plain narrow white metal bed of 1951 with a grey-blue wool blanket. An eight-year-old boy in 1951 with light skin and short brown hair with a side parting, in cream pajamas, lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; beside his eye sticks a small piece of cream tape, from there two thin dark wires run up over the headboard; eyes closed, mouth closed, relaxed, fast asleep. The blanket covers him up to the chest."
+ }
+]

@@ -1,0 +1,24 @@
+[
+ {
+  "name": "fam-jump-h",
+  "refs": [
+   "raw/k/fam-jump.png"
+  ],
+  "w": 1536,
+  "h": 896,
+  "seed": 61,
+  "n": 4,
+  "prompt": "The same picture one moment later: the same family of five side by side in one row, seen from the front, with the same clothes, the same hair and in the same order: the mother in the dark red shirt, the girl with the ponytail in the yellow shirt, the small boy in the white shirt, the boy in the light blue shirt, the father in the dark blue sweater. All five jump for joy now: every one of them stretches both arms up in the air with open hands, both arms and both hands of every person are clearly visible. All five are very happy: big open laughing mouths, raised cheeks, relaxed eyebrows. The girl with the ponytail laughs too and lifts both arms with yellow sleeves high up beside her head. Exactly the same flat 2D paper-cutout style with the same thin dark outlines and the same colours. No text. Plain flat bright green background with empty space on all sides. No ground, no floor, no shadow."
+ },
+ {
+  "name": "fam-jump-g",
+  "refs": [
+   "raw/k/fam-table-h-3.png"
+  ],
+  "w": 1536,
+  "h": 896,
+  "seed": 71,
+  "n": 3,
+  "prompt": "The same family of five as in the picture, but without the table and without any food: five full figures from head to shoes side by side in one row, seen from the front, with the same clothes, the same hair and in the same order: the mother in the dark red shirt, the girl with the ponytail in the yellow shirt, the small boy in the white shirt, the boy in the light blue shirt, the father in the dark blue sweater. All five jump for joy now: every one of them stretches both arms up in the air with open hands, both arms and both hands of every person are clearly visible. All five are very happy: big open laughing mouths, raised cheeks, relaxed eyebrows. The girl with the ponytail laughs too and lifts both arms with yellow sleeves high up beside her head. Exactly the same flat 2D paper-cutout style with the same thin dark outlines and the same colours. No text. Plain flat bright green background with empty space on all sides. No ground, no floor, no shadow."
+ }
+]

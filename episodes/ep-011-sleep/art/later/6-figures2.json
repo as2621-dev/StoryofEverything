@@ -1,0 +1,489 @@
+[
+ {
+  "name": "parents",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 1024,
+  "h": 832,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Only the upper bodies of two people, large, cut off straight at the bottom, centred. A mother and a father side by side, both with warm light-brown skin and dark-brown hair, she in an ochre pullover, he in a dark-blue shirt; seen from the front, they lean a little forward, listen and smile warmly."
+ },
+ {
+  "name": "nora-hand",
+  "refs": [
+   "ref/hand.png"
+  ],
+  "w": 832,
+  "h": 832,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different hand. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. The same hand position as in the reference picture, but larger, and it is the hand of a child with warm light-brown skin and a dull-red pajama sleeve; instead of the feather it holds a dark wooden pencil, the tip of the pencil points to the lower LEFT. No feather, no buttons, no person."
+ },
+ {
+  "name": "scribe",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. A scribe in ancient Egypt, a man of forty with warm brown skin, a short black wig, a bare chest and a long white linen kilt, sits cross-legged on the ground, seen from the front and turned a little to the right; with both hands he holds a long open papyrus scroll across his knees and reads in it, looking down. The papyrus is plain light tan and empty."
+ },
+ {
+  "name": "breadman",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Only the upper body, large, cut off straight at the bottom, centred. Seen straight from the front: a man of thirty in ancient Egypt with warm brown skin, short black hair and a simple white linen shirt. His eyes are closed, he looks sleepy and content; with each hand he presses a round flat piece of brown bread against his cheek, one on the left cheek and one on the right cheek."
+ },
+ {
+  "name": "caller",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Only the upper body, large, cut off straight at the bottom, centred. Exact side view facing RIGHT: a woman in ancient Egypt with warm brown skin, straight black shoulder-long hair and a white linen dress. She leans forward to the right and calls loudly, her mouth open, one hand beside her mouth."
+ },
+ {
+  "name": "hearer",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT. A man in ancient Egypt with warm brown skin, short black hair, a bare chest and a white knee-long linen kilt, sandals, stands still; he looks UP to the right and listens with one hand behind his ear."
+ },
+ {
+  "name": "waver",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Only the upper body, large, cut off straight at the bottom, centred. Seen from the front: a scientist of today, a woman of about forty with light-brown skin, black hair in a bun, glasses and a dusty-blue pullover. She smiles kindly and lifts one open hand high to greet somebody."
+ },
+ {
+  "name": "gamer-1",
+  "refs": [
+   "ref/people.png",
+   "ref/walk-1.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view, walking to the RIGHT with a long step: the legs and the feet exactly as in the second reference picture, the front leg stretched forward with the heel on the ground, the back leg stretched back on its toes. A young man of twenty-five with short black hair and light-brown skin in a plain grey t-shirt, dark-blue jeans and white sneakers, walks happily and looks ahead, both hands empty."
+ },
+ {
+  "name": "sci-sit",
+  "refs": [
+   "ref/sit.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT as in the reference picture. A woman scientist of today, about thirty-five, with light skin, a dark-brown ponytail, a grey pullover and dark trousers sits on an office chair at a small plain desk with one flat computer screen seen from the side, one hand on the desk, and looks at the screen."
+ },
+ {
+  "name": "euph-stand",
+  "refs": [
+   "ref/kids.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT, standing upright, both feet flat on the ground. A boy of ten in ancient greece with short curly dark-brown hair and olive skin in a short cream tunic with a rope belt, barefoot; he looks up to the right at somebody taller, curious and brave, and holds out one open empty hand in front of him."
+ },
+ {
+  "name": "god",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Standing, turned to the RIGHT in three-quarter view. A tall kind man of fifty in ancient Greece with a full curly grey-brown beard and long curly hair, in a long white robe that leaves one shoulder free, sandals; in one hand a long plain wooden walking staff. He bends his head down to the right as if to a small child and laughs warmly."
+ },
+ {
+  "name": "sick-1",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT, standing upright, both feet flat on the ground. An old man in ancient Greece with a white beard and olive skin, in a long simple wool robe that reaches down to the ankles, sandals, dull red; he leans on a wooden crutch under one arm; in the other hand a small basket covered with a cloth."
+ },
+ {
+  "name": "sick-2",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Two figures as one group, both whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view, both facing RIGHT. A mother in ancient Greece leads her small daughter of five by the hand; the mother has dark hair in a bun and a long simple wool robe that reaches down to the ankles, sandals, ochre; the girl has dark braids and a cream robe down to the ankles; the mother carries a small basket covered with a cloth."
+ },
+ {
+  "name": "sick-3",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT, standing upright, both feet flat on the ground. A strong man of thirty in ancient Greece with a short dark beard and olive skin, in a long simple wool robe that reaches down to the ankles, sandals, pale blue; a white bandage around his forehead, one arm in a white sling; in the other hand a small basket covered with a cloth."
+ },
+ {
+  "name": "sick-4",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT, standing upright, both feet flat on the ground. An old woman in ancient Greece, a little bent, a grey shawl over her white hair, in a long simple wool robe that reaches down to the ankles, sandals, brown; she leans on a walking stick and carries a small basket covered with a cloth."
+ },
+ {
+  "name": "aristotle",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT, standing upright, both feet flat on the ground. A Greek philosopher of fifty with olive skin, short grey-brown hair, a high forehead and a short trimmed grey beard, in a long pale-blue robe over a cream shirt down to the ankles, sandals. He looks down to the right, one hand at his chin, and thinks."
+ },
+ {
+  "name": "dog-lie-1",
+  "refs": [
+   "ref/dog.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same soft shading, but with a different animal. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One slim light-brown and cream dog with long hanging ears lies stretched out flat on its side on the ground, fast asleep; seen from its belly side: the head lies flat at the LEFT, the back is the upper edge of the body, all four long legs are stretched out away from the body to the lower right, clearly separate, the tail lies at the RIGHT. Eyes closed, mouth closed. It is NOT curled up."
+ },
+ {
+  "name": "dog-walk-1",
+  "refs": [
+   "ref/dog.png"
+  ],
+  "w": 1024,
+  "h": 832,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same soft shading, but with a different animal. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One slim light-brown and cream dog with long hanging ears, whole, exact side view facing RIGHT, walks calmly: the four legs are spread wide in a long step, the head level, the eyes open, the tail relaxed."
+ },
+ {
+  "name": "diner-1",
+  "refs": [
+   "ref/sit.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT as in the reference picture. A man of forty in ancient Greece with a dark beard, olive skin and a cream tunic sits on a wooden stool at a small wooden table and eats from a brown clay bowl with a piece of bread in his hand; on the table also a clay cup. He sits upright, eyes open."
+ },
+ {
+  "name": "henry-climb",
+  "refs": [
+   "ref/kids.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT. A sixteen-year-old boy of the 1930s with light skin and short ruffled dark-blond hair, in pale-blue striped pajamas, barefoot, climbs straight up like on a ladder that is NOT drawn: one knee pulled high, both arms stretched up, the palms flat forward, eyes and mouth wide open, startled but funny. A few loose thin dark wires fly from his head."
+ },
+ {
+  "name": "loomis-wires",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT, standing upright, both feet flat on the ground. A slim man of forty-seven in the 1930s with light skin, neatly combed dark hair, clean-shaven, in a dark-grey three-piece suit with a dark-red tie and black shoes; with both hands in front of his chest he holds the loose ends of several thin dark wires and looks at them with great interest."
+ },
+ {
+  "name": "pad",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 1024,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Two figures as one group, both whole from the top of the head to the soles of the feet, centred, natural human proportions. A doctor of fifty in Germany in the 1920s with a high forehead, a grey moustache and a long white coat stands at the LEFT and gently presses one small round flat silver pad on the forehead of a man of forty in a grey waistcoat and white shirt, who sits on a wooden chair at the RIGHT, facing him, and smiles. From the pad one thin wire hangs down."
+ },
+ {
+  "name": "doc-1",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Seen from the front, standing, both arms crossed on the chest, a doubtful face with raised eyebrows. A German doctor of the 1920s: thin, about forty, clean-shaven, short brown hair, round glasses, a long white coat over a dark suit."
+ },
+ {
+  "name": "doc-2",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Seen from the front, standing, both arms crossed on the chest, a doubtful face with raised eyebrows. A German doctor of the 1920s: stout, about sixty, a full grey beard, a black three-piece suit with a watch chain."
+ },
+ {
+  "name": "doc-3",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Seen from the front, standing, both arms crossed on the chest, a doubtful face with raised eyebrows. A German doctor of the 1920s: tall, about fifty, a pointed dark beard, black hair combed back, a long white coat over a brown suit."
+ },
+ {
+  "name": "kl-coat",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT, standing upright, both feet flat on the ground. A slim man of forty-three in 1938 with light skin, a high forehead and dark hair combed back, clean-shaven, in a very long thick dark-brown winter coat that reaches down to his ankles, collar up, and a brown felt hat, heavy boots; with one stretched hand he holds up a small brass lantern in front of him."
+ },
+ {
+  "name": "st-coat",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT, standing upright, both feet flat on the ground. A slim young man of twenty in 1938 with light skin and short sand-coloured hair, clean-shaven, in a very long thick dark-blue winter coat that reaches down to his ankles and a grey knitted cap, heavy boots; with one stretched hand he holds a small brass lantern in front of him."
+ },
+ {
+  "name": "kl-yawn",
+  "refs": [
+   "ref/sit.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT as in the reference picture. A slim man of forty-three in 1938 with light skin, a high forehead and dark hair combed back, clean-shaven, in a long thick dark-brown winter coat, sits on a wooden chair at a small wooden table with an open book on it and yawns widely, one hand in front of his mouth, his eyes almost closed."
+ },
+ {
+  "name": "eu-scratch",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Three-quarter view facing RIGHT, standing. A slim man of thirty in 1951 with light skin, thick dark hair combed back and a small dark moustache, in a white shirt with rolled-up sleeves, a dark narrow tie, dark-grey trousers and black shoes, scratches his head with one hand and looks puzzled."
+ },
+ {
+  "name": "ar-look",
+  "refs": [
+   "ref/kids.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT. An eight-year-old boy in 1951 with light skin and short brown hair with a side parting, in a mustard-and-cream striped pullover, short brown trousers, long socks and brown shoes, bends a little forward with both hands on his back and looks at something with great curiosity."
+ },
+ {
+  "name": "child-old",
+  "refs": [
+   "ref/kids.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. A child of six from ten thousand years ago with long tangled dark-brown hair and brown skin sleeps on the ground on a thick brown fur, seen exactly from the side at ground level, lying flat on the back, the head at the LEFT, the face in profile pointing up, eyes closed, mouth closed, relaxed, fast asleep. A second light-brown fur covers the child up to the chest. The feet are at the RIGHT. No bed, no furniture."
+ },
+ {
+  "name": "eyes-armond",
+  "refs": [
+   "ref/eyes.png"
+  ],
+  "w": 1232,
+  "h": 208,
+  "seed": 11,
+  "n": 2,
+  "prompt": "The same very wide narrow close-up strip as the reference picture, with exactly the same framing, size, position of the eyes and drawing style: only both eyebrows, both closed eyes and the upper part of the nose. But now it is the face of an eight-year-old boy with light rosy skin, light-brown hair and thin light-brown eyebrows, fast asleep, smooth rounded lids, calm curved lash lines. No round pads and no red wires: beside each eye there is only a small square piece of cream-coloured tape with one thin dark wire."
+ },
+ {
+  "name": "eyes-man",
+  "refs": [
+   "ref/eyes.png"
+  ],
+  "w": 1232,
+  "h": 208,
+  "seed": 11,
+  "n": 2,
+  "prompt": "The same very wide narrow close-up strip as the reference picture, with exactly the same framing, size, position of the eyes and drawing style: only both eyebrows, both closed eyes and the upper part of the nose. But now it is the face of a man of fifty with olive skin, grey hair and thick grey eyebrows, fast asleep, smooth rounded lids, calm curved lash lines. No pads, no wires, no tape."
+ },
+ {
+  "name": "thr-w1",
+  "refs": [
+   "ref/people.png",
+   "ref/throw-1.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Facing RIGHT, in exactly the same throwing pose as in the second reference picture: a cheerful woman of thirty with light skin and a dark-brown ponytail, in a cream blouse, a dusty-blue apron and brown trousers, holds one ripe red tomato in the raised hand behind her head, laughing."
+ },
+ {
+  "name": "thr-m1",
+  "refs": [
+   "ref/people.png",
+   "ref/throw-1.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Facing RIGHT, in exactly the same throwing pose as in the second reference picture: a cheerful man of thirty with dark-brown skin and short black hair, in a mustard-yellow shirt, braces and grey trousers, holds one ripe red tomato in the raised hand behind his head, laughing."
+ },
+ {
+  "name": "kid-draw",
+  "refs": [
+   "ref/kids.png"
+  ],
+  "w": 1024,
+  "h": 832,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. A boy of eight with light skin, freckles and curly red-blond hair in a cream t-shirt sits behind a small plain wooden table, seen straight from the front, and draws with a thick dark pencil on a white sheet of paper that lies on the table in front of him; he looks down at it, the tip of his tongue between his lips. Only the upper body and the table top."
+ },
+ {
+  "name": "monster",
+  "refs": [
+   "ref/kids.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same soft shading, but with a different creature. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single big round fluffy monster as a child would invent it, whole, seen from the front: long shaggy slate-blue fur, two short crooked horns, big round yellow eyes, a wide mouth with only two small round teeth, two short arms lifted like paws; more silly than scary. No person."
+ },
+ {
+  "name": "nm-table",
+  "refs": [
+   "ref/group.png"
+  ],
+  "w": 1344,
+  "h": 832,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Three people at one small wooden table, whole, seen from the side: at the LEFT two doctors of fifty in the 1980s on wooden chairs, one with grey hair and a sand-coloured jacket, one with a dark beard and a checked shirt; at the RIGHT, facing them, a young woman in a dull-red blouse. They talk in a friendly way; one doctor points at an empty sheet of paper on the table."
+ },
+ {
+  "name": "dr-table",
+  "refs": [
+   "ref/group.png"
+  ],
+  "w": 1344,
+  "h": 832,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Three people at one small desk, whole, seen from the side: at the LEFT a friendly woman doctor with black hair and a white coat with a pencil in her hand; at the RIGHT, facing her, a father in a dusty-blue pullover and his small daughter of six, who draws with a crayon on a sheet of paper. The doctor listens and smiles."
+ },
+ {
+  "name": "fam-table",
+  "refs": [
+   "ref/group.png"
+  ],
+  "w": 1536,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. A family of five, a father of forty with short black hair, a mother with long brown hair, a boy of thirteen, a girl of ten and a boy of eight, the three children with dark-brown hair, sits in colourful pajamas along the far side of one long breakfast table, seen straight from the front, tired but cheerful; on the table cereal bowls, a milk bottle, bread and glasses. Exactly five people."
+ },
+ {
+  "name": "mars-man",
+  "refs": [
+   "ref/sit.png"
+  ],
+  "w": 1216,
+  "h": 1024,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT as in the reference picture. A father of forty of today with short black hair, light skin and a dark-blue polo shirt, jeans, sits on an office chair at a plain desk and works at a computer, one hand on the keyboard, a light headset on his head; the big flat screen is seen from the side."
+ },
+ {
+  "name": "rover",
+  "refs": [
+   "ref/desk.png"
+  ],
+  "w": 1216,
+  "h": 896,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same soft shading, but with a different thing. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single machine, whole, exact side view: a Mars rover. A flat white box body with a few black and grey instruments stands on exactly six black wheels in one row with thin white bent legs; at the RIGHT end a tall thin white mast with a white camera head like two eyes, in front of it a folded robot arm; at the LEFT end a small dark-grey box that slopes upward. No person."
+ },
+ {
+  "name": "boy-cereal",
+  "refs": [
+   "ref/sit.png"
+  ],
+  "w": 832,
+  "h": 1024,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT as in the reference picture. A boy of thirteen with dark-brown hair in blue pajamas sits on a wooden chair and eats cereal with a spoon from a bowl in his other hand, wide awake and happy. No table."
+ },
+ {
+  "name": "girl-hear",
+  "refs": [
+   "ref/kids.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT. A girl of seven with light skin and two short blond pigtails, in a mustard-yellow summer dress and brown sandals, stands on tiptoe and listens with one hand behind her ear, a big happy smile, eyes wide open."
+ }
+]

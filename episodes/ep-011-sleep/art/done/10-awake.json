@@ -1,0 +1,24 @@
+[
+ {
+  "name": "sl-6-awake",
+  "refs": [
+   "raw/k/sl-6.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 21,
+  "n": 4,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. The same picture one moment later: the bed, the white pillow and the dark-blue blanket stay in exactly the same place, but the young man is AWAKE now and SITS UPRIGHT in the bed: his back is straight and vertical, his head is high above the empty pillow, his legs lie stretched out to the right under the blanket. He wears a plain dark-blue T-shirt. Exact side view, he looks to the RIGHT, his eye is wide open, he is relieved and smiles a little; one hand lies on his chest. Exactly two arms, only ONE man with ONE head. The pillow behind him is empty."
+ },
+ {
+  "name": "sl-6-sit",
+  "refs": [
+   "raw/k/sl-6.png"
+  ],
+  "w": 832,
+  "h": 1024,
+  "seed": 31,
+  "n": 3,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Only the upper body of the same young man, large, from the head down to the hips, cut off straight at the bottom, centred. No bed, no pillow, no blanket. He sits upright, wide awake, in exact side view facing RIGHT: his eye is wide open, he breathes out, relieved, and smiles a little; one hand lies on his chest, the other arm hangs down straight. He wears a plain dark-blue T-shirt. Exactly two arms, only ONE man with ONE head."
+ }
+]

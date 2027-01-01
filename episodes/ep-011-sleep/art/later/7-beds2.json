@@ -1,0 +1,206 @@
+[
+ {
+  "name": "bed-sleep",
+  "refs": [
+   "ref/kids.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a simple light-wood child's bed with a rounded headboard and a thick mustard-yellow blanket with a few small cream stars. Nora, a nine-year-old girl with warm light-brown skin, a round friendly face and dark-brown shoulder-long hair with a straight fringe, in dull-red pajamas with a cream collar and cream buttons, lies flat on the back in the bed, the head deep on the pillow at the LEFT, her face turned a little to the viewer; eyes closed, mouth closed, relaxed, fast asleep. The blanket covers her up to the chest, one arm lies relaxed on top of it."
+ },
+ {
+  "name": "lab-man",
+  "refs": [
+   "ref/people.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a plain modern narrow bed with a low headboard, white sheets and a plain dusty-blue blanket. A young man of twenty-five with short black hair and light-brown skin in a plain grey t-shirt, lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; a few small round flat cream-coloured pads stick on the forehead and beside the eye, a thin soft red wire and a thin soft blue wire run from them up over the headboard; eyes closed, mouth closed, relaxed, fast asleep. The blanket covers him up to the chest, both arms are under the blanket."
+ },
+ {
+  "name": "lab-woman",
+  "refs": [
+   "ref/people.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a plain modern narrow bed with a low headboard, white sheets and a plain dusty-blue blanket. A woman of thirty with dark-brown skin and black curly hair tied back, in a plain cream t-shirt, lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; a few small round flat cream-coloured pads stick on the forehead and beside the eye, a thin soft red wire and a thin soft blue wire run from them up over the headboard; eyes closed, mouth closed, relaxed, fast asleep. The blanket covers her up to the chest, both arms are under the blanket."
+ },
+ {
+  "name": "euph-bed",
+  "refs": [
+   "ref/kids.png",
+   "ref/couchplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a low simple wooden couch of ancient Greece with a thin straw mattress and a small cushion instead of the pillow. A boy of ten in ancient greece with short curly dark-brown hair and olive skin in a short cream tunic with a rope belt, barefoot, lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; eyes closed, mouth closed, relaxed, fast asleep. A plain cream wool blanket covers him up to the chest."
+ },
+ {
+  "name": "hall-1",
+  "refs": [
+   "ref/people.png",
+   "ref/couchplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a low simple wooden couch of ancient Greece with a thin straw mattress and a small cushion instead of the pillow. An old man with a white beard and olive skin lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; eyes closed, mouth closed, relaxed, fast asleep. A plain dull-red wool blanket covers him up to the chest."
+ },
+ {
+  "name": "hall-2",
+  "refs": [
+   "ref/people.png",
+   "ref/couchplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a low simple wooden couch of ancient Greece with a thin straw mattress and a small cushion instead of the pillow. A woman of thirty with dark hair and olive skin lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; eyes closed, mouth closed, relaxed, fast asleep. A plain ochre wool blanket covers her up to the chest."
+ },
+ {
+  "name": "henry-bed",
+  "refs": [
+   "ref/people.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a dark-wood bed of the 1930s with a brown-and-cream checked blanket. A sixteen-year-old boy of the 1930s with light skin and short ruffled dark-blond hair, in pale-blue striped pajamas, lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; eight small round flat grey pads stick on his head and forehead, and from each one a thin soft dark wire runs up over the headboard; eyes closed, mouth closed, relaxed, fast asleep. The blanket covers him up to the chest."
+ },
+ {
+  "name": "st-bed",
+  "refs": [
+   "ref/people.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a plain dark iron bed of 1938 with thick grey wool blankets. A slim young man of twenty in 1938 with light skin and short sand-coloured hair, clean-shaven, lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; eyes closed, mouth closed, relaxed, fast asleep. The blanket covers him up to the chin."
+ },
+ {
+  "name": "kl-bed",
+  "refs": [
+   "ref/people.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a plain dark iron bed of 1938 with thick grey wool blankets. A slim man of forty-three in 1938 with light skin, a high forehead and dark hair combed back, clean-shaven, lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; he is WIDE AWAKE, his eye is open and looks straight up, both hands are folded behind his head on the pillow. The blanket covers him up to the chest."
+ },
+ {
+  "name": "ar-bed",
+  "refs": [
+   "ref/kids.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a plain narrow white metal bed of 1951 with a grey-blue wool blanket. An eight-year-old boy in 1951 with light skin and short brown hair with a side parting, in cream pajamas, lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; beside his eye sticks a small piece of cream tape, from there two thin dark wires run up over the headboard; eyes closed, mouth closed, relaxed, fast asleep. The blanket covers him up to the chest."
+ },
+ {
+  "name": "sl-1",
+  "refs": [
+   "ref/people.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a simple light-wood bed with a plain dusty-blue blanket. A young woman with red hair and light skin lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; eyes closed, mouth closed, relaxed, fast asleep. The blanket goes up to the chest."
+ },
+ {
+  "name": "sl-2",
+  "refs": [
+   "ref/people.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a simple light-wood bed with a plain ochre blanket. A man with dark-brown skin and a short black beard lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; eyes closed, mouth closed, relaxed, fast asleep. The blanket goes up to the chest."
+ },
+ {
+  "name": "sl-3",
+  "refs": [
+   "ref/people.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a simple light-wood bed with a plain dull-red blanket. An old woman with light skin and white hair in a bun lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; eyes closed, mouth closed, relaxed, fast asleep. The blanket goes up to the chest."
+ },
+ {
+  "name": "sl-4",
+  "refs": [
+   "ref/people.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a simple light-wood bed with a plain grey blanket. A stout bald man with light skin and a brown moustache lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; eyes closed, mouth closed, relaxed, fast asleep. The blanket goes up to the chest."
+ },
+ {
+  "name": "sl-5",
+  "refs": [
+   "ref/kids.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a simple light-wood bed with a plain cream dotted blanket. An eight-year-old girl with brown skin and black braids lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; eyes closed, mouth closed, relaxed, fast asleep. The blanket goes up to the chest."
+ },
+ {
+  "name": "sl-6",
+  "refs": [
+   "ref/people.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a simple light-wood bed with a plain dark-blue blanket. A young man with olive skin and longish black hair lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; eyes closed, mouth closed, relaxed, fast asleep. The blanket goes up to the chest."
+ },
+ {
+  "name": "sister-bed",
+  "refs": [
+   "ref/kids.png",
+   "ref/bedplan.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 2,
+  "prompt": "An illustration in exactly the same flat 2D paper-cutout style as the first reference picture, with the same clear warm colours, the same thin dark outlines and the same kind of natural friendly face, but with a different person and different things. No text, no letters. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One bed seen exactly from the side, straight on. The bed, the pillow, the blanket and the body under it have exactly the same place, size and simple shape as in the second reference picture, which is only a plain model: the pillow and the head at the LEFT, the feet at the RIGHT. It is a simple light-wood bed with a plain dull-red blanket. A ten-year-old girl with light skin and long dark-brown hair lies flat on the back in the bed, the head deep on the pillow at the LEFT, the face pointing up to the ceiling and seen in profile; she is WIDE AWAKE, her eye is open and looks up, she is annoyed. The blanket goes up to the chest."
+ }
+]

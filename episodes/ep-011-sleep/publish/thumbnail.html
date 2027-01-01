@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><title>ep-011 thumbnails: open with #sleeper, #scribe or #whale</title>
+<style>
+@font-face{font-family:Newsreader;src:url(../../../kit/assets/fonts/Newsreader.woff2) format("woff2");font-weight:400 800}
+body{margin:0;background:#0d1b28}#r{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden}
+.bg{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}.sh{position:absolute;inset:0}
+.t{position:absolute;font:800 220px/.94 Newsreader,serif;letter-spacing:-.022em;color:#F8F0DD;white-space:nowrap;text-shadow:0 4px 0 rgba(6,18,28,.35),0 10px 14px rgba(4,14,22,.5),0 24px 60px rgba(4,14,22,.55)}
+.t b{font-weight:800;color:#FFC247}.t i{font-style:normal;font-size:.5em;letter-spacing:-.01em;margin-right:-.06em}
+.bub{position:absolute;filter:drop-shadow(0 10px 14px rgba(4,14,22,.5))}
+.q{position:absolute;font:800 166px/1 Newsreader,serif;letter-spacing:-.01em;color:#1B2733;white-space:nowrap}
+</style><div id="r"></div><script>
+const r=document.getElementById("r"),v=location.hash.slice(1)||"sleeper",A="thumb_art/";
+const wide=(f,dx)=>(dx?`<div class="sh" style="left:${dx-1920}px;width:1920px;background:url(${A}${f}) 0 0/1920px 1080px;transform:scaleX(-1)"></div>`:"")+`<img class="bg" src="${A}${f}" style="left:${dx}px">`;
+const bubble=(x,y,w,h)=>`<svg class="bub" style="left:${x-90}px;top:${y}px" width="${w+90}" height="${h+110}" viewBox="-90 0 ${w+90} ${h+110}"><path d="M60 6 H${w-60} Q${w-6} 6 ${w-6} 66 V${h-60} Q${w-6} ${h} ${w-60} ${h} H230 L-70 ${h+96} L90 ${h} H60 Q6 ${h} 6 ${h-60} V66 Q6 6 60 6Z" fill="#F8F0DD" stroke="#FFFDF4" stroke-width="5"/></svg>`;   // somebody outside the picture asks
+const D={
+sleeper:wide("sleeper.png",0)+bubble(110,84,800,270)+`<div class="q" style="left:192px;top:152px">8 − 6 = ?</div><div class="t" style="left:72px;top:596px;font-size:188px;line-height:1.02">Ask him.<br>He’s <b>asleep.</b></div>`,
+scribe:wide("scribe.png",0)+`<div class="t" style="left:72px;top:84px;font-size:216px"><i>From</i> Bread</div><div class="t" style="left:72px;top:310px;font-size:150px"><i>to</i> <b>Brainwaves</b></div>`,
+whale:wide("whale.png",0)+`<div class="t" style="left:66px;top:652px;font-size:150px">Pick your</div><div class="t" style="left:66px;top:792px;font-size:216px"><b>dream.</b></div>`};
+r.innerHTML=D[v];document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))).then(()=>window.ready=true);
+</script>

@@ -1,0 +1,344 @@
+[
+ {
+  "name": "bed-awake",
+  "refs": [
+   "raw/k/bed-sleep.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. The same bed in exactly the same place, seen from the side. The girl is now awake: she sits upright in the bed near the pillow at the left, her legs under the yellow blanket, her eyes wide open, looking up to the right, a little worried. With both arms she hugs a small blue plush toy whale with a cream belly and a black button eye."
+ },
+ {
+  "name": "nora-draw",
+  "refs": [
+   "raw/k/bed-sleep.png",
+   "ref/sit.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. No bed now. The girl sits on a wooden chair at a small plain light-wood table, exact side view facing RIGHT as in the second reference picture, and draws with a dark pencil on a white sheet of paper that lies flat on the table; she looks down at the paper and smiles a little. She wears her red pajamas."
+ },
+ {
+  "name": "nora-walk-1",
+  "refs": [
+   "raw/k/bed-sleep.png",
+   "ref/walk-1.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view, walking to the RIGHT with a long step: the legs and the feet exactly as in the second reference picture, the front leg stretched forward with the heel on the ground, the back leg stretched back on its toes. No bed. The girl is barefoot in her red pajamas and smiles; under her arm she carries a small blue plush toy whale with a cream belly. No lantern."
+ },
+ {
+  "name": "nora-ride",
+  "refs": [
+   "raw/k/bed-sleep.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. No bed. The girl sits as on the back of a horse, but the horse is NOT drawn: exact side view facing RIGHT, her back upright, her legs hanging down in front, both hands flat in front of her, her hair blown back by the wind; she laughs with joy. Barefoot, in her red pajamas. No animal, no chair."
+ },
+ {
+  "name": "lab-wake",
+  "refs": [
+   "raw/k/lab-woman.png"
+  ],
+  "w": 832,
+  "h": 1024,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Only the upper body, large, cut off straight at the bottom, centred. No bed. The same woman sits upright, wide awake, seen from the front: she laughs with an open mouth and bright open eyes, both hands lifted in surprise; a few round cream pads still stick on her forehead, a fold of the blue blanket lies around her hips."
+ },
+ {
+  "name": "sci-up",
+  "refs": [
+   "raw/k/sci-sit.png",
+   "ref/walk-1.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view, walking to the RIGHT with a long step: the legs and the feet exactly as in the second reference picture, the front leg stretched forward with the heel on the ground, the back leg stretched back on its toes. The same woman has jumped up and hurries to the right, one arm stretched forward, her face excited. No desk, no chair, no lantern."
+ },
+ {
+  "name": "euph-walk-1",
+  "refs": [
+   "raw/k/euph-stand.png",
+   "ref/walk-1.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view, walking to the RIGHT with a long step: the legs and the feet exactly as in the second reference picture, the front leg stretched forward with the heel on the ground, the back leg stretched back on its toes. The boy laughs with joy; one arm is stretched forward with the flat back of the hand on top, he looks at this hand. No lantern."
+ },
+ {
+  "name": "loomis-tiptoe",
+  "refs": [
+   "raw/k/loomis-wires.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT. The same man tiptoes to the right with bent knees and bends far forward and down, one hand beside his mouth, and whispers with a sly smile. No wires."
+ },
+ {
+  "name": "loomis-laugh",
+  "refs": [
+   "raw/k/loomis-wires.png"
+  ],
+  "w": 1024,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Two figures as one group, both whole from the top of the head to the soles of the feet, centred, natural human proportions. Side by side, seen from the front: the same man laughs loudly and lays his arm around the shoulders of his son, a sixteen-year-old boy with short ruffled dark-blond hair in a white shirt, a dark-red pullover and grey trousers, who laughs too. No wires."
+ },
+ {
+  "name": "kl-sun",
+  "refs": [
+   "raw/k/kl-coat.png",
+   "ref/walk-1.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view, walking to the RIGHT with a long step: the legs and the feet exactly as in the second reference picture, the front leg stretched forward with the heel on the ground, the back leg stretched back on its toes. The same man, now without coat and hat and with a full short dark beard, in a crumpled white shirt with brown braces and brown trousers; he holds one flat hand above his narrowed eyes against the bright sun and smiles. No lantern."
+ },
+ {
+  "name": "st-sun",
+  "refs": [
+   "raw/k/st-coat.png",
+   "ref/walk-1.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view, walking to the RIGHT with a long step: the legs and the feet exactly as in the second reference picture, the front leg stretched forward with the heel on the ground, the back leg stretched back on its toes. The same young man, now without coat and cap, in a checked shirt and dark trousers; he holds one forearm in front of his forehead against the bright sun and smiles. No lantern."
+ },
+ {
+  "name": "eu-pull",
+  "refs": [
+   "raw/k/eu-scratch.png"
+  ],
+  "w": 1024,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT. The same man leans back and pulls a big grey dusty cloth towards himself with both hands."
+ },
+ {
+  "name": "eu-sit",
+  "refs": [
+   "raw/k/eu-scratch.png",
+   "ref/sit.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Exact side view facing RIGHT as in the second reference picture. The same man sits on a wooden chair at a small wooden table and holds a white coffee cup in one hand, tired but awake; on the table a few brown pretzels lie on a sheet of paper. No glass."
+ },
+ {
+  "name": "eu-ar-back",
+  "refs": [
+   "raw/k/eu-scratch.png"
+  ],
+  "w": 1024,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Two figures as one group, both whole from the top of the head to the soles of the feet, centred, natural human proportions. Seen from BEHIND, both walk away hand in hand, we see only their backs: the same man at the left and an eight-year-old boy with short brown hair, a mustard-and-cream striped pullover, short brown trousers, long socks and brown shoes at the right."
+ },
+ {
+  "name": "eyes-armond-open",
+  "refs": [
+   "raw/k/eyes-armond.png"
+  ],
+  "w": 1232,
+  "h": 208,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. Exactly the same close-up strip with the same framing, but now both eyes are wide open: white eyeballs with round brown irises exactly in the middle, looking straight at the viewer."
+ },
+ {
+  "name": "thr-w2",
+  "refs": [
+   "raw/k/thr-w1.png",
+   "ref/throw-2.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Facing RIGHT, just after the throw, in exactly the same pose as in the second reference picture: the throwing arm is stretched far forward to the right, the open hand is EMPTY; laughing. No tomato."
+ },
+ {
+  "name": "thr-m2",
+  "refs": [
+   "raw/k/thr-m1.png",
+   "ref/throw-2.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Facing RIGHT, just after the throw, in exactly the same pose as in the second reference picture: the throwing arm is stretched far forward to the right, the open hand is EMPTY; laughing. No tomato."
+ },
+ {
+  "name": "sl-6-up",
+  "refs": [
+   "raw/k/sl-6.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. The same bed in exactly the same place, seen from the side. The same young man has woken up: he sits upright in the bed near the pillow at the left, his legs under the dark-blue blanket, eyes open, one hand on his chest, relieved, he smiles a little."
+ },
+ {
+  "name": "ball-1",
+  "refs": [
+   "raw/k/sl-5.png",
+   "ref/throw-1.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Facing RIGHT, in exactly the same throwing pose as in the second reference picture: the same girl with the black braids, now outdoors in a mustard-yellow T-shirt, blue jeans and white sneakers, holds one small red ball in the raised hand behind her head and laughs. No bed."
+ },
+ {
+  "name": "ball-2",
+  "refs": [
+   "raw/k/ball-1.png",
+   "ref/throw-2.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Facing RIGHT, just after the throw, in exactly the same pose as in the second reference picture: the throwing arm is stretched far forward to the right, the open hand is EMPTY; laughing. No ball."
+ },
+ {
+  "name": "kid-blow",
+  "refs": [
+   "raw/k/kid-draw.png"
+  ],
+  "w": 832,
+  "h": 832,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. Only head, shoulders and chest of the same boy, large, in exact side view facing RIGHT; he blows as hard as he can, with round full cheeks and pointed lips. No table."
+ },
+ {
+  "name": "kid-close",
+  "refs": [
+   "raw/k/kid-draw.png"
+  ],
+  "w": 1024,
+  "h": 832,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. The same boy sits behind the same table, seen straight from the front, both eyes closed, his chin on both hands, and smiles as if he sees something beautiful."
+ },
+ {
+  "name": "fam-jump",
+  "refs": [
+   "raw/k/fam-table.png"
+  ],
+  "w": 1536,
+  "h": 896,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same people as in the first reference picture, with the same face, the same hair , in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. The same family of five in everyday clothes and white-and-red bowling shoes, five full figures side by side in one row, seen from the front; all jump for joy with both arms up in the air and laugh. No table."
+ },
+ {
+  "name": "nora-up",
+  "refs": [
+   "raw/k/bed-sleep.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view facing RIGHT, standing upright, both feet flat on the ground. No bed. The girl is barefoot in her red pajamas and looks UP high into the sky to the right with big eyes and a surprised happy smile, one arm lifted a little."
+ },
+ {
+  "name": "nora-stand",
+  "refs": [
+   "raw/k/bed-sleep.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. No bed. The girl stands upright, seen straight from the front, barefoot in her red pajamas, both arms down at her sides, very straight and proud, and smiles at the viewer."
+ },
+ {
+  "name": "nora-walk-2",
+  "refs": [
+   "raw/k/nora-walk-1.png",
+   "ref/walk-2.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions. Exact side view, walking to the RIGHT: the legs and the feet exactly as in the second reference picture, close together, one leg straight under the body, the other knee bent beside it with the foot lifted a little. The same girl with the same toy whale under her arm. No lantern."
+ },
+ {
+  "name": "dog-walk-2",
+  "refs": [
+   "raw/k/dog-walk-1.png"
+  ],
+  "w": 1024,
+  "h": 832,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same animal as in the first reference picture, with the same colours, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. The same dog, whole, exact side view facing RIGHT, in the next moment of its walk: the four legs are close together under the body, one front paw lifted."
+ },
+ {
+  "name": "dog-lie-2",
+  "refs": [
+   "raw/k/dog-lie-1.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same animal as in the first reference picture, with the same colours, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. The same picture one moment later: the same dog in exactly the same place, still fast asleep on its side with closed eyes, but now it runs in its sleep: the four legs are bent and drawn up to the belly, the mouth is a little open."
+ },
+ {
+  "name": "diner-2",
+  "refs": [
+   "raw/k/diner-1.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. The same picture one moment later: the same man on the same stool at the same table in exactly the same place, but now he has fallen asleep: his head has sunk forward on his folded arm on the table, eyes closed."
+ },
+ {
+  "name": "henry-open",
+  "refs": [
+   "raw/k/henry-bed.png"
+  ],
+  "w": 1344,
+  "h": 768,
+  "seed": 11,
+  "n": 1,
+  "prompt": "The same person as in the first reference picture, with the same face, the same hair and the same clothes, in exactly the same flat 2D paper-cutout style with the same colours. No text. On a plain flat bright green background with empty space on all sides. No ground, no floor, no shadow. The same picture one moment later: everything stays exactly the same, only the boy's eye is now open and looks up to the ceiling."
+ }
+]

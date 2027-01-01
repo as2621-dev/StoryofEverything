@@ -1,0 +1,24 @@
+[
+ {
+  "name": "fam-table-h",
+  "refs": [
+   "raw/k/fam-table.png"
+  ],
+  "w": 1536,
+  "h": 896,
+  "seed": 41,
+  "n": 3,
+  "prompt": "The same picture one moment later: the same family of five behind the same long table with the same cream tablecloth, bowls, milk bottle and bread; everybody stays in exactly the same place with the same clothes and the same hair. Only the faces change: all five are cheerful now, they smile happily with raised cheeks and relaxed eyebrows, the three children laugh with open mouths, the mother and the father smile warmly at the children. Exactly the same flat 2D paper-cutout style with the same colours. No text. Plain flat bright green background with empty space on all sides. No ground, no floor, no shadow."
+ },
+ {
+  "name": "kl-sun-h",
+  "refs": [
+   "raw/k/kl-sun.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 51,
+  "n": 2,
+  "prompt": "The same picture one moment later: the same man with the same black hair, the same full dark beard, the same white shirt with brown braces, the same brown trousers and boots, in exactly the same walking pose and in exactly the same place, one flat hand above his eyes against the bright sun. Only the face changes: he looks friendly and happy now, with a soft raised eyebrow, a gentle narrowed eye and a warm smile. Exactly the same flat 2D paper-cutout style with the same colours. No text. Plain flat bright green background with empty space on all sides. No ground, no floor, no shadow."
+ }
+]

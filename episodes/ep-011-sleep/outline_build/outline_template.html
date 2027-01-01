@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story of Everything, Episode 11: The Sleep outline</title>
+<meta name="claude:search" content="Outline for a five-chapter explainer video on sleep and dreams: from an Egyptian dream book of about 1220 BC to talking with a sleeper inside a dream in 2021 and helping people with nightmares. Opening in four pictures, five chapters side by side (temple, drum, cave, tomato fight, new ending), the structure (Nora's bed through the night), note boxes, four spare chapters, decisions and sources. Also known as a video treatment, beat sheet or script plan.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;800&display=swap">
+<style>
+/* One night from top to bottom: lamp light, dusk, deep night, a dream in pink, and morning. */
+:root{--bg:#fbf8ff;--ink:#221f45;--soft:#565279;--link:#4338a8;--tint:#ece8fb;--paper:#fffdf7;--night:#262a5e;--pale:#f7f3ff;--gold:#ffd98a;
+  --f0:#f6d7a4;--f1:#f8c3a0;--f2:#6d2f3c;--f3:#211b2b;--f4:#f9c3d0;--f5:#fbe3a6;--f6:#6b2f45}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#14152f;--ink:#eeebff;--soft:#b7b2dc;--link:#b9b0ff;--tint:#1e2045;--paper:#23254c;--night:#2b2f6b;
+  --f0:#4a3618;--f1:#5a3024;--f2:#4f202b;--f3:#0d0a14;--f4:#592c40;--f5:#4c3c12;--f6:#4b2031;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#14152f;--ink:#eeebff;--soft:#b7b2dc;--link:#b9b0ff;--tint:#1e2045;--paper:#23254c;--night:#2b2f6b;
+  --f0:#4a3618;--f1:#5a3024;--f2:#4f202b;--f3:#0d0a14;--f4:#592c40;--f5:#4c3c12;--f6:#4b2031;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.55 Nunito,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.band,.floor{padding:clamp(30px,4vw,58px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3{font-family:"Baloo 2","Segoe UI",system-ui,sans-serif;font-weight:700;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(31px,4vw,50px);max-width:23ch}h2{font-size:clamp(27px,3vw,38px);margin-bottom:12px}h3{font-size:26px}
+p{margin:0 0 12px;max-width:66ch}a{color:var(--link)}
+svg{display:block;width:100%;height:auto;border-radius:14px}
+figure{margin:0}figcaption{font-size:16px;line-height:1.4;margin-top:10px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.hero,.need{background:var(--night);color:var(--pale)}
+.ep{margin:0 0 10px;font-size:16px;font-weight:600}.lede{margin:14px 0 0;font-size:20px}
+.leap{display:grid;gap:22px 26px;margin-top:26px;max-width:1010px}.leap figcaption{font-size:18px;font-weight:800}
+@media(min-width:720px){.leap{grid-template-columns:1fr 1fr}}
+.strip{display:grid;gap:18px 16px;grid-template-columns:1fr 1fr;margin:20px 0 30px}
+@media(max-width:430px){.strip{grid-template-columns:1fr}}
+@media(min-width:900px){.strip{grid-template-columns:repeat(4,1fr)}}
+.talk{display:grid;gap:14px 48px}
+@media(min-width:940px){.talk{grid-template-columns:minmax(0,1fr) minmax(0,380px)}.talk textarea{min-height:15em}}
+.steps{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:26px}
+.steps li{display:grid;gap:6px 18px;align-items:start}.steps p{margin:0 0 6px;font-size:16px;line-height:1.5}
+.steps .q{font:700 21px/1.15 "Baloo 2","Segoe UI",sans-serif;margin:4px 0 6px}.steps .when{color:var(--soft)}
+@media(min-width:560px){.steps li{grid-template-columns:minmax(0,250px) minmax(0,1fr)}}
+@media(min-width:1080px){.steps{grid-template-columns:repeat(5,1fr);gap:20px}.steps li{grid-template-columns:none;align-content:start}.steps .q{margin-top:10px;min-height:2.3em}}
+.beds{list-style:none;margin:24px 0;padding:0;display:grid;gap:22px 18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.beds b{display:block;font:700 21px/1.2 "Baloo 2","Segoe UI",sans-serif;margin-top:8px}.beds span{font-size:16px;line-height:1.45;display:block}
+.need .card{background:var(--paper);color:var(--ink);border-radius:16px;padding:24px 26px 14px;max-width:900px}
+.need ol{margin:0;padding-left:1.3em;max-width:70ch}.need li{margin-bottom:12px;padding-left:4px}
+.floor{background:var(--fl);color:var(--fi,var(--ink))}
+.f0{--fl:var(--f0)}.f1{--fl:var(--f1)}.f2{--fl:var(--f2)}.f3{--fl:var(--f3)}.f4{--fl:var(--f4)}.f5{--fl:var(--f5)}.f6{--fl:var(--f6)}
+.f2,.f3,.f6{--fi:var(--pale)}
+.ch{display:grid;gap:14px 40px}
+.fig{max-width:360px}.fig span{display:block;margin-top:8px;font-size:16px;line-height:1.4}
+.time{margin:4px 0 8px;font-size:16px;font-variant-numeric:tabular-nums}
+.track{position:relative;height:8px;border-radius:4px;background:color-mix(in srgb,currentColor 20%,transparent);margin-bottom:16px;max-width:66ch}
+.track i{position:absolute;inset-block:0;left:calc(var(--a)/{{RUN}}*100%);width:calc((var(--b) - var(--a))/{{RUN}}*100%);border-radius:4px;background:currentColor}
+.side{align-self:start;display:grid;gap:14px;font-size:16px;line-height:1.5}.side b{display:block}.side p{margin:0}
+.side .good{background:var(--paper);color:var(--ink);border-radius:12px;padding:14px 16px}
+.own{display:block;font-size:16px;font-weight:600;max-width:66ch}
+.own textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:17px;font-weight:400;line-height:1.5;color:var(--ink);background:var(--paper);border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:10px;padding:10px 12px;resize:vertical}
+.said{display:block;min-height:1.5em;font-weight:400}
+@media(min-width:700px){.ch{grid-template-columns:230px minmax(0,1fr)}.side,.ch .own{grid-column:2}}
+@media(min-width:1060px){.ch{grid-template-columns:240px minmax(0,1fr) 290px}.side{grid-column:3;grid-row:1/span 2}}
+.tint{background:var(--tint)}
+.cols{display:grid;gap:26px 44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:22px}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.four{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:26px 22px}.four h3{margin:12px 0 6px}
+.cols h3{font-size:21px;margin-bottom:8px}.cols p{margin:0}.four p,.cols ul{font-size:16px}
+.cols ul{margin:0;padding:0;list-style:none}.cols li{margin-bottom:9px}
+.wide{margin-top:22px}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <p class="ep">Story of Everything · Episode 11 · The Sleep, outline 1</p>
+  <h1>How do we get from bread on your face to talking with somebody inside a dream?</h1>
+  <p class="lede">The film tells how people learned what happens when we sleep, and how they can help when dreams are terrible. It takes 13 minutes and is made so that children can watch it before bed. No script is written yet.</p>
+  <div class="leap">
+    <figure>{{CURE}}<figcaption>Egypt, about 3,200 years ago: a cure for bad dreams</figcaption></figure>
+    <figure>{{VOICE}}<figcaption>America, 2021: a question for somebody who is asleep</figcaption></figure>
+  </div>
+</div></header>
+
+<main>
+<section class="floor f0" id="opening"><div class="in">
+  <h2>The opening</h2>
+  <div class="strip">{{STRIP}}</div>
+  <div class="talk"><div>{{OPENING}}</div>{{NOTE_OPENING}}</div>
+</div></section>
+
+<section class="band" id="chapters"><div class="in">
+  <h2>Five chapters, five questions</h2>
+  <p>In time order. Every answer leads to the next question. Two of them need a sleeper with wires, but there we look at something else: the giant drum, and the dream itself.</p>
+  <ol class="steps">{{STEPS}}</ol>
+</div></section>
+
+<section class="band tint" id="structure"><div class="in">
+  <h2>The structure: Nora’s night</h2>
+  <p>Nora is nine, and the same bad dream keeps coming back. After every chapter we return to her bed at a later hour, and each time we can see one more thing. That shows how far we have come, because sleep has no number that gets better and better.</p>
+  <ol class="beds">{{BEDS}}</ol>
+  <div class="talk"><div>
+    <p><b>The whale is there from the start.</b> It is the toy on her bed. In chapter 5 she draws it as the new ending for her dream. Two weeks later, at the same hour of the night, the shadow turns out to be her whale. At the very end it swims over Mars.</p>
+    <p><b>Every chapter goes the same way:</b> a real scene, how it works, shown with one thing from home (a pot of soup, waves at sea, an old watch, a tomato fight, a smell that brings back a summer), what it gave us, and what was still missing.</p>
+  </div>{{NOTE_STRUCTURE}}</div>
+</div></section>
+
+<section class="band need" id="need"><div class="in"><div class="card">
+  <h2>What I need from you</h2>
+  <ol>
+    <li>Is this the way you want it to go? Say go in the chat, and I write the script. Or write what to change. There is a box under every chapter, and it saves as you type.</li>
+    <li>{{TITLE}}</li>
+  </ol>
+</div></div></section>
+
+  {{CHAPTERS}}
+</main>
+
+<section class="band" id="spares"><div class="in">
+  <h2>Other chapters you could swap in</h2>
+  <div class="cols four">{{SPARES}}</div>
+  <div class="wide">{{NOTE_SPARES}}</div>
+</div></section>
+
+<section class="band tint"><div class="in">
+  <h2>What I decided, and why</h2>
+  <div class="cols two">{{DECIDED}}</div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Where the facts come from</h2>
+  <p>{{CHECKED}}</p>
+  <div class="cols">{{SOURCES}}</div>
+</div></section>
+
+<script>
+// notes: one document per box in the artifact's db
+const boxes = [...document.querySelectorAll("textarea[data-id]")], timer = {}, touched = {}, busy = {};
+const say = (b, text) => b.parentElement.querySelector(".said").textContent = text;
+const OFF = "Not saved here. Please paste your note in the chat.";
+let db = null, state = "waiting";
+async function save(b) {
+  clearTimeout(timer[b.id]);
+  if (state !== "ready") return say(b, state === "off" ? OFF : "Waiting to save…");
+  if (busy[b.id]) return;  // the running save looks again when it is done
+  const note = b.value.trim();
+  busy[b.id] = true; say(b, "Saving…");
+  try { await db.collection("outline-v1").doc(b.dataset.id).set({ note, at: new Date().toISOString() }); }
+  catch { busy[b.id] = false; return say(b, OFF); }
+  busy[b.id] = false;
+  if (b.value.trim() !== note) return save(b);
+  touched[b.id] = false; say(b, "Saved");
+}
+for (const b of boxes) b.addEventListener("input", () => { touched[b.id] = true; clearTimeout(timer[b.id]); timer[b.id] = setTimeout(() => save(b), 900); });
+const off = () => { if (state === "ready") return; state = "off"; boxes.filter(b => touched[b.id]).forEach(b => say(b, OFF)); };
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) return off();
+  const t = setTimeout(off, 15000);
+  db.collection("outline-v1").onSnapshot(snap => {
+    clearTimeout(t);
+    for (const d of snap.docs) { const b = boxes.find(x => x.dataset.id === d.id); if (b && !touched[b.id] && document.activeElement !== b) b.value = d.data().note || ""; }
+    if (state !== "ready" && !snap.metadata?.fromCache) { state = "ready"; boxes.filter(b => touched[b.id]).forEach(save); }
+  }, () => { clearTimeout(t); off(); });
+})();
+</script>
+</body>
+</html>
