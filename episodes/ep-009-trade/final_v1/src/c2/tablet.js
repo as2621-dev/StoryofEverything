@@ -1,0 +1,4 @@
+// p20: the oldest complaint from a customer that we know of is written on clay. It is about bad copper
+const sc = COLD.open(PART, { date: "UR, ABOUT 3,800 YEARS AGO" }), G0 = sc.world(-1, B + 1), tC = W(20, "bad copper") - 0.25; S("rect", { x: -40, y: -40, width: 2000, height: 1160, fill: TR.paper(G0, "#CDAA78") }, G0); COLD.halo(G0, "#FFF0CC", 900).at(960, 500, 0.9, 1); const a = V4.pic(G0, "tr-tablet", { h: 780, shadow: true }), b = V4.pic(G0, "tr-copper", { w: 470, shadow: true }), t1 = V4.tag(G0, "“You treat me like nobody!”", { size: 62 }), t2 = V4.tag(G0, "bad copper", { size: 84, color: C.red });
+sc.on((t) => { const u = seg(t, tC - 0.35, tC + 0.35, E.io2), l = land(t, A + 0.7), m = land(t, W(20, "copper") - 0.05); a.at(mix(960, 560, u), 520, { r: -3 + Math.sin(t * 0.7), s: 1 + 0.015 * (t - A) }); b.at(mix(2400, 1370, u), 530, { r: 6 + 1.2 * Math.sin(t) }); V4.op(t1.g, 0); t2.at(1370, 850, { s: m.s, o: m.o, r: -2 }); }, -1, B + 1);
+sc.done();

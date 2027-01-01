@@ -1,0 +1,4 @@
+// p58: but a plan gets there in less than half an hour, as light. At the farthest it takes 22 minutes
+const sc = COLD.open(PART, { theme: "navy" }), CAM = sc.world(-1, B + 1), tG = W(58, "gets there") - 0.35, tH = W(58, "less than half") - 0.1; const s1 = V4.stars(CAM, "pl1", 240, [0, 0, 1920, 1080]), e = V4.globe(CAM, { sea: "#4B93B4", land: "#E3D8B6" }), m = TR.planet(CAM, 190, "mars"), lp = TR.lightPlan(CAM, 100), ck = GPS.clock(CAM, 170, { num: "arabic" }), tg = V4.tag(CAM, "less than 30 minutes", { size: 82, color: C.red });
+sc.on((t) => { TR.push(CAM, t, A, B, 1, 1.04, 960, 560); s1(t); e.look(20 + 8 * t, 14, 210, 300, 640); m.at(1610, 600, { r: 5 * Math.sin(t * 0.4) }); const u = seg(t, tG, tH + 1.0, E.lin); lp.paint(t, tG, tH + 1.0 - tG, 330, 600, 1600, 580, { arc: 50, k0: 1.1, k1: 0.9 }); ck.set(22 * u, 0); ck.at(960, 300, {}); const l = land(t, tH); tg.at(960, 860, { s: l.s, o: l.o }); }, -1, B + 1);
+sc.done();

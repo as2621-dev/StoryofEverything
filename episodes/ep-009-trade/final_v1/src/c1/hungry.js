@@ -1,0 +1,6 @@
+// p11: and when I have nothing to eat, I can come and stay with you
+const sc = COLD.open(PART, {}), D1 = sc.world(-1, B + 1), D2 = sc.world(-1, B + 1), tC = W(11, "i can come") - 0.3, H = 1015; const b1 = V4.pic(D1, "tr-b-dry", { w: 2200 }), M = TR.man(D1, 660, "friend1b"), dl = V4.clouds(D1, []);
+TR.bg(D2, "tr-b-camp"); const s1 = V4.stars(D2, "hu", 90, [0, 0, 1920, 430]), gl = COLD.halo(D2, "#F7A94B", 700); V4.draw(D2, [{ d: "M1100,992 L1300,966 L1306,984 L1110,1008 Z", fill: "#5B4128" }, { d: "M1112,966 L1306,994 L1300,1010 L1106,984 Z", fill: "#6E5134" }]); const S2 = V4.pic(D2, "tr-friendsit", { h: 500, ax: 0.5, ay: 0.985 }), fr = FX.fire(D2, [[1160, 985, 52, 170, -5], [1210, 990, 62, 230, -5], [1255, 986, 46, 150, -5]]), M2 = TR.man(D2, 650, "friend1b");
+sc.on((t) => { const w = 250 * (t - A + 0.4); b1.at(1090 - 0.2 * w, 540); M.walk(420 + w * 0.8, H, w, { a: 1 }); s1(t); gl.at(1190, 860, 0.86 + 0.08 * Math.sin(t * 9) + 0.05 * Math.sin(t * 23), 1); S2.at(760, 990, { r: 0.5 * Math.sin(t * 1.2) }); fr.paint(t); const v = seg(t, tC, tC + 1.7, E.out2), x = 2020 - 540 * v; M2.walk(x, H - 20, 540 * v, { a: 1 - seg(t, tC + 1.2, tC + 1.7), dir: -1 }); }, -1, B + 1);
+V4.slide(sc, D1, D2, tC, 0.5, "x", 1);
+sc.done();

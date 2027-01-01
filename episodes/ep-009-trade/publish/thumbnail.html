@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><title>ep-009 thumbnails: open with #stone or #swap</title>
+<style>
+@font-face{font-family:Newsreader;src:url(../../../kit/assets/fonts/Newsreader.woff2) format("woff2");font-weight:400 800}
+body{margin:0;background:#0d1b28}#r{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden}
+.bg{position:absolute;left:0;top:0;width:1920px;height:1088px}
+.t{position:absolute;font:800 220px/.94 Newsreader,serif;letter-spacing:-.022em;color:#F8F0DD;white-space:nowrap;text-shadow:0 4px 0 rgba(6,18,28,.35),0 10px 14px rgba(4,14,22,.5),0 24px 60px rgba(4,14,22,.55)}
+.t b{font-weight:800;color:#FFC247}.t i{font-style:normal;font-size:.5em;letter-spacing:-.01em;margin-right:-.06em}
+svg{position:absolute;left:0;top:0}.sh{position:absolute;top:0;height:1080px}
+</style><div id="r"></div><script>
+const r=document.getElementById("r"),v=location.hash.slice(1)||"stone",A="thumb_art/";
+// the picture moved to the right; the gap on the left is its own sky, mirrored
+const wide=(f,dx)=>`<div class="sh" style="left:${dx-1920}px;width:1920px;background:url(${A}${f});transform:scaleX(-1)"></div><img class="bg" src="${A}${f}" style="left:${dx}px">`;
+// a paper price tag on a red thread: x,y = the knot it hangs from, a = how it hangs
+const tag=(x,y,a,s,txt)=>`<svg width="1920" height="1080" viewBox="0 0 1920 1080"><defs><filter id="sh" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="4" dy="10" stdDeviation="9" flood-color="#04101a" flood-opacity=".6"/></filter></defs><g transform="translate(${x},${y}) rotate(${a}) scale(${s})"><path d="M0,0 C-6,26 6,50 0,84" fill="none" stroke="#C8392B" stroke-width="9" stroke-linecap="round"/><g filter="url(#sh)"><path d="M-46,64 L46,64 L104,128 V300 Q104,316 88,316 H-88 Q-104,316 -104,300 V128 Z M0,82 a15,15 0 1 0 .01,0 Z" fill="#F6E9C9" fill-rule="evenodd" stroke="#C9AE74" stroke-width="4"/></g><circle cy="97" r="17" fill="none" stroke="#B08A45" stroke-width="7"/><path d="M0,60 C-5,72 -4,84 0,97" fill="none" stroke="#C8392B" stroke-width="9" stroke-linecap="round"/><text y="258" text-anchor="middle" font-family="Newsreader,serif" font-weight="800" font-size="132" letter-spacing="-4" fill="#B5301F">${txt}</text></g></svg>`;
+const D={
+stone:wide("stone.png",84)+tag(752,326,-6,.98,"$1")+`<div class="t" style="left:70px;top:652px;font-size:194px;line-height:.97"><i>From</i> Stone<br><i>to</i> <b>Moon</b></div>`,
+swap:`<img class="bg" src="${A}swapb-4.png">`+tag(1040,628,5,.86,"$1")+`<div class="t" style="left:1476px;top:22px;font-size:152px"><b>Deal?</b></div>`};
+r.innerHTML=D[v];document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))).then(()=>window.ready=true);
+</script>

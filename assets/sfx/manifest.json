@@ -1272,5 +1272,32 @@
    "title": "screen dark",
    "credit": "made for this channel with episodes/ep-009-trade/build_r1/make_sfx.py"
   }
+ ],
+ "bow_drill": [
+  {
+   "file": "bow_drill_1.wav",
+   "duration": 3.0,
+   "license": "own",
+   "title": "bow drill",
+   "credit": "made for this channel with episodes/ep-009-trade/build_r1/make_sfx.py"
+  }
+ ],
+ "ship_horn": [
+  {
+   "file": "ship_horn_1.wav",
+   "duration": 3.4,
+   "license": "own",
+   "title": "ship horn",
+   "credit": "made for this channel with episodes/ep-009-trade/build_r1/make_sfx.py"
+  }
+ ],
+ "printer_3d": [
+  {
+   "file": "printer_3d_1.wav",
+   "duration": 3.6,
+   "license": "own",
+   "title": "printer 3d",
+   "credit": "made for this channel with episodes/ep-009-trade/build_r1/make_sfx.py"
+  }
  ]
 }

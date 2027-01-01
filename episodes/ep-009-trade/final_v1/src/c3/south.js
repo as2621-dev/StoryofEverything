@@ -1,0 +1,4 @@
+// p23: the pepper comes from the south of India, almost 3,000 miles away
+const sc = COLD.open(PART, {}), G0 = sc.world(-1, B + 1), CL = TR.cloth(G0).state(3), th = CL.way("pepper", 5), b = V4.pic(CL.it, "tr-pepper", { w: 40, shadow: true }), p = CL.P([56, 18]), tM = W(23, "three thousand"), n1 = V4.tag(CL.ne, "Egypt", { size: 17 }), n2 = V4.tag(CL.ne, "India", { size: 17 }), q1 = CL.P([29, 26]), q2 = CL.P([78, 15.6]), tg = V4.tag(G0, "almost 3,000 miles", { size: 92, color: C.red });
+sc.on((t) => { const u = seg(t, W(23, "it comes") - 0.1, tM + 0.5, E.io2), q = th.at(1 - u), l = land(t, tM), k = land(t, W(23, "south of india")); CL.view(p[0], p[1] + 6, mix(3.6, 4, seg(t, A - 0.3, B, E.sine))); th.paint(1 - u, 1); b.at(q[0], q[1]); n1.at(q1[0], q1[1]); n2.at(q2[0] + 10, q2[1] - 12, { s: k.s, o: k.o }); tg.at(960, 930, { s: l.s, o: l.o }); }, -1, B + 1);
+sc.done();

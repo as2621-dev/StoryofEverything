@@ -1,0 +1,6 @@
+// p9: swapping is hard. You have a fish and want a warm fur. The man with the fur wants a black stone
+const sc = COLD.open(PART, { date: "ABOUT 300,000 YEARS AGO" }), CAM = sc.world(-1, B + 1), H = 1015; TR.bg(CAM, "tr-b-river"); const a = TR.still(CAM, 690, "fish"), b = TR.still(CAM, 720, "fur", { ph: 2 }), tF = W(9, "warm fur"), tD = W(9, "doesn't like"), tS = W(9, "black stone"), tN = W(9, "so now");
+const t1 = TR.thought(CAM, 155, {}), t2 = TR.thought(CAM, 155, {}), t3 = TR.thought(CAM, 155, {}), i1 = V4.pic(t1.in, "tr-furpelt", { w: 225 }), i2 = V4.pic(t2.in, "tr-fishthing", { w: 240 }), i3 = V4.pic(t3.in, "tr-stone", { w: 190 }), X = GPS.cross(CAM, 105);
+sc.on((t) => { TR.push(CAM, t, A, B, 1, 1.07, 960, 620); i1.at(0, 0); i2.at(0, 0, { r: -10 }); i3.at(0, 0); const sh = seg(t, tD, tD + 0.3) - seg(t, tD + 1.2, tD + 1.5); a.at(570, H, t); b.at(1350, H, t, { dir: -1, r: 2.2 * Math.sin(t * 9) * sh });
+  t1.at(515, 350, 285, 290, seg(t, W(9, "you want") - 0.3, tF - 0.05, E.lin)); const o2 = 1 - seg(t, tS - 0.75, tS - 0.5); t2.at(1415, 345, 1640, 300, seg(t, tD - 0.75, tD - 0.05, E.lin), { o: o2 }); X.at(1640, 300, { u: seg(t, tD + 0.35, tD + 0.75, E.lin), o: o2 }); t3.at(1415, 345, 1640, 300, seg(t, tS - 0.6, tS + 0.05, E.lin)); }, -1, B + 1);
+sc.done();

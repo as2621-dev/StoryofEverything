@@ -1,0 +1,4 @@
+// p48: which one has your shoes in it?
+const sc = COLD.open(PART, {}), G0 = sc.world(-1, B + 1), tY = W(48, "your shoes") - 0.35; S("rect", { x: -80, y: -80, width: 2100, height: 1260, fill: TR.paper(G0, "#22333D") }, G0); const NX = 8, NY = 7, WL = []; for (let j = 0; j < NY; j++) for (let i = 0; i < NX; i++) WL.push([TR.box(G0, 236, 146, (i * 5 + j * 3) % 7, { flat: true, q: true }).at(134 + i * 242 - (j % 2) * 26, 152 + j * 152), i, j]); const L = TR.lens(G0, 215, { fill: "#F4E6C6" }), s = V4.pic(L.in, "tr-shoes", { w: 340 });
+sc.on((t) => { TR.push(G0, t, A, B, 1, 1.05, 960, 540); WL.forEach((q) => q[0].q.at(0, 0, { r: 5 * Math.sin(t * 2.4 + q[1] * 1.3 + q[2]), s: 1 + 0.08 * Math.sin(t * 3 + q[1] + q[2] * 2) })); const u = clamp((t - tY) / 0.5, 0, 1); s.at(0, 6, { r: 3 * Math.sin(t * 2) }); L.at(960, 560, { s: Math.max(0.01, E.back(u)), o: u > 0 ? 1 : 0 }); }, -1, B + 1);
+sc.done();

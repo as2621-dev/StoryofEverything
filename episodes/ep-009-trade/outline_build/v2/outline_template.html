@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story of Everything, Episode 9: The Trade outline</title>
+<meta name="claude:search" content="Second outline for a five-chapter explainer video on trade, told with five small things: a stone, a bead, a peppercorn, a chili and a grain of rice. First swaps, Harappa and Mesopotamia, the real Silk Road with India in the middle, big ships, commodities, then the Moon and the stars. With proofs, note boxes, spare chapters, decisions and sources. Also known as a video treatment or script plan.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+/* The page travels with the film: sand, a yellow morning, brick, a turquoise sea, the deep blue ocean, an evening in Osaka, space. */
+:root{--bg:#fdf9f0;--ink:#2b2017;--soft:#5d4c3d;--link:#7c3412;--tint:#f5ead3;--paper:#fffdf7;
+  --sky:#a9ddd8;--f0:#efd49a;--f1:#fbe3a6;--f2:#efb893;--f3:#9bdbd1;--f4:#17395f;--f5:#ecd6e2;--f6:#131a3b;--pale:#f8efdc}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b1511;--ink:#f5ebdc;--soft:#c9b8a3;--link:#f2b27a;--tint:#2a2019;--paper:#2e241d;
+  --sky:#124844;--f0:#4a3917;--f1:#4b3a12;--f2:#5a2f1c;--f3:#124844;--f4:#122f50;--f5:#442c3d;--f6:#0d1230;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1b1511;--ink:#f5ebdc;--soft:#c9b8a3;--link:#f2b27a;--tint:#2a2019;--paper:#2e241d;
+  --sky:#124844;--f0:#4a3917;--f1:#4b3a12;--f2:#5a2f1c;--f3:#124844;--f4:#122f50;--f5:#442c3d;--f6:#0d1230;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.band,.floor{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3,h4{font-weight:800;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,3.7vw,46px);max-width:24ch}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+h3{font-size:24px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:var(--link)}
+svg{display:block;width:100%;height:auto}
+figure{margin:0}figcaption{font-size:16px;line-height:1.4;margin-top:10px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.n{display:inline-grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#c8281c;color:#fff;font:800 16px/1 Rubik,"Segoe UI",system-ui,sans-serif;flex:none}
+
+.hero{background:var(--sky)}
+.hero .ep{margin:0 0 10px;font-size:16px;font-weight:500}.hero .lede{margin:14px 0 0;font-size:19px}
+.leap{display:grid;gap:22px 26px;margin-top:26px;max-width:1010px}
+.leap figcaption{font-size:18px;font-weight:700}
+@media(min-width:720px){.leap{grid-template-columns:1fr 1fr}}
+
+.strip{display:grid;gap:18px 16px;grid-template-columns:1fr 1fr;margin:20px 0 30px}
+.strip svg,.steps svg,.last svg{border-radius:10px}
+@media(min-width:900px){.strip{grid-template-columns:repeat(4,1fr)}}
+
+.steps{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:26px}
+.steps li{display:grid;gap:6px 18px;align-items:start}
+.steps p{margin:0 0 8px;font-size:16px;line-height:1.5}
+.steps .circle{display:flex;gap:9px;align-items:center;font-weight:700;line-height:1.25;margin:2px 0 10px}
+.steps h3{font-size:22px}.steps .topic{font-weight:700;margin:3px 0 2px}.steps .when{font-size:15px;margin:0 0 8px}
+.steps .far{font-weight:500}.steps .far b{font-weight:800}
+@media(min-width:560px){.steps li{grid-template-columns:minmax(0,250px) minmax(0,1fr)}}
+@media(min-width:1080px){.steps{grid-template-columns:repeat(5,1fr);gap:20px}.steps li{grid-template-columns:none;margin-top:calc((4 - var(--i))*24px)}.steps .circle{margin-top:12px}}
+
+.frame{display:grid;gap:26px 48px;align-items:start}
+@media(min-width:940px){.frame{grid-template-columns:minmax(0,1fr) minmax(0,480px)}}
+.way{margin:18px 0 0;display:grid;gap:12px}.frame .own{margin-top:22px}
+.way h3{font-size:20px}
+.way dl{margin:0;display:grid;gap:9px}.way dt{font-weight:700}.way dd{margin:0}
+@media(min-width:560px){.way dl{grid-template-columns:auto minmax(0,1fr);gap:9px 20px}}
+.wide{margin-top:24px}.gap{margin-top:26px}
+.talk{display:grid;gap:14px 48px}
+@media(min-width:940px){.talk{grid-template-columns:minmax(0,1fr) minmax(0,380px)}.talk textarea{min-height:15em}}
+
+.need{background:var(--sky)}
+.need .card{background:var(--paper);border-radius:12px;padding:24px 26px 14px;max-width:900px}
+.need ol{margin:0;padding-left:1.3em;max-width:70ch}.need li{margin-bottom:12px;padding-left:4px}
+
+.floor{background:var(--fl);color:var(--fi,var(--ink))}
+.f0{--fl:var(--f0)}.f1{--fl:var(--f1)}.f2{--fl:var(--f2)}.f3{--fl:var(--f3)}.f4{--fl:var(--f4)}.f5{--fl:var(--f5)}.f6{--fl:var(--f6)}
+.f4,.f6{--fi:var(--pale)}
+.ch{display:grid;gap:14px 40px}
+.fig b{display:block;font-size:28px;font-weight:800;line-height:1.1;margin-top:10px}
+.fig span{display:block;margin-top:8px;font-size:15px;line-height:1.4}
+.last{max-width:360px}
+.spares{display:grid;gap:26px 24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin:22px 0}
+.spares svg{border-radius:10px}.spares h3{font-size:20px;margin:12px 0 6px}.spares p{margin:0 0 8px;font-size:16px;line-height:1.5}
+.time{margin:4px 0 8px;font-size:15px;font-variant-numeric:tabular-nums}
+.track{position:relative;height:8px;border-radius:4px;background:color-mix(in srgb,currentColor 20%,transparent);margin-bottom:16px;max-width:66ch}
+.track i{position:absolute;inset-block:0;left:calc(var(--a)/{{RUN}}*100%);width:calc((var(--b) - var(--a))/{{RUN}}*100%);border-radius:4px;background:currentColor}
+.side{align-self:start;display:grid;gap:14px;font-size:16px;line-height:1.5}.side b{display:block}.side p{margin:0}
+.side .good{background:var(--paper);color:var(--ink);border-radius:10px;padding:14px 16px}
+.own{display:block;font-size:15px;font-weight:500;max-width:66ch}
+.own textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:17px;font-weight:400;line-height:1.5;color:var(--ink);background:var(--paper);border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:8px;padding:10px 12px;resize:vertical}
+.said{display:block;min-height:1.5em;font-weight:400}
+@media(min-width:700px){.ch{grid-template-columns:196px minmax(0,1fr)}.side,.ch .own{grid-column:2}}
+@media(min-width:1060px){.ch{grid-template-columns:200px minmax(0,1fr) 300px}.side{grid-column:3;grid-row:1/span 2}}
+
+.proofs{display:grid;gap:26px 26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));margin:14px 0 34px}
+.proofs svg{border-radius:10px}.proofs h4{font-size:19px;margin:12px 0 5px}.proofs p{margin:0;font-size:16px;line-height:1.5}
+@media(min-width:940px){.proofs{grid-template-columns:repeat(3,1fr)}}
+.tint{background:var(--tint)}
+.cols{display:grid;gap:26px 44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:22px}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.cols h3{font-size:20px;margin-bottom:8px}.cols p{margin:0}
+.cols ul{margin:0;padding:0;list-style:none;font-size:16px}.cols li{margin-bottom:9px}
+
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <p class="ep">Story of Everything · Episode 9 · The Trade, outline 2</p>
+  <h1>How did we get from a black stone in Kenya to dust from the Moon?</h1>
+  <p class="lede">And what will we trade when some of us live on other planets? The film gets there with five small things, in about 13 and a half minutes, and children can follow it. No script is written yet.</p>
+  <p class="lede"><b>New since outline 1:</b> it begins with the very first swaps. Then come Harappa and Mesopotamia, the real Silk Road with India in the middle, the big ships and commodities. China is only named to put the old story right. And there are proofs.</p>
+  <div class="leap">
+    <figure>{{STONE}}<figcaption>Kenya, about 300,000 years ago</figcaption></figure>
+    <figure>{{MOON}}<figcaption>The Moon: NASA has ordered this dust for one dollar</figcaption></figure>
+  </div>
+</div></header>
+
+<main>
+<section class="floor f0" id="opening"><div class="in">
+  <h2>The opening</h2>
+  <p>Somebody picks up a stone that comes from far away. Then we are on the Moon, next to a jar of dust.</p>
+  <div class="strip">{{STRIP}}</div>
+  <div class="talk"><div>{{OPENING}}</div>{{NOTE_OPENING}}</div>
+</div></section>
+
+<section class="band" id="chapters"><div class="in">
+  <h2>The five chapters, side by side</h2>
+  <p>Each one has one small thing, its own place and its own question. The distance grows every time, and each chapter ends on what is still missing.</p>
+  <ol class="steps">{{STEPS}}</ol>
+</div></section>
+
+<section class="band tint" id="proofs"><div class="in">
+  <h2>The proofs</h2>
+  <p>You asked for proofs for the Silk Road and for the big ships. Each of these is a thing you can see in the film.</p>
+  {{PROOFS}}
+  <div class="cols">
+    <div><h3>What speaks against it</h3><p>Caravans really did cross Asia, with silk and with new religions. Silk did reach Rome: in 408 the city had to give King Alaric 4,000 silk shirts, together with 3,000 pounds of pepper. Coins are only one sign. And all this is about Roman times, not about all of history. That is why the film says “in Roman times”.</p></div>
+    <div><h3>Is it propaganda?</h3><p>Partly. The name “Silk Road” is older than today’s Chinese state: a German geographer made it famous in 1877. But the “Maritime Silk Road”, the one over the sea, was built up by Chinese state offices and researchers since the 1980s. The historian Tansen Sen shows how, and uses the word propaganda. I would leave the word out of the film and let people see the jar and the coins.</p></div>
+    <div><h3>The book you meant</h3><p>“The Golden Road” by William Dalrymple, a Scottish historian, came out in 2024. It says what you said: the main road went through India, mostly over the sea. I have read a long article by Dalrymple, two interviews and three reviews, but not the book itself. Critics say it now makes India too big, as others made China too big. So I looked for proofs outside the book.</p></div>
+  </div>
+  <div class="gap">{{NOTE_PROOFS}}</div>
+</div></section>
+
+<section class="band" id="structure"><div class="in">
+  <div class="frame">
+    <div>
+      <h2>The structure: one cloth and five small things</h2>
+      <p>The cloth is a map of the world. In every chapter we find one small thing and ask the same question: <b>How did this get here?</b> At the end of the chapter we come back to the cloth. The thing is sewn on where it was found, and a red thread runs to where it came from.</p>
+      <p>At first America is folded away, because the traders in the first three chapters don’t know about it. So India lies right in the middle. In chapter 4 we open the fold. In chapter 5 nobody can say where the thread begins, so the threads run everywhere.</p>
+      <p>One number grows all the time: 55 miles, 1,400 miles, 5,000 miles, 10,000 miles. For the rice nobody knows it. For the Moon it is 239,000.</p>
+      <p>Every chapter begins with a card, and the narrator says its name: the stone, the bead, the peppercorn. After each “How did this get here?” the film waits a moment, so that children can guess.</p>
+      <div class="way">
+        <h3>Every chapter goes the same way, for example the peppercorn</h3>
+        <dl>
+          <dt>We find a small thing</dt><dd>A jar of pepper in the desert of Egypt.</dd>
+          <dt>We ask how it got here</dt><dd>It comes from India, almost 3,000 miles away.</dd>
+          <dt>A thing from home shows how it works</dt><dd>Hot sand and cool water at the beach. In the other chapters it is dinner with the family, a nickel, toy blocks, a cup of sugar and a hot potato.</dd>
+          <dt>What it gave us</dt><dd>Pepper in Britain and Roman gold in India.</dd>
+          <dt>What is still missing</dt><dd>The net ends at the great oceans.</dd>
+          <dt>Back to the cloth</dt><dd>The threads cross at India.</dd>
+        </dl>
+      </div>
+      <p class="wide">The part about slavery is told in its own, quieter way.</p>
+      <p><b>The film opens and closes with the same question.</b> First somebody finds a black stone in Kenya. In the end somebody finds a golden record in space.</p>
+    </div>
+    <div><figure>{{CLOTH}}<figcaption>The cloth at the end of the film. The numbers are the five chapters. The pale part on the left is folded away until chapter 4.</figcaption></figure>{{NOTE_STRUCTURE}}</div>
+  </div>
+</div></section>
+
+<section class="band need" id="need"><div class="in"><div class="card">
+  <h2>What I need from you</h2>
+  <ol>
+    <li>Is this the way you want it to go? Say go in the chat, and I write the script. Or write what to change.</li>
+    <li>{{TITLE}}</li>
+  </ol>
+</div></div></section>
+
+  {{CHAPTERS}}
+</main>
+
+<section class="band" id="spares"><div class="in">
+  <h2>Other chapters you could swap in</h2>
+  <div class="spares">{{SPARES}}</div>
+  {{NOTE_SPARES}}
+</div></section>
+
+<section class="band tint"><div class="in">
+  <h2>What I decided, and why</h2>
+  <div class="cols two">
+    <div><h3>Five small things</h3><p>You gave me the order: the first swaps, Harappa, the sea, the big ships, commodities, the future. I gave every part one small thing that fits in your hand, so that children always know what we are following.</p></div>
+    <div><h3>China is named in two sentences</h3><p>There was never one road from China to Rome, and hardly any Roman coins have been found in China. The film needs these two to put the old story right. If you want no China at all, they can go.</p></div>
+    <div><h3>Slavery is shorter now</h3><p>You didn’t say anything about it. It had a chapter of its own, and now it is about one minute inside the big ships. I kept it, because these ships did that, too. If you want the long version back, the film gets about two minutes longer. There are no chains and no pictures from inside a ship. One thing the film leaves out, and you should know it: later Broteer bought three men himself.</p></div>
+    <div><h3>By boat or by land?</h3><p>You wrote “inland trading” between Harappa and Mesopotamia. So the chapter shows the way over the mountains first. The blue stones came that way, and people from the Indus even built a small town near the mines. The red beads probably came by boat. That is what most researchers think, so the chapter shows both.</p></div>
+    <div><h3>What we can’t be sure of</h3><p>Nobody knows if the black stone was swapped or fetched. That the eggshell beads were presents is what researchers think, because people in the Kalahari Desert still do it today. The king’s text calls the land of the ships Meluhha, and most researchers think that this is the Indus. The poem with the donkeys is a poem, not a report. The oldest Roman text about cloves may mean another spice, but the list from the 300s names them. The sailor who shows the way may be made up: the Greek writer who tells the story doubts it himself. And nobody wrote down who brought the first chili to India. It was probably the Portuguese.</p></div>
+    <div><h3>The Moon is real, the rest is a maybe</h3><p>NASA really ordered the dust. I found no sign that anybody has sold it any yet, and I will look again before the script. There is one more real order: the United States wants three liters of a rare gas from the Moon, for special machines. I left it out, because it takes too long to explain. What we will trade with Mars and the stars is only an idea, and the film says “maybe”.</p></div>
+    <div><h3>The oil is the hardest part</h3><p>On one day in 2020 it really cost less than nothing in the United States. It shows best what trading with paper means. If you find it too hard for children, the big ship that got stuck in the Suez Canal in 2021 can take its place.</p></div>
+    <div><h3>What the test readers said</h3><p>{{READERS}}</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Where the facts come from</h2>
+  <p>{{CHECKED}}</p>
+  <div class="cols">{{SOURCES}}</div>
+</div></section>
+
+<script>
+// notes: one document per box in the artifact's db
+const boxes = [...document.querySelectorAll("textarea[data-id]")], timer = {}, touched = {}, busy = {};
+const say = (b, text) => b.parentElement.querySelector(".said").textContent = text;
+const OFF = "Not saved here. Please paste your note in the chat.";
+let db = null, state = "waiting";
+async function save(b) {
+  clearTimeout(timer[b.id]);
+  if (state !== "ready") return say(b, state === "off" ? OFF : "Waiting to save…");
+  if (busy[b.id]) return;  // the running save looks again when it is done
+  const note = b.value.trim();
+  busy[b.id] = true; say(b, "Saving…");
+  try { await db.collection("outline-v2").doc(b.dataset.id).set({ note, at: new Date().toISOString() }); }
+  catch { busy[b.id] = false; return say(b, OFF); }
+  busy[b.id] = false;
+  if (b.value.trim() !== note) return save(b);
+  touched[b.id] = false; say(b, "Saved");
+}
+for (const b of boxes) b.addEventListener("input", () => { touched[b.id] = true; clearTimeout(timer[b.id]); timer[b.id] = setTimeout(() => save(b), 900); });
+const off = () => { if (state === "ready") return; state = "off"; boxes.filter(b => touched[b.id]).forEach(b => say(b, OFF)); };
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) return off();
+  const t = setTimeout(off, 15000);
+  db.collection("outline-v2").onSnapshot(snap => {
+    clearTimeout(t);
+    for (const d of snap.docs) { const b = boxes.find(x => x.dataset.id === d.id); if (b && !touched[b.id] && document.activeElement !== b) b.value = d.data().note || ""; }
+    if (state !== "ready" && !snap.metadata?.fromCache) { state = "ready"; boxes.filter(b => touched[b.id]).forEach(save); }
+  }, () => { clearTimeout(t); off(); });
+})();
+</script>
+</body>
+</html>

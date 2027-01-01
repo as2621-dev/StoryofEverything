@@ -1,0 +1,4 @@
+// p10: there is another way. You give a present
+const sc = COLD.open(PART, { date: "ABOUT 33,000 YEARS AGO" }), CAM = sc.world(-1, B + 1), H = 1015, tG = W(10, "you give") - 0.1; TR.bg(CAM, "tr-b-shelter"); const g1 = TR.grass(CAM, { y: 985, h: 80, n: 190, seed: "pr1", cols: ["#A9A25C", "#97914F", "#BDB56C"] }), a1 = TR.still(CAM, 660, "friend1"), a2 = TR.still(CAM, 660, "friend1b"), b = TR.still(CAM, 690, "friend2", { ph: 2 }), nk = V4.pic(CAM, "tr-necklace", { w: 150, shadow: true });
+sc.on((t) => { TR.push(CAM, t, A, B, 1, 1.12, 980, 640); g1.paint(t, 0); const u = seg(t, tG, tG + 0.8, E.io2), x = mix(560, 700, seg(t, A - 0.4, A + 1, E.out2)); a1.at(x, H, t, { o: u <= 0 ? 1 : 0 }); a2.at(x, H, t, { o: u > 0 ? 1 : 0 }); b.at(1240, H, t, { dir: -1 }); nk.at(mix(x + 190, 1060, u), 640 - 90 * Math.sin(Math.PI * u), { o: u > 0 ? 1 : 0, r: 16 * Math.sin(Math.PI * u) }); }, -1, B + 1);
+sc.done();

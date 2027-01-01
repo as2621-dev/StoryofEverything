@@ -1,0 +1,5 @@
+// p9: so now you have to find somebody who has a black stone and likes fish. He walks past everybody
+const sc = COLD.open(PART, { date: "ABOUT 300,000 YEARS AGO" }), CAM = sc.world(-1, B + 1), H = 1010, b = V4.pic(CAM, "tr-b-savanna", { w: 2500 }), g1 = TR.grass(CAM, { x0: -300, x1: 4200, y: 985, h: 110, n: 470, seed: "rw1", cols: ["#CDB074", "#BD9A57", "#D9C088"] }), WL = S("g", null, CAM), P = [["woman2", 610], ["man2", 640], ["boy1", 470], ["earlyw", 640]].map((q, i) => [TR.still(WL, q[1], q[0], { ph: i }), 1150 + 560 * i]), M = TR.man(CAM, 690, "fish"), g2 = TR.grass(CAM, { x0: -300, x1: 4200, y: 1105, h: 140, n: 400, seed: "rw2" });
+const X = P.map((q, i) => [GPS.cross(WL, 60), q[1], i]), v = 300;
+sc.on((t) => { const w = v * (t - A + 0.3); b.at(1130 - w * 0.12, 540); g1.paint(t, -w * 0.85); g2.paint(t + 2, -w * 1.05); WL.setAttribute("transform", `translate(${f2(-w)},0)`); P.forEach((q, i) => q[0].at(q[1], H - 14, t, { dir: -1 })); M.walk(560, H, w + 800, { a: 1 }); X.forEach((q) => { const tq = A - 0.3 + (q[1] - 780) / v; q[0].at(q[1], 260 + (q[2] === 2 ? 190 : 0), { u: q[2] < 3 ? seg(t, tq, tq + 0.35, E.lin) : 0 }); }); }, -1, B + 1);
+sc.done();

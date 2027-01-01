@@ -1,7 +1,44 @@
-# ep-009 The Trade: brief for outline 1
+# ep-009 The Trade: brief
 
-**Status, 29 December 2026:** chosen by the owner, second of five films, in a session of its own. Nothing is made yet. The job now is
-**outline 1**, a page they can type notes on. How that is done: `reference/outline-how-to.md`.
+**Status, 31 December 2026:** the owner read outline 3 and wrote **“proceed with the video”** (30 December 2026), and right after that: **“Once the video is
+created then make sure that you push and commit.”** So the film is made all the way to a first cut (script, voice, pictures, sound), and then everything goes to
+Drive and GitHub. The words are script 1 (`script.md`, with the pictures in `script_annotated.md`). The owner has not said anything about the title.
+How an outline is done: `reference/outline-how-to.md`. The checked facts are in `facts.md`; where they differ from this brief, `facts.md` is right.
+
+## What the owner said about outline 2 (30 December 2026)
+
+> In five I would like to talk about how we're digitally trading commodities now, how the global trade now works with computers and cargo ships and
+> whatnot, and what the future of trade looks like.
+
+So chapter 5 has three parts now, in this order. The owner said nothing about chapters 1 to 4, the cloth, the part on slavery or the title.
+
+## What the owner said about outline 1 (30 December 2026)
+
+> In trade we want to start with the barter system. How very early humans were trading with each other then we move on to early trade connections and
+> industry. Exclude China. We will not talk about the Chinese Silk Road. […] There was a Silk Road across Southeast Asia, India,
+> the Middle East, and all of these areas back to Europe. That was the main primary road. There is this famous, I believe, English or American person who
+> published a book about India recently. Go and read about it to know more. Or maybe before that, talk about inland trading between the Harappan
+> civilization, Mesopotamia, and all of that, and then talk about sea routes. And maybe here we need to debunk this Silk Road a little bit, right? Maybe we
+> need to establish it was more of a network and it was more dominated by India and Southeast Asia than China. And maybe we have to give the proofs. And
+> then when we started trading with big vessels, obviously vessels were more efficient. Again give proofs here. Then I'm not sure what will be next. Now we
+> are trading commodities and stuff. I guess that is the next one. Then what happens in the future?
+
+**This order wins over everything below.** The book is “The Golden Road” by William Dalrymple (2024). The owner said nothing about the part on slavery, the
+cloth with the red thread, the beach, the title or the two questions of outline 1.
+
+**Outline 3 in one table** (approved on 30 December 2026 with “proceed with the video”). Every chapter follows one small thing and asks “How did this get here?”
+
+| | The small thing | What it is about | How far it came |
+|---|---|---|---|
+| 1 | The stone, Kenya, about 300,000 years ago | swapping with strangers, and presents | 55 miles |
+| 2 | The bead, the Indus and Ur, about 2500 BC | workshops for people far away, donkeys and boats | 1,400 miles |
+| 3 | The peppercorn, about 2,000 years ago | the real Silk Road: a net with India in the middle, with proofs | 5,000 miles |
+| 4 | The chili, 1513 to about 1800 | big ships, with proofs; Broteer | 10,000 miles |
+| 5 | The grain of rice, 1750 to tomorrow | trade now: a promise and the computers that sell it on; a giant ship, the day the screens went black, the disk from Ghana. Tomorrow: a ship that steers itself, a wrench by e-mail | nobody knows, and the wrench hasn’t traveled at all |
+
+Opening: the black stone, then dust from the Moon for one dollar. End: the Moon, Mars, the golden record between the stars.
+
+**Everything from here on was the plan for outline 1.** It stays as a record and as a store of ideas.
 
 ## What the owner said (28 December 2026)
 
@@ -76,11 +113,11 @@ They come from the session that prepared this, not from the owner, and nothing i
 | 2,000 tons, 1638 | https://en.wikipedia.org/wiki/Manila_galleon |
 | The biggest container ship | https://www.shiphub.co/msc-irina/ |
 | Less than a cent to ship a T-shirt (2015) | https://tech.slashdot.org/story/15/10/18/0023227/the-box-that-built-the-modern-world |
-| A US Army cargo ship with nobody on board began a 90-day job on 15 December 2026 | https://www.stripes.com/branches/army/2026-12-16/army-autonomous-boat-resupply-mission-23777457.html |
+| A US Army cargo ship that steers itself began a 90-day job on 15 December 2026. **Four people are on board**, so it is not in the film | https://www.stripes.com/branches/army/2026-12-16/army-autonomous-boat-resupply-mission-23777457.html |
 
 Going by the titles, no big film goes from the beach to the container ship. The biggest one near it is a CrashCourse lesson on the
 Silk Road with 6.3 million views (https://www.youtube.com/watch?v=vfe-eNq-Qyg).
 
 ## Names
 
-Page title "Story of Everything, Episode 9: The Trade outline" · notes `outline-v1` · Drive `ep-009-trade/outline-v1` · fact numbers T1, T2, ...
+Page title "Story of Everything, Episode 9: The Trade outline" · notes `outline-v3` · Drive `ep-009-trade/outline-v3` (older: `outline-v1`, `outline-v2`) · fact numbers T1, T2, ...

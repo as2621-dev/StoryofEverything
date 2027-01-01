@@ -1,0 +1,491 @@
+[
+ {
+  "name": "f-earlypick",
+  "refs": [
+   "raw/f-early.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 7,
+  "prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he crouches down on the ground, knees bent, in exact side view facing right, and picks up one small black shiny stone from the ground in front of him with one hand. Whole figure, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "f-earlylook",
+  "refs": [
+   "raw/f-early.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 7,
+  "prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands in exact side view facing right, holds one small black shiny stone in his raised hand in front of his face and looks at it with wide open curious eyes. Bare legs, the two feet close together. Whole figure, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "f-hop2",
+  "refs": [
+   "raw/f-hop1.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 7,
+  "prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he hops on the other foot: the other knee is pulled up high, the arms are lower, the mouth is open. Whole figure, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "f-indiansay",
+  "refs": [
+   "raw/f-indian.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 7,
+  "prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he stands and repeats a word with a finger raised, his mouth open, the other arm hangs down. Whole figure, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "f-venturechop1",
+  "refs": [
+   "raw/f-venture.png"
+  ],
+  "w": 1024,
+  "h": 1408,
+  "seed": 7,
+  "prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he lifts a long axe high above his head with both hands, his legs apart, exact side view facing right. Whole figure, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "f-venturechop2",
+  "refs": [
+   "raw/f-venture.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 7,
+  "prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he bends forward and strikes down with a long axe in both hands, the axe head low in front of him, his legs apart, exact side view facing right. Whole figure, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "f-venturedig",
+  "refs": [
+   "raw/f-venture.png"
+  ],
+  "w": 1024,
+  "h": 1216,
+  "seed": 7,
+  "prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he digs with a wooden spade in both hands in exact side view facing right, one foot on the spade. Whole figure, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "f-venturefish",
+  "refs": [
+   "raw/f-venture.png"
+  ],
+  "w": 1216,
+  "h": 1024,
+  "seed": 7,
+  "prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he sits in a small wooden rowing boat in exact side view facing right and holds a fishing line over the side; a small lantern stands in the bow of the boat. Whole figure, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "f-venturefree",
+  "refs": [
+   "raw/f-venture.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 7,
+  "prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he wears a long dark brown coat and a black hat, he stands upright and proud in exact side view facing right, both arms hang down, the two feet close together. Whole figure, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "f-motherempty",
+  "refs": [
+   "raw/f-mother.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 7,
+  "prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now her hands are empty and she stands upright with her arms hanging down and smiles. Whole figure, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "f-friend1b",
+  "refs": [
+   "raw/f-friend1.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 7,
+  "prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now her hands are empty and held out open in front of her, a string of tiny white beads hangs around her neck, she smiles. Whole figure, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "f-friend2b",
+  "refs": [
+   "raw/f-friend2.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 7,
+  "prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now he carries a round basket full of roots and berries with both hands in front of him, and a string of tiny white beads hangs around his neck. Whole figure, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "f-urwoman2",
+  "refs": [
+   "raw/f-urwoman.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 7,
+  "prompt": "The same person as in the reference picture: the same face, hair, skin, body and clothes, the same flat paper-cutout illustration style, the same plain even bright green background. Now her arms hang down and the string of red and blue beads hangs around her neck; she smiles proudly. Whole figure, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "b-paddygold",
+  "refs": [
+   "raw/b-paddy.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 7,
+  "prompt": "Edit this picture: it is autumn now: the rice is tall, ripe and golden yellow, the field is dry, the hills are a little orange. Keep everything else exactly as it is, in the same place, with the same shapes and the same flat paper-cutout style. The place stays empty and quiet."
+ },
+ {
+  "name": "b-farmspring",
+  "refs": [
+   "raw/b-farm.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 7,
+  "prompt": "Edit this picture: it is spring now: the snow is gone, fresh green grass, small green leaves on the trees, a clear light blue sky. Keep everything else exactly as it is, in the same place, with the same shapes and the same flat paper-cutout style. The place stays empty and quiet."
+ },
+ {
+  "name": "b-farmfall",
+  "refs": [
+   "raw/b-farm.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 7,
+  "prompt": "Edit this picture: it is autumn now: no snow, brown grass, orange and red leaves on the trees, a soft golden sky. Keep everything else exactly as it is, in the same place, with the same shapes and the same flat paper-cutout style. The place stays empty and quiet."
+ },
+ {
+  "name": "b-farmnight",
+  "refs": [
+   "raw/b-farm.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 7,
+  "prompt": "Edit this picture: it is a clear summer night now: no snow, dark blue light, a big round moon over the sea, stars, a potato field in front. Keep everything else exactly as it is, in the same place, with the same shapes and the same flat paper-cutout style. The place stays empty and quiet."
+ },
+ {
+  "name": "b-dry",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 11,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A dry land in southern Africa after many months without rain: cracked light brown earth, a few bare thorn bushes without leaves, low bare brown hills far away, a hot pale yellow sky without clouds and with exactly one pale sun high up on the right."
+ },
+ {
+  "name": "b-ur",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 12,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. The desert of southern Iraq a hundred years ago: at the right a wide, low, massive ruin of brown mud brick, an ancient stepped temple platform: a broad rectangular block with slightly sloping walls, much wider than high, one long straight stair in the middle of its front that leads up to a flat top with a smaller low block on it. Flat sand all around, at the left two simple cream canvas tents, low heaps of earth, a pale hot sky."
+ },
+ {
+  "name": "b-stair",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 13,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. Inside the earth, a cross-section like a dollhouse: at the left a long stair of plain stone steps leads down from the bright desert surface into a small dark underground room in the middle, built of rough limestone blocks, with an open doorway where the stair arrives. On the floor of the dark room only a row of simple old clay pots and bowls. Thick brown layers of earth on both sides and below."
+ },
+ {
+  "name": "b-urhouse",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 14,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A fine room in a house in an ancient city of Mesopotamia 4,500 years ago: smooth cream mud-brick walls with a painted blue and red band, a small wall niche with a small clay oil lamp, at the right a square window opening without glass and without a frame, through it only flat roofs of plain mud-brick houses and two date palms under a blue sky, no towers. A woven reed mat on the floor."
+ },
+ {
+  "name": "b-tomb",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 21,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. Inside an ancient Egyptian royal tomb, seen straight at one long wall: the wall is old cream-coloured plaster with a few fine cracks, wide and empty in the middle; along its upper edge runs a narrow painted band with small coloured bars, at the far left and far right of the wall faded painted columns of small signs in ochre, blue and black. Dark blue ceiling with small yellow stars, brown stone floor. Warm dim lamp light, corners in shadow. No doorway, no white area."
+ },
+ {
+  "name": "b-rome",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 22,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A market hall in ancient Rome 1,900 years ago, seen from the side: a long wall of thin red-brown bricks with a row of high round arches, each arch an open dark shop with a stone counter, on the ground in front clay jars, sacks and baskets, a few plain cloth covers in cream. Above the wall a pale sky with umbrella pines far away. Paved stone ground in front. No glass windows, no striped cloth, no letters."
+ },
+ {
+  "name": "b-fort",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 23,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A Roman army fort of wood in the north of Britain in winter: a long straight wall of upright sharpened logs across the whole picture, in its middle a square open wooden gate tower with a flat top and a closed double gate, snow on the logs, low white hills behind it, a grey sky with soft clouds. In front wide untouched snow. No houses, no flag, no pointed roofs."
+ },
+ {
+  "name": "b-beachnow",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 24,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A quiet beach on a hot summer day today: a wide slope of pale cream-coloured sand on the left two thirds, calm blue-green water with small white wave lines on the right, one striped red and white parasol far to the left, a light blue sky with two small clouds. Muted soft colours, no strong yellow."
+ },
+ {
+  "name": "b-goa",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 31,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A simple kitchen in India five hundred years ago: smooth whitewashed mud walls, a low red clay hearth with a small fire along the back wall, on it round clay and brass pots, a grinding stone, garlic, coconuts and green leaves in baskets, at the right a square window opening without glass and with two open wooden shutters, palm leaves outside, a red-brown clay floor. No pipes, no glass."
+ },
+ {
+  "name": "b-iss",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 32,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. Inside a long narrow module of the International Space Station, the camera floats in the middle and looks along it: left wall, right wall, floor and ceiling are all covered with white and grey panels, storage bags, cables, blue handrails and small open laptops, at the far end a round open hatch with a dark blue shimmer. Soft white light from two lamps. The module fills the whole picture to all edges, nothing stands alone."
+ },
+ {
+  "name": "b-marsport",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 33,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A spaceport on Earth some day in the future at dusk: at the right a tall slim white rocket standing upright on its landing legs on a flat concrete plain, small service building beside it, low brown hills, a sky from pale blue to pink, high in the sky one small round orange-red planet. In front a wide empty strip of concrete. No star shapes."
+ },
+ {
+  "name": "f-korran",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 8,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right. A visitor from the south of India two thousand years ago in side view: dark brown skin, black hair tied in a knot, a black moustache, golden earrings, a white cotton wrap down to his calves and an ochre yellow shawl over one shoulder, bare feet. He stands upright and is about to write: his right arm is stretched forward and holds a thin dark iron pen like a pencil at the height of his eyes, the tip pointing forward; there is no fire on the pen. His left hand is held in front of his belly and carries a small flat clay oil lamp with one little flame. In front of him is nothing at all: no wall, no object.",
+  "n": 2
+ },
+ {
+  "name": "f-chili",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 12,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single long shiny red chili pepper lying horizontally, seen very close and slightly curved: only at its left end there is a small green cap with one short curved green stem; its right end is a thin bare red pointed tip with nothing green on it.",
+  "n": 2
+ },
+ {
+  "name": "f-clove",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 12,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single dried clove, a kitchen spice, seen very close and very large, standing upright: a short thick dark brown woody stalk like an old nail, narrower at the bottom; at its top four short blunt brown teeth spread out like a little crown, and between them sits one small round light brown ball. Everything in shades of dark brown, nothing thin, no leaves, no twigs."
+ },
+ {
+  "name": "f-potato",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 12,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Three brown potatoes lying next to each other on their long sides, wide, lumpy and uneven, all of different size and shape, with small dark eyes and a few spots of dry earth, seen close."
+ },
+ {
+  "name": "f-redbead",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 12,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single bead of polished red-orange carnelian stone lying exactly horizontally, seen very close: the shape of a very long slim barrel, five times as long as it is thick, thickest in the middle and slowly getting narrower towards both ends, which are cut off flat; glossy, with soft lighter and darker orange-red clouds inside the stone and one long soft light reflection; a small dark hole in the end. Plain stone: no lines, no rings, no caps, no metal, no letters.",
+  "n": 2
+ },
+ {
+  "name": "f-sacks",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1216,
+  "h": 832,
+  "seed": 12,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Two identical big rice bales of old Japan side by side: each is one fat round bundle of golden rice straw standing upright, tied around with three thick straw ropes, with a round lid of woven straw. Nobody is there: no people, no wood, no barrels."
+ },
+ {
+  "name": "f-stone",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 12,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single sharp piece of black obsidian, natural volcanic glass, as big as a hand, seen very close: flat, an irregular triangle with a pointed tip and jagged thin razor-sharp edges, with several flat shiny facets in black, blue-black and dark grey where pieces have been broken off, curved ripple lines like in broken bottle glass, and two bright white light reflections. It is not round, not smooth and not a pebble.",
+  "n": 2
+ },
+ {
+  "name": "f-courier",
+  "refs": [
+   "raw_old/f-courier.1.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 12,
+  "prompt": "The same person as in the reference picture: the same face, black hair, glasses, yellow blouse, blue trousers and white sneakers, the same flat paper-cutout illustration style, the same exact side view facing right, the same plain even bright green background. The only change: instead of the black ball she holds, with one hand in front of her chest, a small flat rectangular box of silver-grey metal with a small white sticker, as big as a paperback book: the hard disk of a computer. Whole figure from head to feet, centred, nothing else in the picture, no shadow, no text."
+ },
+ {
+  "name": "f-jong",
+  "refs": [
+   "raw/f-outrigger.png"
+  ],
+  "w": 1408,
+  "h": 1024,
+  "seed": 12,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, with the same kind of tilted rectangular sails of light brown woven mats, but another, much bigger ship. On a plain even bright green background with empty space on all sides, no water, no shadow, no text, nothing else in the picture. One gigantic trading ship of Java in the year 1500 in exact side view, its bow to the right: a very long and very high dark brown wooden hull made of thick planks, completely closed, without holes, windows, cannons or oars and without any outrigger; four tall masts one behind the other, each with one big tilted rectangular mat sail; a long low house with a roof of palm leaves on the deck; two big rudders at the stern; many tiny people on deck."
+ },
+ {
+  "name": "f-seller",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 7,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing right, standing upright, the two feet close together flat on the ground. A spice seller at a market in ancient Rome, a woman: light olive skin, brown hair in a bun, a long dark blue dress with a yellow shawl, sandals. She holds up a small bronze hand scale with two hanging pans in front of her."
+ },
+ {
+  "name": "f-granny",
+  "refs": [
+   "ref/people.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 7,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One single full-body figure, whole from the top of the head to the soles of the feet, centred, natural human proportions with a small head and long legs. Exact side view facing left, standing. An Indian grandmother in Goa in the 1500s: brown wrinkled skin, white hair in a bun, a plain cream and dark orange sari down to her ankles, bare feet. She raises both hands in surprise, her eyes wide open, her mouth a small round o."
+ },
+ {
+  "name": "f-handdark",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1024,
+  "h": 1216,
+  "seed": 12,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with a little empty space at the left, right and top. No ground, no shadow, nothing else in the picture. One single open human hand with dark brown skin and a lighter brown palm, seen from the front, the palm towards us, the wrist going out of the picture at the bottom edge. The hand is very big and fills almost the whole picture. Five natural fingers, slightly spread and a little bent, as if the hand holds up a small thing that is not there; soft lines in the palm and at the finger joints, smooth clean outlines, no gaps filled with shadow.",
+  "n": 2
+ },
+ {
+  "name": "f-bead1",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 12,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with only a little empty space on all sides. No ground, no shadow, nothing else in the picture. One single small bead made of ostrich eggshell, more than thirty thousand years old, seen from the front and very, very close, so that it nearly fills the picture: a flat, round disc of matte cream-white shell with one round hole in the middle, its outer edge a little uneven and chipped, with a few fine scratches and tiny pores, soft grey-brown shading at the edges. Not glossy, not a ring of plastic.",
+  "n": 2
+ },
+ {
+  "name": "f-plate",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 5,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One round white dinner plate with a heap of spaghetti, three halved cherry tomatoes and a few green salad leaves on it, seen from the side and only a little from above, so that the plate looks like a flat, wide oval. No hands, no fork, no table."
+ },
+ {
+  "name": "f-tablet",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 11,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with only a little empty space on all sides. No ground, no shadow, nothing else in the picture. One upright rectangular clay tablet of ancient Mesopotamia, seen straight from the front and very close, so that it nearly fills the picture: light brown clay with rounded edges and a few chips, covered with twelve straight rows of small cuneiform signs. Every sign is a group of three to six short wedge strokes, pressed into the clay with a reed, some standing, some lying, some slanted, shaped like little nails with a triangle at one end; every sign is different. No thickness at the side, no shadow.",
+  "n": 2
+ },
+ {
+  "name": "f-hand3",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1408,
+  "h": 832,
+  "seed": 11,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One friendly big hand and forearm of an unknown being from far away, seen from the side, coming in from the right edge of the picture and reaching to the left: smooth lilac-blue skin, three long rounded fingers and a thumb, open, the palm up. The forearm is covered by one wide, plain dark blue sleeve that reaches the right edge of the picture. Solid colours everywhere, nothing see-through.",
+  "n": 2
+ },
+ {
+  "name": "f-pepper",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 21,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with only a little empty space on all sides. No ground, no shadow, nothing else in the picture. One single black peppercorn, seen from the front and very, very close, so that it nearly fills the picture: a small round dried berry, deep brown-black, its whole skin covered with a net of deep, winding wrinkles and ridges, like a tiny walnut or a raisin, with soft lighter brown edges on the ridges and one small stalk scar. Matte, round, not a stone, no facets, no star.",
+  "n": 2
+ },
+ {
+  "name": "f-ivory",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 3,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Two long, smooth, curved elephant tusks of cream-white ivory, lying side by side, both with one round thick end and one pointed end, each one simple curved shape, not forked."
+ },
+ {
+  "name": "f-perfume",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 3,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. Three small, round-bellied perfume bottles of ancient Rome made of blue and green-blue glass with thin necks and small clay stoppers, standing side by side, seen straight from the side."
+ },
+ {
+  "name": "f-peppersack",
+  "refs": [
+   "ref/things.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 3,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but with other people and other things: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading, no photo look, no text, no letters. On a plain even bright green background with empty space on all sides. No ground, no shadow, nothing else in the picture. One open sack of light brown cloth, standing upright, its edge rolled down, filled to the top with many small round black peppercorns that form a little hill, seen from the front."
+ }
+]

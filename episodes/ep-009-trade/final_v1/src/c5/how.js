@@ -1,0 +1,2 @@
+// p55: How did this get here? By e-mail. No thread leads to it
+const sc = COLD.open(PART, { theme: "navy" }), G0 = sc.world(-1, B + 1), tE = W(55, "by e mail") - 0.05, H = TR.how(sc, G0, "tr-wrench", 55, { w: 820, y: 385, wy: 795, bg: "#1C3246", halo: "#8FC3DA", r: -10, thread: false, ink: "#F6EFDC" }), tg = V4.tag(G0, "By e-mail.", { size: 112, color: C.red }); sc.on((t) => { H.paint(t); const l = land(t, tE); tg.at(960, 928, { s: l.s, o: l.o }); }, -1, B + 1); sc.done();

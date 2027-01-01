@@ -1,0 +1,922 @@
+[
+ {
+  "id": "v1-0-1",
+  "ch": "c0",
+  "start": 0.0,
+  "kind": "Kenya, long ago: somebody walks through the dry grass and picks up a black stone",
+  "end": 7.36,
+  "line": "Kenya, about three hundred thousand years ago. Somebody picks up a black stone."
+ },
+ {
+  "id": "v1-0-2",
+  "ch": "c0",
+  "start": 7.36,
+  "kind": "The stone in an open hand, shiny and sharp. The ground here has no stone like it",
+  "end": 14.95,
+  "line": "It is shiny, and sharp as broken glass. But there is no stone like it around here."
+ },
+ {
+  "id": "v1-0-3",
+  "ch": "c0",
+  "start": 14.95,
+  "kind": "A thread to the hills fifty-five miles away. How did this get here?",
+  "end": 20.64,
+  "line": "Some of these come from fifty-five miles away. How did this get here?"
+ },
+ {
+  "id": "v1-0-4",
+  "ch": "c0",
+  "start": 20.64,
+  "kind": "NASA's order: one little heap of Moon dust for one dollar. The jar is still empty",
+  "end": 30.75,
+  "line": "And today? NASA has ordered dust from the Moon. The price is one dollar. But so far, nobody has managed to get it."
+ },
+ {
+  "id": "v1-0-5",
+  "ch": "c0",
+  "start": 30.75,
+  "kind": "From the stone, a red thread sets out for the Moon",
+  "end": 36.11,
+  "line": "How did trade get from a black stone all the way to the Moon?"
+ },
+ {
+  "id": "v1-0-6",
+  "ch": "c0",
+  "start": 36.11,
+  "kind": "Two people on another planet swap a tomato for a wrench",
+  "end": 39.5,
+  "line": "And what will we trade when some of us live on other planets?"
+ },
+ {
+  "id": "v1-0-7",
+  "ch": "c0",
+  "start": 39.5,
+  "kind": "The channel intro: the world of our banner jumps up in layers, and the pelican drops the black stone on the compass",
+  "end": 43.9,
+  "line": "(no words: the channel's own six notes)"
+ },
+ {
+  "id": "v1-0-8",
+  "ch": "c0",
+  "start": 43.9,
+  "kind": "The cloth with the map of the world. Five small things land on it, and each comes from far away",
+  "end": 53.1,
+  "line": "Five small things tell the story. Each of them fits in your hand, and each of them has come a long way."
+ },
+ {
+  "id": "v1-0-9",
+  "ch": "c0",
+  "start": 53.1,
+  "kind": "The five chapters, each one on its word",
+  "end": 64.4,
+  "line": "The story has five chapters. The stone. The bead. The peppercorn. The chili. And the grain of rice."
+ },
+ {
+  "id": "v1-1-1",
+  "ch": "c1",
+  "start": 64.4,
+  "kind": "Card 1 opens to the full picture",
+  "end": 68.36,
+  "line": "Chapter one, the stone."
+ },
+ {
+  "id": "v1-1-2",
+  "ch": "c1",
+  "start": 68.36,
+  "kind": "Did somebody walk for days to fetch it? Or get it from people who lived there?",
+  "end": 74.86,
+  "line": "Did somebody walk for days to fetch it? Or did they get it from people who lived there?"
+ },
+ {
+  "id": "v1-1-3",
+  "ch": "c1",
+  "start": 74.86,
+  "kind": "Both pictures side by side: nobody knows",
+  "end": 79.68,
+  "line": "Nobody knows. But it may be one of the oldest signs of trade."
+ },
+ {
+  "id": "v1-1-4",
+  "ch": "c1",
+  "start": 79.68,
+  "kind": "A family today: nobody asks for two apples before dinner",
+  "end": 86.23,
+  "line": "In your family, you don't have to trade. Nobody asks you for two apples before you get your dinner."
+ },
+ {
+  "id": "v1-1-5",
+  "ch": "c1",
+  "start": 86.23,
+  "kind": "A small group around a fire hands the food round; strangers stand at the edge of the light",
+  "end": 93.52,
+  "line": "In a small group it was much the same. People shared. Swapping was mostly for strangers."
+ },
+ {
+  "id": "v1-1-6",
+  "ch": "c1",
+  "start": 93.52,
+  "kind": "Two groups meet at a river, lay their things on the ground and point",
+  "end": 103.19,
+  "line": "Maybe it went like this. Two groups meet at a river. They don't speak the same language, so they lay their things on the ground and point."
+ },
+ {
+  "id": "v1-1-7",
+  "ch": "c1",
+  "start": 103.19,
+  "kind": "A fish, a warm fur and a black stone: what everybody has, and what everybody wants",
+  "end": 114.02,
+  "line": "But swapping is hard. You have a fish, and you want a warm fur. The man with the fur doesn't like fish. He wants a black stone."
+ },
+ {
+  "id": "v1-1-8",
+  "ch": "c1",
+  "start": 114.02,
+  "kind": "You look for somebody who has a black stone and likes fish, and the fish starts to smell",
+  "end": 123.24,
+  "line": "So now you have to find somebody who has a black stone and likes fish. And you have to hurry, because the fish is starting to smell."
+ },
+ {
+  "id": "v1-1-9",
+  "ch": "c1",
+  "start": 123.24,
+  "kind": "Another way: you give a present",
+  "end": 126.48,
+  "line": "There is another way. You give a present."
+ },
+ {
+  "id": "v1-1-10",
+  "ch": "c1",
+  "start": 126.48,
+  "kind": "A rock shelter in the mountains; archaeologists find tiny white beads",
+  "end": 132.9,
+  "line": "In the mountains of southern Africa, archaeologists found tiny white beads made of ostrich eggshell."
+ },
+ {
+  "id": "v1-1-11",
+  "ch": "c1",
+  "start": 132.9,
+  "kind": "About 33,000 years old, and some from more than 200 miles away",
+  "end": 139.22,
+  "line": "The oldest are about thirty-three thousand years old, and some come from more than two hundred miles away."
+ },
+ {
+  "id": "v1-1-12",
+  "ch": "c1",
+  "start": 139.22,
+  "kind": "Two friends: a necklace today, something else later",
+  "end": 146.5,
+  "line": "They were probably presents between friends. If I give you a necklace today, you give me something later."
+ },
+ {
+  "id": "v1-1-13",
+  "ch": "c1",
+  "start": 146.5,
+  "kind": "When there is nothing to eat, the friend may come and stay. The bead is a promise",
+  "end": 151.91,
+  "line": "And when I have nothing to eat, I can come and stay with you. The bead is a promise."
+ },
+ {
+  "id": "v1-1-14",
+  "ch": "c1",
+  "start": 151.91,
+  "kind": "From friend to friend, until the line ends at the water. And the people behind it?",
+  "end": 159.967,
+  "line": "But a present only gets as far as your friends do. How do you send something to people you will never meet?"
+ },
+ {
+  "id": "v1-2-1",
+  "ch": "c2",
+  "start": 159.967,
+  "kind": "Card 2 opens to the full picture",
+  "end": 163.98,
+  "line": "Chapter two, the bead."
+ },
+ {
+  "id": "v1-2-2",
+  "ch": "c2",
+  "start": 163.98,
+  "kind": "The desert of Ur, a hundred years ago; steps lead down to the old graves",
+  "end": 175.82,
+  "line": "The city of Ur, in Mesopotamia, where Iraq is today. About a hundred years ago, archaeologists open graves that are forty-five hundred years old."
+ },
+ {
+  "id": "v1-2-3",
+  "ch": "c2",
+  "start": 175.82,
+  "kind": "Red beads with white patterns in the light of a lamp. How did this get here?",
+  "end": 184.69,
+  "line": "In some of them they find red beads with white patterns. This stone isn't from here, either. How did this get here?"
+ },
+ {
+  "id": "v1-2-4",
+  "ch": "c2",
+  "start": 184.69,
+  "kind": "The thread to the Indus River, fourteen hundred miles",
+  "end": 190.35,
+  "line": "It comes from the cities on the Indus River, about fourteen hundred miles away."
+ },
+ {
+  "id": "v1-2-5",
+  "ch": "c2",
+  "start": 190.35,
+  "kind": "A city of brick houses and straight streets, and a whole yard of bead makers",
+  "end": 197.58,
+  "line": "They have brick houses, straight streets, and whole workshops for beads. One of these cities is Harappa."
+ },
+ {
+  "id": "v1-2-6",
+  "ch": "c2",
+  "start": 197.58,
+  "kind": "An archaeologist drills the old way. After an hour, the hole is as deep as a nickel is thick",
+  "end": 205.81,
+  "line": "An archaeologist tried to drill a bead like that the old way. After an hour, the hole was about as deep as a nickel is thick."
+ },
+ {
+  "id": "v1-2-7",
+  "ch": "c2",
+  "start": 205.81,
+  "kind": "A long bead takes days. But far away, there are people who want them",
+  "end": 213.71,
+  "line": "A long bead takes days. Why would anybody do that? Because far away, there are people who want them."
+ },
+ {
+  "id": "v1-2-8",
+  "ch": "c2",
+  "start": 213.71,
+  "kind": "In a village, everybody makes a little of everything",
+  "end": 216.64,
+  "line": "In a village, everybody makes a little of everything."
+ },
+ {
+  "id": "v1-2-9",
+  "ch": "c2",
+  "start": 216.64,
+  "kind": "Here, some people make beads, day after day",
+  "end": 223.24,
+  "line": "Here, some people make beads, day after day, for customers they will never meet."
+ },
+ {
+  "id": "v1-2-10",
+  "ch": "c2",
+  "start": 223.24,
+  "kind": "Two ways: over the mountains and along the coast. Blue stones from Afghanistan",
+  "end": 231.94,
+  "line": "There are two ways to get there. One goes over the mountains. In the same graves lie shiny blue stones from Afghanistan."
+ },
+ {
+  "id": "v1-2-11",
+  "ch": "c2",
+  "start": 231.94,
+  "kind": "An old poem: a king wants stones like these, from a city behind seven mountains",
+  "end": 241.05,
+  "line": "An old poem tells of a king who wants stones like these. They come from a city behind seven mountains, and the people there want grain."
+ },
+ {
+  "id": "v1-2-12",
+  "ch": "c2",
+  "start": 241.05,
+  "kind": "He loads his donkeys with grain and sends them off",
+  "end": 244.09,
+  "line": "So he loads his donkeys and sends them off."
+ },
+ {
+  "id": "v1-2-13",
+  "ch": "c2",
+  "start": 244.09,
+  "kind": "The other way: boats along the coast, and a king who boasts of the ships at his dock",
+  "end": 255.04,
+  "line": "The other way goes along the coast, by boat. That is probably how the red beads come. A king boasts that ships from the Indus tie up at his dock."
+ },
+ {
+  "id": "v1-2-14",
+  "ch": "c2",
+  "start": 255.04,
+  "kind": "Two traders who can't understand each other, and a translator",
+  "end": 259.85,
+  "line": "But how do you trade with people you can't understand? You bring a translator."
+ },
+ {
+  "id": "v1-2-15",
+  "ch": "c2",
+  "start": 259.85,
+  "kind": "The scales, and the same stone weights even on an island halfway",
+  "end": 267.76,
+  "line": "And how do you know that nobody cheats? You weigh. Even on an island halfway, they use the same weights as on the Indus."
+ },
+ {
+  "id": "v1-2-16",
+  "ch": "c2",
+  "start": 267.76,
+  "kind": "The oldest complaint from a customer that we know of: bad copper",
+  "end": 277.88,
+  "line": "And if somebody cheats you anyway? You complain. The oldest complaint from a customer that we know of is written on clay. It is about bad copper."
+ },
+ {
+  "id": "v1-2-17",
+  "ch": "c2",
+  "start": 277.88,
+  "kind": "Along the coast it takes thirty months. Straight across would be shorter, but who knows the way?",
+  "end": 292.533,
+  "line": "But along the coast, the trip takes forever. Even much later, an explorer needs thirty months to get from India to Egypt. Straight across the sea, it would be much shorter. But who knows the way?"
+ },
+ {
+  "id": "v1-3-1",
+  "ch": "c3",
+  "start": 292.533,
+  "kind": "Card 3 opens to the full picture",
+  "end": 297.21,
+  "line": "Chapter three, the peppercorn."
+ },
+ {
+  "id": "v1-3-2",
+  "ch": "c3",
+  "start": 297.21,
+  "kind": "Archaeologists dig up a temple in the desert by the Red Sea",
+  "end": 305.0,
+  "line": "Egypt, by the Red Sea. In the desert, archaeologists dig up a temple that is about two thousand years old."
+ },
+ {
+  "id": "v1-3-3",
+  "ch": "c3",
+  "start": 305.0,
+  "kind": "A big jar of black pepper, enough to fill a small backpack",
+  "end": 313.94,
+  "line": "In the yard stands a big jar with more than sixteen pounds of black pepper, enough to fill a small backpack."
+ },
+ {
+  "id": "v1-3-4",
+  "ch": "c3",
+  "start": 313.94,
+  "kind": "The thread across the sea to the south of India. How did this get here?",
+  "end": 320.0,
+  "line": "It comes from the south of India, almost three thousand miles away. How did this get here?"
+ },
+ {
+  "id": "v1-3-5",
+  "ch": "c3",
+  "start": 320.0,
+  "kind": "An old Greek book: guards find a ship with one man on it",
+  "end": 329.44,
+  "line": "An old Greek book tells a story. Guards on the coast of Egypt find a ship with one man on it, half dead."
+ },
+ {
+  "id": "v1-3-6",
+  "ch": "c3",
+  "start": 329.44,
+  "kind": "They teach him Greek, and he shows them the way to India",
+  "end": 338.97,
+  "line": "Nobody understands him, so they teach him Greek. And then he says: “I'm from India. I got lost. But I can show you the way.”"
+ },
+ {
+  "id": "v1-3-7",
+  "ch": "c3",
+  "start": 338.97,
+  "kind": "A hot day at the beach: hot sand, cool water",
+  "end": 348.02,
+  "line": "What you need is the wind. On a hot day at the beach, the sand burns your feet while the water is still cool."
+ },
+ {
+  "id": "v1-3-8",
+  "ch": "c3",
+  "start": 348.02,
+  "kind": "Asia is like that sand: in summer the wind blows in from the ocean",
+  "end": 357.35,
+  "line": "Asia is like that sand. In summer, the land gets hotter than the sea, and a great wind blows in from the ocean."
+ },
+ {
+  "id": "v1-3-9",
+  "ch": "c3",
+  "start": 357.35,
+  "kind": "In winter it turns around, and the ships sail with both winds",
+  "end": 367.98,
+  "line": "In winter, it turns around. So you sail to India with one wind, and come home with the other. The way across takes about forty days."
+ },
+ {
+  "id": "v1-3-10",
+  "ch": "c3",
+  "start": 367.98,
+  "kind": "A port in Egypt: a hundred and twenty ships a year",
+  "end": 374.54,
+  "line": "About a hundred years later, a hundred and twenty ships a year leave from one port in Egypt."
+ },
+ {
+  "id": "v1-3-11",
+  "ch": "c3",
+  "start": 374.54,
+  "kind": "An old bill: ivory, perfume and pepper, worth as much as seven thousand soldiers earn in a year",
+  "end": 387.0,
+  "line": "An old bill tells us what a ship like that brings home: ivory, perfume, and probably a lot of pepper. It is worth as much as seven thousand soldiers earn in a year."
+ },
+ {
+  "id": "v1-3-12",
+  "ch": "c3",
+  "start": 387.0,
+  "kind": "A man from India scratches his name into the wall of a pharaoh's tomb",
+  "end": 396.89,
+  "line": "People from India come, too. In the tombs of the pharaohs, one of them scratches into the wall: “Cikai Korran came here and saw.”"
+ },
+ {
+  "id": "v1-3-13",
+  "ch": "c3",
+  "start": 396.89,
+  "kind": "Eight times, once sixteen feet up",
+  "end": 404.3,
+  "line": "He does it eight times, once sixteen feet up. How did he get up there? Nobody knows."
+ },
+ {
+  "id": "v1-3-14",
+  "ch": "c3",
+  "start": 404.3,
+  "kind": "The pepper travels on to Rome, and to a cold fort in Britain",
+  "end": 412.69,
+  "line": "The pepper travels on to Rome, and even to a cold fort in the north of Britain, more than five thousand miles from home."
+ },
+ {
+  "id": "v1-3-15",
+  "ch": "c3",
+  "start": 412.69,
+  "kind": "Cloves from a few small islands in Southeast Asia",
+  "end": 419.9,
+  "line": "Later, cloves come to Rome from even farther away, from a few small islands in Southeast Asia."
+ },
+ {
+  "id": "v1-3-16",
+  "ch": "c3",
+  "start": 419.9,
+  "kind": "Sailors from Southeast Asia cross the ocean; on Madagascar, people still speak a language from there",
+  "end": 431.17,
+  "line": "And sailors from Southeast Asia cross the whole ocean. To this day, people on Madagascar, right next to Africa, speak a language from there."
+ },
+ {
+  "id": "v1-3-17",
+  "ch": "c3",
+  "start": 431.17,
+  "kind": "The Silk Road: camels carry silk across Asia",
+  "end": 440.11,
+  "line": "Maybe you have heard of the Silk Road, one long road from China to Rome. Camels really did carry silk across Asia."
+ },
+ {
+  "id": "v1-3-18",
+  "ch": "c3",
+  "start": 440.11,
+  "kind": "There was never just one road: a net, over land and over the sea",
+  "end": 446.23,
+  "line": "But there was never just one road. It was a net, over land and over the sea."
+ },
+ {
+  "id": "v1-3-19",
+  "ch": "c3",
+  "start": 446.23,
+  "kind": "In Roman times, India is in the middle of it",
+  "end": 457.34,
+  "line": "And in Roman times, India was in the middle of it, with Rome on one side and Southeast Asia on the other. You have seen the pepper and the ships."
+ },
+ {
+  "id": "v1-3-20",
+  "ch": "c3",
+  "start": 457.34,
+  "kind": "Almost seven thousand Roman coins in India, hardly any in China",
+  "end": 466.53,
+  "line": "And then there is the money. Almost seven thousand Roman coins have been found in India. In China, there are hardly any from that time."
+ },
+ {
+  "id": "v1-3-21",
+  "ch": "c3",
+  "start": 466.53,
+  "kind": "The net ends at the great oceans",
+  "end": 472.933,
+  "line": "But the net ends at the great oceans. What is behind them?"
+ },
+ {
+  "id": "v1-4-1",
+  "ch": "c4",
+  "start": 472.933,
+  "kind": "Card 4 opens to the full picture",
+  "end": 476.9,
+  "line": "Chapter four, the chili."
+ },
+ {
+  "id": "v1-4-2",
+  "ch": "c4",
+  "start": 476.9,
+  "kind": "A kitchen in Goa: the cook drops a red chili into the pot",
+  "end": 488.32,
+  "line": "Goa, in India, in the fifteen hundreds. A cook drops a red chili into the pot. Today, hardly anybody can imagine Indian food without it."
+ },
+ {
+  "id": "v1-4-3",
+  "ch": "c4",
+  "start": 488.32,
+  "kind": "Her grandmother never saw one: chilies come from America, ten thousand miles away",
+  "end": 495.87,
+  "line": "But her grandmother never saw one. Chilies come from America, more than ten thousand miles away."
+ },
+ {
+  "id": "v1-4-4",
+  "ch": "c4",
+  "start": 495.87,
+  "kind": "How did this get here? On a ship. A Roman price list shows that ships are cheap",
+  "end": 504.52,
+  "line": "How did this get here? On a ship. Sending things by ship is cheap. A Roman price list shows it."
+ },
+ {
+  "id": "v1-4-5",
+  "ch": "c4",
+  "start": 504.52,
+  "kind": "For the same money: thirty miles by wagon, or more than a thousand by ship",
+  "end": 512.16,
+  "line": "For the same money, a sack of grain goes about thirty miles by wagon, or more than a thousand miles by ship."
+ },
+ {
+  "id": "v1-4-6",
+  "ch": "c4",
+  "start": 512.16,
+  "kind": "The toy block: twice as long, twice as wide and twice as high takes eight blocks",
+  "end": 525.88,
+  "line": "And with a big ship, it is even cheaper. Take a toy block, and build one that is twice as long, twice as wide and twice as high. How many blocks do you need? Eight."
+ },
+ {
+  "id": "v1-4-7",
+  "ch": "c4",
+  "start": 525.88,
+  "kind": "A ship like that holds eight times as much, but doesn't need eight times as many sailors",
+  "end": 532.27,
+  "line": "So a ship like that holds eight times as much. But it doesn't need eight times as many sailors."
+ },
+ {
+  "id": "v1-4-8",
+  "ch": "c4",
+  "start": 532.27,
+  "kind": "One of today's ships: ten thousand trucks, twenty-five people",
+  "end": 538.63,
+  "line": "One of today's ships can hold as much as ten thousand trucks, and it needs only twenty-five people."
+ },
+ {
+  "id": "v1-4-9",
+  "ch": "c4",
+  "start": 538.63,
+  "kind": "1513: the giant ship from Java, and the captain who fights it",
+  "end": 551.29,
+  "line": "Back then, the giants sail in Southeast Asia. In 1513, a Portuguese captain fights a ship from Java. Next to it, he writes, one of his own ships did not look like a ship at all."
+ },
+ {
+  "id": "v1-4-10",
+  "ch": "c4",
+  "start": 551.29,
+  "kind": "Room for as much as two thousand camels: rice, onions and chickens, too",
+  "end": 562.58,
+  "line": "Java's trading ships can carry as much as two thousand camels. And what do you put into all that space? Not only treasure. Rice, onions and chickens, too."
+ },
+ {
+  "id": "v1-4-11",
+  "ch": "c4",
+  "start": 562.58,
+  "kind": "Ships from Europe cross the Atlantic: chilies, potatoes, silver and cloth",
+  "end": 576.88,
+  "line": "Around the same time, ships from Europe begin to cross the Atlantic. Now America is part of the net, too. Chilies go to India, potatoes go to Europe, and silver from America buys Indian cloth."
+ },
+ {
+  "id": "v1-4-12",
+  "ch": "c4",
+  "start": 576.88,
+  "kind": "The last of these ships, in the dusk",
+  "end": 579.89,
+  "line": "But ships like these also carry people."
+ },
+ {
+  "id": "v1-4-13",
+  "ch": "c4",
+  "start": 579.89,
+  "kind": "West Africa: the boy with his father's sheep",
+  "end": 588.37,
+  "line": "In the 1730s, in West Africa, there is a boy. His father is a prince, and the boy helps take care of the sheep."
+ },
+ {
+  "id": "v1-4-14",
+  "ch": "c4",
+  "start": 588.37,
+  "kind": "An army takes him to the sea; a man on a ship buys him for rum and cloth",
+  "end": 597.4,
+  "line": "Then an army comes and takes him to the sea. A man on a ship buys him for four gallons of rum and a piece of cotton cloth."
+ },
+ {
+  "id": "v1-4-15",
+  "ch": "c4",
+  "start": 597.4,
+  "kind": "He calls him Venture, like goods that should make money",
+  "end": 602.82,
+  "line": "He calls him Venture. That is what traders call goods they hope to make money with."
+ },
+ {
+  "id": "v1-4-16",
+  "ch": "c4",
+  "start": 602.82,
+  "kind": "Lights on the water: more than twelve million people",
+  "end": 608.0,
+  "line": "More than twelve million people were put on ships like this."
+ },
+ {
+  "id": "v1-4-17",
+  "ch": "c4",
+  "start": 608.0,
+  "kind": "New England: he works for almost thirty years, for nothing",
+  "end": 612.95,
+  "line": "He has to work in New England for almost thirty years, for nothing."
+ },
+ {
+  "id": "v1-4-18",
+  "ch": "c4",
+  "start": 612.95,
+  "kind": "At night he goes fishing, he grows potatoes, he saves every coin",
+  "end": 619.53,
+  "line": "At night he goes fishing. He grows potatoes. And he saves every coin,"
+ },
+ {
+  "id": "v1-4-19",
+  "ch": "c4",
+  "start": 619.53,
+  "kind": "He buys himself free, and then his whole family",
+  "end": 626.26,
+  "line": "until he can buy himself free. Then he buys his whole family free, one after the other."
+ },
+ {
+  "id": "v1-4-20",
+  "ch": "c4",
+  "start": 626.26,
+  "kind": "His book, and his real name: Broteer",
+  "end": 634.867,
+  "line": "Later, he tells his story in a book. That is how we know his real name. Broteer."
+ },
+ {
+  "id": "v1-5-1",
+  "ch": "c5",
+  "start": 634.867,
+  "kind": "Card 5 opens to the full picture",
+  "end": 639.22,
+  "line": "Chapter five, the grain of rice."
+ },
+ {
+  "id": "v1-5-2",
+  "ch": "c5",
+  "start": 639.22,
+  "kind": "Osaka, about 1750: a street full of men who shout and sell rice",
+  "end": 647.13,
+  "line": "Osaka, in Japan, about 1750. The street is full of shouting men who are selling rice."
+ },
+ {
+  "id": "v1-5-3",
+  "ch": "c5",
+  "start": 647.13,
+  "kind": "But nobody has any with him; some of it is still on the river",
+  "end": 653.88,
+  "line": "But nobody has any with him, and some of it isn't even in the city yet. How can you sell something that isn't here?"
+ },
+ {
+  "id": "v1-5-4",
+  "ch": "c5",
+  "start": 653.88,
+  "kind": "The farmer and the buyer agree on a price today; the rice comes in the fall",
+  "end": 664.49,
+  "line": "You sell a promise. In the fall, you'll get my rice, for the price we agree on today. Now the farmer knows what the rice will bring, and the buyer knows what it will cost."
+ },
+ {
+  "id": "v1-5-5",
+  "ch": "c5",
+  "start": 664.49,
+  "kind": "One sack of good rice is like the next: rice, wheat, oil",
+  "end": 673.83,
+  "line": "It works because one sack of good rice is like the next. Things like that are called commodities. Rice, wheat, oil."
+ },
+ {
+  "id": "v1-5-6",
+  "ch": "c5",
+  "start": 673.83,
+  "kind": "Nobody can tell you where the wheat in your bread grew",
+  "end": 676.84,
+  "line": "And nobody can tell you where the wheat in your bread grew."
+ },
+ {
+  "id": "v1-5-7",
+  "ch": "c5",
+  "start": 676.84,
+  "kind": "Today a computer makes the deal, faster than you can blink",
+  "end": 686.07,
+  "line": "Today, hardly anybody shouts. In the United States, a computer makes the deal about three times out of four, faster than you can blink."
+ },
+ {
+  "id": "v1-5-8",
+  "ch": "c5",
+  "start": 686.07,
+  "kind": "It buys a promise and sells it on, again and again",
+  "end": 691.21,
+  "line": "It buys a promise and sells it on a moment later for a tiny bit more, again and again."
+ },
+ {
+  "id": "v1-5-9",
+  "ch": "c5",
+  "start": 691.21,
+  "kind": "Promises for more than five times the wheat of the whole Earth",
+  "end": 698.12,
+  "line": "So in one year, Chicago sells promises for more than five times the wheat that grows on the whole Earth."
+ },
+ {
+  "id": "v1-5-10",
+  "ch": "c5",
+  "start": 698.12,
+  "kind": "You can't eat a promise: the real things travel by ship",
+  "end": 705.24,
+  "line": "But you can't eat a promise. The real things still have to travel, and most of them come by ship."
+ },
+ {
+  "id": "v1-5-11",
+  "ch": "c5",
+  "start": 705.24,
+  "kind": "South India: one of the biggest ships in the world comes into the new port",
+  "end": 713.11,
+  "line": "One of the biggest ships in the world comes into a new port on India's pepper coast, with room for twenty-four thousand metal boxes."
+ },
+ {
+  "id": "v1-5-12",
+  "ch": "c5",
+  "start": 713.11,
+  "kind": "Its boxes in one line: ninety miles. Which one has your shoes in it?",
+  "end": 718.26,
+  "line": "In a line, they would be ninety miles long. Which one has your shoes in it?"
+ },
+ {
+  "id": "v1-5-13",
+  "ch": "c5",
+  "start": 718.26,
+  "kind": "The computer tells the cranes what to do; people watch, and sometimes grab a joystick",
+  "end": 729.25,
+  "line": "Only a computer knows, and it tells the cranes what to do. Many of them drive by themselves. People only watch. If something goes wrong, they grab a joystick."
+ },
+ {
+  "id": "v1-5-14",
+  "ch": "c5",
+  "start": 729.25,
+  "kind": "You order shoes, and they come to your door. But what if the computers stop?",
+  "end": 739.17,
+  "line": "It works so well that most people never think about it. You order shoes, and a few days later they are at your door. But what if the computers stop?"
+ },
+ {
+  "id": "v1-5-15",
+  "ch": "c5",
+  "start": 739.17,
+  "kind": "June 27, 2017: one screen after the other goes black",
+  "end": 750.54,
+  "line": "On June 27, 2017, a computer virus gets into Maersk, one of the biggest shipping companies in the world. One screen after the other goes black."
+ },
+ {
+  "id": "v1-5-16",
+  "ch": "c5",
+  "start": 750.54,
+  "kind": "Nobody knows what is in the boxes. The cranes stop, the trucks turn back",
+  "end": 760.79,
+  "line": "The ships are fine. But when they come into port, nobody knows what is in the boxes. The cranes stop. Thousands of trucks have to turn back."
+ },
+ {
+  "id": "v1-5-17",
+  "ch": "c5",
+  "start": 760.79,
+  "kind": "The address book of all computers: about 150 copies, wiped out, all but one",
+  "end": 772.36,
+  "line": "To start again, the company needs the address book of all its computers. There were about a hundred and fifty copies. The virus has wiped them out, all but one."
+ },
+ {
+  "id": "v1-5-18",
+  "ch": "c5",
+  "start": 772.36,
+  "kind": "The last one: a computer in West Africa that was off, because the power was out",
+  "end": 778.94,
+  "line": "It is on a computer in West Africa, and that one was off, because the power was out."
+ },
+ {
+  "id": "v1-5-19",
+  "ch": "c5",
+  "start": 778.94,
+  "kind": "The Internet is too slow, so somebody takes the disk and gets on a plane",
+  "end": 784.1,
+  "line": "The Internet there is too slow. So somebody takes the disk and gets on a plane."
+ },
+ {
+  "id": "v1-5-20",
+  "ch": "c5",
+  "start": 784.1,
+  "kind": "A giant company waits for one thing that fits in your hand. And the boxes move again",
+  "end": 790.96,
+  "line": "A giant company waits for one thing that fits in your hand. And the boxes move again."
+ },
+ {
+  "id": "v1-5-21",
+  "ch": "c5",
+  "start": 790.96,
+  "kind": "A ship in Japan steers itself, past Osaka and the shouting men of 1750",
+  "end": 803.23,
+  "line": "And tomorrow? One ship in Japan already steers itself from port to port. The sailor on the bridge only watches. It stops in Osaka, too, where the men once shouted in the street."
+ },
+ {
+  "id": "v1-5-22",
+  "ch": "c5",
+  "start": 803.23,
+  "kind": "The Space Station: an astronaut needs a wrench",
+  "end": 813.53,
+  "line": "But does everything have to travel? In 2014, there is a test. An astronaut on the Space Station needs a wrench, and a rocket can take months."
+ },
+ {
+  "id": "v1-5-23",
+  "ch": "c5",
+  "start": 813.53,
+  "kind": "Only the plan goes up, and a 3D printer makes the wrench. By e-mail",
+  "end": 824.6,
+  "line": "So people on Earth send only the plan, and a 3D printer up there makes the wrench in four hours. How did this get here? By e-mail."
+ },
+ {
+  "id": "v1-6-1",
+  "ch": "c6",
+  "start": 824.6,
+  "kind": "The Moon is almost ten times around the Earth away",
+  "end": 834.01,
+  "line": "But Moon dust doesn't come by e-mail. The Moon is two hundred thirty-nine thousand miles away, almost ten times around the Earth."
+ },
+ {
+  "id": "v1-6-2",
+  "ch": "c6",
+  "start": 834.01,
+  "kind": "One dollar for the dust: you can buy and sell things up there",
+  "end": 840.07,
+  "line": "NASA doesn't really need the dust. It wants to show that you can buy and sell things up there."
+ },
+ {
+  "id": "v1-6-3",
+  "ch": "c6",
+  "start": 840.07,
+  "kind": "March 2025: the lander falls on its side. NASA is still waiting",
+  "end": 850.72,
+  "line": "In March 2025, a little rover arrives to get it. But its lander falls on its side, and the rover can't get out. NASA is still waiting."
+ },
+ {
+  "id": "v1-6-4",
+  "ch": "c6",
+  "start": 850.72,
+  "kind": "Only small and precious things are worth a trip like that, like the red beads",
+  "end": 857.57,
+  "line": "Only small and precious things are worth a trip like that, just like the red beads back then."
+ },
+ {
+  "id": "v1-6-5",
+  "ch": "c6",
+  "start": 857.57,
+  "kind": "Mars: more than half a year away, and only every twenty-six months",
+  "end": 867.24,
+  "line": "And Mars? The trip takes more than half a year, and Earth and Mars are in the right places for it only every twenty-six months."
+ },
+ {
+  "id": "v1-6-6",
+  "ch": "c6",
+  "start": 867.24,
+  "kind": "People will wait in port again, but a plan gets there in less than half an hour",
+  "end": 874.98,
+  "line": "So people will wait in port again, as they once did for the wind. But a plan gets there in less than half an hour."
+ },
+ {
+  "id": "v1-6-7",
+  "ch": "c6",
+  "start": 874.98,
+  "kind": "What they can't print, maybe they'll swap with their neighbors",
+  "end": 878.85,
+  "line": "And what they can't print, maybe they'll swap with their neighbors."
+ },
+ {
+  "id": "v1-6-8",
+  "ch": "c6",
+  "start": 878.85,
+  "kind": "The stars: too far for our ships, but not for songs and ideas",
+  "end": 890.7,
+  "line": "The stars are too far for our ships. But a message gets to the nearest one in a little over four years. So maybe, out there, we will trade songs and ideas."
+ },
+ {
+  "id": "v1-6-9",
+  "ch": "c6",
+  "start": 890.7,
+  "kind": "1977: the golden record, with hello in fifty-five languages",
+  "end": 902.33,
+  "line": "We have already sent some. In 1977, two golden records left the Earth, with music, the song of birds, and hello in fifty-five languages."
+ },
+ {
+  "id": "v1-6-10",
+  "ch": "c6",
+  "start": 902.33,
+  "kind": "Somebody finds it and asks: How did this get here?",
+  "end": 910.35,
+  "line": "Maybe one day, somebody finds one, turns it over, and asks: How did this get here?"
+ },
+ {
+  "id": "v1-6-11",
+  "ch": "c6",
+  "start": 910.35,
+  "kind": "The closing card with our logo: twice a week, follow, subscribe",
+  "end": 928.2333333333333,
+  "line": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more."
+ }
+]

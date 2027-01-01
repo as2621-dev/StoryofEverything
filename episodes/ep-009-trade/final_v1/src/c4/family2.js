@@ -1,0 +1,4 @@
+// p41: then he buys his whole family free, one after the other: two sons, his wife, his daughter
+const sc = COLD.open(PART, { date: "NEW ENGLAND" }), CAM = sc.world(-1, B + 1), H = 985, t1 = W(41, "his whole") - 0.3, tL = W(41, "one after") - 0.2; TR.bg(CAM, "tr-b-farmspring", { flip: true }); const cl = V4.clouds(CAM, [[1, 500, 150, 340, 9, 0.7]]), F = [["daughter", 620, 1610], ["meg", 680, 1330], ["son2", 720, 1040], ["son1", 730, 790]].map((q) => [TR.man(CAM, q[1], q[0]), q[2]]), v = TR.still(CAM, 760, "venturefree"), S0 = [tL + 1.0, tL + 0.55, t1 + 0.45, t1];
+sc.on((t) => { TR.push(CAM, t, A, B, 1, 1.05, 900, 700); cl(t); v.at(400, H, t); F.forEach((q, i) => { const d = 1.15, u = clamp((t - S0[i]) / d, 0, 1), e = E.out2(u), x = mix(2150, q[1], e), w = (2150 - x); q[0].walk(x, H, w, { a: 1 - seg(u, 0.75, 1), o: u > 0 ? 1 : 0, r: u >= 1 ? 0.6 * Math.sin(t * 1.6 + i) : 0 }); }); }, -1, B + 1);
+sc.done();

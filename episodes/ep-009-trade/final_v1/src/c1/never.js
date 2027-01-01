@@ -1,0 +1,5 @@
+// p12: how do you send something to people you will never meet? The last friend stands at the water; far away there are lights
+const sc = COLD.open(PART, {}), CAM = sc.world(-1, B + 1); TR.bg(CAM, "tr-b-citynight", { w: 2060, y: 500 }); const LI = [...Array(34)].map((_, i) => { const r = Kit.rng("nv" + i); return [S("circle", { r: 2.4 + 2 * r(), fill: "#FFE3A0" }, CAM), 500 + 920 * r(), 470 + 60 * r(), r() * 6]; }), se = V4.sea(CAM, { x0: -200, x1: 2120, y: 800, rows: 3, wl: 150, amp: 7, step: 60, to: 1400, colors: ["#1E4056", "#19374C", "#142D40"] });
+S("path", { d: "M-100,1300 V930 Q240,900 520,960 Q700,1000 820,1200 V1300 Z", fill: TR.paper(CAM, "#4A3D30"), filter: TR.lift(CAM) }, CAM); const M = TR.man(CAM, 640, "friend1b"), nk = V4.pic(CAM, "tr-bead1", { w: 60, shadow: true });
+sc.on((t) => { TR.push(CAM, t, A, B, 1, 1.12, 1000, 560); LI.forEach((l) => { l[0].setAttribute("cx", l[1]); l[0].setAttribute("cy", l[2]); V4.op(l[0], 0.45 + 0.4 * Math.sin(t * 2 + l[3])); }); se.paint(t); M.walk(380, 975, 0, { a: 0 }); nk.at(520, 640 + 5 * Math.sin(t * 1.6), { r: 20 * t, o: 0 }); }, -1, B + 1);
+sc.done();

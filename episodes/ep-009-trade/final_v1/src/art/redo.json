@@ -1,0 +1,112 @@
+[
+ {
+  "name": "b-dry",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 11,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A dry land in southern Africa after many months without rain: cracked light brown earth, a few bare thorn bushes without leaves, low bare brown hills far away, a hot pale yellow sky without clouds and with exactly one pale sun high up on the right."
+ },
+ {
+  "name": "b-ur",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 12,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. The desert of southern Iraq a hundred years ago: at the right a wide, low, massive ruin of brown mud brick, an ancient stepped temple platform: a broad rectangular block with slightly sloping walls, much wider than high, one long straight stair in the middle of its front that leads up to a flat top with a smaller low block on it. Flat sand all around, at the left two simple cream canvas tents, low heaps of earth, a pale hot sky."
+ },
+ {
+  "name": "b-stair",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 13,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. Inside the earth, a cross-section like a dollhouse: at the left a long stair of plain stone steps leads down from the bright desert surface into a small dark underground room in the middle, built of rough limestone blocks, with an open doorway where the stair arrives. On the floor of the dark room only a row of simple old clay pots and bowls. Thick brown layers of earth on both sides and below."
+ },
+ {
+  "name": "b-urhouse",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 14,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A fine room in a house in an ancient city of Mesopotamia 4,500 years ago: smooth cream mud-brick walls with a painted blue and red band, a small wall niche with a small clay oil lamp, at the right a square window opening without glass and without a frame, through it only flat roofs of plain mud-brick houses and two date palms under a blue sky, no towers. A woven reed mat on the floor."
+ },
+ {
+  "name": "b-tomb",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 21,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. Inside an ancient Egyptian royal tomb, seen straight at one long wall: the wall is old cream-coloured plaster with a few fine cracks, wide and empty in the middle; along its upper edge runs a narrow painted band with small coloured bars, at the far left and far right of the wall faded painted columns of small signs in ochre, blue and black. Dark blue ceiling with small yellow stars, brown stone floor. Warm dim lamp light, corners in shadow. No doorway, no white area."
+ },
+ {
+  "name": "b-rome",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 22,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A market hall in ancient Rome 1,900 years ago, seen from the side: a long wall of thin red-brown bricks with a row of high round arches, each arch an open dark shop with a stone counter, on the ground in front clay jars, sacks and baskets, a few plain cloth covers in cream. Above the wall a pale sky with umbrella pines far away. Paved stone ground in front. No glass windows, no striped cloth, no letters."
+ },
+ {
+  "name": "b-fort",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 23,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A Roman army fort of wood in the north of Britain in winter: a long straight wall of upright sharpened logs across the whole picture, in its middle a square open wooden gate tower with a flat top and a closed double gate, snow on the logs, low white hills behind it, a grey sky with soft clouds. In front wide untouched snow. No houses, no flag, no pointed roofs."
+ },
+ {
+  "name": "b-beachnow",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 24,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A quiet beach on a hot summer day today: a wide slope of pale cream-coloured sand on the left two thirds, calm blue-green water with small white wave lines on the right, one striped red and white parasol far to the left, a light blue sky with two small clouds. Muted soft colours, no strong yellow."
+ },
+ {
+  "name": "b-goa",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 31,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A simple kitchen in India five hundred years ago: smooth whitewashed mud walls, a low red clay hearth with a small fire along the back wall, on it round clay and brass pots, a grinding stone, garlic, coconuts and green leaves in baskets, at the right a square window opening without glass and with two open wooden shutters, palm leaves outside, a red-brown clay floor. No pipes, no glass."
+ },
+ {
+  "name": "b-iss",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 32,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. Inside a long narrow module of the International Space Station, the camera floats in the middle and looks along it: left wall, right wall, floor and ceiling are all covered with white and grey panels, storage bags, cables, blue handrails and small open laptops, at the far end a round open hatch with a dark blue shimmer. Soft white light from two lamps. The module fills the whole picture to all edges, nothing stands alone."
+ },
+ {
+  "name": "b-marsport",
+  "refs": [
+   "ref/town.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 33,
+  "prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture, but of a completely different place: flat muted colours, very faint paper grain, clean scissor-cut edges, soft simple shading. A quiet, empty, deserted place that fills the whole frame to all four edges, seen straight from the side at eye level. A spaceport on Earth some day in the future at dusk: at the right a tall slim white rocket standing upright on its landing legs on a flat concrete plain, small service building beside it, low brown hills, a sky from pale blue to pink, high in the sky one small round orange-red planet. In front a wide empty strip of concrete. No star shapes."
+ }
+]

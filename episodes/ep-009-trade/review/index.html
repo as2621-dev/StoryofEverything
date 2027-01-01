@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story of Everything, Episode 9: The Trade, cut v1 review</title>
+<meta name="claude:search" content="Story of Everything, Episode 9. Clip-by-clip video review page for The Trade, cut v1. Each of 115 shots plays beside its script line, with a large box for change notes, file attachments and a Send to Claude button. Also called a video review page or cutting list.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an editor's cutting list. Each shot is a row: clip on the left, a large note pad on the right. */
+:root {
+  --bg: #eceeed; --panel: #f8f9f8; --ink: #17191a; --muted: #5d6366; --line: #cfd4d3;
+  --red: #b3261e; --red-soft: #f6dcd9; --ok: #2f6b3f; --ok-soft: #dcebdf;
+  --f-head: "Archivo Narrow", "Arial Narrow", system-ui, sans-serif;
+  --f-text: "Source Serif 4", Georgia, serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-head); }
+.wrap { max-width: 1320px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 80px; }
+header.top { display: grid; gap: 10px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
+h1 { font-size: clamp(26px, 4vw, 40px); margin: 0; letter-spacing: .01em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--red); }
+.proj { margin: 0; font-size: 19px; font-weight: 700; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; color: var(--muted); font-size: 15px; }
+.meta a { color: var(--red); font-weight: 700; }
+.tools { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding-block: 12px; border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.count { font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.count b { color: var(--red); font-weight: 500; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: 600 14px var(--f-head); padding: 6px 12px; background: var(--panel); color: var(--ink); border: 0; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+label.chk { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; cursor: pointer; }
+.status { margin-left: auto; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.status.bad { color: var(--red); }
+h2.sec { font-size: 20px; margin: 34px 0 6px; display: flex; gap: 10px; align-items: baseline; }
+h2.sec span { font-family: var(--f-mono); font-size: 13px; color: var(--red); font-weight: 500; }
+.shot { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding: 18px 0;
+  border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+.shot.playing .clip video { outline: 3px solid var(--red); outline-offset: 2px; }
+.clip { display: grid; gap: 8px; min-width: 0; }
+.clip video { width: 100%; max-width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; }
+.tag { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.tag .id { color: var(--ink); font-weight: 500; font-size: 15px; }
+.tag .tc { color: var(--red); }
+.line { font-family: var(--f-text); font-size: 16px; line-height: 1.5; margin: 0; max-width: 65ch; }
+.note { display: grid; gap: 8px; align-content: start; min-width: 0; }
+textarea { width: 100%; box-sizing: border-box; min-height: 190px; resize: vertical; padding: 12px 14px;
+  font: 16px/1.5 var(--f-text); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: transparent; }
+textarea:disabled { opacity: .6; }
+.foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.pill { padding: 2px 8px; border-radius: 99px; font-weight: 500; }
+.pill.open { background: var(--red-soft); color: var(--red); }
+.pill.done { background: var(--ok-soft); color: var(--ok); }
+.reply { font-family: var(--f-text); font-size: 15px; line-height: 1.45; background: var(--ok-soft); color: var(--ink);
+  border-radius: 6px; padding: 8px 12px; margin: 0; }
+.reply b { font-family: var(--f-head); color: var(--ok); }
+.mic { font: 600 13px var(--f-head); padding: 5px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.mic.rec { background: var(--red); color: #fff; border-color: var(--red); }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.acts button { font: 600 14px var(--f-head); min-height: 40px; padding: 6px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.acts .send { background: var(--red); color: #fff; border-color: var(--red); }
+.acts button:disabled { opacity: .5; cursor: default; }
+.acts .sent { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.files { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.files li { display: flex; gap: 10px; align-items: center; font-family: var(--f-mono); font-size: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; min-width: 0; }
+.files img, .files video { width: 72px; height: 48px; object-fit: cover; border-radius: 3px; background: #000; flex: none; }
+.files a { color: var(--ink); overflow-wrap: anywhere; flex: 1; }
+.files .x { font: 600 12px var(--f-head); border: 0; background: none; color: var(--red); cursor: pointer; padding: 4px 6px; }
+.pill.working { background: #fdf0c8; color: #7a5600; }
+.ver { justify-self: start; }
+[hidden] { display: none !important; }
+.fresh { margin: 0; font-family: var(--f-mono); font-size: 13px; color: var(--ok); }
+.hint { margin: 0; font-size: 15px; color: var(--muted); max-width: 80ch; }
+.partial { font-family: var(--f-mono); font-size: 12px; color: var(--muted); margin: 0; }
+.hist { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.hist summary { cursor: pointer; padding: 4px 0; list-style: none; }
+.hist summary::-webkit-details-marker { display: none; }
+.hist summary::before { content: "▸ "; }
+.hist[open] summary::before { content: "▾ "; }
+.hist .h { display: grid; gap: 4px; padding: 8px 0 4px; border-top: 1px dashed var(--line); }
+.hist .q { font-family: var(--f-text); font-size: 15px; line-height: 1.45; margin: 0; color: var(--ink); }
+.hist .q b, .hist .reply b { font-family: var(--f-head); font-weight: 700; }
+.hist .reply { margin: 0; }
+button:focus-visible, a:focus-visible, video:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 760px) { .shot { grid-template-columns: minmax(0, 1fr); } textarea { min-height: 140px; } .status { margin-left: 0; width: 100%; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <p class="proj">Story of Everything · Episode 9</p>
+    <h1 id="h1"></h1>
+    <div class="meta" id="meta"></div>
+    <p class="hint">Type what you want changed beside any clip: the words, a picture, a movement, a sound. In the next cut, every changed shot gets two buttons under its clip: Revised and Original.</p>
+  </header>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Show">
+      <button id="f-all" aria-pressed="true">All shots</button>
+      <button id="f-changed" aria-pressed="false" hidden>Changed shots</button>
+      <button id="f-noted" aria-pressed="false">With notes</button>
+      <button id="f-open" aria-pressed="false">Open notes</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="auto" checked> Play next clip automatically</label>
+    <span class="count" id="count"></span>
+    <span class="status" id="status">Connecting to the notes store…</span>
+  </div>
+  <main id="list"></main>
+</div>
+
+<script>
+const DATA = {"title": "The Trade, cut v1", "drive": "https://drive.google.com/file/d/1WPB82-ChRkkjeoIDPDmlymXbl-8Z3kHn/view", "total": 928.2, "shots": [{"id": "v1-0-1", "n": 1, "sec": "c0", "secTitle": "Intro: a black stone and the Moon", "start": 0.0, "dur": 7.36, "kind": "Kenya, long ago: somebody walks through the dry grass and picks up a black stone", "line": "Kenya, about three hundred thousand years ago. Somebody picks up a black stone.", "clip": "v1/clips/v1-0-1.mp4", "poster": "v1/posters/v1-0-1.jpg"}, {"id": "v1-0-2", "n": 2, "sec": "c0", "secTitle": "Intro: a black stone and the Moon", "start": 7.36, "dur": 7.59, "kind": "The stone in an open hand, shiny and sharp. The ground here has no stone like it", "line": "It is shiny, and sharp as broken glass. But there is no stone like it around here.", "clip": "v1/clips/v1-0-2.mp4", "poster": "v1/posters/v1-0-2.jpg"}, {"id": "v1-0-3", "n": 3, "sec": "c0", "secTitle": "Intro: a black stone and the Moon", "start": 14.95, "dur": 5.69, "kind": "A thread to the hills fifty-five miles away. How did this get here?", "line": "Some of these come from fifty-five miles away. How did this get here?", "clip": "v1/clips/v1-0-3.mp4", "poster": "v1/posters/v1-0-3.jpg"}, {"id": "v1-0-4", "n": 4, "sec": "c0", "secTitle": "Intro: a black stone and the Moon", "start": 20.64, "dur": 10.11, "kind": "NASA's order: one little heap of Moon dust for one dollar. The jar is still empty", "line": "And today? NASA has ordered dust from the Moon. The price is one dollar. But so far, nobody has managed to get it.", "clip": "v1/clips/v1-0-4.mp4", "poster": "v1/posters/v1-0-4.jpg"}, {"id": "v1-0-5", "n": 5, "sec": "c0", "secTitle": "Intro: a black stone and the Moon", "start": 30.75, "dur": 5.36, "kind": "From the stone, a red thread sets out for the Moon", "line": "How did trade get from a black stone all the way to the Moon?", "clip": "v1/clips/v1-0-5.mp4", "poster": "v1/posters/v1-0-5.jpg"}, {"id": "v1-0-6", "n": 6, "sec": "c0", "secTitle": "Intro: a black stone and the Moon", "start": 36.11, "dur": 3.39, "kind": "Two people on another planet swap a tomato for a wrench", "line": "And what will we trade when some of us live on other planets?", "clip": "v1/clips/v1-0-6.mp4", "poster": "v1/posters/v1-0-6.jpg"}, {"id": "v1-0-7", "n": 7, "sec": "c0", "secTitle": "Intro: a black stone and the Moon", "start": 39.5, "dur": 4.4, "kind": "The channel intro: the world of our banner jumps up in layers, and the pelican drops the black stone on the compass", "line": "(no words: the channel's own six notes)", "clip": "v1/clips/v1-0-7.mp4", "poster": "v1/posters/v1-0-7.jpg"}, {"id": "v1-0-8", "n": 8, "sec": "c0", "secTitle": "Intro: a black stone and the Moon", "start": 43.9, "dur": 9.2, "kind": "The cloth with the map of the world. Five small things land on it, and each comes from far away", "line": "Five small things tell the story. Each of them fits in your hand, and each of them has come a long way.", "clip": "v1/clips/v1-0-8.mp4", "poster": "v1/posters/v1-0-8.jpg"}, {"id": "v1-0-9", "n": 9, "sec": "c0", "secTitle": "Intro: a black stone and the Moon", "start": 53.1, "dur": 11.3, "kind": "The five chapters, each one on its word", "line": "The story has five chapters. The stone. The bead. The peppercorn. The chili. And the grain of rice.", "clip": "v1/clips/v1-0-9.mp4", "poster": "v1/posters/v1-0-9.jpg"}, {"id": "v1-1-1", "n": 10, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 64.4, "dur": 3.96, "kind": "Card 1 opens to the full picture", "line": "Chapter one, the stone.", "clip": "v1/clips/v1-1-1.mp4", "poster": "v1/posters/v1-1-1.jpg"}, {"id": "v1-1-2", "n": 11, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 68.36, "dur": 6.5, "kind": "Did somebody walk for days to fetch it? Or get it from people who lived there?", "line": "Did somebody walk for days to fetch it? Or did they get it from people who lived there?", "clip": "v1/clips/v1-1-2.mp4", "poster": "v1/posters/v1-1-2.jpg"}, {"id": "v1-1-3", "n": 12, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 74.86, "dur": 4.82, "kind": "Both pictures side by side: nobody knows", "line": "Nobody knows. But it may be one of the oldest signs of trade.", "clip": "v1/clips/v1-1-3.mp4", "poster": "v1/posters/v1-1-3.jpg"}, {"id": "v1-1-4", "n": 13, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 79.68, "dur": 6.55, "kind": "A family today: nobody asks for two apples before dinner", "line": "In your family, you don't have to trade. Nobody asks you for two apples before you get your dinner.", "clip": "v1/clips/v1-1-4.mp4", "poster": "v1/posters/v1-1-4.jpg"}, {"id": "v1-1-5", "n": 14, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 86.23, "dur": 7.29, "kind": "A small group around a fire hands the food round; strangers stand at the edge of the light", "line": "In a small group it was much the same. People shared. Swapping was mostly for strangers.", "clip": "v1/clips/v1-1-5.mp4", "poster": "v1/posters/v1-1-5.jpg"}, {"id": "v1-1-6", "n": 15, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 93.52, "dur": 9.67, "kind": "Two groups meet at a river, lay their things on the ground and point", "line": "Maybe it went like this. Two groups meet at a river. They don't speak the same language, so they lay their things on the ground and point.", "clip": "v1/clips/v1-1-6.mp4", "poster": "v1/posters/v1-1-6.jpg"}, {"id": "v1-1-7", "n": 16, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 103.19, "dur": 10.83, "kind": "A fish, a warm fur and a black stone: what everybody has, and what everybody wants", "line": "But swapping is hard. You have a fish, and you want a warm fur. The man with the fur doesn't like fish. He wants a black stone.", "clip": "v1/clips/v1-1-7.mp4", "poster": "v1/posters/v1-1-7.jpg"}, {"id": "v1-1-8", "n": 17, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 114.02, "dur": 9.22, "kind": "You look for somebody who has a black stone and likes fish, and the fish starts to smell", "line": "So now you have to find somebody who has a black stone and likes fish. And you have to hurry, because the fish is starting to smell.", "clip": "v1/clips/v1-1-8.mp4", "poster": "v1/posters/v1-1-8.jpg"}, {"id": "v1-1-9", "n": 18, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 123.24, "dur": 3.24, "kind": "Another way: you give a present", "line": "There is another way. You give a present.", "clip": "v1/clips/v1-1-9.mp4", "poster": "v1/posters/v1-1-9.jpg"}, {"id": "v1-1-10", "n": 19, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 126.48, "dur": 6.42, "kind": "A rock shelter in the mountains; archaeologists find tiny white beads", "line": "In the mountains of southern Africa, archaeologists found tiny white beads made of ostrich eggshell.", "clip": "v1/clips/v1-1-10.mp4", "poster": "v1/posters/v1-1-10.jpg"}, {"id": "v1-1-11", "n": 20, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 132.9, "dur": 6.32, "kind": "About 33,000 years old, and some from more than 200 miles away", "line": "The oldest are about thirty-three thousand years old, and some come from more than two hundred miles away.", "clip": "v1/clips/v1-1-11.mp4", "poster": "v1/posters/v1-1-11.jpg"}, {"id": "v1-1-12", "n": 21, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 139.22, "dur": 7.28, "kind": "Two friends: a necklace today, something else later", "line": "They were probably presents between friends. If I give you a necklace today, you give me something later.", "clip": "v1/clips/v1-1-12.mp4", "poster": "v1/posters/v1-1-12.jpg"}, {"id": "v1-1-13", "n": 22, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 146.5, "dur": 5.41, "kind": "When there is nothing to eat, the friend may come and stay. The bead is a promise", "line": "And when I have nothing to eat, I can come and stay with you. The bead is a promise.", "clip": "v1/clips/v1-1-13.mp4", "poster": "v1/posters/v1-1-13.jpg"}, {"id": "v1-1-14", "n": 23, "sec": "c1", "secTitle": "Chapter 1: The Stone", "start": 151.91, "dur": 8.06, "kind": "From friend to friend, until the line ends at the water. And the people behind it?", "line": "But a present only gets as far as your friends do. How do you send something to people you will never meet?", "clip": "v1/clips/v1-1-14.mp4", "poster": "v1/posters/v1-1-14.jpg"}, {"id": "v1-2-1", "n": 24, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 159.97, "dur": 4.01, "kind": "Card 2 opens to the full picture", "line": "Chapter two, the bead.", "clip": "v1/clips/v1-2-1.mp4", "poster": "v1/posters/v1-2-1.jpg"}, {"id": "v1-2-2", "n": 25, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 163.98, "dur": 11.84, "kind": "The desert of Ur, a hundred years ago; steps lead down to the old graves", "line": "The city of Ur, in Mesopotamia, where Iraq is today. About a hundred years ago, archaeologists open graves that are forty-five hundred years old.", "clip": "v1/clips/v1-2-2.mp4", "poster": "v1/posters/v1-2-2.jpg"}, {"id": "v1-2-3", "n": 26, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 175.82, "dur": 8.87, "kind": "Red beads with white patterns in the light of a lamp. How did this get here?", "line": "In some of them they find red beads with white patterns. This stone isn't from here, either. How did this get here?", "clip": "v1/clips/v1-2-3.mp4", "poster": "v1/posters/v1-2-3.jpg"}, {"id": "v1-2-4", "n": 27, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 184.69, "dur": 5.66, "kind": "The thread to the Indus River, fourteen hundred miles", "line": "It comes from the cities on the Indus River, about fourteen hundred miles away.", "clip": "v1/clips/v1-2-4.mp4", "poster": "v1/posters/v1-2-4.jpg"}, {"id": "v1-2-5", "n": 28, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 190.35, "dur": 7.23, "kind": "A city of brick houses and straight streets, and a whole yard of bead makers", "line": "They have brick houses, straight streets, and whole workshops for beads. One of these cities is Harappa.", "clip": "v1/clips/v1-2-5.mp4", "poster": "v1/posters/v1-2-5.jpg"}, {"id": "v1-2-6", "n": 29, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 197.58, "dur": 8.23, "kind": "An archaeologist drills the old way. After an hour, the hole is as deep as a nickel is thick", "line": "An archaeologist tried to drill a bead like that the old way. After an hour, the hole was about as deep as a nickel is thick.", "clip": "v1/clips/v1-2-6.mp4", "poster": "v1/posters/v1-2-6.jpg"}, {"id": "v1-2-7", "n": 30, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 205.81, "dur": 7.9, "kind": "A long bead takes days. But far away, there are people who want them", "line": "A long bead takes days. Why would anybody do that? Because far away, there are people who want them.", "clip": "v1/clips/v1-2-7.mp4", "poster": "v1/posters/v1-2-7.jpg"}, {"id": "v1-2-8", "n": 31, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 213.71, "dur": 2.93, "kind": "In a village, everybody makes a little of everything", "line": "In a village, everybody makes a little of everything.", "clip": "v1/clips/v1-2-8.mp4", "poster": "v1/posters/v1-2-8.jpg"}, {"id": "v1-2-9", "n": 32, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 216.64, "dur": 6.6, "kind": "Here, some people make beads, day after day", "line": "Here, some people make beads, day after day, for customers they will never meet.", "clip": "v1/clips/v1-2-9.mp4", "poster": "v1/posters/v1-2-9.jpg"}, {"id": "v1-2-10", "n": 33, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 223.24, "dur": 8.7, "kind": "Two ways: over the mountains and along the coast. Blue stones from Afghanistan", "line": "There are two ways to get there. One goes over the mountains. In the same graves lie shiny blue stones from Afghanistan.", "clip": "v1/clips/v1-2-10.mp4", "poster": "v1/posters/v1-2-10.jpg"}, {"id": "v1-2-11", "n": 34, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 231.94, "dur": 9.11, "kind": "An old poem: a king wants stones like these, from a city behind seven mountains", "line": "An old poem tells of a king who wants stones like these. They come from a city behind seven mountains, and the people there want grain.", "clip": "v1/clips/v1-2-11.mp4", "poster": "v1/posters/v1-2-11.jpg"}, {"id": "v1-2-12", "n": 35, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 241.05, "dur": 3.04, "kind": "He loads his donkeys with grain and sends them off", "line": "So he loads his donkeys and sends them off.", "clip": "v1/clips/v1-2-12.mp4", "poster": "v1/posters/v1-2-12.jpg"}, {"id": "v1-2-13", "n": 36, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 244.09, "dur": 10.95, "kind": "The other way: boats along the coast, and a king who boasts of the ships at his dock", "line": "The other way goes along the coast, by boat. That is probably how the red beads come. A king boasts that ships from the Indus tie up at his dock.", "clip": "v1/clips/v1-2-13.mp4", "poster": "v1/posters/v1-2-13.jpg"}, {"id": "v1-2-14", "n": 37, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 255.04, "dur": 4.81, "kind": "Two traders who can't understand each other, and a translator", "line": "But how do you trade with people you can't understand? You bring a translator.", "clip": "v1/clips/v1-2-14.mp4", "poster": "v1/posters/v1-2-14.jpg"}, {"id": "v1-2-15", "n": 38, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 259.85, "dur": 7.91, "kind": "The scales, and the same stone weights even on an island halfway", "line": "And how do you know that nobody cheats? You weigh. Even on an island halfway, they use the same weights as on the Indus.", "clip": "v1/clips/v1-2-15.mp4", "poster": "v1/posters/v1-2-15.jpg"}, {"id": "v1-2-16", "n": 39, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 267.76, "dur": 10.12, "kind": "The oldest complaint from a customer that we know of: bad copper", "line": "And if somebody cheats you anyway? You complain. The oldest complaint from a customer that we know of is written on clay. It is about bad copper.", "clip": "v1/clips/v1-2-16.mp4", "poster": "v1/posters/v1-2-16.jpg"}, {"id": "v1-2-17", "n": 40, "sec": "c2", "secTitle": "Chapter 2: The Bead", "start": 277.88, "dur": 14.65, "kind": "Along the coast it takes thirty months. Straight across would be shorter, but who knows the way?", "line": "But along the coast, the trip takes forever. Even much later, an explorer needs thirty months to get from India to Egypt. Straight across the sea, it would be much shorter. But who knows the way?", "clip": "v1/clips/v1-2-17.mp4", "poster": "v1/posters/v1-2-17.jpg"}, {"id": "v1-3-1", "n": 41, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 292.53, "dur": 4.68, "kind": "Card 3 opens to the full picture", "line": "Chapter three, the peppercorn.", "clip": "v1/clips/v1-3-1.mp4", "poster": "v1/posters/v1-3-1.jpg"}, {"id": "v1-3-2", "n": 42, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 297.21, "dur": 7.79, "kind": "Archaeologists dig up a temple in the desert by the Red Sea", "line": "Egypt, by the Red Sea. In the desert, archaeologists dig up a temple that is about two thousand years old.", "clip": "v1/clips/v1-3-2.mp4", "poster": "v1/posters/v1-3-2.jpg"}, {"id": "v1-3-3", "n": 43, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 305.0, "dur": 8.94, "kind": "A big jar of black pepper, enough to fill a small backpack", "line": "In the yard stands a big jar with more than sixteen pounds of black pepper, enough to fill a small backpack.", "clip": "v1/clips/v1-3-3.mp4", "poster": "v1/posters/v1-3-3.jpg"}, {"id": "v1-3-4", "n": 44, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 313.94, "dur": 6.06, "kind": "The thread across the sea to the south of India. How did this get here?", "line": "It comes from the south of India, almost three thousand miles away. How did this get here?", "clip": "v1/clips/v1-3-4.mp4", "poster": "v1/posters/v1-3-4.jpg"}, {"id": "v1-3-5", "n": 45, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 320.0, "dur": 9.44, "kind": "An old Greek book: guards find a ship with one man on it", "line": "An old Greek book tells a story. Guards on the coast of Egypt find a ship with one man on it, half dead.", "clip": "v1/clips/v1-3-5.mp4", "poster": "v1/posters/v1-3-5.jpg"}, {"id": "v1-3-6", "n": 46, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 329.44, "dur": 9.53, "kind": "They teach him Greek, and he shows them the way to India", "line": "Nobody understands him, so they teach him Greek. And then he says: “I'm from India. I got lost. But I can show you the way.”", "clip": "v1/clips/v1-3-6.mp4", "poster": "v1/posters/v1-3-6.jpg"}, {"id": "v1-3-7", "n": 47, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 338.97, "dur": 9.05, "kind": "A hot day at the beach: hot sand, cool water", "line": "What you need is the wind. On a hot day at the beach, the sand burns your feet while the water is still cool.", "clip": "v1/clips/v1-3-7.mp4", "poster": "v1/posters/v1-3-7.jpg"}, {"id": "v1-3-8", "n": 48, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 348.02, "dur": 9.33, "kind": "Asia is like that sand: in summer the wind blows in from the ocean", "line": "Asia is like that sand. In summer, the land gets hotter than the sea, and a great wind blows in from the ocean.", "clip": "v1/clips/v1-3-8.mp4", "poster": "v1/posters/v1-3-8.jpg"}, {"id": "v1-3-9", "n": 49, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 357.35, "dur": 10.63, "kind": "In winter it turns around, and the ships sail with both winds", "line": "In winter, it turns around. So you sail to India with one wind, and come home with the other. The way across takes about forty days.", "clip": "v1/clips/v1-3-9.mp4", "poster": "v1/posters/v1-3-9.jpg"}, {"id": "v1-3-10", "n": 50, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 367.98, "dur": 6.56, "kind": "A port in Egypt: a hundred and twenty ships a year", "line": "About a hundred years later, a hundred and twenty ships a year leave from one port in Egypt.", "clip": "v1/clips/v1-3-10.mp4", "poster": "v1/posters/v1-3-10.jpg"}, {"id": "v1-3-11", "n": 51, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 374.54, "dur": 12.46, "kind": "An old bill: ivory, perfume and pepper, worth as much as seven thousand soldiers earn in a year", "line": "An old bill tells us what a ship like that brings home: ivory, perfume, and probably a lot of pepper. It is worth as much as seven thousand soldiers earn in a year.", "clip": "v1/clips/v1-3-11.mp4", "poster": "v1/posters/v1-3-11.jpg"}, {"id": "v1-3-12", "n": 52, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 387.0, "dur": 9.89, "kind": "A man from India scratches his name into the wall of a pharaoh's tomb", "line": "People from India come, too. In the tombs of the pharaohs, one of them scratches into the wall: “Cikai Korran came here and saw.”", "clip": "v1/clips/v1-3-12.mp4", "poster": "v1/posters/v1-3-12.jpg"}, {"id": "v1-3-13", "n": 53, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 396.89, "dur": 7.41, "kind": "Eight times, once sixteen feet up", "line": "He does it eight times, once sixteen feet up. How did he get up there? Nobody knows.", "clip": "v1/clips/v1-3-13.mp4", "poster": "v1/posters/v1-3-13.jpg"}, {"id": "v1-3-14", "n": 54, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 404.3, "dur": 8.39, "kind": "The pepper travels on to Rome, and to a cold fort in Britain", "line": "The pepper travels on to Rome, and even to a cold fort in the north of Britain, more than five thousand miles from home.", "clip": "v1/clips/v1-3-14.mp4", "poster": "v1/posters/v1-3-14.jpg"}, {"id": "v1-3-15", "n": 55, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 412.69, "dur": 7.21, "kind": "Cloves from a few small islands in Southeast Asia", "line": "Later, cloves come to Rome from even farther away, from a few small islands in Southeast Asia.", "clip": "v1/clips/v1-3-15.mp4", "poster": "v1/posters/v1-3-15.jpg"}, {"id": "v1-3-16", "n": 56, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 419.9, "dur": 11.27, "kind": "Sailors from Southeast Asia cross the ocean; on Madagascar, people still speak a language from there", "line": "And sailors from Southeast Asia cross the whole ocean. To this day, people on Madagascar, right next to Africa, speak a language from there.", "clip": "v1/clips/v1-3-16.mp4", "poster": "v1/posters/v1-3-16.jpg"}, {"id": "v1-3-17", "n": 57, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 431.17, "dur": 8.94, "kind": "The Silk Road: camels carry silk across Asia", "line": "Maybe you have heard of the Silk Road, one long road from China to Rome. Camels really did carry silk across Asia.", "clip": "v1/clips/v1-3-17.mp4", "poster": "v1/posters/v1-3-17.jpg"}, {"id": "v1-3-18", "n": 58, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 440.11, "dur": 6.12, "kind": "There was never just one road: a net, over land and over the sea", "line": "But there was never just one road. It was a net, over land and over the sea.", "clip": "v1/clips/v1-3-18.mp4", "poster": "v1/posters/v1-3-18.jpg"}, {"id": "v1-3-19", "n": 59, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 446.23, "dur": 11.11, "kind": "In Roman times, India is in the middle of it", "line": "And in Roman times, India was in the middle of it, with Rome on one side and Southeast Asia on the other. You have seen the pepper and the ships.", "clip": "v1/clips/v1-3-19.mp4", "poster": "v1/posters/v1-3-19.jpg"}, {"id": "v1-3-20", "n": 60, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 457.34, "dur": 9.19, "kind": "Almost seven thousand Roman coins in India, hardly any in China", "line": "And then there is the money. Almost seven thousand Roman coins have been found in India. In China, there are hardly any from that time.", "clip": "v1/clips/v1-3-20.mp4", "poster": "v1/posters/v1-3-20.jpg"}, {"id": "v1-3-21", "n": 61, "sec": "c3", "secTitle": "Chapter 3: The Peppercorn", "start": 466.53, "dur": 6.4, "kind": "The net ends at the great oceans", "line": "But the net ends at the great oceans. What is behind them?", "clip": "v1/clips/v1-3-21.mp4", "poster": "v1/posters/v1-3-21.jpg"}, {"id": "v1-4-1", "n": 62, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 472.93, "dur": 3.97, "kind": "Card 4 opens to the full picture", "line": "Chapter four, the chili.", "clip": "v1/clips/v1-4-1.mp4", "poster": "v1/posters/v1-4-1.jpg"}, {"id": "v1-4-2", "n": 63, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 476.9, "dur": 11.42, "kind": "A kitchen in Goa: the cook drops a red chili into the pot", "line": "Goa, in India, in the fifteen hundreds. A cook drops a red chili into the pot. Today, hardly anybody can imagine Indian food without it.", "clip": "v1/clips/v1-4-2.mp4", "poster": "v1/posters/v1-4-2.jpg"}, {"id": "v1-4-3", "n": 64, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 488.32, "dur": 7.55, "kind": "Her grandmother never saw one: chilies come from America, ten thousand miles away", "line": "But her grandmother never saw one. Chilies come from America, more than ten thousand miles away.", "clip": "v1/clips/v1-4-3.mp4", "poster": "v1/posters/v1-4-3.jpg"}, {"id": "v1-4-4", "n": 65, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 495.87, "dur": 8.65, "kind": "How did this get here? On a ship. A Roman price list shows that ships are cheap", "line": "How did this get here? On a ship. Sending things by ship is cheap. A Roman price list shows it.", "clip": "v1/clips/v1-4-4.mp4", "poster": "v1/posters/v1-4-4.jpg"}, {"id": "v1-4-5", "n": 66, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 504.52, "dur": 7.64, "kind": "For the same money: thirty miles by wagon, or more than a thousand by ship", "line": "For the same money, a sack of grain goes about thirty miles by wagon, or more than a thousand miles by ship.", "clip": "v1/clips/v1-4-5.mp4", "poster": "v1/posters/v1-4-5.jpg"}, {"id": "v1-4-6", "n": 67, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 512.16, "dur": 13.72, "kind": "The toy block: twice as long, twice as wide and twice as high takes eight blocks", "line": "And with a big ship, it is even cheaper. Take a toy block, and build one that is twice as long, twice as wide and twice as high. How many blocks do you need? Eight.", "clip": "v1/clips/v1-4-6.mp4", "poster": "v1/posters/v1-4-6.jpg"}, {"id": "v1-4-7", "n": 68, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 525.88, "dur": 6.39, "kind": "A ship like that holds eight times as much, but doesn't need eight times as many sailors", "line": "So a ship like that holds eight times as much. But it doesn't need eight times as many sailors.", "clip": "v1/clips/v1-4-7.mp4", "poster": "v1/posters/v1-4-7.jpg"}, {"id": "v1-4-8", "n": 69, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 532.27, "dur": 6.36, "kind": "One of today's ships: ten thousand trucks, twenty-five people", "line": "One of today's ships can hold as much as ten thousand trucks, and it needs only twenty-five people.", "clip": "v1/clips/v1-4-8.mp4", "poster": "v1/posters/v1-4-8.jpg"}, {"id": "v1-4-9", "n": 70, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 538.63, "dur": 12.66, "kind": "1513: the giant ship from Java, and the captain who fights it", "line": "Back then, the giants sail in Southeast Asia. In 1513, a Portuguese captain fights a ship from Java. Next to it, he writes, one of his own ships did not look like a ship at all.", "clip": "v1/clips/v1-4-9.mp4", "poster": "v1/posters/v1-4-9.jpg"}, {"id": "v1-4-10", "n": 71, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 551.29, "dur": 11.29, "kind": "Room for as much as two thousand camels: rice, onions and chickens, too", "line": "Java's trading ships can carry as much as two thousand camels. And what do you put into all that space? Not only treasure. Rice, onions and chickens, too.", "clip": "v1/clips/v1-4-10.mp4", "poster": "v1/posters/v1-4-10.jpg"}, {"id": "v1-4-11", "n": 72, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 562.58, "dur": 14.3, "kind": "Ships from Europe cross the Atlantic: chilies, potatoes, silver and cloth", "line": "Around the same time, ships from Europe begin to cross the Atlantic. Now America is part of the net, too. Chilies go to India, potatoes go to Europe, and silver from America buys Indian cloth.", "clip": "v1/clips/v1-4-11.mp4", "poster": "v1/posters/v1-4-11.jpg"}, {"id": "v1-4-12", "n": 73, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 576.88, "dur": 3.01, "kind": "The last of these ships, in the dusk", "line": "But ships like these also carry people.", "clip": "v1/clips/v1-4-12.mp4", "poster": "v1/posters/v1-4-12.jpg"}, {"id": "v1-4-13", "n": 74, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 579.89, "dur": 8.48, "kind": "West Africa: the boy with his father's sheep", "line": "In the 1730s, in West Africa, there is a boy. His father is a prince, and the boy helps take care of the sheep.", "clip": "v1/clips/v1-4-13.mp4", "poster": "v1/posters/v1-4-13.jpg"}, {"id": "v1-4-14", "n": 75, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 588.37, "dur": 9.03, "kind": "An army takes him to the sea; a man on a ship buys him for rum and cloth", "line": "Then an army comes and takes him to the sea. A man on a ship buys him for four gallons of rum and a piece of cotton cloth.", "clip": "v1/clips/v1-4-14.mp4", "poster": "v1/posters/v1-4-14.jpg"}, {"id": "v1-4-15", "n": 76, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 597.4, "dur": 5.42, "kind": "He calls him Venture, like goods that should make money", "line": "He calls him Venture. That is what traders call goods they hope to make money with.", "clip": "v1/clips/v1-4-15.mp4", "poster": "v1/posters/v1-4-15.jpg"}, {"id": "v1-4-16", "n": 77, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 602.82, "dur": 5.18, "kind": "Lights on the water: more than twelve million people", "line": "More than twelve million people were put on ships like this.", "clip": "v1/clips/v1-4-16.mp4", "poster": "v1/posters/v1-4-16.jpg"}, {"id": "v1-4-17", "n": 78, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 608.0, "dur": 4.95, "kind": "New England: he works for almost thirty years, for nothing", "line": "He has to work in New England for almost thirty years, for nothing.", "clip": "v1/clips/v1-4-17.mp4", "poster": "v1/posters/v1-4-17.jpg"}, {"id": "v1-4-18", "n": 79, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 612.95, "dur": 6.58, "kind": "At night he goes fishing, he grows potatoes, he saves every coin", "line": "At night he goes fishing. He grows potatoes. And he saves every coin,", "clip": "v1/clips/v1-4-18.mp4", "poster": "v1/posters/v1-4-18.jpg"}, {"id": "v1-4-19", "n": 80, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 619.53, "dur": 6.73, "kind": "He buys himself free, and then his whole family", "line": "until he can buy himself free. Then he buys his whole family free, one after the other.", "clip": "v1/clips/v1-4-19.mp4", "poster": "v1/posters/v1-4-19.jpg"}, {"id": "v1-4-20", "n": 81, "sec": "c4", "secTitle": "Chapter 4: The Chili", "start": 626.26, "dur": 8.61, "kind": "His book, and his real name: Broteer", "line": "Later, he tells his story in a book. That is how we know his real name. Broteer.", "clip": "v1/clips/v1-4-20.mp4", "poster": "v1/posters/v1-4-20.jpg"}, {"id": "v1-5-1", "n": 82, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 634.87, "dur": 4.35, "kind": "Card 5 opens to the full picture", "line": "Chapter five, the grain of rice.", "clip": "v1/clips/v1-5-1.mp4", "poster": "v1/posters/v1-5-1.jpg"}, {"id": "v1-5-2", "n": 83, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 639.22, "dur": 7.91, "kind": "Osaka, about 1750: a street full of men who shout and sell rice", "line": "Osaka, in Japan, about 1750. The street is full of shouting men who are selling rice.", "clip": "v1/clips/v1-5-2.mp4", "poster": "v1/posters/v1-5-2.jpg"}, {"id": "v1-5-3", "n": 84, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 647.13, "dur": 6.75, "kind": "But nobody has any with him; some of it is still on the river", "line": "But nobody has any with him, and some of it isn't even in the city yet. How can you sell something that isn't here?", "clip": "v1/clips/v1-5-3.mp4", "poster": "v1/posters/v1-5-3.jpg"}, {"id": "v1-5-4", "n": 85, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 653.88, "dur": 10.61, "kind": "The farmer and the buyer agree on a price today; the rice comes in the fall", "line": "You sell a promise. In the fall, you'll get my rice, for the price we agree on today. Now the farmer knows what the rice will bring, and the buyer knows what it will cost.", "clip": "v1/clips/v1-5-4.mp4", "poster": "v1/posters/v1-5-4.jpg"}, {"id": "v1-5-5", "n": 86, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 664.49, "dur": 9.34, "kind": "One sack of good rice is like the next: rice, wheat, oil", "line": "It works because one sack of good rice is like the next. Things like that are called commodities. Rice, wheat, oil.", "clip": "v1/clips/v1-5-5.mp4", "poster": "v1/posters/v1-5-5.jpg"}, {"id": "v1-5-6", "n": 87, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 673.83, "dur": 3.01, "kind": "Nobody can tell you where the wheat in your bread grew", "line": "And nobody can tell you where the wheat in your bread grew.", "clip": "v1/clips/v1-5-6.mp4", "poster": "v1/posters/v1-5-6.jpg"}, {"id": "v1-5-7", "n": 88, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 676.84, "dur": 9.23, "kind": "Today a computer makes the deal, faster than you can blink", "line": "Today, hardly anybody shouts. In the United States, a computer makes the deal about three times out of four, faster than you can blink.", "clip": "v1/clips/v1-5-7.mp4", "poster": "v1/posters/v1-5-7.jpg"}, {"id": "v1-5-8", "n": 89, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 686.07, "dur": 5.14, "kind": "It buys a promise and sells it on, again and again", "line": "It buys a promise and sells it on a moment later for a tiny bit more, again and again.", "clip": "v1/clips/v1-5-8.mp4", "poster": "v1/posters/v1-5-8.jpg"}, {"id": "v1-5-9", "n": 90, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 691.21, "dur": 6.91, "kind": "Promises for more than five times the wheat of the whole Earth", "line": "So in one year, Chicago sells promises for more than five times the wheat that grows on the whole Earth.", "clip": "v1/clips/v1-5-9.mp4", "poster": "v1/posters/v1-5-9.jpg"}, {"id": "v1-5-10", "n": 91, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 698.12, "dur": 7.12, "kind": "You can't eat a promise: the real things travel by ship", "line": "But you can't eat a promise. The real things still have to travel, and most of them come by ship.", "clip": "v1/clips/v1-5-10.mp4", "poster": "v1/posters/v1-5-10.jpg"}, {"id": "v1-5-11", "n": 92, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 705.24, "dur": 7.87, "kind": "South India: one of the biggest ships in the world comes into the new port", "line": "One of the biggest ships in the world comes into a new port on India's pepper coast, with room for twenty-four thousand metal boxes.", "clip": "v1/clips/v1-5-11.mp4", "poster": "v1/posters/v1-5-11.jpg"}, {"id": "v1-5-12", "n": 93, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 713.11, "dur": 5.15, "kind": "Its boxes in one line: ninety miles. Which one has your shoes in it?", "line": "In a line, they would be ninety miles long. Which one has your shoes in it?", "clip": "v1/clips/v1-5-12.mp4", "poster": "v1/posters/v1-5-12.jpg"}, {"id": "v1-5-13", "n": 94, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 718.26, "dur": 10.99, "kind": "The computer tells the cranes what to do; people watch, and sometimes grab a joystick", "line": "Only a computer knows, and it tells the cranes what to do. Many of them drive by themselves. People only watch. If something goes wrong, they grab a joystick.", "clip": "v1/clips/v1-5-13.mp4", "poster": "v1/posters/v1-5-13.jpg"}, {"id": "v1-5-14", "n": 95, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 729.25, "dur": 9.92, "kind": "You order shoes, and they come to your door. But what if the computers stop?", "line": "It works so well that most people never think about it. You order shoes, and a few days later they are at your door. But what if the computers stop?", "clip": "v1/clips/v1-5-14.mp4", "poster": "v1/posters/v1-5-14.jpg"}, {"id": "v1-5-15", "n": 96, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 739.17, "dur": 11.37, "kind": "June 27, 2017: one screen after the other goes black", "line": "On June 27, 2017, a computer virus gets into Maersk, one of the biggest shipping companies in the world. One screen after the other goes black.", "clip": "v1/clips/v1-5-15.mp4", "poster": "v1/posters/v1-5-15.jpg"}, {"id": "v1-5-16", "n": 97, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 750.54, "dur": 10.25, "kind": "Nobody knows what is in the boxes. The cranes stop, the trucks turn back", "line": "The ships are fine. But when they come into port, nobody knows what is in the boxes. The cranes stop. Thousands of trucks have to turn back.", "clip": "v1/clips/v1-5-16.mp4", "poster": "v1/posters/v1-5-16.jpg"}, {"id": "v1-5-17", "n": 98, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 760.79, "dur": 11.57, "kind": "The address book of all computers: about 150 copies, wiped out, all but one", "line": "To start again, the company needs the address book of all its computers. There were about a hundred and fifty copies. The virus has wiped them out, all but one.", "clip": "v1/clips/v1-5-17.mp4", "poster": "v1/posters/v1-5-17.jpg"}, {"id": "v1-5-18", "n": 99, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 772.36, "dur": 6.58, "kind": "The last one: a computer in West Africa that was off, because the power was out", "line": "It is on a computer in West Africa, and that one was off, because the power was out.", "clip": "v1/clips/v1-5-18.mp4", "poster": "v1/posters/v1-5-18.jpg"}, {"id": "v1-5-19", "n": 100, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 778.94, "dur": 5.16, "kind": "The Internet is too slow, so somebody takes the disk and gets on a plane", "line": "The Internet there is too slow. So somebody takes the disk and gets on a plane.", "clip": "v1/clips/v1-5-19.mp4", "poster": "v1/posters/v1-5-19.jpg"}, {"id": "v1-5-20", "n": 101, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 784.1, "dur": 6.86, "kind": "A giant company waits for one thing that fits in your hand. And the boxes move again", "line": "A giant company waits for one thing that fits in your hand. And the boxes move again.", "clip": "v1/clips/v1-5-20.mp4", "poster": "v1/posters/v1-5-20.jpg"}, {"id": "v1-5-21", "n": 102, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 790.96, "dur": 12.27, "kind": "A ship in Japan steers itself, past Osaka and the shouting men of 1750", "line": "And tomorrow? One ship in Japan already steers itself from port to port. The sailor on the bridge only watches. It stops in Osaka, too, where the men once shouted in the street.", "clip": "v1/clips/v1-5-21.mp4", "poster": "v1/posters/v1-5-21.jpg"}, {"id": "v1-5-22", "n": 103, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 803.23, "dur": 10.3, "kind": "The Space Station: an astronaut needs a wrench", "line": "But does everything have to travel? In 2014, there is a test. An astronaut on the Space Station needs a wrench, and a rocket can take months.", "clip": "v1/clips/v1-5-22.mp4", "poster": "v1/posters/v1-5-22.jpg"}, {"id": "v1-5-23", "n": 104, "sec": "c5", "secTitle": "Chapter 5: The Grain of Rice", "start": 813.53, "dur": 11.07, "kind": "Only the plan goes up, and a 3D printer makes the wrench. By e-mail", "line": "So people on Earth send only the plan, and a 3D printer up there makes the wrench in four hours. How did this get here? By e-mail.", "clip": "v1/clips/v1-5-23.mp4", "poster": "v1/posters/v1-5-23.jpg"}, {"id": "v1-6-1", "n": 105, "sec": "c6", "secTitle": "The end: the Moon, Mars and the stars", "start": 824.6, "dur": 9.41, "kind": "The Moon is almost ten times around the Earth away", "line": "But Moon dust doesn't come by e-mail. The Moon is two hundred thirty-nine thousand miles away, almost ten times around the Earth.", "clip": "v1/clips/v1-6-1.mp4", "poster": "v1/posters/v1-6-1.jpg"}, {"id": "v1-6-2", "n": 106, "sec": "c6", "secTitle": "The end: the Moon, Mars and the stars", "start": 834.01, "dur": 6.06, "kind": "One dollar for the dust: you can buy and sell things up there", "line": "NASA doesn't really need the dust. It wants to show that you can buy and sell things up there.", "clip": "v1/clips/v1-6-2.mp4", "poster": "v1/posters/v1-6-2.jpg"}, {"id": "v1-6-3", "n": 107, "sec": "c6", "secTitle": "The end: the Moon, Mars and the stars", "start": 840.07, "dur": 10.65, "kind": "March 2025: the lander falls on its side. NASA is still waiting", "line": "In March 2025, a little rover arrives to get it. But its lander falls on its side, and the rover can't get out. NASA is still waiting.", "clip": "v1/clips/v1-6-3.mp4", "poster": "v1/posters/v1-6-3.jpg"}, {"id": "v1-6-4", "n": 108, "sec": "c6", "secTitle": "The end: the Moon, Mars and the stars", "start": 850.72, "dur": 6.85, "kind": "Only small and precious things are worth a trip like that, like the red beads", "line": "Only small and precious things are worth a trip like that, just like the red beads back then.", "clip": "v1/clips/v1-6-4.mp4", "poster": "v1/posters/v1-6-4.jpg"}, {"id": "v1-6-5", "n": 109, "sec": "c6", "secTitle": "The end: the Moon, Mars and the stars", "start": 857.57, "dur": 9.67, "kind": "Mars: more than half a year away, and only every twenty-six months", "line": "And Mars? The trip takes more than half a year, and Earth and Mars are in the right places for it only every twenty-six months.", "clip": "v1/clips/v1-6-5.mp4", "poster": "v1/posters/v1-6-5.jpg"}, {"id": "v1-6-6", "n": 110, "sec": "c6", "secTitle": "The end: the Moon, Mars and the stars", "start": 867.24, "dur": 7.74, "kind": "People will wait in port again, but a plan gets there in less than half an hour", "line": "So people will wait in port again, as they once did for the wind. But a plan gets there in less than half an hour.", "clip": "v1/clips/v1-6-6.mp4", "poster": "v1/posters/v1-6-6.jpg"}, {"id": "v1-6-7", "n": 111, "sec": "c6", "secTitle": "The end: the Moon, Mars and the stars", "start": 874.98, "dur": 3.87, "kind": "What they can't print, maybe they'll swap with their neighbors", "line": "And what they can't print, maybe they'll swap with their neighbors.", "clip": "v1/clips/v1-6-7.mp4", "poster": "v1/posters/v1-6-7.jpg"}, {"id": "v1-6-8", "n": 112, "sec": "c6", "secTitle": "The end: the Moon, Mars and the stars", "start": 878.85, "dur": 11.85, "kind": "The stars: too far for our ships, but not for songs and ideas", "line": "The stars are too far for our ships. But a message gets to the nearest one in a little over four years. So maybe, out there, we will trade songs and ideas.", "clip": "v1/clips/v1-6-8.mp4", "poster": "v1/posters/v1-6-8.jpg"}, {"id": "v1-6-9", "n": 113, "sec": "c6", "secTitle": "The end: the Moon, Mars and the stars", "start": 890.7, "dur": 11.63, "kind": "1977: the golden record, with hello in fifty-five languages", "line": "We have already sent some. In 1977, two golden records left the Earth, with music, the song of birds, and hello in fifty-five languages.", "clip": "v1/clips/v1-6-9.mp4", "poster": "v1/posters/v1-6-9.jpg"}, {"id": "v1-6-10", "n": 114, "sec": "c6", "secTitle": "The end: the Moon, Mars and the stars", "start": 902.33, "dur": 8.02, "kind": "Somebody finds it and asks: How did this get here?", "line": "Maybe one day, somebody finds one, turns it over, and asks: How did this get here?", "clip": "v1/clips/v1-6-10.mp4", "poster": "v1/posters/v1-6-10.jpg"}, {"id": "v1-6-11", "n": 115, "sec": "c6", "secTitle": "The end: the Moon, Mars and the stars", "start": 910.35, "dur": 17.88, "kind": "The closing card with our logo: twice a week, follow, subscribe", "line": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more.", "clip": "v1/clips/v1-6-11.mp4", "poster": "v1/posters/v1-6-11.jpg"}], "collection": "notes-v1", "prev": ""};
+const prevBy = {};       // this version's shot id -> earlier notes that point at it
+const $ = (s, el = document) => el.querySelector(s);
+const tc = t => { const m = Math.floor(t / 60), s = t - m * 60; return m + ":" + s.toFixed(1).padStart(4, "0"); };
+const docs = {};          // shot id -> stored doc body
+const rowsById = {};
+let db = null, canWrite = true, filter = "all", dictating = false;
+function pauseAll() { document.querySelectorAll("video").forEach(v => v.pause()); }
+
+document.title = "Story of Everything, Episode 9: " + DATA.title + " review";
+$("#h1").innerHTML = "";
+$("#h1").append(DATA.title + " ", Object.assign(document.createElement("em"), { textContent: "clip review" }));
+const meta = $("#meta");
+meta.append(`${DATA.shots.length} shots · ${tc(DATA.total)} · type a note beside any clip; it saves by itself`);
+[["drive", "Full video, cut v1"], ["driveOld", "Full video, original (v1)"]].forEach(([k, label]) => { if (!DATA[k]) return; const a = document.createElement("a"); a.href = DATA[k]; a.target = "_blank"; a.rel = "noopener"; a.textContent = label; meta.append(a); });
+
+function status(msg, bad) { const s = $("#status"); s.textContent = msg; s.classList.toggle("bad", !!bad); }
+
+let lastSec = null;
+const list = $("#list");
+DATA.shots.forEach((s, i) => {
+  if (s.sec !== lastSec) {
+    lastSec = s.sec;
+    const h = document.createElement("h2"); h.className = "sec";
+    h.append(s.secTitle);
+    list.append(h);
+  }
+  const row = document.createElement("article"); row.className = "shot"; row.id = s.id;
+  row.innerHTML = `
+    <div class="clip">
+      <video controls preload="none" playsinline poster="${s.poster}" src="${s.clip}"></video>
+      <div class="seg ver" role="group" aria-label="Clip version" hidden><button type="button" class="v-new" aria-pressed="true">Revised</button><button type="button" class="v-old" aria-pressed="false">Original</button></div>
+      <p class="fresh" hidden>New shot: cut v1 had nothing here.</p>
+      <div class="tag"><span class="id"></span><span class="tc"></span><span class="kind"></span></div>
+      <p class="line"></p>
+    </div>
+    <div class="note">
+      <textarea id="note-${s.id}" placeholder="What should change in this shot? Script, image, marks, motion, sound, timing…"></textarea>
+      <div class="foot"><span class="saved"></span><span class="state"></span><button type="button" class="mic" hidden>Dictate</button></div>
+      <p class="partial" hidden></p>
+      <ul class="files"></ul>
+      <div class="acts">
+        <button type="button" class="att" hidden>Attach files</button>
+        <input type="file" class="pick" multiple hidden>
+        <button type="button" class="send">Send to Claude</button>
+        <span class="sent"></span>
+      </div>
+      <p class="reply" hidden></p>
+      <details class="hist" hidden><summary></summary><div class="hlist"></div></details>
+    </div>`;
+  $(".id", row).textContent = "Shot " + s.n + " · " + s.id;
+  $(".tc", row).textContent = tc(s.start) + " – " + tc(s.start + s.dur);
+  showVersion(s, row, true);
+  const ta = $("textarea", row);
+  let timer = null;
+  ta.addEventListener("focus", pauseAll);
+  ta.addEventListener("input", () => { $(".saved", row).textContent = "typing…"; clearTimeout(timer); timer = setTimeout(() => save(s, row), 1200); });
+  ta.addEventListener("blur", () => { if (timer) { clearTimeout(timer); timer = null; save(s, row); } });
+  $(".att", row).addEventListener("click", () => $(".pick", row).click());
+  $(".pick", row).addEventListener("change", e => { attach(s, row, [...e.target.files]); e.target.value = ""; });
+  $(".send", row).addEventListener("click", () => { clearTimeout(timer); timer = null; send(s, row); });
+  $(".v-new", row).addEventListener("click", () => showVersion(s, row, true, true));
+  $(".v-old", row).addEventListener("click", () => showVersion(s, row, false, true));
+  const v = $("video", row);
+  v.addEventListener("play", () => { document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); }); document.querySelectorAll(".shot.playing").forEach(r => r.classList.remove("playing")); row.classList.add("playing"); });
+  v.addEventListener("ended", () => {
+    row.classList.remove("playing");
+    if (row.dataset.version === "old") return;   // comparing: stay on this shot
+    // Reason: never move on while a note is being typed or dictated.
+    if (!$("#auto").checked || (document.activeElement && document.activeElement.tagName === "TEXTAREA") || dictating) return;
+    let j = i + 1; while (j < DATA.shots.length && rowsById[DATA.shots[j].id].hidden) j++;
+    if (j >= DATA.shots.length) return;
+    const next = rowsById[DATA.shots[j].id];
+    next.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    $("video", next).play().catch(() => {});
+  });
+  rowsById[s.id] = row;
+  list.append(row);
+});
+
+
+const pending = {}, inflight = {};
+async function save(s, row) {
+  if (!db || !canWrite) { $(".saved", row).textContent = db ? "read-only" : "not saved: notes store unavailable"; return; }
+  const body = { shot: s.id, n: s.n, tc: tc(s.start), text: $("textarea", row).value };
+  const old = docs[s.id];
+  if (old && old.text === body.text) { $(".saved", row).textContent = old.updatedAt ? "saved" : ""; return; }
+  if (inflight[s.id]) { pending[s.id] = true; return; }
+  inflight[s.id] = true;
+  body.updatedAt = new Date().toISOString();
+  body.status = (body.text.trim() || (old && old.files && old.files.length)) ? (old && old.status === "done" && old.text === body.text ? "done" : "open") : "empty";
+  $(".saved", row).textContent = "saving…";
+  try {
+    const ref = db.collection(DATA.collection || "notes").doc(s.id);
+    if (old) await ref.update(body); else await ref.set(body);
+    docs[s.id] = { ...(old || {}), ...body };
+    $(".saved", row).textContent = "saved " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    paint(s.id);
+  } catch (e) {
+    if (e && e.code === "invalid_argument" && !old) { canWrite = false; status("You can read these notes but not write them.", true); }
+    $(".saved", row).textContent = "not saved (" + (e && e.code || "error") + ")";
+  } finally {
+    inflight[s.id] = false;
+    if (pending[s.id]) { pending[s.id] = false; save(s, row); }
+  }
+}
+
+// Write some fields of a shot's note (attachments, the sent mark) without touching the rest.
+async function patch(s, fields) {
+  const old = docs[s.id];
+  const ref = db.collection(DATA.collection || "notes").doc(s.id);
+  const body = { ...fields, updatedAt: new Date().toISOString() };
+  if (old) await ref.update(body); else await ref.set({ shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open", ...body });
+  docs[s.id] = { ...(old || {}), ...(old ? {} : { shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open" }), ...body };
+  paint(s.id);
+}
+
+// ---- Attachments: reference images, videos or other files, stored with the artifact, listed on the note ----
+let assets = null;
+async function attach(s, row, files) {
+  if (!assets || !db || !canWrite || !files.length) return;
+  const sent = $(".sent", row);
+  const list = [...((docs[s.id] && docs[s.id].files) || [])];
+  for (const f of files) {
+    sent.textContent = "uploading " + f.name + "…";
+    try {
+      const a = await assets.upload(f);
+      list.push({ id: a.id, name: f.name, type: a.contentType || f.type || "", size: a.sizeBytes || f.size });
+    } catch (e) {
+      sent.textContent = f.name + ": not uploaded (" + ((e && e.message) || (e && e.code) || "error") + ")";
+      continue;
+    }
+    try { await patch(s, { files: list }); sent.textContent = "attached " + f.name; }
+    catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; }
+  }
+}
+async function detach(s, fileId) {
+  const list = ((docs[s.id] && docs[s.id].files) || []).filter(f => f.id !== fileId);
+  try { await patch(s, { files: list }); } catch {}
+}
+function paintFiles(id) {
+  const row = rowsById[id], ul = $(".files", row), fs = (docs[id] && docs[id].files) || [];
+  ul.innerHTML = "";
+  fs.forEach(f => {
+    const li = document.createElement("li"), url = "/_blob/" + encodeURIComponent(f.id);
+    if (/^image\//.test(f.type)) li.append(Object.assign(document.createElement("img"), { src: url, alt: "" }));
+    else if (/^video\//.test(f.type)) li.append(Object.assign(document.createElement("video"), { src: url, muted: true, preload: "metadata" }));
+    const a = Object.assign(document.createElement("a"), { href: url, target: "_blank", rel: "noopener", textContent: f.name || f.id });
+    const x = Object.assign(document.createElement("button"), { type: "button", className: "x", textContent: "Remove" });
+    x.setAttribute("aria-label", "Remove " + (f.name || "file"));
+    x.addEventListener("click", () => detach(DATA.shots.find(s => s.id === id), f.id));
+    li.append(a, x); ul.append(li);
+  });
+}
+
+// ---- Send to Claude: saves the note, marks it sent, and pings the Claude session through the comment channel ----
+let comments = null;
+async function send(s, row) {
+  const sent = $(".sent", row), btn = $(".send", row);
+  const text = $("textarea", row).value.trim(), fs = (docs[s.id] && docs[s.id].files) || [];
+  if (!text && !fs.length) { sent.textContent = "write a note or attach a file first"; return; }
+  if (!db || !canWrite) { sent.textContent = "not sent: notes store unavailable"; return; }
+  btn.disabled = true; sent.textContent = "sending…";
+  try {
+    await save(s, row);
+    await patch(s, { sentAt: new Date().toISOString(), status: "open" });
+  } catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; btn.disabled = false; return; }
+  let pinged = false;
+  try {
+    if (comments && (await comments.canSendToClaude()) === "available") {
+      const msg = "Review note for shot " + s.n + " (" + s.id + ", " + tc(s.start) + "), saved in " + (DATA.collection || "notes") + "/" + s.id +
+        (fs.length ? " with " + fs.length + " attachment" + (fs.length > 1 ? "s" : "") : "") + ":\n" + text.slice(0, 3000);
+      await comments.sendToClaude({ anchor: await comments.anchorFor(row), text: msg });
+      pinged = true;
+    }
+  } catch {}
+  sent.textContent = pinged ? "sent: Claude is starting on it" : "saved as sent; Claude will pick it up at the next check";
+  btn.disabled = false;
+}
+
+// The two versions of a shot, newest first, or null when it has only one. The newest is a clip Claude made after a note on
+// this cut (an asset id in `preview`), else this cut's own clip; the one before it is this cut's clip, else the earlier cut's (`s.old`).
+function pair(s) {
+  const p = (docs[s.id] || {}).preview;
+  return p ? [{ clip: "/_blob/" + encodeURIComponent(p) }, s] : s.old ? [s, s.old] : null;
+}
+// Revised and Original play in the same player; the description and the script line are those of the version on screen.
+function showVersion(s, row, revised, play) {
+  const two = pair(s), c = two ? two[revised ? 0 : 1] : s, words = c.line ? c : s, v = $("video", row);
+  if (v.getAttribute("src") !== c.clip) { if (c.poster) v.poster = c.poster; else v.removeAttribute("poster"); v.preload = c.poster ? "none" : "metadata"; v.src = c.clip; }
+  $(".kind", row).textContent = words.kind; $(".line", row).textContent = words.line;
+  $(".ver", row).hidden = !two; $(".fresh", row).hidden = !s.fresh || !!two;
+  $(".v-new", row).setAttribute("aria-pressed", String(!!revised)); $(".v-old", row).setAttribute("aria-pressed", String(!revised));
+  row.dataset.version = two && !revised ? "old" : "";
+  if (play) v.play().catch(() => {});
+}
+
+function paint(id) {
+  const row = rowsById[id], d = docs[id];
+  if (!row) return;
+  const ta = $("textarea", row);
+  if (d && document.activeElement !== ta && !inflight[id]) {
+    ta.value = d.text || "";
+  }
+  const st = $(".state", row);
+  st.textContent = ""; st.className = "state";
+  if (d && hasNote(id) && (d.status === "open" || d.status === "done" || d.status === "working")) {
+    st.textContent = d.status === "done" ? "done" : d.status === "working" ? "Claude working" : d.sentAt ? "sent" : "open";
+    st.className = "state pill " + d.status;
+  }
+  paintFiles(id);
+  const rep = $(".reply", row);
+  if (d && d.reply) { rep.hidden = false; rep.innerHTML = ""; rep.append(Object.assign(document.createElement("b"), { textContent: "Claude: " }), d.reply); } else rep.hidden = true;
+  // a shot changed after a note on this cut (an asset id in `preview`) gets the new clip as Revised, without republishing the page
+  const preview = (d && d.preview) || "";
+  if ((row.dataset.preview || "") !== preview) { row.dataset.preview = preview; showVersion(DATA.shots.find(s => s.id === id), row, true); }
+  applyFilter();
+}
+
+function hasNote(id) { const d = docs[id]; return d && ((d.text || "").trim() || (d.files && d.files.length)); }
+function applyFilter() {
+  let noted = 0, open = 0, changed = 0;
+  DATA.shots.forEach(s => {
+    const n = hasNote(s.id), o = n && docs[s.id].status !== "done";
+    const c = !!(s.fresh || pair(s));
+    if (n) noted++; if (o) open++; if (c) changed++;
+    rowsById[s.id].hidden = filter === "changed" ? !c : filter === "noted" ? !n : filter === "open" ? !o : false;
+  });
+  document.querySelectorAll("h2.sec").forEach(h => {
+    let el = h.nextElementSibling, any = false;
+    while (el && el.tagName !== "H2") { if (!el.hidden) any = true; el = el.nextElementSibling; }
+    h.hidden = !any;
+  });
+  $("#f-changed").textContent = "Changed shots (" + changed + ")";
+  $("#count").innerHTML = "";
+  $("#count").append("Notes: ", Object.assign(document.createElement("b"), { textContent: open + " open" }), " · " + (noted - open) + " done");
+}
+["all", "changed", "noted", "open"].forEach(f => $("#f-" + f).addEventListener("click", () => {
+  filter = f; ["all", "changed", "noted", "open"].forEach(g => $("#f-" + g).setAttribute("aria-pressed", g === f ? "true" : "false")); applyFilter();
+}));
+applyFilter();
+
+// ---- Dictate button on every box: Claude's own speech-to-text, a fallback for outside dictation tools ----
+(async () => {
+  let dict = null;
+  try { dict = window.claude ? await window.claude.use("dictation") : null; } catch { dict = null; }
+  if (!dict) return;
+  let target = null;   // the row being dictated into
+  document.querySelectorAll(".mic").forEach(b => b.hidden = false);
+  dict.onPartial(({ text }) => { if (!target) return; const p = $(".partial", target); p.hidden = !text; p.textContent = text; });
+  dict.onFinal(({ text }) => {
+    if (!text || !target) return;
+    const ta = $("textarea", target), sep = ta.value && !/\s$/.test(ta.value) ? " " : "";
+    ta.value = ta.value + sep + text.trim();
+    ta.dispatchEvent(new Event("input"));
+    $(".partial", target).hidden = true;
+  });
+  dict.onState(({ state, reason }) => {
+    dictating = state !== "idle";
+    document.querySelectorAll(".mic").forEach(b => { const on = dictating && target && b.closest(".shot") === target; b.textContent = on ? "Stop" : "Dictate"; b.classList.toggle("rec", on); });
+    if (state === "idle") {
+      if (target) { $(".partial", target).hidden = true; $("textarea", target).dispatchEvent(new Event("blur")); }
+      target = null;
+      if (reason === "not_granted" || reason === "unavailable") document.querySelectorAll(".mic").forEach(b => b.hidden = true);
+    }
+  });
+  document.querySelectorAll(".mic").forEach(b => b.addEventListener("click", () => {
+    if (dictating) { dict.stop().catch(() => {}); return; }
+    pauseAll(); target = b.closest(".shot");
+    dict.start().catch(() => {});
+  }));
+})();
+
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) { status("Notes store unavailable here: open this page on claude.ai, signed in, to save notes.", true); return; }
+  const loading = setTimeout(() => status("Notes store not answering yet; notes typed now may not save.", true), 10000);
+  db.collection(DATA.collection || "notes").onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(loading); status("Notes save automatically"); }
+    snap.docChanges().forEach(ch => {
+      if (ch.type === "removed") delete docs[ch.doc.id]; else docs[ch.doc.id] = ch.doc.data();
+      paint(ch.doc.id);
+    });
+  }, e => { clearTimeout(loading); status("Notes store stopped (" + e.code + "). Reload the page.", true); });
+  // Earlier round's notes sit under the shot they now belong to, folded: a note's `next` lists this version's shot ids.
+  const paintPrev = notes => {
+    Object.keys(prevBy).forEach(k => delete prevBy[k]);
+    notes.filter(d => (d.text || "").trim()).forEach(d => {
+      (Array.isArray(d.next) && d.next.length ? d.next : [d.shot]).forEach(id => { if (rowsById[id]) (prevBy[id] = prevBy[id] || []).push(d); });
+    });
+    DATA.shots.forEach(s => {
+      const box = $(".hist", rowsById[s.id]), ps = prevBy[s.id] || [];
+      box.hidden = ps.length === 0;
+      if (!ps.length) return;
+      const done = ps.filter(d => d.status === "done").length;
+      $("summary", box).textContent = "Last round: " + ps.length + (ps.length === 1 ? " note" : " notes") + " · " + (done === ps.length ? "all changed" : (ps.length - done) + " still open");
+      const hl = $(".hlist", box); hl.innerHTML = "";
+      ps.sort((x, y) => (x.n || 0) - (y.n || 0)).forEach(d => {
+        const w = document.createElement("div"); w.className = "h";
+        const q = document.createElement("p"); q.className = "q";
+        q.append(Object.assign(document.createElement("b"), { textContent: "You said" + (d.n ? " (old shot " + d.n + ")" : "") + ": " }), d.text);
+        const r = document.createElement("p"); r.className = "reply";
+        r.append(Object.assign(document.createElement("b"), { textContent: "What changed: " }), d.reply || "Not changed yet.");
+        w.append(q, r); hl.append(w);
+      });
+    });
+  };
+  if (DATA.prevNotes) paintPrev(DATA.prevNotes);
+  else if (DATA.prev) db.collection(DATA.prev).onSnapshot(snap => paintPrev(snap.docs.map(d => d.data())), () => {});
+  try {
+    const user = window.claude ? await window.claude.use("user") : null;
+    const w = user && user.can ? await user.can("data.write") : null;
+    if (w === false) { canWrite = false; document.querySelectorAll("textarea, .acts button").forEach(t => t.disabled = true); status("You can read these notes but not write them."); }
+  } catch {}
+  try { assets = window.claude ? await window.claude.use("assets") : null; } catch { assets = null; }
+  if (assets && canWrite) document.querySelectorAll(".att").forEach(b => b.hidden = false);
+  try { comments = window.claude ? await window.claude.use("comments") : null; } catch { comments = null; }
+})();
+</script>
+</body>
+</html>

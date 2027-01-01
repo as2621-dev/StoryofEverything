@@ -1,0 +1,40 @@
+[
+ {
+  "name": "t-stoneman",
+  "w": 1920,
+  "h": 1088,
+  "seed": 11,
+  "n": 4,
+  "refs": [
+   "E:/Youtube/Story of Everything/episodes/ep-007-freezer/publish/thumb_art/iceman.png",
+   "raw/f-early.png"
+  ],
+  "prompt": "A finished, beautiful key illustration for a video, wide 16:9, in exactly the same material and craft as the first reference picture: rich painted paper-cut art of thick textured paper, crisp dark outlines, soft real shadows, deep navy blue night sky with fine small white stars, glowing cinematic light. Take only the style, the richness and the night sky from that picture, not its person and not its objects. One clear subject, bold simple shapes, strong contrast of light and dark. Correct natural proportions, correct hands with five fingers. Absolutely no text, no letters, no numbers, no logo, no frame. SCENE: a proud, friendly portrait of an invented man of the early Stone Age, like the man in the second reference picture: dark brown skin, short curly black hair, a full black beard, a simple brown leather hide over one shoulder, no hat, no moustache curls, no shirt, no modern clothes. He is HUGE: his head, chest and both arms fill the right half of the picture from the bottom edge almost to the top edge. In front of his chest he holds up, on his open hand, ONE big shiny black stone of volcanic glass, as big as his head, with sharp flat facets and bright white glints. He looks up to the left with wide, curious, astonished eyes and raised eyebrows at the full moon. In the upper left of the picture hangs ONE very big, bright, cream-white full moon with grey craters, and its light shines on his face, his shoulder and the stone. The lower left half of the picture is calm dark sky with nothing in it."
+ },
+ {
+  "name": "t-swap",
+  "w": 1920,
+  "h": 1088,
+  "seed": 21,
+  "n": 3,
+  "refs": [
+   "E:/Youtube/Story of Everything/episodes/ep-007-freezer/publish/thumb_art/iceman.png",
+   "raw/f-early.png",
+   "raw/f-mars1.png"
+  ],
+  "prompt": "A finished, beautiful key illustration for a video, wide 16:9, in exactly the same material and craft as the first reference picture: rich painted paper-cut art of thick textured paper, crisp dark outlines, soft real shadows, deep navy blue night sky with fine small white stars, glowing cinematic light. Take only the style, the richness and the night sky from that picture, not its person and not its objects. One clear subject, bold simple shapes, strong contrast of light and dark. Correct natural proportions, correct hands with five fingers. Absolutely no text, no letters, no numbers, no logo, no frame. SCENE: two people face each other and swap things, both HUGE, seen from the waist up. On the left, looking to the right: an invented man of the early Stone Age, like the man in the second reference picture: dark brown skin, short curly black hair, a full black beard, a simple brown leather hide over one shoulder, no hat, no moustache curls, no shirt, no modern clothes; on his open hand he holds out ONE big shiny black stone with sharp facets and white glints. On the right, looking to the left: an astronaut in a white space suit with a clear round helmet, like the person in the third reference picture; the astronaut holds out a clear glass jar full of fine grey moon dust. Their hands meet in the middle of the picture. Between and above them, in the middle of the sky, a bright cream-white full moon. Keep the top quarter of the picture calm dark sky."
+ },
+ {
+  "name": "t-swapb",
+  "w": 1920,
+  "h": 1088,
+  "seed": 41,
+  "n": 5,
+  "refs": [
+   "E:/Youtube/Story of Everything/episodes/ep-007-freezer/publish/thumb_art/iceman.png",
+   "raw/f-early.png",
+   "raw/f-mars1.png"
+  ],
+  "prompt": "A finished, beautiful key illustration for a video, wide 16:9, in exactly the same material and craft as the first reference picture: rich painted paper-cut art of thick textured paper, crisp dark outlines, soft real shadows, deep navy blue night sky with fine small white stars, glowing cinematic light. Take only the style, the richness and the night sky from that picture, not its person and not its objects. One clear subject, bold simple shapes, strong contrast of light and dark. Correct natural proportions, correct hands with five fingers. Absolutely no text, no letters, no numbers, no logo, no frame. SCENE: two people face each other and swap things, both HUGE, seen from the waist up. On the left, looking to the right: an invented man of the early Stone Age, like the man in the second reference picture: dark brown skin, short curly black hair, a full black beard, a simple brown leather hide over one shoulder, no hat, no moustache curls, no shirt, no modern clothes; on his open hand he holds out ONE big shiny black stone with sharp facets and white glints. On the right, looking to the left: an astronaut in a white space suit with a clear round helmet, like the person in the third reference picture; the astronaut wears thick, puffy, white space gloves on both hands, no bare skin and no fingernails, and holds out a clear glass jar full of smooth, fine, plain grey moon dust, with both gloves under the jar. The visor is clear, the face behind it is well lit and smiling. Their hands meet in the middle of the picture. Between and above them, in the middle of the sky, a bright cream-white full moon with soft grey craters. Keep the top quarter of the picture calm dark sky."
+ }
+]

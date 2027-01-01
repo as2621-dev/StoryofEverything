@@ -1,0 +1,4 @@
+// p15: the beads come from the cities on the Indus, about 1,400 miles away
+const sc = COLD.open(PART, {}), G0 = sc.world(-1, B + 1), CL = TR.cloth(G0).state(2), th = CL.way("red", 5), b = V4.pic(CL.it, "tr-redbead", { w: 46, shadow: true }), p = CL.P([57, 27]), tM = W(15, "fourteen hundred"), n1 = V4.tag(CL.ne, "Ur", { size: 15 }), n2 = V4.tag(CL.ne, "Indus", { size: 15 }), tg = V4.tag(G0, "1,400 miles", { size: 92, color: C.red }), q1 = CL.P([44.2, 32.6]), q2 = CL.P([70.6, 28.4]);
+sc.on((t) => { const u = seg(t, W(15, "it comes") - 0.1, tM + 0.5, E.io2), q = th.at(u), l = land(t, tM), a = land(t, W(15, "indus")), v = seg(t, A - 0.3, B, E.sine); CL.view(p[0], p[1] + 8, mix(4.5, 5, v)); th.paint(0, u); b.at(q[0], q[1], { r: q[2] * 0.3 }); n1.at(q1[0] - 8, q1[1] - 4, { o: 1 }); n2.at(q2[0] + 14, q2[1] - 12, { s: a.s, o: a.o }); tg.at(960, 200, { s: l.s, o: l.o }); }, -1, B + 1);
+sc.done();

@@ -1,0 +1,5 @@
+// p0: 55 miles. Left the volcanoes where stones like this lie, right the place where it was found
+const sc = COLD.open(PART, { date: "KENYA, ABOUT 300,000 YEARS AGO" }), G0 = sc.world(-1, B + 1), tM = W(0, "fifty five"); S("rect", { x: -40, y: -40, width: 2000, height: 1160, fill: TR.paper(G0, "#D8C39A") }, G0);
+const F = TR.pair(G0, { w: 800, h: 640, y: 560, x: [480, 1440] }); V4.pic(F.L, "tr-b-volcano", { w: 1250 }).at(60, -20); V4.pic(F.R, "tr-b-savanna", { w: 1250 }).at(-60, -20); const g1 = TR.grass(F.R, { x0: -420, x1: 420, y: 320, h: 84, n: 90, seed: "ff" }), a = V4.pic(G0, "tr-stone", { w: 150, shadow: true }), th = TR.thread(G0, [[560, 760], [700, 640], [900, 700], [1060, 620], [1220, 700], [1370, 770]], 12), b = V4.pic(G0, "tr-stone", { w: 170, shadow: true }), tg = V4.tag(G0, "55 miles", { size: 92, color: C.red });
+sc.on((t) => { F.paint(t, A - 0.3, A - 0.12); g1.paint(t, 0); const u = seg(t, A + 0.25, tM + 0.35, E.io2), p = th.at(u), l = land(t, tM); a.at(540, 780, { r: 6 }); th.paint(0, u); b.at(p[0], p[1] - 6, { r: -8 + 20 * (1 - u), s: 0.7 + 0.3 * u }); tg.at(960, 500, { s: l.s, o: l.o, r: -2 }); }, -1, B + 1);
+sc.done();

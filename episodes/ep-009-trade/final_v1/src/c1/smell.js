@@ -1,0 +1,5 @@
+// p9: and you have to hurry, because the fish is starting to smell
+const sc = COLD.open(PART, {}), G0 = sc.world(-1, B + 1), tS = W(9, "starting"); S("rect", { x: -40, y: -40, width: 2000, height: 1160, fill: TR.paper(G0, "#E7D3A2") }, G0); COLD.halo(G0, "#FFF8E4", 820).at(960, 560, 0.9, 1);
+const wv = [0, 1, 2, 3, 4].map((i) => S("path", { fill: "none", stroke: ["#8FA354", "#A7B66B"][i % 2], "stroke-width": 17, "stroke-linecap": "round" }, G0)), f = V4.pic(G0, "tr-fishthing", { w: 1120, shadow: true }), fl = TR.fly(G0, 7);
+sc.on((t) => { const a = seg(t, tS - 0.5, tS + 0.7); f.at(960, 620, { r: -4 + 0.8 * Math.sin(t * 1.2), s: 1 + 0.03 * (t - A) }); wv.forEach((p, i) => { const x = 560 + i * 200, h = 210 * a, y0 = 480, d = []; for (let k = 0; k <= 12; k++) { const u = k / 12; d.push(`${f2(x + 26 * Math.sin(u * 7 + t * 3 + i) * (0.4 + u))},${f2(y0 - h * u - 30)}`); } p.setAttribute("d", "M" + d.join(" L")); V4.op(p, a * 0.75); }); fl.paint(t, 960, 480, 470, seg(t, A + 0.2, tS + 0.4, E.lin)); }, -1, B + 1);
+sc.done();

@@ -1,0 +1,4 @@
+// p58: so people will wait in port again, as they once did for the wind
+const sc = COLD.open(PART, { date: "SOME DAY" }), CAM = sc.world(-1, B + 1), H = 1035, tO = W(58, "as they once") - 0.2; TR.bg(CAM, "tr-b-marsport"); const wt = V4.pic(CAM, "tr-waiters", { h: 560, ax: 0.5, ay: 0.98 }), L = TR.lens(CAM, 270, { fill: "#BFE0EA" }), bg = V4.pic(L.in, "tr-b-port", { w: 1000 }), sp = V4.pic(L.in, "tr-indiaship", { h: 330, ax: 0.5, ay: 0.93 }), se = V4.sea(L.in, { x0: -330, x1: 340, y: 96, rows: 2, wl: 90, amp: 4, step: 40, to: 330, colors: ["#5FA2B4", "#4A8DA0"] });
+sc.on((t) => { TR.push(CAM, t, A, B, 1, 1.05, 900, 700); wt.at(620, H, { r: 0.4 * Math.sin(t * 1.2) }); const u = clamp((t - tO) / 0.55, 0, 1); bg.at(0, -60); sp.at(20, 128 + 3 * Math.sin(t * 1.3), { r: 1.2 * Math.sin(t * 1.1) }); se.paint(t); L.at(1270, 400, { s: Math.max(0.01, E.back(u)), o: u > 0 ? 1 : 0 }); }, -1, B + 1);
+sc.done();

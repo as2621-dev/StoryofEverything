@@ -1,0 +1,4 @@
+// p17: in a village everybody makes a little of everything
+const sc = COLD.open(PART, { date: "ABOUT 5,000 YEARS AGO" }), CAM = sc.world(-1, B + 1), H = 972, tE = W(17, "a little") - 0.1; TR.bg(CAM, "tr-b-village"); const g = V4.pic(CAM, "tr-goat", { h: 330, ax: 0.5, ay: 0.985 }), M = TR.man(CAM, 636, "villager"), T = [["tr-nuts", 150], ["tr-sheaf", 96], ["tr-furpelt", 170], ["tr-fishthing", 200]].map((q, i) => { const l = TR.lens(CAM, 104, { fill: "#EFE4C6" }); V4.pic(l.in, q[0], { w: q[1] }).at(0, 0); return l; });
+sc.on((t) => { TR.push(CAM, t, A, B, 1, 1.05, 960, 680); const w = 200 * (t - A), x = 540 + Math.min(w, 260), a = 1 - seg(t, A + 0.9, A + 1.3); M.walk(x, H, Math.min(w, 260), { a }); g.at(1150, H + 8, { r: 0.5 * Math.sin(t * 2) }); T.forEach((l, i) => { const q = land(t, tE + i * 0.24); l.at(x - 330 + i * 236 + 20, 218 + [40, 0, 0, 40][i], { s: q.s, o: q.o }); }); }, -1, B + 1);
+sc.done();

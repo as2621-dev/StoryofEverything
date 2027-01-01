@@ -1,0 +1,463 @@
+[
+ {
+  "i": 0,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.918,
+  "diff": [],
+  "mix": "Kenya, about 300,000 years ago. Somebody picks up a black stone. It is shiny and sharp as broken glass, but there is no stone like it around here. Some of these come from 55 miles away. How did this get here?"
+ },
+ {
+  "i": 1,
+  "mix_vs_clean": 0.933,
+  "mix_vs_script": 0.933,
+  "diff": [
+   [
+    "one dollar",
+    "1"
+   ]
+  ],
+  "mix": "And today, NASA has ordered dust from the moon. The price is $1. But so far, nobody has managed to get it."
+ },
+ {
+  "i": 2,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "How did trade get from a black stone all the way to the moon? And what will we trade when some of us live on other planets?"
+ },
+ {
+  "i": 3,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Five small things tell the story. Each of them fits in your hand. And each of them has come a long way."
+ },
+ {
+  "i": 4,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "The story has five chapters. The stone, the bead, the peppercorn, the chili, and the grain of rice."
+ },
+ {
+  "i": 5,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 1 The Stone"
+ },
+ {
+  "i": 6,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Did somebody walk for days to fetch it, or did they get it from people who lived there? Nobody knows, but it may be one of the oldest signs of trade."
+ },
+ {
+  "i": 7,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "In your family, you don't have to trade. Nobody asks you for two apples before you get your dinner. In a small group, it was much the same. People shared. Swapping was mostly for strangers."
+ },
+ {
+  "i": 8,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Maybe it went like this. Two groups meet at a river. They don't speak the same language, so they lay their things on the ground and point."
+ },
+ {
+  "i": 9,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "but swapping is hard you have a fish and you want a warm fur the man with the fur doesn't like fish he wants a black stone so now you have to find somebody who has a black stone and likes fish and you have to hurry because the fish is starting to smell"
+ },
+ {
+  "i": 10,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.902,
+  "diff": [],
+  "mix": "there is another way you give a present in the mountains of southern africa archaeologists found tiny white beads made of ostrich eggshell the oldest are about 33 000 years old and some come from more than 200 miles away"
+ },
+ {
+  "i": 11,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "They were probably presents between friends. If I give you a necklace today, you give me something later. And when I have nothing to eat, I can come and stay with you. The bead is a promise."
+ },
+ {
+  "i": 12,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "But a present only gets as far as your friends do. How do you send something to people you will never meet?"
+ },
+ {
+  "i": 13,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 2. The Bead."
+ },
+ {
+  "i": 14,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.935,
+  "diff": [],
+  "mix": "The city of Ur in Mesopotamia, where Iraq is today. About a hundred years ago, archaeologists opened graves that are 4,500 years old. In some of them, they find red beads with white patterns. This stone isn't from here, either. How did this get here?"
+ },
+ {
+  "i": 15,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.951,
+  "diff": [],
+  "mix": "It comes from the cities on the Indus River, about 1400 miles away. They have brick houses, straight streets, and whole workshops for beads. One of these cities is Harappa."
+ },
+ {
+  "i": 16,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "An archaeologist tried to drill a bead like that the old way. After an hour, the hole was about as deep as a nickel is thick. A long bead takes days."
+ },
+ {
+  "i": 17,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Why would anybody do that? Because far away, there are people who want them. In a village, everybody makes a little of everything. Here, some people make beads, day after day, for customers they will never meet."
+ },
+ {
+  "i": 18,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "There are two ways to get there. One goes over the mountains. In the same graves lie shiny blue stones from Afghanistan. An old poem tells of a king who wants stones like these. They come from a city behind seven mountains, and the people there want grain. So he loads his donkeys and sends them off."
+ },
+ {
+  "i": 19,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.967,
+  "diff": [],
+  "mix": "The other way goes along the coast, by boat. That is probably how the red beads come. The king boasts that ships from the Indus tie up at his dock."
+ },
+ {
+  "i": 20,
+  "mix_vs_clean": 0.985,
+  "mix_vs_script": 0.985,
+  "diff": [
+   [
+    "and",
+    "then"
+   ]
+  ],
+  "mix": "But how do you trade with people you can't understand? You bring a translator. Then how do you know that nobody cheats? You weigh. Even on an island halfway, they use the same weights as on the Indus. And if somebody cheats you anyway, you complain. The oldest complaint from a customer that we know of is written on clay. It is about bad copper."
+ },
+ {
+  "i": 21,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.972,
+  "diff": [],
+  "mix": "But along the coast, the trip takes forever. Even much later, an explorer needs 30 months to get from India to Egypt. Straight across the sea, it would be much shorter. But who knows the way?"
+ },
+ {
+  "i": 22,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 3. The Peppercorn"
+ },
+ {
+  "i": 23,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.93,
+  "diff": [],
+  "mix": "Egypt, by the Red Sea. In the desert, archaeologists dig up a temple that is about 2,000 years old. In the yard stands a big jar with more than 16 pounds of black pepper, enough to fill a small backpack. It comes from the south of India, almost 3,000 miles away. How did this get here?"
+ },
+ {
+  "i": 24,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "An old Greek book tells a story. Guards on the coast of Egypt find a ship with one man on it, half dead. Nobody understands him, so they teach him Greek. And then he says, I'm from India. I got lost, but I can show you the way."
+ },
+ {
+  "i": 25,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.986,
+  "diff": [],
+  "mix": "What you need is the wind. On a hot day at the beach, the sand burns your feet while the water is still cool. Asia is like that sand. In summer, the land gets hotter than the sea and a great wind blows in from the ocean. In winter, it turns around. So you sail to India with one wind and come home with the other. The way across takes about 40 days."
+ },
+ {
+  "i": 26,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.918,
+  "diff": [],
+  "mix": "About a hundred years later, 120 ships a year leave from one port in Egypt. An old bill tells us what a ship like that brings home. Ivory, perfume, and probably a lot of pepper. It is worth as much as 7,000 soldiers earn in a year."
+ },
+ {
+  "i": 27,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.927,
+  "diff": [],
+  "mix": "People from India come too. In the tombs of the pharaohs, one of them scratches into the wall. Sikhi-Koran came here and saw. He does it eight times. Once, 16 feet up. How did he get up there? Nobody knows."
+ },
+ {
+  "i": 28,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.977,
+  "diff": [],
+  "mix": "The pepper travels on to Rome, and even to a cold fort in the north of Britain, more than 5,000 miles from home. Later, cloves come to Rome from even farther away, from a few small islands in Southeast Asia. And sailors from Southeast Asia cross the whole ocean. To this day, people on Madagascar, right next to Africa, speak a language from there."
+ },
+ {
+  "i": 29,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Maybe you have heard of the Silk Road, one long road from China to Rome. Camels really did carry silk across Asia. But there was never just one road. It was a net, over land and over the sea."
+ },
+ {
+  "i": 30,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.944,
+  "diff": [],
+  "mix": "And in Roman times, India was in the middle of it, with Rome on one side and Southeast Asia on the other. You've seen the pepper and the ships, and then there is the money. Almost 7,000 Roman coins have been found in India. In China, there are hardly any from that time."
+ },
+ {
+  "i": 31,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "but the net ends at the great oceans. What is behind them?"
+ },
+ {
+  "i": 32,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 4 The Chili"
+ },
+ {
+  "i": 33,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.911,
+  "diff": [],
+  "mix": "Goa, in India, in the 1500s. A cook drops a red chili into the pot. Today, hardly anybody can imagine Indian food without it. But her grandmother never saw one. Chilis come from America, more than 10,000 miles away. How did this get here?"
+ },
+ {
+  "i": 34,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.973,
+  "diff": [],
+  "mix": "On a ship. Sending things by ship is cheap. A Roman price list shows it. For the same money, a sack of grain goes about 30 miles by wagon, or more than a thousand miles by ship."
+ },
+ {
+  "i": 35,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.958,
+  "diff": [],
+  "mix": "And with a big ship, it is even cheaper. Take a toy block and build one that is twice as long, twice as wide, and twice as high. How many blocks do you need? Eight. So a ship like that holds eight times as much. But it doesn't need eight times as many sailors. One of today's ships can hold as much as 10,000 trucks, and it needs only 25 people."
+ },
+ {
+  "i": 36,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.976,
+  "diff": [],
+  "mix": "Back then, the giants sail in Southeast Asia. In 1513, a Portuguese captain fights a ship from Java. Next to it, he writes, one of his own ships did not look like a ship at all. Java's trading ships can carry as much as 2,000 camels. And what do you put into all that space? Not only treasure. Rice, onions, and chickens too."
+ },
+ {
+  "i": 37,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.971,
+  "diff": [],
+  "mix": "Around the same time, ships from Europe begin to cross the Atlantic. Now America is part of the net too. Chilis go to India, potatoes go to Europe, and silver from America buys Indian cloth."
+ },
+ {
+  "i": 38,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "But ships like these also carry people."
+ },
+ {
+  "i": 39,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.985,
+  "diff": [],
+  "mix": "In the 1730s in West Africa, there was a boy. His father is a prince, and the boy helps take care of the sheep. Then an army comes and takes him to the sea. A man on a ship buys him for four gallons of rum and a piece of cotton cloth. He calls him Venture. That is what traders call goods they hope to make money with."
+ },
+ {
+  "i": 40,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.909,
+  "diff": [],
+  "mix": "More than 12 million people were put on ships like this."
+ },
+ {
+  "i": 41,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.977,
+  "diff": [],
+  "mix": "He has to work in New England for almost 30 years, for nothing. At night, he goes fishing, he grows potatoes, and he saves every coin until he can buy himself free. Then he buys his whole family free, one after the other."
+ },
+ {
+  "i": 42,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.941,
+  "diff": [],
+  "mix": "Later, he tells his story in a book. That is how we know his real name. Brottier."
+ },
+ {
+  "i": 43,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.833,
+  "diff": [],
+  "mix": "Chapter 5. The Grain of Rice"
+ },
+ {
+  "i": 44,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Osaka, in Japan, about 1750. The street is full of shouting men who are selling rice. But nobody has any with him, and some of it isn't even in the city yet. How can you sell something that isn't here?"
+ },
+ {
+  "i": 45,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "You sell a promise. In the fall, you'll get my rice. For the price we agree on today. Now the farmer knows what the rice will bring. And the buyer knows what it will cost. It works because one sack of good rice is like the next. Things like that are called commodities. Rice. Wheat. Oil. And nobody can tell you where the wheat in your bread grew."
+ },
+ {
+  "i": 46,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Today hardly anybody shouts in the United States a computer makes the deal about three times out of four Faster than you can blink it buys a promise and sells it on a moment later for a tiny bit more again and again So in one year Chicago sells promises for more than five times the wheat that grows on the whole earth"
+ },
+ {
+  "i": 47,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "But you can't eat a promise. The real things still have to travel, and most of them come by ship."
+ },
+ {
+  "i": 48,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.957,
+  "diff": [],
+  "mix": "One of the biggest ships in the world comes into a new port on India's pepper coast, with room for 24,000 metal boxes. In a line, they would be 90 miles long. Which one has your shoes in it? Only a computer knows, and it tells the cranes what to do. Many of them drive by themselves. People only watch. If something goes wrong, they grab a joystick."
+ },
+ {
+  "i": 49,
+  "mix_vs_clean": 0.933,
+  "mix_vs_script": 0.933,
+  "diff": [
+   [
+    "it works",
+    "they work"
+   ]
+  ],
+  "mix": "They work so well that most people never think about it. You order shoes, and a few days later they are at your door. But what if the computers stop?"
+ },
+ {
+  "i": 50,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.962,
+  "diff": [],
+  "mix": "On June 27th, 2017, a computer virus gets into Maersk, one of the biggest shipping companies in the world. One screen after the other goes black."
+ },
+ {
+  "i": 51,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "The ships are fine, but when they come into port, nobody knows what is in the boxes. The cranes stop. Thousands of trucks have to turn back."
+ },
+ {
+  "i": 52,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.936,
+  "diff": [],
+  "mix": "to start again the company needs the address book of all its computers there were about 150 copies the virus has wiped them out all but one it is on a computer in West Africa and that one was off because the power was out the"
+ },
+ {
+  "i": 53,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.97,
+  "diff": [],
+  "mix": "The internet there is too slow, so somebody takes the disc and gets on a plane. A giant company waits for one thing that fits in your hand, and the boxes move again."
+ },
+ {
+  "i": 54,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "And tomorrow? One ship in Japan already steers itself from port to port. The sailor on the bridge only watches. It stops in Osaka, too, where the men once shouted in the street."
+ },
+ {
+  "i": 55,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.954,
+  "diff": [],
+  "mix": "But does everything have to travel? In 2014, there was a test. An astronaut on the space station needs a wrench, and a rocket can take months. So people on Earth send only the plan, and a 3D printer up there makes the wrench in four hours. How did this get here? By email."
+ },
+ {
+  "i": 56,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.864,
+  "diff": [],
+  "mix": "But moon dust doesn't come by email. The moon is 239,000 miles away, almost 10 times around the Earth. NASA doesn't really need the dust. It wants to show that you can buy and sell things up there."
+ },
+ {
+  "i": 57,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "In March 2025, a little rover arrives to get it, but its lander falls on its side, and the rover can't get out. NASA is still waiting. Only small and precious things are worth a trip like that, just like the red beads back then."
+ },
+ {
+  "i": 58,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.976,
+  "diff": [],
+  "mix": "And Mars? The trip takes more than half a year. And Earth and Mars are in the right places for it only every 26 months. So people will wait in port again, as they once did for the wind. But a plan gets there in less than half an hour. And what they can't print, maybe they'll swap with their neighbors."
+ },
+ {
+  "i": 59,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "The stars are too far for our ships, but a message gets to the nearest one in a little over four years. So maybe, out there, we will trade songs and ideas."
+ },
+ {
+  "i": 60,
+  "mix_vs_clean": 0.958,
+  "mix_vs_script": 0.898,
+  "diff": [
+   [
+    "sent",
+    "said"
+   ]
+  ],
+  "mix": "we have already said some. In 1977, two golden records left the earth, with music, the song of birds, and hello in 55 languages."
+ },
+ {
+  "i": 61,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Maybe one day, somebody finds one, turns it over, and asks, how did this get here?"
+ },
+ {
+  "i": 62,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "This is Story of Everything Interesting. We tell stories like this twice a week. So please follow us and subscribe for more."
+ }
+]

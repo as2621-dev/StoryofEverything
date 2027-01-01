@@ -1,0 +1,84 @@
+{
+ "chapters": [
+  {
+   "id": "c0",
+   "title": "The black stone",
+   "sections": [
+    "0a",
+    "0b"
+   ]
+  },
+  {
+   "id": "c1",
+   "title": "The stone",
+   "sections": [
+    "1a",
+    "1b"
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "The bead",
+   "sections": [
+    "2a",
+    "2b"
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "The peppercorn",
+   "sections": [
+    "3a",
+    "3b",
+    "3c"
+   ]
+  },
+  {
+   "id": "c4",
+   "title": "The chili",
+   "sections": [
+    "4a",
+    "4b"
+   ]
+  },
+  {
+   "id": "c5",
+   "title": "The grain of rice",
+   "sections": [
+    "5a",
+    "5b",
+    "5c"
+   ]
+  },
+  {
+   "id": "c6",
+   "title": "What comes next",
+   "sections": [
+    "6a",
+    "6b",
+    "6c",
+    "6d"
+   ]
+  }
+ ],
+ "tabs": {
+  "0a": -1,
+  "0b": -1,
+  "1a": 0,
+  "1b": 0,
+  "2a": 1,
+  "2b": 1,
+  "3a": 2,
+  "3b": 2,
+  "3c": 2,
+  "4a": 3,
+  "4b": 3,
+  "5a": 4,
+  "5b": 4,
+  "5c": 4,
+  "6a": -1,
+  "6b": -1,
+  "6c": -1,
+  "6d": -1
+ }
+}

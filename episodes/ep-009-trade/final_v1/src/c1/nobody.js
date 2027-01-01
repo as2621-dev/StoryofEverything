@@ -1,0 +1,7 @@
+// p6: nobody knows. But it may be one of the oldest signs of trade
+const sc = COLD.open(PART, {}), G0 = sc.world(-1, B + 1), tO = W(6, "one of the oldest"); S("rect", { x: -40, y: -40, width: 2000, height: 1160, fill: TR.paper(G0, "#E1CD9C") }, G0); COLD.halo(G0, "#FFF6DC", 800).at(960, 520, 0.95, 1);
+const a = TR.lens(G0, 262, { fill: "#EBD9A8" }), b = TR.lens(G0, 262, { fill: "#EBD9A8" }); V4.pic(a.in, "tr-b-savanna", { w: 960 }).at(40, -40); V4.pic(b.in, "tr-b-volcano", { w: 960 }).at(0, -40); const m = TR.man(a.in, 400, "early"), n1 = TR.man(b.in, 370, "early"), n2 = TR.man(b.in, 360, "earlyw");
+const st = V4.pic(G0, "tr-stone", { w: 470, shadow: true }), q = V4.txt(G0, "?", { size: 300, fill: "#C03F27", halo: "#FBF6EA", hw: 26 }), tg = V4.tag(G0, "about 300,000 years old", { size: 84, color: C.red });
+sc.on((t) => { const u = seg(t, tO - 0.25, tO + 0.4, E.io2), k = 1 - u, la = land(t, A - 0.1, 0.4), lb = land(t, A + 0.12, 0.4), l = land(t, W(6, "nobody") - 0.05), g = land(t, tO + 0.2); m.walk(-10, 236, 230 * t, { a: 1 }); n1.walk(-90, 236, 0, { a: 0 }); n2.walk(104, 236, 0, { a: 0, dir: -1 });
+  a.at(mix(380, 60, u), 500, { s: la.s, o: k * la.o }); b.at(mix(1540, 1860, u), 500, { s: lb.s, o: k * lb.o }); st.at(960, 470 + 8 * Math.sin(t * 1.2), { s: 0.86 + 0.2 * u, r: -5 + 2 * Math.sin(t * 0.8) }); q.at(960, 585, { s: l.s, o: l.o * k }); tg.at(960, 856, { s: g.s, o: g.o, r: -1.5 }); }, -1, B + 1);
+sc.done();

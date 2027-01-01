@@ -1,0 +1,4 @@
+// p33: chilies come from America, more than ten thousand miles away
+const sc = COLD.open(PART, {}), G0 = sc.world(-1, B + 1), CL = TR.cloth(G0).state(4), th = CL.way("chili", 6.5), ch = V4.pic(CL.it, "tr-chili", { w: 96, shadow: true }), tM = W(33, "more than ten") - 0.1, n1 = V4.tag(CL.ne, "America", { size: 30 }), n2 = V4.tag(CL.ne, "India", { size: 30 }), tg = V4.tag(G0, "more than 10,000 miles", { size: 96, color: C.red }), q1 = CL.P([-101, 30]), q2 = CL.P([79, 25]);
+sc.on((t) => { const u = seg(t, W(33, "america") - 0.1, tM + 1.5, E.io2), q = th.at(u), l = land(t, tM), a = land(t, W(33, "america") - 0.1), v = seg(t, A - 0.2, tM + 1, E.io2); CL.view(mix(690, 752, v), mix(560, 640, v), mix(1.75, 1.42, v)); th.paint(0, u); ch.at(q[0], q[1] - 8, { r: -10 + 8 * Math.sin(t * 2) }); n1.at(q1[0] + 50, q1[1] - 22, { s: a.s, o: a.o }); n2.at(q2[0], q2[1] - 28, { o: 1 }); tg.at(960, 900, { s: l.s, o: l.o }); }, -1, B + 1);
+sc.done();

@@ -1,0 +1,4 @@
+// p18: in the same graves lie shiny blue stones from Afghanistan
+const sc = COLD.open(PART, { date: "UR, ABOUT 4,500 YEARS AGO", theme: "navy" }), G0 = sc.world(-1, B + 1), tA = W(18, "afghanistan"); S("rect", { x: -40, y: -40, width: 2000, height: 1160, fill: TR.paper(G0, "#2B2018") }, G0); COLD.halo(G0, "#FFCE7A", 900).at(960, 460, 0.6, 1); const s = V4.pic(G0, "tr-lapis", { w: 640, shadow: true }), g = [[-120, -110, 90], [140, -30, 70], [10, 90, 60]].map((q) => [TR.glint(G0, q[2]), q[0], q[1]]), tg = V4.tag(G0, "from Afghanistan", { size: 84, color: "#24509A" });
+sc.on((t) => { s.at(960, 460, { r: -5 + 3 * (t - A), s: 1 + 0.03 * (t - A) }); g.forEach((q, i) => q[0].at(960 + q[1], 460 + q[2], t, W(18, "shiny") - 0.1 + i * 0.5, 0.8)); const l = land(t, tA - 0.05); tg.at(960, 890, { s: l.s, o: l.o, r: -1.5 }); }, -1, B + 1);
+sc.done();

@@ -1,0 +1,4 @@
+// p6: did somebody walk for days to fetch it? The sun goes over three times
+const sc = COLD.open(PART, { date: "ABOUT 300,000 YEARS AGO" }), CAM = sc.world(-1, B + 1), b = V4.pic(CAM, "tr-b-savanna", { w: 2420 }), D = TR.days(CAM, { x0: 560, x1: 1320, y: 420, h: 330, r: 60 }), g1 = TR.grass(CAM, { x0: -300, x1: 3400, y: 985, h: 120, n: 400, seed: "wf1", cols: ["#CDB074", "#BD9A57", "#D9C088"] }), M = TR.man(CAM, 690, "early"), g2 = TR.grass(CAM, { x0: -300, x1: 3400, y: 1100, h: 150, n: 330, seed: "wf2" }), N = S("rect", { x: -40, y: -40, width: 2000, height: 1160, fill: "#101C34" }, CAM), t0 = A - 0.4, t1 = B + 0.2;
+sc.on((t) => { const w = 300 * (t - t0); b.at(1090 - w * 0.12, 540); D.paint(t, t0, t1, 3); g1.paint(t, -w * 0.8); g2.paint(t + 2, -w); M.walk(860 + 40 * (t - A), 1010, w, { a: 1 }); V4.op(N, 0.62 * D.dark(t, t0, t1, 3)); }, -1, B + 1);
+sc.done();

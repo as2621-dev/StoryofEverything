@@ -1,0 +1,5741 @@
+{
+ "library": "0.1-draft",
+ "total": 928.23,
+ "changes": 54,
+ "changes_in_a_pause": 54,
+ "max_tempo_change_pct": 2.1,
+ "music_under_voice_db": 23.1,
+ "pieces_used": [
+  "curious",
+  "everyday",
+  "excited",
+  "outro",
+  "sad",
+  "tense",
+  "theme",
+  "wonder"
+ ],
+ "effects": 833,
+ "cues": [
+  {
+   "mood": "theme",
+   "p0": 0,
+   "t0": 0.0,
+   "into": "film",
+   "out": "turn",
+   "t1": 20.85,
+   "next": "curious",
+   "next_t0": 20.85,
+   "bars": 7,
+   "last_bar_beats": 5.5,
+   "bpm": 96.4,
+   "tempo_change_pct": 0.4,
+   "title": "Page One"
+  },
+  {
+   "mood": "curious",
+   "p0": 1,
+   "t0": 20.85,
+   "into": "turn",
+   "out": "turn",
+   "t1": 30.97,
+   "next": "wonder",
+   "next_t0": 30.97,
+   "bars": 3,
+   "last_bar_beats": 5.5,
+   "bpm": 103.8,
+   "tempo_change_pct": -0.2,
+   "title": "How Come?"
+  },
+  {
+   "mood": "wonder",
+   "p0": 2,
+   "t0": 30.97,
+   "into": "turn",
+   "out": "turn",
+   "t1": 44.5,
+   "next": "theme",
+   "next_t0": 44.5,
+   "bars": 4,
+   "last_bar_beats": 5.5,
+   "bpm": 95.3,
+   "tempo_change_pct": -0.7,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "theme",
+   "p0": 3,
+   "t0": 44.5,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 62.53,
+   "next": "curious",
+   "next_t0": 64.28999999999999,
+   "bars": 6,
+   "last_bar_beats": 5.0,
+   "bpm": 96.5,
+   "tempo_change_pct": 0.5,
+   "title": "Page One"
+  },
+  {
+   "mood": "curious",
+   "p0": 5,
+   "t0": 64.28999999999999,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 79.78,
+   "next": "everyday",
+   "next_t0": 79.78,
+   "bars": 6,
+   "last_bar_beats": 3.0,
+   "bpm": 104.6,
+   "tempo_change_pct": 0.6,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 7,
+   "t0": 79.78,
+   "into": "turn",
+   "out": "turn",
+   "t1": 93.73,
+   "next": "curious",
+   "next_t0": 93.73,
+   "bars": 4,
+   "last_bar_beats": 6.5,
+   "bpm": 96.8,
+   "tempo_change_pct": 0.8,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 8,
+   "t0": 93.73,
+   "into": "turn",
+   "out": "turn",
+   "t1": 103.41,
+   "next": "excited",
+   "next_t0": 103.41,
+   "bars": 3,
+   "last_bar_beats": 5.0,
+   "bpm": 105.4,
+   "tempo_change_pct": 1.3,
+   "title": "How Come?"
+  },
+  {
+   "mood": "excited",
+   "p0": 9,
+   "t0": 103.41,
+   "into": "turn",
+   "out": "turn",
+   "t1": 123.46,
+   "next": "wonder",
+   "next_t0": 123.46,
+   "bars": 10,
+   "last_bar_beats": 3.0,
+   "bpm": 128.7,
+   "tempo_change_pct": 0.5,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "wonder",
+   "p0": 10,
+   "t0": 123.46,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 158.31,
+   "next": "curious",
+   "next_t0": 159.88,
+   "bars": 13,
+   "last_bar_beats": 4.0,
+   "bpm": 96.4,
+   "tempo_change_pct": 0.4,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "curious",
+   "p0": 13,
+   "t0": 159.88,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 184.55333333333334,
+   "next": "everyday",
+   "next_t0": 184.55333333333334,
+   "bars": 10,
+   "last_bar_beats": 3.0,
+   "bpm": 104.6,
+   "tempo_change_pct": 0.5,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 15,
+   "t0": 184.55333333333334,
+   "into": "turn",
+   "out": "turn",
+   "t1": 197.5,
+   "next": "curious",
+   "next_t0": 197.5,
+   "bars": 4,
+   "last_bar_beats": 4.5,
+   "bpm": 95.0,
+   "tempo_change_pct": -1.0,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 16,
+   "t0": 197.5,
+   "into": "turn",
+   "out": "turn",
+   "t1": 208.31333333333333,
+   "next": "everyday",
+   "next_t0": 208.31333333333333,
+   "bars": 4,
+   "last_bar_beats": 2.5,
+   "bpm": 102.7,
+   "tempo_change_pct": -1.3,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 17,
+   "t0": 208.31333333333333,
+   "into": "turn",
+   "out": "turn",
+   "t1": 223.03,
+   "next": "excited",
+   "next_t0": 223.03,
+   "bars": 5,
+   "last_bar_beats": 3.5,
+   "bpm": 95.8,
+   "tempo_change_pct": -0.2,
+   "title": "Everyday"
+  },
+  {
+   "mood": "excited",
+   "p0": 18,
+   "t0": 223.03,
+   "into": "turn",
+   "out": "turn",
+   "t1": 255.2,
+   "next": "everyday",
+   "next_t0": 255.2,
+   "bars": 16,
+   "last_bar_beats": 4.5,
+   "bpm": 127.8,
+   "tempo_change_pct": -0.2,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "everyday",
+   "p0": 20,
+   "t0": 255.2,
+   "into": "turn",
+   "out": "turn",
+   "t1": 277.68,
+   "next": "curious",
+   "next_t0": 277.68,
+   "bars": 8,
+   "last_bar_beats": 4.0,
+   "bpm": 96.1,
+   "tempo_change_pct": 0.1,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 21,
+   "t0": 277.68,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 290.90999999999997,
+   "next": "wonder",
+   "next_t0": 292.45000000000005,
+   "bars": 5,
+   "last_bar_beats": 3.0,
+   "bpm": 104.3,
+   "tempo_change_pct": 0.3,
+   "title": "How Come?"
+  },
+  {
+   "mood": "wonder",
+   "p0": 22,
+   "t0": 292.45000000000005,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 319.9666666666667,
+   "next": "tense",
+   "next_t0": 319.9666666666667,
+   "bars": 10,
+   "last_bar_beats": 4.0,
+   "bpm": 95.9,
+   "tempo_change_pct": -0.1,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "tense",
+   "p0": 24,
+   "t0": 319.9666666666667,
+   "into": "turn",
+   "out": "turn",
+   "t1": 338.90999999999997,
+   "next": "excited",
+   "next_t0": 338.90999999999997,
+   "bars": 6,
+   "last_bar_beats": 6.5,
+   "bpm": 96.6,
+   "tempo_change_pct": 0.6,
+   "title": "Trouble"
+  },
+  {
+   "mood": "excited",
+   "p0": 25,
+   "t0": 338.90999999999997,
+   "into": "turn",
+   "out": "turn",
+   "t1": 368.19,
+   "next": "excited",
+   "next_t0": 368.19,
+   "bars": 14,
+   "last_bar_beats": 6.5,
+   "bpm": 128.1,
+   "tempo_change_pct": 0.1,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "excited",
+   "p0": 26,
+   "t0": 368.19,
+   "into": "turn",
+   "out": "turn",
+   "t1": 387.22,
+   "next": "curious",
+   "next_t0": 387.22,
+   "bars": 9,
+   "last_bar_beats": 4.5,
+   "bpm": 127.7,
+   "tempo_change_pct": -0.2,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "curious",
+   "p0": 27,
+   "t0": 387.22,
+   "into": "turn",
+   "out": "turn",
+   "t1": 404.39666666666665,
+   "next": "everyday",
+   "next_t0": 404.39666666666665,
+   "bars": 6,
+   "last_bar_beats": 6.0,
+   "bpm": 104.8,
+   "tempo_change_pct": 0.8,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 28,
+   "t0": 404.39666666666665,
+   "into": "turn",
+   "out": "turn",
+   "t1": 431.13,
+   "next": "curious",
+   "next_t0": 431.13,
+   "bars": 10,
+   "last_bar_beats": 3.0,
+   "bpm": 96.5,
+   "tempo_change_pct": 0.5,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 29,
+   "t0": 431.13,
+   "into": "turn",
+   "out": "turn",
+   "t1": 446.28,
+   "next": "wonder",
+   "next_t0": 446.28,
+   "bars": 5,
+   "last_bar_beats": 6.5,
+   "bpm": 105.0,
+   "tempo_change_pct": 0.9,
+   "title": "How Come?"
+  },
+  {
+   "mood": "wonder",
+   "p0": 30,
+   "t0": 446.28,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 471.01,
+   "next": "everyday",
+   "next_t0": 472.82000000000005,
+   "bars": 9,
+   "last_bar_beats": 3.5,
+   "bpm": 95.8,
+   "tempo_change_pct": -0.2,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "everyday",
+   "p0": 32,
+   "t0": 472.82000000000005,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 498.08,
+   "next": "curious",
+   "next_t0": 498.08,
+   "bars": 9,
+   "last_bar_beats": 4.5,
+   "bpm": 96.2,
+   "tempo_change_pct": 0.2,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 34,
+   "t0": 498.08,
+   "into": "turn",
+   "out": "turn",
+   "t1": 512.31,
+   "next": "excited",
+   "next_t0": 512.31,
+   "bars": 5,
+   "last_bar_beats": 4.5,
+   "bpm": 103.3,
+   "tempo_change_pct": -0.7,
+   "title": "How Come?"
+  },
+  {
+   "mood": "excited",
+   "p0": 35,
+   "t0": 512.31,
+   "into": "turn",
+   "out": "turn",
+   "t1": 562.75,
+   "next": "wonder",
+   "next_t0": 562.75,
+   "bars": 26,
+   "last_bar_beats": 3.5,
+   "bpm": 127.9,
+   "tempo_change_pct": -0.1,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "wonder",
+   "p0": 37,
+   "t0": 562.75,
+   "into": "turn",
+   "out": "turn",
+   "t1": 577.1,
+   "next": "sad",
+   "next_t0": 577.1,
+   "bars": 5,
+   "last_bar_beats": 3.0,
+   "bpm": 96.2,
+   "tempo_change_pct": 0.2,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "sad",
+   "p0": 38,
+   "t0": 577.1,
+   "into": "turn",
+   "out": "rest",
+   "t1": 602.5699999999999,
+   "next": "sad",
+   "next_t0": 608.15,
+   "bars": 7,
+   "last_bar_beats": 2.5,
+   "bpm": 71.8,
+   "tempo_change_pct": -0.2,
+   "title": "What Was Lost"
+  },
+  {
+   "mood": "sad",
+   "p0": 41,
+   "t0": 608.15,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 626.44,
+   "next": "wonder",
+   "next_t0": 626.44,
+   "bars": 4,
+   "last_bar_beats": 6.0,
+   "bpm": 72.2,
+   "tempo_change_pct": 0.2,
+   "title": "What Was Lost"
+  },
+  {
+   "mood": "wonder",
+   "p0": 42,
+   "t0": 626.44,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 632.91,
+   "next": "excited",
+   "next_t0": 634.77,
+   "bars": 1,
+   "last_bar_beats": 6.5,
+   "bpm": 97.4,
+   "tempo_change_pct": 1.4,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "excited",
+   "p0": 43,
+   "t0": 634.77,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 653.86,
+   "next": "everyday",
+   "next_t0": 653.86,
+   "bars": 9,
+   "last_bar_beats": 4.5,
+   "bpm": 127.3,
+   "tempo_change_pct": -0.6,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "everyday",
+   "p0": 45,
+   "t0": 653.86,
+   "into": "turn",
+   "out": "turn",
+   "t1": 676.99,
+   "next": "curious",
+   "next_t0": 676.99,
+   "bars": 8,
+   "last_bar_beats": 5.0,
+   "bpm": 96.0,
+   "tempo_change_pct": -0.0,
+   "title": "Everyday"
+  },
+  {
+   "mood": "curious",
+   "p0": 46,
+   "t0": 676.99,
+   "into": "turn",
+   "out": "turn",
+   "t1": 698.35,
+   "next": "everyday",
+   "next_t0": 698.35,
+   "bars": 8,
+   "last_bar_beats": 5.0,
+   "bpm": 103.9,
+   "tempo_change_pct": -0.1,
+   "title": "How Come?"
+  },
+  {
+   "mood": "everyday",
+   "p0": 47,
+   "t0": 698.35,
+   "into": "turn",
+   "out": "turn",
+   "t1": 705.37,
+   "next": "excited",
+   "next_t0": 705.37,
+   "bars": 2,
+   "last_bar_beats": 3.0,
+   "bpm": 94.0,
+   "tempo_change_pct": -2.1,
+   "title": "Everyday"
+  },
+  {
+   "mood": "excited",
+   "p0": 48,
+   "t0": 705.37,
+   "into": "turn",
+   "out": "turn",
+   "t1": 729.44,
+   "next": "everyday",
+   "next_t0": 729.44,
+   "bars": 12,
+   "last_bar_beats": 3.5,
+   "bpm": 128.4,
+   "tempo_change_pct": 0.3,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "everyday",
+   "p0": 49,
+   "t0": 729.44,
+   "into": "turn",
+   "out": "turn",
+   "t1": 739.34,
+   "next": "tense",
+   "next_t0": 739.34,
+   "bars": 3,
+   "last_bar_beats": 4.0,
+   "bpm": 97.0,
+   "tempo_change_pct": 1.0,
+   "title": "Everyday"
+  },
+  {
+   "mood": "tense",
+   "p0": 50,
+   "t0": 739.34,
+   "into": "turn",
+   "out": "turn",
+   "t1": 760.76,
+   "next": "curious",
+   "next_t0": 760.76,
+   "bars": 7,
+   "last_bar_beats": 6.5,
+   "bpm": 96.6,
+   "tempo_change_pct": 0.7,
+   "title": "Trouble"
+  },
+  {
+   "mood": "curious",
+   "p0": 52,
+   "t0": 760.76,
+   "into": "turn",
+   "out": "turn",
+   "t1": 778.74,
+   "next": "excited",
+   "next_t0": 778.74,
+   "bars": 7,
+   "last_bar_beats": 3.0,
+   "bpm": 103.4,
+   "tempo_change_pct": -0.5,
+   "title": "How Come?"
+  },
+  {
+   "mood": "excited",
+   "p0": 53,
+   "t0": 778.74,
+   "into": "turn",
+   "out": "turn",
+   "t1": 791.18,
+   "next": "wonder",
+   "next_t0": 791.18,
+   "bars": 6,
+   "last_bar_beats": 2.5,
+   "bpm": 127.8,
+   "tempo_change_pct": -0.1,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "wonder",
+   "p0": 54,
+   "t0": 791.18,
+   "into": "turn",
+   "out": "turn",
+   "t1": 803.2333333333333,
+   "next": "curious",
+   "next_t0": 803.2333333333333,
+   "bars": 4,
+   "last_bar_beats": 3.5,
+   "bpm": 97.1,
+   "tempo_change_pct": 1.1,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "curious",
+   "p0": 55,
+   "t0": 803.2333333333333,
+   "into": "turn",
+   "out": "chapter",
+   "t1": 822.67,
+   "next": "wonder",
+   "next_t0": 824.51,
+   "bars": 7,
+   "last_bar_beats": 5.5,
+   "bpm": 103.4,
+   "tempo_change_pct": -0.6,
+   "title": "How Come?"
+  },
+  {
+   "mood": "wonder",
+   "p0": 56,
+   "t0": 824.51,
+   "into": "chapter",
+   "out": "turn",
+   "t1": 840.26,
+   "next": "tense",
+   "next_t0": 840.26,
+   "bars": 5,
+   "last_bar_beats": 5.0,
+   "bpm": 95.2,
+   "tempo_change_pct": -0.8,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "tense",
+   "p0": 57,
+   "t0": 840.26,
+   "into": "turn",
+   "out": "turn",
+   "t1": 857.74,
+   "next": "excited",
+   "next_t0": 857.74,
+   "bars": 6,
+   "last_bar_beats": 4.0,
+   "bpm": 96.1,
+   "tempo_change_pct": 0.1,
+   "title": "Trouble"
+  },
+  {
+   "mood": "excited",
+   "p0": 58,
+   "t0": 857.74,
+   "into": "turn",
+   "out": "turn",
+   "t1": 879.03,
+   "next": "wonder",
+   "next_t0": 879.03,
+   "bars": 10,
+   "last_bar_beats": 5.5,
+   "bpm": 128.2,
+   "tempo_change_pct": 0.2,
+   "title": "Full Sail"
+  },
+  {
+   "mood": "wonder",
+   "p0": 59,
+   "t0": 879.03,
+   "into": "turn",
+   "out": "turn",
+   "t1": 890.91,
+   "next": "outro",
+   "next_t0": 890.91,
+   "bars": 4,
+   "last_bar_beats": 3.0,
+   "bpm": 96.0,
+   "tempo_change_pct": -0.0,
+   "title": "The Big Picture"
+  },
+  {
+   "mood": "outro",
+   "p0": 60,
+   "t0": 890.91,
+   "into": "turn",
+   "out": "turn",
+   "t1": 911.77,
+   "next": "theme",
+   "next_t0": 911.77,
+   "bars": 6,
+   "last_bar_beats": 4.0,
+   "bpm": 80.5,
+   "tempo_change_pct": 0.7,
+   "title": "Last Page"
+  },
+  {
+   "mood": "theme",
+   "p0": 62,
+   "t0": 911.77,
+   "into": "turn",
+   "out": "film",
+   "t1": 919.38,
+   "next": null,
+   "next_t0": 929.2333333333333,
+   "bars": 2,
+   "last_bar_beats": 4.0,
+   "bpm": 94.6,
+   "tempo_change_pct": -1.4,
+   "title": "Page One"
+  }
+ ],
+ "sfx": [
+  {
+   "ch": "c0",
+   "t": 0.05,
+   "sfx": "storm",
+   "note": "wind over the grass"
+  },
+  {
+   "ch": "c0",
+   "t": 0.1,
+   "sfx": "march",
+   "note": "somebody walks through dry grass"
+  },
+  {
+   "ch": "c0",
+   "t": 3.5,
+   "sfx": "march",
+   "note": "somebody walks through dry grass"
+  },
+  {
+   "ch": "c0",
+   "t": 5.43,
+   "sfx": "paper_rustle",
+   "note": "the dry grass"
+  },
+  {
+   "ch": "c0",
+   "t": 5.73,
+   "sfx": "bead",
+   "note": "the black stone"
+  },
+  {
+   "ch": "c0",
+   "t": 7.41,
+   "sfx": "ui_whoosh_short",
+   "note": "close to the stone"
+  },
+  {
+   "ch": "c0",
+   "t": 7.71,
+   "sfx": "glass_clink",
+   "note": "shiny"
+  },
+  {
+   "ch": "c0",
+   "t": 9.4,
+   "sfx": "glass_clink",
+   "note": "sharp as glass"
+  },
+  {
+   "ch": "c0",
+   "t": 11.99,
+   "sfx": "ui_whoosh_short",
+   "note": "the ground around it"
+  },
+  {
+   "ch": "c0",
+   "t": 14.99,
+   "sfx": "paper_slide",
+   "note": "back to the volcanoes"
+  },
+  {
+   "ch": "c0",
+   "t": 15.24,
+   "sfx": "rumble",
+   "note": "the volcanoes"
+  },
+  {
+   "ch": "c0",
+   "t": 16.59,
+   "sfx": "stamp",
+   "note": "55 miles"
+  },
+  {
+   "ch": "c0",
+   "t": 18.78,
+   "sfx": "ui_whoosh_short",
+   "note": "the red thread"
+  },
+  {
+   "ch": "c0",
+   "t": 19.18,
+   "sfx": "ui_pop",
+   "note": "How did this get here?"
+  },
+  {
+   "ch": "c0",
+   "t": 20.69,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "to the Moon"
+  },
+  {
+   "ch": "c0",
+   "t": 20.74,
+   "sfx": "deep_sea",
+   "note": "quiet on the Moon"
+  },
+  {
+   "ch": "c0",
+   "t": 25.63,
+   "sfx": "coins",
+   "note": "one dollar"
+  },
+  {
+   "ch": "c0",
+   "t": 25.78,
+   "sfx": "stamp",
+   "note": "$1"
+  },
+  {
+   "ch": "c0",
+   "t": 27.77,
+   "sfx": "ui_pop",
+   "note": "the jar is empty"
+  },
+  {
+   "ch": "c0",
+   "t": 30.8,
+   "sfx": "paper_slide",
+   "note": "from the stone to the Moon"
+  },
+  {
+   "ch": "c0",
+   "t": 32.4,
+   "sfx": "bead",
+   "note": "the stone"
+  },
+  {
+   "ch": "c0",
+   "t": 33.38,
+   "sfx": "ui_whoosh",
+   "note": "the thread runs to the Moon"
+  },
+  {
+   "ch": "c0",
+   "t": 35.24,
+   "sfx": "ui_pop",
+   "note": "the Moon"
+  },
+  {
+   "ch": "c0",
+   "t": 36.16,
+   "sfx": "paper_slide",
+   "note": "a swap on Mars"
+  },
+  {
+   "ch": "c0",
+   "t": 36.21,
+   "sfx": "storm",
+   "note": "wind on Mars"
+  },
+  {
+   "ch": "c0",
+   "t": 37.68,
+   "sfx": "bead",
+   "note": "something for something"
+  },
+  {
+   "ch": "c0",
+   "t": 39.5,
+   "sfx": "waves",
+   "note": "the sea rises"
+  },
+  {
+   "ch": "c0",
+   "t": 39.5,
+   "sfx": "ui_whoosh",
+   "note": "the sea rises"
+  },
+  {
+   "ch": "c0",
+   "t": 40.08,
+   "sfx": "paper_slide",
+   "note": "the shore"
+  },
+  {
+   "ch": "c0",
+   "t": 40.164,
+   "sfx": "paper_slide",
+   "note": "the hills"
+  },
+  {
+   "ch": "c0",
+   "t": 40.22,
+   "sfx": "wing_flap",
+   "note": "the pelican"
+  },
+  {
+   "ch": "c0",
+   "t": 40.301,
+   "sfx": "paper_slide",
+   "note": "the dunes"
+  },
+  {
+   "ch": "c0",
+   "t": 40.322,
+   "sfx": "ui_pop",
+   "note": "the city"
+  },
+  {
+   "ch": "c0",
+   "t": 40.396,
+   "sfx": "ui_pop",
+   "note": "a tower"
+  },
+  {
+   "ch": "c0",
+   "t": 40.475,
+   "sfx": "ui_pop",
+   "note": "a tower"
+  },
+  {
+   "ch": "c0",
+   "t": 40.501,
+   "sfx": "ui_pop",
+   "note": "the stone man"
+  },
+  {
+   "ch": "c0",
+   "t": 40.533,
+   "sfx": "ui_pop",
+   "note": "the elephant"
+  },
+  {
+   "ch": "c0",
+   "t": 40.554,
+   "sfx": "ui_pop",
+   "note": "a tower"
+  },
+  {
+   "ch": "c0",
+   "t": 40.569,
+   "sfx": "ui_pop",
+   "note": "the igloo"
+  },
+  {
+   "ch": "c0",
+   "t": 40.6,
+   "sfx": "wing_flap",
+   "note": "the pelican"
+  },
+  {
+   "ch": "c0",
+   "t": 40.606,
+   "sfx": "ui_pop",
+   "note": "the sphinx"
+  },
+  {
+   "ch": "c0",
+   "t": 40.633,
+   "sfx": "ui_pop",
+   "note": "a tower"
+  },
+  {
+   "ch": "c0",
+   "t": 40.659,
+   "sfx": "ui_pop",
+   "note": "a pyramid"
+  },
+  {
+   "ch": "c0",
+   "t": 40.712,
+   "sfx": "ui_pop",
+   "note": "a tower"
+  },
+  {
+   "ch": "c0",
+   "t": 40.722,
+   "sfx": "ui_pop",
+   "note": "a pyramid"
+  },
+  {
+   "ch": "c0",
+   "t": 40.722,
+   "sfx": "ui_pop",
+   "note": "the moon"
+  },
+  {
+   "ch": "c0",
+   "t": 40.785,
+   "sfx": "ui_pop",
+   "note": "a pyramid"
+  },
+  {
+   "ch": "c0",
+   "t": 40.848,
+   "sfx": "ui_pop",
+   "note": "a pyramid"
+  },
+  {
+   "ch": "c0",
+   "t": 40.869,
+   "sfx": "ui_pop",
+   "note": "the satellite"
+  },
+  {
+   "ch": "c0",
+   "t": 40.912,
+   "sfx": "ui_pop",
+   "note": "a windmill"
+  },
+  {
+   "ch": "c0",
+   "t": 40.933,
+   "sfx": "ui_pop",
+   "note": "the rocket"
+  },
+  {
+   "ch": "c0",
+   "t": 40.964,
+   "sfx": "ui_pop",
+   "note": "a windmill"
+  },
+  {
+   "ch": "c0",
+   "t": 40.97,
+   "sfx": "wing_flap",
+   "note": "the pelican"
+  },
+  {
+   "ch": "c0",
+   "t": 41.017,
+   "sfx": "ui_pop",
+   "note": "a windmill"
+  },
+  {
+   "ch": "c0",
+   "t": 41.16,
+   "sfx": "stamp",
+   "note": "the stone lands on the compass"
+  },
+  {
+   "ch": "c0",
+   "t": 41.18,
+   "sfx": "bead",
+   "note": "stone"
+  },
+  {
+   "ch": "c0",
+   "t": 41.25,
+   "sfx": "rumble",
+   "note": "the rocket"
+  },
+  {
+   "ch": "c0",
+   "t": 41.3,
+   "sfx": "wing_flap",
+   "note": "the pelican"
+  },
+  {
+   "ch": "c0",
+   "t": 41.36,
+   "sfx": "ui_whoosh_short",
+   "note": "the name opens"
+  },
+  {
+   "ch": "c0",
+   "t": 42.0,
+   "sfx": "ui_click_soft",
+   "note": "Interesting"
+  },
+  {
+   "ch": "c0",
+   "t": 42.1,
+   "sfx": "splash",
+   "note": "the stone falls into the sea"
+  },
+  {
+   "ch": "c0",
+   "t": 43.4,
+   "sfx": "waves",
+   "note": "the sea rises again"
+  },
+  {
+   "ch": "c0",
+   "t": 43.45,
+   "sfx": "ui_whoosh",
+   "note": "the sea rises again"
+  },
+  {
+   "ch": "c0",
+   "t": 44.83,
+   "sfx": "bead",
+   "note": "one small thing"
+  },
+  {
+   "ch": "c0",
+   "t": 45.05,
+   "sfx": "bead",
+   "note": "one small thing"
+  },
+  {
+   "ch": "c0",
+   "t": 45.27,
+   "sfx": "bead",
+   "note": "one small thing"
+  },
+  {
+   "ch": "c0",
+   "t": 45.49,
+   "sfx": "bead",
+   "note": "one small thing"
+  },
+  {
+   "ch": "c0",
+   "t": 45.71,
+   "sfx": "bead",
+   "note": "one small thing"
+  },
+  {
+   "ch": "c0",
+   "t": 47.4,
+   "sfx": "ui_whoosh_short",
+   "note": "a hand"
+  },
+  {
+   "ch": "c0",
+   "t": 50.3,
+   "sfx": "ui_whoosh_short",
+   "note": "the hand goes"
+  },
+  {
+   "ch": "c0",
+   "t": 50.65,
+   "sfx": "ui_whoosh_short",
+   "note": "a thread"
+  },
+  {
+   "ch": "c0",
+   "t": 50.85,
+   "sfx": "ui_whoosh_short",
+   "note": "a thread"
+  },
+  {
+   "ch": "c0",
+   "t": 51.05,
+   "sfx": "ui_whoosh_short",
+   "note": "a thread"
+  },
+  {
+   "ch": "c0",
+   "t": 53.22,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 53.31,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 53.4,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 53.49,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 53.58,
+   "sfx": "paper_slide",
+   "note": "five covers"
+  },
+  {
+   "ch": "c0",
+   "t": 54.39,
+   "sfx": "ui_click_soft",
+   "note": "Five chapters"
+  },
+  {
+   "ch": "c0",
+   "t": 56.11,
+   "sfx": "bead",
+   "note": "chapter one, the stone"
+  },
+  {
+   "ch": "c0",
+   "t": 57.49,
+   "sfx": "bead",
+   "note": "chapter two, the bead"
+  },
+  {
+   "ch": "c0",
+   "t": 57.63,
+   "sfx": "bead",
+   "note": "chapter two, the bead"
+  },
+  {
+   "ch": "c0",
+   "t": 58.82,
+   "sfx": "grains",
+   "note": "chapter three, the peppercorn"
+  },
+  {
+   "ch": "c0",
+   "t": 60.31,
+   "sfx": "hiss",
+   "note": "chapter four, the chili"
+  },
+  {
+   "ch": "c0",
+   "t": 61.89,
+   "sfx": "grains",
+   "note": "chapter five, the grain of rice"
+  },
+  {
+   "ch": "c1",
+   "t": 64.72,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c1",
+   "t": 65.22,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c1",
+   "t": 66.65,
+   "sfx": "stamp",
+   "note": "the stone"
+  },
+  {
+   "ch": "c1",
+   "t": 68.36,
+   "sfx": "storm",
+   "note": "wind over the grass"
+  },
+  {
+   "ch": "c1",
+   "t": 68.46,
+   "sfx": "march",
+   "note": "he walks for days"
+  },
+  {
+   "ch": "c1",
+   "t": 68.66,
+   "sfx": "ui_whoosh_short",
+   "note": "the sun goes over"
+  },
+  {
+   "ch": "c1",
+   "t": 69.873,
+   "sfx": "ui_whoosh_short",
+   "note": "the sun goes over"
+  },
+  {
+   "ch": "c1",
+   "t": 71.087,
+   "sfx": "ui_whoosh_short",
+   "note": "the sun goes over"
+  },
+  {
+   "ch": "c1",
+   "t": 72.05,
+   "sfx": "paper_slide",
+   "note": "people who live there"
+  },
+  {
+   "ch": "c1",
+   "t": 74.0,
+   "sfx": "bead",
+   "note": "the stone from hand to hand"
+  },
+  {
+   "ch": "c1",
+   "t": 74.92,
+   "sfx": "ui_whoosh_short",
+   "note": "the stone again"
+  },
+  {
+   "ch": "c1",
+   "t": 75.17,
+   "sfx": "ui_pop",
+   "note": "nobody knows"
+  },
+  {
+   "ch": "c1",
+   "t": 77.05,
+   "sfx": "ui_click_soft",
+   "note": "one of the oldest signs of trade"
+  },
+  {
+   "ch": "c1",
+   "t": 79.62,
+   "sfx": "paper_slide",
+   "note": "at the table"
+  },
+  {
+   "ch": "c1",
+   "t": 84.08,
+   "sfx": "ui_pop",
+   "note": "two apples?"
+  },
+  {
+   "ch": "c1",
+   "t": 84.53,
+   "sfx": "stamp",
+   "note": "no"
+  },
+  {
+   "ch": "c1",
+   "t": 85.33,
+   "sfx": "glass_clink",
+   "note": "dinner"
+  },
+  {
+   "ch": "c1",
+   "t": 86.17,
+   "sfx": "fire",
+   "note": "the fire"
+  },
+  {
+   "ch": "c1",
+   "t": 88.77,
+   "sfx": "fire",
+   "note": "the fire"
+  },
+  {
+   "ch": "c1",
+   "t": 89.4,
+   "sfx": "ui_pop",
+   "note": "they share"
+  },
+  {
+   "ch": "c1",
+   "t": 91.37,
+   "sfx": "fire",
+   "note": "the fire"
+  },
+  {
+   "ch": "c1",
+   "t": 91.76,
+   "sfx": "march",
+   "note": "a stranger comes"
+  },
+  {
+   "ch": "c1",
+   "t": 93.57,
+   "sfx": "paper_slide",
+   "note": "two groups at a river"
+  },
+  {
+   "ch": "c1",
+   "t": 93.62,
+   "sfx": "waves",
+   "note": "the river"
+  },
+  {
+   "ch": "c1",
+   "t": 93.72,
+   "sfx": "march",
+   "note": "they come nearer"
+  },
+  {
+   "ch": "c1",
+   "t": 98.32,
+   "sfx": "ui_pop",
+   "note": "words nobody understands"
+  },
+  {
+   "ch": "c1",
+   "t": 98.62,
+   "sfx": "ui_pop",
+   "note": "words nobody understands"
+  },
+  {
+   "ch": "c1",
+   "t": 98.92,
+   "sfx": "ui_pop",
+   "note": "words nobody understands"
+  },
+  {
+   "ch": "c1",
+   "t": 101.05,
+   "sfx": "paper_rustle",
+   "note": "they lay their things down"
+  },
+  {
+   "ch": "c1",
+   "t": 101.35,
+   "sfx": "bead",
+   "note": "their things"
+  },
+  {
+   "ch": "c1",
+   "t": 101.95,
+   "sfx": "ui_pop",
+   "note": "they point"
+  },
+  {
+   "ch": "c1",
+   "t": 103.24,
+   "sfx": "paper_slide",
+   "note": "a fish"
+  },
+  {
+   "ch": "c1",
+   "t": 107.21,
+   "sfx": "ui_pop",
+   "note": "a warm fur"
+  },
+  {
+   "ch": "c1",
+   "t": 110.5,
+   "sfx": "stamp",
+   "note": "not that"
+  },
+  {
+   "ch": "c1",
+   "t": 112.79,
+   "sfx": "bead",
+   "note": "he wants a black stone"
+  },
+  {
+   "ch": "c1",
+   "t": 114.28,
+   "sfx": "ui_whoosh_short",
+   "note": "along the row"
+  },
+  {
+   "ch": "c1",
+   "t": 114.33,
+   "sfx": "march",
+   "note": "past everybody"
+  },
+  {
+   "ch": "c1",
+   "t": 117.73,
+   "sfx": "march",
+   "note": "past everybody"
+  },
+  {
+   "ch": "c1",
+   "t": 119.04,
+   "sfx": "ui_whoosh_short",
+   "note": "hurry"
+  },
+  {
+   "ch": "c1",
+   "t": 119.75,
+   "sfx": "march",
+   "note": "fast steps"
+  },
+  {
+   "ch": "c1",
+   "t": 119.97,
+   "sfx": "march",
+   "note": "fast steps"
+  },
+  {
+   "ch": "c1",
+   "t": 120.19,
+   "sfx": "march",
+   "note": "fast steps"
+  },
+  {
+   "ch": "c1",
+   "t": 120.41,
+   "sfx": "march",
+   "note": "fast steps"
+  },
+  {
+   "ch": "c1",
+   "t": 121.32,
+   "sfx": "hiss",
+   "note": "it smells"
+  },
+  {
+   "ch": "c1",
+   "t": 123.29,
+   "sfx": "paper_slide",
+   "note": "another way"
+  },
+  {
+   "ch": "c1",
+   "t": 125.34,
+   "sfx": "ui_pop",
+   "note": "a present"
+  },
+  {
+   "ch": "c1",
+   "t": 126.47,
+   "sfx": "storm",
+   "note": "wind in the mountains"
+  },
+  {
+   "ch": "c1",
+   "t": 129.49,
+   "sfx": "bead",
+   "note": "tiny beads"
+  },
+  {
+   "ch": "c1",
+   "t": 129.62,
+   "sfx": "bead",
+   "note": "tiny beads"
+  },
+  {
+   "ch": "c1",
+   "t": 129.75,
+   "sfx": "bead",
+   "note": "tiny beads"
+  },
+  {
+   "ch": "c1",
+   "t": 129.88,
+   "sfx": "bead",
+   "note": "tiny beads"
+  },
+  {
+   "ch": "c1",
+   "t": 131.29,
+   "sfx": "ui_click_soft",
+   "note": "ostrich eggshell"
+  },
+  {
+   "ch": "c1",
+   "t": 132.94,
+   "sfx": "ui_whoosh_short",
+   "note": "the beads"
+  },
+  {
+   "ch": "c1",
+   "t": 133.85,
+   "sfx": "stamp",
+   "note": "33,000 years"
+  },
+  {
+   "ch": "c1",
+   "t": 136.07,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c1",
+   "t": 136.32,
+   "sfx": "ui_whoosh_short",
+   "note": "the thread"
+  },
+  {
+   "ch": "c1",
+   "t": 137.27,
+   "sfx": "stamp",
+   "note": "more than 200 miles"
+  },
+  {
+   "ch": "c1",
+   "t": 139.27,
+   "sfx": "paper_slide",
+   "note": "two friends"
+  },
+  {
+   "ch": "c1",
+   "t": 143.42,
+   "sfx": "bead",
+   "note": "a necklace"
+  },
+  {
+   "ch": "c1",
+   "t": 143.54,
+   "sfx": "bead",
+   "note": "a necklace"
+  },
+  {
+   "ch": "c1",
+   "t": 143.78,
+   "sfx": "ui_click_soft",
+   "note": "today"
+  },
+  {
+   "ch": "c1",
+   "t": 145.06,
+   "sfx": "ui_pop",
+   "note": "something back"
+  },
+  {
+   "ch": "c1",
+   "t": 145.58,
+   "sfx": "ui_click_soft",
+   "note": "later"
+  },
+  {
+   "ch": "c1",
+   "t": 146.56,
+   "sfx": "storm",
+   "note": "a dry year"
+  },
+  {
+   "ch": "c1",
+   "t": 148.33,
+   "sfx": "march",
+   "note": "to the friend"
+  },
+  {
+   "ch": "c1",
+   "t": 150.11,
+   "sfx": "ui_whoosh_short",
+   "note": "the bead"
+  },
+  {
+   "ch": "c1",
+   "t": 150.94,
+   "sfx": "bead",
+   "note": "the bead is a promise"
+  },
+  {
+   "ch": "c1",
+   "t": 150.99,
+   "sfx": "stamp",
+   "note": "a promise"
+  },
+  {
+   "ch": "c1",
+   "t": 151.96,
+   "sfx": "paper_slide",
+   "note": "the map of the world"
+  },
+  {
+   "ch": "c1",
+   "t": 153.35,
+   "sfx": "ui_whoosh_short",
+   "note": "two short threads"
+  },
+  {
+   "ch": "c1",
+   "t": 153.78,
+   "sfx": "ui_pop",
+   "note": "here they end"
+  },
+  {
+   "ch": "c1",
+   "t": 155.73,
+   "sfx": "waves",
+   "note": "the water"
+  },
+  {
+   "ch": "c1",
+   "t": 157.02,
+   "sfx": "ui_pop",
+   "note": "lights far away"
+  },
+  {
+   "ch": "c2",
+   "t": 160.287,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c2",
+   "t": 161.26,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c2",
+   "t": 162.3,
+   "sfx": "stamp",
+   "note": "the bead"
+  },
+  {
+   "ch": "c2",
+   "t": 164.43,
+   "sfx": "storm",
+   "note": "desert wind"
+  },
+  {
+   "ch": "c2",
+   "t": 164.48,
+   "sfx": "paper_slide",
+   "note": "the city of Ur"
+  },
+  {
+   "ch": "c2",
+   "t": 165.43,
+   "sfx": "ui_click_soft",
+   "note": "Ur"
+  },
+  {
+   "ch": "c2",
+   "t": 170.07,
+   "sfx": "stone_scratch",
+   "note": "they dig"
+  },
+  {
+   "ch": "c2",
+   "t": 172.28,
+   "sfx": "march",
+   "note": "down the stair"
+  },
+  {
+   "ch": "c2",
+   "t": 172.64,
+   "sfx": "stone_scratch",
+   "note": "they dig"
+  },
+  {
+   "ch": "c2",
+   "t": 173.76,
+   "sfx": "stamp",
+   "note": "4,500 years"
+  },
+  {
+   "ch": "c2",
+   "t": 176.05,
+   "sfx": "ship_creak",
+   "note": "the chest opens"
+  },
+  {
+   "ch": "c2",
+   "t": 177.42,
+   "sfx": "bead",
+   "note": "red beads"
+  },
+  {
+   "ch": "c2",
+   "t": 177.57,
+   "sfx": "bead",
+   "note": "red beads"
+  },
+  {
+   "ch": "c2",
+   "t": 177.72,
+   "sfx": "bead",
+   "note": "red beads"
+  },
+  {
+   "ch": "c2",
+   "t": 177.87,
+   "sfx": "bead",
+   "note": "red beads"
+  },
+  {
+   "ch": "c2",
+   "t": 182.79,
+   "sfx": "ui_whoosh_short",
+   "note": "the red thread"
+  },
+  {
+   "ch": "c2",
+   "t": 183.19,
+   "sfx": "ui_pop",
+   "note": "How did this get here?"
+  },
+  {
+   "ch": "c2",
+   "t": 184.84,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c2",
+   "t": 185.29,
+   "sfx": "ui_whoosh_short",
+   "note": "the thread"
+  },
+  {
+   "ch": "c2",
+   "t": 186.77,
+   "sfx": "ui_pop",
+   "note": "the Indus"
+  },
+  {
+   "ch": "c2",
+   "t": 188.25,
+   "sfx": "stamp",
+   "note": "1,400 miles"
+  },
+  {
+   "ch": "c2",
+   "t": 190.4,
+   "sfx": "paper_slide",
+   "note": "a straight street"
+  },
+  {
+   "ch": "c2",
+   "t": 190.45,
+   "sfx": "march",
+   "note": "people in the street"
+  },
+  {
+   "ch": "c2",
+   "t": 190.65,
+   "sfx": "bell",
+   "note": "a donkey"
+  },
+  {
+   "ch": "c2",
+   "t": 193.08,
+   "sfx": "ui_whoosh_short",
+   "note": "a workshop"
+  },
+  {
+   "ch": "c2",
+   "t": 193.13,
+   "sfx": "bow_drill",
+   "note": "bow drills"
+  },
+  {
+   "ch": "c2",
+   "t": 194.36,
+   "sfx": "bead",
+   "note": "beads"
+  },
+  {
+   "ch": "c2",
+   "t": 196.64,
+   "sfx": "stamp",
+   "note": "Harappa"
+  },
+  {
+   "ch": "c2",
+   "t": 197.74,
+   "sfx": "paper_slide",
+   "note": "the old way"
+  },
+  {
+   "ch": "c2",
+   "t": 197.99,
+   "sfx": "bow_drill",
+   "note": "he drills"
+  },
+  {
+   "ch": "c2",
+   "t": 200.26,
+   "sfx": "ui_click_soft",
+   "note": "one hour"
+  },
+  {
+   "ch": "c2",
+   "t": 200.26,
+   "sfx": "clock_tick",
+   "note": "an hour goes by"
+  },
+  {
+   "ch": "c2",
+   "t": 201.09,
+   "sfx": "bow_drill",
+   "note": "he drills"
+  },
+  {
+   "ch": "c2",
+   "t": 201.72,
+   "sfx": "paper_slide",
+   "note": "the bead is cut open"
+  },
+  {
+   "ch": "c2",
+   "t": 203.07,
+   "sfx": "ui_pop",
+   "note": "the hole"
+  },
+  {
+   "ch": "c2",
+   "t": 204.17,
+   "sfx": "coins",
+   "note": "a nickel"
+  },
+  {
+   "ch": "c2",
+   "t": 204.64,
+   "sfx": "ui_click_soft",
+   "note": "as thick"
+  },
+  {
+   "ch": "c2",
+   "t": 205.91,
+   "sfx": "bow_drill",
+   "note": "day after day"
+  },
+  {
+   "ch": "c2",
+   "t": 206.01,
+   "sfx": "ui_whoosh_short",
+   "note": "a day"
+  },
+  {
+   "ch": "c2",
+   "t": 206.56,
+   "sfx": "ui_whoosh_short",
+   "note": "a day"
+  },
+  {
+   "ch": "c2",
+   "t": 207.11,
+   "sfx": "ui_whoosh_short",
+   "note": "a day"
+  },
+  {
+   "ch": "c2",
+   "t": 207.21,
+   "sfx": "stamp",
+   "note": "days"
+  },
+  {
+   "ch": "c2",
+   "t": 208.37,
+   "sfx": "paper_slide",
+   "note": "why?"
+  },
+  {
+   "ch": "c2",
+   "t": 212.31,
+   "sfx": "ui_pop",
+   "note": "people far away"
+  },
+  {
+   "ch": "c2",
+   "t": 213.76,
+   "sfx": "paper_slide",
+   "note": "in a village"
+  },
+  {
+   "ch": "c2",
+   "t": 215.28,
+   "sfx": "ui_pop",
+   "note": "a little of everything"
+  },
+  {
+   "ch": "c2",
+   "t": 215.56,
+   "sfx": "ui_pop",
+   "note": "a little of everything"
+  },
+  {
+   "ch": "c2",
+   "t": 215.84,
+   "sfx": "ui_pop",
+   "note": "a little of everything"
+  },
+  {
+   "ch": "c2",
+   "t": 216.12,
+   "sfx": "ui_pop",
+   "note": "a little of everything"
+  },
+  {
+   "ch": "c2",
+   "t": 216.74,
+   "sfx": "bow_drill",
+   "note": "bead after bead"
+  },
+  {
+   "ch": "c2",
+   "t": 218.93,
+   "sfx": "bead",
+   "note": "the heap grows"
+  },
+  {
+   "ch": "c2",
+   "t": 219.35,
+   "sfx": "bead",
+   "note": "the heap grows"
+  },
+  {
+   "ch": "c2",
+   "t": 219.77,
+   "sfx": "bead",
+   "note": "the heap grows"
+  },
+  {
+   "ch": "c2",
+   "t": 220.19,
+   "sfx": "bead",
+   "note": "the heap grows"
+  },
+  {
+   "ch": "c2",
+   "t": 220.61,
+   "sfx": "bead",
+   "note": "the heap grows"
+  },
+  {
+   "ch": "c2",
+   "t": 221.03,
+   "sfx": "bead",
+   "note": "the heap grows"
+  },
+  {
+   "ch": "c2",
+   "t": 221.45,
+   "sfx": "bead",
+   "note": "the heap grows"
+  },
+  {
+   "ch": "c2",
+   "t": 221.87,
+   "sfx": "bead",
+   "note": "the heap grows"
+  },
+  {
+   "ch": "c2",
+   "t": 223.82,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c2",
+   "t": 224.38,
+   "sfx": "ui_whoosh_short",
+   "note": "two ways"
+  },
+  {
+   "ch": "c2",
+   "t": 226.2,
+   "sfx": "ui_whoosh_short",
+   "note": "over the mountains"
+  },
+  {
+   "ch": "c2",
+   "t": 227.75,
+   "sfx": "ui_whoosh_short",
+   "note": "the chest"
+  },
+  {
+   "ch": "c2",
+   "t": 229.21,
+   "sfx": "glass_clink",
+   "note": "blue stones"
+  },
+  {
+   "ch": "c2",
+   "t": 229.46,
+   "sfx": "bead",
+   "note": "blue stones"
+  },
+  {
+   "ch": "c2",
+   "t": 230.72,
+   "sfx": "stamp",
+   "note": "Afghanistan"
+  },
+  {
+   "ch": "c2",
+   "t": 231.99,
+   "sfx": "paper_slide",
+   "note": "a poem on clay"
+  },
+  {
+   "ch": "c2",
+   "t": 232.24,
+   "sfx": "stone_scratch",
+   "note": "the signs in the clay"
+  },
+  {
+   "ch": "c2",
+   "t": 233.19,
+   "sfx": "paper_slide",
+   "note": "the king folds up"
+  },
+  {
+   "ch": "c2",
+   "t": 234.29,
+   "sfx": "bead",
+   "note": "stones like these"
+  },
+  {
+   "ch": "c2",
+   "t": 236.65,
+   "sfx": "paper_slide",
+   "note": "a mountain"
+  },
+  {
+   "ch": "c2",
+   "t": 236.78,
+   "sfx": "paper_slide",
+   "note": "a mountain"
+  },
+  {
+   "ch": "c2",
+   "t": 236.91,
+   "sfx": "paper_slide",
+   "note": "a mountain"
+  },
+  {
+   "ch": "c2",
+   "t": 237.04,
+   "sfx": "paper_slide",
+   "note": "a mountain"
+  },
+  {
+   "ch": "c2",
+   "t": 237.17,
+   "sfx": "paper_slide",
+   "note": "a mountain"
+  },
+  {
+   "ch": "c2",
+   "t": 237.3,
+   "sfx": "paper_slide",
+   "note": "a mountain"
+  },
+  {
+   "ch": "c2",
+   "t": 237.35,
+   "sfx": "stamp",
+   "note": "seven mountains"
+  },
+  {
+   "ch": "c2",
+   "t": 237.43,
+   "sfx": "paper_slide",
+   "note": "a mountain"
+  },
+  {
+   "ch": "c2",
+   "t": 240.0,
+   "sfx": "grains",
+   "note": "grain"
+  },
+  {
+   "ch": "c2",
+   "t": 241.07,
+   "sfx": "paper_slide",
+   "note": "the donkeys"
+  },
+  {
+   "ch": "c2",
+   "t": 241.12,
+   "sfx": "bell",
+   "note": "the bells"
+  },
+  {
+   "ch": "c2",
+   "t": 241.12,
+   "sfx": "hoofs",
+   "note": "the donkeys go"
+  },
+  {
+   "ch": "c2",
+   "t": 242.92,
+   "sfx": "bell",
+   "note": "the bells"
+  },
+  {
+   "ch": "c2",
+   "t": 244.09,
+   "sfx": "waves",
+   "note": "along the coast"
+  },
+  {
+   "ch": "c2",
+   "t": 244.69,
+   "sfx": "ship_creak",
+   "note": "the boat"
+  },
+  {
+   "ch": "c2",
+   "t": 248.95,
+   "sfx": "bead",
+   "note": "the red beads"
+  },
+  {
+   "ch": "c2",
+   "t": 249.08,
+   "sfx": "bead",
+   "note": "the red beads"
+  },
+  {
+   "ch": "c2",
+   "t": 249.21,
+   "sfx": "bead",
+   "note": "the red beads"
+  },
+  {
+   "ch": "c2",
+   "t": 250.47,
+   "sfx": "waves",
+   "note": "at the dock"
+  },
+  {
+   "ch": "c2",
+   "t": 250.97,
+   "sfx": "ship_creak",
+   "note": "ships at the dock"
+  },
+  {
+   "ch": "c2",
+   "t": 253.68,
+   "sfx": "thud",
+   "note": "it ties up"
+  },
+  {
+   "ch": "c2",
+   "t": 255.09,
+   "sfx": "paper_slide",
+   "note": "two traders"
+  },
+  {
+   "ch": "c2",
+   "t": 256.55,
+   "sfx": "ui_pop",
+   "note": "words nobody understands"
+  },
+  {
+   "ch": "c2",
+   "t": 256.8,
+   "sfx": "ui_pop",
+   "note": "words nobody understands"
+  },
+  {
+   "ch": "c2",
+   "t": 257.05,
+   "sfx": "ui_pop",
+   "note": "words nobody understands"
+  },
+  {
+   "ch": "c2",
+   "t": 258.48,
+   "sfx": "ui_whoosh_short",
+   "note": "the translator"
+  },
+  {
+   "ch": "c2",
+   "t": 258.83,
+   "sfx": "ui_click_soft",
+   "note": "a translator"
+  },
+  {
+   "ch": "c2",
+   "t": 259.91,
+   "sfx": "paper_slide",
+   "note": "the scales"
+  },
+  {
+   "ch": "c2",
+   "t": 262.43,
+   "sfx": "bead",
+   "note": "a weight"
+  },
+  {
+   "ch": "c2",
+   "t": 262.73,
+   "sfx": "glass_clink",
+   "note": "the scales"
+  },
+  {
+   "ch": "c2",
+   "t": 263.56,
+   "sfx": "waves",
+   "note": "the island"
+  },
+  {
+   "ch": "c2",
+   "t": 265.79,
+   "sfx": "bead",
+   "note": "the same weights"
+  },
+  {
+   "ch": "c2",
+   "t": 265.95,
+   "sfx": "bead",
+   "note": "the same weights"
+  },
+  {
+   "ch": "c2",
+   "t": 266.11,
+   "sfx": "bead",
+   "note": "the same weights"
+  },
+  {
+   "ch": "c2",
+   "t": 267.83,
+   "sfx": "paper_slide",
+   "note": "cheated"
+  },
+  {
+   "ch": "c2",
+   "t": 270.32,
+   "sfx": "stamp",
+   "note": "you complain"
+  },
+  {
+   "ch": "c2",
+   "t": 271.45,
+   "sfx": "paper_slide",
+   "note": "the clay tablet"
+  },
+  {
+   "ch": "c2",
+   "t": 271.8,
+   "sfx": "stone_scratch",
+   "note": "written on clay"
+  },
+  {
+   "ch": "c2",
+   "t": 276.19,
+   "sfx": "thud",
+   "note": "bad copper"
+  },
+  {
+   "ch": "c2",
+   "t": 278.15,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c2",
+   "t": 278.2,
+   "sfx": "waves",
+   "note": "along the coast"
+  },
+  {
+   "ch": "c2",
+   "t": 279.49,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 279.923,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 280.357,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 280.79,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 281.223,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 281.657,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 282.09,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 282.523,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 282.957,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 283.39,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 283.45,
+   "sfx": "stamp",
+   "note": "30 months"
+  },
+  {
+   "ch": "c2",
+   "t": 283.823,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 284.257,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 284.69,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 285.123,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 285.557,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c2",
+   "t": 286.81,
+   "sfx": "ui_whoosh_short",
+   "note": "straight across"
+  },
+  {
+   "ch": "c2",
+   "t": 289.87,
+   "sfx": "ui_pop",
+   "note": "who knows the way?"
+  },
+  {
+   "ch": "c3",
+   "t": 292.853,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c3",
+   "t": 293.68,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c3",
+   "t": 294.87,
+   "sfx": "stamp",
+   "note": "the peppercorn"
+  },
+  {
+   "ch": "c3",
+   "t": 297.34,
+   "sfx": "storm",
+   "note": "desert wind"
+  },
+  {
+   "ch": "c3",
+   "t": 297.39,
+   "sfx": "paper_slide",
+   "note": "Egypt"
+  },
+  {
+   "ch": "c3",
+   "t": 298.14,
+   "sfx": "ui_click_soft",
+   "note": "by the Red Sea"
+  },
+  {
+   "ch": "c3",
+   "t": 301.3,
+   "sfx": "stone_scratch",
+   "note": "they dig"
+  },
+  {
+   "ch": "c3",
+   "t": 303.54,
+   "sfx": "stamp",
+   "note": "2,000 years"
+  },
+  {
+   "ch": "c3",
+   "t": 305.01,
+   "sfx": "paper_slide",
+   "note": "the jar"
+  },
+  {
+   "ch": "c3",
+   "t": 305.26,
+   "sfx": "thud",
+   "note": "a heavy jar"
+  },
+  {
+   "ch": "c3",
+   "t": 308.42,
+   "sfx": "stamp",
+   "note": "16 pounds"
+  },
+  {
+   "ch": "c3",
+   "t": 310.2,
+   "sfx": "grains",
+   "note": "pepper"
+  },
+  {
+   "ch": "c3",
+   "t": 311.9,
+   "sfx": "grains",
+   "note": "into the backpack"
+  },
+  {
+   "ch": "c3",
+   "t": 313.81,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c3",
+   "t": 314.11,
+   "sfx": "ui_whoosh_short",
+   "note": "the thread"
+  },
+  {
+   "ch": "c3",
+   "t": 314.66,
+   "sfx": "ui_pop",
+   "note": "India"
+  },
+  {
+   "ch": "c3",
+   "t": 316.48,
+   "sfx": "stamp",
+   "note": "3,000 miles"
+  },
+  {
+   "ch": "c3",
+   "t": 318.58,
+   "sfx": "ui_whoosh_short",
+   "note": "the red thread"
+  },
+  {
+   "ch": "c3",
+   "t": 318.98,
+   "sfx": "ui_pop",
+   "note": "How did this get here?"
+  },
+  {
+   "ch": "c3",
+   "t": 320.29,
+   "sfx": "waves",
+   "note": "the shore"
+  },
+  {
+   "ch": "c3",
+   "t": 320.34,
+   "sfx": "scroll",
+   "note": "an old book"
+  },
+  {
+   "ch": "c3",
+   "t": 325.64,
+   "sfx": "ship_creak",
+   "note": "the ship"
+  },
+  {
+   "ch": "c3",
+   "t": 326.68,
+   "sfx": "ui_pop",
+   "note": "one man"
+  },
+  {
+   "ch": "c3",
+   "t": 329.47,
+   "sfx": "paper_slide",
+   "note": "they teach him"
+  },
+  {
+   "ch": "c3",
+   "t": 329.77,
+   "sfx": "ui_pop",
+   "note": "nobody understands"
+  },
+  {
+   "ch": "c3",
+   "t": 331.45,
+   "sfx": "stone_scratch",
+   "note": "letters on a tablet"
+  },
+  {
+   "ch": "c3",
+   "t": 331.85,
+   "sfx": "stone_scratch",
+   "note": "letters on a tablet"
+  },
+  {
+   "ch": "c3",
+   "t": 332.25,
+   "sfx": "stone_scratch",
+   "note": "letters on a tablet"
+  },
+  {
+   "ch": "c3",
+   "t": 332.73,
+   "sfx": "waves",
+   "note": "the shore"
+  },
+  {
+   "ch": "c3",
+   "t": 334.69,
+   "sfx": "ui_pop",
+   "note": "I'm from India"
+  },
+  {
+   "ch": "c3",
+   "t": 336.22,
+   "sfx": "ui_pop",
+   "note": "I got lost"
+  },
+  {
+   "ch": "c3",
+   "t": 337.74,
+   "sfx": "ui_whoosh_short",
+   "note": "the way"
+  },
+  {
+   "ch": "c3",
+   "t": 337.89,
+   "sfx": "ui_pop",
+   "note": "I can show you the way"
+  },
+  {
+   "ch": "c3",
+   "t": 339.16,
+   "sfx": "waves",
+   "note": "the beach"
+  },
+  {
+   "ch": "c3",
+   "t": 344.84,
+   "sfx": "hiss",
+   "note": "hot sand"
+  },
+  {
+   "ch": "c3",
+   "t": 344.94,
+   "sfx": "march",
+   "note": "hop, hop"
+  },
+  {
+   "ch": "c3",
+   "t": 345.14,
+   "sfx": "march",
+   "note": "hop, hop"
+  },
+  {
+   "ch": "c3",
+   "t": 345.34,
+   "sfx": "march",
+   "note": "hop, hop"
+  },
+  {
+   "ch": "c3",
+   "t": 345.54,
+   "sfx": "march",
+   "note": "hop, hop"
+  },
+  {
+   "ch": "c3",
+   "t": 346.25,
+   "sfx": "splash",
+   "note": "cool water"
+  },
+  {
+   "ch": "c3",
+   "t": 348.07,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c3",
+   "t": 352.24,
+   "sfx": "fire",
+   "note": "the land gets hot"
+  },
+  {
+   "ch": "c3",
+   "t": 354.35,
+   "sfx": "storm",
+   "note": "the great wind"
+  },
+  {
+   "ch": "c3",
+   "t": 357.45,
+   "sfx": "storm",
+   "note": "it turns around"
+  },
+  {
+   "ch": "c3",
+   "t": 360.09,
+   "sfx": "ui_whoosh",
+   "note": "out with one wind"
+  },
+  {
+   "ch": "c3",
+   "t": 362.75,
+   "sfx": "ui_whoosh",
+   "note": "home with the other"
+  },
+  {
+   "ch": "c3",
+   "t": 366.3,
+   "sfx": "stamp",
+   "note": "40 days"
+  },
+  {
+   "ch": "c3",
+   "t": 367.98,
+   "sfx": "waves",
+   "note": "the port"
+  },
+  {
+   "ch": "c3",
+   "t": 368.58,
+   "sfx": "ship_creak",
+   "note": "the ships"
+  },
+  {
+   "ch": "c3",
+   "t": 370.41,
+   "sfx": "stamp",
+   "note": "120 ships"
+  },
+  {
+   "ch": "c3",
+   "t": 370.98,
+   "sfx": "ship_creak",
+   "note": "the ships"
+  },
+  {
+   "ch": "c3",
+   "t": 374.52,
+   "sfx": "scroll",
+   "note": "the old bill"
+  },
+  {
+   "ch": "c3",
+   "t": 378.34,
+   "sfx": "ui_pop",
+   "note": "ivory"
+  },
+  {
+   "ch": "c3",
+   "t": 379.5,
+   "sfx": "glass_clink",
+   "note": "perfume"
+  },
+  {
+   "ch": "c3",
+   "t": 381.11,
+   "sfx": "grains",
+   "note": "a lot of pepper"
+  },
+  {
+   "ch": "c3",
+   "t": 382.65,
+   "sfx": "march",
+   "note": "seven thousand soldiers"
+  },
+  {
+   "ch": "c3",
+   "t": 384.01,
+   "sfx": "stamp",
+   "note": "7,000 soldiers"
+  },
+  {
+   "ch": "c3",
+   "t": 386.05,
+   "sfx": "march",
+   "note": "seven thousand soldiers"
+  },
+  {
+   "ch": "c3",
+   "t": 387.05,
+   "sfx": "paper_slide",
+   "note": "the tomb"
+  },
+  {
+   "ch": "c3",
+   "t": 391.83,
+   "sfx": "stone_scratch",
+   "note": "he scratches"
+  },
+  {
+   "ch": "c3",
+   "t": 394.18,
+   "sfx": "ui_pop",
+   "note": "Cikai Korran came here and saw"
+  },
+  {
+   "ch": "c3",
+   "t": 395.34,
+   "sfx": "stone_scratch",
+   "note": "he scratches"
+  },
+  {
+   "ch": "c3",
+   "t": 397.14,
+   "sfx": "stone_scratch",
+   "note": "again"
+  },
+  {
+   "ch": "c3",
+   "t": 397.28,
+   "sfx": "stone_scratch",
+   "note": "again"
+  },
+  {
+   "ch": "c3",
+   "t": 397.42,
+   "sfx": "stone_scratch",
+   "note": "again"
+  },
+  {
+   "ch": "c3",
+   "t": 397.54,
+   "sfx": "stamp",
+   "note": "eight times"
+  },
+  {
+   "ch": "c3",
+   "t": 397.56,
+   "sfx": "stone_scratch",
+   "note": "again"
+  },
+  {
+   "ch": "c3",
+   "t": 397.7,
+   "sfx": "stone_scratch",
+   "note": "again"
+  },
+  {
+   "ch": "c3",
+   "t": 397.84,
+   "sfx": "stone_scratch",
+   "note": "again"
+  },
+  {
+   "ch": "c3",
+   "t": 397.98,
+   "sfx": "stone_scratch",
+   "note": "again"
+  },
+  {
+   "ch": "c3",
+   "t": 398.12,
+   "sfx": "stone_scratch",
+   "note": "again"
+  },
+  {
+   "ch": "c3",
+   "t": 399.18,
+   "sfx": "ui_whoosh_short",
+   "note": "up the wall"
+  },
+  {
+   "ch": "c3",
+   "t": 399.5,
+   "sfx": "ui_click_soft",
+   "note": "16 feet"
+  },
+  {
+   "ch": "c3",
+   "t": 401.61,
+   "sfx": "ui_pop",
+   "note": "how?"
+  },
+  {
+   "ch": "c3",
+   "t": 404.35,
+   "sfx": "paper_slide",
+   "note": "Rome"
+  },
+  {
+   "ch": "c3",
+   "t": 404.4,
+   "sfx": "crowd_cheer",
+   "note": "a market"
+  },
+  {
+   "ch": "c3",
+   "t": 405.04,
+   "sfx": "grains",
+   "note": "pepper"
+  },
+  {
+   "ch": "c3",
+   "t": 406.02,
+   "sfx": "coins",
+   "note": "coins"
+  },
+  {
+   "ch": "c3",
+   "t": 406.73,
+   "sfx": "storm",
+   "note": "cold wind"
+  },
+  {
+   "ch": "c3",
+   "t": 410.4,
+   "sfx": "stamp",
+   "note": "5,000 miles"
+  },
+  {
+   "ch": "c3",
+   "t": 411.36,
+   "sfx": "grains",
+   "note": "pepper on the stew"
+  },
+  {
+   "ch": "c3",
+   "t": 412.69,
+   "sfx": "paper_slide",
+   "note": "a clove"
+  },
+  {
+   "ch": "c3",
+   "t": 415.12,
+   "sfx": "ui_whoosh_short",
+   "note": "even farther"
+  },
+  {
+   "ch": "c3",
+   "t": 417.02,
+   "sfx": "waves",
+   "note": "the islands"
+  },
+  {
+   "ch": "c3",
+   "t": 418.58,
+   "sfx": "ui_pop",
+   "note": "Southeast Asia"
+  },
+  {
+   "ch": "c3",
+   "t": 419.9,
+   "sfx": "waves",
+   "note": "across the ocean"
+  },
+  {
+   "ch": "c3",
+   "t": 420.0,
+   "sfx": "storm",
+   "note": "wind in the sail"
+  },
+  {
+   "ch": "c3",
+   "t": 421.1,
+   "sfx": "splash",
+   "note": "the boat"
+  },
+  {
+   "ch": "c3",
+   "t": 424.03,
+   "sfx": "paper_slide",
+   "note": "Madagascar"
+  },
+  {
+   "ch": "c3",
+   "t": 425.78,
+   "sfx": "ui_pop",
+   "note": "Madagascar"
+  },
+  {
+   "ch": "c3",
+   "t": 426.28,
+   "sfx": "ui_whoosh_short",
+   "note": "the way across"
+  },
+  {
+   "ch": "c3",
+   "t": 428.92,
+   "sfx": "ui_pop",
+   "note": "Salama!"
+  },
+  {
+   "ch": "c3",
+   "t": 431.17,
+   "sfx": "storm",
+   "note": "wind in the desert"
+  },
+  {
+   "ch": "c3",
+   "t": 431.37,
+   "sfx": "bell",
+   "note": "the bells"
+  },
+  {
+   "ch": "c3",
+   "t": 433.47,
+   "sfx": "bell",
+   "note": "the bells"
+  },
+  {
+   "ch": "c3",
+   "t": 435.57,
+   "sfx": "bell",
+   "note": "the bells"
+  },
+  {
+   "ch": "c3",
+   "t": 440.16,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c3",
+   "t": 440.7,
+   "sfx": "stamp",
+   "note": "not one road"
+  },
+  {
+   "ch": "c3",
+   "t": 442.45,
+   "sfx": "ui_whoosh_short",
+   "note": "one more way"
+  },
+  {
+   "ch": "c3",
+   "t": 442.67,
+   "sfx": "ui_whoosh_short",
+   "note": "one more way"
+  },
+  {
+   "ch": "c3",
+   "t": 442.89,
+   "sfx": "ui_whoosh_short",
+   "note": "one more way"
+  },
+  {
+   "ch": "c3",
+   "t": 443.11,
+   "sfx": "ui_whoosh_short",
+   "note": "one more way"
+  },
+  {
+   "ch": "c3",
+   "t": 443.33,
+   "sfx": "ui_whoosh_short",
+   "note": "one more way"
+  },
+  {
+   "ch": "c3",
+   "t": 443.92,
+   "sfx": "ui_click_soft",
+   "note": "over land"
+  },
+  {
+   "ch": "c3",
+   "t": 444.22,
+   "sfx": "ui_click_soft",
+   "note": "over the sea"
+  },
+  {
+   "ch": "c3",
+   "t": 446.28,
+   "sfx": "ui_whoosh_short",
+   "note": "closer"
+  },
+  {
+   "ch": "c3",
+   "t": 448.29,
+   "sfx": "stamp",
+   "note": "India"
+  },
+  {
+   "ch": "c3",
+   "t": 450.7,
+   "sfx": "ui_pop",
+   "note": "Rome"
+  },
+  {
+   "ch": "c3",
+   "t": 452.3,
+   "sfx": "ui_pop",
+   "note": "Southeast Asia"
+  },
+  {
+   "ch": "c3",
+   "t": 458.99,
+   "sfx": "coins",
+   "note": "Roman coins"
+  },
+  {
+   "ch": "c3",
+   "t": 459.23,
+   "sfx": "coins",
+   "note": "Roman coins"
+  },
+  {
+   "ch": "c3",
+   "t": 459.47,
+   "sfx": "coins",
+   "note": "Roman coins"
+  },
+  {
+   "ch": "c3",
+   "t": 459.71,
+   "sfx": "coins",
+   "note": "Roman coins"
+  },
+  {
+   "ch": "c3",
+   "t": 459.95,
+   "sfx": "coins",
+   "note": "Roman coins"
+  },
+  {
+   "ch": "c3",
+   "t": 460.19,
+   "sfx": "coins",
+   "note": "Roman coins"
+  },
+  {
+   "ch": "c3",
+   "t": 460.43,
+   "sfx": "coins",
+   "note": "Roman coins"
+  },
+  {
+   "ch": "c3",
+   "t": 460.67,
+   "sfx": "coins",
+   "note": "Roman coins"
+  },
+  {
+   "ch": "c3",
+   "t": 463.21,
+   "sfx": "ui_click_soft",
+   "note": "China"
+  },
+  {
+   "ch": "c3",
+   "t": 464.6,
+   "sfx": "coins",
+   "note": "one coin"
+  },
+  {
+   "ch": "c3",
+   "t": 466.58,
+   "sfx": "paper_slide",
+   "note": "the last shore"
+  },
+  {
+   "ch": "c3",
+   "t": 466.63,
+   "sfx": "waves",
+   "note": "the ocean"
+  },
+  {
+   "ch": "c3",
+   "t": 469.93,
+   "sfx": "ui_pop",
+   "note": "what is behind them?"
+  },
+  {
+   "ch": "c4",
+   "t": 473.253,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c4",
+   "t": 473.77,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c4",
+   "t": 475.2,
+   "sfx": "stamp",
+   "note": "the chili"
+  },
+  {
+   "ch": "c4",
+   "t": 476.9,
+   "sfx": "fire",
+   "note": "the fire"
+  },
+  {
+   "ch": "c4",
+   "t": 476.95,
+   "sfx": "paper_slide",
+   "note": "a kitchen in Goa"
+  },
+  {
+   "ch": "c4",
+   "t": 477.0,
+   "sfx": "boil",
+   "note": "the pot"
+  },
+  {
+   "ch": "c4",
+   "t": 479.5,
+   "sfx": "fire",
+   "note": "the fire"
+  },
+  {
+   "ch": "c4",
+   "t": 481.47,
+   "sfx": "hiss",
+   "note": "the chili falls into the pot"
+  },
+  {
+   "ch": "c4",
+   "t": 482.1,
+   "sfx": "fire",
+   "note": "the fire"
+  },
+  {
+   "ch": "c4",
+   "t": 483.99,
+   "sfx": "paper_slide",
+   "note": "today"
+  },
+  {
+   "ch": "c4",
+   "t": 484.7,
+   "sfx": "fire",
+   "note": "the fire"
+  },
+  {
+   "ch": "c4",
+   "t": 486.5,
+   "sfx": "glass_clink",
+   "note": "a full plate"
+  },
+  {
+   "ch": "c4",
+   "t": 487.3,
+   "sfx": "fire",
+   "note": "the fire"
+  },
+  {
+   "ch": "c4",
+   "t": 488.31,
+   "sfx": "fire",
+   "note": "her grandmother's fire"
+  },
+  {
+   "ch": "c4",
+   "t": 488.41,
+   "sfx": "boil",
+   "note": "the pot"
+  },
+  {
+   "ch": "c4",
+   "t": 489.99,
+   "sfx": "ui_pop",
+   "note": "no chili"
+  },
+  {
+   "ch": "c4",
+   "t": 491.21,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c4",
+   "t": 492.26,
+   "sfx": "ui_whoosh_short",
+   "note": "the thread"
+  },
+  {
+   "ch": "c4",
+   "t": 493.82,
+   "sfx": "stamp",
+   "note": "10,000 miles"
+  },
+  {
+   "ch": "c4",
+   "t": 496.02,
+   "sfx": "ui_whoosh_short",
+   "note": "the red thread"
+  },
+  {
+   "ch": "c4",
+   "t": 496.42,
+   "sfx": "ui_pop",
+   "note": "How did this get here?"
+  },
+  {
+   "ch": "c4",
+   "t": 497.89,
+   "sfx": "waves",
+   "note": "on a ship"
+  },
+  {
+   "ch": "c4",
+   "t": 498.29,
+   "sfx": "ship_creak",
+   "note": "a ship"
+  },
+  {
+   "ch": "c4",
+   "t": 502.18,
+   "sfx": "scroll",
+   "note": "the price list"
+  },
+  {
+   "ch": "c4",
+   "t": 504.57,
+   "sfx": "paper_slide",
+   "note": "the race"
+  },
+  {
+   "ch": "c4",
+   "t": 504.72,
+   "sfx": "hoofs",
+   "note": "the wagon"
+  },
+  {
+   "ch": "c4",
+   "t": 505.02,
+   "sfx": "ship_creak",
+   "note": "the ship"
+  },
+  {
+   "ch": "c4",
+   "t": 507.9,
+   "sfx": "stamp",
+   "note": "30 miles"
+  },
+  {
+   "ch": "c4",
+   "t": 509.77,
+   "sfx": "ui_whoosh",
+   "note": "far, far on"
+  },
+  {
+   "ch": "c4",
+   "t": 510.22,
+   "sfx": "stamp",
+   "note": "1,000 miles"
+  },
+  {
+   "ch": "c4",
+   "t": 512.21,
+   "sfx": "waves",
+   "note": "a big ship"
+  },
+  {
+   "ch": "c4",
+   "t": 516.03,
+   "sfx": "wood_block",
+   "note": "a block"
+  },
+  {
+   "ch": "c4",
+   "t": 518.62,
+   "sfx": "wood_block",
+   "note": "a block"
+  },
+  {
+   "ch": "c4",
+   "t": 520.06,
+   "sfx": "wood_block",
+   "note": "a block"
+  },
+  {
+   "ch": "c4",
+   "t": 520.19,
+   "sfx": "wood_block",
+   "note": "a block"
+  },
+  {
+   "ch": "c4",
+   "t": 521.57,
+   "sfx": "wood_block",
+   "note": "a block"
+  },
+  {
+   "ch": "c4",
+   "t": 521.66,
+   "sfx": "wood_block",
+   "note": "a block"
+  },
+  {
+   "ch": "c4",
+   "t": 521.75,
+   "sfx": "wood_block",
+   "note": "a block"
+  },
+  {
+   "ch": "c4",
+   "t": 521.84,
+   "sfx": "wood_block",
+   "note": "a block"
+  },
+  {
+   "ch": "c4",
+   "t": 522.96,
+   "sfx": "ui_pop",
+   "note": "how many?"
+  },
+  {
+   "ch": "c4",
+   "t": 525.12,
+   "sfx": "stamp",
+   "note": "eight"
+  },
+  {
+   "ch": "c4",
+   "t": 525.9,
+   "sfx": "wood_block",
+   "note": "eight times"
+  },
+  {
+   "ch": "c4",
+   "t": 527.86,
+   "sfx": "stamp",
+   "note": "8 times"
+  },
+  {
+   "ch": "c4",
+   "t": 530.21,
+   "sfx": "ui_pop",
+   "note": "sailors"
+  },
+  {
+   "ch": "c4",
+   "t": 530.31,
+   "sfx": "ui_pop",
+   "note": "sailors"
+  },
+  {
+   "ch": "c4",
+   "t": 530.41,
+   "sfx": "ui_pop",
+   "note": "sailors"
+  },
+  {
+   "ch": "c4",
+   "t": 530.51,
+   "sfx": "ui_pop",
+   "note": "sailors"
+  },
+  {
+   "ch": "c4",
+   "t": 532.34,
+   "sfx": "engine_pass",
+   "note": "the trucks"
+  },
+  {
+   "ch": "c4",
+   "t": 534.55,
+   "sfx": "stamp",
+   "note": "10,000 trucks"
+  },
+  {
+   "ch": "c4",
+   "t": 535.99,
+   "sfx": "ui_whoosh",
+   "note": "they roll into the ship"
+  },
+  {
+   "ch": "c4",
+   "t": 536.39,
+   "sfx": "rumble",
+   "note": "the ship"
+  },
+  {
+   "ch": "c4",
+   "t": 537.11,
+   "sfx": "stamp",
+   "note": "25 people"
+  },
+  {
+   "ch": "c4",
+   "t": 538.63,
+   "sfx": "waves",
+   "note": "the sea"
+  },
+  {
+   "ch": "c4",
+   "t": 539.13,
+   "sfx": "ship_creak",
+   "note": "the giant"
+  },
+  {
+   "ch": "c4",
+   "t": 542.91,
+   "sfx": "ui_click_soft",
+   "note": "1513"
+  },
+  {
+   "ch": "c4",
+   "t": 544.68,
+   "sfx": "cannon",
+   "note": "a fight at sea"
+  },
+  {
+   "ch": "c4",
+   "t": 545.38,
+   "sfx": "cannon",
+   "note": "a fight at sea"
+  },
+  {
+   "ch": "c4",
+   "t": 546.65,
+   "sfx": "waves",
+   "note": "the sea"
+  },
+  {
+   "ch": "c4",
+   "t": 548.01,
+   "sfx": "ui_whoosh_short",
+   "note": "his own ship"
+  },
+  {
+   "ch": "c4",
+   "t": 549.32,
+   "sfx": "ui_pop",
+   "note": "not like a ship at all"
+  },
+  {
+   "ch": "c4",
+   "t": 551.34,
+   "sfx": "paper_slide",
+   "note": "the camels"
+  },
+  {
+   "ch": "c4",
+   "t": 551.49,
+   "sfx": "bell",
+   "note": "the bells"
+  },
+  {
+   "ch": "c4",
+   "t": 552.89,
+   "sfx": "bell",
+   "note": "the bells"
+  },
+  {
+   "ch": "c4",
+   "t": 553.62,
+   "sfx": "stamp",
+   "note": "2,000 camels"
+  },
+  {
+   "ch": "c4",
+   "t": 555.51,
+   "sfx": "ui_whoosh_short",
+   "note": "into the hold"
+  },
+  {
+   "ch": "c4",
+   "t": 558.41,
+   "sfx": "coins",
+   "note": "treasure"
+  },
+  {
+   "ch": "c4",
+   "t": 560.75,
+   "sfx": "grains",
+   "note": "rice"
+  },
+  {
+   "ch": "c4",
+   "t": 560.75,
+   "sfx": "thud",
+   "note": "onions"
+  },
+  {
+   "ch": "c4",
+   "t": 561.35,
+   "sfx": "wing_flap",
+   "note": "chickens"
+  },
+  {
+   "ch": "c4",
+   "t": 561.51,
+   "sfx": "wing_flap",
+   "note": "chickens"
+  },
+  {
+   "ch": "c4",
+   "t": 561.67,
+   "sfx": "wing_flap",
+   "note": "chickens"
+  },
+  {
+   "ch": "c4",
+   "t": 561.83,
+   "sfx": "wing_flap",
+   "note": "chickens"
+  },
+  {
+   "ch": "c4",
+   "t": 562.58,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c4",
+   "t": 564.04,
+   "sfx": "ui_whoosh_short",
+   "note": "across the Atlantic"
+  },
+  {
+   "ch": "c4",
+   "t": 567.26,
+   "sfx": "stamp",
+   "note": "America"
+  },
+  {
+   "ch": "c4",
+   "t": 569.88,
+   "sfx": "ui_whoosh_short",
+   "note": "chilies"
+  },
+  {
+   "ch": "c4",
+   "t": 571.63,
+   "sfx": "ui_whoosh_short",
+   "note": "potatoes"
+  },
+  {
+   "ch": "c4",
+   "t": 573.38,
+   "sfx": "coins",
+   "note": "silver"
+  },
+  {
+   "ch": "c4",
+   "t": 574.96,
+   "sfx": "flag",
+   "note": "cloth"
+  },
+  {
+   "ch": "c4",
+   "t": 576.88,
+   "sfx": "waves",
+   "note": "one ship in the dusk"
+  },
+  {
+   "ch": "c4",
+   "t": 579.89,
+   "sfx": "storm",
+   "note": "wind over the grass"
+  },
+  {
+   "ch": "c4",
+   "t": 580.59,
+   "sfx": "ui_click_soft",
+   "note": "the 1730s"
+  },
+  {
+   "ch": "c4",
+   "t": 586.65,
+   "sfx": "bell",
+   "note": "the sheep"
+  },
+  {
+   "ch": "c4",
+   "t": 588.47,
+   "sfx": "rumble",
+   "note": "an army behind the hill"
+  },
+  {
+   "ch": "c4",
+   "t": 589.57,
+   "sfx": "waves",
+   "note": "to the sea"
+  },
+  {
+   "ch": "c4",
+   "t": 591.74,
+   "sfx": "waves",
+   "note": "on the ship"
+  },
+  {
+   "ch": "c4",
+   "t": 592.34,
+   "sfx": "ship_creak",
+   "note": "the ship"
+  },
+  {
+   "ch": "c4",
+   "t": 594.14,
+   "sfx": "thud",
+   "note": "rum"
+  },
+  {
+   "ch": "c4",
+   "t": 594.3,
+   "sfx": "thud",
+   "note": "rum"
+  },
+  {
+   "ch": "c4",
+   "t": 594.46,
+   "sfx": "thud",
+   "note": "rum"
+  },
+  {
+   "ch": "c4",
+   "t": 594.62,
+   "sfx": "thud",
+   "note": "rum"
+  },
+  {
+   "ch": "c4",
+   "t": 595.72,
+   "sfx": "flag",
+   "note": "a piece of cloth"
+  },
+  {
+   "ch": "c4",
+   "t": 598.06,
+   "sfx": "quill",
+   "note": "a name in a book"
+  },
+  {
+   "ch": "c4",
+   "t": 602.82,
+   "sfx": "waves",
+   "note": "lights on the water"
+  },
+  {
+   "ch": "c4",
+   "t": 608.0,
+   "sfx": "storm",
+   "note": "the seasons go by"
+  },
+  {
+   "ch": "c4",
+   "t": 609.344,
+   "sfx": "wood_block",
+   "note": "he chops wood"
+  },
+  {
+   "ch": "c4",
+   "t": 609.364,
+   "sfx": "ice_crack",
+   "note": "the wood splits"
+  },
+  {
+   "ch": "c4",
+   "t": 610.1,
+   "sfx": "stamp",
+   "note": "almost thirty years"
+  },
+  {
+   "ch": "c4",
+   "t": 610.294,
+   "sfx": "wood_block",
+   "note": "he chops wood"
+  },
+  {
+   "ch": "c4",
+   "t": 610.314,
+   "sfx": "ice_crack",
+   "note": "the wood splits"
+  },
+  {
+   "ch": "c4",
+   "t": 611.244,
+   "sfx": "wood_block",
+   "note": "he chops wood"
+  },
+  {
+   "ch": "c4",
+   "t": 611.264,
+   "sfx": "ice_crack",
+   "note": "the wood splits"
+  },
+  {
+   "ch": "c4",
+   "t": 612.194,
+   "sfx": "wood_block",
+   "note": "he chops wood"
+  },
+  {
+   "ch": "c4",
+   "t": 612.214,
+   "sfx": "ice_crack",
+   "note": "the wood splits"
+  },
+  {
+   "ch": "c4",
+   "t": 612.94,
+   "sfx": "waves",
+   "note": "at night on the water"
+  },
+  {
+   "ch": "c4",
+   "t": 613.144,
+   "sfx": "wood_block",
+   "note": "he chops wood"
+  },
+  {
+   "ch": "c4",
+   "t": 613.164,
+   "sfx": "ice_crack",
+   "note": "the wood splits"
+  },
+  {
+   "ch": "c4",
+   "t": 614.01,
+   "sfx": "splash",
+   "note": "the line"
+  },
+  {
+   "ch": "c4",
+   "t": 615.7,
+   "sfx": "stone_scratch",
+   "note": "he digs"
+  },
+  {
+   "ch": "c4",
+   "t": 616.19,
+   "sfx": "ui_pop",
+   "note": "potatoes"
+  },
+  {
+   "ch": "c4",
+   "t": 617.9,
+   "sfx": "coins",
+   "note": "every coin"
+  },
+  {
+   "ch": "c4",
+   "t": 618.07,
+   "sfx": "coins",
+   "note": "every coin"
+  },
+  {
+   "ch": "c4",
+   "t": 618.24,
+   "sfx": "coins",
+   "note": "every coin"
+  },
+  {
+   "ch": "c4",
+   "t": 618.41,
+   "sfx": "coins",
+   "note": "every coin"
+  },
+  {
+   "ch": "c4",
+   "t": 618.58,
+   "sfx": "coins",
+   "note": "every coin"
+  },
+  {
+   "ch": "c4",
+   "t": 618.75,
+   "sfx": "coins",
+   "note": "every coin"
+  },
+  {
+   "ch": "c4",
+   "t": 618.92,
+   "sfx": "coins",
+   "note": "every coin"
+  },
+  {
+   "ch": "c4",
+   "t": 619.09,
+   "sfx": "coins",
+   "note": "every coin"
+  },
+  {
+   "ch": "c4",
+   "t": 619.26,
+   "sfx": "coins",
+   "note": "every coin"
+  },
+  {
+   "ch": "c4",
+   "t": 619.58,
+   "sfx": "ship_creak",
+   "note": "the gate"
+  },
+  {
+   "ch": "c4",
+   "t": 619.63,
+   "sfx": "march",
+   "note": "he walks out"
+  },
+  {
+   "ch": "c4",
+   "t": 620.43,
+   "sfx": "stamp",
+   "note": "free"
+  },
+  {
+   "ch": "c4",
+   "t": 621.79,
+   "sfx": "paper_slide",
+   "note": "his family"
+  },
+  {
+   "ch": "c4",
+   "t": 624.62,
+   "sfx": "ui_pop",
+   "note": "one after the other"
+  },
+  {
+   "ch": "c4",
+   "t": 624.95,
+   "sfx": "ui_pop",
+   "note": "one after the other"
+  },
+  {
+   "ch": "c4",
+   "t": 625.28,
+   "sfx": "ui_pop",
+   "note": "one after the other"
+  },
+  {
+   "ch": "c4",
+   "t": 625.61,
+   "sfx": "ui_pop",
+   "note": "one after the other"
+  },
+  {
+   "ch": "c4",
+   "t": 626.31,
+   "sfx": "paper_slide",
+   "note": "the book"
+  },
+  {
+   "ch": "c4",
+   "t": 630.18,
+   "sfx": "quill",
+   "note": "his name"
+  },
+  {
+   "ch": "c4",
+   "t": 632.26,
+   "sfx": "stamp",
+   "note": "Broteer"
+  },
+  {
+   "ch": "c5",
+   "t": 635.187,
+   "sfx": "paper_slide",
+   "note": "chapter card"
+  },
+  {
+   "ch": "c5",
+   "t": 635.69,
+   "sfx": "ui_click_soft",
+   "note": "chapter"
+  },
+  {
+   "ch": "c5",
+   "t": 637.05,
+   "sfx": "stamp",
+   "note": "the grain"
+  },
+  {
+   "ch": "c5",
+   "t": 639.27,
+   "sfx": "paper_slide",
+   "note": "a street in Osaka"
+  },
+  {
+   "ch": "c5",
+   "t": 639.32,
+   "sfx": "crowd_angry",
+   "note": "shouting men"
+  },
+  {
+   "ch": "c5",
+   "t": 640.22,
+   "sfx": "crowd_cheer",
+   "note": "shouting men"
+  },
+  {
+   "ch": "c5",
+   "t": 646.99,
+   "sfx": "crowd_angry",
+   "note": "shouting men"
+  },
+  {
+   "ch": "c5",
+   "t": 647.3,
+   "sfx": "ui_pop",
+   "note": "nobody has any"
+  },
+  {
+   "ch": "c5",
+   "t": 648.82,
+   "sfx": "ui_whoosh_short",
+   "note": "the rice is still far away"
+  },
+  {
+   "ch": "c5",
+   "t": 651.33,
+   "sfx": "ui_whoosh_short",
+   "note": "an empty place"
+  },
+  {
+   "ch": "c5",
+   "t": 652.61,
+   "sfx": "ui_pop",
+   "note": "?"
+  },
+  {
+   "ch": "c5",
+   "t": 653.73,
+   "sfx": "paper_slide",
+   "note": "a promise"
+  },
+  {
+   "ch": "c5",
+   "t": 654.38,
+   "sfx": "stamp",
+   "note": "a promise"
+  },
+  {
+   "ch": "c5",
+   "t": 655.58,
+   "sfx": "ui_whoosh_short",
+   "note": "in the fall"
+  },
+  {
+   "ch": "c5",
+   "t": 657.55,
+   "sfx": "coins",
+   "note": "the price"
+  },
+  {
+   "ch": "c5",
+   "t": 660.15,
+   "sfx": "ui_pop",
+   "note": "the farmer"
+  },
+  {
+   "ch": "c5",
+   "t": 662.56,
+   "sfx": "ui_pop",
+   "note": "the buyer"
+  },
+  {
+   "ch": "c5",
+   "t": 664.54,
+   "sfx": "paper_slide",
+   "note": "two sacks"
+  },
+  {
+   "ch": "c5",
+   "t": 664.99,
+   "sfx": "thud",
+   "note": "a sack"
+  },
+  {
+   "ch": "c5",
+   "t": 666.67,
+   "sfx": "thud",
+   "note": "the next one"
+  },
+  {
+   "ch": "c5",
+   "t": 669.38,
+   "sfx": "stamp",
+   "note": "commodities"
+  },
+  {
+   "ch": "c5",
+   "t": 671.05,
+   "sfx": "grains",
+   "note": "rice"
+  },
+  {
+   "ch": "c5",
+   "t": 671.94,
+   "sfx": "grains",
+   "note": "wheat"
+  },
+  {
+   "ch": "c5",
+   "t": 672.88,
+   "sfx": "drip",
+   "note": "oil"
+  },
+  {
+   "ch": "c5",
+   "t": 673.7,
+   "sfx": "paper_slide",
+   "note": "a slice of bread"
+  },
+  {
+   "ch": "c5",
+   "t": 674.43,
+   "sfx": "ui_whoosh_short",
+   "note": "a thread"
+  },
+  {
+   "ch": "c5",
+   "t": 674.63,
+   "sfx": "ui_whoosh_short",
+   "note": "a thread"
+  },
+  {
+   "ch": "c5",
+   "t": 674.83,
+   "sfx": "ui_whoosh_short",
+   "note": "a thread"
+  },
+  {
+   "ch": "c5",
+   "t": 674.83,
+   "sfx": "ui_pop",
+   "note": "from where?"
+  },
+  {
+   "ch": "c5",
+   "t": 676.79,
+   "sfx": "fridge_hum",
+   "note": "a room full of computers"
+  },
+  {
+   "ch": "c5",
+   "t": 682.5,
+   "sfx": "stamp",
+   "note": "3 of 4"
+  },
+  {
+   "ch": "c5",
+   "t": 685.1,
+   "sfx": "key_down",
+   "note": "faster than a blink"
+  },
+  {
+   "ch": "c5",
+   "t": 685.2,
+   "sfx": "key_up",
+   "note": "faster than a blink"
+  },
+  {
+   "ch": "c5",
+   "t": 687.7,
+   "sfx": "ui_click_soft",
+   "note": "sold on"
+  },
+  {
+   "ch": "c5",
+   "t": 688.06,
+   "sfx": "ui_click_soft",
+   "note": "sold on"
+  },
+  {
+   "ch": "c5",
+   "t": 688.42,
+   "sfx": "ui_click_soft",
+   "note": "sold on"
+  },
+  {
+   "ch": "c5",
+   "t": 688.78,
+   "sfx": "ui_click_soft",
+   "note": "sold on"
+  },
+  {
+   "ch": "c5",
+   "t": 689.14,
+   "sfx": "ui_click_soft",
+   "note": "sold on"
+  },
+  {
+   "ch": "c5",
+   "t": 689.5,
+   "sfx": "ui_click_soft",
+   "note": "sold on"
+  },
+  {
+   "ch": "c5",
+   "t": 689.86,
+   "sfx": "ui_click_soft",
+   "note": "sold on"
+  },
+  {
+   "ch": "c5",
+   "t": 690.22,
+   "sfx": "ui_click_soft",
+   "note": "sold on"
+  },
+  {
+   "ch": "c5",
+   "t": 690.58,
+   "sfx": "ui_click_soft",
+   "note": "sold on"
+  },
+  {
+   "ch": "c5",
+   "t": 690.79,
+   "sfx": "fridge_hum",
+   "note": "a room full of computers"
+  },
+  {
+   "ch": "c5",
+   "t": 690.94,
+   "sfx": "ui_click_soft",
+   "note": "sold on"
+  },
+  {
+   "ch": "c5",
+   "t": 691.3,
+   "sfx": "ui_click_soft",
+   "note": "sold on"
+  },
+  {
+   "ch": "c5",
+   "t": 691.59,
+   "sfx": "paper_slide",
+   "note": "two heaps"
+  },
+  {
+   "ch": "c5",
+   "t": 693.12,
+   "sfx": "paper_rustle",
+   "note": "promises"
+  },
+  {
+   "ch": "c5",
+   "t": 694.68,
+   "sfx": "paper_rustle",
+   "note": "more promises"
+  },
+  {
+   "ch": "c5",
+   "t": 694.78,
+   "sfx": "stamp",
+   "note": "5 times"
+  },
+  {
+   "ch": "c5",
+   "t": 696.12,
+   "sfx": "grains",
+   "note": "all the wheat on Earth"
+  },
+  {
+   "ch": "c5",
+   "t": 698.17,
+   "sfx": "paper_slide",
+   "note": "a plate"
+  },
+  {
+   "ch": "c5",
+   "t": 700.12,
+   "sfx": "glass_clink",
+   "note": "a fork on paper"
+  },
+  {
+   "ch": "c5",
+   "t": 700.93,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c5",
+   "t": 700.98,
+   "sfx": "waves",
+   "note": "the net of today"
+  },
+  {
+   "ch": "c5",
+   "t": 703.56,
+   "sfx": "ui_whoosh_short",
+   "note": "one more way"
+  },
+  {
+   "ch": "c5",
+   "t": 703.76,
+   "sfx": "ui_whoosh_short",
+   "note": "one more way"
+  },
+  {
+   "ch": "c5",
+   "t": 703.96,
+   "sfx": "ui_whoosh_short",
+   "note": "one more way"
+  },
+  {
+   "ch": "c5",
+   "t": 705.22,
+   "sfx": "waves",
+   "note": "the port"
+  },
+  {
+   "ch": "c5",
+   "t": 705.72,
+   "sfx": "ship_horn",
+   "note": "a giant comes in"
+  },
+  {
+   "ch": "c5",
+   "t": 710.56,
+   "sfx": "stamp",
+   "note": "24,000 boxes"
+  },
+  {
+   "ch": "c5",
+   "t": 713.03,
+   "sfx": "ui_whoosh",
+   "note": "a line of boxes"
+  },
+  {
+   "ch": "c5",
+   "t": 714.43,
+   "sfx": "stamp",
+   "note": "90 miles"
+  },
+  {
+   "ch": "c5",
+   "t": 716.08,
+   "sfx": "ui_whoosh_short",
+   "note": "a wall of boxes"
+  },
+  {
+   "ch": "c5",
+   "t": 716.87,
+   "sfx": "ui_pop",
+   "note": "which one?"
+  },
+  {
+   "ch": "c5",
+   "t": 718.53,
+   "sfx": "radio_ping",
+   "note": "the computer knows"
+  },
+  {
+   "ch": "c5",
+   "t": 720.21,
+   "sfx": "paper_slide",
+   "note": "the cranes"
+  },
+  {
+   "ch": "c5",
+   "t": 720.41,
+   "sfx": "crane_motor",
+   "note": "a crane"
+  },
+  {
+   "ch": "c5",
+   "t": 722.71,
+   "sfx": "thud",
+   "note": "a box"
+  },
+  {
+   "ch": "c5",
+   "t": 723.11,
+   "sfx": "crane_motor",
+   "note": "a crane"
+  },
+  {
+   "ch": "c5",
+   "t": 724.44,
+   "sfx": "fridge_hum",
+   "note": "a quiet room"
+  },
+  {
+   "ch": "c5",
+   "t": 724.49,
+   "sfx": "paper_slide",
+   "note": "a quiet room"
+  },
+  {
+   "ch": "c5",
+   "t": 727.99,
+   "sfx": "key_down",
+   "note": "a joystick"
+  },
+  {
+   "ch": "c5",
+   "t": 728.29,
+   "sfx": "crane_motor",
+   "note": "the crane obeys"
+  },
+  {
+   "ch": "c5",
+   "t": 728.54,
+   "sfx": "key_up",
+   "note": "a joystick"
+  },
+  {
+   "ch": "c5",
+   "t": 729.3,
+   "sfx": "paper_slide",
+   "note": "a phone"
+  },
+  {
+   "ch": "c5",
+   "t": 733.56,
+   "sfx": "key_down",
+   "note": "Buy"
+  },
+  {
+   "ch": "c5",
+   "t": 733.71,
+   "sfx": "ui_pop",
+   "note": "Buy"
+  },
+  {
+   "ch": "c5",
+   "t": 734.35,
+   "sfx": "paper_slide",
+   "note": "days go by"
+  },
+  {
+   "ch": "c5",
+   "t": 734.85,
+   "sfx": "engine_pass",
+   "note": "a van"
+  },
+  {
+   "ch": "c5",
+   "t": 735.41,
+   "sfx": "thud",
+   "note": "at your door"
+  },
+  {
+   "ch": "c5",
+   "t": 737.69,
+   "sfx": "ui_pop",
+   "note": "?"
+  },
+  {
+   "ch": "c5",
+   "t": 739.17,
+   "sfx": "fridge_hum",
+   "note": "an office"
+  },
+  {
+   "ch": "c5",
+   "t": 739.37,
+   "sfx": "ui_typing",
+   "note": "an office"
+  },
+  {
+   "ch": "c5",
+   "t": 743.09,
+   "sfx": "ui_click_soft",
+   "note": "Maersk"
+  },
+  {
+   "ch": "c5",
+   "t": 746.62,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 746.977,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 747.207,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 747.406,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 747.587,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 747.756,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 747.915,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 748.067,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 748.213,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 748.354,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 748.491,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 748.624,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 748.753,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 748.88,
+   "sfx": "screen_dark",
+   "note": "one screen goes black"
+  },
+  {
+   "ch": "c5",
+   "t": 748.98,
+   "sfx": "ui_impact_bass_1",
+   "note": "dark"
+  },
+  {
+   "ch": "c5",
+   "t": 750.54,
+   "sfx": "waves",
+   "note": "the port"
+  },
+  {
+   "ch": "c5",
+   "t": 750.84,
+   "sfx": "ship_horn",
+   "note": "a ship comes in"
+  },
+  {
+   "ch": "c5",
+   "t": 754.25,
+   "sfx": "ui_pop",
+   "note": "?"
+  },
+  {
+   "ch": "c5",
+   "t": 754.43,
+   "sfx": "ui_pop",
+   "note": "?"
+  },
+  {
+   "ch": "c5",
+   "t": 754.61,
+   "sfx": "ui_pop",
+   "note": "?"
+  },
+  {
+   "ch": "c5",
+   "t": 754.79,
+   "sfx": "ui_pop",
+   "note": "?"
+  },
+  {
+   "ch": "c5",
+   "t": 754.92,
+   "sfx": "crane_motor",
+   "note": "a crane"
+  },
+  {
+   "ch": "c5",
+   "t": 754.97,
+   "sfx": "ui_pop",
+   "note": "?"
+  },
+  {
+   "ch": "c5",
+   "t": 757.17,
+   "sfx": "thud",
+   "note": "it stops"
+  },
+  {
+   "ch": "c5",
+   "t": 758.45,
+   "sfx": "engine_pass",
+   "note": "trucks"
+  },
+  {
+   "ch": "c5",
+   "t": 759.7,
+   "sfx": "engine_pass",
+   "note": "trucks"
+  },
+  {
+   "ch": "c5",
+   "t": 761.09,
+   "sfx": "paper_slide",
+   "note": "the address book"
+  },
+  {
+   "ch": "c5",
+   "t": 766.15,
+   "sfx": "paper_slide",
+   "note": "the map"
+  },
+  {
+   "ch": "c5",
+   "t": 766.5,
+   "sfx": "ui_pop",
+   "note": "a copy"
+  },
+  {
+   "ch": "c5",
+   "t": 766.62,
+   "sfx": "ui_pop",
+   "note": "a copy"
+  },
+  {
+   "ch": "c5",
+   "t": 766.74,
+   "sfx": "ui_pop",
+   "note": "a copy"
+  },
+  {
+   "ch": "c5",
+   "t": 766.83,
+   "sfx": "stamp",
+   "note": "150 copies"
+  },
+  {
+   "ch": "c5",
+   "t": 766.86,
+   "sfx": "ui_pop",
+   "note": "a copy"
+  },
+  {
+   "ch": "c5",
+   "t": 766.98,
+   "sfx": "ui_pop",
+   "note": "a copy"
+  },
+  {
+   "ch": "c5",
+   "t": 767.1,
+   "sfx": "ui_pop",
+   "note": "a copy"
+  },
+  {
+   "ch": "c5",
+   "t": 767.22,
+   "sfx": "ui_pop",
+   "note": "a copy"
+  },
+  {
+   "ch": "c5",
+   "t": 767.34,
+   "sfx": "ui_pop",
+   "note": "a copy"
+  },
+  {
+   "ch": "c5",
+   "t": 769.99,
+   "sfx": "screen_dark",
+   "note": "a copy is gone"
+  },
+  {
+   "ch": "c5",
+   "t": 770.071,
+   "sfx": "screen_dark",
+   "note": "a copy is gone"
+  },
+  {
+   "ch": "c5",
+   "t": 770.152,
+   "sfx": "screen_dark",
+   "note": "a copy is gone"
+  },
+  {
+   "ch": "c5",
+   "t": 770.233,
+   "sfx": "screen_dark",
+   "note": "a copy is gone"
+  },
+  {
+   "ch": "c5",
+   "t": 770.314,
+   "sfx": "screen_dark",
+   "note": "a copy is gone"
+  },
+  {
+   "ch": "c5",
+   "t": 770.395,
+   "sfx": "screen_dark",
+   "note": "a copy is gone"
+  },
+  {
+   "ch": "c5",
+   "t": 770.476,
+   "sfx": "screen_dark",
+   "note": "a copy is gone"
+  },
+  {
+   "ch": "c5",
+   "t": 770.557,
+   "sfx": "screen_dark",
+   "note": "a copy is gone"
+  },
+  {
+   "ch": "c5",
+   "t": 770.638,
+   "sfx": "screen_dark",
+   "note": "a copy is gone"
+  },
+  {
+   "ch": "c5",
+   "t": 770.719,
+   "sfx": "screen_dark",
+   "note": "a copy is gone"
+  },
+  {
+   "ch": "c5",
+   "t": 770.9,
+   "sfx": "glass_clink",
+   "note": "one is left"
+  },
+  {
+   "ch": "c5",
+   "t": 772.11,
+   "sfx": "paper_slide",
+   "note": "a computer in West Africa"
+  },
+  {
+   "ch": "c5",
+   "t": 775.79,
+   "sfx": "ui_pop",
+   "note": "off"
+  },
+  {
+   "ch": "c5",
+   "t": 775.95,
+   "sfx": "key_up",
+   "note": "no power"
+  },
+  {
+   "ch": "c5",
+   "t": 778.66,
+   "sfx": "clock_tick",
+   "note": "very slowly"
+  },
+  {
+   "ch": "c5",
+   "t": 778.86,
+   "sfx": "ui_click_soft",
+   "note": "very slowly"
+  },
+  {
+   "ch": "c5",
+   "t": 779.56,
+   "sfx": "ui_click_soft",
+   "note": "very slowly"
+  },
+  {
+   "ch": "c5",
+   "t": 780.26,
+   "sfx": "ui_click_soft",
+   "note": "very slowly"
+  },
+  {
+   "ch": "c5",
+   "t": 780.82,
+   "sfx": "paper_slide",
+   "note": "the disk"
+  },
+  {
+   "ch": "c5",
+   "t": 780.87,
+   "sfx": "boot",
+   "note": "to the plane"
+  },
+  {
+   "ch": "c5",
+   "t": 781.29,
+   "sfx": "boot",
+   "note": "to the plane"
+  },
+  {
+   "ch": "c5",
+   "t": 781.71,
+   "sfx": "boot",
+   "note": "to the plane"
+  },
+  {
+   "ch": "c5",
+   "t": 782.13,
+   "sfx": "boot",
+   "note": "to the plane"
+  },
+  {
+   "ch": "c5",
+   "t": 782.55,
+   "sfx": "boot",
+   "note": "to the plane"
+  },
+  {
+   "ch": "c5",
+   "t": 782.61,
+   "sfx": "rumble",
+   "note": "the plane"
+  },
+  {
+   "ch": "c5",
+   "t": 782.97,
+   "sfx": "boot",
+   "note": "to the plane"
+  },
+  {
+   "ch": "c5",
+   "t": 783.39,
+   "sfx": "boot",
+   "note": "to the plane"
+  },
+  {
+   "ch": "c5",
+   "t": 784.15,
+   "sfx": "ui_whoosh_short",
+   "note": "the plane, high up"
+  },
+  {
+   "ch": "c5",
+   "t": 785.91,
+   "sfx": "ui_pop",
+   "note": "one thing"
+  },
+  {
+   "ch": "c5",
+   "t": 788.93,
+   "sfx": "crane_motor",
+   "note": "the cranes start"
+  },
+  {
+   "ch": "c5",
+   "t": 789.33,
+   "sfx": "ship_horn",
+   "note": "and the ships"
+  },
+  {
+   "ch": "c5",
+   "t": 790.53,
+   "sfx": "thud",
+   "note": "a box"
+  },
+  {
+   "ch": "c5",
+   "t": 790.96,
+   "sfx": "waves",
+   "note": "between the islands"
+  },
+  {
+   "ch": "c5",
+   "t": 794.09,
+   "sfx": "radio_ping",
+   "note": "it steers itself"
+  },
+  {
+   "ch": "c5",
+   "t": 796.4,
+   "sfx": "paper_slide",
+   "note": "on the bridge"
+  },
+  {
+   "ch": "c5",
+   "t": 797.43,
+   "sfx": "ui_click_soft",
+   "note": "the wheel turns by itself"
+  },
+  {
+   "ch": "c5",
+   "t": 798.71,
+   "sfx": "waves",
+   "note": "Osaka"
+  },
+  {
+   "ch": "c5",
+   "t": 799.61,
+   "sfx": "stamp",
+   "note": "Osaka"
+  },
+  {
+   "ch": "c5",
+   "t": 800.73,
+   "sfx": "crowd_angry",
+   "note": "the men of long ago"
+  },
+  {
+   "ch": "c5",
+   "t": 803.01,
+   "sfx": "fridge_hum",
+   "note": "the station"
+  },
+  {
+   "ch": "c5",
+   "t": 803.06,
+   "sfx": "paper_slide",
+   "note": "on the Space Station"
+  },
+  {
+   "ch": "c5",
+   "t": 810.21,
+   "sfx": "ui_pop",
+   "note": "a wrench"
+  },
+  {
+   "ch": "c5",
+   "t": 811.54,
+   "sfx": "rumble",
+   "note": "a rocket"
+  },
+  {
+   "ch": "c5",
+   "t": 812.35,
+   "sfx": "stamp",
+   "note": "months"
+  },
+  {
+   "ch": "c5",
+   "t": 813.37,
+   "sfx": "ui_whoosh_short",
+   "note": "the plan"
+  },
+  {
+   "ch": "c5",
+   "t": 814.49,
+   "sfx": "radio_ping",
+   "note": "the plan goes up"
+  },
+  {
+   "ch": "c5",
+   "t": 816.37,
+   "sfx": "printer_3d",
+   "note": "the printer"
+  },
+  {
+   "ch": "c5",
+   "t": 818.53,
+   "sfx": "stamp",
+   "note": "4 hours"
+  },
+  {
+   "ch": "c5",
+   "t": 819.23,
+   "sfx": "glass_clink",
+   "note": "the wrench"
+  },
+  {
+   "ch": "c5",
+   "t": 820.02,
+   "sfx": "ui_whoosh_short",
+   "note": "how did this get here?"
+  },
+  {
+   "ch": "c5",
+   "t": 820.42,
+   "sfx": "ui_pop",
+   "note": "How did this get here?"
+  },
+  {
+   "ch": "c5",
+   "t": 821.96,
+   "sfx": "radio_ping",
+   "note": "by e-mail"
+  },
+  {
+   "ch": "c6",
+   "t": 824.65,
+   "sfx": "deep_sea",
+   "note": "quiet on the Moon"
+  },
+  {
+   "ch": "c6",
+   "t": 826.83,
+   "sfx": "ui_pop",
+   "note": "e-mail"
+  },
+  {
+   "ch": "c6",
+   "t": 827.28,
+   "sfx": "stamp",
+   "note": "no"
+  },
+  {
+   "ch": "c6",
+   "t": 828.23,
+   "sfx": "paper_slide",
+   "note": "Earth and Moon"
+  },
+  {
+   "ch": "c6",
+   "t": 828.83,
+   "sfx": "ui_whoosh_short",
+   "note": "all the way"
+  },
+  {
+   "ch": "c6",
+   "t": 828.84,
+   "sfx": "stamp",
+   "note": "239,000 miles"
+  },
+  {
+   "ch": "c6",
+   "t": 831.3,
+   "sfx": "ui_whoosh",
+   "note": "back to the Earth"
+  },
+  {
+   "ch": "c6",
+   "t": 832.184,
+   "sfx": "ui_click_soft",
+   "note": "once around"
+  },
+  {
+   "ch": "c6",
+   "t": 832.369,
+   "sfx": "ui_click_soft",
+   "note": "once around"
+  },
+  {
+   "ch": "c6",
+   "t": 832.553,
+   "sfx": "ui_click_soft",
+   "note": "once around"
+  },
+  {
+   "ch": "c6",
+   "t": 832.738,
+   "sfx": "ui_click_soft",
+   "note": "once around"
+  },
+  {
+   "ch": "c6",
+   "t": 832.922,
+   "sfx": "ui_click_soft",
+   "note": "once around"
+  },
+  {
+   "ch": "c6",
+   "t": 833.106,
+   "sfx": "ui_click_soft",
+   "note": "once around"
+  },
+  {
+   "ch": "c6",
+   "t": 833.291,
+   "sfx": "ui_click_soft",
+   "note": "once around"
+  },
+  {
+   "ch": "c6",
+   "t": 833.475,
+   "sfx": "ui_click_soft",
+   "note": "once around"
+  },
+  {
+   "ch": "c6",
+   "t": 833.659,
+   "sfx": "ui_click_soft",
+   "note": "once around"
+  },
+  {
+   "ch": "c6",
+   "t": 833.77,
+   "sfx": "stamp",
+   "note": "9.6 times"
+  },
+  {
+   "ch": "c6",
+   "t": 833.89,
+   "sfx": "paper_slide",
+   "note": "on the Moon"
+  },
+  {
+   "ch": "c6",
+   "t": 837.74,
+   "sfx": "coins",
+   "note": "a dollar"
+  },
+  {
+   "ch": "c6",
+   "t": 838.26,
+   "sfx": "glass_clink",
+   "note": "a jar of dust"
+  },
+  {
+   "ch": "c6",
+   "t": 840.17,
+   "sfx": "rumble",
+   "note": "the lander comes down"
+  },
+  {
+   "ch": "c6",
+   "t": 843.19,
+   "sfx": "thud",
+   "note": "it touches down"
+  },
+  {
+   "ch": "c6",
+   "t": 845.51,
+   "sfx": "ship_creak",
+   "note": "it tips over"
+  },
+  {
+   "ch": "c6",
+   "t": 846.16,
+   "sfx": "thud",
+   "note": "it lies on its side"
+  },
+  {
+   "ch": "c6",
+   "t": 847.55,
+   "sfx": "ui_pop",
+   "note": "it can't get out"
+  },
+  {
+   "ch": "c6",
+   "t": 848.79,
+   "sfx": "deep_sea",
+   "note": "quiet"
+  },
+  {
+   "ch": "c6",
+   "t": 849.77,
+   "sfx": "glass_clink",
+   "note": "the empty jar"
+  },
+  {
+   "ch": "c6",
+   "t": 854.93,
+   "sfx": "bead",
+   "note": "red beads fall into the jar"
+  },
+  {
+   "ch": "c6",
+   "t": 855.13,
+   "sfx": "bead",
+   "note": "red beads fall into the jar"
+  },
+  {
+   "ch": "c6",
+   "t": 855.13,
+   "sfx": "glass_clink",
+   "note": "the jar"
+  },
+  {
+   "ch": "c6",
+   "t": 855.33,
+   "sfx": "bead",
+   "note": "red beads fall into the jar"
+  },
+  {
+   "ch": "c6",
+   "t": 855.53,
+   "sfx": "bead",
+   "note": "red beads fall into the jar"
+  },
+  {
+   "ch": "c6",
+   "t": 855.73,
+   "sfx": "bead",
+   "note": "red beads fall into the jar"
+  },
+  {
+   "ch": "c6",
+   "t": 857.62,
+   "sfx": "paper_slide",
+   "note": "to Mars"
+  },
+  {
+   "ch": "c6",
+   "t": 857.77,
+   "sfx": "rumble",
+   "note": "a rocket"
+  },
+  {
+   "ch": "c6",
+   "t": 859.42,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c6",
+   "t": 859.547,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c6",
+   "t": 859.674,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c6",
+   "t": 859.801,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c6",
+   "t": 859.929,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c6",
+   "t": 860.056,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c6",
+   "t": 860.183,
+   "sfx": "ui_click_soft",
+   "note": "another month"
+  },
+  {
+   "ch": "c6",
+   "t": 860.41,
+   "sfx": "stamp",
+   "note": "more than half a year"
+  },
+  {
+   "ch": "c6",
+   "t": 861.65,
+   "sfx": "paper_slide",
+   "note": "around the Sun"
+  },
+  {
+   "ch": "c6",
+   "t": 863.11,
+   "sfx": "ui_whoosh",
+   "note": "round and round"
+  },
+  {
+   "ch": "c6",
+   "t": 863.11,
+   "sfx": "ui_click_soft",
+   "note": "two more months"
+  },
+  {
+   "ch": "c6",
+   "t": 863.261,
+   "sfx": "ui_click_soft",
+   "note": "two more months"
+  },
+  {
+   "ch": "c6",
+   "t": 863.412,
+   "sfx": "ui_click_soft",
+   "note": "two more months"
+  },
+  {
+   "ch": "c6",
+   "t": 863.562,
+   "sfx": "ui_click_soft",
+   "note": "two more months"
+  },
+  {
+   "ch": "c6",
+   "t": 863.713,
+   "sfx": "ui_click_soft",
+   "note": "two more months"
+  },
+  {
+   "ch": "c6",
+   "t": 863.864,
+   "sfx": "ui_click_soft",
+   "note": "two more months"
+  },
+  {
+   "ch": "c6",
+   "t": 864.015,
+   "sfx": "ui_click_soft",
+   "note": "two more months"
+  },
+  {
+   "ch": "c6",
+   "t": 864.165,
+   "sfx": "ui_click_soft",
+   "note": "two more months"
+  },
+  {
+   "ch": "c6",
+   "t": 864.316,
+   "sfx": "ui_click_soft",
+   "note": "two more months"
+  },
+  {
+   "ch": "c6",
+   "t": 864.45,
+   "sfx": "stamp",
+   "note": "26 months"
+  },
+  {
+   "ch": "c6",
+   "t": 864.467,
+   "sfx": "ui_click_soft",
+   "note": "two more months"
+  },
+  {
+   "ch": "c6",
+   "t": 864.618,
+   "sfx": "ui_click_soft",
+   "note": "two more months"
+  },
+  {
+   "ch": "c6",
+   "t": 864.768,
+   "sfx": "ui_click_soft",
+   "note": "two more months"
+  },
+  {
+   "ch": "c6",
+   "t": 864.919,
+   "sfx": "ui_click_soft",
+   "note": "two more months"
+  },
+  {
+   "ch": "c6",
+   "t": 867.29,
+   "sfx": "paper_slide",
+   "note": "a port on Mars"
+  },
+  {
+   "ch": "c6",
+   "t": 867.34,
+   "sfx": "storm",
+   "note": "wind on Mars"
+  },
+  {
+   "ch": "c6",
+   "t": 869.47,
+   "sfx": "ui_pop",
+   "note": "as before"
+  },
+  {
+   "ch": "c6",
+   "t": 869.57,
+   "sfx": "waves",
+   "note": "the old port"
+  },
+  {
+   "ch": "c6",
+   "t": 871.46,
+   "sfx": "paper_slide",
+   "note": "Earth and Mars"
+  },
+  {
+   "ch": "c6",
+   "t": 871.71,
+   "sfx": "radio_ping",
+   "note": "a message"
+  },
+  {
+   "ch": "c6",
+   "t": 873.48,
+   "sfx": "stamp",
+   "note": "22 minutes"
+  },
+  {
+   "ch": "c6",
+   "t": 874.88,
+   "sfx": "paper_slide",
+   "note": "neighbors on Mars"
+  },
+  {
+   "ch": "c6",
+   "t": 874.93,
+   "sfx": "storm",
+   "note": "wind on Mars"
+  },
+  {
+   "ch": "c6",
+   "t": 877.24,
+   "sfx": "bead",
+   "note": "they swap"
+  },
+  {
+   "ch": "c6",
+   "t": 877.44,
+   "sfx": "bead",
+   "note": "they swap"
+  },
+  {
+   "ch": "c6",
+   "t": 878.85,
+   "sfx": "deep_sea",
+   "note": "far, far away"
+  },
+  {
+   "ch": "c6",
+   "t": 878.9,
+   "sfx": "paper_slide",
+   "note": "the stars"
+  },
+  {
+   "ch": "c6",
+   "t": 881.99,
+   "sfx": "radio_ping",
+   "note": "a message"
+  },
+  {
+   "ch": "c6",
+   "t": 884.29,
+   "sfx": "stamp",
+   "note": "4 years and 3 months"
+  },
+  {
+   "ch": "c6",
+   "t": 885.6,
+   "sfx": "ui_whoosh_short",
+   "note": "from world to world"
+  },
+  {
+   "ch": "c6",
+   "t": 888.03,
+   "sfx": "ui_pop",
+   "note": "a song"
+  },
+  {
+   "ch": "c6",
+   "t": 888.23,
+   "sfx": "ui_pop",
+   "note": "a song"
+  },
+  {
+   "ch": "c6",
+   "t": 888.43,
+   "sfx": "ui_pop",
+   "note": "a song"
+  },
+  {
+   "ch": "c6",
+   "t": 888.63,
+   "sfx": "ui_pop",
+   "note": "a song"
+  },
+  {
+   "ch": "c6",
+   "t": 890.75,
+   "sfx": "ui_whoosh_cinematic",
+   "note": "two records leave the Earth"
+  },
+  {
+   "ch": "c6",
+   "t": 892.84,
+   "sfx": "ui_click_soft",
+   "note": "1977"
+  },
+  {
+   "ch": "c6",
+   "t": 897.16,
+   "sfx": "ui_pop",
+   "note": "music"
+  },
+  {
+   "ch": "c6",
+   "t": 897.32,
+   "sfx": "ui_pop",
+   "note": "music"
+  },
+  {
+   "ch": "c6",
+   "t": 897.48,
+   "sfx": "ui_pop",
+   "note": "music"
+  },
+  {
+   "ch": "c6",
+   "t": 897.64,
+   "sfx": "ui_pop",
+   "note": "music"
+  },
+  {
+   "ch": "c6",
+   "t": 897.8,
+   "sfx": "ui_pop",
+   "note": "music"
+  },
+  {
+   "ch": "c6",
+   "t": 898.47,
+   "sfx": "wing_flap",
+   "note": "birds"
+  },
+  {
+   "ch": "c6",
+   "t": 898.71,
+   "sfx": "wing_flap",
+   "note": "birds"
+  },
+  {
+   "ch": "c6",
+   "t": 898.95,
+   "sfx": "wing_flap",
+   "note": "birds"
+  },
+  {
+   "ch": "c6",
+   "t": 899.19,
+   "sfx": "wing_flap",
+   "note": "birds"
+  },
+  {
+   "ch": "c6",
+   "t": 899.43,
+   "sfx": "wing_flap",
+   "note": "birds"
+  },
+  {
+   "ch": "c6",
+   "t": 900.17,
+   "sfx": "ui_pop",
+   "note": "hello"
+  },
+  {
+   "ch": "c6",
+   "t": 900.34,
+   "sfx": "ui_pop",
+   "note": "hello"
+  },
+  {
+   "ch": "c6",
+   "t": 900.51,
+   "sfx": "ui_pop",
+   "note": "hello"
+  },
+  {
+   "ch": "c6",
+   "t": 900.68,
+   "sfx": "ui_pop",
+   "note": "hello"
+  },
+  {
+   "ch": "c6",
+   "t": 900.8,
+   "sfx": "stamp",
+   "note": "55 languages"
+  },
+  {
+   "ch": "c6",
+   "t": 900.85,
+   "sfx": "ui_pop",
+   "note": "hello"
+  },
+  {
+   "ch": "c6",
+   "t": 901.02,
+   "sfx": "ui_pop",
+   "note": "hello"
+  },
+  {
+   "ch": "c6",
+   "t": 902.33,
+   "sfx": "deep_sea",
+   "note": "far, far away"
+  },
+  {
+   "ch": "c6",
+   "t": 903.77,
+   "sfx": "ui_whoosh_short",
+   "note": "somebody finds it"
+  },
+  {
+   "ch": "c6",
+   "t": 905.69,
+   "sfx": "glass_clink",
+   "note": "it turns"
+  },
+  {
+   "ch": "c6",
+   "t": 908.25,
+   "sfx": "ui_pop",
+   "note": "How did this get here?"
+  },
+  {
+   "ch": "c6",
+   "t": 910.75,
+   "sfx": "waves",
+   "note": "the sea rises"
+  },
+  {
+   "ch": "c6",
+   "t": 911.15,
+   "sfx": "waves",
+   "note": "the sea to the end"
+  },
+  {
+   "ch": "c6",
+   "t": 912.54,
+   "sfx": "ui_whoosh_short",
+   "note": "the compass"
+  },
+  {
+   "ch": "c6",
+   "t": 912.69,
+   "sfx": "stamp",
+   "note": "the compass"
+  },
+  {
+   "ch": "c6",
+   "t": 913.14,
+   "sfx": "ui_pop",
+   "note": "one of the five things"
+  },
+  {
+   "ch": "c6",
+   "t": 913.26,
+   "sfx": "ui_pop",
+   "note": "one of the five things"
+  },
+  {
+   "ch": "c6",
+   "t": 913.38,
+   "sfx": "ui_pop",
+   "note": "one of the five things"
+  },
+  {
+   "ch": "c6",
+   "t": 913.5,
+   "sfx": "ui_pop",
+   "note": "one of the five things"
+  },
+  {
+   "ch": "c6",
+   "t": 913.62,
+   "sfx": "ui_pop",
+   "note": "one of the five things"
+  },
+  {
+   "ch": "c6",
+   "t": 913.64,
+   "sfx": "ui_click_soft",
+   "note": "Interesting"
+  },
+  {
+   "ch": "c6",
+   "t": 914.24,
+   "sfx": "ship_creak",
+   "note": "the ship sails off"
+  },
+  {
+   "ch": "c6",
+   "t": 916.18,
+   "sfx": "ui_pop",
+   "note": "twice a week"
+  },
+  {
+   "ch": "c6",
+   "t": 917.58,
+   "sfx": "stamp",
+   "note": "the button"
+  },
+  {
+   "ch": "c6",
+   "t": 918.34,
+   "sfx": "ui_click_soft",
+   "note": "the button is pressed"
+  },
+  {
+   "ch": "turn",
+   "t": 64.39,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 159.98,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 292.55,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 472.92,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 634.87,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  },
+  {
+   "ch": "turn",
+   "t": 824.61,
+   "sfx": "ui_impact_bass_2",
+   "note": "chapter turn"
+  }
+ ]
+}

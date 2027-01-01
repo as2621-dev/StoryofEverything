@@ -1,0 +1,4 @@
+// p14: in some of the graves they find red beads with white patterns
+const sc = COLD.open(PART, { date: "ABOUT A HUNDRED YEARS AGO", theme: "navy" }), CAM = sc.world(-1, B + 1); S("rect", { x: -80, y: -80, width: 2100, height: 1260, fill: TR.paper(CAM, "#2B2018") }, CAM); S("path", { d: "M-80,820 H2020 V1200 H-80 Z", fill: TR.paper(CAM, "#4B3A2B"), filter: TR.lift(CAM) }, CAM); const gl = COLD.halo(CAM, "#FFCE7A", 860), c = V4.pic(CAM, "tr-chestopen", { h: 760, shadow: true }), g = [[-150, 40, 70], [60, 70, 56], [190, 20, 62]].map((q) => [TR.glint(CAM, q[2]), q[0], q[1]]);
+sc.on((t) => { TR.push(CAM, t, A, B, 1, 1.16, 960, 600); gl.at(900 + 26 * Math.sin(t * 0.8), 420, 0.62 + 0.05 * Math.sin(t * 13), 1); c.at(960, 590); g.forEach((q, i) => q[0].at(960 + q[1], 560 + q[2], t, W(14, "red beads") - 0.1 + i * 0.45, 0.8)); }, -1, B + 1);
+sc.done();

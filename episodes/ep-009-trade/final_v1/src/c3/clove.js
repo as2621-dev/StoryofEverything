@@ -1,0 +1,5 @@
+// p28: later cloves come to Rome, from a few small islands in Southeast Asia
+const sc = COLD.open(PART, {}), CAM = sc.world(-1, B + 1), tI = W(28, "from a few small") - 0.25; const I2 = S("g", null, CAM), I1 = S("g", null, CAM); TR.bg(I2, "tr-b-spice"); const cl = V4.clouds(I2, [[1, 500, 150, 340, 8, 0.7]]), se = V4.sea(I2, { x0: -200, x1: 2150, y: 880, rows: 3, wl: 140, amp: 9, step: 60, to: 1500, colors: ["#58AEB0", "#459EA3", "#358D94"] }), tg = V4.tag(I2, "the Spice Islands", { size: 80, color: C.red, sub: "in Southeast Asia" }); S("rect", { x: -80, y: -80, width: 2100, height: 1260, fill: TR.paper(I1, "#EAD7AC") }, I1); COLD.halo(I1, "#FFF8E4", 820).at(960, 540, 0.95, 1); const c = V4.pic(I1, "tr-clove", { h: 800, shadow: true });
+sc.on((t) => { TR.push(CAM, t, A, B, 1, 1.05, 960, 540); c.at(960, 540, { r: -22 + 4 * (t - A), s: 1 + 0.02 * (t - A) }); cl(t); se.paint(t); const l = land(t, W(28, "southeast asia") - 0.1); tg.at(960, 880, { s: l.s, o: l.o }); }, -1, B + 1);
+V4.iris(sc, I1, tI, 0.7, 960, 540, { close: true });
+sc.done();

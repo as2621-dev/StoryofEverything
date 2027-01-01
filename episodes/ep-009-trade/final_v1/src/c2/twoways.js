@@ -1,0 +1,5 @@
+// p18: there are two ways. One goes over the mountains
+const sc = COLD.open(PART, {}), G0 = sc.world(-1, B + 1), CL = TR.cloth(G0).state(2), a = CL.way("lapis", 5), b = CL.way("red", 5), p = CL.P([58, 31]), n1 = V4.tag(CL.ne, "Ur", { size: 15 }), q1 = CL.P([44, 33]), tO = W(18, "one goes"), MT = S("g", null, CL.it), dk = CL.P([64, 36.4]);
+[[-52, 0, 1], [-22, 4, 1.25], [12, 0, 1.05], [40, 5, 0.9]].forEach((q) => { const g = S("g", { transform: `translate(${f2(dk[0] + q[0])},${f2(dk[1] + q[1] - 4)}) scale(${q[2]})` }, MT); S("path", { d: "M-24,10 L-4,-30 L2,-24 L8,-32 L26,10 Z", fill: TR.paper(CL.g, "#8A7B66"), filter: TR.lift(CL.g) }, g); S("path", { d: "M-9,-19 L-4,-30 L2,-24 L8,-32 L13,-20 L7,-15 L2,-20 L-3,-14 Z", fill: "#F6F2E6" }, g); });
+sc.on((t) => { CL.view(p[0], p[1], mix(4.7, 5.1, seg(t, A - 0.3, B, E.sine))); b.paint(0, seg(t, W(18, "two ways") - 0.3, W(18, "two ways") + 1.1, E.io2)); a.paint(0, seg(t, tO - 0.1, B - 0.4, E.io2)); n1.at(q1[0] - 10, q1[1] - 6); V4.op(MT, seg(t, tO, tO + 0.4)); MT.setAttribute("transform", `translate(0,${f2(10 * (1 - seg(t, tO, tO + 0.4, E.out3)))})`); }, -1, B + 1);
+sc.done();

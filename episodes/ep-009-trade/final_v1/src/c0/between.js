@@ -1,0 +1,6 @@
+// p2: how did trade get from a black stone all the way to the Moon? The thread sets out
+const sc = COLD.open(PART, { theme: "navy" }), G0 = sc.world(-1, B + 1), gc = ["#7E6B46", "#6F5D3C", "#8E7A51", "#5E4F33"]; S("rect", { x: -40, y: -40, width: 2000, height: 1160, fill: TR.paper(G0, "#16263A") }, G0); const s1 = V4.stars(G0, "be1", 210, [0, 0, 1920, 860]);
+S("path", { d: "M-60,1200 V880 Q300,836 700,874 T1400,858 T1990,884 V1200 Z", fill: TR.paper(G0, "#3E3A2C"), filter: TR.lift(G0) }, G0); const mo = GPS.moon(G0, 200), g1 = TR.grass(G0, { y: 900, h: 130, n: 230, seed: "be2", cols: gc }); S("path", { d: "M-60,1200 V930 Q420,900 960,934 T1990,926 V1200 Z", fill: TR.paper(G0, "#4C4632"), filter: TR.lift(G0) }, G0);
+const th = TR.thread(G0, [[430, 850], [600, 700], [790, 820], [980, 640], [1130, 470], [1290, 520], [1500, 330]], 15), st = V4.pic(G0, "tr-stone", { w: 430, shadow: true }), g2 = TR.grass(G0, { y: 1100, h: 170, n: 200, seed: "be3", cols: gc });
+sc.on((t) => { s1(t); g1.paint(t, 0); g2.paint(t + 3, 0); mo.at(1530, 330, { s: 1 + 0.012 * (t - A) }); const u = seg(t, W(2, "black stone") - 0.2, WE(2, "moon") + 0.1, E.io2); th.paint(0, u); st.at(400, 860, { r: -6 + 1.5 * Math.sin(t) }); }, -1, B + 1);
+sc.done();
