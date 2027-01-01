@@ -1,0 +1,2 @@
+// p11: THE HAND, the first time: one grain of wheat for every million people; three grains
+const sc = CITY.open(PART, { theme: "navy" }), t1 = W(11, "one grain"), t3 = W(11, "three grains"); CITY.hand(sc, { era: 1, lon: 42, lights: 46, n: 3, times: [t1 + 0.25, t3 - 0.12, t3 + 0.42], say: ["3 million?", "PEOPLE ON EARTH", W(11, "three million") - 0.05], legend: t1 + 0.6, earth: A + 0.1 }); sc.done();

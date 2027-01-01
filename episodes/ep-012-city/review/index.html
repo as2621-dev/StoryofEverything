@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story of Everything, Episode 12: The City, cut v1 review</title>
+<meta name="claude:search" content="Story of Everything, Episode 12. Clip-by-clip video review page for The City, cut v1. Each of 122 shots plays beside its script line, with a large box for change notes, file attachments and a Send to Claude button. Also called a video review page or cutting list.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: an editor's cutting list. Each shot is a row: clip on the left, a large note pad on the right. */
+:root {
+  --bg: #eceeed; --panel: #f8f9f8; --ink: #17191a; --muted: #5d6366; --line: #cfd4d3;
+  --red: #b3261e; --red-soft: #f6dcd9; --ok: #2f6b3f; --ok-soft: #dcebdf;
+  --f-head: "Archivo Narrow", "Arial Narrow", system-ui, sans-serif;
+  --f-text: "Source Serif 4", Georgia, serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121415; --panel: #1b1e1f; --ink: #e8eaea; --muted: #9aa1a3; --line: #2e3335;
+  --red: #ef6a5f; --red-soft: #3a1f1d; --ok: #7cc18e; --ok-soft: #1d2e22; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--f-head); }
+.wrap { max-width: 1320px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 80px; }
+header.top { display: grid; gap: 10px; padding-bottom: 18px; border-bottom: 2px solid var(--ink); }
+h1 { font-size: clamp(26px, 4vw, 40px); margin: 0; letter-spacing: .01em; text-wrap: balance; }
+h1 em { font-style: normal; color: var(--red); }
+.proj { margin: 0; font-size: 19px; font-weight: 700; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; color: var(--muted); font-size: 15px; }
+.meta a { color: var(--red); font-weight: 700; }
+.tools { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding-block: 12px; border-bottom: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.count { font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.count b { color: var(--red); font-weight: 500; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { font: 600 14px var(--f-head); padding: 6px 12px; background: var(--panel); color: var(--ink); border: 0; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+label.chk { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; cursor: pointer; }
+.status { margin-left: auto; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.status.bad { color: var(--red); }
+h2.sec { font-size: 20px; margin: 34px 0 6px; display: flex; gap: 10px; align-items: baseline; }
+h2.sec span { font-family: var(--f-mono); font-size: 13px; color: var(--red); font-weight: 500; }
+.shot { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; padding: 18px 0;
+  border-bottom: 1px solid var(--line); scroll-margin-top: 70px; }
+.shot.playing .clip video { outline: 3px solid var(--red); outline-offset: 2px; }
+.clip { display: grid; gap: 8px; min-width: 0; }
+.clip video { width: 100%; max-width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 4px; display: block; }
+.tag { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; font-family: var(--f-mono); font-size: 13px; color: var(--muted); }
+.tag .id { color: var(--ink); font-weight: 500; font-size: 15px; }
+.tag .tc { color: var(--red); }
+.line { font-family: var(--f-text); font-size: 16px; line-height: 1.5; margin: 0; max-width: 65ch; }
+.note { display: grid; gap: 8px; align-content: start; min-width: 0; }
+textarea { width: 100%; box-sizing: border-box; min-height: 190px; resize: vertical; padding: 12px 14px;
+  font: 16px/1.5 var(--f-text); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; }
+textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: transparent; }
+textarea:disabled { opacity: .6; }
+.foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.pill { padding: 2px 8px; border-radius: 99px; font-weight: 500; }
+.pill.open { background: var(--red-soft); color: var(--red); }
+.pill.done { background: var(--ok-soft); color: var(--ok); }
+.reply { font-family: var(--f-text); font-size: 15px; line-height: 1.45; background: var(--ok-soft); color: var(--ink);
+  border-radius: 6px; padding: 8px 12px; margin: 0; }
+.reply b { font-family: var(--f-head); color: var(--ok); }
+.mic { font: 600 13px var(--f-head); padding: 5px 12px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.mic.rec { background: var(--red); color: #fff; border-color: var(--red); }
+.acts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.acts button { font: 600 14px var(--f-head); min-height: 40px; padding: 6px 14px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.acts .send { background: var(--red); color: #fff; border-color: var(--red); }
+.acts button:disabled { opacity: .5; cursor: default; }
+.acts .sent { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.files { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.files li { display: flex; gap: 10px; align-items: center; font-family: var(--f-mono); font-size: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; min-width: 0; }
+.files img, .files video { width: 72px; height: 48px; object-fit: cover; border-radius: 3px; background: #000; flex: none; }
+.files a { color: var(--ink); overflow-wrap: anywhere; flex: 1; }
+.files .x { font: 600 12px var(--f-head); border: 0; background: none; color: var(--red); cursor: pointer; padding: 4px 6px; }
+.pill.working { background: #fdf0c8; color: #7a5600; }
+.ver { justify-self: start; }
+[hidden] { display: none !important; }
+.fresh { margin: 0; font-family: var(--f-mono); font-size: 13px; color: var(--ok); }
+.hint { margin: 0; font-size: 15px; color: var(--muted); max-width: 80ch; }
+.partial { font-family: var(--f-mono); font-size: 12px; color: var(--muted); margin: 0; }
+.hist { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.hist summary { cursor: pointer; padding: 4px 0; list-style: none; }
+.hist summary::-webkit-details-marker { display: none; }
+.hist summary::before { content: "▸ "; }
+.hist[open] summary::before { content: "▾ "; }
+.hist .h { display: grid; gap: 4px; padding: 8px 0 4px; border-top: 1px dashed var(--line); }
+.hist .q { font-family: var(--f-text); font-size: 15px; line-height: 1.45; margin: 0; color: var(--ink); }
+.hist .q b, .hist .reply b { font-family: var(--f-head); font-weight: 700; }
+.hist .reply { margin: 0; }
+button:focus-visible, a:focus-visible, video:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+@media (max-width: 760px) { .shot { grid-template-columns: minmax(0, 1fr); } textarea { min-height: 140px; } .status { margin-left: 0; width: 100%; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.told{margin-top:14px;max-width:74ch}.told summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}.told summary::before{content:'▸';margin-right:8px}.told[open] summary::before{content:'▾'}.told h3{font-size:1rem;margin:12px 0 4px}.told ul{margin:0;padding-left:20px}.told li{margin:5px 0}</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <p class="proj">Story of Everything · Episode 12</p>
+    <h1 id="h1"></h1>
+    <div class="meta" id="meta"></div>
+    <p class="hint">Type what you want changed beside any clip: the words, a picture, a movement, a sound. In the next cut, every changed shot gets two buttons under its clip: Revised and Original.</p><details class="told"><summary>What was decided for you, and which words changed since the outline</summary><h3>Decided for you. Say so if you want it another way</h3><ul><li>The title is &ldquo;From 14 People Around a Fire to 33 Million in One City&rdquo;.</li><li>The old Indian city is Vijayanagara, today Hampi. Five hundred years ago it was probably the biggest city in India.</li><li>The stills from the outline are in the film. The people in them were cut out, so that they move. All other pictures are new and were drawn on this PC, because this week's Google quota is almost used up.</li><li>Nobody counted people long ago. The numbers for the whole Earth are estimates: 3 million? by the fire, 4 million in the first village, a pinch of grain (14 to 45 million) in Uruk, still a pinch (20 to 57 million) in Mohenjo-daro.</li><li>The birth is only heard: a small cry from the hut. Mars is made up, and the film says &ldquo;maybe, some day&rdquo;.</li></ul><h3>Words that are a little different from the outline</h3><ul><li>The opening now names the five chapters: &ldquo;The baby. The seed. The list. The brick. And the bread.&rdquo; Each chapter is called out when it starts, and a last line asks people to subscribe.</li><li>Chapter 2: &ldquo;far too many people to live on wild plants&rdquo;.</li><li>Chapter 3: Kushim &ldquo;may be the oldest name of a person that we can still read&rdquo;, and the barley is &ldquo;enough to fill eight hundred bathtubs&rdquo;.</li><li>Chapter 4: &ldquo;And nobody can read their writing. So there is a lot we don't know.&rdquo; It ends with &ldquo;How do you get enough bread for a city that grows and grows?&rdquo;</li><li>Chapter 5: a football field of grain shows how much one person can cut in a day; &ldquo;about nine out of ten people&rdquo;; Jo Anderson &ldquo;was held as a slave by McCormick's family&rdquo;.</li><li>The end: &ldquo;almost half of all people on Earth live in a city, and most of the others in a town&rdquo;; the lunch box is for her son.</li></ul></details>
+  </header>
+  <div class="tools">
+    <div class="seg" role="group" aria-label="Show">
+      <button id="f-all" aria-pressed="true">All shots</button>
+      <button id="f-changed" aria-pressed="false" hidden>Changed shots</button>
+      <button id="f-noted" aria-pressed="false">With notes</button>
+      <button id="f-open" aria-pressed="false">Open notes</button>
+    </div>
+    <label class="chk"><input type="checkbox" id="auto" checked> Play next clip automatically</label>
+    <span class="count" id="count"></span>
+    <span class="status" id="status">Connecting to the notes store…</span>
+  </div>
+  <main id="list"></main>
+</div>
+
+<script>
+const DATA = {"title": "The City, cut v1", "drive": "https://drive.google.com/file/d/1EehxgJ_6uSh05hpCpccqTH3m6K381Vvo/view", "total": 818.2, "shots": [{"id": "v1-0-1", "n": 1, "sec": "c0", "secTitle": "Intro: from a fire to a city", "start": 0.0, "dur": 15.28, "kind": "An evening by a lake, 23,000 years ago. The girl sits by the fire with her family", "line": "An evening by a lake, twenty-three thousand years ago. A girl sits by the fire. To see everybody she lives with, she doesn't even have to stand up: her grandmother, her father, her cousins.", "clip": "v1/clips/v1-0-1.mp4", "poster": "v1/posters/v1-0-1.jpg"}, {"id": "v1-0-2", "n": 2, "sec": "c0", "secTitle": "Intro: from a fire to a city", "start": 15.28, "dur": 6.52, "kind": "Her mother is in the hut. Fourteen people", "line": "Only her mother is in the hut, because a baby is coming. Fourteen people.", "clip": "v1/clips/v1-0-2.mp4", "poster": "v1/posters/v1-0-2.jpg"}, {"id": "v1-0-3", "n": 3, "sec": "c0", "secTitle": "Intro: from a fire to a city", "start": 21.8, "dur": 3.46, "kind": "The dark Earth: not one city", "line": "On the whole Earth there isn't one city.", "clip": "v1/clips/v1-0-3.mp4", "poster": "v1/posters/v1-0-3.jpg"}, {"id": "v1-0-4", "n": 4, "sec": "c0", "secTitle": "Intro: from a fire to a city", "start": 25.26, "dur": 5.26, "kind": "The same girl turns round: the lake becomes Tokyo", "line": "The same girl, but today, in Tokyo.", "clip": "v1/clips/v1-0-4.mp4", "poster": "v1/posters/v1-0-4.jpg"}, {"id": "v1-0-5", "n": 5, "sec": "c0", "secTitle": "Intro: from a fire to a city", "start": 30.52, "dur": 6.19, "kind": "The elevator: almost 1,500 feet up", "line": "To see everybody who lives here, she takes an elevator, almost fifteen hundred feet up.", "clip": "v1/clips/v1-0-5.mp4", "poster": "v1/posters/v1-0-5.jpg"}, {"id": "v1-0-6", "n": 6, "sec": "c0", "secTitle": "Intro: from a fire to a city", "start": 36.71, "dur": 7.59, "kind": "Houses as far as she can see: 33 million people", "line": "It isn't enough. The houses go on as far as she can see. Thirty-three million people live here.", "clip": "v1/clips/v1-0-6.mp4", "poster": "v1/posters/v1-0-6.jpg"}, {"id": "v1-0-7", "n": 7, "sec": "c0", "secTitle": "Intro: from a fire to a city", "start": 44.3, "dur": 4.77, "kind": "From her fire to this city", "line": "How did we get from her fire to this city?", "clip": "v1/clips/v1-0-7.mp4", "poster": "v1/posters/v1-0-7.jpg"}, {"id": "v1-0-8", "n": 8, "sec": "c0", "secTitle": "Intro: from a fire to a city", "start": 49.07, "dur": 4.39, "kind": "The channel intro; today the pelican brings a clay ox", "line": "(no words: the channel's own six notes)", "clip": "v1/clips/v1-0-8.mp4", "poster": "v1/posters/v1-0-8.jpg"}, {"id": "v1-0-9", "n": 9, "sec": "c0", "secTitle": "Intro: from a fire to a city", "start": 53.46, "dur": 10.64, "kind": "Five things, five chapters", "line": "It took five simple things, and each one is a chapter. The baby. The seed. The list. The brick. And the bread.", "clip": "v1/clips/v1-0-9.mp4", "poster": "v1/posters/v1-0-9.jpg"}, {"id": "v1-0-10", "n": 10, "sec": "c0", "secTitle": "Intro: from a fire to a city", "start": 64.1, "dur": 8.77, "kind": "The highest place of every age, and the clothes of the time", "line": "And in every age the girl climbs to the highest place, because she wants to see everybody.", "clip": "v1/clips/v1-0-10.mp4", "poster": "v1/posters/v1-0-10.jpg"}, {"id": "v1-1-1", "n": 11, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 72.87, "dur": 4.09, "kind": "Card 1 opens to the full picture", "line": "Chapter one, the baby.", "clip": "v1/clips/v1-1-1.mp4", "poster": "v1/posters/v1-1-1.jpg"}, {"id": "v1-1-2", "n": 12, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 76.96, "dur": 6.77, "kind": "Night: two women go into the hut, the girl puts one more branch on the fire", "line": "The women have gone into the hut. The girl waits outside and puts one more branch on the fire.", "clip": "v1/clips/v1-1-2.mp4", "poster": "v1/posters/v1-1-2.jpg"}, {"id": "v1-1-3", "n": 13, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 83.73, "dur": 6.99, "kind": "A small cry from the hut; birds fly up. Now they are fifteen", "line": "Then she hears it, very small: a cry. Now they are fifteen.", "clip": "v1/clips/v1-1-3.mp4", "poster": "v1/posters/v1-1-3.jpg"}, {"id": "v1-1-4", "n": 14, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 90.72, "dur": 7.45, "kind": "The camp is real: six huts by the Sea of Galilee", "line": "The camp is real. Six huts of branches stood here by the Sea of Galilee, in today's Israel.", "clip": "v1/clips/v1-1-4.mp4", "poster": "v1/posters/v1-1-4.jpg"}, {"id": "v1-1-5", "n": 15, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 98.17, "dur": 5.85, "kind": "The lake covers them with mud, and later people dig them out", "line": "Later the lake covered them with mud, and that's why something is still left.", "clip": "v1/clips/v1-1-5.mp4", "poster": "v1/posters/v1-1-5.jpg"}, {"id": "v1-1-6", "n": 16, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 104.02, "dur": 7.08, "kind": "Four parts of the world: somebody helps when a baby is born", "line": "Almost everywhere in the world, somebody is there to help when a baby is born. And the help goes on.", "clip": "v1/clips/v1-1-6.mp4", "poster": "v1/posters/v1-1-6.jpg"}, {"id": "v1-1-7", "n": 17, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 111.1, "dur": 4.27, "kind": "A baby horse runs with the herd after a few hours", "line": "A baby horse can run with the herd after a few hours.", "clip": "v1/clips/v1-1-7.mp4", "poster": "v1/posters/v1-1-7.jpg"}, {"id": "v1-1-8", "n": 18, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 115.37, "dur": 3.18, "kind": "A child needs about a year just to walk", "line": "A child needs about a year just to walk.", "clip": "v1/clips/v1-1-8.mp4", "poster": "v1/posters/v1-1-8.jpg"}, {"id": "v1-1-9", "n": 19, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 118.55, "dur": 5.93, "kind": "Dinner with a baby on the arm, day after day", "line": "Try to cook dinner with a baby on your arm. Now do it every day, for years.", "clip": "v1/clips/v1-1-9.mp4", "poster": "v1/posters/v1-1-9.jpg"}, {"id": "v1-1-10", "n": 20, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 124.48, "dur": 4.24, "kind": "They stay close together and take turns", "line": "So the women stay close together and take turns.", "clip": "v1/clips/v1-1-10.mp4", "poster": "v1/posters/v1-1-10.jpg"}, {"id": "v1-1-11", "n": 21, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 128.72, "dur": 9.84, "kind": "The BaYaka: up to fifteen people a day look after one small child", "line": "The BaYaka in the forests of Congo still hunt and gather. There, up to fifteen people a day look after one small child.", "clip": "v1/clips/v1-1-11.mp4", "poster": "v1/posters/v1-1-11.jpg"}, {"id": "v1-1-12", "n": 22, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 138.56, "dur": 5.29, "kind": "The Hadza: grandmothers dig up roots for the whole family", "line": "Among the Hadza in Tanzania, grandmothers dig up roots for the whole family.", "clip": "v1/clips/v1-1-12.mp4", "poster": "v1/posters/v1-1-12.jpg"}, {"id": "v1-1-13", "n": 23, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 143.85, "dur": 5.8, "kind": "Nobody can raise a child alone", "line": "Maybe that's why people live together: nobody can raise a child alone.", "clip": "v1/clips/v1-1-13.mp4", "poster": "v1/posters/v1-1-13.jpg"}, {"id": "v1-1-14", "n": 24, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 149.65, "dur": 6.27, "kind": "The camp from above: the food around it is soon gone", "line": "But a group can't get too big. In most places the food around a camp is soon gone,", "clip": "v1/clips/v1-1-14.mp4", "poster": "v1/posters/v1-1-14.jpg"}, {"id": "v1-1-15", "n": 25, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 155.92, "dur": 1.9, "kind": "Everybody walks on", "line": "and then everybody has to walk on.", "clip": "v1/clips/v1-1-15.mp4", "poster": "v1/posters/v1-1-15.jpg"}, {"id": "v1-1-16", "n": 26, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 157.82, "dur": 7.5, "kind": "More than a hundred people come together", "line": "Sometimes, when there is plenty to eat, more than a hundred people come together. They make friends and marry,", "clip": "v1/clips/v1-1-16.mp4", "poster": "v1/posters/v1-1-16.jpg"}, {"id": "v1-1-17", "n": 27, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 165.32, "dur": 3.5, "kind": "Many small camps become one tribe", "line": "and that's how many small camps become one tribe.", "clip": "v1/clips/v1-1-17.mp4", "poster": "v1/posters/v1-1-17.jpg"}, {"id": "v1-1-18", "n": 28, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 168.82, "dur": 14.15, "kind": "The hand: one grain for every million people. Three grains", "line": "And how many people are there on the whole Earth? Nobody counted them, but maybe three million. Let's take one grain of wheat for every million people. That's three grains.", "clip": "v1/clips/v1-1-18.mp4", "poster": "v1/posters/v1-1-18.jpg"}, {"id": "v1-1-19", "n": 29, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 182.97, "dur": 3.58, "kind": "All of us in her hand", "line": "The girl can hold all of us in her hand.", "clip": "v1/clips/v1-1-19.mp4", "poster": "v1/posters/v1-1-19.jpg"}, {"id": "v1-1-20", "n": 30, "sec": "c1", "secTitle": "Chapter 1: The Baby", "start": 186.55, "dur": 8.62, "kind": "300,000 years of walking. What could make them stop?", "line": "For almost all of our time on Earth, everybody lives like this. What could make them stop walking?", "clip": "v1/clips/v1-1-20.mp4", "poster": "v1/posters/v1-1-20.jpg"}, {"id": "v1-2-1", "n": 31, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 195.17, "dur": 3.67, "kind": "Card 2 opens to the full picture", "line": "Chapter two, the seed.", "clip": "v1/clips/v1-2-1.mp4", "poster": "v1/posters/v1-2-1.jpg"}, {"id": "v1-2-2", "n": 32, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 198.84, "dur": 9.01, "kind": "The same lake, eleven thousand years later: round stone houses", "line": "The same lake, eleven thousand years later. By a stream stands a village of round stone houses, with maybe two hundred people.", "clip": "v1/clips/v1-2-2.mp4", "poster": "v1/posters/v1-2-2.jpg"}, {"id": "v1-2-3", "n": 33, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 207.85, "dur": 5.65, "kind": "Gazelles, fish and wild grain", "line": "Here they find enough to eat: gazelles, fish and wild grain.", "clip": "v1/clips/v1-2-3.mp4", "poster": "v1/posters/v1-2-3.jpg"}, {"id": "v1-2-4", "n": 34, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 213.5, "dur": 8.89, "kind": "The grinding stone that weighs two hundred pounds; nobody carries it around", "line": "They grind the grain on a flat stone that weighs two hundred pounds. You don't carry a thing like that around. These people want to stay.", "clip": "v1/clips/v1-2-4.mp4", "poster": "v1/posters/v1-2-4.jpg"}, {"id": "v1-2-5", "n": 35, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 222.39, "dur": 9.18, "kind": "Her hand on the wild wheat: the grains fall off", "line": "One of the wild grasses here is wheat. The girl runs her hand along it, and the grains fall off. That's how the plant spreads its seeds.", "clip": "v1/clips/v1-2-5.mp4", "poster": "v1/posters/v1-2-5.jpg"}, {"id": "v1-2-6", "n": 36, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 231.57, "dur": 4.99, "kind": "On a few plants the grains stay on", "line": "But on a few plants the grains stay on, and those are the ones people carry home.", "clip": "v1/clips/v1-2-6.mp4", "poster": "v1/posters/v1-2-6.jpg"}, {"id": "v1-2-7", "n": 37, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 236.56, "dur": 7.68, "kind": "They plant some of them, year after year", "line": "Later they plant some of them, year after year. After a very long time, almost all their wheat holds on tight.", "clip": "v1/clips/v1-2-7.mp4", "poster": "v1/posters/v1-2-7.jpg"}, {"id": "v1-2-8", "n": 38, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 244.24, "dur": 4.51, "kind": "The wheat can't spread its seeds any more. It needs us", "line": "It can't spread its seeds any more. Now it needs us.", "clip": "v1/clips/v1-2-8.mp4", "poster": "v1/posters/v1-2-8.jpg"}, {"id": "v1-2-9", "n": 39, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 248.75, "dur": 7.37, "kind": "Stones, weeds, water: more work", "line": "You would think life gets easier now. But people have to clear away stones for the wheat, pull out weeds and carry water.", "clip": "v1/clips/v1-2-9.mp4", "poster": "v1/posters/v1-2-9.jpg"}, {"id": "v1-2-10", "n": 40, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 256.12, "dur": 4.37, "kind": "Did we tame the wheat, or did the wheat tame us? (an idea from the book Sapiens)", "line": "Did we tame the wheat, or did the wheat tame us?", "clip": "v1/clips/v1-2-10.mp4", "poster": "v1/posters/v1-2-10.jpg"}, {"id": "v1-2-11", "n": 41, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 260.49, "dur": 9.91, "kind": "A mother who walks carries her child for four years", "line": "Then why doesn't everybody go back? Because of the babies. A mother who walks all day carries her child until it is about four. Two are too heavy.", "clip": "v1/clips/v1-2-11.mp4", "poster": "v1/posters/v1-2-11.jpg"}, {"id": "v1-2-12", "n": 42, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 270.4, "dur": 6.5, "kind": "A child every three or four years, or every two", "line": "So hunters and gatherers have a child about every three or four years. In a village it is about every two.", "clip": "v1/clips/v1-2-12.mp4", "poster": "v1/posters/v1-2-12.jpg"}, {"id": "v1-2-13", "n": 43, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 276.9, "dur": 7.45, "kind": "More children, more bread, bigger fields; no way back", "line": "More children need more bread, so people make bigger fields. Soon there are far too many people to live on wild plants.", "clip": "v1/clips/v1-2-13.mp4", "poster": "v1/posters/v1-2-13.jpg"}, {"id": "v1-2-14", "n": 44, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 284.35, "dur": 6.28, "kind": "From the hill above the village she can still see everybody", "line": "The girl climbs the hill above the village. Up here she can still see everybody, two hundred people.", "clip": "v1/clips/v1-2-14.mp4", "poster": "v1/posters/v1-2-14.jpg"}, {"id": "v1-2-15", "n": 45, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 290.63, "dur": 3.32, "kind": "The hand: four grains", "line": "And on the whole Earth? Four grains.", "clip": "v1/clips/v1-2-15.mp4", "poster": "v1/posters/v1-2-15.jpg"}, {"id": "v1-2-16", "n": 46, "sec": "c2", "secTitle": "Chapter 2: The Seed", "start": 293.95, "dur": 9.32, "kind": "The village grows, and nobody knows everybody any more", "line": "But the villages grow, and one day nobody knows everybody any more. How do you share your food with people you don't know?", "clip": "v1/clips/v1-2-16.mp4", "poster": "v1/posters/v1-2-16.jpg"}, {"id": "v1-3-1", "n": 47, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 303.27, "dur": 3.86, "kind": "Card 3 opens to the full picture", "line": "Chapter three, the list.", "clip": "v1/clips/v1-3-1.mp4", "poster": "v1/posters/v1-3-1.jpg"}, {"id": "v1-3-2", "n": 48, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 307.13, "dur": 4.56, "kind": "Uruk, five thousand years ago", "line": "Uruk, in the south of today's Iraq, five thousand years ago.", "clip": "v1/clips/v1-3-2.mp4", "poster": "v1/posters/v1-3-2.jpg"}, {"id": "v1-3-3", "n": 49, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 311.69, "dur": 7.43, "kind": "The canals: about forty thousand people, and almost all are strangers", "line": "Boats glide through canals. About forty thousand people live here. Almost everybody you meet is a stranger.", "clip": "v1/clips/v1-3-3.mp4", "poster": "v1/posters/v1-3-3.jpg"}, {"id": "v1-3-4", "n": 50, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 319.12, "dur": 4.87, "kind": "Her father makes bowls all day", "line": "The girl's father makes bowls all day. He has never planted anything.", "clip": "v1/clips/v1-3-4.mp4", "poster": "v1/posters/v1-3-4.jpg"}, {"id": "v1-3-5", "n": 51, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 323.99, "dur": 5.01, "kind": "The long line in front of the storehouse", "line": "So she takes a bowl and goes to the big storehouse to get some barley.", "clip": "v1/clips/v1-3-5.mp4", "poster": "v1/posters/v1-3-5.jpg"}, {"id": "v1-3-6", "n": 52, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 329.0, "dur": 8.22, "kind": "Who has already had some? How much is for her?", "line": "But who has already had some? And how much is for her? Nobody can remember that for so many people.", "clip": "v1/clips/v1-3-6.mp4", "poster": "v1/posters/v1-3-6.jpg"}, {"id": "v1-3-7", "n": 53, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 337.22, "dur": 5.26, "kind": "A shopping list of today", "line": "What do you do when you go shopping and it's too much to remember? You write a list.", "clip": "v1/clips/v1-3-7.mp4", "poster": "v1/posters/v1-3-7.jpg"}, {"id": "v1-3-8", "n": 54, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 342.48, "dur": 9.33, "kind": "Clay from the river: one sign for barley, others for how much", "line": "The man at the storehouse uses what lies by the river: clay. He presses signs into it, one for barley, others for how much.", "clip": "v1/clips/v1-3-8.mp4", "poster": "v1/posters/v1-3-8.jpg"}, {"id": "v1-3-9", "n": 55, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 351.81, "dur": 8.23, "kind": "It dries and won't forget, and the girl gets her barley", "line": "Then it dries, and it won't forget. That's how writing begins here: with lists. And the girl gets her barley.", "clip": "v1/clips/v1-3-9.mp4", "poster": "v1/posters/v1-3-9.jpg"}, {"id": "v1-3-10", "n": 56, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 360.04, "dur": 6.68, "kind": "One list is signed: Kushim", "line": "One of these old lists is signed: Kushim. It may be the oldest name of a person that we can still read.", "clip": "v1/clips/v1-3-10.mp4", "poster": "v1/posters/v1-3-10.jpg"}, {"id": "v1-3-11", "n": 57, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 366.72, "dur": 4.71, "kind": "Not a king, not a hero", "line": "And it isn't a king or a hero. It's somebody who looked after the barley,", "clip": "v1/clips/v1-3-11.mp4", "poster": "v1/posters/v1-3-11.jpg"}, {"id": "v1-3-12", "n": 58, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 371.43, "dur": 3.32, "kind": "Barley for eight hundred bathtubs", "line": "enough to fill eight hundred bathtubs.", "clip": "v1/clips/v1-3-12.mp4", "poster": "v1/posters/v1-3-12.jpg"}, {"id": "v1-3-13", "n": 59, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 374.75, "dur": 7.73, "kind": "More than a hundred jobs", "line": "Another list has more than a hundred jobs, with a leader of the city, a leader of the plow and even a leader of the lambs.", "clip": "v1/clips/v1-3-13.mp4", "poster": "v1/posters/v1-3-13.jpg"}, {"id": "v1-3-14", "n": 60, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 382.48, "dur": 9.73, "kind": "One bakes, one builds, one makes the bowls", "line": "One person bakes, one builds and one makes the bowls, and they all need each other. That's how forty thousand strangers can live together.", "clip": "v1/clips/v1-3-14.mp4", "poster": "v1/posters/v1-3-14.jpg"}, {"id": "v1-3-15", "n": 61, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 392.21, "dur": 4.16, "kind": "A few give the orders, many carry the baskets", "line": "But now a few give the orders, and many carry the baskets.", "clip": "v1/clips/v1-3-15.mp4", "poster": "v1/posters/v1-3-15.jpg"}, {"id": "v1-3-16", "n": 62, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 396.37, "dur": 6.44, "kind": "The girl climbs the temple stairs, as far as they let her", "line": "The temple stands higher than everything else. The girl climbs its stairs, as far as they let her.", "clip": "v1/clips/v1-3-16.mp4", "poster": "v1/posters/v1-3-16.jpg"}, {"id": "v1-3-17", "n": 63, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 402.81, "dur": 3.51, "kind": "People so small that she can't tell who is who", "line": "From here people are so small that she can't tell who is who.", "clip": "v1/clips/v1-3-17.mp4", "poster": "v1/posters/v1-3-17.jpg"}, {"id": "v1-3-18", "n": 64, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 406.32, "dur": 3.58, "kind": "The hand: a pinch of grain", "line": "And on the whole Earth? A pinch of grain.", "clip": "v1/clips/v1-3-18.mp4", "poster": "v1/posters/v1-3-18.jpg"}, {"id": "v1-3-19", "n": 65, "sec": "c3", "secTitle": "Chapter 3: The List", "start": 409.9, "dur": 11.13, "kind": "Dirty water in the streets. Where can it go?", "line": "But all forty thousand people down there drink, wash and go to the toilet. If it all stays in the streets, they get sick. Where can it go?", "clip": "v1/clips/v1-3-19.mp4", "poster": "v1/posters/v1-3-19.jpg"}, {"id": "v1-4-1", "n": 66, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 421.03, "dur": 3.9, "kind": "Card 4 opens to the full picture", "line": "Chapter four, the brick.", "clip": "v1/clips/v1-4-1.mp4", "poster": "v1/posters/v1-4-1.jpg"}, {"id": "v1-4-2", "n": 67, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 424.93, "dur": 12.87, "kind": "A bathroom, forty-five hundred years old", "line": "This is a bathroom, and it is forty-five hundred years old. The girl pours a jar of water over her hands. It runs over the brick floor and out through the wall, into a covered channel in the street.", "clip": "v1/clips/v1-4-2.mp4", "poster": "v1/posters/v1-4-2.jpg"}, {"id": "v1-4-3", "n": 68, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 437.8, "dur": 3.95, "kind": "Her clay ox slips into the drain", "line": "Her little clay ox slips in, too, and it's gone.", "clip": "v1/clips/v1-4-3.mp4", "poster": "v1/posters/v1-4-3.jpg"}, {"id": "v1-4-4", "n": 69, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 441.75, "dur": 4.46, "kind": "A bathroom in almost every house", "line": "Almost every house here has a bathroom like this, and many have a toilet.", "clip": "v1/clips/v1-4-4.mp4", "poster": "v1/posters/v1-4-4.jpg"}, {"id": "v1-4-5", "n": 70, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 446.21, "dur": 5.0, "kind": "Mohenjo-daro, by the river Indus", "line": "This is Mohenjo-daro, by the river Indus, in today's Pakistan.", "clip": "v1/clips/v1-4-5.mp4", "poster": "v1/posters/v1-4-5.jpg"}, {"id": "v1-4-6", "n": 71, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 451.21, "dur": 8.64, "kind": "A house cut open: clean water comes up, dirty water runs away", "line": "There are around seven hundred wells. Clean water comes up close to the house, and dirty water runs away outside.", "clip": "v1/clips/v1-4-6.mp4", "poster": "v1/posters/v1-4-6.jpg"}, {"id": "v1-4-7", "n": 72, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 459.85, "dur": 11.24, "kind": "Harappa, more than 300 miles away: bricks of the same shape", "line": "And it isn't just one city. In Harappa, more than three hundred miles away, the bricks have the same shape, twice as long as they are wide.", "clip": "v1/clips/v1-4-7.mp4", "poster": "v1/posters/v1-4-7.jpg"}, {"id": "v1-4-8", "n": 73, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 471.09, "dur": 9.04, "kind": "Building blocks: if all the pieces fit, many people can build together", "line": "Why? You know that from building blocks: if all the pieces fit, many people can build together, even if they never meet.", "clip": "v1/clips/v1-4-8.mp4", "poster": "v1/posters/v1-4-8.jpg"}, {"id": "v1-4-9", "n": 74, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 480.13, "dur": 5.51, "kind": "More than a thousand towns and villages", "line": "They build more than a thousand towns and villages, many of them in today's India.", "clip": "v1/clips/v1-4-9.mp4", "poster": "v1/posters/v1-4-9.jpg"}, {"id": "v1-4-10", "n": 75, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 485.64, "dur": 9.63, "kind": "No palace, no grave of a king, and a writing that nobody can read", "line": "Nobody has found a palace here, or the grave of a king, and nobody can read their writing. So there is a lot we don't know.", "clip": "v1/clips/v1-4-10.mp4", "poster": "v1/posters/v1-4-10.jpg"}, {"id": "v1-4-11", "n": 76, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 495.27, "dur": 6.57, "kind": "Toys made of clay in the drains", "line": "But in the drains the diggers found something that everybody understands: toys made of clay.", "clip": "v1/clips/v1-4-11.mp4", "poster": "v1/posters/v1-4-11.jpg"}, {"id": "v1-4-12", "n": 77, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 501.84, "dur": 4.33, "kind": "Children took their toys into the bathroom", "line": "Even then, children took their toys into the bathroom.", "clip": "v1/clips/v1-4-12.mp4", "poster": "v1/posters/v1-4-12.jpg"}, {"id": "v1-4-13", "n": 78, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 506.17, "dur": 7.64, "kind": "The view from the high part of the city", "line": "The girl climbs up to the high part of the city. She sees straight streets and brick houses, all the way to the river.", "clip": "v1/clips/v1-4-13.mp4", "poster": "v1/posters/v1-4-13.jpg"}, {"id": "v1-4-14", "n": 79, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 513.81, "dur": 4.74, "kind": "The hand: still only a pinch", "line": "And on the whole Earth? Still only a pinch.", "clip": "v1/clips/v1-4-14.mp4", "poster": "v1/posters/v1-4-14.jpg"}, {"id": "v1-4-15", "n": 80, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 518.55, "dur": 10.59, "kind": "It rains less and less, and the people move away", "line": "But then it rains less and less, and the fields give less food. That's probably why the people move away, to smaller villages.", "clip": "v1/clips/v1-4-15.mp4", "poster": "v1/posters/v1-4-15.jpg"}, {"id": "v1-4-16", "n": 81, "sec": "c4", "secTitle": "Chapter 4: The Brick", "start": 529.14, "dur": 9.36, "kind": "Bricks can't feed a city", "line": "Bricks can keep a city clean, but they can't feed it. How do you get enough bread for a city that grows and grows?", "clip": "v1/clips/v1-4-16.mp4", "poster": "v1/posters/v1-4-16.jpg"}, {"id": "v1-5-1", "n": 82, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 538.5, "dur": 3.67, "kind": "Card 5 opens to the full picture", "line": "Chapter five, the bread.", "clip": "v1/clips/v1-5-1.mp4", "poster": "v1/posters/v1-5-1.jpg"}, {"id": "v1-5-2", "n": 83, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 542.17, "dur": 8.75, "kind": "India, five hundred years ago: a traffic jam of oxen", "line": "India, five hundred years ago. A traffic jam! The street is so full of oxen that the girl can't get through.", "clip": "v1/clips/v1-5-2.mp4", "poster": "v1/posters/v1-5-2.jpg"}, {"id": "v1-5-3", "n": 84, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 550.92, "dur": 10.71, "kind": "Vijayanagara, probably the biggest city in India", "line": "They carry food into Vijayanagara, probably the biggest city in India. More than two hundred and fifty thousand people live here, some say twice as many.", "clip": "v1/clips/v1-5-3.mp4", "poster": "v1/posters/v1-5-3.jpg"}, {"id": "v1-5-4", "n": 85, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 561.63, "dur": 5.65, "kind": "The market: oranges, limes, pearls, rubies, roses", "line": "The market has oranges and limes, pearls and rubies, and roses everywhere.", "clip": "v1/clips/v1-5-4.mp4", "poster": "v1/posters/v1-5-4.jpg"}, {"id": "v1-5-5", "n": 86, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 567.28, "dur": 4.64, "kind": "Roses as much as food", "line": "A visitor once wrote that people here need roses as much as food.", "clip": "v1/clips/v1-5-5.mp4", "poster": "v1/posters/v1-5-5.jpg"}, {"id": "v1-5-6", "n": 87, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 571.92, "dur": 6.3, "kind": "A visitor from Portugal climbs a hill, and the girl goes with him", "line": "Another visitor, from Portugal, climbs a hill to see the whole city, and the girl goes with him.", "clip": "v1/clips/v1-5-6.mp4", "poster": "v1/posters/v1-5-6.jpg"}, {"id": "v1-5-7", "n": 88, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 578.22, "dur": 6.1, "kind": "The city goes on behind the next hills", "line": "But it goes on behind the next hills. For the first time she can't see everybody.", "clip": "v1/clips/v1-5-7.mp4", "poster": "v1/posters/v1-5-7.jpg"}, {"id": "v1-5-8", "n": 89, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 584.32, "dur": 5.63, "kind": "The hand: a spoonful", "line": "And on the whole Earth? About five hundred grains, a spoonful.", "clip": "v1/clips/v1-5-8.mp4", "poster": "v1/posters/v1-5-8.jpg"}, {"id": "v1-5-9", "n": 90, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 589.95, "dur": 11.09, "kind": "If you carry grain a long way, you and your ox eat some of it", "line": "How do you feed so many? If you carry grain a long way, you eat some of it yourself, and so does your ox. The farther you walk, the less is left.", "clip": "v1/clips/v1-5-9.mp4", "poster": "v1/posters/v1-5-9.jpg"}, {"id": "v1-5-10", "n": 91, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 601.04, "dur": 7.16, "kind": "Fields and canals right inside the city walls", "line": "So it helps that there are fields right inside the city walls, with canals that bring them water.", "clip": "v1/clips/v1-5-10.mp4", "poster": "v1/posters/v1-5-10.jpg"}, {"id": "v1-5-11", "n": 92, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 608.2, "dur": 4.66, "kind": "All the grain is cut by hand", "line": "But all the grain is cut by hand, and that is slow.", "clip": "v1/clips/v1-5-11.mp4", "poster": "v1/posters/v1-5-11.jpg"}, {"id": "v1-5-12", "n": 93, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 612.86, "dur": 8.89, "kind": "A football field full of grain: not even half of it in one day", "line": "Think of a football field full of grain. With a sickle, a curved knife, you don't even cut half of it in a whole day.", "clip": "v1/clips/v1-5-12.mp4", "poster": "v1/posters/v1-5-12.jpg"}, {"id": "v1-5-13", "n": 94, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 621.75, "dur": 10.62, "kind": "Around 1800: nine out of ten people live in the country", "line": "So most people have to work in the fields. Even around 1800, about nine out of ten people on Earth still live in the country.", "clip": "v1/clips/v1-5-13.mp4", "poster": "v1/posters/v1-5-13.jpg"}, {"id": "v1-5-14", "n": 95, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 632.37, "dur": 6.92, "kind": "Virginia, 1831: a machine rattles through a field", "line": "Virginia, 1831. A machine rattles through a field of grain, pulled by horses.", "clip": "v1/clips/v1-5-14.mp4", "poster": "v1/posters/v1-5-14.jpg"}, {"id": "v1-5-15", "n": 96, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 639.29, "dur": 4.54, "kind": "As much as twelve people with sickles", "line": "In one afternoon it cuts as much as twelve people with sickles in a whole day.", "clip": "v1/clips/v1-5-15.mp4", "poster": "v1/posters/v1-5-15.jpg"}, {"id": "v1-5-16", "n": 97, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 643.83, "dur": 6.56, "kind": "Cyrus McCormick and Jo Anderson", "line": "Cyrus McCormick builds it, together with Jo Anderson, who was held as a slave by McCormick's family.", "clip": "v1/clips/v1-5-16.mp4", "poster": "v1/posters/v1-5-16.jpg"}, {"id": "v1-5-17", "n": 98, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 650.39, "dur": 5.77, "kind": "One name in the newspaper; the second one is written in by hand", "line": "Later McCormick gets rich, and for a long time only he gets the credit.", "clip": "v1/clips/v1-5-17.mp4", "poster": "v1/posters/v1-5-17.jpg"}, {"id": "v1-5-18", "n": 99, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 656.16, "dur": 5.38, "kind": "Many go to the city to look for work", "line": "Now fewer people are needed in the fields, and many go to the city to look for work.", "clip": "v1/clips/v1-5-18.mp4", "poster": "v1/posters/v1-5-18.jpg"}, {"id": "v1-5-19", "n": 100, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 661.54, "dur": 13.9, "kind": "New York, 1908: the girl carries a loaf of bread home", "line": "New York, 1908. The girl carries a loaf of bread home. Carts with apples and fish stand in the street, laundry hangs between the houses, and a train rattles by over her head.", "clip": "v1/clips/v1-5-19.mp4", "poster": "v1/posters/v1-5-19.jpg"}, {"id": "v1-5-20", "n": 101, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 675.44, "dur": 4.29, "kind": "The neighbors: Italy, Russia, Ireland, China", "line": "The neighbors come from Italy, Russia, Ireland and China.", "clip": "v1/clips/v1-5-20.mp4", "poster": "v1/posters/v1-5-20.jpg"}, {"id": "v1-5-21", "n": 102, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 679.73, "dur": 3.83, "kind": "The flour comes by train, from a thousand miles away", "line": "The flour comes by train, from a thousand miles away.", "clip": "v1/clips/v1-5-21.mp4", "poster": "v1/posters/v1-5-21.jpg"}, {"id": "v1-5-22", "n": 103, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 683.56, "dur": 6.53, "kind": "New York fills up in a hundred years", "line": "In a hundred years New York has grown from about a hundred thousand people to more than four million.", "clip": "v1/clips/v1-5-22.mp4", "poster": "v1/posters/v1-5-22.jpg"}, {"id": "v1-5-23", "n": 104, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 690.09, "dur": 3.45, "kind": "The elevator up the tallest building in the world", "line": "The girl takes the elevator up the tallest building in the world.", "clip": "v1/clips/v1-5-23.mp4", "poster": "v1/posters/v1-5-23.jpg"}, {"id": "v1-5-24", "n": 105, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 693.54, "dur": 2.94, "kind": "From here people look like bread crumbs", "line": "From here, people look like bread crumbs.", "clip": "v1/clips/v1-5-24.mp4", "poster": "v1/posters/v1-5-24.jpg"}, {"id": "v1-5-25", "n": 106, "sec": "c5", "secTitle": "Chapter 5: The Bread", "start": 696.48, "dur": 6.85, "kind": "The hand: a handful", "line": "And on the whole Earth? Seventeen hundred grains, a handful.", "clip": "v1/clips/v1-5-25.mp4", "poster": "v1/posters/v1-5-25.jpg"}, {"id": "v1-6-1", "n": 107, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 703.33, "dur": 6.02, "kind": "Today: wheat for seventy loaves of bread in nine seconds", "line": "Today one machine cuts enough wheat for seventy loaves of bread in nine seconds.", "clip": "v1/clips/v1-6-1.mp4", "poster": "v1/posters/v1-6-1.jpg"}, {"id": "v1-6-2", "n": 108, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 709.35, "dur": 5.33, "kind": "45 of 100 people live in a city, 36 in a town", "line": "And almost half of all people on Earth live in a city, and most of the others in a town.", "clip": "v1/clips/v1-6-2.mp4", "poster": "v1/posters/v1-6-2.jpg"}, {"id": "v1-6-3", "n": 109, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 714.68, "dur": 7.42, "kind": "New York, London, Mumbai, Tokyo at night", "line": "New York, London, Mumbai, Tokyo: millions and millions of people, side by side.", "clip": "v1/clips/v1-6-3.mp4", "poster": "v1/posters/v1-6-3.jpg"}, {"id": "v1-6-4", "n": 110, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 722.1, "dur": 9.05, "kind": "A baby, a seed, a list, a brick and a loaf of bread", "line": "So that's how we got here: with a baby, a seed, a list, a brick and a loaf of bread.", "clip": "v1/clips/v1-6-4.mp4", "poster": "v1/posters/v1-6-4.jpg"}, {"id": "v1-6-5", "n": 111, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 731.15, "dur": 6.89, "kind": "The hand: more than eight thousand grains; they don't fit any more", "line": "And on the whole Earth? More than eight thousand grains. They don't fit in the girl's hand any more.", "clip": "v1/clips/v1-6-5.mp4", "poster": "v1/posters/v1-6-5.jpg"}, {"id": "v1-6-6", "n": 112, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 738.04, "dur": 3.22, "kind": "You can bake a small loaf of bread from them", "line": "You can bake a small loaf of bread from them.", "clip": "v1/clips/v1-6-6.mp4", "poster": "v1/posters/v1-6-6.jpg"}, {"id": "v1-6-7", "n": 113, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 741.26, "dur": 4.28, "kind": "Mumbai: a mother cooks lunch for her son", "line": "In Mumbai a mother cooks lunch for her son, who is at work.", "clip": "v1/clips/v1-6-7.mp4", "poster": "v1/posters/v1-6-7.jpg"}, {"id": "v1-6-8", "n": 114, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 745.54, "dur": 2.99, "kind": "A man on a bicycle picks up the box", "line": "A man on a bicycle picks up the box,", "clip": "v1/clips/v1-6-8.mp4", "poster": "v1/posters/v1-6-8.jpg"}, {"id": "v1-6-9", "n": 115, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 748.53, "dur": 5.6, "kind": "On the train, from hand to hand", "line": "and it goes on the train, from hand to hand, right across the city.", "clip": "v1/clips/v1-6-9.mp4", "poster": "v1/posters/v1-6-9.jpg"}, {"id": "v1-6-10", "n": 116, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 754.13, "dur": 4.83, "kind": "By lunchtime it stands on the right desk", "line": "By lunchtime it stands on the right desk, and the food is still warm.", "clip": "v1/clips/v1-6-10.mp4", "poster": "v1/posters/v1-6-10.jpg"}, {"id": "v1-6-11", "n": 117, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 758.96, "dur": 6.56, "kind": "Her food came from people she knew; here, strangers bring it", "line": "The girl by the fire got her food from people she knew. Here strangers bring it.", "clip": "v1/clips/v1-6-11.mp4", "poster": "v1/posters/v1-6-11.jpg"}, {"id": "v1-6-12", "n": 118, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 765.52, "dur": 8.78, "kind": "One light for every baby born since this film began", "line": "And it goes on. Since this film began, more than three thousand babies have been born, all of them on Earth.", "clip": "v1/clips/v1-6-12.mp4", "poster": "v1/posters/v1-6-12.jpg"}, {"id": "v1-6-13", "n": 119, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 774.3, "dur": 5.72, "kind": "Maybe, some day, on Mars", "line": "But maybe, some day, people will live on Mars. Then it starts small again.", "clip": "v1/clips/v1-6-13.mp4", "poster": "v1/posters/v1-6-13.jpg"}, {"id": "v1-6-14", "n": 120, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 780.02, "dur": 11.6, "kind": "An evening on Mars: she can see everybody. Fourteen", "line": "A cold evening on Mars, some day. A girl sits by a lamp. She doesn't have to climb anywhere. She can see everybody. Fourteen.", "clip": "v1/clips/v1-6-14.mp4", "poster": "v1/posters/v1-6-14.jpg"}, {"id": "v1-6-15", "n": 121, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 791.62, "dur": 9.01, "kind": "A small cry behind the door. Fifteen", "line": "Then, behind a door, she hears it, very small: a cry. Fifteen.", "clip": "v1/clips/v1-6-15.mp4", "poster": "v1/posters/v1-6-15.jpg"}, {"id": "v1-6-16", "n": 122, "sec": "c6", "secTitle": "The end: today, and what comes next", "start": 800.63, "dur": 17.54, "kind": "The closing card. Twice a week, follow, subscribe", "line": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more.", "clip": "v1/clips/v1-6-16.mp4", "poster": "v1/posters/v1-6-16.jpg"}], "collection": "notes-v1", "prev": ""};
+const prevBy = {};       // this version's shot id -> earlier notes that point at it
+const $ = (s, el = document) => el.querySelector(s);
+const tc = t => { const m = Math.floor(t / 60), s = t - m * 60; return m + ":" + s.toFixed(1).padStart(4, "0"); };
+const docs = {};          // shot id -> stored doc body
+const rowsById = {};
+let db = null, canWrite = true, filter = "all", dictating = false;
+function pauseAll() { document.querySelectorAll("video").forEach(v => v.pause()); }
+
+document.title = "Story of Everything, Episode 12: " + DATA.title + " review";
+$("#h1").innerHTML = "";
+$("#h1").append(DATA.title + " ", Object.assign(document.createElement("em"), { textContent: "clip review" }));
+const meta = $("#meta");
+meta.append(`${DATA.shots.length} shots · ${tc(DATA.total)} · type a note beside any clip; it saves by itself`);
+[["drive", "Full video, cut v1"], ["driveOld", "Full video, original (v1)"]].forEach(([k, label]) => { if (!DATA[k]) return; const a = document.createElement("a"); a.href = DATA[k]; a.target = "_blank"; a.rel = "noopener"; a.textContent = label; meta.append(a); });
+
+function status(msg, bad) { const s = $("#status"); s.textContent = msg; s.classList.toggle("bad", !!bad); }
+
+let lastSec = null;
+const list = $("#list");
+DATA.shots.forEach((s, i) => {
+  if (s.sec !== lastSec) {
+    lastSec = s.sec;
+    const h = document.createElement("h2"); h.className = "sec";
+    h.append(s.secTitle);
+    list.append(h);
+  }
+  const row = document.createElement("article"); row.className = "shot"; row.id = s.id;
+  row.innerHTML = `
+    <div class="clip">
+      <video controls preload="none" playsinline poster="${s.poster}" src="${s.clip}"></video>
+      <div class="seg ver" role="group" aria-label="Clip version" hidden><button type="button" class="v-new" aria-pressed="true">Revised</button><button type="button" class="v-old" aria-pressed="false">Original</button></div>
+      <p class="fresh" hidden>New shot: cut v1 had nothing here.</p>
+      <div class="tag"><span class="id"></span><span class="tc"></span><span class="kind"></span></div>
+      <p class="line"></p>
+    </div>
+    <div class="note">
+      <textarea id="note-${s.id}" placeholder="What should change in this shot? Script, image, marks, motion, sound, timing…"></textarea>
+      <div class="foot"><span class="saved"></span><span class="state"></span><button type="button" class="mic" hidden>Dictate</button></div>
+      <p class="partial" hidden></p>
+      <ul class="files"></ul>
+      <div class="acts">
+        <button type="button" class="att" hidden>Attach files</button>
+        <input type="file" class="pick" multiple hidden>
+        <button type="button" class="send">Send to Claude</button>
+        <span class="sent"></span>
+      </div>
+      <p class="reply" hidden></p>
+      <details class="hist" hidden><summary></summary><div class="hlist"></div></details>
+    </div>`;
+  $(".id", row).textContent = "Shot " + s.n + " · " + s.id;
+  $(".tc", row).textContent = tc(s.start) + " – " + tc(s.start + s.dur);
+  showVersion(s, row, true);
+  const ta = $("textarea", row);
+  let timer = null;
+  ta.addEventListener("focus", pauseAll);
+  ta.addEventListener("input", () => { $(".saved", row).textContent = "typing…"; clearTimeout(timer); timer = setTimeout(() => save(s, row), 1200); });
+  ta.addEventListener("blur", () => { if (timer) { clearTimeout(timer); timer = null; save(s, row); } });
+  $(".att", row).addEventListener("click", () => $(".pick", row).click());
+  $(".pick", row).addEventListener("change", e => { attach(s, row, [...e.target.files]); e.target.value = ""; });
+  $(".send", row).addEventListener("click", () => { clearTimeout(timer); timer = null; send(s, row); });
+  $(".v-new", row).addEventListener("click", () => showVersion(s, row, true, true));
+  $(".v-old", row).addEventListener("click", () => showVersion(s, row, false, true));
+  const v = $("video", row);
+  v.addEventListener("play", () => { document.querySelectorAll("video").forEach(o => { if (o !== v) o.pause(); }); document.querySelectorAll(".shot.playing").forEach(r => r.classList.remove("playing")); row.classList.add("playing"); });
+  v.addEventListener("ended", () => {
+    row.classList.remove("playing");
+    if (row.dataset.version === "old") return;   // comparing: stay on this shot
+    // Reason: never move on while a note is being typed or dictated.
+    if (!$("#auto").checked || (document.activeElement && document.activeElement.tagName === "TEXTAREA") || dictating) return;
+    let j = i + 1; while (j < DATA.shots.length && rowsById[DATA.shots[j].id].hidden) j++;
+    if (j >= DATA.shots.length) return;
+    const next = rowsById[DATA.shots[j].id];
+    next.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" });
+    $("video", next).play().catch(() => {});
+  });
+  rowsById[s.id] = row;
+  list.append(row);
+});
+
+
+const pending = {}, inflight = {};
+async function save(s, row) {
+  if (!db || !canWrite) { $(".saved", row).textContent = db ? "read-only" : "not saved: notes store unavailable"; return; }
+  const body = { shot: s.id, n: s.n, tc: tc(s.start), text: $("textarea", row).value };
+  const old = docs[s.id];
+  if (old && old.text === body.text) { $(".saved", row).textContent = old.updatedAt ? "saved" : ""; return; }
+  if (inflight[s.id]) { pending[s.id] = true; return; }
+  inflight[s.id] = true;
+  body.updatedAt = new Date().toISOString();
+  body.status = (body.text.trim() || (old && old.files && old.files.length)) ? (old && old.status === "done" && old.text === body.text ? "done" : "open") : "empty";
+  $(".saved", row).textContent = "saving…";
+  try {
+    const ref = db.collection(DATA.collection || "notes").doc(s.id);
+    if (old) await ref.update(body); else await ref.set(body);
+    docs[s.id] = { ...(old || {}), ...body };
+    $(".saved", row).textContent = "saved " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+    paint(s.id);
+  } catch (e) {
+    if (e && e.code === "invalid_argument" && !old) { canWrite = false; status("You can read these notes but not write them.", true); }
+    $(".saved", row).textContent = "not saved (" + (e && e.code || "error") + ")";
+  } finally {
+    inflight[s.id] = false;
+    if (pending[s.id]) { pending[s.id] = false; save(s, row); }
+  }
+}
+
+// Write some fields of a shot's note (attachments, the sent mark) without touching the rest.
+async function patch(s, fields) {
+  const old = docs[s.id];
+  const ref = db.collection(DATA.collection || "notes").doc(s.id);
+  const body = { ...fields, updatedAt: new Date().toISOString() };
+  if (old) await ref.update(body); else await ref.set({ shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open", ...body });
+  docs[s.id] = { ...(old || {}), ...(old ? {} : { shot: s.id, n: s.n, tc: tc(s.start), text: "", status: "open" }), ...body };
+  paint(s.id);
+}
+
+// ---- Attachments: reference images, videos or other files, stored with the artifact, listed on the note ----
+let assets = null;
+async function attach(s, row, files) {
+  if (!assets || !db || !canWrite || !files.length) return;
+  const sent = $(".sent", row);
+  const list = [...((docs[s.id] && docs[s.id].files) || [])];
+  for (const f of files) {
+    sent.textContent = "uploading " + f.name + "…";
+    try {
+      const a = await assets.upload(f);
+      list.push({ id: a.id, name: f.name, type: a.contentType || f.type || "", size: a.sizeBytes || f.size });
+    } catch (e) {
+      sent.textContent = f.name + ": not uploaded (" + ((e && e.message) || (e && e.code) || "error") + ")";
+      continue;
+    }
+    try { await patch(s, { files: list }); sent.textContent = "attached " + f.name; }
+    catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; }
+  }
+}
+async function detach(s, fileId) {
+  const list = ((docs[s.id] && docs[s.id].files) || []).filter(f => f.id !== fileId);
+  try { await patch(s, { files: list }); } catch {}
+}
+function paintFiles(id) {
+  const row = rowsById[id], ul = $(".files", row), fs = (docs[id] && docs[id].files) || [];
+  ul.innerHTML = "";
+  fs.forEach(f => {
+    const li = document.createElement("li"), url = "/_blob/" + encodeURIComponent(f.id);
+    if (/^image\//.test(f.type)) li.append(Object.assign(document.createElement("img"), { src: url, alt: "" }));
+    else if (/^video\//.test(f.type)) li.append(Object.assign(document.createElement("video"), { src: url, muted: true, preload: "metadata" }));
+    const a = Object.assign(document.createElement("a"), { href: url, target: "_blank", rel: "noopener", textContent: f.name || f.id });
+    const x = Object.assign(document.createElement("button"), { type: "button", className: "x", textContent: "Remove" });
+    x.setAttribute("aria-label", "Remove " + (f.name || "file"));
+    x.addEventListener("click", () => detach(DATA.shots.find(s => s.id === id), f.id));
+    li.append(a, x); ul.append(li);
+  });
+}
+
+// ---- Send to Claude: saves the note, marks it sent, and pings the Claude session through the comment channel ----
+let comments = null;
+async function send(s, row) {
+  const sent = $(".sent", row), btn = $(".send", row);
+  const text = $("textarea", row).value.trim(), fs = (docs[s.id] && docs[s.id].files) || [];
+  if (!text && !fs.length) { sent.textContent = "write a note or attach a file first"; return; }
+  if (!db || !canWrite) { sent.textContent = "not sent: notes store unavailable"; return; }
+  btn.disabled = true; sent.textContent = "sending…";
+  try {
+    await save(s, row);
+    await patch(s, { sentAt: new Date().toISOString(), status: "open" });
+  } catch (e) { sent.textContent = "not saved (" + (e && e.code || "error") + ")"; btn.disabled = false; return; }
+  let pinged = false;
+  try {
+    if (comments && (await comments.canSendToClaude()) === "available") {
+      const msg = "Review note for shot " + s.n + " (" + s.id + ", " + tc(s.start) + "), saved in " + (DATA.collection || "notes") + "/" + s.id +
+        (fs.length ? " with " + fs.length + " attachment" + (fs.length > 1 ? "s" : "") : "") + ":\n" + text.slice(0, 3000);
+      await comments.sendToClaude({ anchor: await comments.anchorFor(row), text: msg });
+      pinged = true;
+    }
+  } catch {}
+  sent.textContent = pinged ? "sent: Claude is starting on it" : "saved as sent; Claude will pick it up at the next check";
+  btn.disabled = false;
+}
+
+// The two versions of a shot, newest first, or null when it has only one. The newest is a clip Claude made after a note on
+// this cut (an asset id in `preview`), else this cut's own clip; the one before it is this cut's clip, else the earlier cut's (`s.old`).
+function pair(s) {
+  const p = (docs[s.id] || {}).preview;
+  return p ? [{ clip: "/_blob/" + encodeURIComponent(p) }, s] : s.old ? [s, s.old] : null;
+}
+// Revised and Original play in the same player; the description and the script line are those of the version on screen.
+function showVersion(s, row, revised, play) {
+  const two = pair(s), c = two ? two[revised ? 0 : 1] : s, words = c.line ? c : s, v = $("video", row);
+  if (v.getAttribute("src") !== c.clip) { if (c.poster) v.poster = c.poster; else v.removeAttribute("poster"); v.preload = c.poster ? "none" : "metadata"; v.src = c.clip; }
+  $(".kind", row).textContent = words.kind; $(".line", row).textContent = words.line;
+  $(".ver", row).hidden = !two; $(".fresh", row).hidden = !s.fresh || !!two;
+  $(".v-new", row).setAttribute("aria-pressed", String(!!revised)); $(".v-old", row).setAttribute("aria-pressed", String(!revised));
+  row.dataset.version = two && !revised ? "old" : "";
+  if (play) v.play().catch(() => {});
+}
+
+function paint(id) {
+  const row = rowsById[id], d = docs[id];
+  if (!row) return;
+  const ta = $("textarea", row);
+  if (d && document.activeElement !== ta && !inflight[id]) {
+    ta.value = d.text || "";
+  }
+  const st = $(".state", row);
+  st.textContent = ""; st.className = "state";
+  if (d && hasNote(id) && (d.status === "open" || d.status === "done" || d.status === "working")) {
+    st.textContent = d.status === "done" ? "done" : d.status === "working" ? "Claude working" : d.sentAt ? "sent" : "open";
+    st.className = "state pill " + d.status;
+  }
+  paintFiles(id);
+  const rep = $(".reply", row);
+  if (d && d.reply) { rep.hidden = false; rep.innerHTML = ""; rep.append(Object.assign(document.createElement("b"), { textContent: "Claude: " }), d.reply); } else rep.hidden = true;
+  // a shot changed after a note on this cut (an asset id in `preview`) gets the new clip as Revised, without republishing the page
+  const preview = (d && d.preview) || "";
+  if ((row.dataset.preview || "") !== preview) { row.dataset.preview = preview; showVersion(DATA.shots.find(s => s.id === id), row, true); }
+  applyFilter();
+}
+
+function hasNote(id) { const d = docs[id]; return d && ((d.text || "").trim() || (d.files && d.files.length)); }
+function applyFilter() {
+  let noted = 0, open = 0, changed = 0;
+  DATA.shots.forEach(s => {
+    const n = hasNote(s.id), o = n && docs[s.id].status !== "done";
+    const c = !!(s.fresh || pair(s));
+    if (n) noted++; if (o) open++; if (c) changed++;
+    rowsById[s.id].hidden = filter === "changed" ? !c : filter === "noted" ? !n : filter === "open" ? !o : false;
+  });
+  document.querySelectorAll("h2.sec").forEach(h => {
+    let el = h.nextElementSibling, any = false;
+    while (el && el.tagName !== "H2") { if (!el.hidden) any = true; el = el.nextElementSibling; }
+    h.hidden = !any;
+  });
+  $("#f-changed").textContent = "Changed shots (" + changed + ")";
+  $("#count").innerHTML = "";
+  $("#count").append("Notes: ", Object.assign(document.createElement("b"), { textContent: open + " open" }), " · " + (noted - open) + " done");
+}
+["all", "changed", "noted", "open"].forEach(f => $("#f-" + f).addEventListener("click", () => {
+  filter = f; ["all", "changed", "noted", "open"].forEach(g => $("#f-" + g).setAttribute("aria-pressed", g === f ? "true" : "false")); applyFilter();
+}));
+applyFilter();
+
+// ---- Dictate button on every box: Claude's own speech-to-text, a fallback for outside dictation tools ----
+(async () => {
+  let dict = null;
+  try { dict = window.claude ? await window.claude.use("dictation") : null; } catch { dict = null; }
+  if (!dict) return;
+  let target = null;   // the row being dictated into
+  document.querySelectorAll(".mic").forEach(b => b.hidden = false);
+  dict.onPartial(({ text }) => { if (!target) return; const p = $(".partial", target); p.hidden = !text; p.textContent = text; });
+  dict.onFinal(({ text }) => {
+    if (!text || !target) return;
+    const ta = $("textarea", target), sep = ta.value && !/\s$/.test(ta.value) ? " " : "";
+    ta.value = ta.value + sep + text.trim();
+    ta.dispatchEvent(new Event("input"));
+    $(".partial", target).hidden = true;
+  });
+  dict.onState(({ state, reason }) => {
+    dictating = state !== "idle";
+    document.querySelectorAll(".mic").forEach(b => { const on = dictating && target && b.closest(".shot") === target; b.textContent = on ? "Stop" : "Dictate"; b.classList.toggle("rec", on); });
+    if (state === "idle") {
+      if (target) { $(".partial", target).hidden = true; $("textarea", target).dispatchEvent(new Event("blur")); }
+      target = null;
+      if (reason === "not_granted" || reason === "unavailable") document.querySelectorAll(".mic").forEach(b => b.hidden = true);
+    }
+  });
+  document.querySelectorAll(".mic").forEach(b => b.addEventListener("click", () => {
+    if (dictating) { dict.stop().catch(() => {}); return; }
+    pauseAll(); target = b.closest(".shot");
+    dict.start().catch(() => {});
+  }));
+})();
+
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) { status("Notes store unavailable here: open this page on claude.ai, signed in, to save notes.", true); return; }
+  const loading = setTimeout(() => status("Notes store not answering yet; notes typed now may not save.", true), 10000);
+  db.collection(DATA.collection || "notes").onSnapshot(snap => {
+    if (!snap.metadata.fromCache) { clearTimeout(loading); status("Notes save automatically"); }
+    snap.docChanges().forEach(ch => {
+      if (ch.type === "removed") delete docs[ch.doc.id]; else docs[ch.doc.id] = ch.doc.data();
+      paint(ch.doc.id);
+    });
+  }, e => { clearTimeout(loading); status("Notes store stopped (" + e.code + "). Reload the page.", true); });
+  // Earlier round's notes sit under the shot they now belong to, folded: a note's `next` lists this version's shot ids.
+  const paintPrev = notes => {
+    Object.keys(prevBy).forEach(k => delete prevBy[k]);
+    notes.filter(d => (d.text || "").trim()).forEach(d => {
+      (Array.isArray(d.next) && d.next.length ? d.next : [d.shot]).forEach(id => { if (rowsById[id]) (prevBy[id] = prevBy[id] || []).push(d); });
+    });
+    DATA.shots.forEach(s => {
+      const box = $(".hist", rowsById[s.id]), ps = prevBy[s.id] || [];
+      box.hidden = ps.length === 0;
+      if (!ps.length) return;
+      const done = ps.filter(d => d.status === "done").length;
+      $("summary", box).textContent = "Last round: " + ps.length + (ps.length === 1 ? " note" : " notes") + " · " + (done === ps.length ? "all changed" : (ps.length - done) + " still open");
+      const hl = $(".hlist", box); hl.innerHTML = "";
+      ps.sort((x, y) => (x.n || 0) - (y.n || 0)).forEach(d => {
+        const w = document.createElement("div"); w.className = "h";
+        const q = document.createElement("p"); q.className = "q";
+        q.append(Object.assign(document.createElement("b"), { textContent: "You said" + (d.n ? " (old shot " + d.n + ")" : "") + ": " }), d.text);
+        const r = document.createElement("p"); r.className = "reply";
+        r.append(Object.assign(document.createElement("b"), { textContent: "What changed: " }), d.reply || "Not changed yet.");
+        w.append(q, r); hl.append(w);
+      });
+    });
+  };
+  if (DATA.prevNotes) paintPrev(DATA.prevNotes);
+  else if (DATA.prev) db.collection(DATA.prev).onSnapshot(snap => paintPrev(snap.docs.map(d => d.data())), () => {});
+  try {
+    const user = window.claude ? await window.claude.use("user") : null;
+    const w = user && user.can ? await user.can("data.write") : null;
+    if (w === false) { canWrite = false; document.querySelectorAll("textarea, .acts button").forEach(t => t.disabled = true); status("You can read these notes but not write them."); }
+  } catch {}
+  try { assets = window.claude ? await window.claude.use("assets") : null; } catch { assets = null; }
+  if (assets && canWrite) document.querySelectorAll(".att").forEach(b => b.hidden = false);
+  try { comments = window.claude ? await window.claude.use("comments") : null; } catch { comments = null; }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,244 @@
+[
+{
+"name": "t-camp-empty",
+"refs": [
+"../../art/raw/camp.png"
+],
+"w": 1344,
+"h": 752,
+"seed": 5,
+"prompt": "Remove all people and the campfire from this picture. Keep everything else exactly as it is, in the same place and the same flat paper-cutout style: the lake, the pink sky, the orange sun, the hills, the huts of branches, the reeds, the stones. Where the people and the fire were there is only empty flat sandy ground."
+},
+{
+"name": "t-uruk-empty",
+"refs": [
+"../../art/raw/uruk.png"
+],
+"w": 1344,
+"h": 752,
+"seed": 5,
+"prompt": "Remove the girl and the seated man with the clay tablet from this picture. The mud-brick steps are empty. Keep everything else exactly as it is, in the same place and the same flat illustration style: the city, the canals, the boats, the palms, the river, the sky, the small people far below."
+},
+{
+"name": "t-camp-b",
+"refs": [
+"../../art/raw/camp.png"
+],
+"w": 1344,
+"h": 752,
+"seed": 5,
+"prompt": "The same picture one second later. Everything stays exactly in the same place and in the same style. Only this changes: the standing man has lowered his arm and puts his hand on his hip, the man with the fish looks down at the fire, the old grandmother looks up at the standing man, the two small boys look at each other and laugh."
+},
+{
+"name": "t-lake",
+"refs": [
+"../../art/raw/camp.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 5,
+"prompt": "A wide calm landscape in exactly the same flat paper-cutout illustration style and the same muted colours as the reference picture. A very wide, calm lake at dusk, 23,000 years ago, seen from the shore. Soft layered hills far away, a cream and peach evening sky with a few pale paper clouds. Very small and far away on the opposite shore at the left stand six tiny round huts of branches. In front a dark strip of reeds and bulrushes along the lower edge. Nobody is to be seen, no fire, no text."
+},
+{
+"name": "t-night",
+"refs": [
+"../../art/raw/baby.png"
+],
+"w": 1344,
+"h": 752,
+"seed": 5,
+"prompt": "The same place at night, without any people. Remove all people, the fur and the small campfire. It is a clear night: deep dark blue sky with small stars, dark blue lake and hills, the big round hut of branches in the middle stands in dim blue light, and warm orange light shines out of its low entrance onto the ground. Same flat paper-cutout illustration style, same composition, same huts and reeds."
+},
+{
+"name": "t-g-bowl",
+"refs": [
+"../../art/raw/girl.png",
+"../../art/raw/uruk.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 5,
+"prompt": "One single full-body figure in exactly the same flat paper-cutout illustration style as the reference pictures: the girl from image 1, the same round face, warm light-brown skin, dark-brown eyes, straight black shoulder-long hair and the narrow plain red band over her hair. She wears the long cream-white woollen robe with a fringe along its lower edge and sandals from image 2. She stands in side view facing right and holds one simple empty clay bowl with both hands in front of her, a little hopeful. Whole figure from head to feet, centred, on a plain flat bright green background. No ground, no shadow, no text."
+},
+{
+"name": "t-w-man",
+"refs": [
+"../../art/raw/camp.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 5,
+"prompt": "One single full-body figure in exactly the same flat paper-cutout illustration style as the reference picture: a man of the Stone Age, light-brown skin, black hair down to his neck, short black beard, a long simple tunic of brown animal hide down to below his knees with a belt, a big bundle of rolled hides and a net bag on his back, soft hide shoes. He stands upright in exact side view facing right, both feet together flat on the ground, one arm holds the strap of the bundle on his shoulder. Natural adult proportions. Whole figure from head to feet, centred, on a plain flat bright green background. No ground, no shadow, no text."
+},
+{
+"name": "t-hand",
+"refs": [
+"../../art/raw/girl.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 5,
+"prompt": "A single large open hand of a nine-year-old child in exactly the same flat paper-cutout illustration style as the reference picture: warm light-brown skin, palm up, slightly cupped, the four fingers together pointing to the right, the thumb at the upper side, seen from above at a slant. The arm comes in from the left edge of the picture, with the cream-coloured sleeve of a simple tunic. The palm is empty. Correct natural anatomy: exactly four fingers and one thumb. Plain even flat cream background, nothing else, no text."
+},
+{
+"name": "e-camp",
+"refs": [
+"../../art/raw/camp.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 5,
+"prompt": "Edit this picture. Remove all people and the campfire. Where they were there is only empty flat sandy ground. Keep everything else exactly as it is, in the same place, with the same shapes, colours and the same flat paper-cutout style. "
+},
+{
+"name": "h-camp",
+"refs": [
+"../../art/raw/camp.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 5,
+"prompt": "Redraw exactly this picture, larger and sharper: the same composition, the same people in the same poses, the same shapes and colours, the same flat paper-cutout style with clean scissor-cut edges. Change nothing. No text."
+},
+{
+"name": "e-uruk",
+"refs": [
+"../../art/raw/uruk.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 5,
+"prompt": "Edit this picture. Remove the girl, the seated man with the clay tablet and the mud-brick block he sits on. The steps are empty. Keep everything else exactly as it is, in the same place, with the same shapes, colours and the same flat paper-cutout style. "
+},
+{
+"name": "e-vijaya-view",
+"refs": [
+"../../art/raw/vijaya-view.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 5,
+"prompt": "Edit this picture. Remove the girl and the sitting man in the foreground. The big round boulder is empty. Keep everything else exactly as it is, in the same place, with the same shapes, colours and the same flat paper-cutout style. "
+},
+{
+"name": "h-vijaya-market",
+"refs": [
+"../../art/raw/vijaya-market.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 5,
+"prompt": "Redraw exactly this picture, larger and sharper: the same composition, the same people in the same poses, the same shapes and colours, the same flat paper-cutout style with clean scissor-cut edges. Change nothing. No text."
+},
+{
+"name": "p-night",
+"refs": [
+"../../art/raw/baby.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 5,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture: every shape is one flat muted colour with a very faint paper grain and clean scissor-cut edges, soft muted colours, no outlines, no ink lines, no text, no letters. The scene fills the whole wide picture to all four edges. The same camp of round branch huts by the lake at night, without any people. Deep dark blue sky with small stars, dark blue lake and hills, one big round hut of branches at the right of the middle in dim blue light with a low open entrance, smaller huts farther away at the left, sandy ground in dark blue-brown in front with free space at the left. No people, no fire."
+},
+{
+"name": "p-congo",
+"refs": [
+"../../art/raw/village.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 5,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture: every shape is one flat muted colour with a very faint paper grain and clean scissor-cut edges, soft muted colours, no outlines, no ink lines, no text, no letters. The scene fills the whole wide picture to all four edges. A clearing deep in the green rain forest of Congo today: tall trees with broad leaves, hanging vines, soft light between layers of green leaves, a low dome-shaped hut covered with big leaves at the far left, a flat clearing of brown earth in front. Nobody is to be seen."
+},
+{
+"name": "p-canal",
+"refs": [
+"../../art/raw/uruk.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 5,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture: every shape is one flat muted colour with a very faint paper grain and clean scissor-cut edges, soft muted colours, no outlines, no ink lines, no text, no letters. The scene fills the whole wide picture to all four edges. A canal in the city of Uruk 5,000 years ago, seen from the side: calm blue-green water across the whole lower third of the picture, on its far bank a close row of square houses of beige mud brick with flat roofs, small doors, reed mats and a few date palms, behind them higher houses and far away a white temple on a high terrace. Clear pale morning sky. No boats, no people."
+},
+{
+"name": "f-man-w1",
+"refs": [
+"../../art/raw/camp.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 5,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture: every shape is one flat muted colour with a very faint paper grain and clean scissor-cut edges, soft muted colours, no outlines, no ink lines, no text, no letters. One single full-body figure, whole from the top of the head to the soles, centred, with empty space on all sides, on a plain even bright green background. No ground, no shadow, nothing else in the picture. Natural human proportions. A man of the Stone Age with light-brown skin, black hair down to his neck and a short black beard, in a long simple tunic of brown animal hide down to below his knees with a belt, bare shins, soft hide shoes. exact side view facing right, standing upright, feet close together flat on the ground, a big bundle of rolled hides on his back, one hand holds its strap."
+},
+{
+"name": "f-girl-w3",
+"refs": [
+"../../art/raw/girl.png",
+"../../art/raw/uruk.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 5,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture: every shape is one flat muted colour with a very faint paper grain and clean scissor-cut edges, soft muted colours, no outlines, no ink lines, no text, no letters. One single full-body figure, whole from the top of the head to the soles, centred, with empty space on all sides, on a plain even bright green background. No ground, no shadow, nothing else in the picture. Natural human proportions. the girl from image 1 (the same round friendly face, warm light-brown skin, dark-brown eyes, straight black shoulder-long hair and the same narrow plain red band over her hair), about nine years old,  in a long cream-white woollen robe down to her ankles with a fringe along its lower edge, and sandals. exact side view facing right, standing upright, feet close together flat on the ground, arms relaxed at her sides."
+},
+{
+"name": "f-grind",
+"refs": [
+"../../art/raw/village.png"
+],
+"w": 1216,
+"h": 1024,
+"seed": 5,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture: every shape is one flat muted colour with a very faint paper grain and clean scissor-cut edges, soft muted colours, no outlines, no ink lines, no text, no letters. One single full-body figure, whole from the top of the head to the soles, centred, with empty space on all sides, on a plain even bright green background. No ground, no shadow, nothing else in the picture. Natural human proportions. A woman 12,000 years ago with light-brown skin and black hair tied at the back, in a long dress of brown animal hide, kneels in side view facing right in front of a big flat heavy grey grinding stone and pushes a small round stone over it with both hands, her arms stretched forward. A little golden grain lies on the stone."
+},
+{
+"name": "f-potter",
+"refs": [
+"../../art/raw/uruk.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 5,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture: every shape is one flat muted colour with a very faint paper grain and clean scissor-cut edges, soft muted colours, no outlines, no ink lines, no text, no letters. One single full-body figure, whole from the top of the head to the soles, centred, with empty space on all sides, on a plain even bright green background. No ground, no shadow, nothing else in the picture. Natural human proportions. A man of ancient Mesopotamia with brown skin, short black hair and a short black beard, in a long skirt of sheepskin and a plain woollen shirt, sits on a low stool in side view facing right and presses wet clay with both fists into a clay mold on a low wooden block in front of him."
+},
+{
+"name": "f-oxcart",
+"refs": [
+"../../art/raw/mohenjo-street.png"
+],
+"w": 1344,
+"h": 832,
+"seed": 5,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture: every shape is one flat muted colour with a very faint paper grain and clean scissor-cut edges, soft muted colours, no outlines, no ink lines, no text, no letters. One single full-body figure, whole from the top of the head to the soles, centred, with empty space on all sides, on a plain even bright green background. No ground, no shadow, nothing else in the picture. Natural human proportions. A wooden cart with two solid round wheels, loaded high with rolled mats, sacks and baskets, pulled by two cream-white oxen with humps, in exact side view facing right; a man with brown skin and a white cotton cloth walks beside them. Correct anatomy."
+},
+{
+"name": "f-dabba",
+"refs": [
+"../../art/raw/ref-people.png"
+],
+"w": 1216,
+"h": 1024,
+"seed": 5,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture: every shape is one flat muted colour with a very faint paper grain and clean scissor-cut edges, soft muted colours, no outlines, no ink lines, no text, no letters. One single full-body figure, whole from the top of the head to the soles, centred, with empty space on all sides, on a plain even bright green background. No ground, no shadow, nothing else in the picture. Natural human proportions. A lunch-box carrier in Mumbai today with brown skin, a moustache and a white boat-shaped cap, in a white shirt and white trousers, rides an old black bicycle in exact side view facing right; on the rack behind him and at the handlebar hang many round steel lunch boxes. Correct bicycle with two wheels."
+},
+{
+"name": "f-jo",
+"refs": [
+"../../art/raw/ref-people.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 5,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture: every shape is one flat muted colour with a very faint paper grain and clean scissor-cut edges, soft muted colours, no outlines, no ink lines, no text, no letters. One single full-body figure, whole from the top of the head to the soles, centred, with empty space on all sides, on a plain even bright green background. No ground, no shadow, nothing else in the picture. Natural human proportions. A strong young Black man, a skilled craftsman in Virginia in 1831, with dark-brown skin and short black hair, a serious, intelligent face, in a clean cream-coloured shirt with rolled-up sleeves, brown trousers with suspenders and boots, stands in side view facing left, bent slightly forward, and holds a wooden mallet with both hands in front of him. Drawn with natural proportions and dignity."
+},
+{
+"name": "f-reaper",
+"refs": [
+"../../art/raw/ref-houses.png"
+],
+"w": 1344,
+"h": 832,
+"seed": 5,
+"prompt": "Flat 2D paper-cutout illustration in exactly the same style as the reference picture: every shape is one flat muted colour with a very faint paper grain and clean scissor-cut edges, soft muted colours, no outlines, no ink lines, no text, no letters. One single full-body figure, whole from the top of the head to the soles, centred, with empty space on all sides, on a plain even bright green background. No ground, no shadow, nothing else in the picture. Natural human proportions. The first mechanical reaper of 1831 in exact side view facing right, an old farm machine: a low flat wooden platform with a row of iron teeth at the front, one big iron-rimmed wooden wheel at its side, two long wooden shafts pointing to the right. The large reel with its wooden blades is not on it. No horse, nobody is to be seen."
+}
+]

@@ -1,0 +1,4 @@
+// p18: how do you share your food with people you don't know? One with a bread, one with an empty bowl
+const sc = CITY.open(PART), G0 = sc.world(-1, B + 1), t0 = W(18, "how do you"), tP = W(18, "with people"), CA = CITY.shot(sc, [[A, 960, 560, 1.1], [B, 960, 550, 1.02]], G0), L = CA.layer(1); CITY.plate(L, "city/e-village"); const a = CITY.walker(L, "strange1", 720), b = CITY.walker(L, "strange2", 760), q = V4.txt(G0, "?", { size: 330, fill: "#FBF6EA", halo: C.red, hw: 26 });
+sc.on((t) => { const u = seg(t, A - 0.6, t0 + 0.9, E.out2), w = 520 * u, k = 1 - seg(t, t0 + 0.4, t0 + 0.9); a.walk(130 + w, 1010, w, { a: k }); b.walk(1790 - w, 1010, w, { a: k, dir: -1, lean: 1.5 * seg(t, tP, tP + 0.5) }); const l = land(t, tP + 0.2); q.at(960, 470, { s: l.s, o: l.o, r: 5 * Math.sin(t * 2) }); }, -1, B + 1);
+sc.done();

@@ -1,0 +1,4 @@
+// p1: it isn't enough: the houses go on as far as she can see; 33 million people live here
+const sc = CITY.open(PART), G0 = sc.world(-1, B + 1), tH = W(1, "the houses"), tM = W(1, "thirty three million"), CA = CITY.shot(sc, [[A, 800, 580, 1.2], [tH - 0.1, 850, 570, 1.16], [tM - 0.2, 1000, 540, 1.0], [B, 1000, 540, 1.0]], G0), L = CA.layer(1), Q = CITY.still(L, "tokyo", { names: ["girl"] }), gl = CITY.glints(L, window.CITY_SPOT.tokyo, { n: 14, len: 40, seed: "tk" }), N = CITY.num(G0, { size: 118, sub: "PEOPLE LIVE HERE", max: "33,000,000" }), bd = CITY.birds(L, 5, { w: 30, T: 8 });
+sc.on((t) => { gl.paint(t); Q.paint(t, { girl: { k: 1.2 } }); bd.paint(t, tH - 1, 900, 470, 760, -120); const u = seg(t, tM - 0.05, tM + 1.5, E.out3), l = land(t, tM - 0.1); N.set(33e6 * u); N.at(1290, 800, { s: l.s, o: l.o }); }, -1, B + 1);
+sc.date(A, "Today", true); sc.done();

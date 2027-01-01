@@ -1,0 +1,4 @@
+// p18: the girl climbs the hill above the village; up here she can still see everybody, two hundred people
+const sc = CITY.open(PART), G0 = sc.world(-1, B + 1), tU = W(18, "up here"), tN = W(18, "two hundred"), CA = CITY.shot(sc, [[A, 760, 640, 1.22], [tU, 860, 590, 1.12], [B, 960, 545, 1.0]], G0), L = CA.layer(1), Q = CITY.still(L, "village"), fk = CITY.crowd(L, window.CITY_FOLK2B), sm = window.CITY_SPOT.smoke2.map((q) => [CITY.ribbon(L, { h: 90, w: 7, drift: 16, o: 0.6 }), q]), H = CITY.num(G0, { size: 116, sub: "PEOPLE LIVE HERE", max: "200" });
+sc.on((t) => { const u = seg(t, A - 0.3, tU - 0.4, E.out2); fk.paint(t); sm.forEach((s, i) => s[0].paint(t + i * 1.7, s[1][0], s[1][1], 1)); Q.paint(t, { girl: { x: -150 * (1 - u), y: 210 * (1 - u) - 14 * Math.abs(Math.sin(u * 14)) * (1 - u), k: 1 } }); const l = land(t, tN); H.set(200); H.at(1500, 270, { s: l.s, o: l.o }); }, -1, B + 1);
+sc.date(A, "12,000 years ago"); sc.done();

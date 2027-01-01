@@ -1,0 +1,5 @@
+// p41: so that's how we got here: with a baby, a seed, a list, a brick and a loaf of bread: the five pictures of the chapters land on their words
+const sc = CITY.open(PART), st = sc.st, tl = sc.tl, WORD = ["a baby", "a seed", "a list", "a brick", "a loaf"].map((x) => W(41, x)), END = WE(41, "bread") + 0.5, G = S("g", null, st.top), D = PANELS.deck(st, G), pg = PANELS.page(G), ttl = V4.txt(G, "How we got here", { size: 112 });
+sc.on((t) => { const on = WORD.map((w, i) => { const n = WORD[i + 1] || END; return seg(t, w - 0.1, w + 0.4, E.io2) - seg(t, n - 0.1, n + 0.4, E.io2); }), R = PANELS.rects(on.map((v) => 1 + 0.55 * v)); R.forEach((r, i) => { const u = seg(t, WORD[i] - 0.32, WORD[i] + 0.12, E.out3), dy = 1000 * (1 - u); D.paint(t, i, { x: r.x, y: r.y + dy, w: r.w, h: r.h }, { o: u > 0 ? 1 : 0, go: t - WORD[i], zoom: 1 }); }); pg.paint(R, { title: 0, name: WORD.map((w) => seg(t, w, w + 0.25)), red: on.map((v) => clamp(v * 1.6, 0, 1)) }); const l = land(t, W(41, "how we") - 0.1); ttl.at(860, 118, { s: l.s, o: l.o }); }, -1, B + 1);
+WORD.forEach((w, i) => Kit.setReason(tl, w, i, st)); st.reasons.set(tl, END, null);
+sc.done();

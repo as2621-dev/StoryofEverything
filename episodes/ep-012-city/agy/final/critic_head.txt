@@ -1,0 +1,19 @@
+You are the last checker of the narration of a YouTube film of about 14 minutes about how people went from small camps to cities with millions (channel: Story of Everything Interesting; flat 2D paper animation, one calm narrator; many children of 8 to 13 watch it with their parents; nobody in the audience knows the subject). The owner of the channel has read these words with pictures beside them and said: "proceed with the video". So your job is to catch what is really wrong, hard to follow or weak, not to polish.
+
+Read guide_part10_copy.md in this folder (a 20-item checklist). Read nothing else, do not write any files, do not split the work into subagents. The narration stands below.
+
+What is decided, do not argue with it: the story and its time order; the five chapters (baby, seed, list, brick, bread), named out loud in 0b and at the start of each chapter; the places (the camp by the lake, the village, Uruk, Mohenjo-daro and Harappa, Vijayanagara, New York 1908, Tokyo, Mumbai, Mars); the same girl in every age, who climbs to the highest place because she wants to see everybody; one grain of wheat for every million people on the whole Earth, said once in every age (three, four, a pinch, still a pinch, five hundred, seventeen hundred, more than eight thousand); the end with the birth on Mars; the closing card 6d (leave it out of the judgment); plain words; nothing may get longer.
+The picture lines are not here. You can count on this: every sentence has its own moving picture, the grains always lie on the girl's open hand and grow, there is about one second of silence between paragraphs, a second and a half between sections and three seconds with a change of music between chapters, and longer silences after "Now they are fifteen.", "The girl can hold all of us in her hand." and the last "Fifteen."
+
+1. MUST CHANGE: only what is false, contradicts another sentence, could hurt or frighten a child, is unkind, or would leave a ten-year-old with a wrong idea. For each: section, exact words, why (one line), a corrected version just as plain and no longer. If there is nothing, write "none". Do not list matters of taste.
+2. HARD TO FOLLOW: every sentence that a ten-year-old could not follow when hearing it once, or that does not follow from the one before it. At most eight, worst first: exact words, why, a fix that is not longer.
+3. SOUNDS LIKE AI OR LIKE A TEXTBOOK: exact words of any line that does (at most six), with a plainer line.
+4. THE FIVE CHAPTERS: does the end of each one make you want the next one? Which one is the weakest now, and what one change would help most?
+5. RETELL the whole film in eight short sentences, as a ten-year-old would after hearing it once. What did they forget?
+6. WHERE WOULD YOU STOP WATCHING, and why?
+7. STORYTELLING: score all 20 items of guide_part10_copy.md 0, 1 or 2 with at most ten words of evidence each, then the total out of 40. For items written for shipwreck stories, judge the intent for this film.
+
+Be blunt and brief.
+
+THE NARRATION
+

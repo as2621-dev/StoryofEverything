@@ -1,0 +1,4 @@
+// p34: but it goes on behind the next hills; for the first time she can't see everybody
+const sc = CITY.open(PART), G0 = sc.world(-1, B + 1), tB = W(34, "behind the next"), tF = W(34, "the first time"), CA = CITY.shot(sc, [[A, 640, 640, 1.3], [tB - 0.2, 900, 580, 1.14], [tF, 1130, 470, 1.3], [B, 1180, 455, 1.36]], G0), L = CA.layer(1), Q = CITY.still(L, "vijaya-view", { names: ["man", "girl"] }), gl = CITY.glints(L, window.CITY_SPOT.tunga, { n: 16, len: 44, seed: "tg" }), sm = window.CITY_SPOT.smoke5.map((q) => [CITY.ribbon(L, { h: 60, w: 5, drift: 12, o: 0.55 }), q]), bd = CITY.birds(L, 6, { w: 30, T: 9 }); L.appendChild(Q.p.man.pic.g); L.appendChild(Q.p.girl.pic.g);
+sc.on((t) => { gl.paint(t); sm.forEach((s, i) => s[0].paint(t + i * 1.7, s[1][0], s[1][1], 1)); bd.paint(t, A - 1, 700, 330, 900, -70); Q.paint(t, { girl: { k: 1 }, man: { k: 0.8 } }); }, -1, B + 1);
+sc.date(A, "500 years ago"); sc.done();

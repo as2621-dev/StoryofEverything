@@ -1,0 +1,42 @@
+[
+ {
+  "name": "f-girl-water-a",
+  "refs": [
+   "raw/f-girl-pour-c.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 51,
+  "prompt": "The same girl in exactly the same flat paper-cutout style, with the same face, the same black hair, the same red headband, the same white dress and the same bangles, on the same plain green background, whole from head to feet, in side view facing right. Only this changes: she is washing her hands. With her right hand she holds the small brown clay jug up in front of her chest and tips it over, so that its mouth points down to the right. A narrow stream of light-blue water runs out of the mouth of the jug, over her other open hand, which she holds lower under the jug, and falls straight down to the ground."
+ },
+ {
+  "name": "f-girl-water-b",
+  "refs": [
+   "raw/f-girl-pour-c.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 52,
+  "prompt": "The same girl in exactly the same flat paper-cutout style, with the same face, the same black hair, the same red headband, the same white dress and the same bangles, on the same plain green background, whole from head to feet, in side view facing right. Only this changes: she is washing her hands. With her right hand she holds the small brown clay jug up in front of her chest and tips it over, so that its mouth points down to the right. A narrow stream of light-blue water runs out of the mouth of the jug, over her other open hand, which she holds lower under the jug, and falls straight down to the ground."
+ },
+ {
+  "name": "f-girl-water-c",
+  "refs": [
+   "raw/f-girl-pour-c.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 53,
+  "prompt": "The same girl in exactly the same flat paper-cutout style, with the same face, the same black hair, the same red headband, the same white dress and the same bangles, on the same plain green background, whole from head to feet, in side view facing right. Only this changes: she is washing her hands. With her right hand she holds the small brown clay jug up in front of her chest and tips it over, so that its mouth points down to the right. A narrow stream of light-blue water runs out of the mouth of the jug, over her other open hand, which she holds lower under the jug, and falls straight down to the ground."
+ },
+ {
+  "name": "f-girl-water-d",
+  "refs": [
+   "raw/f-girl-pour-c.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 54,
+  "prompt": "The same girl in exactly the same flat paper-cutout style, with the same face, the same black hair, the same red headband, the same white dress and the same bangles, on the same plain green background, whole from head to feet, in side view facing right. Only this changes: she is washing her hands. With her right hand she holds the small brown clay jug up in front of her chest and tips it over, so that its mouth points down to the right. A narrow stream of light-blue water runs out of the mouth of the jug, over her other open hand, which she holds lower under the jug, and falls straight down to the ground."
+ }
+]

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Story of Everything, Episode 12: The City outline</title>
+<meta name="claude:search" content="Outline for a five-chapter explainer video on how people came to live in cities: from a camp of 15 hunter-gatherers by a lake 23,000 years ago to Tokyo, Mumbai, London and New York today, and on to Mars. Chapters: the baby (why people live together), the seed (first villages and farming), the roof (Çatalhöyük), the clay (Uruk and writing), the bread (Rome, machines, London). Each chapter has its story, timing and a note box, then spare chapters, decisions and sources. Also known as a video treatment, beat sheet or script plan.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
+<style>
+/* The page goes through the film's own light: night by the fire, dawn at the lake, gold wheat, white walls, river green, red brick, and night again. */
+:root{--bg:#fbf6ec;--ink:#2a2320;--soft:#5d5048;--link:#8a3a1c;--tint:#f1e7d6;--paper:#fffdf6;--brass:#ffcf5c;
+  --sky:#cfd9ea;--f0:#1b2745;--f1:#dfe3ee;--f2:#f3dc94;--f3:#f1e6d3;--f4:#1f4d47;--f5:#edc0a4;--f6:#241a2c;--pale:#fff3dc}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171419;--ink:#f3eadc;--soft:#c3b5a5;--link:#f0b48e;--tint:#231e24;--paper:#2a242b;
+  --sky:#22304f;--f0:#121b33;--f1:#2b3247;--f2:#40330f;--f3:#38302a;--f4:#12332f;--f5:#4a2417;--f6:#1a1220;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#171419;--ink:#f3eadc;--soft:#c3b5a5;--link:#f0b48e;--tint:#231e24;--paper:#2a242b;
+  --sky:#22304f;--f0:#121b33;--f1:#2b3247;--f2:#40330f;--f3:#38302a;--f4:#12332f;--f5:#4a2417;--f6:#1a1220;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.band,.floor{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3{font-weight:800;line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,3.7vw,46px);max-width:24ch}
+h2{font-size:clamp(26px,3vw,36px);margin-bottom:12px}
+h3{font-size:24px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:var(--link)}
+svg{display:block;width:100%;height:auto;border-radius:10px}
+figure{margin:0}figcaption{font-size:16px;line-height:1.4;margin-top:10px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--brass);color:#2a2320;border:2px solid #2a2320;font:800 16px/1 Rubik,"Segoe UI",system-ui,sans-serif;flex:none}
+
+.hero{background:var(--sky)}
+.hero .ep{margin:0 0 10px;font-size:16px;font-weight:500}.hero .lede{margin:14px 0 0;font-size:19px}
+.leap{display:grid;gap:22px 26px;margin-top:26px;max-width:1010px}
+.leap figcaption{font-size:18px;font-weight:700}
+@media(min-width:720px){.leap{grid-template-columns:1fr 1fr}}
+
+.strip{display:grid;gap:18px 16px;grid-template-columns:1fr 1fr;margin:20px 0 30px}
+@media(max-width:480px){.strip{grid-template-columns:1fr}}
+@media(min-width:900px){.strip{grid-template-columns:repeat(4,1fr)}}
+
+.steps{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:26px}
+.steps li{display:grid;gap:6px 18px;align-items:start;align-content:start}
+.steps p{margin:0 0 8px;font-size:16px;line-height:1.5}
+.steps h3{font-size:22px;display:flex;gap:9px;align-items:center;margin:2px 0 6px}
+.steps .q{font-weight:700;line-height:1.3}.steps .when{font-size:15px}
+.steps .far b{font-weight:800}
+@media(min-width:560px){.steps li{grid-template-columns:minmax(0,250px) minmax(0,1fr)}}
+@media(min-width:1080px){.steps{grid-template-columns:repeat(5,1fr);gap:20px}.steps li{grid-template-columns:none}.steps h3{margin-top:12px}}
+
+.frame{display:grid;gap:26px 48px;align-items:start}
+@media(min-width:940px){.frame{grid-template-columns:minmax(0,1fr) minmax(0,440px)}}
+.way{margin:18px 0 22px;display:grid;gap:12px}.way h3{font-size:20px}
+.way dl{margin:0;display:grid;gap:9px}.way dt{font-weight:700}.way dd{margin:0}
+@media(min-width:560px){.way dl{grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:9px 20px}}
+.talk{display:grid;gap:14px 48px}
+@media(min-width:940px){.talk{grid-template-columns:minmax(0,1fr) minmax(0,380px)}.talk textarea{min-height:15em}}
+
+.need{background:var(--sky)}
+.need .card{background:var(--paper);border-radius:12px;padding:24px 26px 14px;max-width:900px}
+.need ol{margin:0;padding-left:1.3em;max-width:70ch}.need li{margin-bottom:12px;padding-left:4px}
+
+.floor{background:var(--fl);color:var(--fi,var(--ink))}
+.f0{--fl:var(--f0)}.f1{--fl:var(--f1)}.f2{--fl:var(--f2)}.f3{--fl:var(--f3)}.f4{--fl:var(--f4)}.f5{--fl:var(--f5)}.f6{--fl:var(--f6)}
+.f0,.f4,.f6{--fi:var(--pale)}
+.ch{display:grid;gap:14px 40px}
+.fig{display:grid;gap:12px;align-content:start}.fig span{font-size:15px;line-height:1.4}.fig svg{max-width:360px}
+.ch h3{display:flex;gap:10px;align-items:center}
+.ask{font-weight:700;margin:8px 0 4px}
+.time{margin:4px 0 8px;font-size:15px;font-variant-numeric:tabular-nums}
+.track{position:relative;height:8px;border-radius:4px;background:color-mix(in srgb,currentColor 20%,transparent);margin-bottom:16px;max-width:66ch}
+.track i{position:absolute;inset-block:0;left:calc(var(--a)/{{RUN}}*100%);width:calc((var(--b) - var(--a))/{{RUN}}*100%);border-radius:4px;background:currentColor}
+.side{align-self:start;display:grid;gap:14px;font-size:16px;line-height:1.5}.side b{display:block}.side p{margin:0}
+.side .good{background:var(--paper);color:var(--ink);border-radius:10px;padding:14px 16px}
+.own{display:block;font-size:15px;font-weight:500;max-width:66ch}
+.own textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:17px;font-weight:400;line-height:1.5;color:var(--ink);background:var(--paper);border:1px solid color-mix(in srgb,currentColor 45%,transparent);border-radius:8px;padding:10px 12px;resize:vertical}
+.said{display:block;min-height:1.5em;font-weight:400}
+@media(min-width:700px){.ch{grid-template-columns:220px minmax(0,1fr)}.side,.ch .own{grid-column:2}}
+@media(min-width:1060px){.ch{grid-template-columns:240px minmax(0,1fr) 270px}.side{grid-column:3;grid-row:1/span 2}}
+
+.tint{background:var(--tint)}
+.cols{display:grid;gap:26px 44px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:22px}
+.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.cols h3{font-size:20px;margin-bottom:8px}.cols p{margin:0}
+.cols ul{margin:0;padding:0;list-style:none;font-size:16px}.cols li{margin-bottom:9px}
+.spare{display:grid;gap:26px 22px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));margin:22px 0 26px}
+.spare h3{font-size:20px;margin:12px 0 2px}.spare p{font-size:16px;line-height:1.5;margin:0 0 8px}.spare .when{font-size:15px}
+
+{{PICTURES}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <p class="ep">Story of Everything · Episode 12 · The City, outline 2</p>
+  <h1>How did we get from 15 people around a fire to cities with millions?</h1>
+  <p class="lede">This is the story you asked for: from hunters and gatherers to Tokyo, Mumbai, London and New York. It takes about {{LENGTH}} minutes and is made so that children can follow it. No script is written yet.</p>
+  <div class="leap">
+    <figure>{{CAMP}}<figcaption>A camp by a lake, 23,000 years ago</figcaption></figure>
+    <figure>{{TOKYO}}<figcaption>Tokyo, tonight</figcaption></figure>
+  </div>
+</div></header>
+
+<main>
+<section class="floor f0" id="opening"><div class="in">
+  <h2>The opening</h2>
+  <p>A girl counts everybody she lives with. A spark from her fire becomes the lights of Tokyo.</p>
+  <div class="strip">{{STRIP}}</div>
+  <div class="talk"><div>{{OPENING}}</div>{{NOTE_OPENING}}</div>
+</div></section>
+
+<section class="band" id="trajectory"><div class="in">
+  <h2>The five chapters, side by side</h2>
+  <p>Each one is a reason why more people could live together. And each one brings the next problem.</p>
+  <ol class="steps">{{STEPS}}</ol>
+</div></section>
+
+<section class="band tint" id="structure"><div class="in">
+  <div class="frame">
+    <div>
+      <h2>The structure: a girl counts</h2>
+      <p>In every chapter there is a girl. She is always about ten, she always has the same face and a red band in her hair, and she wears the clothes of her time. When a chapter ends, it is night, and she counts everybody who lives there, one person every second. Each person becomes a light. So we see how the place grows, from fifteen lights to 33 million.</p>
+      <div class="way">
+        <h3>Every chapter goes the same way, for example The seed</h3>
+        <dl>
+          <dt>A real place</dt><dd>A village of round stone houses by the lake.</dd>
+          <dt>Something new</dt><dd>Wheat that holds on to its grains until somebody picks them.</dd>
+          <dt>A thing from home shows how</dt><dd>Grass in the summer, when the seeds fall off in your hand. In the other chapters it is cooking with a baby on your arm, a school without hallways, a shopping list and a football field full of grain.</dd>
+          <dt>What it gave us</dt><dd>Bread, a house that stays, and room for more children.</dd>
+          <dt>What comes next</dt><dd>The villages grow and grow. Where do you put so many people?</dd>
+        </dl>
+      </div>
+      <p><b>The big surprise:</b> Rome has a million people. Then it gets empty, and cows eat grass in the middle of the city. <b>The last one:</b> on Mars we see a roof, seeds, bread and a list. Only the baby is missing, and nobody says so. Then we hear it cry.</p>
+      {{NOTE_STRUCTURE}}
+    </div>
+    <figure>{{COUNT}}<figcaption>The whole film in one picture: every light is a person.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band need" id="need"><div class="in"><div class="card">
+  <h2>What I need from you</h2>
+  <ol>
+    <li><b>Is this the story you had in mind?</b> Say go in the chat, and I write the script. Or tell me what to change. <span class="web">There is a box under every chapter, and it saves as you type.</span></li>
+    <li>{{TITLE}}</li>
+  </ol>
+</div></div></section>
+
+  {{CHAPTERS}}
+
+<section class="band" id="spares"><div class="in">
+  <h2>Other chapters you could swap in</h2>
+  <div class="spare">{{SPARES}}</div>
+  {{NOTE_SPARES}}
+</div></section>
+</main>
+
+<section class="band tint"><div class="in">
+  <h2>What I decided, and why</h2>
+  <div class="cols two">
+    {{DECIDED}}
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Where the facts come from</h2>
+  <p>{{CHECKED}}</p>
+  <div class="cols">{{SOURCES}}</div>
+</div></section>
+
+<script>
+// notes: one document per box in the artifact's db
+const boxes = [...document.querySelectorAll("textarea[data-id]")], timer = {}, touched = {}, busy = {};
+const say = (b, text) => b.parentElement.querySelector(".said").textContent = text;
+const OFF = "Not saved here. Please paste your note in the chat.";
+let db = null, state = "waiting";
+async function save(b) {
+  clearTimeout(timer[b.id]);
+  if (state !== "ready") return say(b, state === "off" ? OFF : "Waiting to save…");
+  if (busy[b.id]) return;  // the running save looks again when it is done
+  const note = b.value.trim();
+  busy[b.id] = true; say(b, "Saving…");
+  try { await db.collection("outline-v2").doc(b.dataset.id).set({ note, at: new Date().toISOString() }); }
+  catch { busy[b.id] = false; return say(b, OFF); }
+  busy[b.id] = false;
+  if (b.value.trim() !== note) return save(b);
+  touched[b.id] = false; say(b, "Saved");
+}
+for (const b of boxes) b.addEventListener("input", () => { touched[b.id] = true; clearTimeout(timer[b.id]); timer[b.id] = setTimeout(() => save(b), 900); });
+const off = () => { if (state === "ready") return; state = "off"; boxes.filter(b => touched[b.id]).forEach(b => say(b, OFF)); };
+(async () => {
+  try { db = window.claude ? await window.claude.use("db") : null; } catch { db = null; }
+  if (!db) return off();
+  const t = setTimeout(off, 15000);
+  db.collection("outline-v2").onSnapshot(snap => {
+    clearTimeout(t);
+    for (const d of snap.docs) { const b = boxes.find(x => x.dataset.id === d.id); if (b && !touched[b.id] && document.activeElement !== b) b.value = d.data().note || ""; }
+    if (state !== "ready" && !snap.metadata?.fromCache) { state = "ready"; boxes.filter(b => touched[b.id]).forEach(save); }
+  }, () => { clearTimeout(t); off(); });
+})();
+</script>
+</body>
+</html>

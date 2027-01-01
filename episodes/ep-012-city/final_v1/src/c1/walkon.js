@@ -1,0 +1,4 @@
+// p10: and then everybody has to walk on: the whole group in a row against the evening sky, with everything they own
+const sc = CITY.open(PART), G0 = sc.world(-1, B + 1); GPS.sky(G0, "dusk"); const su = GPS.sun(G0, 90), H = CITY.hills(G0, 900, [[360, "#B98A86", 0.12], [250, "#96707A", 0.3], [120, "#6F5668", 0.62]], "wk"), gd = S("path", { d: "M-10,890 C500,872 1300,902 1930,884 V1100 H-10 Z", fill: CITY.paper(G0, "#4E3F4F"), filter: CITY.lift(G0) }, G0), R = CITY.row(G0, [["man-w1", 440, 0], ["girl-w1", 330, 250], ["woman-w1", 415, 480], ["grand-w1", 400, 730], ["boy-w1", 270, 940], ["man2-w1", 440, 1150]]), bd = CITY.birds(G0, 5, { w: 44, T: 6 });
+sc.on((t) => { const way = (t - A + 0.6) * 250; su.at(1500, 560, { s: 1, o: 1, t }); H.paint(way * 0.6); R.walk(1240 + 0.25 * way, 930, way, {}); bd.paint(t, A - 1, 600, 300, 900, -60); }, -1, B + 1);
+sc.date(A, "23,000 years ago", true); sc.done();

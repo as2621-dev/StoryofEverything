@@ -1,0 +1,369 @@
+[
+{
+"name": "f-rope2",
+"refs": [
+"raw/f-rope.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 5,
+"prompt": "The same picture: exactly the same man with the same face, the same clothes and the same shoes, in side view facing right, on the same plain green background. Only this changes: there is no rope over his shoulder and no rope behind his back. He is pulled forward by a rope: both his arms are stretched out in front of him to the right, and both hands hold the end of a rope that goes straight to the right, as far as the right edge of the picture. His body leans back a little."
+},
+{
+"name": "f-rope3",
+"refs": [
+"raw/f-rope.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 8,
+"prompt": "The same picture: exactly the same man with the same face, the same clothes and the same shoes, in side view facing right, on the same plain green background. Only this changes: the rope is gone. No rope anywhere. Both his arms are stretched out in front of him to the right and his hands are closed, as if somebody pulls him forward."
+},
+{
+"name": "f-b-limes",
+"refs": [
+"../../art/raw/vijaya-market.png"
+],
+"w": 1024,
+"h": 832,
+"seed": 6,
+"prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat light blue background. No person, no ground, no shadow, no text, no letters. One flat round woven basket full of green limes, seen from the side at a slight angle from above. Nothing else."
+},
+{
+"name": "f-bay15",
+"refs": [
+"../../art/raw/ref-people.png"
+],
+"w": 832,
+"h": 1024,
+"seed": 5,
+"prompt": "One single full-body figure in exactly the same flat paper-cutout style, with the same paper texture and the same clear warm colours as the reference picture. Whole from the top of the head to the soles, centred, with empty space on all sides, on a plain flat bright green background. No ground, no shadow, no text. Natural human proportions. A person of today from the forest people of the Congo, with dark-brown skin and very short black hair, drawn with natural proportions and respect, in simple everyday clothes: a young man in a light blue shirt and dark blue trousers who squats, laughs and claps his hands."
+},
+{
+"name": "f-store3",
+"refs": [
+"raw/f-store1.png"
+],
+"w": 1024,
+"h": 1216,
+"seed": 5,
+"prompt": "The same man with the same bald head, the same face, the same long white robe and the same sandals, whole from head to soles, on the same plain flat bright green background, in the same flat paper-cutout style. Only this changes: he stands in side view facing left, bends forward a little and holds a brown clay jug with both hands, tipped to the left, so that golden barley grains pour out of it straight down. No ground, no shadow."
+},
+{
+"name": "f-store3b",
+"refs": [
+"raw/f-store1.png"
+],
+"w": 1024,
+"h": 1216,
+"seed": 9,
+"prompt": "The same man with the same bald head, the same face, the same long white robe and the same sandals, whole from head to soles, on the same plain flat bright green background, in the same flat paper-cutout style. Only this changes: he stands in side view facing left, smiles, and holds a big clay bowl with both hands in front of his chest, tipped forward to the left. The bowl is empty. No ground, no shadow."
+},
+{
+"name": "p-elstreet",
+"refs": [
+"raw/p-nyc.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 5,
+"prompt": "An illustration in exactly the same flat paper-cutout style, with the same clear warm colours and the same clean shapes as the reference picture. No text, no letters. The scene fills the whole wide picture. A street in New York in 1908 seen straight from the side, flat like a stage: at the back one long closed row of four-storey brick houses in brick red, brown and beige with black iron fire-escape stairs and shops with awnings on the ground floor. In front of the houses, high over the street, an elevated railway: one long dark iron track runs exactly level from the left edge to the right edge of the picture, at one third of the height from the top, on five thin dark iron pillars that stand on the street. Below, a wide free light street and a sidewalk. A quiet, empty, deserted place. No train, no carts, no laundry."
+},
+{
+"name": "p-elstreet2",
+"refs": [
+"raw/p-nyc.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 11,
+"prompt": "An illustration in exactly the same flat paper-cutout style, with the same clear warm colours and the same clean shapes as the reference picture. No text, no letters. The scene fills the whole wide picture. A street in New York in 1908 seen straight from the side, flat like a stage: at the back one long closed row of four-storey brick houses in brick red, brown and beige with shops and awnings on the ground floor. In front of the houses, high over the street, an elevated railway: one long dark iron track runs exactly level from the left edge to the right edge of the picture, at one third of the height from the top, on five thin dark iron pillars that stand on the street. Below, a wide free light street and a sidewalk. A quiet, empty, deserted place. No train, no carts, no laundry."
+},
+{
+"name": "f-cartfish",
+"refs": [
+"raw/p-nyc.png"
+],
+"w": 1216,
+"h": 1024,
+"seed": 5,
+"prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat bright green background. No person, no ground, no shadow, no text, no letters. One old wooden two-wheeled pushcart of a street seller in New York in 1908, seen from the side at a slight angle from above, full of silver-grey whole fish on white ice."
+},
+{
+"name": "f-cartapple",
+"refs": [
+"raw/p-nyc.png"
+],
+"w": 1216,
+"h": 1024,
+"seed": 5,
+"prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat light blue background. No person, no ground, no shadow, no text, no letters. One old wooden two-wheeled pushcart of a street seller in New York in 1908, seen from the side at a slight angle from above, piled high with red apples."
+},
+{
+"name": "f-win1",
+"refs": [
+"raw/f-go4.png"
+],
+"w": 832,
+"h": 1024,
+"seed": 5,
+"prompt": "One single full-body figure in exactly the same flat paper-cutout style, with the same paper texture and the same clear warm colours as the reference picture. Whole from the top of the head to the soles, centred, with empty space on all sides, on a plain flat bright green background. No ground, no shadow, no text. Natural human proportions. An Italian grandmother with grey hair tied up, in a dark plum-coloured dress with a white collar and small gold earrings, holds a clay pot with a green basil plant in front of her, seen from the front, looks straight at us. Nothing behind the person: no window, no frame, no house. New York in 1908. Friendly face. No headband."
+},
+{
+"name": "f-win2",
+"refs": [
+"raw/f-go4.png"
+],
+"w": 832,
+"h": 1024,
+"seed": 5,
+"prompt": "One single full-body figure in exactly the same flat paper-cutout style, with the same paper texture and the same clear warm colours as the reference picture. Whole from the top of the head to the soles, centred, with empty space on all sides, on a plain flat bright green background. No ground, no shadow, no text. Natural human proportions. A Jewish man from Russia with a brown beard, a dark flat cap, a brown vest and a light blue shirt holds a glass of tea in front of him, seen from the front, looks straight at us. Nothing behind the person: no window, no frame, no house. New York in 1908. Friendly face. "
+},
+{
+"name": "f-win3",
+"refs": [
+"raw/f-go4.png"
+],
+"w": 832,
+"h": 1024,
+"seed": 5,
+"prompt": "One single full-body figure in exactly the same flat paper-cutout style, with the same paper texture and the same clear warm colours as the reference picture. Whole from the top of the head to the soles, centred, with empty space on all sides, on a plain flat bright green background. No ground, no shadow, no text. Natural human proportions. A young woman from Ireland with long red hair and freckles, in a plain blue-grey dress with a white apron, waves with one hand, seen from the front, looks straight at us. Nothing behind the person: no window, no frame, no house. New York in 1908. Friendly face. No headband."
+},
+{
+"name": "f-win4",
+"refs": [
+"raw/f-go4.png"
+],
+"w": 832,
+"h": 1024,
+"seed": 5,
+"prompt": "One single full-body figure in exactly the same flat paper-cutout style, with the same paper texture and the same clear warm colours as the reference picture. Whole from the top of the head to the soles, centred, with empty space on all sides, on a plain flat bright green background. No ground, no shadow, no text. Natural human proportions. A Chinese father with short black hair in a dark blue jacket holds his little son on his arm, seen from the front, looks straight at us. Nothing behind the person: no window, no frame, no house. New York in 1908. Friendly face. "
+},
+{
+"name": "f-combine",
+"refs": [
+"../../art/raw/ref-houses.png"
+],
+"w": 1344,
+"h": 832,
+"seed": 5,
+"prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat bright green background. No person, no ground, no shadow, no text, no letters. One big modern combine harvester, the machine that cuts wheat on a field, in exact side view facing right: a tall long red body with a grain tank on top, a glass driver's cab at the front end of the body, one very big black front wheel, one small black back wheel, and in front of the cab, low above the ground, a wide yellow cutting reel: a big round open drum with thin bars. No bucket, no shovel."
+},
+{
+"name": "f-combine2",
+"refs": [
+"../../art/raw/ref-houses.png"
+],
+"w": 1344,
+"h": 832,
+"seed": 12,
+"prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat bright green background. No person, no ground, no shadow, no text, no letters. One big modern combine harvester, the machine that cuts wheat on a field, in exact side view facing right: a tall long red body with a grain tank on top, a glass driver's cab at the front end of the body, one very big black front wheel, one small black back wheel, and in front of the cab, low above the ground, a wide yellow cutting reel: a big round open drum with thin bars. No bucket, no shovel."
+},
+{
+"name": "f-combine3",
+"refs": [
+"../../art/raw/ref-houses.png"
+],
+"w": 1344,
+"h": 832,
+"seed": 21,
+"prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat bright green background. No person, no ground, no shadow, no text, no letters. One big modern combine harvester, the machine that cuts wheat on a field, in exact side view facing right: a tall long red body with a grain tank on top, a glass driver's cab at the front end of the body, one very big black front wheel, one small black back wheel, and in front of the cab, low above the ground, a wide yellow cutting reel: a big round open drum with thin bars. No bucket, no shovel."
+},
+{
+"name": "f-tiffin",
+"refs": [
+"../../art/raw/ref-houses.png"
+],
+"w": 832,
+"h": 832,
+"seed": 6,
+"prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat light orange background. No person, no ground, no shadow, no text, no letters. One Indian lunch box of matte light-grey metal: four round tins of the same size stacked on top of each other like a tower, with a thin wire handle on top, in exact side view. Flat matte paper, no reflections. Nothing else."
+},
+{
+"name": "p-indus-dry",
+"refs": [
+"raw/p-indus.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 5,
+"prompt": "The same place many years later, after years without rain: a drought. The field in front is brown and bare: short dry broken grey-brown stalks and deep cracks in dry earth, nothing green or golden. The river is only a thin line of water between two wide banks of cracked grey mud. The tree on the right is dead: bare brown branches without a single leaf. The sky is pale yellow and dusty, without any cloud. The hills and the far city stay in the same place. In the same flat paper-cutout style. A quiet, empty, deserted place."
+},
+{
+"name": "p-indus-dry2",
+"refs": [
+"raw/p-indus.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 9,
+"prompt": "The same landscape in a long drought, in the same flat paper-cutout style: everything is brown and dusty. In front bare brown earth with deep dry cracks and a few short dead stalks. The river bed is almost empty: cracked grey mud with one thin line of water. The tree on the right has bare brown branches without leaves. A pale yellow dusty sky without clouds. Nothing is green. The far city stays in the same place. A quiet, empty, deserted place."
+},
+{
+"name": "f-basket0",
+"refs": [
+"../../art/raw/camp.png"
+],
+"w": 1024,
+"h": 832,
+"seed": 7,
+"prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat bright green background. No person, no ground, no shadow, no text, no letters. One big empty round basket woven from light straw-coloured reeds, with a thick braided rim, seen from the side and a little from above. One can see the crossed reeds of the weave. Not bricks."
+},
+{
+"name": "f-basketw",
+"refs": [
+"../../art/raw/village.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 5,
+"prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat bright green background. No person, no ground, no shadow, no text, no letters. One round basket woven from light straw-coloured reeds, full of long ripe golden ears of wheat that stand up out of it. Not bricks."
+},
+{
+"name": "f-bread12",
+"refs": [
+"../../art/raw/village.png"
+],
+"w": 1024,
+"h": 832,
+"seed": 6,
+"prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat light blue background. No person, no ground, no shadow, no text, no letters. A pile of ten very thin round soft Indian flat breads (chapati), light beige with small brown spots, on a flat round steel plate, seen from the side and a little from above."
+},
+{
+"name": "e-huts6",
+"refs": [
+"raw/p-huts6.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 8,
+"prompt": "The same picture. Only this changes: all huts are gone. Where the huts were there is only the sandy shore, the blue lake behind it and the same blue hills in the distance, clean and even, without any stain. The clouds and the reeds at the left and right edge stay as they are. A quiet, empty, deserted place."
+},
+{
+"name": "f-hand3",
+"refs": [
+"raw/f-hand2.png"
+],
+"w": 1344,
+"h": 832,
+"seed": 5,
+"prompt": "The same picture: the same hand with the same sleeve in the same place on the same plain green background. Only this changes: one sees clearly that this is the inside of the hand: three fine curved lines run across the palm, and the fingertips are a little rosier. The four fingers lie close together, the hand is slightly cupped."
+},
+{
+"name": "f-reap2",
+"refs": [
+"../../art/raw/vijaya-market.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 5,
+"prompt": "One single full-body figure in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture. Whole from the top of the head to the soles, centred, with empty space on all sides, on a plain flat bright green background. No ground, no shadow, no text. Natural human proportions. A farm worker from India 500 years ago: a woman with brown skin and a black braid in a long orange-red sari. Bends forward deeply in side view facing right, holds a bunch of golden grain stalks with one hand and cuts them with a small curved sickle in the other hand. No headband."
+},
+{
+"name": "f-go2",
+"refs": [
+"../../art/raw/ny-street.png"
+],
+"w": 832,
+"h": 1216,
+"seed": 5,
+"prompt": "One single full-body figure in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture. Whole from the top of the head to the soles, centred, with empty space on all sides, on a plain flat bright green background. No ground, no shadow, no text. Natural human proportions. A person around 1900 who moves from the country to the city: a woman with a head scarf and a long dark-red skirt and a brown shawl, who carries a big tied bundle in both arms, dark shoes. exact side view facing right, standing upright, feet close together flat on the ground, looks ahead with hope. No headband."
+},
+{
+"name": "f-place2",
+"refs": [
+"../../art/raw/village.png"
+],
+"w": 1024,
+"h": 1024,
+"seed": 5,
+"prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat light blue background. No ground, no shadow, no text, no letters. One small steep round green hill with tall golden wild wheat growing on its sides and a flat top, seen from the side."
+},
+{
+"name": "thumb-a1",
+"refs": [
+"../../../../branding/art/wing-right.png",
+"../../art/raw/girl.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 3,
+"prompt": "A thumbnail picture in exactly the same rich layered paper-art look as the first reference picture: many layers of cut and folded paper with deep soft shadows between them, strong warm and deep colours, a dark navy blue sky. No text, no letters, no numbers. In the middle, very large, from the waist up, stands the same girl as in the second reference picture: nine years old, light-brown skin, black shoulder-length hair with a fringe, a red headband. She looks straight at us with big eyes, amazed. The picture is split down the middle, and she is split too: on the left half it is the Ice Age: she wears a tunic of brown animal hide with a necklace of white shells, and behind her are a dark lake shore, one small hut of reeds and one small warm campfire. On the right half it is today: she wears a white school blouse with a red school bag on her shoulder, and behind her is an endless city at night with thousands of bright yellow windows and tall towers."
+},
+{
+"name": "thumb-a2",
+"refs": [
+"../../../../branding/art/wing-right.png",
+"../../art/raw/girl.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 14,
+"prompt": "A thumbnail picture in exactly the same rich layered paper-art look as the first reference picture: many layers of cut and folded paper with deep soft shadows between them, strong warm and deep colours, a dark navy blue sky. No text, no letters, no numbers. In the middle, very large, from the waist up, stands the same girl as in the second reference picture: nine years old, light-brown skin, black shoulder-length hair with a fringe, a red headband. She looks straight at us with big eyes, amazed. The picture is split down the middle, and she is split too: on the left half it is the Ice Age: she wears a tunic of brown animal hide with a necklace of white shells, and behind her are a dark lake shore, one small hut of reeds and one small warm campfire. On the right half it is today: she wears a white school blouse with a red school bag on her shoulder, and behind her is an endless city at night with thousands of bright yellow windows and tall towers."
+},
+{
+"name": "thumb-a3",
+"refs": [
+"../../../../branding/art/wing-right.png",
+"../../art/raw/girl.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 27,
+"prompt": "A thumbnail picture in exactly the same rich layered paper-art look as the first reference picture: many layers of cut and folded paper with deep soft shadows between them, strong warm and deep colours, a dark navy blue sky. No text, no letters, no numbers. In the middle, very large, from the waist up, stands the same girl as in the second reference picture: nine years old, light-brown skin, black shoulder-length hair with a fringe, a red headband. She looks straight at us with big eyes, amazed. The picture is split down the middle, and she is split too: on the left half it is the Ice Age: she wears a tunic of brown animal hide with a necklace of white shells, and behind her are a dark lake shore, one small hut of reeds and one small warm campfire. On the right half it is today: she wears a white school blouse with a red school bag on her shoulder, and behind her is an endless city at night with thousands of bright yellow windows and tall towers."
+},
+{
+"name": "thumb-b1",
+"refs": [
+"../../../../branding/art/wing-right.png",
+"../../art/raw/girl.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 3,
+"prompt": "A thumbnail picture in exactly the same rich layered paper-art look as the first reference picture: many layers of cut and folded paper with deep soft shadows between them, strong warm and deep colours, a dark navy blue sky. No text, no letters, no numbers. In front at the left, very large, seen from the side, the same girl as in the second reference picture: nine years old, light-brown skin, black shoulder-length hair with a fringe, a red headband, in a tunic of brown animal hide, holds out her open hand. On her hand stands a whole glowing city of today, small like a toy: hundreds of paper skyscrapers with bright yellow windows. She looks at it amazed and the light of the city shines on her face. Behind her a dark lake shore with one small hut of reeds and a campfire under a navy blue sky."
+},
+{
+"name": "thumb-b2",
+"refs": [
+"../../../../branding/art/wing-right.png",
+"../../art/raw/girl.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 14,
+"prompt": "A thumbnail picture in exactly the same rich layered paper-art look as the first reference picture: many layers of cut and folded paper with deep soft shadows between them, strong warm and deep colours, a dark navy blue sky. No text, no letters, no numbers. In front at the left, very large, seen from the side, the same girl as in the second reference picture: nine years old, light-brown skin, black shoulder-length hair with a fringe, a red headband, in a tunic of brown animal hide, holds out her open hand. On her hand stands a whole glowing city of today, small like a toy: hundreds of paper skyscrapers with bright yellow windows. She looks at it amazed and the light of the city shines on her face. Behind her a dark lake shore with one small hut of reeds and a campfire under a navy blue sky."
+},
+{
+"name": "thumb-c1",
+"refs": [
+"../../../../branding/art/wing-right.png",
+"../../art/raw/girl.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 3,
+"prompt": "A thumbnail picture in exactly the same rich layered paper-art look as the first reference picture: many layers of cut and folded paper with deep soft shadows between them, strong warm and deep colours, a dark navy blue sky. No text, no letters, no numbers. At the left, very large, seen from behind, the same girl as in the second reference picture: nine years old, light-brown skin, black shoulder-length hair with a fringe, a red headband, in a tunic of brown animal hide, sits by a small warm campfire on a rock. In front of her, instead of a lake, an endless city of today spreads to the horizon at night: thousands of paper houses and towers with bright yellow windows."
+},
+{
+"name": "thumb-c2",
+"refs": [
+"../../../../branding/art/wing-right.png",
+"../../art/raw/girl.png"
+],
+"w": 1920,
+"h": 1088,
+"seed": 14,
+"prompt": "A thumbnail picture in exactly the same rich layered paper-art look as the first reference picture: many layers of cut and folded paper with deep soft shadows between them, strong warm and deep colours, a dark navy blue sky. No text, no letters, no numbers. At the left, very large, seen from behind, the same girl as in the second reference picture: nine years old, light-brown skin, black shoulder-length hair with a fringe, a red headband, in a tunic of brown animal hide, sits by a small warm campfire on a rock. In front of her, instead of a lake, an endless city of today spreads to the horizon at night: thousands of paper houses and towers with bright yellow windows."
+},
+{
+"name": "f-dough",
+"refs": [
+"../../art/raw/ny-street.png"
+],
+"w": 1024,
+"h": 832,
+"seed": 6,
+"prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat light orange background. No ground, no shadow, no text, no letters. One round ball of soft pale bread dough, dusted with a little flour, seen from the side."
+}
+]

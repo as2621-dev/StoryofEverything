@@ -1,0 +1,5 @@
+// p0: an evening by a lake, 23,000 years ago: far away on the shore six huts and the small light of a fire
+const sc = CITY.open(PART), G0 = sc.world(-1, B + 1), CA = CITY.shot(sc, [[A, 960, 540, 1.0], [B, 860, 500, 1.16]], G0), L = CA.layer(1), F = [330, 470];
+CITY.plate(L, "city/p-lake"); const gl = CITY.glints(L, [[560, 520, 1900, 640], [120, 640, 1860, 780]], { n: 34, len: 70, o: 0.75, seed: "lk" }), wg = V4.glow(L, "warm", 120), dot = S("circle", { r: 5, fill: "#FFD27A" }, L), sm = CITY.ribbon(L, { h: 120, w: 7, drift: 22, o: 0.55 }), rf = CITY.glints(L, [[F[0] - 26, F[1] + 26, F[0] + 26, F[1] + 120]], { n: 7, len: 34, color: "#FFC66B", o: 0.9, w: 4, seed: "rf" }), bd = CITY.birds(L, 6, { w: 40, T: 7 });
+sc.on((t) => { gl.paint(t); rf.paint(t); wg.at(F[0], F[1], 0.85 + 0.12 * Math.sin(t * 6.3), 1 + 0.05 * Math.sin(t * 8.1)); V4.xf(dot, F[0], F[1], { s: 1 + 0.18 * Math.sin(t * 9) }); sm.paint(t, F[0] + 2, F[1] - 6, 1); bd.paint(t, A - 1.2, 1250, 330, 900, -160); }, -1, B + 1);
+sc.date(W(0, "twenty three") - 0.05, "23,000 years ago"); sc.done();

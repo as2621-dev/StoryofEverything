@@ -1,0 +1,3 @@
+// node wt.js c5 nystreet        the words spoken in a scene, each with its second in the scene
+const fs = require("fs"), path = require("path"), [ch, id] = process.argv.slice(2), h = fs.readFileSync(path.join(__dirname, ch, "proj/index.html"), "utf8"), window = {}; eval(h.match(/<script>(window\.EPW = [\s\S]*?)<\/script>/)[1]);
+const H = window.EPH[id]; console.log(id, "length", (H[1] - H[0]).toFixed(2), Object.keys(window)); let out = []; for (const p in window.EPW) for (const w of window.EPW[p]) { const t = (Array.isArray(w) ? w[1] : w.t) - H[0], s = Array.isArray(w) ? w[0] : w.w; if (t > -0.6 && t < H[1] - H[0] + 0.6) out.push(p + ":" + s + "@" + t.toFixed(2)); } console.log(out.join("  "));

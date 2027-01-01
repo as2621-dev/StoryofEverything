@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>ep-012 thumbnails: open with #split, #palm or #fire</title>
+<style>
+@font-face{font-family:Newsreader;src:url(../../../kit/assets/fonts/Newsreader.woff2) format("woff2");font-weight:400 800}
+body{margin:0;background:#0d1b28}#r{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden}
+.bg{position:absolute;left:0;top:0;width:1920px;height:1080px}.sh{position:absolute;inset:0}
+.t{position:absolute;font:800 220px/.94 Newsreader,serif;letter-spacing:-.022em;color:#F8F0DD;white-space:nowrap;text-shadow:0 4px 0 rgba(6,18,28,.35),0 10px 14px rgba(4,14,22,.6),0 24px 60px rgba(4,14,22,.7)}
+.t b{font-weight:800;color:#FFC247}.t i{font-style:normal;font-size:.5em;letter-spacing:-.01em;margin-right:-.06em}
+</style><div id="r"></div><script>
+const r=document.getElementById("r"),v=location.hash.slice(1)||"split",A="thumb_art/";
+const down=(f,dy)=>`<div class="sh" style="top:${dy-1080}px;height:1080px;background:url(${A}${f});transform:scaleY(-1)"></div><img class="bg" src="${A}${f}" style="top:${dy}px">`;
+const D={
+split:`<img class="bg" src="${A}split-1920.png"><div class="sh" style="background:radial-gradient(700px 420px at 1640px 790px,rgba(8,14,30,.78),rgba(8,14,30,0) 72%)"></div><div class="t" style="left:44px;top:56px;font-size:232px"><i>From</i> 14</div><div class="t" style="right:46px;top:566px;font-size:194px;line-height:.9;text-align:right"><i>to</i> <b>33<br>million</b></div>`,
+palm:down("palm-1920.png",96)+`<div class="sh" style="background:radial-gradient(330px 210px at 1560px 985px,rgba(12,28,58,.97) 46%,rgba(12,28,58,0) 100%)"></div><div class="t" style="right:64px;top:38px;font-size:196px;text-align:right"><b>33 million</b></div><div class="t" style="right:300px;top:862px;font-size:170px;text-align:right">in one city</div>`,
+fire:`<img class="bg" src="${A}fire-1920.png"><div class="t" style="left:700px;top:46px;font-size:190px;line-height:.92">How did we<br><b>get here?</b></div>`};
+r.innerHTML=D[v];document.fonts.ready.then(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>{})))).then(()=>window.ready=true);
+</script>

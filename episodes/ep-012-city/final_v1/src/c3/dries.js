@@ -1,0 +1,4 @@
+// p22: then it dries, and it won't forget: the sun crosses the sky, the tablet gets pale and hard
+const sc = CITY.open(PART), G0 = sc.world(-1, B + 1), tD = W(22, "it dries"), tW = W(22, "it won't"); GPS.sky(G0, "day"); const su = GPS.sun(G0, 92); S("path", { d: "M-10,800 C500,770 1300,820 1930,790 V1100 H-10 Z", fill: CITY.paper(G0, "#C9A36B"), filter: CITY.lift(G0) }, G0); const sh = S("ellipse", { cx: 960, cy: 930, rx: 430, ry: 40, fill: "#6E4E2C", opacity: 0.35 }, G0), T = CITY.tablet(G0, { w: 700, h: 520, rows: 1, marks: [4], name: ["barley"], seed: "one" });
+sc.on((t) => { const u = seg(t, A, tW + 0.3, E.lin); su.at(mix(180, 1740, u), 420 - 260 * Math.sin(Math.PI * u), { s: 1, o: 1, t }); T.at(960, 640, { s: 1.12, r: -1.5 }); T.dry(seg(t, tD - 0.2, tW + 0.2)); T.paint(t, 1); sh.setAttribute("cx", f2(960 - (u - 0.5) * 380)); }, -1, B + 1);
+sc.done();

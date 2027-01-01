@@ -1,0 +1,385 @@
+[
+ {
+  "i": 0,
+  "mix_vs_clean": 0.982,
+  "mix_vs_script": 0.946,
+  "diff": [
+   [
+    "fourteen",
+    "14"
+   ]
+  ],
+  "mix": "An evening by a lake, 23,000 years ago. A girl sits by the fire to see everybody she lives with. She doesn't even have to stand up. Her grandmother, her father, her cousins. Only her mother is in the hut because a baby is coming. 14 people. On the whole earth, there isn't one city."
+ },
+ {
+  "i": 1,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.925,
+  "diff": [],
+  "mix": "The same girl, but today, in Tokyo. To see everybody who lives here, she takes an elevator almost 1,500 feet up. It isn't enough. The houses go on as far as she can see. 33 million people live here."
+ },
+ {
+  "i": 2,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "How did we get from her fire to this city?"
+ },
+ {
+  "i": 3,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "It took five simple things, and each one is a chapter. The baby, the seed, the list, the brick, and the bread."
+ },
+ {
+  "i": 4,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "And in every age, the girl climbs to the highest place because she wants to see everybody."
+ },
+ {
+  "i": 5,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 1. The Baby"
+ },
+ {
+  "i": 6,
+  "mix_vs_clean": 0.968,
+  "mix_vs_script": 0.968,
+  "diff": [
+   [
+    "fifteen",
+    "15"
+   ]
+  ],
+  "mix": "The women have gone into the hut. The girl waits outside and puts one more branch on the fire. Then she hears it. Very small. A cry. Now they are 15."
+ },
+ {
+  "i": 7,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "The camp is real. Six huts of branches stood here, by the Sea of Galilee, in today's Israel. Later, the lake covered them with mud, and that's why something is still left."
+ },
+ {
+  "i": 8,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Almost everywhere in the world, somebody is there to help when a baby is born. And the help goes on. A baby horse can run with the herd after a few hours. A child needs about a year just to walk. Try to cook dinner with a baby on your arm. Now do it every day for years."
+ },
+ {
+  "i": 9,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.982,
+  "diff": [],
+  "mix": "So, the women stay close together and take turns. The Bayaka in the forests of Congo still hunt and gather. There, up to 15 people a day look after one small child. Among the Hadza in Tanzania, grandmothers dig up roots for the whole family. Maybe that's why people live together. Nobody can raise a child alone."
+ },
+ {
+  "i": 10,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "But a group can't get too big. In most places, the food around a camp is soon gone, and then everybody has to walk on. Sometimes, when there is plenty to eat, more than a hundred people come together. They make friends and marry, and that's how many small camps become one tribe."
+ },
+ {
+  "i": 11,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "And how many people are there on the whole earth? Nobody counted them, but maybe three million. Let's take one grain of wheat for every million people. That's three grains. The girl can hold all of us in her hand."
+ },
+ {
+  "i": 12,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "For almost all of our time on Earth, everybody lives like this. What could make them stop walking?"
+ },
+ {
+  "i": 13,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 2 The Seed"
+ },
+ {
+  "i": 14,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.922,
+  "diff": [],
+  "mix": "The same lake, 11,000 years later. By a stream stands a village of round stone houses with maybe 200 people. Here they find enough to eat, gazelles, fish, and wild grain. They grind the grain on a flat stone that weighs 200 pounds. You don't carry a thing like that around. These people want to stay."
+ },
+ {
+  "i": 15,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.98,
+  "diff": [],
+  "mix": "One of the wild grasses here is wheat. The girl runs her hand along it, and the grains fall off. That's how the plant spreads its seeds. But on a few plants, the grains stay on. And those are the ones people carry home. Later they plant some of them, year after year. After a very long time, almost all their wheat holds on tight. It can't spread its seeds anymore. Now it needs us."
+ },
+ {
+  "i": 16,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "You would think life gets easier now, but people have to clear away stones for the wheat, pull out weeds, and carry water. Did we tame the wheat, or did the wheat tame us?"
+ },
+ {
+  "i": 17,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Then why doesn't everybody go back? Because of the babies. A mother who walks all day carries her child until it is about four. Two are too heavy. So hunters and gatherers have a child about every three or four years. In a village, it is about every two. More children need more bread. So people make bigger fields. Soon there are far too many people to live on wild plants."
+ },
+ {
+  "i": 18,
+  "mix_vs_clean": 0.968,
+  "mix_vs_script": 0.936,
+  "diff": [
+   [
+    "two hundred",
+    "200"
+   ]
+  ],
+  "mix": "The girl climbs the hill above the village. Up here, she can still see everybody. 200 people. And on the whole earth? Four grains. But the villages grow. And one day, nobody knows everybody anymore. How do you share your food with people you don't know?"
+ },
+ {
+  "i": 19,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 3. The List."
+ },
+ {
+  "i": 20,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.889,
+  "diff": [],
+  "mix": "Uruk, in the south of today's Iraq, 5,000 years ago. Boats glide through canals. About 40,000 people live here. Almost everybody you meet is a stranger."
+ },
+ {
+  "i": 21,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "The girl's father makes bowls all day. He has never planted anything. So she takes a bowl and goes to the big storehouse to get some barley. But who has already had some? And how much is for her? Nobody can remember that for so many people."
+ },
+ {
+  "i": 22,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "What do you do when you go shopping, and it's too much to remember? You write a list. The man at the storehouse uses what lies by the river. Clay. He presses signs into it. One for barley, others for how much. Then it dries, and it won't forget. That's how writing begins here. With lists. And the girl gets her barley."
+ },
+ {
+  "i": 23,
+  "mix_vs_clean": 0.976,
+  "mix_vs_script": 0.929,
+  "diff": [
+   [
+    "kashim",
+    "khushim"
+   ]
+  ],
+  "mix": "One of these old lists is signed Khushim. It may be the oldest name of a person that we can still read. And it isn't a king or hero. It's somebody who looked after the barley. Enough to fill 800 bathtubs."
+ },
+ {
+  "i": 24,
+  "mix_vs_clean": 0.992,
+  "mix_vs_script": 0.968,
+  "diff": [
+   [
+    "",
+    "music"
+   ]
+  ],
+  "mix": "Another list has more than a hundred jobs, with a leader of the city, a leader of the plow, and even a leader of the lambs. One person bakes, one builds, and one makes the bowls. And they all need each other. That's how 40,000 strangers can live together. But now a few give the orders, and many carry the baskets. Music"
+ },
+ {
+  "i": 25,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.978,
+  "diff": [],
+  "mix": "The temple stands higher than everything else. The girl climbs its stairs, as far as they let her. From here, people are so small that she can't tell who is who. And on the whole earth, a pinch of grain. But all 40,000 people down there drink, wash, and go to the toilet. If it all stays in the streets, they get sick. Where can it go?"
+ },
+ {
+  "i": 26,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 4. The Brick"
+ },
+ {
+  "i": 27,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.968,
+  "diff": [],
+  "mix": "This is a bathroom, and it is 4,500 years old. The girl pours a jar of water over her hands. It runs over the brick floor and out through the wall, into a covered channel in the street. Her little clay ox slips in, too, and it's gone. Almost every house here has a bathroom like this, and many have a toilet."
+ },
+ {
+  "i": 28,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.951,
+  "diff": [],
+  "mix": "This is Mohenjo-daro, by the river Indus, in today's Pakistan. There are around 700 wells. Clean water comes up close to the house, and dirty water runs away outside."
+ },
+ {
+  "i": 29,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.976,
+  "diff": [],
+  "mix": "And it isn't just one city. In Harappa, more than 300 miles away, the bricks have the same shape, twice as long as they are wide. Why? You know that from building blocks. If all the pieces fit, many people can build together, even if they never meet. They build more than a thousand towns and villages, many of them in today's India."
+ },
+ {
+  "i": 30,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "Nobody has found a palace here, or the grave of a king, and nobody can read their writing. So, there is a lot we don't know. But in the drains, the diggers found something that everybody understands. Toys made of clay. Even then, children took their toys into the bathroom."
+ },
+ {
+  "i": 31,
+  "mix_vs_clean": 0.982,
+  "mix_vs_script": 1.0,
+  "diff": [
+   [
+    "i dont know",
+    ""
+   ]
+  ],
+  "mix": "The girl climbs up to the high part of the city. She sees straight streets and brick houses, all the way to the river. And on the whole earth? Still, only a pinch. But then, it rains. Less and less. And the fields give less food. That's probably why the people move away. To smaller villages. Bricks can keep a city clean, but they can't feed it. How do you get enough bread for a city that grows and grows?"
+ },
+ {
+  "i": 32,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.75,
+  "diff": [],
+  "mix": "Chapter 5. The Bread."
+ },
+ {
+  "i": 33,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.935,
+  "diff": [],
+  "mix": "India, 500 years ago. A traffic jam. The street is so full of oxen that the girl can't get through. They carry food into Vijayanagara, probably the biggest city in India. More than 250,000 people live here. Some say twice as many. The market has oranges and limes, pearls and rubies, and roses everywhere. A visitor once wrote that people here need roses as much as food."
+ },
+ {
+  "i": 34,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.966,
+  "diff": [],
+  "mix": "Another visitor, from Portugal, climbs a hill to see the whole city, and the girl goes with him. But it goes on behind the next hills. For the first time, she can't see everybody. And on the whole earth, about 500 grains. A spoonful."
+ },
+ {
+  "i": 35,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "How do you feed so many? If you carry grain a long way, you eat some of it yourself. And so does your ox. The farther you walk, the less is left. So it helps that there are fields right inside the city walls, with canals that bring them water. But all the grain is cut by hand, and that is slow."
+ },
+ {
+  "i": 36,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.96,
+  "diff": [],
+  "mix": "Think of a football field full of grain. With a sickle, a curved knife, you don't even cut half of it in a whole day. So, most people have to work in the fields. Even around 1800, about 9 out of 10 people on Earth still live in the country."
+ },
+ {
+  "i": 37,
+  "mix_vs_clean": 0.992,
+  "mix_vs_script": 0.959,
+  "diff": [
+   [
+    "",
+    "music"
+   ]
+  ],
+  "mix": "Virginia, 1831. A machine rattles through a field of grain pulled by horses. In one afternoon, it cuts as much as 12 people with sickles in a whole day. Cyrus McCormick builds it, together with Joe Anderson, who was held as a slave by McCormick's family. Later, McCormick gets rich, and for a long time, only he gets the credit. Music"
+ },
+ {
+  "i": 38,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.986,
+  "diff": [],
+  "mix": "Now fewer people are needed in the fields, and many go to the city to look for work. New York, 1908. The girl carries a loaf of bread home. Carts with apples and fish stand in the street. Laundry hangs between the houses, and a train rattles by over her head. The neighbors come from Italy, Russia, Ireland, and China. The flower comes by train from a thousand miles away."
+ },
+ {
+  "i": 39,
+  "mix_vs_clean": 0.943,
+  "mix_vs_script": 0.813,
+  "diff": [
+   [
+    "a hundred",
+    "100"
+   ],
+   [
+    "up",
+    "of"
+   ]
+  ],
+  "mix": "In 100 years, New York has grown from about 100,000 people to more than 4 million. The girl takes the elevator of the tallest building in the world. From here, people look like breadcrumbs. And on the whole earth, 1,700 grains. A handful."
+ },
+ {
+  "i": 40,
+  "mix_vs_clean": 0.979,
+  "mix_vs_script": 0.979,
+  "diff": [
+   [
+    "9",
+    "nine"
+   ]
+  ],
+  "mix": "Today, one machine cuts enough wheat for 70 loaves of bread in nine seconds. And almost half of all people on Earth live in a city, and most of the others in a town. New York, London, Mumbai, Tokyo, millions and millions of people, side by side."
+ },
+ {
+  "i": 41,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "So, that's how we got here, with a baby, a seed, a list, a brick, and a loaf of bread."
+ },
+ {
+  "i": 42,
+  "mix_vs_clean": 0.945,
+  "mix_vs_script": 0.893,
+  "diff": [
+   [
+    "8 000",
+    "8000"
+   ]
+  ],
+  "mix": "And on the whole earth, more than 8,000 grains. They don't fit in the girl's hand anymore. You can bake a small loaf of bread from them."
+ },
+ {
+  "i": 43,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "In Mumbai, a mother cooks lunch for her son, who is at work. A man on a bicycle picks up the box, and it goes on the train, from hand to hand right across the city. By lunchtime, it stands on the right desk, and the food is still warm. The girl by the fire got her food from people she knew. Here, strangers bring it."
+ },
+ {
+  "i": 44,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.912,
+  "diff": [],
+  "mix": "And it goes on. Since this film began, more than 3,000 babies have been born. All of them on Earth. But maybe, someday, people will live on Mars. Then it starts small again."
+ },
+ {
+  "i": 45,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 0.958,
+  "diff": [],
+  "mix": "A cold evening on Mars. Someday, a girl sits by a lamp. She doesn't have to climb anywhere. She can see everybody. Fourteen. Then, behind a door, she hears it. Very small. A cry. Fifteen."
+ },
+ {
+  "i": 46,
+  "mix_vs_clean": 1.0,
+  "mix_vs_script": 1.0,
+  "diff": [],
+  "mix": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more."
+ }
+]

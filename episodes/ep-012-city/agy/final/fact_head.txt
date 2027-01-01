@@ -1,0 +1,23 @@
+You are a strict fact checker with web search. Today is 30 December 2026. Below is the final narration of a film for children about how people went from small camps of hunters and gatherers to cities with millions. It is recorded next, so this is the last chance to catch a mistake. Most facts were found on a page, but pages can be wrong. Look for the good source that says something ELSE, above all for every "first", "oldest", "biggest", "tallest", "nobody", "almost every", every number, date and comparison.
+
+Spend most of your searches on these sentences, they are new or were never checked by somebody else:
+1. "Later the lake covered them with mud, and that's why something is still left." (Ohalo II)
+2. "Sometimes, when there is plenty to eat, more than a hundred people come together." (hunters and gatherers)
+3. "That's how writing begins here: with lists." and "It may be the oldest name that we can still read." (Uruk, Kushim); "enough to fill eight hundred bathtubs" (134,813 liters)
+4. "If it all stays in the streets, they get sick."
+5. "It runs over the brick floor and out through the wall, into a covered channel in the street." (Mohenjo-daro); "the bricks have the same shape, twice as long as they are wide" (Harappa)
+6. "But then it rains less and less, and the fields give less food. That's probably why the people move away, to smaller villages."
+7. "probably the biggest city in India" (Vijayanagara around 1500 to 1520): is there a good reason to name another Indian city, for example Gaur, Delhi, Cambay or Ahmedabad?
+8. "Even around 1800, more than nine out of ten people on Earth still live in the country." (did the rest live in cities, or do towns count too?)
+9. "In one afternoon it cuts as much as twelve people with sickles in a whole day." and "Cyrus McCormick builds it, together with Jo Anderson, who has to work for his family as a slave."
+10. "In a hundred years New York has grown from about a hundred thousand people to more than four million." and "the tallest building in the world" in 1908 with an elevator for visitors (Singer Building)
+11. "And almost half of all people on Earth live in a city." (United Nations, November 2025: 45%)
+12. "Today one machine cuts enough wheat for seventy loaves of bread in nine seconds."
+13. "In Mumbai a mother cooks lunch for her son in his office ... At noon it stands on the right desk, and the food is still warm." (dabbawalas)
+14. "To see everybody who lives here, she takes an elevator, almost fifteen hundred feet up." and "Thirty-three million people live here." (Tokyo)
+15. People on the whole Earth: about 3 million 23,000 years ago, 4 million 12,000 years ago, about 500 million around 1500, about 1,700 million in 1908, more than 8,000 million today.
+
+Report ONLY sentences that are wrong, misleading, or where good sources disagree. For each: the sentence, what is wrong, the exact sentence of the better source, its real address, and a corrected plain sentence that is not longer. If something is fine, do not mention it. Rank them, worst first. No praise. Do not write any files and do not split the work into subagents.
+
+THE NARRATION
+

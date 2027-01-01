@@ -1,0 +1,92 @@
+{
+ "chapters": [
+  {
+   "id": "c0",
+   "title": "The fire",
+   "sections": [
+    "0a",
+    "0b"
+   ]
+  },
+  {
+   "id": "c1",
+   "title": "The baby",
+   "sections": [
+    "1a",
+    "1b",
+    "1c"
+   ]
+  },
+  {
+   "id": "c2",
+   "title": "The seed",
+   "sections": [
+    "2a",
+    "2b",
+    "2c"
+   ]
+  },
+  {
+   "id": "c3",
+   "title": "The list",
+   "sections": [
+    "3a",
+    "3b",
+    "3c"
+   ]
+  },
+  {
+   "id": "c4",
+   "title": "The brick",
+   "sections": [
+    "4a",
+    "4b",
+    "4c"
+   ]
+  },
+  {
+   "id": "c5",
+   "title": "The bread",
+   "sections": [
+    "5a",
+    "5b",
+    "5c",
+    "5d"
+   ]
+  },
+  {
+   "id": "c6",
+   "title": "The end",
+   "sections": [
+    "6a",
+    "6b",
+    "6c",
+    "6d"
+   ]
+  }
+ ],
+ "tabs": {
+  "0a": -1,
+  "0b": -1,
+  "1a": 0,
+  "1b": 0,
+  "1c": 0,
+  "2a": 1,
+  "2b": 1,
+  "2c": 1,
+  "3a": 2,
+  "3b": 2,
+  "3c": 2,
+  "4a": 3,
+  "4b": 3,
+  "4c": 3,
+  "5a": 4,
+  "5b": 4,
+  "5c": 4,
+  "5d": 4,
+  "6a": -1,
+  "6b": -1,
+  "6c": -1,
+  "6d": -1
+ }
+}

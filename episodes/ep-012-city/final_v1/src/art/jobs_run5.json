@@ -1,0 +1,175 @@
+[
+ {
+  "name": "f-girl-pour-a",
+  "refs": [
+   "raw/f-girl-pour.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 21,
+  "prompt": "The same girl in exactly the same flat paper-cutout style, with the same face, the same black hair, the same red headband, the same white dress and the same bangles, on the same plain green background, whole from head to feet, in side view facing right. Only this changes: she stretches both arms out in front of her at the height of her belly. One hand holds the small brown clay jug upside down, its open mouth points straight down to the ground. Her other hand is open under the jug with the palm up. She looks down at her hands. Nothing comes out of the jug, no water."
+ },
+ {
+  "name": "f-girl-pour-b",
+  "refs": [
+   "raw/f-girl-pour.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 22,
+  "prompt": "The same girl in exactly the same flat paper-cutout style, with the same face, the same black hair, the same red headband, the same white dress and the same bangles, on the same plain green background, whole from head to feet, in side view facing right. Only this changes: she stretches both arms out in front of her at the height of her belly. One hand holds the small brown clay jug upside down, its open mouth points straight down to the ground. Her other hand is open under the jug with the palm up. She looks down at her hands. Nothing comes out of the jug, no water."
+ },
+ {
+  "name": "f-girl-pour-c",
+  "refs": [
+   "raw/f-girl-pour.png"
+  ],
+  "w": 832,
+  "h": 1216,
+  "seed": 23,
+  "prompt": "The same girl in exactly the same flat paper-cutout style, with the same face, the same black hair, the same red headband, the same white dress and the same bangles, on the same plain green background, whole from head to feet, in side view facing right. Only this changes: she stretches both arms out in front of her at the height of her belly. One hand holds the small brown clay jug upside down, its open mouth points straight down to the ground. Her other hand is open under the jug with the palm up. She looks down at her hands. Nothing comes out of the jug, no water."
+ },
+ {
+  "name": "p-platform-a",
+  "refs": [
+   "raw/p-platform.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 21,
+  "prompt": "The same picture. The roof, the two iron pillars, the platform and the railway track stay exactly in the same place. Only this changes: the houses behind the track are now the city of Mumbai in India today: many plain modern concrete apartment towers of different heights, ten to thirty storeys, in cream, pale yellow, light blue and light pink, with rows of small balconies, and green coconut palms in front of them. The sky is a soft warm morning sky in pale orange and cream, no pink. No signs, no text, no people, no train."
+ },
+ {
+  "name": "p-platform-b",
+  "refs": [
+   "raw/p-platform.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 22,
+  "prompt": "The same picture. The roof, the two iron pillars, the platform and the railway track stay exactly in the same place. Only this changes: the houses behind the track are now the city of Mumbai in India today: many plain modern concrete apartment towers of different heights, ten to thirty storeys, in cream, pale yellow, light blue and light pink, with rows of small balconies, and green coconut palms in front of them. The sky is a soft warm morning sky in pale orange and cream, no pink. No signs, no text, no people, no train."
+ },
+ {
+  "name": "b-camp-hut-a",
+  "refs": [
+   "raw/h-camp.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 21,
+  "prompt": "The same picture a few seconds later, with the same people in the same places, the same clothes, the same fire and the same huts, in the same style. Only this changes: everybody has heard a sound from the big hut at the right. Every person has turned the head to the right and looks at the lit entrance of the hut: the girl with the red headband, the old grandmother, the man with the fish, the standing man and the small boys are all looking to the right with raised eyebrows."
+ },
+ {
+  "name": "b-camp-hut-b",
+  "refs": [
+   "raw/h-camp.png"
+  ],
+  "w": 1920,
+  "h": 1088,
+  "seed": 22,
+  "prompt": "The same picture a few seconds later, with the same people in the same places, the same clothes, the same fire and the same huts, in the same style. Only this changes: everybody has heard a sound from the big hut at the right. Every person has turned the head to the right and looks at the lit entrance of the hut: the girl with the red headband, the old grandmother, the man with the fish, the standing man and the small boys are all looking to the right with raised eyebrows."
+ },
+ {
+  "name": "f-hand4-a",
+  "refs": [
+   "raw/f-hand3.png",
+   "../../art/raw/girl.png"
+  ],
+  "w": 1344,
+  "h": 832,
+  "seed": 31,
+  "prompt": "The same open hand with the same sleeve in the same place and with the same shape as in image 1, on the same plain green background, but now painted in the same simple flat paper-cutout style as the girl in image 2: flat even light-brown skin colour like the girl's, few clean shapes, only three thin curved lines in the palm, no shine, no wrinkles, no veins, no fingernails. Palm up, empty."
+ },
+ {
+  "name": "f-hand4-b",
+  "refs": [
+   "raw/f-hand3.png",
+   "../../art/raw/girl.png"
+  ],
+  "w": 1344,
+  "h": 832,
+  "seed": 32,
+  "prompt": "The same open hand with the same sleeve in the same place and with the same shape as in image 1, on the same plain green background, but now painted in the same simple flat paper-cutout style as the girl in image 2: flat even light-brown skin colour like the girl's, few clean shapes, only three thin curved lines in the palm, no shine, no wrinkles, no veins, no fingernails. Palm up, empty."
+ },
+ {
+  "name": "f-hand4-c",
+  "refs": [
+   "raw/f-hand3.png",
+   "../../art/raw/girl.png"
+  ],
+  "w": 1344,
+  "h": 832,
+  "seed": 33,
+  "prompt": "The same open hand with the same sleeve in the same place and with the same shape as in image 1, on the same plain green background, but now painted in the same simple flat paper-cutout style as the girl in image 2: flat even light-brown skin colour like the girl's, few clean shapes, only three thin curved lines in the palm, no shine, no wrinkles, no veins, no fingernails. Palm up, empty."
+ },
+ {
+  "name": "f-plow-a",
+  "refs": [
+   "../../art/raw/village.png"
+  ],
+  "w": 1216,
+  "h": 832,
+  "seed": 41,
+  "prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat bright light blue background. No ground, no shadow, no text, no letters. A very old wooden plow of the first farmers, seen exactly from the side, without any animal and without a person: a thick curved piece of brown wood like a hook stands on the ground, its lower end is a pointed blade that points to the left, its upper end is a handle to hold; from its middle one long, slightly curved wooden pole goes up to the left. Tied with rope."
+ },
+ {
+  "name": "f-plow-b",
+  "refs": [
+   "../../art/raw/village.png"
+  ],
+  "w": 1216,
+  "h": 832,
+  "seed": 42,
+  "prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat bright light blue background. No ground, no shadow, no text, no letters. A very old wooden plow of the first farmers, seen exactly from the side, without any animal and without a person: a thick curved piece of brown wood like a hook stands on the ground, its lower end is a pointed blade that points to the left, its upper end is a handle to hold; from its middle one long, slightly curved wooden pole goes up to the left. Tied with rope."
+ },
+ {
+  "name": "f-plow-c",
+  "refs": [
+   "../../art/raw/village.png"
+  ],
+  "w": 1216,
+  "h": 832,
+  "seed": 43,
+  "prompt": "One single thing in exactly the same flat paper-cutout style, with the same clear warm colours as the reference picture, whole and centred, with empty space on all sides, on a plain flat bright light blue background. No ground, no shadow, no text, no letters. A very old wooden plow of the first farmers, seen exactly from the side, without any animal and without a person: a thick curved piece of brown wood like a hook stands on the ground, its lower end is a pointed blade that points to the left, its upper end is a handle to hold; from its middle one long, slightly curved wooden pole goes up to the left. Tied with rope."
+ },
+ {
+  "name": "f-reap1-ca",
+  "refs": [
+   "raw/f-reap1.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 21,
+  "prompt": "The same picture two seconds later: exactly the same person with the same clothes, the same size, the same feet in the same place and the same plain green background. Only this changes: the man has stood up a little, the back is less bent, and both hands with the same bunch of golden stalks are now higher, in front of the chest. The other hand still holds the same one small sickle. There is only one sickle."
+ },
+ {
+  "name": "f-reap1-cb",
+  "refs": [
+   "raw/f-reap1.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 22,
+  "prompt": "The same picture two seconds later: exactly the same person with the same clothes, the same size, the same feet in the same place and the same plain green background. Only this changes: the man has stood up a little, the back is less bent, and both hands with the same bunch of golden stalks are now higher, in front of the chest. The other hand still holds the same one small sickle. There is only one sickle."
+ },
+ {
+  "name": "f-reap2-ca",
+  "refs": [
+   "raw/f-reap2.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 21,
+  "prompt": "The same picture two seconds later: exactly the same person with the same clothes, the same size, the same feet in the same place and the same plain green background. Only this changes: the woman has stood up a little, the back is less bent, and both hands with the same bunch of golden stalks are now higher, in front of the chest. The other hand still holds the same one small sickle. There is only one sickle."
+ },
+ {
+  "name": "f-reap2-cb",
+  "refs": [
+   "raw/f-reap2.png"
+  ],
+  "w": 1024,
+  "h": 1024,
+  "seed": 22,
+  "prompt": "The same picture two seconds later: exactly the same person with the same clothes, the same size, the same feet in the same place and the same plain green background. Only this changes: the woman has stood up a little, the back is less bent, and both hands with the same bunch of golden stalks are now higher, in front of the chest. The other hand still holds the same one small sickle. There is only one sickle."
+ }
+]

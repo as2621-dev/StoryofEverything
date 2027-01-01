@@ -1,0 +1,4 @@
+// p9: the women stay close together and take turns: the baby goes from arm to arm
+const sc = CITY.open(PART), G0 = sc.world(-1, B + 1), tT = W(9, "take turns"), CA = CITY.shot(sc, [[A, 960, 600, 1.16], [B, 960, 580, 1.08]], G0), L = CA.layer(1); CITY.plate(L, "city/e-camp"); const fi = CITY.fire(L, { w: 40, h: 118, light: 360 }), s3 = CITY.poses(L, ["seated3-1", "seated3-2", "seated3-3"], 520), sm = CITY.ribbon(L, { h: 200, w: 15, drift: 26 }), D = (B - A - 0.5) / 4, ar = GPS.arrow ? null : null;
+sc.on((t) => { const u = (t - A - 0.25) / D, i = Math.max(0, Math.min(3, Math.floor(u))), f = clamp(u - i, 0, 1), k = [0, 1, 2, 1][i], h = Math.exp(-7 * f) * Math.cos(16 * f); s3.at(960, 1010, k, { sy: 1 + 0.012 * h + 0.004 * Math.sin(t * 2), r: 0.5 * Math.sin(t * 1.1) }); fi.paint(t, 270, 960); sm.paint(t, 270, 850, 1); }, -1, B + 1);
+sc.date(A, "23,000 years ago"); sc.done();

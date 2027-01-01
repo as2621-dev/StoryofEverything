@@ -1,0 +1,4 @@
+// p34: another visitor, from Portugal, climbs a hill to see the whole city, and the girl goes with him
+const sc = CITY.open(PART), G0 = sc.world(-1, B + 1), tP = W(34, "portugal"), tG = W(34, "the girl"), SP = window.CITY_SPOT.path5, CA = CITY.shot(sc, [[A, 760, 640, 1.22], [B, 1120, 500, 1.12]], G0), L = CA.layer(1); CITY.plate(L, "city/p-boulders"); const m = CITY.walker(L, "paes", 330), g = CITY.walker(L, "girl-w5", 246), pts = V4.path(SP), tg = V4.tag(G0, "from Portugal, about 1520", { size: 62, color: C.red });
+sc.on((t) => { const w = (t - A + 0.5) * 118 + 60, a = pts.atL(Math.min(pts.L - 5, w + 190)), b = pts.atL(Math.min(pts.L - 200, w)); m.walk(a[0], a[1], w, { lean: 6 }); g.walk(b[0], b[1], w, { lean: 6 }); const l = land(t, tP); tg.at(560, 250, { s: l.s, o: l.o }); }, -1, B + 1);
+sc.date(A, "500 years ago"); sc.done();

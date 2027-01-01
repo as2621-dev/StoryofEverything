@@ -1,0 +1,347 @@
+{
+ "camp": {
+  "skip": [
+   "hut",
+   "fish"
+  ],
+  "minus": {
+   "woman2": [
+    "child"
+   ],
+   "woman1": [
+    "child",
+    "boy1"
+   ],
+   "boy1": [
+    "boy2"
+   ]
+  },
+  "plus": {
+   "fishman": [
+    "fish"
+   ]
+  },
+  "bg": "whole"
+ },
+ "baby": {
+  "skip": [
+   "hut",
+   "babe"
+  ],
+  "minus": {
+   "womanL": [
+    "mother",
+    "womanM"
+   ],
+   "womanM": [
+    "mother",
+    "grandma"
+   ],
+   "man1": [
+    "womanM",
+    "grandma",
+    "womanL"
+   ],
+   "man2": [
+    "grandma",
+    "boy2",
+    "man1"
+   ],
+   "boy2": [
+    "boy1"
+   ],
+   "grandma": [
+    "boy1"
+   ]
+  },
+  "plus": {
+   "mother": [
+    "babe"
+   ]
+  },
+  "bg": "whole"
+ },
+ "mohenjo-street": {
+  "skip": [
+   "kids",
+   "roofwoman",
+   "basket",
+   "toy",
+   "driver"
+  ],
+  "keep": [
+   "well"
+  ],
+  "minus": {
+   "well": [
+    "wellwoman"
+   ],
+   "cart": [
+    "oxen"
+   ]
+  },
+  "plus": {
+   "carrier": [
+    "basket"
+   ],
+   "girl": [
+    "toy"
+   ]
+  },
+  "bg": "whole"
+ },
+ "vijaya-market": {
+  "minus": {
+   "oxL": [
+    "girl"
+   ],
+   "oxR": [
+    "girl"
+   ],
+   "womanA": [
+    "womanB"
+   ],
+   "girl2": [
+    "boy2"
+   ]
+  },
+  "extra": [
+   [
+    425,
+    630,
+    570,
+    1080
+   ],
+   [
+    1050,
+    640,
+    1135,
+    760
+   ],
+   [
+    560,
+    930,
+    1260,
+    1078
+   ],
+   [
+    570,
+    570,
+    730,
+    700
+   ]
+  ]
+ },
+ "mars": {
+  "minus": {
+   "man1": [
+    "board",
+    "smallgirl"
+   ],
+   "womanR": [
+    "boyB",
+    "womanB"
+   ],
+   "standing": [
+    "womanR",
+    "womanB"
+   ],
+   "door": [
+    "standing",
+    "womanR"
+   ],
+   "smallgirl": [
+    "boyR"
+   ],
+   "grandma": [
+    "smallgirl"
+   ],
+   "man2": [
+    "man1",
+    "toddler"
+   ],
+   "womanB": [
+    "toddler",
+    "boyB"
+   ]
+  },
+  "keep": [
+   "door"
+  ],
+  "open": [
+   "door"
+  ],
+  "bg": "whole"
+ },
+ "ny-street": {
+  "plus": {
+   "girl": [
+    "bread",
+    "apron"
+   ]
+  },
+  "skip": [
+   "bread",
+   "apron"
+  ],
+  "open": [
+   "hoop"
+  ]
+ },
+ "girl": {
+  "only": 1
+ },
+ "lineup": {
+  "only": 1
+ },
+ "tokyo": {
+  "bg": "whole"
+ },
+ "ny-view": {
+  "water": [
+   "boat1",
+   "boat2",
+   "boat3"
+  ]
+ },
+ "camp-b": {
+  "skip": [
+   "hut",
+   "fish"
+  ],
+  "minus": {
+   "woman2": [
+    "child"
+   ],
+   "woman1": [
+    "child",
+    "boy1"
+   ],
+   "boy1": [
+    "boy2"
+   ]
+  },
+  "plus": {
+   "fishman": [
+    "fish"
+   ]
+  }
+ },
+ "baby-b": {
+  "skip": [
+   "hut",
+   "babe"
+  ],
+  "minus": {
+   "womanL": [
+    "mother",
+    "womanM"
+   ],
+   "womanM": [
+    "mother",
+    "grandma"
+   ],
+   "man1": [
+    "womanM",
+    "grandma",
+    "womanL"
+   ],
+   "man2": [
+    "grandma",
+    "boy2",
+    "man1"
+   ],
+   "boy2": [
+    "boy1"
+   ],
+   "grandma": [
+    "boy1"
+   ]
+  },
+  "plus": {
+   "mother": [
+    "babe"
+   ]
+  }
+ },
+ "mars-b": {
+  "minus": {
+   "man1": [
+    "board",
+    "smallgirl"
+   ],
+   "womanR": [
+    "boyB",
+    "womanB"
+   ],
+   "standing": [
+    "womanR",
+    "womanB"
+   ],
+   "door": [
+    "standing",
+    "womanR"
+   ],
+   "smallgirl": [
+    "boyR"
+   ],
+   "grandma": [
+    "smallgirl"
+   ],
+   "man2": [
+    "man1",
+    "toddler"
+   ],
+   "womanB": [
+    "toddler",
+    "boyB"
+   ]
+  },
+  "keep": [
+   "door"
+  ],
+  "open": [
+   "door"
+  ]
+ },
+ "mars-door": {
+  "minus": {
+   "man1": [
+    "board",
+    "smallgirl"
+   ],
+   "womanR": [
+    "boyB",
+    "womanB"
+   ],
+   "standing": [
+    "womanR",
+    "womanB"
+   ],
+   "door": [
+    "standing",
+    "womanR"
+   ],
+   "smallgirl": [
+    "boyR"
+   ],
+   "grandma": [
+    "smallgirl"
+   ],
+   "man2": [
+    "man1",
+    "toddler"
+   ],
+   "womanB": [
+    "toddler",
+    "boyB"
+   ]
+  },
+  "keep": [
+   "door"
+  ],
+  "open": [
+   "door"
+  ]
+ }
+}

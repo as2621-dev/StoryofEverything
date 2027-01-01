@@ -1,0 +1,4 @@
+// p35: so it helps that there are fields right inside the city walls, with canals that bring them water
+const sc = CITY.open(PART), G0 = sc.world(-1, B + 1), tW = W(35, "inside the city"), tC = W(35, "with canals"), CA = CITY.shot(sc, [[A, 960, 500, 1.12], [B, 960, 560, 1.03]], G0), L = CA.layer(1), SP = window.CITY_SPOT.canal5; CITY.plate(L, "city/p-wallfields"); const gl = CITY.glints(L, SP.glint, { n: 26, len: 34, seed: "c5" }), F = SP.flows.map((q) => CITY.flow(L, q.slice(1), { w: q[0], v: 170 })), a = V4.tag(G0, "city wall", { size: 62 }), b = V4.tag(G0, "fields", { size: 62, color: C.red });
+sc.on((t) => { gl.paint(t); F.forEach((f, i) => f.paint(t, 0, seg(t, tC - 0.5 + i * 0.12, tC + 0.7 + i * 0.12, E.io2))); const l = land(t, tW + 0.2), m = land(t, W(35, "are fields")); a.at(SP.wall[0], SP.wall[1], { s: l.s, o: l.o }); b.at(SP.field[0], SP.field[1], { s: m.s, o: m.o }); }, -1, B + 1);
+sc.date(A, "500 years ago"); sc.done();

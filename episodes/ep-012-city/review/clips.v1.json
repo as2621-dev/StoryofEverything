@@ -1,0 +1,978 @@
+[
+ {
+  "id": "v1-0-1",
+  "ch": "c0",
+  "start": 0.0,
+  "kind": "An evening by a lake, 23,000 years ago. The girl sits by the fire with her family",
+  "end": 15.28,
+  "line": "An evening by a lake, twenty-three thousand years ago. A girl sits by the fire. To see everybody she lives with, she doesn't even have to stand up: her grandmother, her father, her cousins."
+ },
+ {
+  "id": "v1-0-2",
+  "ch": "c0",
+  "start": 15.28,
+  "kind": "Her mother is in the hut. Fourteen people",
+  "end": 21.8,
+  "line": "Only her mother is in the hut, because a baby is coming. Fourteen people."
+ },
+ {
+  "id": "v1-0-3",
+  "ch": "c0",
+  "start": 21.8,
+  "kind": "The dark Earth: not one city",
+  "end": 25.26,
+  "line": "On the whole Earth there isn't one city."
+ },
+ {
+  "id": "v1-0-4",
+  "ch": "c0",
+  "start": 25.26,
+  "kind": "The same girl turns round: the lake becomes Tokyo",
+  "end": 30.52,
+  "line": "The same girl, but today, in Tokyo."
+ },
+ {
+  "id": "v1-0-5",
+  "ch": "c0",
+  "start": 30.52,
+  "kind": "The elevator: almost 1,500 feet up",
+  "end": 36.71,
+  "line": "To see everybody who lives here, she takes an elevator, almost fifteen hundred feet up."
+ },
+ {
+  "id": "v1-0-6",
+  "ch": "c0",
+  "start": 36.71,
+  "kind": "Houses as far as she can see: 33 million people",
+  "end": 44.3,
+  "line": "It isn't enough. The houses go on as far as she can see. Thirty-three million people live here."
+ },
+ {
+  "id": "v1-0-7",
+  "ch": "c0",
+  "start": 44.3,
+  "kind": "From her fire to this city",
+  "end": 49.07,
+  "line": "How did we get from her fire to this city?"
+ },
+ {
+  "id": "v1-0-8",
+  "ch": "c0",
+  "start": 49.07,
+  "kind": "The channel intro; today the pelican brings a clay ox",
+  "end": 53.46,
+  "line": "(no words: the channel's own six notes)"
+ },
+ {
+  "id": "v1-0-9",
+  "ch": "c0",
+  "start": 53.46,
+  "kind": "Five things, five chapters",
+  "end": 64.1,
+  "line": "It took five simple things, and each one is a chapter. The baby. The seed. The list. The brick. And the bread."
+ },
+ {
+  "id": "v1-0-10",
+  "ch": "c0",
+  "start": 64.1,
+  "kind": "The highest place of every age, and the clothes of the time",
+  "end": 72.867,
+  "line": "And in every age the girl climbs to the highest place, because she wants to see everybody."
+ },
+ {
+  "id": "v1-1-1",
+  "ch": "c1",
+  "start": 72.867,
+  "kind": "Card 1 opens to the full picture",
+  "end": 76.96,
+  "line": "Chapter one, the baby."
+ },
+ {
+  "id": "v1-1-2",
+  "ch": "c1",
+  "start": 76.96,
+  "kind": "Night: two women go into the hut, the girl puts one more branch on the fire",
+  "end": 83.73,
+  "line": "The women have gone into the hut. The girl waits outside and puts one more branch on the fire."
+ },
+ {
+  "id": "v1-1-3",
+  "ch": "c1",
+  "start": 83.73,
+  "kind": "A small cry from the hut; birds fly up. Now they are fifteen",
+  "end": 90.72,
+  "line": "Then she hears it, very small: a cry. Now they are fifteen."
+ },
+ {
+  "id": "v1-1-4",
+  "ch": "c1",
+  "start": 90.72,
+  "kind": "The camp is real: six huts by the Sea of Galilee",
+  "end": 98.17,
+  "line": "The camp is real. Six huts of branches stood here by the Sea of Galilee, in today's Israel."
+ },
+ {
+  "id": "v1-1-5",
+  "ch": "c1",
+  "start": 98.17,
+  "kind": "The lake covers them with mud, and later people dig them out",
+  "end": 104.02,
+  "line": "Later the lake covered them with mud, and that's why something is still left."
+ },
+ {
+  "id": "v1-1-6",
+  "ch": "c1",
+  "start": 104.02,
+  "kind": "Four parts of the world: somebody helps when a baby is born",
+  "end": 111.1,
+  "line": "Almost everywhere in the world, somebody is there to help when a baby is born. And the help goes on."
+ },
+ {
+  "id": "v1-1-7",
+  "ch": "c1",
+  "start": 111.1,
+  "kind": "A baby horse runs with the herd after a few hours",
+  "end": 115.37,
+  "line": "A baby horse can run with the herd after a few hours."
+ },
+ {
+  "id": "v1-1-8",
+  "ch": "c1",
+  "start": 115.37,
+  "kind": "A child needs about a year just to walk",
+  "end": 118.55,
+  "line": "A child needs about a year just to walk."
+ },
+ {
+  "id": "v1-1-9",
+  "ch": "c1",
+  "start": 118.55,
+  "kind": "Dinner with a baby on the arm, day after day",
+  "end": 124.48,
+  "line": "Try to cook dinner with a baby on your arm. Now do it every day, for years."
+ },
+ {
+  "id": "v1-1-10",
+  "ch": "c1",
+  "start": 124.48,
+  "kind": "They stay close together and take turns",
+  "end": 128.72,
+  "line": "So the women stay close together and take turns."
+ },
+ {
+  "id": "v1-1-11",
+  "ch": "c1",
+  "start": 128.72,
+  "kind": "The BaYaka: up to fifteen people a day look after one small child",
+  "end": 138.56,
+  "line": "The BaYaka in the forests of Congo still hunt and gather. There, up to fifteen people a day look after one small child."
+ },
+ {
+  "id": "v1-1-12",
+  "ch": "c1",
+  "start": 138.56,
+  "kind": "The Hadza: grandmothers dig up roots for the whole family",
+  "end": 143.85,
+  "line": "Among the Hadza in Tanzania, grandmothers dig up roots for the whole family."
+ },
+ {
+  "id": "v1-1-13",
+  "ch": "c1",
+  "start": 143.85,
+  "kind": "Nobody can raise a child alone",
+  "end": 149.65,
+  "line": "Maybe that's why people live together: nobody can raise a child alone."
+ },
+ {
+  "id": "v1-1-14",
+  "ch": "c1",
+  "start": 149.65,
+  "kind": "The camp from above: the food around it is soon gone",
+  "end": 155.92,
+  "line": "But a group can't get too big. In most places the food around a camp is soon gone,"
+ },
+ {
+  "id": "v1-1-15",
+  "ch": "c1",
+  "start": 155.92,
+  "kind": "Everybody walks on",
+  "end": 157.82,
+  "line": "and then everybody has to walk on."
+ },
+ {
+  "id": "v1-1-16",
+  "ch": "c1",
+  "start": 157.82,
+  "kind": "More than a hundred people come together",
+  "end": 165.32,
+  "line": "Sometimes, when there is plenty to eat, more than a hundred people come together. They make friends and marry,"
+ },
+ {
+  "id": "v1-1-17",
+  "ch": "c1",
+  "start": 165.32,
+  "kind": "Many small camps become one tribe",
+  "end": 168.82,
+  "line": "and that's how many small camps become one tribe."
+ },
+ {
+  "id": "v1-1-18",
+  "ch": "c1",
+  "start": 168.82,
+  "kind": "The hand: one grain for every million people. Three grains",
+  "end": 182.97,
+  "line": "And how many people are there on the whole Earth? Nobody counted them, but maybe three million. Let's take one grain of wheat for every million people. That's three grains."
+ },
+ {
+  "id": "v1-1-19",
+  "ch": "c1",
+  "start": 182.97,
+  "kind": "All of us in her hand",
+  "end": 186.55,
+  "line": "The girl can hold all of us in her hand."
+ },
+ {
+  "id": "v1-1-20",
+  "ch": "c1",
+  "start": 186.55,
+  "kind": "300,000 years of walking. What could make them stop?",
+  "end": 195.167,
+  "line": "For almost all of our time on Earth, everybody lives like this. What could make them stop walking?"
+ },
+ {
+  "id": "v1-2-1",
+  "ch": "c2",
+  "start": 195.167,
+  "kind": "Card 2 opens to the full picture",
+  "end": 198.84,
+  "line": "Chapter two, the seed."
+ },
+ {
+  "id": "v1-2-2",
+  "ch": "c2",
+  "start": 198.84,
+  "kind": "The same lake, eleven thousand years later: round stone houses",
+  "end": 207.85,
+  "line": "The same lake, eleven thousand years later. By a stream stands a village of round stone houses, with maybe two hundred people."
+ },
+ {
+  "id": "v1-2-3",
+  "ch": "c2",
+  "start": 207.85,
+  "kind": "Gazelles, fish and wild grain",
+  "end": 213.5,
+  "line": "Here they find enough to eat: gazelles, fish and wild grain."
+ },
+ {
+  "id": "v1-2-4",
+  "ch": "c2",
+  "start": 213.5,
+  "kind": "The grinding stone that weighs two hundred pounds; nobody carries it around",
+  "end": 222.39,
+  "line": "They grind the grain on a flat stone that weighs two hundred pounds. You don't carry a thing like that around. These people want to stay."
+ },
+ {
+  "id": "v1-2-5",
+  "ch": "c2",
+  "start": 222.39,
+  "kind": "Her hand on the wild wheat: the grains fall off",
+  "end": 231.57,
+  "line": "One of the wild grasses here is wheat. The girl runs her hand along it, and the grains fall off. That's how the plant spreads its seeds."
+ },
+ {
+  "id": "v1-2-6",
+  "ch": "c2",
+  "start": 231.57,
+  "kind": "On a few plants the grains stay on",
+  "end": 236.56,
+  "line": "But on a few plants the grains stay on, and those are the ones people carry home."
+ },
+ {
+  "id": "v1-2-7",
+  "ch": "c2",
+  "start": 236.56,
+  "kind": "They plant some of them, year after year",
+  "end": 244.24,
+  "line": "Later they plant some of them, year after year. After a very long time, almost all their wheat holds on tight."
+ },
+ {
+  "id": "v1-2-8",
+  "ch": "c2",
+  "start": 244.24,
+  "kind": "The wheat can't spread its seeds any more. It needs us",
+  "end": 248.75,
+  "line": "It can't spread its seeds any more. Now it needs us."
+ },
+ {
+  "id": "v1-2-9",
+  "ch": "c2",
+  "start": 248.75,
+  "kind": "Stones, weeds, water: more work",
+  "end": 256.12,
+  "line": "You would think life gets easier now. But people have to clear away stones for the wheat, pull out weeds and carry water."
+ },
+ {
+  "id": "v1-2-10",
+  "ch": "c2",
+  "start": 256.12,
+  "kind": "Did we tame the wheat, or did the wheat tame us? (an idea from the book Sapiens)",
+  "end": 260.49,
+  "line": "Did we tame the wheat, or did the wheat tame us?"
+ },
+ {
+  "id": "v1-2-11",
+  "ch": "c2",
+  "start": 260.49,
+  "kind": "A mother who walks carries her child for four years",
+  "end": 270.4,
+  "line": "Then why doesn't everybody go back? Because of the babies. A mother who walks all day carries her child until it is about four. Two are too heavy."
+ },
+ {
+  "id": "v1-2-12",
+  "ch": "c2",
+  "start": 270.4,
+  "kind": "A child every three or four years, or every two",
+  "end": 276.9,
+  "line": "So hunters and gatherers have a child about every three or four years. In a village it is about every two."
+ },
+ {
+  "id": "v1-2-13",
+  "ch": "c2",
+  "start": 276.9,
+  "kind": "More children, more bread, bigger fields; no way back",
+  "end": 284.35,
+  "line": "More children need more bread, so people make bigger fields. Soon there are far too many people to live on wild plants."
+ },
+ {
+  "id": "v1-2-14",
+  "ch": "c2",
+  "start": 284.35,
+  "kind": "From the hill above the village she can still see everybody",
+  "end": 290.63,
+  "line": "The girl climbs the hill above the village. Up here she can still see everybody, two hundred people."
+ },
+ {
+  "id": "v1-2-15",
+  "ch": "c2",
+  "start": 290.63,
+  "kind": "The hand: four grains",
+  "end": 293.95,
+  "line": "And on the whole Earth? Four grains."
+ },
+ {
+  "id": "v1-2-16",
+  "ch": "c2",
+  "start": 293.95,
+  "kind": "The village grows, and nobody knows everybody any more",
+  "end": 303.267,
+  "line": "But the villages grow, and one day nobody knows everybody any more. How do you share your food with people you don't know?"
+ },
+ {
+  "id": "v1-3-1",
+  "ch": "c3",
+  "start": 303.267,
+  "kind": "Card 3 opens to the full picture",
+  "end": 307.13,
+  "line": "Chapter three, the list."
+ },
+ {
+  "id": "v1-3-2",
+  "ch": "c3",
+  "start": 307.13,
+  "kind": "Uruk, five thousand years ago",
+  "end": 311.69,
+  "line": "Uruk, in the south of today's Iraq, five thousand years ago."
+ },
+ {
+  "id": "v1-3-3",
+  "ch": "c3",
+  "start": 311.69,
+  "kind": "The canals: about forty thousand people, and almost all are strangers",
+  "end": 319.12,
+  "line": "Boats glide through canals. About forty thousand people live here. Almost everybody you meet is a stranger."
+ },
+ {
+  "id": "v1-3-4",
+  "ch": "c3",
+  "start": 319.12,
+  "kind": "Her father makes bowls all day",
+  "end": 323.99,
+  "line": "The girl's father makes bowls all day. He has never planted anything."
+ },
+ {
+  "id": "v1-3-5",
+  "ch": "c3",
+  "start": 323.99,
+  "kind": "The long line in front of the storehouse",
+  "end": 329.0,
+  "line": "So she takes a bowl and goes to the big storehouse to get some barley."
+ },
+ {
+  "id": "v1-3-6",
+  "ch": "c3",
+  "start": 329.0,
+  "kind": "Who has already had some? How much is for her?",
+  "end": 337.22,
+  "line": "But who has already had some? And how much is for her? Nobody can remember that for so many people."
+ },
+ {
+  "id": "v1-3-7",
+  "ch": "c3",
+  "start": 337.22,
+  "kind": "A shopping list of today",
+  "end": 342.48,
+  "line": "What do you do when you go shopping and it's too much to remember? You write a list."
+ },
+ {
+  "id": "v1-3-8",
+  "ch": "c3",
+  "start": 342.48,
+  "kind": "Clay from the river: one sign for barley, others for how much",
+  "end": 351.81,
+  "line": "The man at the storehouse uses what lies by the river: clay. He presses signs into it, one for barley, others for how much."
+ },
+ {
+  "id": "v1-3-9",
+  "ch": "c3",
+  "start": 351.81,
+  "kind": "It dries and won't forget, and the girl gets her barley",
+  "end": 360.04,
+  "line": "Then it dries, and it won't forget. That's how writing begins here: with lists. And the girl gets her barley."
+ },
+ {
+  "id": "v1-3-10",
+  "ch": "c3",
+  "start": 360.04,
+  "kind": "One list is signed: Kushim",
+  "end": 366.72,
+  "line": "One of these old lists is signed: Kushim. It may be the oldest name of a person that we can still read."
+ },
+ {
+  "id": "v1-3-11",
+  "ch": "c3",
+  "start": 366.72,
+  "kind": "Not a king, not a hero",
+  "end": 371.43,
+  "line": "And it isn't a king or a hero. It's somebody who looked after the barley,"
+ },
+ {
+  "id": "v1-3-12",
+  "ch": "c3",
+  "start": 371.43,
+  "kind": "Barley for eight hundred bathtubs",
+  "end": 374.75,
+  "line": "enough to fill eight hundred bathtubs."
+ },
+ {
+  "id": "v1-3-13",
+  "ch": "c3",
+  "start": 374.75,
+  "kind": "More than a hundred jobs",
+  "end": 382.48,
+  "line": "Another list has more than a hundred jobs, with a leader of the city, a leader of the plow and even a leader of the lambs."
+ },
+ {
+  "id": "v1-3-14",
+  "ch": "c3",
+  "start": 382.48,
+  "kind": "One bakes, one builds, one makes the bowls",
+  "end": 392.21,
+  "line": "One person bakes, one builds and one makes the bowls, and they all need each other. That's how forty thousand strangers can live together."
+ },
+ {
+  "id": "v1-3-15",
+  "ch": "c3",
+  "start": 392.21,
+  "kind": "A few give the orders, many carry the baskets",
+  "end": 396.37,
+  "line": "But now a few give the orders, and many carry the baskets."
+ },
+ {
+  "id": "v1-3-16",
+  "ch": "c3",
+  "start": 396.37,
+  "kind": "The girl climbs the temple stairs, as far as they let her",
+  "end": 402.81,
+  "line": "The temple stands higher than everything else. The girl climbs its stairs, as far as they let her."
+ },
+ {
+  "id": "v1-3-17",
+  "ch": "c3",
+  "start": 402.81,
+  "kind": "People so small that she can't tell who is who",
+  "end": 406.32,
+  "line": "From here people are so small that she can't tell who is who."
+ },
+ {
+  "id": "v1-3-18",
+  "ch": "c3",
+  "start": 406.32,
+  "kind": "The hand: a pinch of grain",
+  "end": 409.9,
+  "line": "And on the whole Earth? A pinch of grain."
+ },
+ {
+  "id": "v1-3-19",
+  "ch": "c3",
+  "start": 409.9,
+  "kind": "Dirty water in the streets. Where can it go?",
+  "end": 421.033,
+  "line": "But all forty thousand people down there drink, wash and go to the toilet. If it all stays in the streets, they get sick. Where can it go?"
+ },
+ {
+  "id": "v1-4-1",
+  "ch": "c4",
+  "start": 421.033,
+  "kind": "Card 4 opens to the full picture",
+  "end": 424.93,
+  "line": "Chapter four, the brick."
+ },
+ {
+  "id": "v1-4-2",
+  "ch": "c4",
+  "start": 424.93,
+  "kind": "A bathroom, forty-five hundred years old",
+  "end": 437.8,
+  "line": "This is a bathroom, and it is forty-five hundred years old. The girl pours a jar of water over her hands. It runs over the brick floor and out through the wall, into a covered channel in the street."
+ },
+ {
+  "id": "v1-4-3",
+  "ch": "c4",
+  "start": 437.8,
+  "kind": "Her clay ox slips into the drain",
+  "end": 441.75,
+  "line": "Her little clay ox slips in, too, and it's gone."
+ },
+ {
+  "id": "v1-4-4",
+  "ch": "c4",
+  "start": 441.75,
+  "kind": "A bathroom in almost every house",
+  "end": 446.21,
+  "line": "Almost every house here has a bathroom like this, and many have a toilet."
+ },
+ {
+  "id": "v1-4-5",
+  "ch": "c4",
+  "start": 446.21,
+  "kind": "Mohenjo-daro, by the river Indus",
+  "end": 451.21,
+  "line": "This is Mohenjo-daro, by the river Indus, in today's Pakistan."
+ },
+ {
+  "id": "v1-4-6",
+  "ch": "c4",
+  "start": 451.21,
+  "kind": "A house cut open: clean water comes up, dirty water runs away",
+  "end": 459.85,
+  "line": "There are around seven hundred wells. Clean water comes up close to the house, and dirty water runs away outside."
+ },
+ {
+  "id": "v1-4-7",
+  "ch": "c4",
+  "start": 459.85,
+  "kind": "Harappa, more than 300 miles away: bricks of the same shape",
+  "end": 471.09,
+  "line": "And it isn't just one city. In Harappa, more than three hundred miles away, the bricks have the same shape, twice as long as they are wide."
+ },
+ {
+  "id": "v1-4-8",
+  "ch": "c4",
+  "start": 471.09,
+  "kind": "Building blocks: if all the pieces fit, many people can build together",
+  "end": 480.13,
+  "line": "Why? You know that from building blocks: if all the pieces fit, many people can build together, even if they never meet."
+ },
+ {
+  "id": "v1-4-9",
+  "ch": "c4",
+  "start": 480.13,
+  "kind": "More than a thousand towns and villages",
+  "end": 485.64,
+  "line": "They build more than a thousand towns and villages, many of them in today's India."
+ },
+ {
+  "id": "v1-4-10",
+  "ch": "c4",
+  "start": 485.64,
+  "kind": "No palace, no grave of a king, and a writing that nobody can read",
+  "end": 495.27,
+  "line": "Nobody has found a palace here, or the grave of a king, and nobody can read their writing. So there is a lot we don't know."
+ },
+ {
+  "id": "v1-4-11",
+  "ch": "c4",
+  "start": 495.27,
+  "kind": "Toys made of clay in the drains",
+  "end": 501.84,
+  "line": "But in the drains the diggers found something that everybody understands: toys made of clay."
+ },
+ {
+  "id": "v1-4-12",
+  "ch": "c4",
+  "start": 501.84,
+  "kind": "Children took their toys into the bathroom",
+  "end": 506.17,
+  "line": "Even then, children took their toys into the bathroom."
+ },
+ {
+  "id": "v1-4-13",
+  "ch": "c4",
+  "start": 506.17,
+  "kind": "The view from the high part of the city",
+  "end": 513.81,
+  "line": "The girl climbs up to the high part of the city. She sees straight streets and brick houses, all the way to the river."
+ },
+ {
+  "id": "v1-4-14",
+  "ch": "c4",
+  "start": 513.81,
+  "kind": "The hand: still only a pinch",
+  "end": 518.55,
+  "line": "And on the whole Earth? Still only a pinch."
+ },
+ {
+  "id": "v1-4-15",
+  "ch": "c4",
+  "start": 518.55,
+  "kind": "It rains less and less, and the people move away",
+  "end": 529.14,
+  "line": "But then it rains less and less, and the fields give less food. That's probably why the people move away, to smaller villages."
+ },
+ {
+  "id": "v1-4-16",
+  "ch": "c4",
+  "start": 529.14,
+  "kind": "Bricks can't feed a city",
+  "end": 538.5,
+  "line": "Bricks can keep a city clean, but they can't feed it. How do you get enough bread for a city that grows and grows?"
+ },
+ {
+  "id": "v1-5-1",
+  "ch": "c5",
+  "start": 538.5,
+  "kind": "Card 5 opens to the full picture",
+  "end": 542.17,
+  "line": "Chapter five, the bread."
+ },
+ {
+  "id": "v1-5-2",
+  "ch": "c5",
+  "start": 542.17,
+  "kind": "India, five hundred years ago: a traffic jam of oxen",
+  "end": 550.92,
+  "line": "India, five hundred years ago. A traffic jam! The street is so full of oxen that the girl can't get through."
+ },
+ {
+  "id": "v1-5-3",
+  "ch": "c5",
+  "start": 550.92,
+  "kind": "Vijayanagara, probably the biggest city in India",
+  "end": 561.63,
+  "line": "They carry food into Vijayanagara, probably the biggest city in India. More than two hundred and fifty thousand people live here, some say twice as many."
+ },
+ {
+  "id": "v1-5-4",
+  "ch": "c5",
+  "start": 561.63,
+  "kind": "The market: oranges, limes, pearls, rubies, roses",
+  "end": 567.28,
+  "line": "The market has oranges and limes, pearls and rubies, and roses everywhere."
+ },
+ {
+  "id": "v1-5-5",
+  "ch": "c5",
+  "start": 567.28,
+  "kind": "Roses as much as food",
+  "end": 571.92,
+  "line": "A visitor once wrote that people here need roses as much as food."
+ },
+ {
+  "id": "v1-5-6",
+  "ch": "c5",
+  "start": 571.92,
+  "kind": "A visitor from Portugal climbs a hill, and the girl goes with him",
+  "end": 578.22,
+  "line": "Another visitor, from Portugal, climbs a hill to see the whole city, and the girl goes with him."
+ },
+ {
+  "id": "v1-5-7",
+  "ch": "c5",
+  "start": 578.22,
+  "kind": "The city goes on behind the next hills",
+  "end": 584.32,
+  "line": "But it goes on behind the next hills. For the first time she can't see everybody."
+ },
+ {
+  "id": "v1-5-8",
+  "ch": "c5",
+  "start": 584.32,
+  "kind": "The hand: a spoonful",
+  "end": 589.95,
+  "line": "And on the whole Earth? About five hundred grains, a spoonful."
+ },
+ {
+  "id": "v1-5-9",
+  "ch": "c5",
+  "start": 589.95,
+  "kind": "If you carry grain a long way, you and your ox eat some of it",
+  "end": 601.04,
+  "line": "How do you feed so many? If you carry grain a long way, you eat some of it yourself, and so does your ox. The farther you walk, the less is left."
+ },
+ {
+  "id": "v1-5-10",
+  "ch": "c5",
+  "start": 601.04,
+  "kind": "Fields and canals right inside the city walls",
+  "end": 608.2,
+  "line": "So it helps that there are fields right inside the city walls, with canals that bring them water."
+ },
+ {
+  "id": "v1-5-11",
+  "ch": "c5",
+  "start": 608.2,
+  "kind": "All the grain is cut by hand",
+  "end": 612.86,
+  "line": "But all the grain is cut by hand, and that is slow."
+ },
+ {
+  "id": "v1-5-12",
+  "ch": "c5",
+  "start": 612.86,
+  "kind": "A football field full of grain: not even half of it in one day",
+  "end": 621.75,
+  "line": "Think of a football field full of grain. With a sickle, a curved knife, you don't even cut half of it in a whole day."
+ },
+ {
+  "id": "v1-5-13",
+  "ch": "c5",
+  "start": 621.75,
+  "kind": "Around 1800: nine out of ten people live in the country",
+  "end": 632.37,
+  "line": "So most people have to work in the fields. Even around 1800, about nine out of ten people on Earth still live in the country."
+ },
+ {
+  "id": "v1-5-14",
+  "ch": "c5",
+  "start": 632.37,
+  "kind": "Virginia, 1831: a machine rattles through a field",
+  "end": 639.29,
+  "line": "Virginia, 1831. A machine rattles through a field of grain, pulled by horses."
+ },
+ {
+  "id": "v1-5-15",
+  "ch": "c5",
+  "start": 639.29,
+  "kind": "As much as twelve people with sickles",
+  "end": 643.83,
+  "line": "In one afternoon it cuts as much as twelve people with sickles in a whole day."
+ },
+ {
+  "id": "v1-5-16",
+  "ch": "c5",
+  "start": 643.83,
+  "kind": "Cyrus McCormick and Jo Anderson",
+  "end": 650.39,
+  "line": "Cyrus McCormick builds it, together with Jo Anderson, who was held as a slave by McCormick's family."
+ },
+ {
+  "id": "v1-5-17",
+  "ch": "c5",
+  "start": 650.39,
+  "kind": "One name in the newspaper; the second one is written in by hand",
+  "end": 656.16,
+  "line": "Later McCormick gets rich, and for a long time only he gets the credit."
+ },
+ {
+  "id": "v1-5-18",
+  "ch": "c5",
+  "start": 656.16,
+  "kind": "Many go to the city to look for work",
+  "end": 661.54,
+  "line": "Now fewer people are needed in the fields, and many go to the city to look for work."
+ },
+ {
+  "id": "v1-5-19",
+  "ch": "c5",
+  "start": 661.54,
+  "kind": "New York, 1908: the girl carries a loaf of bread home",
+  "end": 675.44,
+  "line": "New York, 1908. The girl carries a loaf of bread home. Carts with apples and fish stand in the street, laundry hangs between the houses, and a train rattles by over her head."
+ },
+ {
+  "id": "v1-5-20",
+  "ch": "c5",
+  "start": 675.44,
+  "kind": "The neighbors: Italy, Russia, Ireland, China",
+  "end": 679.73,
+  "line": "The neighbors come from Italy, Russia, Ireland and China."
+ },
+ {
+  "id": "v1-5-21",
+  "ch": "c5",
+  "start": 679.73,
+  "kind": "The flour comes by train, from a thousand miles away",
+  "end": 683.56,
+  "line": "The flour comes by train, from a thousand miles away."
+ },
+ {
+  "id": "v1-5-22",
+  "ch": "c5",
+  "start": 683.56,
+  "kind": "New York fills up in a hundred years",
+  "end": 690.09,
+  "line": "In a hundred years New York has grown from about a hundred thousand people to more than four million."
+ },
+ {
+  "id": "v1-5-23",
+  "ch": "c5",
+  "start": 690.09,
+  "kind": "The elevator up the tallest building in the world",
+  "end": 693.54,
+  "line": "The girl takes the elevator up the tallest building in the world."
+ },
+ {
+  "id": "v1-5-24",
+  "ch": "c5",
+  "start": 693.54,
+  "kind": "From here people look like bread crumbs",
+  "end": 696.48,
+  "line": "From here, people look like bread crumbs."
+ },
+ {
+  "id": "v1-5-25",
+  "ch": "c5",
+  "start": 696.48,
+  "kind": "The hand: a handful",
+  "end": 703.333,
+  "line": "And on the whole Earth? Seventeen hundred grains, a handful."
+ },
+ {
+  "id": "v1-6-1",
+  "ch": "c6",
+  "start": 703.333,
+  "kind": "Today: wheat for seventy loaves of bread in nine seconds",
+  "end": 709.35,
+  "line": "Today one machine cuts enough wheat for seventy loaves of bread in nine seconds."
+ },
+ {
+  "id": "v1-6-2",
+  "ch": "c6",
+  "start": 709.35,
+  "kind": "45 of 100 people live in a city, 36 in a town",
+  "end": 714.68,
+  "line": "And almost half of all people on Earth live in a city, and most of the others in a town."
+ },
+ {
+  "id": "v1-6-3",
+  "ch": "c6",
+  "start": 714.68,
+  "kind": "New York, London, Mumbai, Tokyo at night",
+  "end": 722.1,
+  "line": "New York, London, Mumbai, Tokyo: millions and millions of people, side by side."
+ },
+ {
+  "id": "v1-6-4",
+  "ch": "c6",
+  "start": 722.1,
+  "kind": "A baby, a seed, a list, a brick and a loaf of bread",
+  "end": 731.15,
+  "line": "So that's how we got here: with a baby, a seed, a list, a brick and a loaf of bread."
+ },
+ {
+  "id": "v1-6-5",
+  "ch": "c6",
+  "start": 731.15,
+  "kind": "The hand: more than eight thousand grains; they don't fit any more",
+  "end": 738.04,
+  "line": "And on the whole Earth? More than eight thousand grains. They don't fit in the girl's hand any more."
+ },
+ {
+  "id": "v1-6-6",
+  "ch": "c6",
+  "start": 738.04,
+  "kind": "You can bake a small loaf of bread from them",
+  "end": 741.26,
+  "line": "You can bake a small loaf of bread from them."
+ },
+ {
+  "id": "v1-6-7",
+  "ch": "c6",
+  "start": 741.26,
+  "kind": "Mumbai: a mother cooks lunch for her son",
+  "end": 745.54,
+  "line": "In Mumbai a mother cooks lunch for her son, who is at work."
+ },
+ {
+  "id": "v1-6-8",
+  "ch": "c6",
+  "start": 745.54,
+  "kind": "A man on a bicycle picks up the box",
+  "end": 748.53,
+  "line": "A man on a bicycle picks up the box,"
+ },
+ {
+  "id": "v1-6-9",
+  "ch": "c6",
+  "start": 748.53,
+  "kind": "On the train, from hand to hand",
+  "end": 754.13,
+  "line": "and it goes on the train, from hand to hand, right across the city."
+ },
+ {
+  "id": "v1-6-10",
+  "ch": "c6",
+  "start": 754.13,
+  "kind": "By lunchtime it stands on the right desk",
+  "end": 758.96,
+  "line": "By lunchtime it stands on the right desk, and the food is still warm."
+ },
+ {
+  "id": "v1-6-11",
+  "ch": "c6",
+  "start": 758.96,
+  "kind": "Her food came from people she knew; here, strangers bring it",
+  "end": 765.52,
+  "line": "The girl by the fire got her food from people she knew. Here strangers bring it."
+ },
+ {
+  "id": "v1-6-12",
+  "ch": "c6",
+  "start": 765.52,
+  "kind": "One light for every baby born since this film began",
+  "end": 774.3,
+  "line": "And it goes on. Since this film began, more than three thousand babies have been born, all of them on Earth."
+ },
+ {
+  "id": "v1-6-13",
+  "ch": "c6",
+  "start": 774.3,
+  "kind": "Maybe, some day, on Mars",
+  "end": 780.02,
+  "line": "But maybe, some day, people will live on Mars. Then it starts small again."
+ },
+ {
+  "id": "v1-6-14",
+  "ch": "c6",
+  "start": 780.02,
+  "kind": "An evening on Mars: she can see everybody. Fourteen",
+  "end": 791.62,
+  "line": "A cold evening on Mars, some day. A girl sits by a lamp. She doesn't have to climb anywhere. She can see everybody. Fourteen."
+ },
+ {
+  "id": "v1-6-15",
+  "ch": "c6",
+  "start": 791.62,
+  "kind": "A small cry behind the door. Fifteen",
+  "end": 800.63,
+  "line": "Then, behind a door, she hears it, very small: a cry. Fifteen."
+ },
+ {
+  "id": "v1-6-16",
+  "ch": "c6",
+  "start": 800.63,
+  "kind": "The closing card. Twice a week, follow, subscribe",
+  "end": 818.1666666666666,
+  "line": "This is Story of Everything Interesting. We tell stories like this twice a week, so please follow us and subscribe for more."
+ }
+]
